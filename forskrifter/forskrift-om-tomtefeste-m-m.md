@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2002-01-01"
 last_change_in_force: "2021-11-01"
 last_updated: "2021-10-19"
-xml_hash: "bf98fead1133594a1011c83872b4baadbd025668f5bb22ff4a491a73663aa68a"
+xml_hash: "58af49d0c5e71fcd240daafd6535acdb6f130dfd15a9efbb22b8ce3056ef672e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -24,11 +24,9 @@ eu_basis: []
 
 ## Kapittel I. Festeavgift
 
-### § 1
+### § 1. (Oppheva)
 
-(Opphevd)
-
-> Opphevd ved [forskrift 15 okt 2004 nr. 1337](forskrift/2004-10-15-1337) (i kraft 1 nov 2004).
+> Oppheva ved [forskrift 15 okt 2004 nr. 1337](forskrift/2004-10-15-1337) (i kraft 1 nov 2004).
 
 ### § 2. (Innkrevjing av festeavgift på grunnlag av eldre festeavtaler)
 
@@ -38,11 +36,9 @@ For tida fram til festeavgifta i det einskilde festehøvet første gong er blitt
 
 > Overskrifta endra ved [forskrift 24 juni 2005 nr. 675](forskrift/2005-06-24-675).
 
-### § 3
+### § 3. (Oppheva)
 
-(Opphevd)
-
-> Opphevd ved [forskrift 15 okt 2004 nr. 1337](forskrift/2004-10-15-1337) (i kraft 1 nov 2004).
+> Oppheva ved [forskrift 15 okt 2004 nr. 1337](forskrift/2004-10-15-1337) (i kraft 1 nov 2004).
 
 ### § 4. (Innløysing av tomt til fritidshus når tomta høyrer til ein landbrukseigedom)
 
@@ -101,7 +97,7 @@ Før statsforvaltaren fastset kva som skal følgje med ved innløysing av tomt i
 
 Høvet som Kongen har etter [lov 20. desember 1996 nr. 106](lov/1996-12-20-106) om tomtefeste [§ 36](lov/1996-12-20-106/§36) andre ledd til å gje oppfrisking ved orsakande oversitjing av fristen for å krevje innløysing, blir lagt til statsforvaltaren. Justisdepartementet er klageinstans for fylkesmannens vedtak om å gje eller avslå oppfrisking.
 
-> Opphevd frå 1 nov 2004, jf. [forskrift 15 okt 2004 nr. 1337](forskrift/2004-10-15-1337) for overgangsreglar, tilføyd igjen ved [forskrift 24 juni 2005 nr. 675](forskrift/2005-06-24-675) (se endringsforskrifta for overgangsreglar), endra ved [forskrifter 21 des 2007 nr. 1607](forskrift/2007-12-21-1607) (i kraft 1 jan 2008, jf endringsforskrifta for overgangsreglar), [19 juni 2015 nr. 681](forskrift/2015-06-19-681) (i kraft 1 juli 2015), [8 okt 2021 nr. 2958](forskrift/2021-10-08-2958) (i kraft 1 nov 2021).
+> Oppheva ved [forskrift 15 okt 2004 nr. 1337](forskrift/2004-10-15-1337) (i kraft 1 nov 2004, jf. for overgangsreglar), tilføyd ved [forskrift 24 juni 2005 nr. 675](forskrift/2005-06-24-675) (se endringsforskrifta for overgangsreglar), endra ved [forskrifter 21 des 2007 nr. 1607](forskrift/2007-12-21-1607) (i kraft 1 jan 2008, jf endringsforskrifta for overgangsreglar), [19 juni 2015 nr. 681](forskrift/2015-06-19-681) (i kraft 1 juli 2015), [8 okt 2021 nr. 2958](forskrift/2021-10-08-2958) (i kraft 1 nov 2021).
 
 ## Kapittel III. Regulering og avløysing av terminvis betaling etter avhendingslova § 2-10
 
