@@ -1,0 +1,138 @@
+{
+  "doc_id": "nl-19970228-019",
+  "events": [
+    {
+      "commit": "a6e20ed",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "update(lov): folketrygdloven-ftrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2224356",
+      "date": "2026-10-01",
+      "from_path": null,
+      "lines_added": 108,
+      "lines_removed": 108,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "update(lov): folketrygdloven-ftrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "4357105",
+      "date": "2026-09-26",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "update(lov): folketrygdloven-ftrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 76,
+      "lines_removed": 88,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "5cea53a",
+      "date": "2026-06-24",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 8,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "update(lov): folketrygdloven-ftrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "0e2a359",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "update(lov): folketrygdloven-ftrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "e8bffab",
+      "date": "2026-06-16",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "update(lov): folketrygdloven-ftrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "a956ad9",
+      "date": "2026-06-13",
+      "from_path": null,
+      "lines_added": 21,
+      "lines_removed": 15,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "update(lov): folketrygdloven-ftrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "af3d62a",
+      "date": "2026-05-23",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "update(lov): folketrygdloven-ftrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 1,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-19970228-019.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/folketrygdloven-ftrl.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/folketrygdloven-ftrl.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 5391,
+      "lines_removed": 0,
+      "path": "lover/nl-19970228-019.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

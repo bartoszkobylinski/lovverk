@@ -1,0 +1,28 @@
+{
+  "doc_id": "sf-20120607-0518",
+  "events": [
+    {
+      "commit": "c257494",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "path": "forskrifter/stortingets-forretningsorden.md",
+      "subject": "update(forskrift): stortingets-forretningsorden",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "5244bff",
+      "date": "2026-06-30",
+      "from_path": null,
+      "lines_added": 905,
+      "lines_removed": 0,
+      "path": "forskrifter/stortingets-forretningsorden.md",
+      "subject": "sync: 1693 new, 0 changed, 1 renamed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

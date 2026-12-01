@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-bygging-av-fiske-og-fangstfartøy — Change history
 
-_4 events; doc_id `sf-19911015-0712`._
+_5 events; doc_id `sf-19911015-0712`._
+
+## 2026-12-01 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-bygging-av-fiske-og-fangstfartøy`
+Commit: `009c0ad`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # film-og-videogramlova-filml — Change history
 
-_3 events; doc_id `nl-19870515-021`._
+_4 events; doc_id `nl-19870515-021`._
+
+## 2026-12-01 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): film-og-videogramlova-filml`
+Commit: `63abbdb`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

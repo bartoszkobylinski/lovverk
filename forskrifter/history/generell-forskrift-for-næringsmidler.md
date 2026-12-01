@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # generell-forskrift-for-næringsmidler — Change history
 
-_3 events; doc_id `sf-19830708-1252`._
+_4 events; doc_id `sf-19830708-1252`._
+
+## 2026-12-01 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): generell-forskrift-for-næringsmidler`
+Commit: `51900ca`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

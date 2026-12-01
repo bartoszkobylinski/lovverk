@@ -2,6 +2,16 @@
   "doc_id": "sf-20050622-0833",
   "events": [
     {
+      "commit": "024bb6f",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): forskrift-om-studier-og-eksamen-ved-uia",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "e6cee2c",
       "date": "2026-09-09",
       "from_path": null,

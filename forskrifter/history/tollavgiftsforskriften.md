@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # tollavgiftsforskriften — Change history
 
-_8 events; doc_id `sf-20221027-1938`._
+_9 events; doc_id `sf-20221027-1938`._
+
+## 2026-12-01 — Content updated
+Lines: +4 -5.
+Subject: `update(forskrift): tollavgiftsforskriften`
+Commit: `2c927c2`.
 
 ## 2026-11-01 — Content updated
 Lines: +20 -19.

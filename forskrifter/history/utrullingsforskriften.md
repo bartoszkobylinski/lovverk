@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # utrullingsforskriften — Change history
 
-_8 events; doc_id `sf-20251212-2508`._
+_9 events; doc_id `sf-20251212-2508`._
+
+## 2026-12-01 — Content updated
+Lines: +6 -6.
+Subject: `update(forskrift): utrullingsforskriften`
+Commit: `cfb0cf3`.
 
 ## 2026-11-26 — Content updated
 Lines: +3 -3.

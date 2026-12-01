@@ -2,6 +2,16 @@
   "doc_id": "sf-20231013-1632",
   "events": [
     {
+      "commit": "5397dc7",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 20,
+      "lines_removed": 4,
+      "subject": "update(forskrift): forskrift-om-fosterhjem",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "5df1c04",
       "date": "2026-07-21",
       "from_path": null,

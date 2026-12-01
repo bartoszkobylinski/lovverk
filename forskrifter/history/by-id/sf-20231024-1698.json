@@ -1,0 +1,127 @@
+{
+  "doc_id": "sf-20231024-1698",
+  "events": [
+    {
+      "commit": "4b8664f",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 13,
+      "lines_removed": 13,
+      "path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "subject": "update(forskrift): veglister-12-100-spesialtransport",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "b4f06fc",
+      "date": "2026-11-01",
+      "from_path": null,
+      "lines_added": 19,
+      "lines_removed": 19,
+      "path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "subject": "update(forskrift): veglister-12-100-spesialtransport",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "ac693c6",
+      "date": "2026-10-01",
+      "from_path": null,
+      "lines_added": 12,
+      "lines_removed": 12,
+      "path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "subject": "update(forskrift): veglister-12-100-spesialtransport",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "68b25c0",
+      "date": "2026-09-01",
+      "from_path": null,
+      "lines_added": 13,
+      "lines_removed": 13,
+      "path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "subject": "update(forskrift): veglister-12-100-spesialtransport",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "bba8b82",
+      "date": "2026-08-01",
+      "from_path": null,
+      "lines_added": 16,
+      "lines_removed": 16,
+      "path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "subject": "update(forskrift): veglister-12-100-spesialtransport",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "b53b755",
+      "date": "2026-06-03",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "subject": "update(forskrift): veglister-12-100-spesialtransport",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "5511aa4",
+      "date": "2026-05-04",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "subject": "sync: 2 new, 20 changed, 30 renamed, 373 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20231024-1698.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/veglister-12-100-spesialtransport.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 33,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20231024-1698.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

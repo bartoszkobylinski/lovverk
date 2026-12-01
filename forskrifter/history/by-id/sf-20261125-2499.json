@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261125-2499",
+  "events": [
+    {
+      "commit": "4707c10",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 526,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-skip-som-bruker-batterisystem.md",
+      "subject": "add(forskrift): forskrift-om-skip-som-bruker-batterisystem",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-utstyr-til-lufttrafikkstyring — Change history
 
-_3 events; doc_id `sf-19950602-0517`._
+_4 events; doc_id `sf-19950602-0517`._
+
+## 2026-12-01 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): forskrift-om-utstyr-til-lufttrafikkstyring`
+Commit: `fac8e49`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # veglister-12-100-spesialtransport — Change history
 
-_10 events; doc_id `sf-20231024-1698`._
+_11 events; doc_id `sf-20231024-1698`._
+
+## 2026-12-01 — Content updated
+Lines: +13 -13.
+Subject: `update(forskrift): veglister-12-100-spesialtransport`
+Commit: `4b8664f`.
 
 ## 2026-11-01 — Content updated
 Lines: +19 -19.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-til-sosialtjenesteloven — Change history
 
-_3 events; doc_id `sf-19921204-0915`._
+_4 events; doc_id `sf-19921204-0915`._
+
+## 2026-12-01 — Content updated
+Lines: +17 -17.
+Subject: `update(forskrift): forskrift-til-sosialtjenesteloven`
+Commit: `f403448`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

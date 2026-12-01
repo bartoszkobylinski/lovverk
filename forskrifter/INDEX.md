@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Sentrale forskrifter
 
-_5160 current documents_
+_5171 current documents_
 
 - [12-pax-forskriften](12-pax-forskriften.md) — Forskrift om fartøy under 24 meter som fører 12 eller færre passasjerer
 - [a-kriminformasjonsforskriften](a-kriminformasjonsforskriften.md) — Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)
@@ -795,6 +795,7 @@ _5160 current documents_
 - [delegering-av-kongens-myndighet-til-å-endre-forskrift-om-politihøgskolens-virksomhet-og-tilpasning-til-universitets-og-høyskoleloven-for-politihøgskolen-etter-universitets-og-høyskoleloven-1-2](delegering-av-kongens-myndighet-til-å-endre-forskrift-om-politihøgskolens-virksomhet-og-tilpasning-til-universitets-og-høyskoleloven-for-politihøgskolen-etter-universitets-og-høyskoleloven-1-2.md) — Delegering av Kongens myndighet til å endre forskrift om Politihøgskolens virksomhet og tilpasning til universitets- og høyskoleloven for Politihøgskolen etter universitets- og høyskoleloven § 1-2 tredje ledd bokstav a
 - [delegering-av-kongens-myndighet-til-å-endre-forskrift-om-tilpasning-til-universitets-og-høyskoleloven-for-høgskolen-for-kriminalomsorg-etter-lov-8-mars-2024-nr-9-om-universiteter-og-høyskoler-1-2](delegering-av-kongens-myndighet-til-å-endre-forskrift-om-tilpasning-til-universitets-og-høyskoleloven-for-høgskolen-for-kriminalomsorg-etter-lov-8-mars-2024-nr-9-om-universiteter-og-høyskoler-1-2.md) — Delegering av Kongens myndighet til å endre forskrift om tilpasning til universitets- og høyskoleloven for Høgskolen for kriminalomsorg (HKO) (tilpasningsforskrift for HKO) etter lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven) § 1-2 tredje ledd bokstav a
 - [delegering-av-kongens-myndighet-til-å-fastsette-forskrifter-etter-plan-og-bygningsloven](delegering-av-kongens-myndighet-til-å-fastsette-forskrifter-etter-plan-og-bygningsloven.md) — Delegering av Kongens myndighet til å fastsette forskrifter etter plan- og bygningsloven
+- [delegering-av-kongens-myndighet-til-å-gi-forskrift-etter-lov-19-juni-2026-nr-52-om-justering-av-karbonpris-ved-import-av-varer-til-eøs-2-annet-og-tredje-ledd-og-5-første-ledd](delegering-av-kongens-myndighet-til-å-gi-forskrift-etter-lov-19-juni-2026-nr-52-om-justering-av-karbonpris-ved-import-av-varer-til-eøs-2-annet-og-tredje-ledd-og-5-første-ledd.md) — Delegering av Kongens myndighet til å gi forskrift etter lov 19. juni 2026 nr. 52 om justering av karbonpris ved import av varer til EØS (CBAM-loven) §§ 2 annet og tredje ledd og 5 første ledd
 - [delegering-av-kongens-myndighet-til-å-gi-rett-etter-mineralloven-til-undersøkelse-og-utvinning-av-mineraler-utenfor-grensen-for-privat-eiendomsrett-i-sjø](delegering-av-kongens-myndighet-til-å-gi-rett-etter-mineralloven-til-undersøkelse-og-utvinning-av-mineraler-utenfor-grensen-for-privat-eiendomsrett-i-sjø.md) — Delegering av Kongens myndighet til å gi rett etter mineralloven til undersøkelse og utvinning av mineraler utenfor grensen for privat eiendomsrett i sjø
 - [delegering-av-mynde-til-statsforvaltarene-etter-inndelingslova](delegering-av-mynde-til-statsforvaltarene-etter-inndelingslova.md) — Delegering av mynde til statsforvaltarene etter inndelingslova
 - [delegering-av-mynde-til-vegdirektoratet](delegering-av-mynde-til-vegdirektoratet.md) — Delegering av mynde til Vegdirektoratet
@@ -1298,6 +1299,7 @@ _5160 current documents_
 - [endr-i-integreringsforskriften](endr-i-integreringsforskriften.md) — Forskrift om endring i integreringsforskriften
 - [endr-i-klareringsforskriften](endr-i-klareringsforskriften.md) — Forskrift om endring i forskrift om sikkerhetsklarering og annen klarering (klareringsforskriften)
 - [endr-i-kostra-forskriften](endr-i-kostra-forskriften.md) — Forskrift om endring i forskrift om rapportering fra kommuner og fylkeskommuner mv.
+- [endr-i-kringkastingsforskriften](endr-i-kringkastingsforskriften.md) — Forskrift om endring i forskrift 28. februar 1997 nr. 153 om kringkasting og audiovisuelle bestillingstjenester mv.
 - [endr-i-landingsforskriften](endr-i-landingsforskriften.md) — Forskrift om endring av forskrift om landings- og sluttseddel (landingsforskriften)
 - [endr-i-leketøyforskriften](endr-i-leketøyforskriften.md) — Forskrift om endring i forskrift om sikkerhet ved leketøy (leketøyforskriften)
 - [endr-i-medisinsk-fødselsregisterforskriften](endr-i-medisinsk-fødselsregisterforskriften.md) — Forskrift om endringer i forskrift 21. desember 2001 nr. 1483 om innsamling og behandling av helseopplysninger i Medisinsk fødselsregister
@@ -1305,6 +1307,7 @@ _5160 current documents_
 - [endr-i-merverdiavgiftsforskriften-2026](endr-i-merverdiavgiftsforskriften-2026.md) — Forskrift om endring i merverdiavgiftsforskriften
 - [endr-i-pasientreiseforskriften](endr-i-pasientreiseforskriften.md) — Forskrift om endring i forskrift om pasienters, ledsageres og pårørendes rett til dekning av utgifter ved reise til helsetjenester (pasientreiseforskriften)
 - [endr-i-personopplysningsforskriften](endr-i-personopplysningsforskriften.md) — Forskrift om endringer i personopplysningsforskriften
+- [endr-i-politiregisterforskriften](endr-i-politiregisterforskriften.md) — Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten
 - [endr-i-produktforskriften](endr-i-produktforskriften.md) — Forskrift om endring i forskrift om begrensning i bruk av helse- og miljøfarlige kjemikalier og andre produkter (forbud mot visse kvikksølvtilsatte produkter)
 - [endr-i-reseptformidlerforskriften](endr-i-reseptformidlerforskriften.md) — Forskrift om endringer i forskrift 21. desember 2007 nr. 1610 om behandling av helseopplysninger i nasjonal database for elektroniske resepter (Reseptformidlerforskriften)
 - [endr-i-rettsgebyrforskriften](endr-i-rettsgebyrforskriften.md) — Forskrift om endring i rettsgebyrforskriften
@@ -1316,11 +1319,16 @@ _5160 current documents_
 - [endr-i-trafikkopplæringsforskriften](endr-i-trafikkopplæringsforskriften.md) — Forskrift om endring i forskrift om trafikkopplæring og førerprøve m.m. (trafikkopplæringsforskriften)
 - [endr-i-utlendingsforskriften](endr-i-utlendingsforskriften.md) — Forskrift om endringer i utlendingsforskriften (avvikling av au pair-ordningen)
 - [endr-i-utlendingsforskriften-2](endr-i-utlendingsforskriften-2.md) — Forskrift om endring i utlendingsforskriften (forenkling av fireårskravet og melding om adresseendring mv.)
-- [endr-i-utrullingsforskriften-2026](endr-i-utrullingsforskriften-2026.md) — Forskrift om endring i forskrift om gradvis anvendelse av nytt regelverk om utlegg mv. (utrullingsforskriften)
 - [endr-i-utrykningsforskriften](endr-i-utrykningsforskriften.md) — Forskrift om endring i forskrift om krav til opplæring, prøve og kompetanse for utrykningskjøring (utrykningsforskriften)
 - [endr-i-vareførselsforskriften](endr-i-vareførselsforskriften.md) — Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)
 - [endr-i-vareførselsforskriften-2](endr-i-vareførselsforskriften-2.md) — Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)
 - [endr-i-vareførselsforskriften-3](endr-i-vareførselsforskriften-3.md) — Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)
+- [endr-i-veglister-12-100-spesialtransport](endr-i-veglister-12-100-spesialtransport.md) — Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger
+- [endr-i-veglister-12-65-mobilkran-m-m](endr-i-veglister-12-65-mobilkran-m-m.md) — Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger
+- [endr-i-veglister-modulvogntog](endr-i-veglister-modulvogntog.md) — Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger
+- [endr-i-veglister-normaltransport](endr-i-veglister-normaltransport.md) — Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger
+- [endr-i-veglister-spesialtransport](endr-i-veglister-spesialtransport.md) — Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger
+- [endr-i-veglister-tømmertransport](endr-i-veglister-tømmertransport.md) — Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger
 - [endr-i-yrkessjåførforskriften](endr-i-yrkessjåførforskriften.md) — Forskrift om endring i forskrift om grunnutdanning og etterutdanning for yrkessjåfører (yrkessjåførforskriften)
 - [endr-i-yrkestransportforskriften](endr-i-yrkestransportforskriften.md) — Forskrift om endring i forskrift om yrkestransport med motorvogn og fartøy (yrkestransportforskriften)
 - [endr-i-yrkestransportforskriften-overgangsbestemmelser](endr-i-yrkestransportforskriften-overgangsbestemmelser.md) — Forskrift om endring i forskrift om yrkestransport med motorvogn og fartøy (yrkestransportforskriften)
@@ -1359,6 +1367,7 @@ _5160 current documents_
 - [fastsettelse-av-renter-for-beskatning-av-kraftforetak-for-inntektsåret-2017](fastsettelse-av-renter-for-beskatning-av-kraftforetak-for-inntektsåret-2017.md) — Vedtak om fastsettelse av renter for beskatning av kraftforetak for inntektsåret 2017
 - [fastsettelse-av-renter-for-beskatning-av-kraftforetak-for-inntektsåret-2018](fastsettelse-av-renter-for-beskatning-av-kraftforetak-for-inntektsåret-2018.md) — Vedtak om fastsettelse av renter for beskatning av kraftforetak for inntektsåret 2018
 - [fastsettelse-av-sivilt-beredskapssystem-og-delegering-av-fullmakter](fastsettelse-av-sivilt-beredskapssystem-og-delegering-av-fullmakter.md) — Fastsettelse av Sivilt beredskapssystem (SBS) og delegering av fullmakter
+- [fastsetting-av-ansvarlig-myndighet-etter-cbam-loven-3-for-autorisering-av-cbam-deklaranter-etter-forordning-2023-956-artikkel-5-og-17-og-delegering-av-kongens-myndighet-etter-cbam-loven-3-til-å](fastsetting-av-ansvarlig-myndighet-etter-cbam-loven-3-for-autorisering-av-cbam-deklaranter-etter-forordning-2023-956-artikkel-5-og-17-og-delegering-av-kongens-myndighet-etter-cbam-loven-3-til-å.md) — Fastsetting av ansvarlig myndighet etter CBAM-loven § 3 for autorisering av CBAM-deklaranter etter forordning (EU) 2023/956 (CBAM-forordningen) artikkel 5 og 17 og delegering av Kongens myndighet etter CBAM-loven § 3 til å bestemme hvem som er ansvarlig myndighet etter loven
 - [fastsetting-av-beslutningsnivå-i-bff](fastsetting-av-beslutningsnivå-i-bff.md) — Fastsetting av beslutningsnivå på beredskapstiltak i BFF
 - [fastsetting-av-undersøkelsesmyndighet-etter-sjøl](fastsetting-av-undersøkelsesmyndighet-etter-sjøl.md) — Fastsetting av undersøkelsesmyndighet etter sjøloven § 473
 - [fat](fat.md) — Forskrift om administrative nedsettelser av tollavgiftssatser for landbruksvarer
@@ -1924,6 +1933,7 @@ _5160 current documents_
 - [forskrift-om-elvesandjeger-som-prioritert-art](forskrift-om-elvesandjeger-som-prioritert-art.md) — Forskrift om elvesandjeger (Cicindela maritima) som prioritert art
 - [forskrift-om-emsa](forskrift-om-emsa.md) — Forskrift om det europeiske sjøsikkerhetsbyrået EMSA (European Maritime Safety Agency)
 - [forskrift-om-endr-i-departementsstrukturen](forskrift-om-endr-i-departementsstrukturen.md) — Endring i departementsstrukturen. Endringer i oppgaver, ansvarsområder og ressursfordeling.
+- [forskrift-om-endring-av-forskrift-21-desember-1990-nr-1027-om-standardisert-erstatning-etter-lov-om-yrkesskadeforsikring](forskrift-om-endring-av-forskrift-21-desember-1990-nr-1027-om-standardisert-erstatning-etter-lov-om-yrkesskadeforsikring.md) — Forskrift om endring av forskrift 21. desember 1990 nr. 1027 om standardisert erstatning etter lov om yrkesskadeforsikring
 - [forskrift-om-endring-av-juridisk-kjønn-for-norske-statsborgere-i-utlandet](forskrift-om-endring-av-juridisk-kjønn-for-norske-statsborgere-i-utlandet.md) — Forskrift om endring av juridisk kjønn for norske statsborgere bosatt i utlandet
 - [forskrift-om-endring-av-motorvogners-avgiftsmessige-status](forskrift-om-endring-av-motorvogners-avgiftsmessige-status.md) — Forskrift om endring av motorvogners avgiftsmessige status
 - [forskrift-om-endring-av-rettskriving-m-v](forskrift-om-endring-av-rettskriving-m-v.md) — Forskrift om endring av rettskriving og læreboknormal
@@ -1936,6 +1946,7 @@ _5160 current documents_
 - [forskrift-om-endring-i-forskrift-om-bustøtte](forskrift-om-endring-i-forskrift-om-bustøtte.md) — Forskrift om endring i forskrift om bustøtte
 - [forskrift-om-endring-i-forskrift-om-fartsskriververksteder](forskrift-om-endring-i-forskrift-om-fartsskriververksteder.md) — Forskrift om endring i forskrift om fartsskriververksteder
 - [forskrift-om-endring-i-forskrift-om-fiske-etter-anadrome-laksefisk-i-sjøen](forskrift-om-endring-i-forskrift-om-fiske-etter-anadrome-laksefisk-i-sjøen.md) — Forskrift om endring i forskrift om fiske etter anadrome laksefisk i sjøen
+- [forskrift-om-endring-i-forskrift-om-fosterhjem](forskrift-om-endring-i-forskrift-om-fosterhjem.md) — Forskrift om endring i forskrift om fosterhjem
 - [forskrift-om-endring-i-forskrift-om-graden-philosophiae-doctor-ved-handelshøyskolen-bi](forskrift-om-endring-i-forskrift-om-graden-philosophiae-doctor-ved-handelshøyskolen-bi.md) — Forskrift om endring i forskrift om graden philosophiae doctor (ph.d.) ved Handelshøyskolen BI
 - [forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen](forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen.md) — Forskrift om endring i forskrift om håndtering av brannfarlig, reaksjonsfarlig og trykksatt stoff samt utstyr og anlegg som benyttes ved håndteringen (forskrift om håndtering av farlig stoff)
 - [forskrift-om-endring-i-forskrift-om-høyere-yrkesfaglig-utdanning](forskrift-om-endring-i-forskrift-om-høyere-yrkesfaglig-utdanning.md) — Forskrift om endring i forskrift om høyere yrkesfaglig utdanning
@@ -1958,7 +1969,6 @@ _5160 current documents_
 - [forskrift-om-endring-i-forskrift-om-studier-ved-dronning-mauds-minne-høgskole-for-barnehagelærerutdanning](forskrift-om-endring-i-forskrift-om-studier-ved-dronning-mauds-minne-høgskole-for-barnehagelærerutdanning.md) — Forskrift om endring i forskrift om studier ved Dronning Mauds Minne Høgskole for barnehagelærerutdanning
 - [forskrift-om-endring-i-forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-hos-lege](forskrift-om-endring-i-forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-hos-lege.md) — Forskrift om endring i forskrift om stønad til dekning av utgifter til undersøkelse og behandling hos lege
 - [forskrift-om-endring-i-forskrift-om-stønad-til-høreapparat-og-tinnitusmaskerer](forskrift-om-endring-i-forskrift-om-stønad-til-høreapparat-og-tinnitusmaskerer.md) — Forskrift om endring i forskrift om stønad til høreapparat og tinnitusmaskerer
-- [forskrift-om-endring-i-forskrift-om-takstberegning-og-maksimalpriser-for-løyvepliktig-drosjetransport-med-motorvogn](forskrift-om-endring-i-forskrift-om-takstberegning-og-maksimalpriser-for-løyvepliktig-drosjetransport-med-motorvogn.md) — Forskrift om endring i forskrift om takstberegning og maksimalpriser for løyvepliktig drosjetransport med motorvogn
 - [forskrift-om-endring-i-forskrift-om-terskelverdier-for-beslutning-om-å-unnlate-revisjon-etter-aksjeloven-7-6](forskrift-om-endring-i-forskrift-om-terskelverdier-for-beslutning-om-å-unnlate-revisjon-etter-aksjeloven-7-6.md) — Forskrift om endring i forskrift om terskelverdier for beslutning om å unnlate revisjon etter aksjeloven § 7-6
 - [forskrift-om-endring-i-forskrift-om-tilsetningsstoffer-til-bruk-i-f-rvarer](forskrift-om-endring-i-forskrift-om-tilsetningsstoffer-til-bruk-i-f-rvarer.md) — Forskrift om endring i forskrift om tilsetningsstoffer til bruk i fôrvarer
 - [forskrift-om-endring-i-forskrift-om-tilskudd-til-inkludering-av-barn-og-unge](forskrift-om-endring-i-forskrift-om-tilskudd-til-inkludering-av-barn-og-unge.md) — Forskrift om endring i forskrift om tilskudd til inkludering av barn og unge
@@ -3528,6 +3538,7 @@ _5160 current documents_
 - [forskrift-om-skattemessig-inngangsverdi](forskrift-om-skattemessig-inngangsverdi.md) — Forskrift om fastsettelse av skattemessige inngangsverdier pr. 1. januar 1997 for særskilte driftsmidler i kraftforetak.
 - [forskrift-om-skatteregler-distriktsutbygging](forskrift-om-skatteregler-distriktsutbygging.md) — Forskrifter etter lov om særlige skatteregler til fremme av distriktsutbygging. Unntak for investeringer i visse bygninger og faste anlegg – overgangsregler.
 - [forskrift-om-skatteregler-for-nord-norge](forskrift-om-skatteregler-for-nord-norge.md) — Forskrift om særlige skatteregler for Nord-Norge.
+- [forskrift-om-skip-som-bruker-batterisystem](forskrift-om-skip-som-bruker-batterisystem.md) — Forskrift om skip som bruker batterisystem
 - [forskrift-om-skip-som-bruker-drivstoff-med-flammepunkt-under-60-c](forskrift-om-skip-som-bruker-drivstoff-med-flammepunkt-under-60-c.md) — Forskrift om skip som bruker drivstoff med flammepunkt under 60 °C
 - [forskrift-om-skips-navn-kjenningssignal-mv](forskrift-om-skips-navn-kjenningssignal-mv.md) — Forskrift om skips navn, kjenningssignal, merking og hjemsted mv.
 - [forskrift-om-skipsarbeidslovens-virkeområde](forskrift-om-skipsarbeidslovens-virkeområde.md) — Forskrift om skipsarbeidslovens virkeområde

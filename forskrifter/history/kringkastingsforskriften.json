@@ -2,6 +2,16 @@
   "doc_id": "sf-19970228-0153",
   "events": [
     {
+      "commit": "b1a0811",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 13,
+      "lines_removed": 5,
+      "subject": "update(forskrift): kringkastingsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

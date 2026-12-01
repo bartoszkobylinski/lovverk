@@ -2,6 +2,16 @@
   "doc_id": "sf-19901221-1027",
   "events": [
     {
+      "commit": "f45e379",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 15,
+      "lines_removed": 3,
+      "subject": "update(forskrift): forskrift-om-standardisert-erstatning-etter-yforsl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

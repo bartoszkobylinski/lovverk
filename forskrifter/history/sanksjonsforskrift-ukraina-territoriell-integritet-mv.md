@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # sanksjonsforskrift-ukraina-territoriell-integritet-mv — Change history
 
-_13 events; doc_id `sf-20140815-1076`._
+_14 events; doc_id `sf-20140815-1076`._
+
+## 2026-12-01 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): sanksjonsforskrift-ukraina-territoriell-integritet-mv`
+Commit: `7ae9c38`.
 
 ## 2026-10-27 — Content updated
 Lines: +4 -4.

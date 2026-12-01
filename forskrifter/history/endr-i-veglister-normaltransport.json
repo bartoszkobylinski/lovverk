@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261125-2500",
+  "events": [
+    {
+      "commit": "4084e3e",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 49,
+      "lines_removed": 0,
+      "subject": "add(forskrift): endr-i-veglister-normaltransport",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-veglister-normaltransport"
+}

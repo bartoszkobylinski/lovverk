@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # folketrygdloven-ftrl — Change history
 
-_11 events; doc_id `nl-19970228-019`._
+_12 events; doc_id `nl-19970228-019`._
+
+## 2026-12-01 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): folketrygdloven-ftrl`
+Commit: `a6e20ed`.
 
 ## 2026-10-01 — Content updated
 Lines: +108 -108.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endr-i-tollavgiftsforskriften-2026 — Change history
 
-_2 events; doc_id `sf-20261015-2077`._
+_3 events; doc_id `sf-20261015-2077`._
+
+## 2026-12-01 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): endr-i-tollavgiftsforskriften-2026`
+Commit: `2d11249`.
 
 ## 2026-11-01 — Content updated
 Lines: +3 -7.

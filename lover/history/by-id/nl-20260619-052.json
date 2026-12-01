@@ -1,0 +1,28 @@
+{
+  "doc_id": "nl-20260619-052",
+  "events": [
+    {
+      "commit": "10b6742",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 4,
+      "path": "lover/cbam-loven.md",
+      "subject": "update(lov): cbam-loven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "6616572",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 84,
+      "lines_removed": 0,
+      "path": "lover/cbam-loven.md",
+      "subject": "add(lov): cbam-loven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

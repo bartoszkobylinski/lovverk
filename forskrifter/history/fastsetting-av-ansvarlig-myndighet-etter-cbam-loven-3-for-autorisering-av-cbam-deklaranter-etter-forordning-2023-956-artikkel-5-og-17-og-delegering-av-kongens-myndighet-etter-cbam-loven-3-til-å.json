@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261127-2527",
+  "events": [
+    {
+      "commit": "3c13131",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 25,
+      "lines_removed": 0,
+      "subject": "add(forskrift): fastsetting-av-ansvarlig-myndighet-etter-cbam-loven-3-for-autorisering-av-cbam-deklaranter-etter-forordning-2023-956-artikkel-5-og-17-og-delegering-av-kongens-myndighet-etter-cbam-loven-3-til-å",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "fastsetting-av-ansvarlig-myndighet-etter-cbam-loven-3-for-autorisering-av-cbam-deklaranter-etter-forordning-2023-956-artikkel-5-og-17-og-delegering-av-kongens-myndighet-etter-cbam-loven-3-til-å"
+}

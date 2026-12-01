@@ -2,6 +2,50 @@
   "doc_id": "nl-20260623-064",
   "events": [
     {
+      "commit": "e26d6a7",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 2,
+      "path": "lover/endringslov-til-folketrygdloven-2.md",
+      "subject": "update(lov): endringslov-til-folketrygdloven-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "151fe02",
+      "date": "2026-09-29",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/endringslov-til-folketrygdloven-2.md",
+      "subject": "update(lov): endringslov-til-folketrygdloven-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "d84d269",
+      "date": "2026-09-26",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 4,
+      "path": "lover/endringslov-til-folketrygdloven-2.md",
+      "subject": "update(lov): endringslov-til-folketrygdloven-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 11,
+      "lines_removed": 64,
+      "path": "lover/endringslov-til-folketrygdloven-2.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "89c9634",
       "date": "2026-06-24",
       "from_path": null,

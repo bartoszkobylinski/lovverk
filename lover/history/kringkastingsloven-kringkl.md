@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # kringkastingsloven-kringkl — Change history
 
-_3 events; doc_id `nl-19921204-127`._
+_4 events; doc_id `nl-19921204-127`._
+
+## 2026-12-01 — Content updated
+Lines: +4 -4.
+Subject: `update(lov): kringkastingsloven-kringkl`
+Commit: `04dc6d5`.
 
 ## 2026-04-29 — Content updated
 Lines: +5 -1.

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261125-2504",
+  "events": [
+    {
+      "commit": "5e33694",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 43,
+      "lines_removed": 0,
+      "subject": "add(forskrift): endr-i-veglister-12-100-spesialtransport",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-veglister-12-100-spesialtransport"
+}

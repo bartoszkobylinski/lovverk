@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261127-2507",
+  "events": [
+    {
+      "commit": "6bb002e",
+      "date": "2026-12-01",
+      "from_path": null,
+      "lines_added": 105,
+      "lines_removed": 0,
+      "subject": "add(forskrift): forskrift-om-endring-av-forskrift-21-desember-1990-nr-1027-om-standardisert-erstatning-etter-lov-om-yrkesskadeforsikring",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-endring-av-forskrift-21-desember-1990-nr-1027-om-standardisert-erstatning-etter-lov-om-yrkesskadeforsikring"
+}

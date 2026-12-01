@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # stortingets-forretningsorden — Change history
 
-_1 events; doc_id `sf-20120607-0518`._
+_2 events; doc_id `sf-20120607-0518`._
+
+## 2026-12-01 — Content updated
+Lines: +9 -9.
+Subject: `update(forskrift): stortingets-forretningsorden`
+Commit: `c257494`.
 
 ## 2026-06-30 — Added to corpus
 Lines: +905 -0.

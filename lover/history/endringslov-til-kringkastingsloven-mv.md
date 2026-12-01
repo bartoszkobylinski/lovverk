@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-kringkastingsloven-mv — Change history
 
-_3 events; doc_id `nl-20250228-002`._
+_4 events; doc_id `nl-20250228-002`._
+
+## 2026-12-01 — Content updated
+Lines: +3 -2.
+Subject: `update(lov): endringslov-til-kringkastingsloven-mv`
+Commit: `4580534`.
 
 ## 2026-04-29 — Content updated
 Lines: +3 -1.
