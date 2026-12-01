@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2002-01-01"
 last_change_in_force: "2018-01-01"
 last_updated: "2022-04-01"
-xml_hash: "e1039e41ac4fd067f58421724413e471a65435b86646640d88621f826a7444bf"
+xml_hash: "7d6936f704067965028f3241c88ec9031986773c78d218404d03f3dcaf9d97de"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -194,7 +194,7 @@ Vert festaren eigar av tomta, går tinglyst panterett i festet over til å gjeld
 
 Festaren kan stifte slike særlege råderettar for andre over tomta som med omsyn til bruksmåte, omfang og tidsavgrensing ligg innanfor den råderetten festaren sjølv har, så langt ikkje anna fylgjer av det som er avtalt.
 
-Festaren og bortfestaren kan krevje omskiping av særlege råderettar som bortfestaren eller andre har i festetomta etter føresegnene i [lov av 29. november 1968](lov/1968-11-29) om særlege råderettar over framand eigedom [§§ 5](lov/1968-11-29/§5) og 6, jf [§ 8](lov/1968-11-29/§8). Festaren kan krevje avskiping av slike rettar etter føresegnene i same lova [§ 7](lov/1996-12-20-106/§7), jf [§ 8](lov/1996-12-20-106/§8). For avgjerda om omskiping eller avskiping gjeld [§§ 18](lov/1996-12-20-106/§18) og [19 i](lov/1996-12-20-106/§19) same lova tilsvarande.
+Festaren og bortfestaren kan krevje omskiping av særlege råderettar som bortfestaren eller andre har i festetomta etter føresegnene i [lov av 29. november 1968 om særlege råderettar over framand eigedom §§ 5](lov/1968-11-29/§5) og [6](lov/1968-11-29/§6), jf [§ 8](lov/1968-11-29/§8). Festaren kan krevje avskiping av slike rettar etter føresegnene i same lova [§ 7](lov/1968-11-29/§7), jf [§ 8](lov/1968-11-29/§8). For avgjerda om omskiping eller avskiping gjeld [§§ 18](lov/1968-11-29/§18) og [19](lov/1968-11-29/§19) i same lova tilsvarande.
 
 ## Kapittel V. Mishald og mishaldsverknader
 
