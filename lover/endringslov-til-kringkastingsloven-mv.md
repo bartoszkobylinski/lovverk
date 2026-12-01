@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-05-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "9598495b8fdcad273ac1397edc1c7cb7a69e1735617457abfdc9baf4a8adca39"
+xml_hash: "320c95110f52c66f6a7dc3b9cb5b17b0c5e6780ab25e2aff323e897b9455bd31"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis:
   - "32018L1808"
@@ -72,3 +72,4 @@ I [lov 15. mai 1987 nr. 21 om film og videogram](lov/1987-05-15-21) gjøres føl
 2. Loven får bare virkning for tilsyn og kontroll som gjennomføres etter ikrafttredelsen. Kongen kan gi overgangsbestemmelser.
 
 1 Fra 1. mai 2025 for endringsloven del I ([kringkastingsloven](lov/1992-12-04-127)) med unntak av ny [§§ 2-22](lov/1992-12-04-127/§2-22) og [2-23](lov/1992-12-04-127/§2-23), del II ([tobakksskadeloven](lov/1973-03-09-14)), del III ([alkoholloven](lov/1989-06-02-27)), del IV ([legemiddelloven](lov/1992-12-04-132)), del V ([bildeprogramloven](lov/2015-02-06-7)) iflg. [res. 4 april 2025 nr. 601](forskrift/2025-04-04-601).
+Fra 1. januar 2027 for endringsloven del I ([kringkastingsloven](lov/1992-12-04-127)), ny [§§ 2-22](lov/1992-12-04-127/§2-22) og [2-23](lov/1992-12-04-127/§2-23) og endringsloven del VI ([film- og videogramlova](lov/1987-05-15-21)), oppheving av [§ 3 andre ledd](lov/1987-05-15-21/§3/ledd/2) iflg. [res. 27 nov 2026 nr. 2510](forskrift/2026-11-27-2510).
