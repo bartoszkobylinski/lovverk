@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1983-03-01"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "bfd2c9ea5fdd468a4250b815c3e385cc83a5f1a7eb22bbbce0957ecfef13566d"
+xml_hash: "6ae76183eaad2a772ba6a8f59da085a47bc77299d8cf8b63c12ab34431191d74"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -112,7 +112,7 @@ Beslutning om å kreve forskuddsvis betaling av gebyr eller sideutgifter, kan ik
 
 Innkreving av gebyr etter [rettsgebyrloven § 7](lov/1982-12-17-86/§7) skjer etterskuddsvis.
 
-> Opphevet fra 1 jan 2004, jf. [forskrift 12 des 2003 nr. 1544](forskrift/2003-12-12-1544). Tilføyd igjen ved [forskrift 16 des 2005 nr. 1523](forskrift/2005-12-16-1523) (i kraft 1 jan 2006 og gjelder der forliksklage blir inngitt etter ikrafttredelsen. [Domstolloven § 146](lov/1915-08-13-5/§146) annet ledd gjelder tilsvarende.).
+> Opphevet ved [forskrift 12 des 2003 nr. 1544](forskrift/2003-12-12-1544) (i kraft 1 jan 2004). Tilføyd igjen ved [forskrift 16 des 2005 nr. 1523](forskrift/2005-12-16-1523) (i kraft 1 jan 2006 og gjelder der forliksklage blir inngitt etter ikrafttredelsen. [Domstolloven § 146](lov/1915-08-13-5/§146) annet ledd gjelder tilsvarende.).
 
 ### § 3-3. Tvangsforretninger og midlertidig sikring ved tingretten
 
