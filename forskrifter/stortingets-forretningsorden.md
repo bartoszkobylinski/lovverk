@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Stortinget"
 date_in_force: "2012-10-01"
-last_change_in_force: "2025-10-01"
+last_change_in_force: "2026-10-01"
 last_updated: "2021-10-01"
-xml_hash: "8990759311b4484cb8277963b8127c23a59c2616e034215a37053d38eff3bccc"
+xml_hash: "711bc08d1d04c0e7d73c759e6375b99f211b75b3e09c7ee0d3ec20401956af0d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -170,11 +170,11 @@ Samtlige representanter unntatt Stortingets president fordeles på disse fagkomi
 7. Kommunal- og forvaltningskomiteen
 8. Kontroll- og konstitusjonskomiteen
 9. Næringskomiteen
-10. Transport- og kommunikasjonskomiteen
+10. Samferdselskomiteen
 11. Utdannings- og forskningskomiteen
 12. Utenriks- og forsvarskomiteen.
 
-> Endret ved [vedtak 7 nov 2017 nr. 2456](forskrift/2017-11-07-2456).
+> Endret ved [vedtak 7 nov 2017 nr. 2456](forskrift/2017-11-07-2456), [18 juni 2026 nr. 2491](forskrift/2026-06-18-2491) (i kraft 1 okt 2026).
 
 ### § 13. Sammensetning av fagkomiteene
 
@@ -206,11 +206,11 @@ Hovedregelen for saksfordelingen mellom fagkomiteene er:
    3. dokumenter og meldinger fra Stortingets eksterne organer, og andre saker om deres virksomhet,
    4. rapporter fra Stortingets ansvarskommisjon og stortingsoppnevnte granskingskommisjoner.
 9. Næringskomiteen: Saker om nærings-, industri- og handelsvirksomhet, romvirksomhet, skipsfart, statlig eierskapspolitikk, statsgaranti ved eksport mv., konkurranse- og prispolitikk, landbruk, jordbruksavtalen, matpolitikk, fiskeri, fangst, reindriftsavtalen, akvakultur og laksefiske.
-10. Transport- og kommunikasjonskomiteen: Saker om innenlands transport, post, fritidsbåter og oppgaver under Kystverket.
+10. Samferdselskomiteen: Saker om innenlands transport, post, fritidsbåter og oppgaver under Kystverket.
 11. Utdannings- og forskningskomiteen: Saker om utdanning, barnehager og forskning, herunder koordinering av forskningspolitikken og forskning for landbruk, fiskeri og næringsliv.
 12. Utenriks- og forsvarskomiteen: Saker om utenrikspolitiske forhold, militært forsvar, utviklingshjelp, saker som angår norske interesser på Svalbard eller i andre polarområder, årsrapporter fra Stortingets faste delegasjoner til interparlamentariske forsamlinger, og – i alminnelighet – saker som gjelder avtaler mellom den norske stat og andre stater eller internasjonale organisasjoner.
 
-> Endret ved [vedtak 16 mai 2013 nr. 1075](forskrift/2013-05-16-1075) (i kraft 1 okt 2013), [21 juni 2017 nr. 1425](forskrift/2017-06-21-1425) (i kraft 1 okt 2017), [7 nov 2017 nr. 2456](forskrift/2017-11-07-2456), [17 juni 2021 nr. 2109](forskrift/2021-06-17-2109) (i kraft 1 okt 2021), [19 juni 2025 nr. 2009](forskrift/2025-06-19-2009) (i kraft 1 okt 2025).
+> Endret ved [vedtak 16 mai 2013 nr. 1075](forskrift/2013-05-16-1075) (i kraft 1 okt 2013), [21 juni 2017 nr. 1425](forskrift/2017-06-21-1425) (i kraft 1 okt 2017), [7 nov 2017 nr. 2456](forskrift/2017-11-07-2456), [17 juni 2021 nr. 2109](forskrift/2021-06-17-2109) (i kraft 1 okt 2021), [19 juni 2025 nr. 2009](forskrift/2025-06-19-2009) (i kraft 1 okt 2025), [18 juni 2026 nr. 2491](forskrift/2026-06-18-2491) (i kraft 1 okt 2026).
 
 ### § 15. Nærmere om kontroll- og konstitusjonskomiteen
 
@@ -589,7 +589,7 @@ Kongelig proposisjon om statsbudsjett for det påfølgende budsjettåret legges 
 
 Etter at den kongelige proposisjonen om statsbudsjettet er lagt frem for Stortinget, avgir presidentskapet innstilling om fordelingen av budsjettkapitlene på de enkelte komiteer og om rammeområder. Videre skal presidentskapet – etter at komitélederne har hatt anledning til å uttale seg – fastsette og kunngjøre fristene for avgivelse av budsjettinnstillingene og datoene for Stortingets behandling av dem.
 
-Senest 30. november skal finanskomiteen avgi innstilling om nasjonalbudsjettet og statsbudsjettet, med forslag til rammevedtak for bevilgninger i samsvar med inndelingen i rammeområder fastsatt av Stortinget. Forslag til bevilgningsvedtak som utformes i innstillingen eller fremsettes ved behandlingen av den, skal inneholde beløp for alle rammer, og kan ikke gå under rammenivå. Forslag til rammevedtak må begrunnes i innstillingen og kan ikke fremsettes ved behandlingen av den etter [§ 40](forskrift/2012-06-07-518/§40), med mindre forslaget er ment å rette opp en klar feil i den avgitte innstillingen. En representant som ikke er medlem av en partigruppe, kan uansett fremsette forslag til rammevedtak ved behandlingen av innstillingen. I Stortinget kan det ikke voteres særskilt over enkelte deler av et slikt forslag.
+Senest 30. november skal finanskomiteen avgi innstilling om nasjonalbudsjettet og statsbudsjettet, med forslag til rammevedtak for bevilgninger i samsvar med inndelingen i rammeområder fastsatt av Stortinget. Forslag til bevilgningsvedtak som utformes i innstillingen eller fremsettes ved behandlingen av den, skal inneholde beløp for alle rammer, og kan ikke gå under rammenivå. Forslag til rammevedtak må begrunnes i innstillingen og kan ikke fremsettes ved behandlingen av den etter [§ 40 første ledd annet punktum](forskrift/2012-06-07-518/§40/ledd/1/setning/2), med mindre forslaget er ment å rette opp en klar feil i den avgitte innstillingen. En representant som ikke er medlem av en partigruppe, kan uansett fremsette forslag til rammevedtak ved behandlingen av innstillingen. I Stortinget kan det ikke voteres særskilt over enkelte deler av et slikt forslag.
 
 Stortinget skal behandle innstillingen nevnt i tredje ledd innen en uke etter avgivelse. Stortingets rammevedtak er bindende for den etterfølgende budsjettbehandlingen samme år.
 
@@ -599,7 +599,7 @@ Fagkomiteenes budsjettinnstillinger skal behandles av Stortinget senest siste m�
 
 Eventuell kongelig samleproposisjon om endringer i statsbudsjettet legges frem senest 15. mai i budsjettåret, sammen med stortingsmelding om revidert nasjonalbudsjett. Finanskomiteen avgir innstilling om disse senest annen fredag i juni. Ved behandling av endringer i statsbudsjettet i budsjettåret kan det ikke voteres særskilt over enkelte deler av et forslag, dersom forslagsstilleren motsetter seg dette.
 
-> Endret ved [vedtak 16 mai 2013 nr. 1075](forskrift/2013-05-16-1075) (i kraft 1 okt 2013, tidligere § 41), [19 juni 2025 nr. 2009](forskrift/2025-06-19-2009) (i kraft 1 okt 2025).
+> Endret ved [vedtak 16 mai 2013 nr. 1075](forskrift/2013-05-16-1075) (i kraft 1 okt 2013, tidligere § 41), [19 juni 2025 nr. 2009](forskrift/2025-06-19-2009) (i kraft 1 okt 2025), [18 juni 2026 nr. 2491](forskrift/2026-06-18-2491) (i kraft 1 okt 2026).
 
 ### § 44. Behandlingen av saker om konstitusjonelt ansvar
 
