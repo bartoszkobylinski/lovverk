@@ -8,14 +8,14 @@ short_title: "CBAM-loven"
 language: "nb"
 ministry:
   - "Klima- og miljødepartementet"
-date_in_force: null
+date_in_force: "2026-12-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "afa563fdfd8714314061165180084fc8aa7baca79787a20ba72b581b4b42e439"
+xml_hash: "669e3220c9f828a698a4474e5a698fa81df9b0418bfd468568eafafa788d5d2a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-06-20T07:47:39.444689+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis:
   - "32023R0956"
@@ -81,4 +81,6 @@ Krav fastsatt med hjemmel i [§§ 6](lov/2026-06-19-52/§6) og [7](lov/2026-06-1
 
 ## § 9. Ikrafttredelse
 
-Loven gjelder fra den tiden Kongen bestemmer.
+Loven gjelder fra den tiden[^1] Kongen bestemmer.
+
+1 Fra 1. desember 2026 iflg. [res. 27 nov 2026 nr. 2526](forskrift/2026-11-27-2526).
