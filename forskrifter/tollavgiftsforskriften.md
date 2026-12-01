@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2023-01-01"
-last_change_in_force: "2026-11-01"
+last_change_in_force: "2026-12-01"
 last_updated: null
-xml_hash: "192053d1d56e993f928dbf1347601240ddb31bc9bf749f8a2fbb62ab4694cab9"
+xml_hash: "c01c697a561fc82743ac7653968739a80a772e1985e9b37eff0de439ebd24a18"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-01T11:01:32.195391+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -750,7 +750,6 @@ Ved levering av endringsmelding etter § 9-4-1 gjelder overgangsregelen i [forsk
 - Kenya
 - Kirgisistan
 - Kongo-Brazzaville
-- Kosovo
 - Mikronesiaføderasjonen
 - Mongolia
 - Nicaragua
@@ -764,7 +763,7 @@ Ved levering av endringsmelding etter § 9-4-1 gjelder overgangsregelen i [forsk
 
 \* Land som ikke har notifisert norske myndigheter etter tollavgiftsforskriften § 3-1-4.
 
-> Endret ved forskrifter [19 des 2022 nr. 2288](forskrift/2022-12-19-2288) (i kraft 1 jan 2023), [24 sep 2025 nr. 1919](forskrift/2025-09-24-1919) (i kraft 1 okt 2025). **Endres** ved forskrift [15 okt 2026 nr. 2077](forskrift/2026-10-15-2077) (i kraft 1 des 2026).
+> Endret ved forskrifter [19 des 2022 nr. 2288](forskrift/2022-12-19-2288) (i kraft 1 jan 2023), [24 sep 2025 nr. 1919](forskrift/2025-09-24-1919) (i kraft 1 okt 2025), [15 okt 2026 nr. 2077](forskrift/2026-10-15-2077) (i kraft 1 des 2026).
 
 ### Tollavgiftsforskriften § 3-1-2 annet ledd bokstav c
 
