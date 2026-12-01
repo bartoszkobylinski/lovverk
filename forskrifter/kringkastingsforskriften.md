@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1997-02-28"
 last_change_in_force: "2026-01-01"
 last_updated: "2022-01-01"
-xml_hash: "2f3775c4f8fca2107822873d32087e5e22decae4c847fbcdf89e5fb7ebe04adb"
+xml_hash: "60d8d374736870188766db1a0b3ce16d1dbea0c7a4450d8c87047f4207d965d7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -143,7 +143,7 @@ Kringkastingsrådet kan likevel vurdere ikke-medieetiske problemstillinger knytt
 
 ## Kapittel 2 – Europeisk programmateriale i fjernsyn og beskyttelse av mindreårige seere mv.
 
-> Endret ved [forskrift 21 sep 2001 nr. 1093](forskrift/2001-09-21-1093) (i kraft 1 okt 2001).
+> Endret ved [forskrift 21 sep 2001 nr. 1093](forskrift/2001-09-21-1093) (i kraft 1 okt 2001). Overskrift **endres** ved forskrift [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
 
 ### § 2-1. Europeisk programandel i fjernsyn
 
@@ -231,6 +231,14 @@ Enhver direkte berørt fysisk eller juridisk person som er bosatt eller etablert
 Medietilsynet skal rapportere til EFTAs overvåkingsorgan om tiltak som er iverksatt for å fremme kritisk medieforståelse etter [kringkastingsloven § 2-21](lov/1992-12-04-127/§2-21) første gang innen 19. desember 2025 og deretter hvert tredje år.
 
 > Tilføyd ved forskrift [10 april 2025 nr. 654](forskrift/2025-04-10-654) (i kraft 1 mai 2025).
+
+### § 2-9. Rapportering om omsetning
+
+> **Tilføyes** ved forskrift [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
+
+### § 2-10. Rapportering om investeringer mv.
+
+> **Tilføyes** ved forskrift [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
 
 ## Kapittel 2A – Universell utforming av bildeprogrammer
 
@@ -347,7 +355,7 @@ Det kan ikke sendes reklameinnslag som benytter metoder til å påvirke underbev
 
 ### § 3-5. (Opphevet)
 
-> Opphevet 1 juli 2008, jf. [forskrift 30 mai 2008 nr. 525](forskrift/2008-05-30-525).
+> Opphevet ved [forskrift 30 mai 2008 nr. 525](forskrift/2008-05-30-525) (i kraft 1 juli 2008).
 
 ### § 3-6. Reklame og forholdet til barn og unge under 18 år
 
@@ -435,7 +443,7 @@ Politiske partiorganisasjoner kan ikke sponse kringkastingsprogram.
 
 ### § 3-12. (Opphevet)
 
-> Opphevet 1 juli 2008, jf. [forskrift 30 mai 2008 nr. 525](forskrift/2008-05-30-525).
+> Opphevet ved [forskrift 30 mai 2008 nr. 525](forskrift/2008-05-30-525) (i kraft 1 juli 2008).
 
 ### § 3-13. Særlige regler om Norsk rikskringkasting AS
 
