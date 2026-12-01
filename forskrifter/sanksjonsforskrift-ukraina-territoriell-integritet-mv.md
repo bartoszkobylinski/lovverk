@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-08-15"
 last_change_in_force: "2026-10-21"
 last_updated: "2026-08-11"
-xml_hash: "cf9a2d2d6ed297943b591817b2c5a2d4abd888c26910e73434b9cf4cf3b50249"
+xml_hash: "82bd65745d4f4162bfff65b46c51376ee7492669c4bdf18adfe85cf96e971a52"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-27T09:35:49.897597+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -3876,7 +3876,7 @@ Vedlegget omfatter fysiske og juridiske personer som er militære sluttbrukere, 
 | 824. | Yiwu Vortex Import and Export Co., Ltd<br>A.k.a.: Yiwu Wotai Si Import and Export Co., Ltd<br>Local name: 義烏市沃態偲進出口有限公司 | Address(es): Unit 1503, Office 62, Level 15, Admiralty Centre Tower 1, 18 Harcourt Road, Admiralty, Hong Kong<br>Website: [https://yiwu-vortex.com/](https://www.yiwu-vortex.com)<br>Email: info@yiwu-vortex.com<br>Registration number: 70939081 (BRN) | 24.10.2025 |
 | 825. | KR Prom LLC<br>Local name: OOO КP ПPOM | Address(es): building 5, Entuziastov Highway, 111024, Moscow, Russian Federation<br>Telephone: +7 495 7812208<br>Website: [https://krprom.ru/](https://krprom.ru)<br>Email: info@krprom.ru; msk@krprom.ru<br>Registration number: 7722216040 | 24.10.2025 |
 | 826. | OKBM LLC<br>A.k.a.: LLC Experimental Design Bureau of Engine Building; LLC EDB; LLC Experimental Motor Design Bureau<br>Local name: OOO OКБM | Address(es): Aidarovskoye rural settlement, Promyshlennaya Street, Zone 2, plot No. 4, Voronezh region, Russian Federation; 22 Voroshilova St., 394055, Voronezh, Russian Federation<br>Telephone: +7 473 2638603<br>Website: [www.okbm.ru](www.okbm.ru)<br>Email: okbm@okbm.ru<br>Registration number: 3664204783 | 24.10.2025 |
-| 827. | Zhejiang Zhenhuan CNC Machine Tool Co., Ltd<br>A.k.a.: Z-Mat<br>Local name: 浙江震环数控机床股份有限公司; 震环机床集团 | Address(es): Mechanical and Electrical Zone, Yuhuan, Taizhou Zhejiang 317699, People's Republic of China<br>Telephone: +8657687211555; +86 576 87226292<br>Website: [cn.zmat.com](cn.zmat.com)<br>Email: info@zmat.com<br>Registration number: 91331000725858856D | 24.10.2025 |
+| 827. | Zhejiang Zhenhuan CNC Machine Tool Co., Ltd<br>A.k.a.: Z-Mat<br>Local name: 浙江震环数控机床股份有限公司; 震环机床集团 | Address(es): Mechanical and Electrical Zone, Yuhuan, Taizhou Zhejiang 317699, People's Republic of China<br>Telephone: +8657687211555; +86 576 87226292<br>Website: [cn.zmat.com](https://cn.zmat.com)<br>Email: info@zmat.com<br>Registration number: 91331000725858856D | 24.10.2025 |
 | 828. | LLC Bitvan<br>Local name: OOO Битван | Address(es): 9/4, Troitskiy Trakt, 454053, Chelyabinsk Mekhanicheskaya St., 115V, Russian Federation<br>Telephone: +7 351 7785260<br>Website: [https://www.bitvan.ru/](https://www.bitvan.ru)<br>Email: info@bitvan.ru<br>Registration number: 7451298738 | 24.10.2025 |
 | 829. | Conti-Far Logistics Co. Ltd.<br>A.k.a.: Kangze Yuan International Logistics (Hong Kong) Co., Ltd<br>Local name: 康澤遠國際物流(香港)有限公司 | Address(es): room S032, 2/F, The Capital 61-65 Chatham Road South, Tsim Sha Tsui, Kowloon, Hong Kong; room 2102, Block D, Sui Bao Yipin, No. 1058 Shangbu North Road, Futian District, Shenzen, People's Republic of China<br>Telephone: +86-755-89379122; +86-755-89379056<br>Website: [https://www.contifar.com/](https://www.contifar.com)<br>Email: info@contifar.com<br>Registration number: 64528844 | 24.10.2025 |
 | 830. | LLC Mikrosan<br>Local name: OOO Mикрocан | Address(es): room 433, 54 Krasnyi Avenue, Novosibirsk, 630091, Russian Federation<br>Telephone: +7 800 6002250; +7 383 2170531<br>Website: [https://microsun.ru/](https://microsun.ru)<br>Email: sibmail@microsun.ru; marketing@microsun.ru<br>Registration number: 5407216683 | 24.10.2025 |
