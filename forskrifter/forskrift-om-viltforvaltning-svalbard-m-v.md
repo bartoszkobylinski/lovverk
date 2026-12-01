@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1978-09-15"
 last_change_in_force: "2021-12-03"
 last_updated: null
-xml_hash: "07569bb9132b2408888a9864a440ba0c7b259701045f9a422498698b1beee133"
+xml_hash: "87f7b8d1c8dd6bdcadd23a499b5284af82d9f63b4f206e7d94e259ecd192481e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,13 +34,13 @@ Formålet med disse forskrifter er å:
 2. Bevare balansen mellom artene og deres naturgrunnlag og mellom artene innbyrdes.
 3. Regulere en økologisk forsvarlig høsting av vilt og ferskvannsfisk.
 
-> Opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), [18 juni 1997 nr. 623](forskrift/1997-06-18-623) (opphever bestemmelsen for landpattedyr og fugler), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [18 juni 1997 nr. 623](forskrift/1997-06-18-623) (opphever bestemmelsen for landpattedyr og fugler), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
 
 ### § 2
 
 Med vilt forstås alle viltlevende fugler, landpattedyr og sjøpattedyr. Smågnagere omfattes ikke av disse forskriftene. Med ferskvannsfisk forstås laks (Salmo salar), pukkellaks (Oncorhynchus gorbuscha) og røye (Salvelinus alpinus), herunder både sjørøye og stasjonær røye.
 
-> Opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), [18 juni 1997 nr. 623](forskrift/1997-06-18-623) (opphever bestemmelsen for landpattedyr og fugler), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [18 juni 1997 nr. 623](forskrift/1997-06-18-623) (opphever bestemmelsen for landpattedyr og fugler), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
 
 ### § 3
 
@@ -48,7 +48,7 @@ Disse forskrifter gjelder for Svalbard (med Bjørnøya) og Jan Mayen med tilhør
 
 I spesielt naturvernede områder gjelder forskriftene bare så langt de ikke kommer i strid med fredningsbestemmelsene for områdene.
 
-> Opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), [18 juni 1997 nr. 623](forskrift/1997-06-18-623) (opphever bestemmelsen for landpattedyr og fugler), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [18 juni 1997 nr. 623](forskrift/1997-06-18-623) (opphever bestemmelsen for landpattedyr og fugler), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
 
 ## Kapittel II. Jakt og fangst
 
@@ -62,13 +62,13 @@ Det er forbudt å jage, fange, skade eller drepe fredet vilt, eller unødig fors
 
 Egg- og dunsanking kan bare foregå etter tillatelse fra Sysselmesteren.
 
-> Opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002), endret ved forskrift [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
 
 ### § 5
 
 For alt vilt gjelder helgedagsfredning i tiden f.o.m. 24. desember t.o.m. 31. desember, langfredag og første påskedag.
 
-> Opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
 
 ### § 6
 
@@ -78,13 +78,13 @@ Sysselmesteren kan uten hensyn til bestemmelsene om fredning og andre restriksjo
 
 Sysselmesteren og stasjonssjefen kan på henholdsvis Svalbard og Jan Mayen uten hensyn til bestemmelsene om fredning gi tillatelse til at vilt som er skadet eller lider på annen måte, blir avlivet.
 
-> Endret ved [forskrifter 28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
+> Endret ved [forskrifter 28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002,opphevet for så vidt gjelder sjøpattedyr på Svalbard), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
 
 ### § 7
 
 Jakt og fangst skal utøves på en slik måte at det ikke oppstår fare for mennesker, at viltet ikke utsettes for unødige lidelser og at fast eiendom og løsøre ikke påføres skade.
 
-> Opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
 
 ### § 8
 
@@ -96,7 +96,7 @@ Jakt må bare drives med kruttdrevne skytevåpen. Det er forbudt å bruke halv- 
 
 Under jakt og fangst er det forbudt å bruke luftfartøy eller motordrevet kjøretøy til oppsporing eller forfølging av viltet eller til avledning av viltets oppmerksomhet fra jegeren, og å løse skudd fra luftfartøy eller motordrevet kjøretøy.
 
-> Opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002), endret ved forskrift [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
 
 ## Kapittel III. Ferskvannsfiske
 
@@ -136,7 +136,7 @@ Departementet kan for enkelte dyrearter:
 
 Slike forskrifter kan begrenses til hann eller hunn eller til eldre eller yngre individer av vedkommende art.
 
-> Opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
 
 ### § 12
 
@@ -147,7 +147,7 @@ Departementet kan fastsette nærmere forskrifter om:
 3. aldersgrense for jegere, innføring av jegerprøve og kontroll med utøvelse av jakt,
 4. bruk av motordrevet kjøretøy, luftfartøy eller båt i forbindelse med jakt.
 
-> Opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
 
 ### § 13
 
@@ -158,7 +158,7 @@ Departementet kan vedta:
 3. forskrifter om områdebegrensninger, kvotebegrensninger, tillatt fiskeredskap ved ferskvannsfiske og om hvor lenge redskap kan stå ute uten tilsyn,
 4. regulering av antall fiskere, innføring av fiskekort og gebyr ved løsing av fiskekort, og nærmere forskrifter om kontroll med ferskvannsfisk.
 
-> Opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516). Endret ved [forskrift 31 jan 1997 nr. 101](forskrift/1997-01-31-101) (opphevet forsåvidt gjelder Svalbard).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [31 jan 1997 nr. 101](forskrift/1997-01-31-101) (opphevet forsåvidt gjelder Svalbard).
 
 ## Kapittel V. Forskjellige bestemmelser
 
@@ -170,7 +170,7 @@ Det er forbudt i tiden f.o.m. 1. april t.o.m. 31. august
 2. å bruke skipsfløyte innen en avstand av 1 km fra fuglefjell, når ikke hensynet til sikkerheten gjør dette nødvendig,
 3. å fly i en avstand på mindre enn 500 m fra fuglefjell, unntatt i ambulanse-, oppsyns-, eller politiøyemed.
 
-> Opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
 
 ### § 15
 
@@ -181,7 +181,7 @@ Etter nærmere retningslinjer gitt av departementet kan Sysselmesteren gi erstat
 
 Departementet kan gi nærmere forskrifter om innkreving og forvaltning av verdier nevnt i første ledd.
 
-> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [31 jan 1997 nr. 101](forskrift/1997-01-31-101) (opphevet forsåvidt gjelder Svalbard), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [31 jan 1997 nr. 101](forskrift/1997-01-31-101) (opphevet forsåvidt gjelder Svalbard), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
 
 ### § 16
 
@@ -189,13 +189,13 @@ For å skaffe til veie opplysninger av betydning for forvaltningen av vilt og fe
 
 Sysselmesteren kan for Svalbard gi pålegg om at felt eller fanget vilt, eller deler av slikt vilt, i visse tilfeller skal avgis til vitenskapelige formål eventuelt mot erstatning. Stasjonssjefen har tilsvarende myndighet for Jan Mayen.
 
-> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
 
 ### § 17
 
 Uten departementets samtykke er det forbudt å sette ut vilt og fisk på Svalbard.
 
-> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002), [19 juni 2015 nr. 716](forskrift/2015-06-19-716) (i kraft 1 jan 2016).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard), [19 juni 2015 nr. 716](forskrift/2015-06-19-716) (i kraft 1 jan 2016).
 
 ### § 18
 
@@ -205,7 +205,7 @@ Sysselmesteren kan avlive eller kreve avlivet hund som streifer om i strid med f
 
 Departementet kan vedta tilsvarende forskrifter for Jan Mayen.
 
-> Opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann, jfr [forskrift 24 mai 1996 nr. 516](forskrift/1996-05-24-516), endret ved forskrift [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for så vidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
 
 ### § 19
 
@@ -215,7 +215,7 @@ Departementet kan gjøre unntak fra disse forskriftene:
 2. for vitenskapelige formål,
 3. når særlige grunner foreligger og det ikke er i strid med formålet med forskriftene.
 
-> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
 
 ### § 20
 
@@ -229,7 +229,7 @@ Sysselmesteren skal føre kontroll med at bestemmelsene overholdes på Svalbard.
 
 Departementet kan opprette eller utpeke spesielle rådgivende organer i spørsmål som angår disse forskriftene og gi fullmakt til slike organer.
 
-> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002), [19 des 2013 nr. 1757](forskrift/2013-12-19-1757) (i kraft 1 jan 2014), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard), [19 des 2013 nr. 1757](forskrift/2013-12-19-1757) (i kraft 1 jan 2014), [3 des 2021 nr. 3395](forskrift/2021-12-03-3395).
 
 ## Kapittel VI. Strafferegler
 
@@ -241,7 +241,7 @@ Utstyr som har vært nyttet eller forsøkt nyttet i forbindelse med overtredelse
 
 I stedet for gjenstanden kan inndras et beløp som svarer til dens verdi eller en del av verdien.
 
-> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
 
 ## Kapittel VII. Ikrafttredelse
 
@@ -281,4 +281,4 @@ Jakt og fangst kan, i samsvar med forskrifter om forvaltning av vilt og ferskvan
 
 For alt vilt gjelder helgedagsfredning i tiden f.o.m. 24.12. t.o.m. 31.12., langfredag og første påskedag.
 
-> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [10 mars 1999 nr. 296](forskrift/1999-03-10-296), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (opphevet for så vidt gjelder sjøpattedyr på Svalbard, i kraft 1 juli 2002).
+> Endret ved [forskrifter 24 mai 1996 nr. 516](forskrift/1996-05-24-516) (i kraft 1 jan 1997, opphevet for såvidt gjelder viltlevende fugler og landpattedyr på Svalbard med tilhørende territorialfarvann), [10 mars 1999 nr. 296](forskrift/1999-03-10-296), [28 juni 2002 nr. 653](forskrift/2002-06-28-653) (i kraft 1 juli 2002, opphevet for så vidt gjelder sjøpattedyr på Svalbard).
