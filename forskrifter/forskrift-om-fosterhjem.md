@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2024-01-01"
 last_change_in_force: "2026-07-16"
 last_updated: null
-xml_hash: "19b2984cb2b391421b9c82d021abf639a39461e2c76bff52cf4f9540213f3b1e"
+xml_hash: "b2862e39eae0f2a44f92daed0a15e968039d14f253acce96551d34aeaeb011ae"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -54,7 +54,7 @@ Fosterforeldre skal gjennomføre grunnleggende opplæring, jf. [barnevernsloven 
 
 Fosterforeldre skal legge frem uttømmende og utvidet politiattest, jf. [barnevernsloven § 12-11 sjette ledd](lov/2021-06-18-97/§12-11/ledd/6) og [forskrift om politiattest etter barnevernsloven](forskrift/2022-12-20-2359).
 
-> Endret ved forskrift [5 jan 2026 nr. 1](forskrift/2026-01-05-1).
+> Endret ved forskrift [5 jan 2026 nr. 1](forskrift/2026-01-05-1). **Oppheves** ved forskrift [24 nov 2026 nr. 2506](forskrift/2026-11-24-2506) (i kraft 1 jan 2027).
 
 ### § 5. Valg av fosterhjem til det enkelte barn
 
@@ -82,13 +82,15 @@ Barnevernstjenesten i omsorgskommunen skal godkjenne fosterhjemmet før barnet f
 
 Ved godkjenning av fosterhjem utenfor omsorgskommunen, skal barnevernstjenesten informere fosterhjemskommunen om godkjenningen og fosterhjemsplasseringen.
 
+> **Endres** ved forskrift [24 nov 2026 nr. 2506](forskrift/2026-11-24-2506) (i kraft 1 jan 2027).
+
 ### § 7. Inngåelse av fosterhjemsavtale
 
 Omsorgskommunen skal bruke mal for fosterhjemsavtale når det skal inngås avtale mellom fosterforeldrene og barnevernstjenesten etter vedtak om omsorgsovertakelse, jf. [barnevernsloven § 9-7](lov/2021-06-18-97/§9-7). Ved bruk av fosterhjem som hjelpetiltak, jf. [barnevernsloven § 3-2](lov/2021-06-18-97/§3-2), og ved akuttvedtak etter [barnevernsloven kapittel 4](lov/2021-06-18-97/kap4), skal malen benyttes så langt den passer.
 
 Avtalen skal om mulig inngås før barnet flytter inn i fosterhjemmet. Barnevernstjenesten og fosterforeldrene skal gjennomgå avtalen minimum en gang i året og foreta eventuelle endringer.
 
-> Endret ved forskrift [5 mars 2026 nr. 336](forskrift/2026-03-05-336).
+> Endret ved forskrift [5 mars 2026 nr. 336](forskrift/2026-03-05-336). **Endres** ved forskrift [24 nov 2026 nr. 2506](forskrift/2026-11-24-2506) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Oppfølging av barn i fosterhjem og av fosterfamilien
 
@@ -102,6 +104,8 @@ Hvert barn i fosterhjem skal ha en kontaktperson i barnevernstjenesten. Kontaktp
 
 Barnevernstjenesten skal dokumentere oppfølgingen av barnet og sine vurderinger av om barnet får hjelp og omsorg.
 
+> **Endres** ved forskrift [24 nov 2026 nr. 2506](forskrift/2026-11-24-2506) (i kraft 1 jan 2027).
+
 ### § 9. Oppfølging av fosterfamilien
 
 Barnevernstjenesten i omsorgskommunen har ansvar for å følge opp fosterfamilien, så lenge barnet er i fosterhjemmet, jf. [barnevernsloven § 9-6](lov/2021-06-18-97/§9-6/ledd/2) annet ledd.
@@ -111,6 +115,8 @@ Barnevernstjenestens oppfølging av fosterfamilien skal være helhetlig og tilpa
 Barnevernstjenesten skal lage en plan for oppfølging av fosterfamilien. Planen skal endres ved behov, i samarbeid med fosterforeldrene.
 
 Barne-, ungdoms- og familieetaten har ansvar for å følge opp fosterfamilier som etaten har ansvar for etter [barnevernsloven § 16-3](lov/2021-06-18-97/§16-3/ledd/2/bokstav/a) annet ledd bokstav a og [c](lov/2021-06-18-97/§16-3/ledd/2/bokstav/c), jf. [barnevernsloven § 9-6](lov/2021-06-18-97/§9-6/ledd/2/setning/2) annet ledd annet punktum. Barne-, ungdoms- og familieetaten må gi nødvendig informasjon til omsorgskommunen, som har ansvaret for å følge opp barnet, jf. [§ 8](forskrift/2023-10-13-1632/§8).
+
+> **Endres** ved forskrift [24 nov 2026 nr. 2506](forskrift/2026-11-24-2506) (i kraft 1 jan 2027).
 
 ### § 10. Oppfølgingsbesøk
 
@@ -144,6 +150,10 @@ Barnevernstjenesten i omsorgskommunen skal informere fosterforeldrene så tidlig
 
 > Endret ved forskrift [5 mars 2026 nr. 336](forskrift/2026-03-05-336).
 
+### § 12a. Dekning av skade som påføres fosterhjemmet
+
+> **Tilføyes** ved forskrift [24 nov 2026 nr. 2506](forskrift/2026-11-24-2506) (i kraft 1 jan 2027).
+
 ## Kapittel 4. Fosterforeldres ansvar
 
 ### § 13. Omsorg for barnet
@@ -154,6 +164,8 @@ Ved tvil om hvem som skal ta en avgjørelse som gjelder barnet, skal spørsmåle
 
 Fosterforeldrene skal legge til rette for at barnet får medvirke i alle forhold som vedrører barnet i fosterhjemmet i henhold til [barnevernsloven § 1-4](lov/2021-06-18-97/§1-4). Fosterforeldrene skal høre hva barnet har å si, og legge vekt på barnets synspunkter i samsvar med dets alder og modenhet. Barnet skal få tilstrekkelig og tilpasset informasjon og har rett til fritt å gi uttrykk for sine meninger. Barnet skal selv kunne bestemme i personlige spørsmål så langt det er mulig, jf. [barnevernsloven § 9-2](lov/2021-06-18-97/§9-2).
 
+> **Endres** ved forskrift [24 nov 2026 nr. 2506](forskrift/2026-11-24-2506) (i kraft 1 jan 2027).
+
 ### § 14. Informasjon til barnevernstjenesten og tilgang til fosterhjemmet
 
 Dersom det inntreffer forhold ved barnet i fosterhjemmet eller i fosterhjemmet for øvrig som barnevernstjenesten bør kjenne til, skal fosterforeldrene så snart som mulig informere barnevernstjenesten. Dette innebærer blant annet at fosterforeldrene skal holde barnevernstjenesten orientert om barnets helse og behov for helsehjelp. Det samme gjelder forhold knyttet til barnets familie og nettverk.
@@ -163,6 +175,8 @@ Fosterforeldrene kan for kortere perioder la barnet være hos personer de har ti
 Fosterforeldrene skal så tidlig som mulig informere barnevernstjenesten ved samlivsbrudd, og samarbeide med barnevernstjenesten for å ivareta barnet. Barnevernstjenesten må samtidig vurdere om barnet kan fortsette å bo hos en eller begge fosterforeldre, og eventuelt kontakten barnet skal ha med fosterforeldrene.
 
 Fosterforeldrene skal gi barnevernstjenesten og barnets tilsynsperson adgang til hjemmet og til de opplysninger som er nødvendige for å kunne følge opp barnet og fosterfamilien, og føre tilsyn med barnet.
+
+> **Endres** ved forskrift [24 nov 2026 nr. 2506](forskrift/2026-11-24-2506) (i kraft 1 jan 2027).
 
 ### § 15. Taushetsplikt
 
@@ -183,6 +197,8 @@ Fosterhjemskommunen skal føre tilsyn med barn i fosterhjem fra barnet flytter i
 Fosterhjemskommunen og omsorgskommunen kan skriftlig avtale at omsorgskommunen skal føre tilsyn.
 
 Omsorgskommunen skal ved godkjenning av fosterhjemmet, orientere både barnet og fosterforeldrene om fosterhjemskommunens ansvar for tilsynet og hvem som skal føre tilsyn. Barnet skal informeres om at det når som helst kan ta opp problemer i fosterhjemmet eller i forholdet til barnevernstjenesten. Barnets foreldre må også få slik informasjon. Dersom det ikke er hensyn som taler mot det, bør foreldrene få informasjon om hvem som skal føre tilsyn.
+
+> **Endres** ved forskrift [24 nov 2026 nr. 2506](forskrift/2026-11-24-2506) (i kraft 1 jan 2027).
 
 ### § 17. Tilsynsperson
 
