@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1993-01-01"
 last_change_in_force: "2021-11-01"
 last_updated: "2012-02-01"
-xml_hash: "45a7a963ad19fa0b5d3552ee8dde44d29e549ac8a7b8216622d7a48ee6903319"
+xml_hash: "f7f405f444c547e8093202b1c2ba0fcaf282a2af414c76256003a47a4309994c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -42,63 +42,63 @@ Statsforvalteren fører tilsyn med private institusjoner og private boliger med 
 
 ### § 3-2. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-3. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-4. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-5. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-6. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-7. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-8. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-9. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-10. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-11. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-12. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-13. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-14. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-15. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ### § 3-16. (Opphevet)
 
-> Opphevet jan 2007, jf [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326).
+> Opphevet ved [forskrift 1 des 2006 nr. 1326](forskrift/2006-12-01-1326) (i kraft 1 jan 2007).
 
 ## Kapittel 4. (Opphevet)
 
