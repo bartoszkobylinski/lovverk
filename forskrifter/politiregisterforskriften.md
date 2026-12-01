@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2013-09-13"
 last_change_in_force: "2025-10-17"
 last_updated: "2021-09-06"
-xml_hash: "2b951487841f987a14717424dcca14afa407d3d7e01b0213b08b1549b878b9c4"
+xml_hash: "2d89b82399c891bedbb699a6114e1d2ab79223a88649cd0b7c4cccc4ea2c4de9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -315,7 +315,7 @@ Før opplysninger utleveres i henhold til første ledd skal det foretas en nødv
 
 Vilkåret om å hindre at virksomhet blir utøvd på uforsvarlig måte vil særlig være oppfylt dersom samfunns- og sikkerhetsmessige hensyn tilsier det.
 
-> Endret ved forskrift [15 nov 2024 nr. 2786](forskrift/2024-11-15-2786).
+> Endret ved forskrift [15 nov 2024 nr. 2786](forskrift/2024-11-15-2786). **Endres** ved forskrift [27 nov 2026 nr. 2508](forskrift/2026-11-27-2508) (i kraft 1 jan 2027).
 
 ### § 9-7. Utlevering av opplysninger til private i deres interesse
 
@@ -333,6 +333,8 @@ Før opplysninger utleveres i henhold til første ledd skal det foretas en nødv
 Vilkåret om å hindre at virksomhet blir utøvd på uforsvarlig måte vil særlig være oppfylt dersom samfunns- og sikkerhetsmessige hensyn tilsier det.
 
 Med private menes alle som ikke faller innunder begrepet «offentlige organer», herunder personer, private organisasjoner og private selskaper.
+
+> **Endres** ved forskrift [27 nov 2026 nr. 2508](forskrift/2026-11-27-2508) (i kraft 1 jan 2027).
 
 ### § 9-8. Utlevering av opplysninger til allmennheten i straffesak
 
