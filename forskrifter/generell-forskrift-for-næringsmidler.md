@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1983-10-01"
 last_change_in_force: "2015-09-01"
 last_updated: null
-xml_hash: "d9bdd6fe51f717a6dab3291d3018d0ca0fa013ce76de76bdffa58dbb1e899754"
+xml_hash: "636bb8f0e4c808eb741368285ae303eae876b1a82478e7c65ab28bbed35882d1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -32,7 +32,7 @@ Privat produksjon, pakking, lagring, transport, omsetning og import mv. av næri
 
 Forskriften omfatter ikke primærproduksjon av landbruksprodukter.
 
-> Endret ved [forskrifter 10 des 2002 nr. 1671](forskrift/2002-12-10-1671) (i kraft 1 jan 2003), 15 jan 2004 nr. 227.
+> Endret ved [forskrifter 10 des 2002 nr. 1671](forskrift/2002-12-10-1671) (i kraft 1 jan 2003), [15 jan 2004 nr. 227](forskrift/2004-01-15-227).
 
 ### § 2. Definisjoner
 
