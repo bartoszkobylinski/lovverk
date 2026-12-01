@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2022-04-28"
 last_change_in_force: "2023-11-10"
 last_updated: "2022-06-16"
-xml_hash: "7c22c976ff37dfb73ea0c527211b78db00e6245be093c27f4840c95572c57956"
+xml_hash: "ef514fb21b4afd04341ba381549f301dc50e602c4fcd7740e473e31cedc300b5"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -228,7 +228,7 @@ ut fra følgende betraktninger:
 
 5 Rådsdirektiv [92/65/EØF](eu/31992l0065) av 13. juli 1992 om fastsettelse av krav til dyrehelse ved handel innenfor Fellesskapet med dyr, sæd, egg og embryoer som ikke omfattes av kravene til dyrehelse fastsatt i de særlige fellesskapsregler oppført i vedlegg A del I til direktiv [90/425/EØF](eu/31990l0425), og ved innførsel av nevnte dyr, sæd, egg og embryoer til Fellesskapet (EFT L 268 av 14.9.1992, s. 54).
 
-6[http://www.oie.int/index.php?id=169&L=0&htmfile=chapitre_coll_semen.htm](https://www.oie.int/index.php?id=169&L=0&htmfile=chapitre_coll_semen.htm)
+6 [http://www.oie.int/index.php?id=169&L=0&htmfile=chapitre_coll_semen.htm](https://www.oie.int/index.php?id=169&L=0&htmfile=chapitre_coll_semen.htm)
 
 7 Europaparlaments- og rådsforordning [(EF) nr. 1069/2009](eu/32009r1069) av 21. oktober 2009 om fastsettelse av hygieneregler for animalske biprodukter og avledede produkter som ikke er beregnet på konsum, og om oppheving av forordning [(EF) nr. 1774/2002](eu/32002r1774) (forordningen om animalske biprodukter) (EUT L 300 av 14.11.2009, s. 1).
 
@@ -1811,7 +1811,7 @@ Krav til storfe, svin, sau og geit med hensyn til munn- og klovsyke
    3. embryoene før de fryses, er vasket med trypsin i samsvar med anbefalingene i IETS-håndboken[^18],
    4. embryoene lagres dypfryst i minst 30 dager regnet fra datoen for uttak, og i dette tidsrommet har donordyret ikke vist noen kliniske tegn på munn- og klovsyke.
 
-18 Manual of the International Embryo Transfer Society – A procedural guide and general information for the use of embryo transfer technology emphasising sanitary procedures, utgitt av International Embryo Transfer Society, 1 111 North Dunlap Avenue, Savoy, Illinois 874 USA ( [http://www.iets.org](/https://www.iets.org)/).
+18 Manual of the International Embryo Transfer Society – A procedural guide and general information for the use of embryo transfer technology emphasising sanitary procedures, utgitt av International Embryo Transfer Society, 1 111 North Dunlap Avenue, Savoy, Illinois 874 USA ( [http://www.iets.org](https://www.iets.org)).
 
 ###### Kapittel II
 
