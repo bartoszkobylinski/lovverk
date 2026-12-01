@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1995-06-02"
 last_change_in_force: "2003-09-22"
 last_updated: null
-xml_hash: "5d9f08fa6c952cdce515df18e3bb4f685a82148d6a605492bbfc1051431c031c"
+xml_hash: "ef408d81c24d7761542c41a5442ec035a5dc8ef411a76609a95dec5c457a7442"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -28,7 +28,7 @@ Formålet med forskriften er å sikre at ein ved innkjøp av utstyr og system fo
 
 ## § 1A.
 
-EØS-avtalen vedlegg XIII nr. 66c (forordning [(EF) nr. 2082/2000](eu/32000r2082) og forordning [(EF) nr. 980/2002](eu/32002r0980) om endring av forordning [(EF) nr. 2082/2000](eu/32000r2082)) om vedtak av Eurocontrol-standardar gjeld som forskrift med dei endringane og tilpassingane som følgjer av [EØS-avtalen vedlegg XIII, protokoll 1](lov/1992-11-27-109/eøsl/p1) til avtalen og avtalen elles.
+[EØS-avtalen vedlegg XIII](avtale/avt-1992-05-02-1-v13) nr. 66c (forordning [(EF) nr. 2082/2000](eu/32000r2082) og forordning [(EF) nr. 980/2002](eu/32002r0980) om endring av forordning [(EF) nr. 2082/2000](eu/32000r2082)) om vedtak av Eurocontrol-standardar gjeld som forskrift med dei endringane og tilpassingane som følgjer av [EØS-avtalen vedlegg XIII](lov/1992-11-27-109/eøsl), protokoll 1 til avtalen og avtalen elles.
 
 > Tilføyd ved [forskrift 22 sep 2003 nr. 1166](forskrift/2003-09-22-1166).
 
@@ -60,7 +60,7 @@ På området kor denne forskrifta gjeld, tyder:
 
 Dei offentlege oppdragsgjevarane nemnde i Vedlegg II til denne forskrifta, skal i dei generelle dokumenta eller anbodsgrunnlaget for kontrakt for innkjøp av flysikringsutstyr vise til tekniske spesifikasjonar og relevante obligatoriske Eurocontrol-standardar vedteke i samsvar med Rådsdirektiv [93/65/EØF](eu/31993l0065), endra ved Kommisjonsdirektiv [97/15/EF](eu/31997l0015). Denne regelen fritek ikkje for plikter som elles måtte følgje av dei alminnelege reglane om offentlege innkjøp.
 
-> Endra 17 juli 1998 nr. 624.
+> Endra ved forskrift [17 juli 1998 nr. 624](forskrift/1998-07-17-624).
 
 ## § 5. Plikt til å rapportere til EFTA sitt overvåkningsorgan
 
