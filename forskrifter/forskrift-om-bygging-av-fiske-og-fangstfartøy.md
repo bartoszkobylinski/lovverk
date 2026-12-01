@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1992-01-01"
 last_change_in_force: "2007-07-01"
 last_updated: "2022-03-17"
-xml_hash: "b6ea8a3ce1ebd20742f144aabc2a961dd38fe13232ce20d2675ab299288b304c"
+xml_hash: "f55cbfc3d4802a36dc58f8d27bb85456ec654847a8c21afe87495eb433c3eb88"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1444,4 +1444,4 @@ Elektriske anlegg skal utføres i henhold til forskrifter for elektriske anlegg,
 
 Ovennevnte forskrifter gjelder fortsatt for eksisterende fartøy, unntatt for forhold som kommer inn under [§ 1](forskrift/1991-10-15-712/§1) nr. 2.
 
-> Forskriften opphevet fra 1 juli 2000 for så vidt gjelder nye fartøy på 24 meter og derover, jf. [forskrift 13 juni 2000 nr. 660](forskrift/2000-06-13-660). Opphevet fra 1 april 2001 for så vidt gjelder nye fartøy med største lengde på 15 meter og derover, jf [forskrift 20 mars 2001 nr. 340](forskrift/2001-03-20-340). Endret ved [forskrift 29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007, tidligere § 19).
+> Endret ved forskrifter [13 juni 2000 nr. 660](forskrift/2000-06-13-660) (i kraft 1 juli 2000, forskriften opphevet for så vidt gjelder nye fartøy på 24 meter og derover), [20 mars 2001 nr. 340](forskrift/2001-03-20-340) (i kraft 1 april 2001, opphevet for så vidt gjelder nye fartøy med største lengde på 15 meter og derover), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007, tidligere § 19).
