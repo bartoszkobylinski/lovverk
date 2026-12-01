@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1994-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2025-01-08"
-xml_hash: "5b29ec77263f82660c08841a552b84de349629d7131170f30e5f53c9aa5344f3"
+xml_hash: "c519bba00d8e87f1d1541dac5b1703aafdb5ce9d0da9ec42bd5a99d78a89e109"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis:
   - "32002L0022"
@@ -283,11 +283,11 @@ Medietilsynet skal senest innen en bestemt frist og deretter hvert tredje år ra
 
 ### § 2-22. Plikt til å investere i norskspråklige audiovisuelle verk (investeringsplikt)
 
-> **Tilføyes** ved lov [28 feb 2025 nr. 2](lov/2025-02-28-2) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [28 feb 2025 nr. 2](lov/2025-02-28-2) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2510](forskrift/2026-11-27-2510)).
 
 ### § 2-23. Krav til direkte investeringer og norske audiovisuelle verk
 
-> **Tilføyes** ved lov [28 feb 2025 nr. 2](lov/2025-02-28-2) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [28 feb 2025 nr. 2](lov/2025-02-28-2) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2510](forskrift/2026-11-27-2510)).
 
 ## Kap. 3. Reklame, sponsing m.v.
 
