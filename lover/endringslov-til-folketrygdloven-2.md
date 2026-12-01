@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "b12e75233802cb3a748c02b846926adcd8b62cd1e4a95afa569059fa636fc5ce"
+xml_hash: "d59763cde3508bd0dab89720fd3263263902df040d2e6b6b994b8b6bedce3ff7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-29T10:35:40.473961+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -49,3 +49,4 @@ Sykdom som angitt i forskriftene skal godkjennes som yrkesskade, med mindre Arbe
 2. Endringen av [§ 13-3](lov/1997-02-28-19/§13-3) gjelder ikke for skader og sykdommer som er forårsaket av arbeidsulykke inntruffet før lovens ikrafttredelse. Endringen av [§ 13-4](lov/1997-02-28-19/§13-4) gjelder ikke for skader og sykdommer som er konstatert før lovens ikrafttredelse.
 
 1 Fra 1 jan 2027 for endring i [§ 13-3 andre ledd](lov/1997-02-28-19/§13-3/ledd/2) iflg. [res. 25 sep 2026 nr. 1893](forskrift/2026-09-25-1893).
+Fra 1. mai 2027 for endring i [§ 13-4 andre ledd](lov/1997-02-28-19/§13-14/ledd/2) iflg. [res. 27 nov 2026 nr. 2524](forskrift/2026-11-27-2524).
