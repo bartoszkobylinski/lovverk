@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1965-07-01"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "a8fa1e73a7c6b6855c61468f930e582c35307cf9306ffa59784d9b6e3326f2e8"
+xml_hash: "c0c36f2d057a90938a8f742efc43076f5916bc4d95cc2bb29d12785619257966"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-04-29T11:20:30.048320+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -52,15 +52,15 @@ Beløp som kommer inn til Arbeids- og velferdsdirektoratet eller det organ direk
 
 ## § 5. (Opphevet)
 
-> Opphevet fra 1 juli 2002, jf. [forskrift 20 april 2001 nr. 415](forskrift/2001-04-20-415) og [1 juli 2002 nr. 694](forskrift/2002-07-01-694).
+> Opphevet ved [forskrift 20 april 2001 nr. 415](forskrift/2001-04-20-415) (i kraft 1 juli 2002, endring endret ved forskrift [1 juli 2002 nr. 694](forskrift/2002-07-01-694)).
 
 ## § 6. (Opphevet)
 
-> Opphevet fra 1 juli 2002, jf. [forskrift 20 april 2001 nr. 415](forskrift/2001-04-20-415) og [1 juli 2002 nr. 694](forskrift/2002-07-01-694).
+> Opphevet ved [forskrift 20 april 2001 nr. 415](forskrift/2001-04-20-415) (i kraft 1 juli 2002, endring endret ved forskrift [1 juli 2002 nr. 694](forskrift/2002-07-01-694)).
 
 ## § 7. (Opphevet)
 
-> Opphevet fra 1 juli 2002, jf. [forskrift 20 april 2001 nr. 415](forskrift/2001-04-20-415) og [1 juli 2002 nr. 694](forskrift/2002-07-01-694).
+> Opphevet ved [forskrift 20 april 2001 nr. 415](forskrift/2001-04-20-415) (i kraft 1 juli 2002, endring endret ved forskrift [1 juli 2002 nr. 694](forskrift/2002-07-01-694)).
 
 ## § 8.
 
