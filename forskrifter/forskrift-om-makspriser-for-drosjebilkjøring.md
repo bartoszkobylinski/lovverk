@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2011-09-01"
-last_change_in_force: "2025-12-01"
+last_change_in_force: "2026-12-01"
 last_updated: "2021-01-06"
-xml_hash: "dacf3a7df22edafa528d04068cc9fa7b1100574a231efed30921027e5e41739a"
+xml_hash: "7db24fe3a5b8e27416de2040ea01153c624e9f924de0130c045ebe503cac8bf4"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-31T10:11:58.876981+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -71,17 +71,17 @@ For maksimalprisregulert drosjetransport kan det ikke kreves andre tillegg eller
 
 ### § 7. (Generelle takster)
 
-Det kan beregnes inntil 60,00 kroner i starttakst fra holdeplass og gate. Ved bestilling kan det beregnes starttakst inntil 100,00 kroner.
+Det kan beregnes inntil 62,00 kroner i starttakst fra holdeplass og gate. Ved bestilling kan det beregnes starttakst inntil 104,00 kroner.
 
-For tilkjøring, som definert i [§ 4 annet ledd](forskrift/2010-09-30-1307/§4/ledd/2), ut over 10 kilometer kan det beregnes avstandstakst inntil 21,20 kroner per kilometer. Vederlaget kan ikke overstige tilkjøringsvederlaget fra nærmeste holdeplass til hentestedet.
+For tilkjøring, som definert i [§ 4 annet ledd](forskrift/2010-09-30-1307/§4/ledd/2), ut over 10 kilometer kan det beregnes avstandstakst inntil 22,10 kroner per kilometer. Vederlaget kan ikke overstige tilkjøringsvederlaget fra nærmeste holdeplass til hentestedet.
 
-For kjøring med passasjer kan det beregnes avstandstakst inntil 12,60 kroner per kilometer for de første 10 kilometerne. For kjøring med passasjer ut over 10 kilometer kan det beregnes avstandstakst inntil 21,90 kroner per kilometer.
+For kjøring med passasjer kan det beregnes avstandstakst inntil 13,10 kroner per kilometer for de første 10 kilometerne. For kjøring med passasjer ut over 10 kilometer kan det beregnes avstandstakst inntil 22,80 kroner per kilometer.
 
-For kjøring med passasjer kan det, i tillegg til takstene i tredje ledd, beregnes tidstakst inntil 522,00 kroner per time. I tilfeller hvor drosjebilen har ankommet hentestedet og avtalt hentetidspunkt er passert, kan det beregnes tilsvarende tidstakst.
+For kjøring med passasjer kan det, i tillegg til takstene i tredje ledd, beregnes tidstakst inntil 544,00 kroner per time. I tilfeller hvor drosjebilen har ankommet hentestedet og avtalt hentetidspunkt er passert, kan det beregnes tilsvarende tidstakst.
 
-Det kan uansett beregnes et minimumsvederlag på inntil 132,00 kroner per tur.
+Det kan uansett beregnes et minimumsvederlag på inntil 137,00 kroner per tur.
 
-> Endret ved [forskrifter 11 aug 2011 nr. 818](forskrift/2011-08-11-818) (i kraft 1 sep 2011), [14 nov 2012 nr. 1070](forskrift/2012-11-14-1070) (i kraft 1 des 2012), [18 okt 2013 nr. 1257](forskrift/2013-10-18-1257) (i kraft 1 nov 2013), [3 okt 2014 nr. 1300](forskrift/2014-10-03-1300) (i kraft 1 nov 2014), [26 jan 2016 nr. 65](forskrift/2016-01-26-65) (i kraft 1 feb 2016), [21 okt 2016 nr. 1231](forskrift/2016-10-21-1231) (i kraft 1 nov 2016), [31 okt 2017 nr. 1708](forskrift/2017-10-31-1708) (i kraft 15 nov 2017), [9 feb 2018 nr. 162](forskrift/2018-02-09-162) (i kraft 15 feb 2018), [26 nov 2018 nr. 1759](forskrift/2018-11-26-1759) (i kraft 1 des 2018), [17 des 2019 nr. 1987](forskrift/2019-12-17-1987) (i kraft 1 jan 2020), [17 des 2020 nr. 2984](forskrift/2020-12-17-2984) (i kraft 1 jan 2021), [24 jan 2022 nr. 144](forskrift/2022-01-24-144) (i kraft 1 feb 2022), [23 mai 2022 nr. 913](forskrift/2022-05-23-913) (i kraft 1 juni 2022), [23 feb 2023 nr. 248](forskrift/2023-02-23-248) (i kraft 1 mars 2023), [11 april 2024 nr. 608](forskrift/2024-04-11-608) (i kraft 15 april 2024), [20 okt 2025 nr. 2063](forskrift/2025-10-20-2063) (i kraft 1 des 2025). **Endres** ved forskrift [21 okt 2026 nr. 2175](forskrift/2026-10-21-2175) (i kraft 1 des 2026).
+> Endret ved [forskrifter 11 aug 2011 nr. 818](forskrift/2011-08-11-818) (i kraft 1 sep 2011), [14 nov 2012 nr. 1070](forskrift/2012-11-14-1070) (i kraft 1 des 2012), [18 okt 2013 nr. 1257](forskrift/2013-10-18-1257) (i kraft 1 nov 2013), [3 okt 2014 nr. 1300](forskrift/2014-10-03-1300) (i kraft 1 nov 2014), [26 jan 2016 nr. 65](forskrift/2016-01-26-65) (i kraft 1 feb 2016), [21 okt 2016 nr. 1231](forskrift/2016-10-21-1231) (i kraft 1 nov 2016), [31 okt 2017 nr. 1708](forskrift/2017-10-31-1708) (i kraft 15 nov 2017), [9 feb 2018 nr. 162](forskrift/2018-02-09-162) (i kraft 15 feb 2018), [26 nov 2018 nr. 1759](forskrift/2018-11-26-1759) (i kraft 1 des 2018), [17 des 2019 nr. 1987](forskrift/2019-12-17-1987) (i kraft 1 jan 2020), [17 des 2020 nr. 2984](forskrift/2020-12-17-2984) (i kraft 1 jan 2021), [24 jan 2022 nr. 144](forskrift/2022-01-24-144) (i kraft 1 feb 2022), [23 mai 2022 nr. 913](forskrift/2022-05-23-913) (i kraft 1 juni 2022), [23 feb 2023 nr. 248](forskrift/2023-02-23-248) (i kraft 1 mars 2023), [11 april 2024 nr. 608](forskrift/2024-04-11-608) (i kraft 15 april 2024), [20 okt 2025 nr. 2063](forskrift/2025-10-20-2063) (i kraft 1 des 2025), [21 okt 2026 nr. 2175](forskrift/2026-10-21-2175) (i kraft 1 des 2026).
 
 ### § 8. (Generelle tillegg til takstene)
 
@@ -97,9 +97,9 @@ For drosjetransport påske-, pinse-, jul- og nyttårsaften fra klokken 12.00 til
 
 ### § 9. (Tillegg for forhåndsbestilling)
 
-Ved bestilling av drosjetransport til et bestemt punkt, kan det beregnes et tillegg på inntil 23,00 kroner per tur.
+Ved bestilling av drosjetransport til et bestemt punkt, kan det beregnes et tillegg på inntil 24,00 kroner per tur.
 
-> Endret ved [forskrifter 11 aug 2011 nr. 818](forskrift/2011-08-11-818) (i kraft 1 sep 2011), [14 nov 2012 nr. 1070](forskrift/2012-11-14-1070) (i kraft 1 des 2012), [18 okt 2013 nr. 1257](forskrift/2013-10-18-1257) (i kraft 1 nov 2013), [31 okt 2017 nr. 1708](forskrift/2017-10-31-1708) (i kraft 15 nov 2017), [17 des 2019 nr. 1987](forskrift/2019-12-17-1987) (i kraft 1 jan 2020), [24 jan 2022 nr. 144](forskrift/2022-01-24-144) (i kraft 1 feb 2022), [23 feb 2023 nr. 248](forskrift/2023-02-23-248) (i kraft 1 mars 2023), [11 april 2024 nr. 608](forskrift/2024-04-11-608) (i kraft 15 april 2024), [20 okt 2025 nr. 2063](forskrift/2025-10-20-2063) (i kraft 1 des 2025). **Endres** ved forskrift [21 okt 2026 nr. 2175](forskrift/2026-10-21-2175) (i kraft 1 des 2026).
+> Endret ved [forskrifter 11 aug 2011 nr. 818](forskrift/2011-08-11-818) (i kraft 1 sep 2011), [14 nov 2012 nr. 1070](forskrift/2012-11-14-1070) (i kraft 1 des 2012), [18 okt 2013 nr. 1257](forskrift/2013-10-18-1257) (i kraft 1 nov 2013), [31 okt 2017 nr. 1708](forskrift/2017-10-31-1708) (i kraft 15 nov 2017), [17 des 2019 nr. 1987](forskrift/2019-12-17-1987) (i kraft 1 jan 2020), [24 jan 2022 nr. 144](forskrift/2022-01-24-144) (i kraft 1 feb 2022), [23 feb 2023 nr. 248](forskrift/2023-02-23-248) (i kraft 1 mars 2023), [11 april 2024 nr. 608](forskrift/2024-04-11-608) (i kraft 15 april 2024), [20 okt 2025 nr. 2063](forskrift/2025-10-20-2063) (i kraft 1 des 2025), [21 okt 2026 nr. 2175](forskrift/2026-10-21-2175) (i kraft 1 des 2026).
 
 ### § 10. (Tillegg for bompenger mv.)
 
@@ -111,17 +111,17 @@ Dersom drosjebilen benytter seg av rabattordninger, skal passasjeren ikke betale
 
 ### § 11. (Tillegg for rullestol)
 
-For drosjetransport av passasjerer som sitter i rullestol under transporten, kan det kreves tillegg på inntil 65,00 kroner per tur. For ekstra tidsbruk i forbindelse med transporten, kan det kreves tidstakst i henhold til [§ 7 fjerde ledd](forskrift/2010-09-30-1307/§7/ledd/4).
+For drosjetransport av passasjerer som sitter i rullestol under transporten, kan det kreves tillegg på inntil 68,00 kroner per tur. For ekstra tidsbruk i forbindelse med transporten, kan det kreves tidstakst i henhold til [§ 7 fjerde ledd](forskrift/2010-09-30-1307/§7/ledd/4).
 
-> Endret ved [forskrifter 11 aug 2011 nr. 818](forskrift/2011-08-11-818) (i kraft 1 sep 2011), [14 nov 2012 nr. 1070](forskrift/2012-11-14-1070) (i kraft 1 des 2012), [18 okt 2013 nr. 1257](forskrift/2013-10-18-1257) (i kraft 1 nov 2013), [3 okt 2014 nr. 1300](forskrift/2014-10-03-1300) (i kraft 1 nov 2014), [26 jan 2016 nr. 65](forskrift/2016-01-26-65) (i kraft 1 feb 2016), [21 okt 2016 nr. 1231](forskrift/2016-10-21-1231) (i kraft 1 nov 2016), [31 okt 2017 nr. 1708](forskrift/2017-10-31-1708) (i kraft 15 nov 2017), [26 nov 2018 nr. 1759](forskrift/2018-11-26-1759) (i kraft 1 des 2018), [17 des 2019 nr. 1987](forskrift/2019-12-17-1987) (i kraft 1 jan 2020), [17 des 2020 nr. 2984](forskrift/2020-12-17-2984) (i kraft 1 jan 2021), [24 jan 2022 nr. 144](forskrift/2022-01-24-144) (i kraft 1 feb 2022), [23 feb 2023 nr. 248](forskrift/2023-02-23-248) (i kraft 1 mars 2023), [11 april 2024 nr. 608](forskrift/2024-04-11-608) (i kraft 15 april 2024), [20 okt 2025 nr. 2063](forskrift/2025-10-20-2063) (i kraft 1 des 2025). **Endres** ved forskrift [21 okt 2026 nr. 2175](forskrift/2026-10-21-2175) (i kraft 1 des 2026).
+> Endret ved [forskrifter 11 aug 2011 nr. 818](forskrift/2011-08-11-818) (i kraft 1 sep 2011), [14 nov 2012 nr. 1070](forskrift/2012-11-14-1070) (i kraft 1 des 2012), [18 okt 2013 nr. 1257](forskrift/2013-10-18-1257) (i kraft 1 nov 2013), [3 okt 2014 nr. 1300](forskrift/2014-10-03-1300) (i kraft 1 nov 2014), [26 jan 2016 nr. 65](forskrift/2016-01-26-65) (i kraft 1 feb 2016), [21 okt 2016 nr. 1231](forskrift/2016-10-21-1231) (i kraft 1 nov 2016), [31 okt 2017 nr. 1708](forskrift/2017-10-31-1708) (i kraft 15 nov 2017), [26 nov 2018 nr. 1759](forskrift/2018-11-26-1759) (i kraft 1 des 2018), [17 des 2019 nr. 1987](forskrift/2019-12-17-1987) (i kraft 1 jan 2020), [17 des 2020 nr. 2984](forskrift/2020-12-17-2984) (i kraft 1 jan 2021), [24 jan 2022 nr. 144](forskrift/2022-01-24-144) (i kraft 1 feb 2022), [23 feb 2023 nr. 248](forskrift/2023-02-23-248) (i kraft 1 mars 2023), [11 april 2024 nr. 608](forskrift/2024-04-11-608) (i kraft 15 april 2024), [20 okt 2025 nr. 2063](forskrift/2025-10-20-2063) (i kraft 1 des 2025), [21 okt 2026 nr. 2175](forskrift/2026-10-21-2175) (i kraft 1 des 2026).
 
 ### § 12. (Tillegg for sykekjøring mv.)
 
-For drosjetransport av personer på båre eller smittefarlige personer som nødvendiggjør desinfeksjon av drosjebilen, kan det kreves tillegg på inntil 161,00 kroner. For ekstra tidsbruk i forbindelse med transporten, kan det kreves tidstakst i henhold til [§ 7 fjerde ledd](forskrift/2010-09-30-1307/§7/ledd/4).
+For drosjetransport av personer på båre eller smittefarlige personer som nødvendiggjør desinfeksjon av drosjebilen, kan det kreves tillegg på inntil 168,00 kroner. For ekstra tidsbruk i forbindelse med transporten, kan det kreves tidstakst i henhold til [§ 7 fjerde ledd](forskrift/2010-09-30-1307/§7/ledd/4).
 
 Dersom drosjesjåføren ved transport etter første ledd må overnatte utenfor sitt hjemsted, kan det kreves vederlag for nødvendige utgifter til kost og losji i henhold til Statens reiseregulativ.
 
-> Endret ved [forskrifter 11 aug 2011 nr. 818](forskrift/2011-08-11-818) (i kraft 1 sep 2011), [14 nov 2012 nr. 1070](forskrift/2012-11-14-1070) (i kraft 1 des 2012), [18 okt 2013 nr. 1257](forskrift/2013-10-18-1257) (i kraft 1 nov 2013), [3 okt 2014 nr. 1300](forskrift/2014-10-03-1300) (i kraft 1 nov 2014), [26 jan 2016 nr. 65](forskrift/2016-01-26-65) (i kraft 1 feb 2016), [21 okt 2016 nr. 1231](forskrift/2016-10-21-1231) (i kraft 1 nov 2016), [31 okt 2017 nr. 1708](forskrift/2017-10-31-1708) (i kraft 15 nov 2017), [9 feb 2018 nr. 162](forskrift/2018-02-09-162) (i kraft 15 feb 2018), [26 nov 2018 nr. 1759](forskrift/2018-11-26-1759) (i kraft 1 des 2018), [17 des 2019 nr. 1987](forskrift/2019-12-17-1987) (i kraft 1 jan 2020), [17 des 2020 nr. 2984](forskrift/2020-12-17-2984) (i kraft 1 jan 2021), [24 jan 2022 nr. 144](forskrift/2022-01-24-144) (i kraft 1 feb 2022), [23 feb 2023 nr. 248](forskrift/2023-02-23-248) (i kraft 1 mars 2023), [11 april 2024 nr. 608](forskrift/2024-04-11-608) (i kraft 15 april 2024), [20 okt 2025 nr. 2063](forskrift/2025-10-20-2063) (i kraft 1 des 2025). **Endres** ved forskrift [21 okt 2026 nr. 2175](forskrift/2026-10-21-2175) (i kraft 1 des 2026).
+> Endret ved [forskrifter 11 aug 2011 nr. 818](forskrift/2011-08-11-818) (i kraft 1 sep 2011), [14 nov 2012 nr. 1070](forskrift/2012-11-14-1070) (i kraft 1 des 2012), [18 okt 2013 nr. 1257](forskrift/2013-10-18-1257) (i kraft 1 nov 2013), [3 okt 2014 nr. 1300](forskrift/2014-10-03-1300) (i kraft 1 nov 2014), [26 jan 2016 nr. 65](forskrift/2016-01-26-65) (i kraft 1 feb 2016), [21 okt 2016 nr. 1231](forskrift/2016-10-21-1231) (i kraft 1 nov 2016), [31 okt 2017 nr. 1708](forskrift/2017-10-31-1708) (i kraft 15 nov 2017), [9 feb 2018 nr. 162](forskrift/2018-02-09-162) (i kraft 15 feb 2018), [26 nov 2018 nr. 1759](forskrift/2018-11-26-1759) (i kraft 1 des 2018), [17 des 2019 nr. 1987](forskrift/2019-12-17-1987) (i kraft 1 jan 2020), [17 des 2020 nr. 2984](forskrift/2020-12-17-2984) (i kraft 1 jan 2021), [24 jan 2022 nr. 144](forskrift/2022-01-24-144) (i kraft 1 feb 2022), [23 feb 2023 nr. 248](forskrift/2023-02-23-248) (i kraft 1 mars 2023), [11 april 2024 nr. 608](forskrift/2024-04-11-608) (i kraft 15 april 2024), [20 okt 2025 nr. 2063](forskrift/2025-10-20-2063) (i kraft 1 des 2025), [21 okt 2026 nr. 2175](forskrift/2026-10-21-2175) (i kraft 1 des 2026).
 
 ### § 13. (Tillegg for spesiell drosjetransport)
 
@@ -195,7 +195,7 @@ Adgangen til å beregne tilkjøringsvederlag kan illustreres ved hjelp av følge
 
 *Figur 1*
 
-A er holdeplass og stedet drosjen befinner seg ved oppdragets begynnelse, og B er hentestedet. Det er 4 kilometer fra A til B. Ettersom tilkjøringsavstanden ikke er over 10 kilometer kan det ikke beregnes vederlag for tilkjøringen. Med dagtakst blir følgelig vederlaget for tilkjøring 0 kroner. Starttakst på 100,00 kroner kommer i tillegg.
+A er holdeplass og stedet drosjen befinner seg ved oppdragets begynnelse, og B er hentestedet. Det er 4 kilometer fra A til B. Ettersom tilkjøringsavstanden ikke er over 10 kilometer kan det ikke beregnes vederlag for tilkjøringen. Med dagtakst blir følgelig vederlaget for tilkjøring 0 kroner. Starttakst på 104,00 kroner kommer i tillegg.
 
 *Figur 2*
 
@@ -203,15 +203,15 @@ A er stedet drosjen befinner seg ved oppdragets begynnelse, og B er hentestedet.
 
 I dette tilfelle kan det kun beregnes tilkjøringsvederlag for de siste 5 kilometerne av tilkjøringen.
 
-Med dagtakst blir følgelig vederlaget for tilkjøring 21,20 kroner × 5 kilometer = 106,00 kroner. Starttakst på 100,00 kroner kommer i tillegg.
+Med dagtakst blir følgelig vederlaget for tilkjøring 22,10 kroner × 5 kilometer = 110,50 kroner. Starttakst på 104,00 kroner kommer i tillegg.
 
 *Figur 3*
 
-A er stedet drosjen befinner seg ved oppdragets begynnelse, B er hentestedet og C er nærmeste holdeplass. Det er 14 kilometer fra A til B. Avstanden fra nærmeste holdeplass til B er 12 kilometer. Tilkjøringsavstanden overstiger 10 kilometer og det kan derfor beregnes vederlag for tilkjøring. Vederlaget må imidlertid ikke overstige tilkjøringsvederlaget fra nærmeste holdeplass til hentestedet, og det kan derfor kun beregnes tilkjøringsvederlag for 2 kilometer. Med dagtakst blir følgelig vederlaget for tilkjøring 21,20 kroner × 2 kilometer = 42,40 kroner. Starttakst på 100,00 kroner kommer i tillegg.
+A er stedet drosjen befinner seg ved oppdragets begynnelse, B er hentestedet og C er nærmeste holdeplass. Det er 14 kilometer fra A til B. Avstanden fra nærmeste holdeplass til B er 12 kilometer. Tilkjøringsavstanden overstiger 10 kilometer og det kan derfor beregnes vederlag for tilkjøring. Vederlaget må imidlertid ikke overstige tilkjøringsvederlaget fra nærmeste holdeplass til hentestedet, og det kan derfor kun beregnes tilkjøringsvederlag for 2 kilometer. Med dagtakst blir følgelig vederlaget for tilkjøring 22,10 kroner × 2 kilometer = 44,20 kroner. Starttakst på 104,00 kroner kommer i tillegg.
 
 *Figur 4*
 
-A er stedet drosjen befinner seg ved oppdragets begynnelse, B er hentestedet og C er nærmeste holdeplass. Det er 15 kilometer fra A til B. Avstanden fra nærmeste holdeplass, C, til B er 1 kilometer. Avstanden mellom nærmeste holdeplass, C og hentestedet, B, er i dette eksempelet under 10 kilometer. Med dagtakst blir følgelig vederlaget for tilkjøring 0 kroner. Starttakst på 100,00 kroner kommer i tillegg.
+A er stedet drosjen befinner seg ved oppdragets begynnelse, B er hentestedet og C er nærmeste holdeplass. Det er 15 kilometer fra A til B. Avstanden fra nærmeste holdeplass, C, til B er 1 kilometer. Avstanden mellom nærmeste holdeplass, C og hentestedet, B, er i dette eksempelet under 10 kilometer. Med dagtakst blir følgelig vederlaget for tilkjøring 0 kroner. Starttakst på 104,00 kroner kommer i tillegg.
 
 I det kunden hentes eller avtalt hentetidspunkt er passert, beregnes vederlag i form av avstandstakst og tidstakst, etter henholdsvis [§ 7 tredje](forskrift/2010-09-30-1307/§7/ledd/3) og [fjerde ledd](forskrift/2010-09-30-1307/§7/ledd/4). Avstandstaksten er gradert. Dette innebærer at det regnes en avstandstakst de første 10 kilometerne, og at det deretter regnes en høyere avstandstakst for resten av oppdraget. Bakgrunnen for denne graderingen er at drosjeforetakene skal få en viss kompensasjon for kjøring uten passasjer tilbake til stasjoneringsstedet etter lengre oppdrag (returkjøring). Den graderte avstandstaksten gjelder uavhengig av om det aktuelle oppdraget innebærer faktisk returkjøring.
 
@@ -219,7 +219,7 @@ For kjøring med passasjer kan det beregnes tidstakst i tillegg til avstandstaks
 
 For å sikre drosjen tilstrekkelig dekning for kort kjøring, kan det settes et minimumsvederlag (minstepris) for oppdrag, jf. forskriften [§ 7 femte ledd](forskrift/2010-09-30-1307/§7/ledd/5).
 
-> Endret ved [forskrifter 3 okt 2014 nr. 1300](forskrift/2014-10-03-1300) (i kraft 1 nov 2014), [26 jan 2016 nr. 65](forskrift/2016-01-26-65) (i kraft 1 feb 2016), [21 okt 2016 nr. 1231](forskrift/2016-10-21-1231) (i kraft 1 nov 2016), [9 feb 2018 nr. 162](forskrift/2018-02-09-162) (i kraft 15 feb 2018), [26 nov 2018 nr. 1759](forskrift/2018-11-26-1759) (i kraft 1 des 2018), [17 des 2019 nr. 1987](forskrift/2019-12-17-1987) (i kraft 1 jan 2020), [17 des 2020 nr. 2984](forskrift/2020-12-17-2984) (i kraft 1 jan 2021), [24 jan 2022 nr. 144](forskrift/2022-01-24-144) (i kraft 1 feb 2022), [23 mai 2022 nr. 913](forskrift/2022-05-23-913) (i kraft 1 juni 2022), [23 feb 2023 nr. 248](forskrift/2023-02-23-248) (i kraft 1 mars 2023), [11 april 2024 nr. 608](forskrift/2024-04-11-608) (i kraft 15 april 2024), [20 okt 2025 nr. 2063](forskrift/2025-10-20-2063) (i kraft 1 des 2025). **Endres** ved forskrift [21 okt 2026 nr. 2175](forskrift/2026-10-21-2175) (i kraft 1 des 2026).
+> Endret ved [forskrifter 3 okt 2014 nr. 1300](forskrift/2014-10-03-1300) (i kraft 1 nov 2014), [26 jan 2016 nr. 65](forskrift/2016-01-26-65) (i kraft 1 feb 2016), [21 okt 2016 nr. 1231](forskrift/2016-10-21-1231) (i kraft 1 nov 2016), [9 feb 2018 nr. 162](forskrift/2018-02-09-162) (i kraft 15 feb 2018), [26 nov 2018 nr. 1759](forskrift/2018-11-26-1759) (i kraft 1 des 2018), [17 des 2019 nr. 1987](forskrift/2019-12-17-1987) (i kraft 1 jan 2020), [17 des 2020 nr. 2984](forskrift/2020-12-17-2984) (i kraft 1 jan 2021), [24 jan 2022 nr. 144](forskrift/2022-01-24-144) (i kraft 1 feb 2022), [23 mai 2022 nr. 913](forskrift/2022-05-23-913) (i kraft 1 juni 2022), [23 feb 2023 nr. 248](forskrift/2023-02-23-248) (i kraft 1 mars 2023), [11 april 2024 nr. 608](forskrift/2024-04-11-608) (i kraft 15 april 2024), [20 okt 2025 nr. 2063](forskrift/2025-10-20-2063) (i kraft 1 des 2025), [21 okt 2026 nr. 2175](forskrift/2026-10-21-2175) (i kraft 1 des 2026).
 
 ### Til § 8
 
