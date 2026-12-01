@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1997-05-01"
 last_change_in_force: "2026-10-01"
 last_updated: "2026-01-09"
-xml_hash: "bdec393dd392627b8fac47a9daa005521d637e6738ff6c7afe0d220545111524"
+xml_hash: "d083f39a9670bda3e5942c3e4be055b5d98cab6ed4b4942bad1ec8879ee5ac12"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-01T10:53:16.759325+00:00"
+retrieved_at: "2026-12-01T12:17:33.824154+00:00"
 status: "current"
 eu_basis:
   - "32004R0883"
@@ -3269,7 +3269,7 @@ Det er et vilkår at påvirkningen som nevnt i bokstav b har skjedd mens vedkomm
 
 Departementet oppretter et rådgivende yrkessykdomsutvalg som regelmessig skal vurdere hvilke sykdommer som bør likestilles med yrkesskade og inkluderes i forskrift gitt i medhold av første ledd andre punktum. Departementet oppnevner utvalgets leder, medlemmer og varamedlemmer. Departementet gir forskrift om utvalgets sammensetning og øvrige oppgaver.
 
-> Endret ved lov [10 juni 2025 nr. 30](lov/2025-06-10-30) (i kraft 1 jan 2026 iflg. [res. 29 aug 2025 nr. 1743](forskrift/2025-08-29-1743)). **Endres** ved lov [10 juni 2025 nr. 30](lov/2025-06-10-30) (i kraft 1 jan 2027 iflg. [res. 29 aug 2025 nr. 1743](forskrift/2025-08-29-1743), gjelder tredje og fjerde ledd). **Endres** ved lov [23 juni 2026 nr. 64](lov/2026-06-23-64) (i kraft fra den tid Kongen bestemmer, se endringsloven for overgangsregel).
+> Endret ved lov [10 juni 2025 nr. 30](lov/2025-06-10-30) (i kraft 1 jan 2026 iflg. [res. 29 aug 2025 nr. 1743](forskrift/2025-08-29-1743)). **Endres** ved lov [10 juni 2025 nr. 30](lov/2025-06-10-30) (i kraft 1 mai 2027 iflg. [res. 27 nov 2026 nr. 2509](forskrift/2026-11-27-2509), gjelder tredje og fjerde ledd). **Endres** ved lov [23 juni 2026 nr. 64](lov/2026-06-23-64) (i kraft 1 mai 2027 iflg. [res. 27 nov 2026 nr. 2524](forskrift/2026-11-27-2524), se endringsloven for overgangsregel).
 
 1 Fjerde ledd blir tilføyd ved lov [10 juni 2025 nr. 30](lov/2025-06-10-30) (i kraft 1 jan 2027), Lovdatas anm.
 
