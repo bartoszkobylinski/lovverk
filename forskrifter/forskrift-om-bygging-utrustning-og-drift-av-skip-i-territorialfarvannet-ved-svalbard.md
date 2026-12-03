@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2020-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2026-11-25"
 last_updated: null
-xml_hash: "6da2fa97ab7b35eb98c4711ef20a903453e07ca280510ebd9ab6b1eb14bfe554"
+xml_hash: "471d615933d670f8d6b451ad1e6489237e8f2158844f5a2e93a4fb57289ef6a9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,10 +34,12 @@ Med de begrensninger som følger av folkeretten, gjelder forskriften for norske 
 
 ### § 2. Tilsyn og dokumentasjon
 
-Skipet skal ha om bord en bekreftelse fra flaggstaten på at det er ført tilsyn etter IMO-resolusjon A 1104(29), og at kravene i denne forskriften er oppfylt. Bekreftelsen skal
+Skipet skal ha om bord en bekreftelse fra flaggstaten på at det er ført tilsyn etter IMO-resolusjon A.1186(33) og at kravene i denne forskriften er oppfylt. Bekreftelsen skal
 
 1. være på norsk eller engelsk
 2. fornyes hvert femte år.
+
+> Endret ved forskrift [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ### § 3. Definisjoner
 
