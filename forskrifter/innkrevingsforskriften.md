@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2026-01-01"
-last_change_in_force: "2026-11-19"
+last_change_in_force: "2026-12-01"
 last_updated: null
-xml_hash: "6df82f1772def410ba5b1f5dc3ad5e1b14120bd939870021b07732a600f08bf4"
+xml_hash: "9f5bd1b30df9fdd42fdcd9d4af68cd77319363db295e63e9cfe35af846eb78da"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-24T14:38:00.321769+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -75,6 +75,7 @@ Innkrevingsmyndigheten krever inn
 - [apotekloven](lov/2000-06-02-39)
 - [arbeidsmiljøloven](lov/2005-06-17-62)
 - [brann- og eksplosjonsvernloven](lov/2002-06-14-20)
+- [CBAM-loven](lov/2026-06-19-52)
 - [deltakerloven](lov/1999-03-26-15)
 - [diskrimineringsombudsloven](lov/2017-06-16-50)
 - [el-tilsynsloven](lov/1929-05-24-4)
@@ -118,7 +119,7 @@ Innkrevingsmyndigheten krever inn
 - [verdipapirhandelloven](lov/2007-06-29-75)
 - [åpenhetsloven](lov/2021-06-18-99).
 
-(2) Innkrevingsmyndigheten krever inn overtredelsesgebyr ilagt med hjemmel i
+(2) [^1] Innkrevingsmyndigheten krever inn overtredelsesgebyr ilagt med hjemmel i
 
 - [advokatloven](lov/2022-05-12-28)
 - [angrerettloven](lov/2014-06-20-27)
@@ -178,7 +179,9 @@ Innkrevingsmyndigheten krever inn
 - [yrkestransportlova § 40a](lov/2002-06-21-45/§40a)
 - [åpenhetsloven](lov/2021-06-18-99).
 
-> Endret ved forskrift [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026).
+> Endret ved forskrifter [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [1 des 2026 nr. 2595](forskrift/2026-12-01-2595).
+
+1 Inkurie: Ved en inkurie i endringsforskrift [1 des 2026 nr. 2595](forskrift/2026-12-01-2595) ble ikke annet ledd endret.
 
 ### § 2-7. Gebyrer og avgifter mv.
 
@@ -215,7 +218,7 @@ Innkrevingsmyndigheten krever inn
 - forsinkelsesgebyr ilagt med hjemmel i [aksjeloven av 1976](lov/1976-06-04-59)
 - gebyr for etterkontroll av deaktiverte våpen og gebyr for våpentillatelser med hjemmel i [våpenlova § 37](lov/2018-04-20-7/§37), jf. [våpenforskrifta § 12-2](forskrift/2021-05-07-1452/§12-2).
 
-> Endret ved forskrift [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026).
+> Endret ved forskrift [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026). **Endres** ved forskrift [1 des 2026 nr. 2595](forskrift/2026-12-01-2595) (i kraft 1 jan 2027).
 
 ### § 2-8. Øvrige krav
 
@@ -385,9 +388,10 @@ Innkrevingsmyndigheten kan uten hinder av taushetsplikten etter [innkrevingslove
 9. Kriminalomsorgen til bruk i sitt arbeid med bøtesoning
 10. Nasjonal sikkerhetsmyndighet til bruk i sitt arbeid med personkontroll
 11. Folkeregistermyndigheten til bruk i sitt arbeid med registerføringen
-12. offentlige myndigheter som nevnt i [a-kriminformasjonsforskriften § 3](forskrift/2022-06-17-1045/§3) til bruk i sitt arbeid med å forebygge, avdekke, forhindre eller sanksjonere arbeidslivskriminalitet.
+12. offentlige myndigheter som nevnt i [a-kriminformasjonsforskriften § 3](forskrift/2022-06-17-1045/§3) til bruk i sitt arbeid med å forebygge, avdekke, forhindre eller sanksjonere arbeidslivskriminalitet
+13. ansvarlig myndighet etter [CBAM-loven § 5 andre ledd](lov/2026-06-19-52/§5/ledd/2) til bruk i sitt arbeid med autorisering av importører av CBAM-varer.
 
-> Endret ved forskrift [24 aug 2026 nr. 1662](forskrift/2026-08-24-1662).
+> Endret ved forskrifter [24 aug 2026 nr. 1662](forskrift/2026-08-24-1662), [1 des 2026 nr. 2595](forskrift/2026-12-01-2595).
 
 ### § 14-2. Opplysninger som kan utleveres
 
@@ -452,7 +456,7 @@ Det skal ikke løpe rente etter [innkrevingsloven § 15 første ledd](lov/2025-0
 - tvangsmulkt med hjemmel i [vegtrafikkloven](lov/1965-06-18-4)
 - underholdsbidrag som påhviler noen etter [barnelova](lov/1981-04-08-7), [ekteskapsloven](lov/1991-07-04-47) eller [barnevernsloven](lov/2021-06-18-97).
 
-> Endret ved forskrifter [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](forskrift/2026-02-24-274).
+> Endret ved forskrifter [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](forskrift/2026-02-24-274). **Endres** ved forskrift [1 des 2026 nr. 2595](forskrift/2026-12-01-2595) (i kraft 1 jan 2027).
 
 ### § 15-2. Gebyr ved mislighold av underholdsbidrag
 
