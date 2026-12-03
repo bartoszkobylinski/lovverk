@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-07-01"
 last_change_in_force: "2026-04-01"
 last_updated: "2022-03-24"
-xml_hash: "204aff8978eef1650d815f6a42c454fd60b71c5263679b5d208eb7b5240f57ca"
+xml_hash: "424939b24a16ddfe4646e7c13c72da5e8284c43a3c280cc14f01790995593da7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis:
   - "32011L0061"
@@ -247,7 +247,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (6) Departementet kan i forskrift gi nærmere regler om krav til ansvarlig kapital, herunder stille krav om høyere kapital.
 
-> **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 2-8. Varslingsplikt og endringer i forutsetningene for tillatelsen
 
@@ -509,7 +509,7 @@ Forvalteren skal sørge for at det utpekes en depotmottaker for hvert alternativ
 
 (5) Departementet kan i forskrift gi adgang til å utpeke andre foretak enn dem som er nevnt i første ledd som depotmottaker, samt gi adgang til å utpeke depotmottaker som er etablert utenfor EØS.
 
-> Endret ved [lov 15 mars 2019 nr. 6](lov/2019-03-15-6) (ikr. 1 jan 2020 iflg. [res. 6 des 2019 nr. 1656](forskrift/2019-12-06-1656)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Endret ved [lov 15 mars 2019 nr. 6](lov/2019-03-15-6) (ikr. 1 jan 2020 iflg. [res. 6 des 2019 nr. 1656](forskrift/2019-12-06-1656)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 5-3. Depotmottakerens oppgaver
 
