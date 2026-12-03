@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1987-11-01"
 last_change_in_force: "2025-06-26"
 last_updated: null
-xml_hash: "fe826135b41fb181eafcc01ec44816d6a8dc68d38fc3bbd3822e4aa607be87a9"
+xml_hash: "c4d4fb890521cc0e932eb4f8a3b718cfd32c89582a0498f5817751d10830c9c1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -92,7 +92,7 @@ I denne forskrift betyr:
    - akkreditert sertifiseringsorgan, eller
    - annen offentlig eller privat institusjon som anerkjennes av Sjøfartsdirektoratet.
 
-> Endret ved [forskrifter 29 des 1998 nr. 1467](forskrift/1998-12-29-1467) (i kraft 1 jan 1999), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [14 mars 2008 nr. 305](forskrift/2008-03-14-305) (i kraft 24 mars 2008), [12 des 2008 nr. 1325](forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [18 jan 2011 nr. 56](forskrift/2011-01-18-56), [5 juli 2016 nr. 897](forskrift/2016-07-05-897), [27 mars 2023 nr. 459](forskrift/2023-03-27-459).
+> Endret ved [forskrifter 29 des 1998 nr. 1467](forskrift/1998-12-29-1467) (i kraft 1 jan 1999), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [14 mars 2008 nr. 305](forskrift/2008-03-14-305) (i kraft 24 mars 2008), [12 des 2008 nr. 1325](forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [18 jan 2011 nr. 56](forskrift/2011-01-18-56), [5 juli 2016 nr. 897](forskrift/2016-07-05-897), [27 mars 2023 nr. 459](forskrift/2023-03-27-459). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ## § 2. Virkeområde
 
@@ -112,7 +112,7 @@ For innretninger som for en lengre periode skal anvendes i eller bygges spesielt
 
 Rederiet skal foreta en samlet sikkerhetsvurdering og dokumentere at alternative løsninger som nevnt i nr. 3 ovenfor gir tilfredsstillende sikkerhet.
 
-> Endret ved [forskrifter 28 feb 1994 nr. 153](forskrift/1994-02-28-153), [11 okt 1996 nr. 980](forskrift/1996-10-11-980) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](forskrift/2004-06-28-1042).
+> Endret ved [forskrifter 28 feb 1994 nr. 153](forskrift/1994-02-28-153), [11 okt 1996 nr. 980](forskrift/1996-10-11-980) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](forskrift/2004-06-28-1042). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ## § 3. Plikter
 
@@ -138,7 +138,7 @@ For innretninger som ikke har klasse i en MOU-klasseinstitusjon, skal rederiet k
 
 Rederiet skal kunne dokumentere at elektriske anlegg og områdeklassifisering (eksplosjonsfarlige områder) oppfyller gjeldene forskrifter om maritime elektriske anlegg fastsatt av Direktoratet for samfunnssikkerhet og beredskap.[^1] Dokumentasjonsinnholdet, omfanget, typen og tidspunktet for oversendelse bestemmes av Direktoratet for samfunnssikkerhet og beredskap som på forespørsel skal få direkte tilsendt den ønskede dokumentasjon.
 
-> Endret ved [forskrifter 18 feb 1997 nr. 142](forskrift/1997-02-18-142) (i kraft 1 jan 1998), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007).
+> Endret ved [forskrifter 18 feb 1997 nr. 142](forskrift/1997-02-18-142) (i kraft 1 jan 1998), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 1 Forskriften gjennomfører direktiv [89/336/EØF](eu/31989l0336) (EMC-direktiv) av 3. mai 1989 med endringsdirektiv [92/21/EØF](eu/31992*0021). EMC-direktivet gjelder for alle apparater på flyttbare innretninger som kan fremkalle elektromagnetiske forstyrrelser eller hvis funksjon kan bli påvirket av slike forstyrrelser. EMC-direktivet krever bl.a. CE-merking av alt slikt utstyr.
 
@@ -366,7 +366,7 @@ Innretningens overbygg og fastmonterte utstyr skal være konstruert og festet sl
 
 Innretningen skal være slik konstruert at alt utstyr som kan blokkere rømningsveier, eller bety fare for de ombordværende ved forskyving eller krengning, kan sikres på en forsvarlig måte for å tåle minimum ovennevnte krengevinkel.
 
-> Endret ved [forskrifter 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018).
+> Endret ved [forskrifter 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 1 Se [forskrift av 20. desember 1991 nr. 878](forskrift/1991-12-20-878) om stabilitet, vanntett oppdeling og vanntette/værtette lukningsmidler på flyttbare innretninger.
 
@@ -397,7 +397,11 @@ Maskineri, tilhørende systemer og enkeltkomponenter skal være i samsvar med MO
 
 Installasjon av maskineri i eksplosjonsfarlig område skal være i samsvar med avsnitt 6.7 i MODU-koden (1989).
 
-> Tilføyd ved [forskrift 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003).
+> Tilføyd ved [forskrift 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+
+## § 6c. Batterisystemer og elektrokjemiske kondensatorsystemer
+
+> **Tilføyes** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ## § 7. Operasjon i områder med temperaturer vesentlig lavere enn 0°C
 
@@ -514,7 +518,7 @@ I oppjekket tilstand skal avstanden mellom underste dekk og høyeste bølgetopp 
 
 \* Maksimal vannstand (maks stormflo og høyeste astronomiske tidevann).
 
-> Endret ved [forskrifter 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018).
+> Endret ved [forskrifter 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 1 [Forskrift av 20. desember 1991 nr. 878](forskrift/1991-12-20-878) om stabilitet, vanntett oppdeling og vanntette/værtette lukningsmidler på flyttbare innretninger.
 
@@ -615,7 +619,7 @@ Det skal øves på start av nødgenerator hver sjette måned. Øvelsen skal omfa
 
 Simulert autostart skal gjennomføres minst én gang hver måned.
 
-> Endret ved [forskrifter 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](forskrift/2004-06-28-1042), [19 jan 2016 nr. 37](forskrift/2016-01-19-37) (i kraft 1 feb 2016), [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372).
+> Endret ved [forskrifter 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](forskrift/2004-06-28-1042), [19 jan 2016 nr. 37](forskrift/2016-01-19-37) (i kraft 1 feb 2016), [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 1 [Forskrift av 20. desember 1991 nr. 878](forskrift/1991-12-20-878) om stabilitet, vanntett oppdeling og vanntette/værtette lukningsmidler på flyttbare innretninger.
 
@@ -691,7 +695,7 @@ Innretningen skal være utstyrt med lanterner i samsvar med de internasjonale sj
 
 Utstyr som er nevnt i nr. 2.1 og 2.2, skal være sertifisert. Utstyr som nevnt i nr. 3 skal være typegodkjent av teknisk kontrollorgan og merket i henhold til [forskrift 30. august 2016 nr. 1042](forskrift/2016-08-30-1042) om skipsutstyr.
 
-> Endret ved [forskrifter 11 okt 1996 nr. 980](forskrift/1996-10-11-980) (i kraft 1 juli 1997), [28 jan 1997 nr. 122](forskrift/1997-01-28-122) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [12 des 2008 nr. 1325](forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [5 sep 2014 nr. 1158](forskrift/2014-09-05-1158) (i kraft 15 sep 2014), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018), [20 des 2017 nr. 2379](forskrift/2017-12-20-2379) (i kraft 1 jan 2018).
+> Endret ved [forskrifter 11 okt 1996 nr. 980](forskrift/1996-10-11-980) (i kraft 1 juli 1997), [28 jan 1997 nr. 122](forskrift/1997-01-28-122) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [12 des 2008 nr. 1325](forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [5 sep 2014 nr. 1158](forskrift/2014-09-05-1158) (i kraft 15 sep 2014), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018), [20 des 2017 nr. 2379](forskrift/2017-12-20-2379) (i kraft 1 jan 2018). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ## § 14. Faste atkomstmidler, leidere, trapper, rekkverk etc. utenfor innredning
 
@@ -1015,7 +1019,7 @@ Containere med lengde over 6.5 m, skal ha minst 2 utganger hvorav den ene kan v�
 
 For containere hvor personer normalt ikke oppholder seg, gjelder bestemmelsene nevnt ovenfor under nr. 1.1, 1.2, 1.3. (hva angår automatisk brannoppdagelsessystem), 1.5, 1.8, 1.9, 1.10 og 1.11.
 
-> Endret ved [forskrift 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046).
+> Endret ved [forskrift 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 1 Jf. forskrift av 31. januar 1984 nr. 227 om sikringstiltak mot brann og eksplosjon på flyttbare innretninger, kapittel IV.
 
