@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1984-01-31"
-last_change_in_force: "2025-06-26"
+last_change_in_force: "2026-11-25"
 last_updated: "2016-02-16"
-xml_hash: "5fbf01cdc7bbb5ba71b9efe4781e51cff769a6c1a1fecfdb4d8f8818226c6dac"
+xml_hash: "90492505a0640de49cc455c38d4049ade3d2d95715c1c560be837dbd51232444"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -53,7 +53,7 @@ I denne forskrift betyr:
 
 5\.
 
-*MOU-klasseinstitusjon:* Anerkjent klasseinstitusjon som det er inngått tilleggsavtale med om å utføre kontroll og besiktigelse mv. av flyttbare iv2nretninger. Disse institusjonene er:
+*MOU-klasseinstitusjon:* Anerkjent klasseinstitusjon som det er inngått tilleggsavtale med om å utføre kontroll og besiktigelse mv. av flyttbare innretninger. Disse institusjonene er:
 
 1. American Bureau of Shipping (ABS)
 2. DNV
@@ -226,7 +226,7 @@ Eksplosjonsfarlig område inndeles i sone 0, 1 og 2.
 
 *Dimensjonerende brann:* Brann som i henhold til de definerte akseptkriteriene representerer en uakseptabel risiko, og som derfor legges til grunn for utforming og bruk av den flyttbare innretningen.
 
-> Endret ved [forskrifter 2 mars 1999 nr. 397](forskrift/1999-03-02-397) (i kraft 1 sep 1999), [11 april 2003 nr. 493](forskrift/2003-04-11-493) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [14 mars 2008 nr. 305](forskrift/2008-03-14-305) (i kraft 24 mars 2008), [18 jan 2011 nr. 56](forskrift/2011-01-18-56), [5 juli 2016 nr. 897](forskrift/2016-07-05-897), [27 mars 2023 nr. 459](forskrift/2023-03-27-459).
+> Endret ved [forskrifter 2 mars 1999 nr. 397](forskrift/1999-03-02-397) (i kraft 1 sep 1999), [11 april 2003 nr. 493](forskrift/2003-04-11-493) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [14 mars 2008 nr. 305](forskrift/2008-03-14-305) (i kraft 24 mars 2008), [18 jan 2011 nr. 56](forskrift/2011-01-18-56), [5 juli 2016 nr. 897](forskrift/2016-07-05-897), [27 mars 2023 nr. 459](forskrift/2023-03-27-459), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ### § 2. Virkeområde
 
@@ -892,7 +892,7 @@ Automatisk brannalarmanlegg skal være sertifisert i henhold til krav gitt i ane
 
 Det skal verifiseres at systemet er forskriftsmessig utført og at systemet virker tilfredsstillende, samt at de installerte alarmklokker og høyttalere m.m. kan høres av de ombordværende overalt i boligkvarter, arbeidsrom og maskinrom. Minst en gang hvert år, skal det ved en praktisk prøve undersøkes om alarmsystemet virker tilfredsstillende.
 
-> Endret ved [forskrifter 11 april 2003 nr. 493](forskrift/2003-04-11-493) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046).
+> Endret ved [forskrifter 11 april 2003 nr. 493](forskrift/2003-04-11-493) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ### § 23. Kommunikasjonssystem.
 
@@ -992,7 +992,7 @@ Gassdetektorer i eksplosjonsfarlig område, sone 1 og sone 2.
 
 2.1.
 
-Gassdetekroter for hydrokarbongass (HC) og hydrogensulfidgass (H2 S) skal være fast installert i:
+Gassdetektorer for hydrokarbongass (HC) og hydrogensulfidgass (H2 S) skal være fast installert i
 
 - boredekksområdet
 - vibrasjonssiktrommet, over eller i utløpet for tilbakestrømmen av borevæske fra brønnen
@@ -1016,7 +1016,7 @@ Gassdeteksjonssystemet.
 
 3.1.
 
-Gassdeteksjonssentral skal være plassert i bemannet kontrollstasjon/nødkontrollstasjon. På boredekk skal det være installert en gassdeteksjonssetnral eller ett slave panel som klart viser hvor det er detektert gass. Det skal varsles separat for HC-gass og H2 S-gass. På floteller og andre konstruksjons- og vedlikeholdsfartøyer hvor gassdeteksjonssystem er anordnet skal gassdeteksjonssentralen være plassert i bemannet kontrollstasjon.
+Gassdeteksjonssentral skal være plassert i bemannet kontrollstasjon/nødkontrollstasjon. På boredekk skal det være installert en gassdeteksjonssentral eller et slavepanel som viser hvor det er oppdaget gass. Det skal varsles separat for HC-gass og H2 S-gass. På floteller og andre konstruksjons- og vedlikeholdsfartøyer hvor gassdeteksjonssystem er anordnet skal gassdeteksjonssentralen være plassert i bemannet kontrollstasjon.
 
 3.2.
 
@@ -1069,7 +1069,7 @@ Ved plassering av gassdetektorer skal det tas spesielle hensyn til mulighetene f
 
 I områder hvor kalibrering/prøving kan være vanskelig må det benyttes egnede gassdetektorer som f.eks. er av selvovervåkende type, kombinert med spesielle testsystemer.
 
-> Endret ved [forskrifter 11 april 2003 nr. 493](forskrift/2003-04-11-493) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007).
+> Endret ved [forskrifter 11 april 2003 nr. 493](forskrift/2003-04-11-493) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 1 Jf. blant annet IMO resolusjon A.830 (19) Code on Alarms and Indicators 1995.
 
