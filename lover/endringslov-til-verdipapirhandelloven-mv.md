@@ -8,14 +8,14 @@ short_title: "Endringslov til verdipapirhandelloven mv."
 language: "nb"
 ministry:
   - "Finansdepartementet"
-date_in_force: null
+date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "ef96f85306e9bf54df7dc5634910920195b80507fc09c3140e0393d9bfac4686"
+xml_hash: "fefd4e706420dd55f3a8b01446d9b93487ef5adbb9d2eae76a111c674c625820"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-13T11:40:11.848780+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis:
   - "32019R2033"
@@ -149,5 +149,7 @@ I [lov 17. juni 2016 nr. 30 om EØS-finanstilsyn](lov/2016-06-17-30) gjøres fø
 
 ## V
 
-1. Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.
+1. Loven gjelder fra den tid[^1] Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.
 2. Departementet kan gi overgangsregler.
+
+1 Fra 1. januar 2027 for [del I](lov/2026-02-06-3/kapI), [II](lov/2026-02-06-3/kapII), [IV](lov/2026-02-06-3/kapIV) og [V](lov/2026-02-06-3/kapV) iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561).
