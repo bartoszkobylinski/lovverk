@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1994-01-01"
 last_change_in_force: "2022-01-24"
 last_updated: "2022-01-27"
-xml_hash: "32ab1d9299481bf64510dc79d4dc68240518ae7be1dd1a21a475db2cc78f0403"
+xml_hash: "ebf6854ceb6df16f4d4576e3be13b14d6717b7b2dafdfbc60ab707b9aa86e8f1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -454,7 +454,7 @@ Rederiet skal gjennom utførelse av risikoanalysen identifisere mulige dimensjon
    3. Trange fluktveier.
    4. Evakueringsmuligheter, p.g.a. stort antall personer og redningsmidler m.v.
 
-> Endret ved [forskrifter 11 april 2003 nr. 501](forskrift/2003-04-11-501) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007).
+> Endret ved [forskrifter 11 april 2003 nr. 501](forskrift/2003-04-11-501) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ### § 25. Viktige system for sikkerheten
 
