@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2007-11-01"
 last_change_in_force: "2026-08-01"
 last_updated: "2023-02-02"
-xml_hash: "6f85513e363d28bcd00f56af99a1afb01d825b3f0591146a99dd70db3394fa5e"
+xml_hash: "846ae3d98e831783fee2dab7a0a10e3c3bb2c2127ada3a4fa13eaf0adef39e07"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-08-01T06:26:11.637345+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis:
   - "32014R0596"
@@ -1112,7 +1112,7 @@ Departementet kan fastsette utfyllende forskrifter til [§§ 7-1](lov/2007-06-29
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
 
-> Endret ved lover [18 nov 2011 nr. 42](lov/2011-11-18-42) (ikr. 1 jan 2012 iflg. [res. 18 nov 2011 nr. 1107](forskrift/2011-11-18-1107)), [11 apr 2014 nr. 12](lov/2014-04-11-12) (ikr. 1 juli 2014 iflg. [res. 11 apr 2014 nr. 547](forskrift/2014-04-11-547)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1748](forskrift/2019-12-13-1748)), [30 april 2021 nr. 26](lov/2021-04-30-26) (ikr. 1 juli 2021 iflg. [res. 30 april 2021 nr. 1316](forskrift/2021-04-30-1316)), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](forskrift/2024-06-25-1214)), [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](forskrift/2025-06-20-1084)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [18 nov 2011 nr. 42](lov/2011-11-18-42) (ikr. 1 jan 2012 iflg. [res. 18 nov 2011 nr. 1107](forskrift/2011-11-18-1107)), [11 apr 2014 nr. 12](lov/2014-04-11-12) (ikr. 1 juli 2014 iflg. [res. 11 apr 2014 nr. 547](forskrift/2014-04-11-547)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1748](forskrift/2019-12-13-1748)), [30 april 2021 nr. 26](lov/2021-04-30-26) (ikr. 1 juli 2021 iflg. [res. 30 april 2021 nr. 1316](forskrift/2021-04-30-1316)), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](forskrift/2024-06-25-1214)), [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](forskrift/2025-06-20-1084)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 8-2. Gjennomføring av DLT-forordningen
 
@@ -1234,7 +1234,7 @@ Departementet kan fastsette utfyllende forskrifter til [§§ 7-1](lov/2007-06-29
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-> Endret ved lover [19 juni 2009 nr. 48](lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](forskrift/2009-12-18-1603)), [4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [19 juni 2009 nr. 48](lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](forskrift/2009-12-18-1603)), [4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-5. Lovens anvendelse ved salg og rådgivning knyttet til strukturerte innskudd
 
@@ -1465,7 +1465,7 @@ Departementet kan gi markedsoperatør tillatelse til å drive en multilateral ha
 
 (5) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-> Endret ved lover [19 juni 2009 nr. 48](lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](forskrift/2009-12-18-1603)), [14 juni 2013 nr. 34](lov/2013-06-14-34) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 620](forskrift/2013-06-14-620)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet), [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](forskrift/2025-06-20-1084)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [19 juni 2009 nr. 48](lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](forskrift/2009-12-18-1603)), [14 juni 2013 nr. 34](lov/2013-06-14-34) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 620](forskrift/2013-06-14-620)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet), [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](forskrift/2025-06-20-1084)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-16 a. Retningslinjer for aktivt aksjeeierskap
 
@@ -1850,7 +1850,7 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 (7) Finanstilsynet kan i forskrift gi bestemmelser om at rettslige og tilsynsmessige rammer i tredjestater er likeverdige.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-37. Verdipapirhandellovens anvendelse for filial av foretak med hovedsete utenfor EØS
 
@@ -1888,7 +1888,7 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 ### VIII Kapitalforhold mv.
 
-> Kapittelet **endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Kapittelet **endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-39. Startkapital
 
@@ -1904,7 +1904,7 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 (6) Departementet kan i forskrift fastsette nærmere regler om startkapital.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-40. Minstekrav til ansvarlig kapital
 
@@ -1914,7 +1914,7 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 (3) Departementet kan i forskrift fastsette bestemmelser om hva som skal anses som ren kjernekapital, annen godkjent kjernekapital og tilleggskapital, samt sammensetningen av ansvarlig kapital og for øvrig fastsette utfyllende forskrifter til bestemmelsen her.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-41. Beregningsgrunnlag
 
@@ -1939,7 +1939,7 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 3. hvilke sikkerheter det kan tas hensyn til ved beregningen av minstekrav til kapital,
 4. at ren kjernekapital eller kjernekapital minst skal utgjøre en bestemt prosent av verdien av verdipapirforetakets eiendeler og ikke-balanseførte forpliktelser, beregnet uten risikovekting, og regler for slike beregninger om uvektet kjernekapitalandel.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-42. Krav til bevaringsbuffer, systemrisikobuffer, buffer for systemviktige foretak og motsyklisk kapitalbuffer
 
@@ -1957,7 +1957,7 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 (7) Departementet kan i forskrift unnta verdipapirforetak fra bestemmelsene i paragrafen her.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet), endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet), endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-43. Likviditet og stabil finansiering
 
@@ -1971,13 +1971,13 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 (5) Departementet kan i forskrift unnta verdipapirforetak fra hele eller deler av bestemmelsen her.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-44. Unntak fra allmennaksjeloven § 8-1 og aksjeloven § 8-1
 
 [Allmennaksjeloven § 8-1](lov/1997-06-13-45/§8-1) annet ledd og [aksjeloven § 8-1](lov/1997-06-13-44/§8-1) annet ledd gjelder ikke for verdipapirforetak.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-45. Høyeste engasjement med en enkelt motpart
 
@@ -1987,7 +1987,7 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 (3) Departementet kan fastsette at en slik grense også skal gjelde engasjementer med to eller flere motparter, når bestemmende innflytelse eller økonomiske forbindelser mellom disse er slik at økonomiske problemer hos den ene kan medføre betalingsvanskeligheter for den andre. Departementet kan for øvrig fastsette utfyllende forskrifter til bestemmelsen her.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-46. Konsolidering
 
@@ -2003,7 +2003,7 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 (4) Departementet kan i forskrift gi nærmere regler om konsolidering, herunder om hva som skal regnes som datterforetak eller morselskap etter første ledd.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-47. Vurdering av samlet kapitalbehov og tilsynsmessig oppfølging
 
@@ -2021,7 +2021,7 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 (7) Departementet kan i forskrift fastsette bestemmelser om interne retningslinjer og rutiner for vurdering, styring og kontroll av risiko og kapitalbehov.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet), endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)), [21 juni 2024 nr. 41](lov/2024-06-21-41) (i kraft 1 april 2025 iflg. [res. 21 mars 2025 nr. 479](forskrift/2025-03-21-479)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet), endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)), [21 juni 2024 nr. 41](lov/2024-06-21-41) (i kraft 1 april 2025 iflg. [res. 21 mars 2025 nr. 479](forskrift/2025-03-21-479)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-48. Opplysningskrav
 
@@ -2029,7 +2029,7 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 (2) Departementet kan i forskriften også stille krav til dokumentasjon, herunder gjøre unntak fra personopplysningsloven.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-49. Retting og pålegg
 
@@ -2045,39 +2045,39 @@ Departementet kan fastsette bestemmelser i forskrift om at [§ 11-13](lov/2007-0
 
 (2) Finanstilsynet kan gi pålegg etter første ledd som felles pålegg for en gruppe av foretak som er utsatt for samme type risiko eller medfører samme type risiko for det finansielle systemet.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), kap endret i sin helhet). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-50. Godtgjørelsesutvalg
 
-> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-51. Rapportering av særlig høy godtgjørelse
 
-> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-52. Tilsynsmessig oppfølgning
 
-> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-53. Retting og pålegg
 
-> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-54. Ytterligere kapitalkrav
 
-> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-55. Særskilte likviditetskrav
 
-> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-56. Offentliggjøringskrav
 
-> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 9-57. Verdipapirforetak med morforetak i en tredjestat
 
-> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### Kapittel 10. Verdipapirforetakets virksomhet mv.
 
@@ -2820,7 +2820,7 @@ Finanstilsynet kan gi nærmere regler om revisors arbeidsoppgaver i en markedsop
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 11-25. Synkronisering
 
@@ -3398,7 +3398,7 @@ gjelder som lov med de tilpasninger som følger av [vedlegg IX](avtale/avt-1992-
 
 (3) Departementet kan i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter EØS-avtalen.
 
-> Endret ved lover [19 juni 2009 nr. 59](lov/2009-06-19-59) (ikr. 1 juli 2009 iflg. [res. 19 juni 2009 nr. 691](forskrift/2009-06-19-691)), [19 juni 2009 nr. 48](lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](forskrift/2009-12-18-1603)), [22 juni 2012 nr. 35](lov/2012-06-22-35) (ikr. 1 juli 2014 iflg. [res. 22 juni 2012 nr. 566](forskrift/2012-06-22-566) og [res. 13 des 2013 nr. 1449](forskrift/2013-12-13-1449)), [20 juni 2014 nr. 29](lov/2014-06-20-29) (ikr. 1 jan 2015 iflg. [forskr. 18 des 2014 nr. 1713](forskrift/2014-12-18-1713)), [16 des 2016 nr. 91](lov/2016-12-16-91) (ikr. 1 juli 2017 iflg. [res. 9 juni 2017 nr. 717](forskrift/2017-06-09-717)), [1 juni 2018 nr. 23](lov/2018-06-01-23) (ikr. 15 okt 2018 iflg. [res. 14 sep 2018 nr. 1326](forskrift/2018-09-14-1326)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), tidligere § 13-1), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2024 iflg. [res. 25. juni 2024 nr. 1214](forskrift/2024-06-25-1214), med unntak av første ledd bokstav m), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1202](forskrift/2025-06-24-1202), gjelder første ledd bokstav m). **Endres** ved lov [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [19 juni 2009 nr. 59](lov/2009-06-19-59) (ikr. 1 juli 2009 iflg. [res. 19 juni 2009 nr. 691](forskrift/2009-06-19-691)), [19 juni 2009 nr. 48](lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](forskrift/2009-12-18-1603)), [22 juni 2012 nr. 35](lov/2012-06-22-35) (ikr. 1 juli 2014 iflg. [res. 22 juni 2012 nr. 566](forskrift/2012-06-22-566) og [res. 13 des 2013 nr. 1449](forskrift/2013-12-13-1449)), [20 juni 2014 nr. 29](lov/2014-06-20-29) (ikr. 1 jan 2015 iflg. [forskr. 18 des 2014 nr. 1713](forskrift/2014-12-18-1713)), [16 des 2016 nr. 91](lov/2016-12-16-91) (ikr. 1 juli 2017 iflg. [res. 9 juni 2017 nr. 717](forskrift/2017-06-09-717)), [1 juni 2018 nr. 23](lov/2018-06-01-23) (ikr. 15 okt 2018 iflg. [res. 14 sep 2018 nr. 1326](forskrift/2018-09-14-1326)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), tidligere § 13-1), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2024 iflg. [res. 25. juni 2024 nr. 1214](forskrift/2024-06-25-1214), med unntak av første ledd bokstav m), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1202](forskrift/2025-06-24-1202), gjelder første ledd bokstav m). **Endres** ved lov [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 17-2. Nasjonal tilsynsmyndighet
 
@@ -3725,7 +3725,7 @@ Skriftlig avtale mellom to parter om at partenes forpliktelser etter avtaler som
 
 (2) Finanstilsynet kan kreve de opplysninger fra verdipapirforetakene som nevnt i første ledd som anses nødvendige for å kontrollere at de regler som gjelder for virksomheten her i landet overholdes.
 
-> Endret ved lover [19 juni 2009 nr. 48](lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](forskrift/2009-12-18-1603)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), tidligere § 16-1). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [19 juni 2009 nr. 48](lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](forskrift/2009-12-18-1603)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), tidligere § 16-1). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 20-2. Kontroll med foretak med hovedsete i annen stat
 
@@ -3733,7 +3733,7 @@ Skriftlig avtale mellom to parter om at partenes forpliktelser etter avtaler som
 
 (2) Første ledd er ikke til hinder for at Finanstilsynet kan foreta den stedlige kontroll som anses nødvendig for å kontrollere at de regler som gjelder for filialens eller den tilknyttede agentens virksomhet her i landet overholdes.
 
-> Endret ved lover [19 juni 2009 nr. 48](lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](forskrift/2009-12-18-1603)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), tidligere § 16-2). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [19 juni 2009 nr. 48](lov/2009-06-19-48) (ikr. 21 des 2009 iflg. [res. 18 des 2009 nr. 1603](forskrift/2009-12-18-1603)), [15 juni 2018 nr. 35](lov/2018-06-15-35) (ikr. 1 jan 2019 iflg. [res. 16 nov 2018 nr. 1713](forskrift/2018-11-16-1713), tidligere § 16-2). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 20-3. Pålegg om retting m.m.
 
@@ -3835,11 +3835,11 @@ Finanstilsynet fører tilsyn med filialer av foretak med hovedsete utenfor EØS 
 
 (6) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-> Tilføyd ved lov [21 juni 2019 nr. 41](lov/2019-06-21-41) (ikr. 1 mars 2021 iflg. [res. 27 nov 2020 nr. 2488](forskrift/2020-11-27-2488)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [21 juni 2019 nr. 41](lov/2019-06-21-41) (ikr. 1 mars 2021 iflg. [res. 27 nov 2020 nr. 2488](forskrift/2020-11-27-2488)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 21-5 a. Overtredelse av regler om verdipapirforetaks kapitalforhold og virksomhetsstyring
 
-> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 21-6. Overtredelse av EMIR om OTC-derivater, sentrale motparter mv.
 
@@ -3941,7 +3941,7 @@ Ved avgjørelsen av om en administrativ sanksjon skal ilegges og ved utmåling k
 8. forhold som nevnt i [forvaltningsloven § 46](lov/1967-02-10/§46) annet ledd,
 9. andre relevante forhold.
 
-> Tilføyd ved lov [21 juni 2019 nr. 41](lov/2019-06-21-41) (ikr. 1 mars 2021 iflg. [res. 27 nov 2020 nr. 2488](forskrift/2020-11-27-2488)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [21 juni 2019 nr. 41](lov/2019-06-21-41) (ikr. 1 mars 2021 iflg. [res. 27 nov 2020 nr. 2488](forskrift/2020-11-27-2488)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 21-15. Straff
 
