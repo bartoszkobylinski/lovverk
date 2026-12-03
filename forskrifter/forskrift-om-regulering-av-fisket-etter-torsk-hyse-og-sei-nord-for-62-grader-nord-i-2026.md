@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2026-01-01"
-last_change_in_force: "2026-10-26"
+last_change_in_force: "2026-11-27"
 last_updated: null
-xml_hash: "8b1dfcb9a2671e2049b1771f9e96807053b8b5670d666971c15f3f93c7ba0e67"
+xml_hash: "b06e68d9c829735306445e367b556ec9259336a03fe0a066f55eb9234b31ff3d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-29T10:43:20.895400+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -112,9 +112,9 @@ Fangst landet på overført kvote fra 2025 skal ikke regnes med ved vurderingen 
 
 Fartøy med torsketråltillatelse og med kvotefaktor 1,00 kan fiske og lande en fartøykvote på 372 tonn torsk.
 
-Fartøy med torsketråltillatelse og med kvotefaktor 1,00 kan fiske og lande en fartøykvote på 332 tonn hyse.
+Fartøy med torsketråltillatelse og med kvotefaktor 1,00 kan fiske og lande en maksimalkvote på 382 tonn hyse. Av dette er 332 tonn garantert kvote.
 
-> Endret ved forskrifter [6 feb 2026 nr. 169](forskrift/2026-02-06-169), [4 mars 2026 nr. 334](forskrift/2026-03-04-334), [18 mars 2026 nr. 428](forskrift/2026-03-18-428), [13 mai 2026 nr. 828](forskrift/2026-05-13-828).
+> Endret ved forskrifter [6 feb 2026 nr. 169](forskrift/2026-02-06-169), [4 mars 2026 nr. 334](forskrift/2026-03-04-334), [18 mars 2026 nr. 428](forskrift/2026-03-18-428), [13 mai 2026 nr. 828](forskrift/2026-05-13-828), [27 nov 2026 nr. 2587](forskrift/2026-11-27-2587).
 
 ### § 8. Kvoter i fisket etter sei for fartøy med torsketråltillatelse
 
@@ -132,9 +132,9 @@ Ved forlengelse eller utskiftning til større fartøy etter 1. januar 1998, skal
 
 Fartøy med seitråltillatelse kan fiske og lande en fartøykvote på 186 tonn torsk.
 
-Fartøy med seitråltillatelse og med en kvotefaktor 1,00 kan fiske og lande en fartøykvote på 189 tonn hyse.
+Fartøy med seitråltillatelse kan fiske og lande en maksimalkvote på 217 tonn hyse. Av dette er 189 tonn garantert kvote.
 
-> Endret ved forskrifter [6 feb 2026 nr. 169](forskrift/2026-02-06-169), [4 mars 2026 nr. 334](forskrift/2026-03-04-334), [18 mars 2026 nr. 428](forskrift/2026-03-18-428).
+> Endret ved forskrifter [6 feb 2026 nr. 169](forskrift/2026-02-06-169), [4 mars 2026 nr. 334](forskrift/2026-03-04-334), [18 mars 2026 nr. 428](forskrift/2026-03-18-428), [27 nov 2026 nr. 2587](forskrift/2026-11-27-2587).
 
 ### § 10. Bifangst for fartøy med pelagisk tråltillatelse eller nordsjøtråltillatelse
 
@@ -179,11 +179,11 @@ Ved utskiftning eller ombygging til mindre fartøy etter 18. desember 2002, skal
 
 Konvensjonelle havfiskefartøy som har kvotefaktor 1,0 kan fiske og lande en fartøykvote på 118 tonn torsk.
 
-Konvensjonelle havfiskefartøy som har kvotefaktor 1,0 kan fiske og lande en fartøykvote på 107 tonn hyse.
+Konvensjonelle havfiskefartøy som har kvotefaktor 1,0 kan fiske og lande en maksimalkvote på 128 tonn hyse. Av dette er 107 tonn garantert kvote.
 
 Konvensjonelle havfiskefartøy med adgang til å delta i fisket etter sei med garn, og som har kvotefaktor 1,0, kan fiske og lande en fartøykvote på 272 tonn sei.
 
-> Endret ved forskrifter [6 feb 2026 nr. 169](forskrift/2026-02-06-169), [4 mars 2026 nr. 334](forskrift/2026-03-04-334), [18 mars 2026 nr. 428](forskrift/2026-03-18-428), [13 mai 2026 nr. 828](forskrift/2026-05-13-828).
+> Endret ved forskrifter [6 feb 2026 nr. 169](forskrift/2026-02-06-169), [4 mars 2026 nr. 334](forskrift/2026-03-04-334), [18 mars 2026 nr. 428](forskrift/2026-03-18-428), [13 mai 2026 nr. 828](forskrift/2026-05-13-828), [27 nov 2026 nr. 2587](forskrift/2026-11-27-2587).
 
 ### § 14. Bifangst
 
@@ -253,7 +253,7 @@ Når et fartøy gis tillatelse til å fiske flere kvoter av torsk i medhold av [
 
 ### § 17. Ferskfiskordningen for torsk
 
-Fra og med 29. juni 2026 kan det enkelte fartøy, i tillegg til kvoten i [§ 16](forskrift/2025-12-19-2826/§16), fiske inntil 20 % torsk per uke regnet av det fartøyet totalt har fisket av torsk og andre arter i tidsrommet fra og med mandag til og med søndag. Blåsteinbit, skate og hyse under 0,8 kg rund vekt skal ikke regnes med. Kun fangster som landes fersk inngår i beregningsgrunnlaget. Tillegget økes til 30 % fra og med 26. oktober 2026.
+Fra og med 29. juni 2026 kan det enkelte fartøy, i tillegg til kvoten i [§ 16](forskrift/2025-12-19-2826/§16), fiske inntil 20 % torsk per uke regnet av det fartøyet totalt har fisket av torsk og andre arter i tidsrommet fra og med mandag til og med søndag. Blåsteinbit, skate og hyse under 0,8 kg rund vekt skal ikke regnes med. Kun fangster som landes fersk inngår i beregningsgrunnlaget. Tillegget økes til 30 % fra og med 26. oktober 2026. Tillegget reduseres til 20 % fra og med 30. november.
 
 Fisk som er nedklasset og registrert med kvalitet skadd/vrak på landings- og sluttseddel inngår ikke i beregningsgrunnlaget.
 
@@ -263,7 +263,7 @@ Fartøy som har torskekvote igjen skal kun kvotebelastes for den andelen torsk s
 
 Tillegg etter første ledd kan ikke gis for fangst som kvotebelastes i henhold til [§ 33 sjette ledd](forskrift/2025-12-19-2826/§33/ledd/6) om levendelagring av torsk.
 
-> Endret ved forskrift [26 okt 2026 nr. 2148](forskrift/2026-10-26-2148).
+> Endret ved forskrifter [26 okt 2026 nr. 2148](forskrift/2026-10-26-2148), [27 nov 2026 nr. 2587](forskrift/2026-11-27-2587).
 
 ### § 18. Kvoter ved fiske etter hyse
 
@@ -273,12 +273,12 @@ Kvoteenhet etter hjemmelslengde og største lengde er som følger:
 | --- | --- | --- | --- |
 | Under 11 m | Under 11 m | 4,1231 | Ubegrenset |
 | På eller over 11 m |  |  |  |
-| 11–14,99 m | Under 11 m | 4,0883 | 61,3247 |
-| På eller over 11 m | 32,7065 |  |  |
-| 15–20,99 m | Under 11 m | 3,8903 | 27,2319 |
-| På eller over 11 m | 15,5611 |  |  |
-| 21–27,99 m | Under 11 m | 3,7563 | 26,2938 |
-| På eller over 11 m | 15,0250 |  |  |
+| 11–14,99 m | Under 11 m | 4,0883 | Ubegrenset |
+| På eller over 11 m |  |  |  |
+| 15–20,99 m | Under 11 m | 3,8903 | Ubegrenset |
+| På eller over 11 m |  |  |  |
+| 21–27,99 m | Under 11 m | 3,7563 | Ubegrenset |
+| På eller over 11 m |  |  |  |
 
 Fartøy med adgang til å delta kan fiske og lande følgende kvanta hyse (tonn):
 
@@ -289,12 +289,12 @@ Fartøy med adgang til å delta kan fiske og lande følgende kvanta hyse (tonn):
 | 8–8,9 | 1,8211 | Ubegrenset | Ubegrenset | 7,509 |
 | 9–9,9 | 2,2530 | Ubegrenset | Ubegrenset | 9,289 |
 | 10–10,9 | 2,4047 | Ubegrenset | Ubegrenset | 9,915 |
-| 11–11,9 | 3,0735 | 188,481 | 100,523 | 12,565 |
-| 12–12,9 | 3,6451 | 223,535 | 119,218 | 14,902 |
-| 13 -13,9 | 4,4216 | 271,153 | 144,615 | 18,077 |
-| 14 -14,9 | 5,0363 | 308,849 | 164,720 | 20,590 |
-| 15–20,9 | 9,1056 | 247,963 | 141,693 | 35,423 |
-| 21–27,9 | 8,6219 | 226,703 | 129,544 | 32,386 |
+| 11–11,9 | 3,0735 | Ubegrenset | Ubegrenset | 12,565 |
+| 12–12,9 | 3,6451 | Ubegrenset | Ubegrenset | 14,902 |
+| 13–13,9 | 4,4216 | Ubegrenset | Ubegrenset | 18,077 |
+| 14–14,9 | 5,0363 | Ubegrenset | Ubegrenset | 20,590 |
+| 15–20,9 | 9,1056 | Ubegrenset | Ubegrenset | 35,423 |
+| 21–27,9 | 8,6219 | Ubegrenset | Ubegrenset | 32,386 |
 
 Fartøy som har fisket maksimalkvoten kan ha inntil 30 % bifangst av hyse i de enkelte fangster og ved landing.
 
@@ -302,7 +302,7 @@ Dersom fisket blir stoppet, kan det enkelte fartøy fortsette fisket innenfor de
 
 Når et fartøy gis tillatelse til å fiske flere kvoter av hyse i medhold av [forskrift 7. november 2003 nr. 1309 om spesielle kvoteordninger for kystfiskeflåten](forskrift/2003-11-07-1309), skal overførte kvoter beregnes ved bruk av samme kvoteenhet som ved beregning av mottakende fartøys grunnkvote.
 
-> Endret ved forskrifter [4 mars 2026 nr. 334](forskrift/2026-03-04-334), [13 mai 2026 nr. 828](forskrift/2026-05-13-828), [20 mai 2026 nr. 858](forskrift/2026-05-20-858), [4 juni 2026 nr. 1009](forskrift/2026-06-04-1009), [31 aug 2026 nr. 1722](forskrift/2026-08-31-1722), [16 sep 2026 nr. 1869](forskrift/2026-09-16-1869), [1 okt 2026 nr. 1977](forskrift/2026-10-01-1977).
+> Endret ved forskrifter [4 mars 2026 nr. 334](forskrift/2026-03-04-334), [13 mai 2026 nr. 828](forskrift/2026-05-13-828), [20 mai 2026 nr. 858](forskrift/2026-05-20-858), [4 juni 2026 nr. 1009](forskrift/2026-06-04-1009), [31 aug 2026 nr. 1722](forskrift/2026-08-31-1722), [16 sep 2026 nr. 1869](forskrift/2026-09-16-1869), [1 okt 2026 nr. 1977](forskrift/2026-10-01-1977), [27 nov 2026 nr. 2587](forskrift/2026-11-27-2587).
 
 ### § 19. Kvoter ved fiske etter sei
 
@@ -431,7 +431,7 @@ Fartøy som er tildelt rekrutteringskvotebonus kan, istedenfor kvotene etter [§
 
 ### § 25. Ferskfiskordningen for torsk
 
-Fra og med 29. juni 2026 kan det enkelte fartøy, i tillegg til kvoten i [§ 21](forskrift/2025-12-19-2826/§21), [§ 22](forskrift/2025-12-19-2826/§22) og [§ 24](forskrift/2025-12-19-2826/§24), fiske inntil 20 % torsk per uke regnet av det fartøyet totalt har fisket av torsk og andre arter i tidsrommet fra og med mandag til og med søndag. Blåsteinbit, skate og hyse under 0,8 kg rund vekt skal ikke regnes med. Kun fangster som landes fersk inngår i beregningsgrunnlaget.
+Fra og med 29. juni 2026 kan det enkelte fartøy, i tillegg til kvoten i [§ 21](forskrift/2025-12-19-2826/§21), [§ 22](forskrift/2025-12-19-2826/§22) og [§ 24](forskrift/2025-12-19-2826/§24), fiske inntil 20 % torsk per uke regnet av det fartøyet totalt har fisket av torsk og andre arter i tidsrommet fra og med mandag til og med søndag. Blåsteinbit, skate og hyse under 0,8 kg rund vekt skal ikke regnes med. Kun fangster som landes fersk inngår i beregningsgrunnlaget. Tillegget reduseres til 10 % fra og med 30. november.
 
 Fisk som er nedklasset og registrert med kvalitet skadd/vrak på landings- og sluttseddel inngår ikke i beregningsgrunnlaget.
 
@@ -440,6 +440,8 @@ Torskefangsten skal landes som rund eller sløyd torsk og registreres med tilhø
 Fartøy som har torskekvote igjen skal kun kvotebelastes for den andelen torsk som overstiger tillegget etter første ledd på ukebasis. Dersom fartøyet ikke har torskekvote igjen, inndras denne andelen eller verdien av den.
 
 Tillegg etter første ledd kan ikke gis for fangst som kvotebelastes i henhold til [§ 33 sjette ledd](forskrift/2025-12-19-2826/§33/ledd/6) om levendelagring av torsk.
+
+> Endret ved forskrift [27 nov 2026 nr. 2587](forskrift/2026-11-27-2587).
 
 ### § 26. Kvoter ved fiske etter hyse
 
