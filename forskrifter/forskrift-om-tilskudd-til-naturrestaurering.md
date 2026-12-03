@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Klima- og miljødepartementet"
 date_in_force: "2025-11-10"
-last_change_in_force: null
+last_change_in_force: "2026-12-01"
 last_updated: null
-xml_hash: "320f2fbb11a9259c76a6f836bee610ee637ed94cb20d04bcb5e8b6cbb13e3288"
+xml_hash: "784f6dc0ed74bbaf7c55ffcfc59b0133c2e5888f528e584af47a0c97a9d4c0f1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -42,9 +42,11 @@ Det gis ikke tilskudd til tiltak i verneområder, til løpende vedlikehold og sk
 
 ## § 5. Krav for å kunne tildeles tilskudd
 
-Tilskudd kan bare gis dersom det foreligger avtale mellom grunneier og staten ved Miljødirektoratet om at det ikke foretas disposisjoner på arealet som kan hindre eller vanskeliggjøre formålet med restaureringen. Avtalen skal ha en varighet på 40 år.
+Tilskudd kan bare gis dersom det foreligger erklæring fra grunneier om at det ikke foretas disposisjoner på arealet som kan hindre eller vanskeliggjøre formålet med restaureringen. Erklæringen skal ha en varighet på 40 år.
 
-For tilskudd til gjennomføring av tiltak, må avtalen være inngått før tilskuddet tildeles. For tilskudd til planlegging av tiltak, må grunneier ha en dokumentert intensjon om å inngå avtale som nevnt i første ledd før tilskudd tildeles.
+For tilskudd til gjennomføring av tiltak, må erklæringen foreligge før tilskuddet tildeles. For tilskudd til planlegging av tiltak, må grunneier ha en dokumentert intensjon om å undertegne erklæring som nevnt i første ledd før tilskudd tildeles.
+
+> Endret ved forskrift [26 nov 2026 nr. 2555](forskrift/2026-11-26-2555) (i kraft 1 des 2026).
 
 ## § 6. Prioritering ved tildeling av tilskudd
 
