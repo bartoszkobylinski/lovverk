@@ -1,21 +1,21 @@
 ---
 id: "sf-20130619-0718"
-slug: "forskrift-om-eksport-av-forsvarsmateriell-mv"
+slug: "eksportkontrollforskriften-ekf"
 type: "forskrift"
 ref_id: "forskrift/2013-06-19-718"
 title: "Forskrift om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester"
-short_title: "Forskrift om eksport av forsvarsmateriell mv."
+short_title: "Eksportkontrollforskriften – ekf."
 language: "no"
 ministry:
   - "Utenriksdepartementet"
 date_in_force: "2013-06-19"
-last_change_in_force: "2026-07-13"
+last_change_in_force: "2026-11-26"
 last_updated: "2021-05-18"
-xml_hash: "0f43959abc6e5f0b28a912346a48ce6bc31b7dbd17af88052ccbc0562c828e5c"
+xml_hash: "0bdc8d8198440fa9919cbac5a546ebb54ac8d2ac3923d7139b8503615482e050"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -285,16 +285,14 @@ For å lese vedlegg I se her: [pdf-fil](static/SF/sf-20130619-0718-01-15.pdf)
 
 ## Vedlegg II
 
-Liste II – nasjonal liste over flerbruksvarer (2025)
+Liste II – flerbruksvarer (2026)
 
-For å lese vedlegg II se her: [pdf-fil](static/SF/sf-20130619-0718-02-13.pdf).
+For å lese vedlegg II se her: [pdf-fil](static/SF/sf-20130619-0718-02-14.pdf).
 
-> Endret ved forskrifter [13 feb 2015 nr. 124](forskrift/2015-02-13-124), [12 jan 2016 nr. 32](forskrift/2016-01-12-32), [21 des 2016 nr. 1831](forskrift/2016-12-21-1831), [26 jan 2018 nr. 136](forskrift/2018-01-26-136), [9 april 2019 nr. 494](forskrift/2019-04-09-494), [11 mai 2020 nr. 994](forskrift/2020-05-11-994), [26 jan 2022 nr. 304](forskrift/2022-01-26-304), [9 mars 2023 nr. 635](forskrift/2023-03-09-635), [22 jan 2024 nr. 96](forskrift/2024-01-22-96), [6 sep 2024 nr. 2089](forskrift/2024-09-06-2089), [4 nov 2024 nr. 2898](forskrift/2024-11-04-2898), [8 jan 2026 nr. 36](forskrift/2026-01-08-36).
+> Endret ved forskrifter [13 feb 2015 nr. 124](forskrift/2015-02-13-124), [12 jan 2016 nr. 32](forskrift/2016-01-12-32), [21 des 2016 nr. 1831](forskrift/2016-12-21-1831), [26 jan 2018 nr. 136](forskrift/2018-01-26-136), [9 april 2019 nr. 494](forskrift/2019-04-09-494), [11 mai 2020 nr. 994](forskrift/2020-05-11-994), [26 jan 2022 nr. 304](forskrift/2022-01-26-304), [9 mars 2023 nr. 635](forskrift/2023-03-09-635), [22 jan 2024 nr. 96](forskrift/2024-01-22-96), [6 sep 2024 nr. 2089](forskrift/2024-09-06-2089), [4 nov 2024 nr. 2898](forskrift/2024-11-04-2898), [8 jan 2026 nr. 36](forskrift/2026-01-08-36), [26 nov 2026 nr. 2554](forskrift/2026-11-26-2554).
 
 ## Vedlegg III
 
-Liste III – nasjonal liste (2025)
+(Opphevet)
 
-For å lese vedlegg III se her: [pdf-fil](static/SF/sf-20130619-0718-03-03.pdf).
-
-> Tilføyd ved forskrift [2 okt 2024 nr. 2386](forskrift/2024-10-02-2386) (i kraft 1 nov 2024), endret ved forskrifter [4 nov 2024 nr. 2898](forskrift/2024-11-04-2898), [8 jan 2026 nr. 36](forskrift/2026-01-08-36).
+> Tilføyd ved forskrift [2 okt 2024 nr. 2386](forskrift/2024-10-02-2386) (i kraft 1 nov 2024), endret ved forskrifter [4 nov 2024 nr. 2898](forskrift/2024-11-04-2898), [8 jan 2026 nr. 36](forskrift/2026-01-08-36), opphevet ved forskrift [26 nov 2026 nr. 2554](forskrift/2026-11-26-2554).
