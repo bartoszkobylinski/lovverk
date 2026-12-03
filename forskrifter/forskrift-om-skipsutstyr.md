@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2016-09-18"
-last_change_in_force: "2026-08-31"
+last_change_in_force: "2026-11-25"
 last_updated: "2021-02-15"
-xml_hash: "8ac953996cbe42c6ae3b334605625cca2a607bcab8434db5f24ff6514423dc4e"
+xml_hash: "350ac4d331b64aaf5e35260a483b7f683272872275e3cb482fc408f77466f4e4"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-04T08:47:04.762964+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -62,9 +62,9 @@ Rattmerket skal påføres til slutt i produksjonsfasen, sammen med årstall for 
 
 ## § 3a. Elektronisk merking av skipsutstyr
 
-EØS-avtalen vedlegg II kapittel XXXII nr. 4 (forordning [(EU) 2018/414](eu/32018r0414)) om tekniske kriterier for elektronisk merking av skipsutstyr og EØS-avtalen vedlegg II kapittel XXXII nr. 5 (forordning [(EU) 2018/608](eu/32018r0608)) om utfyllende bestemmelser til skipsutstyrsdirektivet om identifikasjon av visse typer skipsutstyr som kan merkes elektronisk, gjelder som forskrift med de tilpasninger som følger av vedlegg XIII, protokoll 1 og avtalen for øvrig.
+[EØS-avtalen vedlegg II kapittel XXXII](avtale/avt-1992-05-02-1-v2/kapXXXII) nr. 4 (forordning [(EU) 2018/414](eu/32018r0414)) om utfylling av skipsutstyrsdirektivet med hensyn til angivelse av bestemte typer skipsutstyr som med fordel kan merkes elektronisk og [EØS-avtalen vedlegg II kapittel XXXII](avtale/avt-1992-05-02-1-v2/kapXXXII) nr. 5 (forordning [(EU) 2018/608](eu/32018r0608)) om tekniske kriterier for elektronisk merking av skipsutstyr, gjelder som forskrift med de tilpasninger som følger av vedlegg XIII, protokoll 1 og avtalen for øvrig.
 
-> Tilføyd ved [forskrift 14 des 2018 nr. 1980](forskrift/2018-12-14-1980).
+> Tilføyd ved forskrift [14 des 2018 nr. 1980](forskrift/2018-12-14-1980), endret ved forskrift [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## § 4. Produsentens ansvar
 
