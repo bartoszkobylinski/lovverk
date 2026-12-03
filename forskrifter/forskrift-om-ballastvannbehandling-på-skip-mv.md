@@ -10,13 +10,13 @@ ministry:
   - "Klima- og miljødepartementet"
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2017-09-08"
-last_change_in_force: "2025-10-01"
+last_change_in_force: "2026-11-25"
 last_updated: "2017-09-21"
-xml_hash: "2c81fcb0544b7c5c4e36fa18d7fddd50685691887d07df2dbde91e1cb43a2ce0"
+xml_hash: "a87cd67c5953ec2d74e66ef8d79b2a6cd0fa48ad4d1f1af7ea88299f677641c9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -53,8 +53,8 @@ Ballastvannet skal renses ved hjelp av rensesystem for ballastvann ombord. Med b
 
 Rensesystem for ballastvann skal være godkjent slik:
 
-1. Systemer som typegodkjennes frem til og med 12. oktober 2019, skal være typegodkjent etter retningslinjene i MEPC.279 (70). Systemer som typegodkjennes 13. oktober 2019 eller senere, skal være typegodkjent etter retningslinjene i MEPC.300 (72).
-2. Systemer som er typegodkjent i henhold til retningslinjene i MEPC.174 (58) eller MEPC.279 (70) kan installeres på skip til og med 27. oktober 2020.
+1. Systemer som typegodkjennes 13. oktober 2019 eller senere, skal være typegodkjent etter retningslinjene i MEPC.300 (72).
+2. (Opphevet)
 3. Systemer som installeres 28. oktober 2020 eller senere skal være typegodkjent etter MEPC.300 (72) Code for Approval of Ballast Water Management System.
 
 For rensesystem som gjør bruk av aktive substanser gjelder, i tillegg til det som følger av annet ledd, MEPC.169 (57) (G9). Rensesystem skal installeres i henhold til IACS Requirements concerning Machinery Installations M74.
@@ -71,21 +71,11 @@ For skip som renser ballastvannet ved landbasert eller mobilt rensesystem, gjeld
 
 Kravene i fjerde og femte ledd gjelder ikke for skip og flyttbare innretninger som deltar i et program for utprøving av ny ballastvannteknologi de første fem årene etter at godkjent ballastvannteknologi skulle vært installert. Programmet må være godkjent i henhold til MEPC.140 (54).
 
-> Endret ved [forskrift 6 des 2018 nr. 1989](forskrift/2018-12-06-1989).
+> Endret ved forskrifter [6 des 2018 nr. 1989](forskrift/2018-12-06-1989), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
-## § 3. Utskifting av urenset ballastvann
+## § 3. (Opphevet)
 
-Inntil krav om rensing av ballastvann trer i kraft, jf. [§ 13](forskrift/2017-09-08-1368/§13), skal urenset ballastvann skiftes ut i samsvar med kravene i denne paragrafen, med mindre rensesystem er installert om bord.
-
-Ved utskifting skal minst 95 prosent av volumet i samtlige ballastvanntanker skiftes ut. Gjennompumping av tre ganger volumet i hver ballastvanntank er likestilt med dette kravet.
-
-Utskiftingen skal skje på havdyp på over 200 meter, minst 200 nautiske mil fra nærmeste land. Hvis dette ikke er mulig, skal utskiftingen skje på havdyp over 200 meter minst 50 nautiske mil fra nærmeste land.
-
-I havområder der avstanden fra land eller havdybde ikke oppfyller kriteriene i tredje ledd, skal ballastvann skiftes ut i utskiftingsområder som er inntatt i vedlegg 1 punkt 1.1. Hvis dette ikke er mulig skal ballastvannet skiftes ut før skipet eller den flyttbare innretningen ankommer norsk territorialfarvann.
-
-Avstandskravene i tredje ledd gjelder ikke dersom skipet på grunn av dette må avvike fra sin planlagte reise eller vil bli unødig forsinket. Utskifting skal i slike tilfeller skje etter fjerde ledd.
-
-Kravene i annet, tredje og fjerde ledd gjelder ikke dersom skipsføreren med rimelig grunn mener at utskiftingen vil sette sikkerheten eller stabiliteten til skipet eller den flyttbare innretningen, mannskapet eller passasjerene i fare på grunn av dårlig vær, utformingen av eller påkjenningene på skipet eller den flyttbare innretningen, utstyrssvikt eller andre ekstraordinære forhold.
+> Opphevet ved forskrift [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## § 4. Håndtering av sedimenter
 
@@ -97,13 +87,15 @@ Når det er nødvendig for å forebygge, redusere eller hindre overføring av sk
 
 ## § 6. Unntak fra krav om ballastvannbehandling
 
-Kravene om ballastvannbehandling etter [§ 2](forskrift/2017-09-08-1368/§2), [§ 3](forskrift/2017-09-08-1368/§3) og [§ 5](forskrift/2017-09-08-1368/§5) gjelder ikke
+Kravene om ballastvannbehandling etter [§ 2](forskrift/2017-09-08-1368/§2) og [§ 5](forskrift/2017-09-08-1368/§5) gjelder ikke
 
 1. når utilsiktet utslipp eller inntrengning av ballastvann og sedimenter skjer som følge av skade, og alle rimelige forholdsregler er tatt for å hindre eller minske utslippet før og etter skaden eller etter at utslippet ble oppdaget
 2. i nødssituasjoner når inntak eller utslipp av ballastvann og sedimenter er nødvendig av hensyn til skipets eller den flyttbare innretningens sikkerhet, helsen til personer om bord, eller for å redde liv til sjøs
 3. når inntak eller utslipp av ballastvann og sedimenter gjøres for å unngå eller redusere hendelser med forurensning fra skipet eller den flyttbare innretningen
 4. inntak og senere utslipp av samme ballastvann og sedimenter på det åpne hav
 5. utslipp av ballastvann og sedimenter på samme sted som dette ble tatt opp, forutsatt at ballastvannet og sedimentene ikke er blitt blandet med ubehandlet ballastvann og sedimenter fra andre områder.
+
+> Endret ved forskrift [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## § 7. Plan for håndtering av ballastvann og sedimenter
 
@@ -137,7 +129,9 @@ Registreringssystem for elektroniske ballastvanndagbøker skal være godkjent av
 
 ## § 9. Likeverdige løsninger
 
-Sjøfartsdirektoratet kan etter skriftlig søknad godkjenne andre metoder for ballastvannbehandling enn de som følger av [§ 3](forskrift/2017-09-08-1368/§3), jf. [§ 4](forskrift/2017-09-08-1368/§4), hvis metodene sikrer tilsvarende beskyttelsesnivå for helse, miljø, eiendom og ressurser.
+Sjøfartsdirektoratet kan etter skriftlig søknad godkjenne andre metoder for ballastvannbehandling enn de som følger av [§ 2](lov/2007-02-16-9/§2), jf. [§ 4](forskrift/2017-09-08-1368/§4), hvis metodene sikrer tilsvarende beskyttelsesnivå for helse, miljø, eiendom og ressurser.
+
+> Endret ved forskrift [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## § 10. Dispensasjon for skip i fast rute
 
@@ -159,28 +153,9 @@ Utenlandske skip eller utenlandske flyttbare innretninger som opererer utelukken
 
 Norske skip og flyttbare innretninger som utelukkende opererer innenfor en annen stats farvann, kan etter samtykke fra den aktuelle staten i samsvar med Internasjonal konvensjon om kontroll og behandling av ballastvann og sedimenter fra skip artikkel 3.2, fritas for kravene i denne forskriften.
 
-## § 13. Innfasing av krav til renseteknologi
+## § 13. (Opphevet)
 
-Skip og flyttbare innretninger bygget 8. september 2017 eller senere skal ha renseteknologi etter [§ 2](forskrift/2017-09-08-1368/§2).
-
-Skip med IOPP-sertifikatet fornyet i perioden fra og med 8. september 2012 til og med 7. september 2014 skal følge renseteknologikravene i [§ 2](forskrift/2017-09-08-1368/§2) fra den andre fornyelsen av IOPP-sertifikatet på eller etter 8. september 2017.
-
-Skip med IOPP-sertifikatet fornyet i perioden fra og med 8. september 2014 til og med 7. september 2017 skal følge renseteknologikravene i [§ 2](forskrift/2017-09-08-1368/§2) fra første fornyelse av IOPP-sertifikatet på eller etter 8. september 2017.
-
-Skip som ikke har krav om IOPP-sertifikat skal følge renseteknologikravene senest 8. september 2024.
-
-Med «bygget» menes i denne forskriften
-
-1. dato for kjølstrekking eller
-2. dato når bygging som kan identifiseres med et bestemt skip begynner, og montering utgjør minst 50 tonn eller 1 % av den beregnede massen av alle konstruksjonsmaterialer, når denne verdien er mindre, eller
-3. dato når skipet gjennomgår en større ombygging, det vil si ombygging
-
-   1. som endrer skipets kapasitet til føre ballastvann med 15 prosent eller mer,
-   2. som endrer skipstypen,
-   3. som er prosjektert til å forlenge skipets levetid med ti år eller mer,
-   4. som medfører andre endringer i skipets ballastvannsystem enn utskifting av komponenter med komponenter av samme slag. Ombygging for å oppfylle bestemmelsene i [§ 3](forskrift/2017-09-08-1368/§3) andre ledd, jf. [§ 3](forskrift/2017-09-08-1368/§3) første ledd anses i denne forskriften ikke å utgjøre en større ombygging.
-
-> Endret ved [forskrift 18 sep 2017 nr. 1411](forskrift/2017-09-18-1411).
+> Endret ved [forskrift 18 sep 2017 nr. 1411](forskrift/2017-09-18-1411), opphevet ved forskrift [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## § 14. Ikrafttredelse
 
