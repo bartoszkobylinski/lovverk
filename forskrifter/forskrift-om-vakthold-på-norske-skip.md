@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1987-07-01"
-last_change_in_force: "2025-06-26"
+last_change_in_force: "2026-11-25"
 last_updated: "2022-02-10"
-xml_hash: "68ac0a63bd1942980a3c7439e846f5975d4257188d348014590e8f68f2dd677d"
+xml_hash: "00f7dc50a7f4b21d796d67dc0a954dec6dc56359cf65c1831f8be07275fc8677"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -181,7 +181,7 @@ Fra samme tid oppheves forskrift om vakthold for dekksavdelingen og maskinavdeli
 
 ## Vedlegg A.
 
-> Endret ved forskrift [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372).
+> Endret ved forskrifter [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ### Kapittel I. Skipsfører – Dekksavdeling
 
@@ -713,7 +713,7 @@ Vakthavende offiser skal ikke overlate vakten til avløsende offiser hvis først
 
 8\.
 
-Avløsende offiser skal ikke overlate vakten til avløsende offiser hvis han har noen som helst grunn til å tro at sistnevnte øyensynlig ikke er i stand til å utføre sine plikter effektivt. Han skal i så fall underrette føreren om dette.
+Avløsende offiser skal av den offiser som blir avløst underrettes om følgende:
 
 8.1.
 
@@ -781,7 +781,7 @@ ingen ytre betingelser eller forhold setter skipet i fare og at offiserens eget 
 
 10\.
 
-Hvis en viktig manøvre er under utførelse på tidspunktet for overlevering av vakten, skal den avsluttes av den offiser som blir avløst med mindre anne ordre gis av føreren.
+Hvis en viktig manøvre er under utførelse på tidspunktet for overlevering av vakten, skal den avsluttes av den offiser som blir avløst med mindre annen ordre gis av føreren.
 
 ### Avholdelse av vakten.
 
