@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2014-09-15"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2026-11-25"
 last_updated: "2021-01-01"
-xml_hash: "76812b9db6e78277c537625feff4031fc3b94768a658090e92f2528ba2306b5c"
+xml_hash: "7fcdb6b3ce44d87ea4074ce8cc547dcf15e462722b5441cbecd897dd247c1c15"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -275,13 +275,13 @@ Forskriften trer i kraft 15. september 2014. Fra samme tidspunkt oppheves [forsk
 
 | *Klasseinndeling etter IMDG/ADR/RID* | *a)* | *b)* |
 | --- | --- | --- |
-|  | *Passasjerskip med åpent roro-dekk* | *Passasjerskip med åpent roro-dekk som fører inntil 12 når ADR-transportenheten plasseres på oppmerket felt for farlig last forut eller akter på fartøyet og det rundt ADR-transportenheten er en sikkerhetssone på minst 3 meter til øvrige kjøretøy* |
+|  | *Passasjerskip med åpent roro-dekk* | *Passasjerskip med åpent roro-dekk som fører inntil 12 passasjerer når ADR-transportenheten plasseres på oppmerket felt for farlig last forut eller akter på fartøyet og det rundt ADR-transportenheten er en sikkerhetssone på minst 3 meter til øvrige kjøretøy* |
 | 1.1A,<br>1.1B, 1.2B, 1.4B<br>1.1C, 1.2C, 1.3C,1.4C,<br>1.1D, 1.2D, 1.4D,<br>1.5D,<br>1.1E, 1.2E, 1.4E,<br>1.1F, 1.2F, 1.4F,<br>1.1G, 1.2G, 1.3G,<br>1.4G,<br>1.6N | Ikke tillatt | Tillatt |
 | 1.2H, 1.3H<br>1.1J, 1.2J, 1.3J | Ikke tillatt | Tillatt når nettomengden av eksplosiver om bord på skipet ikke overstiger 2,5 tonn |
 | 1.1L, 1.2L, 1.3L | Ikke tillatt | Ikke tillatt |
 | 1.4S | Tillatt | Tillatt |
 
-> Endret ved [forskrift 11 des 2015 nr. 1561](forskrift/2015-12-11-1561) (i kraft 1 jan 2016).
+> Endret ved [forskrifter 11 des 2015 nr. 1561](forskrift/2015-12-11-1561) (i kraft 1 jan 2016), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## Vedlegg 2 B
 
