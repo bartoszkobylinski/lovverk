@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2014-09-15"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2026-11-25"
 last_updated: "2024-01-18"
-xml_hash: "58eb56f682fe4e0e19528a03f6ca70e9d6275aff5aac785dc2bf929fad2f2b77"
+xml_hash: "9767b3b0724a742428d4a99e8f8a7a5e8b9edb32b9fffe5e87212d621d51160f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -47,9 +47,9 @@ Lasteskip med bruttotonnasje under 200 skal kunne gi alarmsignal for å kalle al
 
 Lasteskip med bruttotonnasje 200 eller mer og alle passasjerskip skal være utstyrt med et hovedalarmsystem som skal oppfylle kravene i [SOLAS](traktat/1974-11-01-1) regel III/6.4.
 
-Passasjerskip med lengde under 24 meter i innenriksfart unntas kravet i første ledd når alarmsignalet kan gis med skipets fløyte eller sirene.
+Passasjerskip med lengde under 24 meter i innenriksfart unntas kravet i andre ledd når alarmsignalet kan gis med skipets fløyte eller sirene.
 
-> Endret ved [forskrifter 16 des 2014 nr. 1768](forskrift/2014-12-16-1768) (i kraft 1 jan 2015), [16 des 2025 nr. 2652](forskrift/2025-12-16-2652) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 16 des 2014 nr. 1768](forskrift/2014-12-16-1768) (i kraft 1 jan 2015), [16 des 2025 nr. 2652](forskrift/2025-12-16-2652) (i kraft 1 jan 2026), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## § 4. Personvarslingsanlegg
 
@@ -225,7 +225,7 @@ Ved ikrafttredelsen oppheves samtidig
 
 ## SOLAS 74
 
-> Oppdatert med endringer uten kunngjøring i Norsk Lovtidend 27 aug 2015 og 23 okt 2019, endret ved [forskrifter 18 des 2019 nr. 1988](forskrift/2019-12-18-1988) (i kraft 1 jan 2020), [18 des 2023 nr. 2173](forskrift/2023-12-18-2173) (i kraft 1 jan 2024), [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372).
+> Oppdatert med endringer uten kunngjøring i Norsk Lovtidend 27 aug 2015 og 23 okt 2019, endret ved [forskrifter 18 des 2019 nr. 1988](forskrift/2019-12-18-1988) (i kraft 1 jan 2020), [18 des 2023 nr. 2173](forskrift/2023-12-18-2173) (i kraft 1 jan 2024), [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 Nedenfor gjengis Den internasjonale [konvensjon om sikkerhet for menneskeliv til sjøs](traktat/1974-11-01-1), 1974 (SOLAS) kapittel III om redningsredskaper og -arrangementer, slik Sjøfartsdirektoratet tolker denne delen av konvensjonen tatt inn i konsolidert utgave 2020 med endringer til og med IMO-resolusjon MSC.496(105).
 
@@ -1252,7 +1252,7 @@ Alle redningsvester på roro-passasjerskip skal være utstyrt med et lys som opp
 
 32 Det vises til «Recommendation on helicopter landing areas on ro-ro passenger ships» (MSC/Circ.895 som endret ved MSC/Circ.1524) og «Guidelines for approval of helicopter foam fire-fighting appliances» (MSC.1/Circ.1431).
 
-33 Det vises til «Revised guidelines for a structure of an integrated system of contingency planning for shipboard emergencies» (resolusjon A.1078(28) og Corr.1).
+33 Det vises til «Revised guidelines for a structure of an integrated system of contingency planning for shipboard emergencies» (resolusjon A.1072(28) og Corr.1).
 
 ### Regel 30 Øvelser
 
