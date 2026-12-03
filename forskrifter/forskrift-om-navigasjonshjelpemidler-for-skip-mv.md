@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2014-09-15"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2026-11-25"
 last_updated: "2022-07-05"
-xml_hash: "810f44b44de4f91a9c908e57d1fd63c2dbc1006220d3aadb74e5686a805824df"
+xml_hash: "f44305112305ff35a23d35c052a48558ce4bc608d4e961e28dc1a6b852f12112"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -235,9 +235,9 @@ Når styremaskinen har flere kraftenheter som kan brukes samtidig, skal minst to
 
 (5) Skip bygget før 1. juli 2002 som ikke oppfyller første ledd fullt ut, skal i stedet for første ledd oppfylle kravene i vedlegg I.
 
-(6) Kravet om brovaktalarm gjelder ikke for følgende skip i fartsområde 4 eller mindre fartsområder eller skip med bruttotonnasje under 500 i liten kystfart:
+(6) Kravet om brovaktalarm gjelder ikke for skip i fartsområde 4 eller mindre fartsområder eller skip med bruttotonnasje under 500 i liten kystfart, når skipet oppfyller ett av følgende vilkår:
 
-1. passasjerskip som går i fast rute og der overfartstiden ikke overstiger 12 minutter
+1. passasjerskip som går i fast rute og der overfartstiden ikke overstiger 12 minutter.
 2. passasjerskip med kontinuerlig brovakt bestående av minst to personer
 3. skip med passasjersertifikat som fører 12 eller færre passasjerer, og som ikke er hurtiggående fartøy.
 
@@ -249,7 +249,7 @@ Når styremaskinen har flere kraftenheter som kan brukes samtidig, skal minst to
 
 (10) Passasjerskip i innenriksfart med bruttotonnasje under 300, hurtiggående passasjerfartøy med bruttotonnasje under 150 og lasteskip med bruttotonnasje under 300 skal oppfylle kravet om AIS ikke senere enn 1. juli 2023.
 
-> Endret ved forskrift [28 juni 2022 nr. 1234](forskrift/2022-06-28-1234) (i kraft 1 juli 2022).
+> Endret ved forskrifter [28 juni 2022 nr. 1234](forskrift/2022-06-28-1234) (i kraft 1 juli 2022), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ### § 15a. Elektronisk inklinometer eller tilsvarende utstyr
 
