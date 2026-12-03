@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-09-01"
+last_change_in_force: "2026-12-01"
 last_updated: "2025-09-22"
-xml_hash: "2ec95fc7f0106437665958d902b0ab6d109f99317e6cd27fb903b64efa13e54c"
+xml_hash: "6ff00b3ae865638c2feaf54282acf021543337d15a203eed6625b8a4d0c99b68"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -2067,9 +2067,9 @@ En krisehåndteringsenhet som er del av et konsern med forvaltningskapital høye
 
 Finanstilsynet kan bestemme at krav etter annet ledd også skal gjelde for krisehåndteringsenheter i konsern med forvaltningskapital mindre enn 100 milliarder euro, hvor det med rimelig grad av sannsynlighet kan medføre en systemrisiko hvis enheten blir kriserammet (nasjonalt systemkritiske krisehåndteringsenheter).
 
-Finanstilsynet skal vurdere om minstekravet for et foretak som etter krisetiltaksplanen skal avvikles, skal begrenses til kun å bestå av et tapsabsorberingsbeløp etter [§ 20-5](forskrift/2016-12-09-1502/§20-5). I vurderingen skal Finanstilsynet ta hensyn til virkningen på finansiell stabilitet og risikoen for smitte til det øvrige finansielle systemet.
+Finanstilsynet skal som hovedregel ikke fastsette et minstekrav utover tapsabsorberingsbeløpet etter [§ 20-5](forskrift/2016-12-09-1502/§20-5) for et foretak som etter krisetiltaksplanen skal avvikles (avviklingsforetak). Finanstilsynet kan i enkelttilfeller likevel fastsette minstekrav utover tapsabsorberingsbeløpet etter [§ 20-5](forskrift/2016-12-09-1502/§20-5), og skal i vurderingen av om et slikt krav kan rettferdiggjøres ta hensyn til virkningen på finansiell stabilitet, herunder hensynet til innskuddsgarantiordningens finansielle kapasitet og risikoen for smitte til det øvrige finansielle systemet.
 
-> Tilføyd ved forskrift [19 des 2018 nr. 2144](forskrift/2018-12-19-2144) (i kraft 1 jan 2019), endret ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022).
+> Tilføyd ved forskrift [19 des 2018 nr. 2144](forskrift/2018-12-19-2144) (i kraft 1 jan 2019), endret ved forskrifter [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), [30 nov 2026 nr. 2588](forskrift/2026-11-30-2588) (i kraft 1 des 2026).
 
 ### § 20-5. Tapsabsorberingsbeløp
 
@@ -2202,7 +2202,36 @@ Når vilkårene i annet ledd bokstav a og b er oppfylt, kan Finanstilsynet tilla
 
 Ved anvendelse av femte ledd bokstav g skal krisehåndteringsenheten, på anmodning fra Finanstilsynet, sørge for en uavhengig skriftlig og begrunnet juridisk betenkning eller på annen tilfredsstillende måte vise at det ikke finnes juridiske, regulatoriske eller operasjonelle hindringer for å overføre sikkerhet fra krisehåndteringsenheten til det berørte datterforetaket.
 
-> Tilføyd ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), endret ved forskrift [29 aug 2025 nr. 1755](forskrift/2025-08-29-1755).
+For datterforetak kan Finanstilsynet fastsette krav etter første ledd på konsolidert basis dersom
+
+1. datterforetaket oppfyller minst ett av følgende to vilkår
+
+   1. datterforetaket eies direkte av krisehåndteringsenheten, og
+
+      - krisehåndteringsenheten er et holdingforetak etablert i EØS-området
+      - både datterforetak og krisehåndteringsenheten er etablert i samme medlemsstat og medlemmer av samme krisehåndteringskonsern
+      - krisehåndteringsenheten ikke direkte eier andre datterforetak som nevnt i [finansforetaksloven § 20-1](lov/2015-04-10-17/§20-1), og
+      - datterforetaket vil bli uforholdsmessig påvirket av fradrag som kreves etter CRR artikkel 72e (5).
+   2. datterforetaket er gjenstand for
+
+      - pilar 2-krav, jf. [finansforetaksloven § 13-6 syvende ledd annet punktum](lov/2015-04-10-17/§13-6/ledd/7/setning/2)
+      - kombinert bufferkrav, jf. [finansforetaksloven § 14-3](lov/2015-04-10-17/§14-3) på konsolidert basis.
+2. etterlevelse av krav etter [finansforetaksloven § 20-9](lov/2015-04-10-17/§20-9) på konsolidert basis ikke i vesentlig grad negativt påvirker krisehåndterbarheten i krisehåndteringskonsernet, eller nedskriving eller konvertering av ansvarlig kapital etter [finansforetaksloven § 20-14](lov/2015-04-10-17/§20-14) eiet av det relevante datterforetaket eller andre foretak i krisehåndteringskonsernet.
+
+Når et foretak som nevnt i første ledd oppfyller krav etter [finansforetaksloven § 20-9](lov/2015-04-10-17/§20-9) på konsolidert basis, skal den ansvarlige kapitalen inkludere:
+
+1. forpliktelser utstedt til og kjøpt av krisehåndteringsenheten, enten direkte eller indirekte gjennom andre foretak i krisehåndteringskonsernet som ikke er omfattet av konsolideringen som gjelder foretaket som oppfyller kravet etter [finansforetaksloven § 20-9](lov/2015-04-10-17/§20-9)
+2. forpliktelser utstedt til en eksisterende aksjeeier som ikke er del av samme krisehåndteringskonsern.
+
+Forpliktelser som nevnt i syvende ledd bokstav a og b skal likevel ikke overstige et beløp tilsvarende resultatet av å trekke følgende poster fra datterforetakets krav etter [finansforetaksloven § 20-9](lov/2015-04-10-17/§20-9):
+
+1. forpliktelser utstedt til og kjøpt av foretaket som oppfyller kravet etter [finansforetaksloven § 20-9](lov/2015-04-10-17/§20-9) på konsolidert basis, enten direkte eller indirekte gjennom andre foretak i krisehåndteringskonsernet som er omfattet av konsolideringen som gjelder foretaket
+2. egenkapital som er
+
+   - ren kjernekapital, eller
+   - annen egenkapital som er utstedt til og kjøpt av foretak som ikke er omfattet av det samme krisehåndteringskonsernet så lenge nedskriving eller konvertering etter [finansforetaksloven § 20-14](lov/2015-04-10-17/§20-14) ikke påvirker krisehåndteringsenhetens kontroll over datterforetaket.
+
+> Tilføyd ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), endret ved forskrifter [29 aug 2025 nr. 1755](forskrift/2025-08-29-1755), [30 nov 2026 nr. 2588](forskrift/2026-11-30-2588) (i kraft 1 des 2026).
 
 ### § 20-7ca. Minstekrav til summen av ansvarlig kapital og konvertibel gjeld for globalt systemviktige foretak
 
@@ -2484,7 +2513,7 @@ Garantiordningen skal ikke dekke mer enn 90 prosent av hvert enkelt krav. Krav e
 
 Garantiordningen skal ikke dekke forsikringskrav utover 20 millioner kroner for hvert krav for hver sikret for hvert skadetilfelle, jf. [lov 16. juni 1989 nr. 69](lov/1989-06-16-69) om forsikringsavtaler [§ 1-2](lov/1989-06-16-69/§1-2) bokstav c første punktum.
 
-> Endret ved forskrifter [19 des 2018 nr. 2144](forskrift/2018-12-19-2144) (i kraft 1 jan 2019, tidligere § 20-1), [15 des 2021 nr. 3607](forskrift/2021-12-15-3607) (i kraft 1 jan 2022).
+> Endret ved forskrifter [19 des 2018 nr. 2144](forskrift/2018-12-19-2144) (i kraft 1 jan 2019, tidligere § 20-1), [15 des 2021 nr. 3607](forskrift/2021-12-15-3607) (i kraft 1 jan 2022). **Endres** ved forskrift [30 nov 2026 nr. 2590](forskrift/2026-11-30-2590) (i kraft 1 jan 2027).
 
 ### § 20A-2. Medlemskap i garantiordningen for skadeforsikring
 
