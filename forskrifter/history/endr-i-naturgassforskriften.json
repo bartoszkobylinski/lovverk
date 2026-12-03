@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261118-2585",
+  "events": [
+    {
+      "commit": "055e331",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 47,
+      "lines_removed": 0,
+      "subject": "add(forskrift): endr-i-naturgassforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-naturgassforskriften"
+}

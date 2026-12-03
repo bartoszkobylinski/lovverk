@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-bygging-utrustning-og-drift-av-skip-i-territorialfarvannet-ved-svalbard — Change history
 
-_3 events; doc_id `sf-20190607-0710`._
+_4 events; doc_id `sf-20190607-0710`._
+
+## 2026-12-03 — Content updated
+Lines: +6 -4.
+Subject: `update(forskrift): forskrift-om-bygging-utrustning-og-drift-av-skip-i-territorialfarvannet-ved-svalbard`
+Commit: `c485ef4`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

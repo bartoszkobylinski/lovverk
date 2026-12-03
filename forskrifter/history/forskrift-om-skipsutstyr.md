@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-skipsutstyr — Change history
 
-_5 events; doc_id `sf-20160830-1042`._
+_6 events; doc_id `sf-20160830-1042`._
+
+## 2026-12-03 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-skipsutstyr`
+Commit: `cff89fb`.
 
 ## 2026-09-04 — Content updated
 Lines: +7 -7.

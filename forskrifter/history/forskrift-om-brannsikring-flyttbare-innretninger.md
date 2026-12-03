@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-brannsikring-flyttbare-innretninger — Change history
 
-_4 events; doc_id `sf-19840131-0227`._
+_5 events; doc_id `sf-19840131-0227`._
+
+## 2026-12-03 — Content updated
+Lines: +9 -9.
+Subject: `update(forskrift): forskrift-om-brannsikring-flyttbare-innretninger`
+Commit: `e413aeb`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # brann-og-redningsvesenforskriften — Change history
 
-_3 events; doc_id `sf-20210915-2755`._
+_4 events; doc_id `sf-20210915-2755`._
+
+## 2026-12-03 — Content updated
+Lines: +76 -35.
+Subject: `update(forskrift): brann-og-redningsvesenforskriften`
+Commit: `fd9e19c`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

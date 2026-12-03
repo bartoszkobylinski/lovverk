@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # finansforetaksforskriften — Change history
 
-_9 events; doc_id `sf-20161209-1502`._
+_10 events; doc_id `sf-20161209-1502`._
+
+## 2026-12-03 — Content updated
+Lines: +36 -7.
+Subject: `update(forskrift): finansforetaksforskriften`
+Commit: `29ce320`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

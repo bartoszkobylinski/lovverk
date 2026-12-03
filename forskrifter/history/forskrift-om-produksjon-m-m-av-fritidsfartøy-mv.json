@@ -2,6 +2,16 @@
   "doc_id": "sf-20160115-0035",
   "events": [
     {
+      "commit": "c80b0a7",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): forskrift-om-produksjon-m-m-av-fritidsfartøy-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "8c82105",
       "date": "2026-11-05",
       "from_path": null,

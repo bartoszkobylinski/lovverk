@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-redningsredskaper-på-skip — Change history
 
-_4 events; doc_id `sf-20140701-1019`._
+_5 events; doc_id `sf-20140701-1019`._
+
+## 2026-12-03 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): forskrift-om-redningsredskaper-på-skip`
+Commit: `830391c`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

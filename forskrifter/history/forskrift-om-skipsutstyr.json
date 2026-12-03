@@ -2,6 +2,16 @@
   "doc_id": "sf-20160830-1042",
   "events": [
     {
+      "commit": "cff89fb",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): forskrift-om-skipsutstyr",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "d2876f0",
       "date": "2026-09-04",
       "from_path": null,

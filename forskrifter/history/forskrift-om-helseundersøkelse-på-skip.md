@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-helseundersøkelse-på-skip — Change history
 
-_3 events; doc_id `sf-20140605-0805`._
+_4 events; doc_id `sf-20140605-0805`._
+
+## 2026-12-03 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-helseundersøkelse-på-skip`
+Commit: `32b0e62`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

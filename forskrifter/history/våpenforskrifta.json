@@ -2,6 +2,16 @@
   "doc_id": "sf-20210507-1452",
   "events": [
     {
+      "commit": "94248a0",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 7,
+      "subject": "update(forskrift): våpenforskrifta",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "5a56eea",
       "date": "2026-07-07",
       "from_path": null,

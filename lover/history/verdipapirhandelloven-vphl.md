@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # verdipapirhandelloven-vphl — Change history
 
-_7 events; doc_id `nl-20070629-075`._
+_8 events; doc_id `nl-20070629-075`._
+
+## 2026-12-03 — Content updated
+Lines: +33 -33.
+Subject: `update(lov): verdipapirhandelloven-vphl`
+Commit: `b92a5da`.
 
 ## 2026-08-01 — Content updated
 Lines: +8 -7.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-vakthold-på-norske-skip — Change history
 
-_3 events; doc_id `sf-19870630-0580`._
+_4 events; doc_id `sf-19870630-0580`._
+
+## 2026-12-03 — Content updated
+Lines: +6 -6.
+Subject: `update(forskrift): forskrift-om-vakthold-på-norske-skip`
+Commit: `d51ffe9`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

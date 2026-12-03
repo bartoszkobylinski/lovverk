@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261127-2562",
+  "events": [
+    {
+      "commit": "db465f9",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 25,
+      "lines_removed": 0,
+      "path": "forskrifter/overføring-av-forvaltningsansvaret-for-ansvarlig-myndighets-oppgaver-etter-artikkel-5-og-17-for-autorisering-av-cbam-deklaranter-i-forordning-2023-956-fra-klima-og-miljødepartementet-til.md",
+      "subject": "add(forskrift): overføring-av-forvaltningsansvaret-for-ansvarlig-myndighets-oppgaver-etter-artikkel-5-og-17-for-autorisering-av-cbam-deklaranter-i-forordning-2023-956-fra-klima-og-miljødepartementet-til",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

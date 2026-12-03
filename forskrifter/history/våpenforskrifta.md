@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # våpenforskrifta — Change history
 
-_6 events; doc_id `sf-20210507-1452`._
+_7 events; doc_id `sf-20210507-1452`._
+
+## 2026-12-03 — Content updated
+Lines: +8 -7.
+Subject: `update(forskrift): våpenforskrifta`
+Commit: `94248a0`.
 
 ## 2026-07-07 — Content updated
 Lines: +5 -5.

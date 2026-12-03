@@ -1,0 +1,50 @@
+{
+  "doc_id": "nl-20160617-030",
+  "events": [
+    {
+      "commit": "de81860",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/lov-om-eøs-finanstilsyn.md",
+      "subject": "update(lov): lov-om-eøs-finanstilsyn",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 1,
+      "path": "lover/lov-om-eøs-finanstilsyn.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-20160617-030.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/lov-om-eøs-finanstilsyn.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/lov-om-eøs-finanstilsyn.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 107,
+      "lines_removed": 0,
+      "path": "lover/nl-20160617-030.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

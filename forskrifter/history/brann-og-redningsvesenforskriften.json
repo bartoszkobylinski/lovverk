@@ -2,6 +2,16 @@
   "doc_id": "sf-20210915-2755",
   "events": [
     {
+      "commit": "fd9e19c",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 76,
+      "lines_removed": 35,
+      "subject": "update(forskrift): brann-og-redningsvesenforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

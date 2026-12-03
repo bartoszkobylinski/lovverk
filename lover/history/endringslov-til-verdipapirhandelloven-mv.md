@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-verdipapirhandelloven-mv — Change history
 
-_5 events; doc_id `nl-20260206-003`._
+_6 events; doc_id `nl-20260206-003`._
+
+## 2026-12-03 — Content updated
+Lines: +6 -4.
+Subject: `update(lov): endringslov-til-verdipapirhandelloven-mv`
+Commit: `5ea330a`.
 
 ## 2026-10-13 — Content updated
 Lines: +10 -11.

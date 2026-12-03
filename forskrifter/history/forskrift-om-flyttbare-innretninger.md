@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-flyttbare-innretninger — Change history
 
-_4 events; doc_id `sf-19870904-0856`._
+_5 events; doc_id `sf-19870904-0856`._
+
+## 2026-12-03 — Content updated
+Lines: +15 -11.
+Subject: `update(forskrift): forskrift-om-flyttbare-innretninger`
+Commit: `84557f7`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

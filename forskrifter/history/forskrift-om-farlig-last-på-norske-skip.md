@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-farlig-last-på-norske-skip — Change history
 
-_4 events; doc_id `sf-20140701-0944`._
+_5 events; doc_id `sf-20140701-0944`._
+
+## 2026-12-03 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-farlig-last-på-norske-skip`
+Commit: `b7b6d05`.
 
 ## 2026-07-01 — Content updated
 Lines: +5 -5.

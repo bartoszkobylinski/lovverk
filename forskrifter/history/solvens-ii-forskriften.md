@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # solvens-ii-forskriften — Change history
 
-_6 events; doc_id `sf-20150825-0999`._
+_7 events; doc_id `sf-20150825-0999`._
+
+## 2026-12-03 — Content updated
+Lines: +10 -6.
+Subject: `update(forskrift): solvens-ii-forskriften`
+Commit: `8d20235`.
 
 ## 2026-10-02 — Content updated
 Lines: +2 -2.

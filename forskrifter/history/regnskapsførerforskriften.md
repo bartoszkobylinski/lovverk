@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # regnskapsførerforskriften — Change history
 
-_3 events; doc_id `sf-20221216-2270`._
+_4 events; doc_id `sf-20221216-2270`._
+
+## 2026-12-03 — Content updated
+Lines: +4 -2.
+Subject: `update(forskrift): regnskapsførerforskriften`
+Commit: `221ba67`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

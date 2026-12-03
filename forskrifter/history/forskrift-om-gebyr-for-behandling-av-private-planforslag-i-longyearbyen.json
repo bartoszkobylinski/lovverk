@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261118-2552",
+  "events": [
+    {
+      "commit": "9ecc868",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 111,
+      "lines_removed": 0,
+      "subject": "add(forskrift): forskrift-om-gebyr-for-behandling-av-private-planforslag-i-longyearbyen",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-gebyr-for-behandling-av-private-planforslag-i-longyearbyen"
+}

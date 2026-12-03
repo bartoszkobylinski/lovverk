@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-regulering-av-fisket-etter-torsk-hyse-og-sei-nord-for-62-grader-nord-i-2026 — Change history
 
-_11 events; doc_id `sf-20251219-2826`._
+_12 events; doc_id `sf-20251219-2826`._
+
+## 2026-12-03 — Content updated
+Lines: +27 -25.
+Subject: `update(forskrift): forskrift-om-regulering-av-fisket-etter-torsk-hyse-og-sei-nord-for-62-grader-nord-i-2026`
+Commit: `3384813`.
 
 ## 2026-10-29 — Content updated
 Lines: +6 -4.

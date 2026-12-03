@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-ballastvannbehandling-på-skip-mv — Change history
 
-_3 events; doc_id `sf-20170908-1368`._
+_4 events; doc_id `sf-20170908-1368`._
+
+## 2026-12-03 — Content updated
+Lines: +16 -41.
+Subject: `update(forskrift): forskrift-om-ballastvannbehandling-på-skip-mv`
+Commit: `6867f58`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

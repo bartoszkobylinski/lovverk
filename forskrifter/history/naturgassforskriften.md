@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # naturgassforskriften — Change history
 
-_3 events; doc_id `sf-20031114-1342`._
+_4 events; doc_id `sf-20031114-1342`._
+
+## 2026-12-03 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): naturgassforskriften`
+Commit: `49414f3`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

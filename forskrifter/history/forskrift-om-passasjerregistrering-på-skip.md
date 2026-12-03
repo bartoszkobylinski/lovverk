@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-passasjerregistrering-på-skip — Change history
 
-_3 events; doc_id `sf-19990906-1047`._
+_4 events; doc_id `sf-19990906-1047`._
+
+## 2026-12-03 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-passasjerregistrering-på-skip`
+Commit: `3225bd0`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261201-2595",
+  "events": [
+    {
+      "commit": "a579c79",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 41,
+      "lines_removed": 0,
+      "path": "forskrifter/endr-i-innkrevingsforskriften.md",
+      "subject": "add(forskrift): endr-i-innkrevingsforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

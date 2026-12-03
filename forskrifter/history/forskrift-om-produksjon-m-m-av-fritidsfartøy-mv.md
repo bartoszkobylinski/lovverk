@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-produksjon-m-m-av-fritidsfartøy-mv — Change history
 
-_6 events; doc_id `sf-20160115-0035`._
+_7 events; doc_id `sf-20160115-0035`._
+
+## 2026-12-03 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-produksjon-m-m-av-fritidsfartøy-mv`
+Commit: `c80b0a7`.
 
 ## 2026-11-05 — Content updated
 Lines: +2 -2.

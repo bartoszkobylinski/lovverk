@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Sentrale forskrifter
 
-_5171 current documents_
+_5168 current documents_
 
 - [12-pax-forskriften](12-pax-forskriften.md) — Forskrift om fartøy under 24 meter som fører 12 eller færre passasjerer
 - [a-kriminformasjonsforskriften](a-kriminformasjonsforskriften.md) — Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)
@@ -96,6 +96,7 @@ _5171 current documents_
 - [byggevareforskriften-dok](byggevareforskriften-dok.md) — Forskrift om omsetning og dokumentasjon av produkter til byggverk
 - [byggherreforskriften](byggherreforskriften.md) — Forskrift om sikkerhet, helse og arbeidsmiljø på bygge- eller anleggsplasser (byggherreforskriften)
 - [byggteknisk-forskrift-tek17](byggteknisk-forskrift-tek17.md) — Forskrift om tekniske krav til byggverk (Byggteknisk forskrift)
+- [cbam-forskriften](cbam-forskriften.md) — Forskrift om justering av karbonpris ved import av varer til EØS (CBAM-forskriften)
 - [cites-forskriften](cites-forskriften.md) — Forskrift om innførsel, utførsel, besittelse mv. av truede arter av vill fauna og flora (CITES-forskriften)
 - [clp-forskriften](clp-forskriften.md) — Forskrift om klassifisering, merking og emballering av stoffer og stoffblandinger (CLP-forskriften)
 - [cold-response-soneforskrift](cold-response-soneforskrift.md) — Forskrift om krav for å beskytte fiske-, dyre- og plantehelse i forbindelse med militærøvelse Cold Response 2026 (Cold Response-soneforskrift)
@@ -1267,6 +1268,7 @@ _5171 current documents_
 - [ekomforskriften](ekomforskriften.md) — Forskrift om elektroniske kommunikasjonsnett og elektroniske kommunikasjonstjenester (ekomforskriften)
 - [eksamensreglement-for-hlb](eksamensreglement-for-hlb.md) — Eksamensreglement for Høgskulen for landbruk og bygdenæringar BA
 - [eksplosivforskriften](eksplosivforskriften.md) — Forskrift om sivil håndtering av eksplosjonsfarlige stoffer (eksplosivforskriften)
+- [eksportkontrollforskriften-ekf](eksportkontrollforskriften-ekf.md) — Forskrift om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester
 - [ekstraksjonsmiddelforskriften](ekstraksjonsmiddelforskriften.md) — Forskrift om ekstraksjonsmidler til fremstilling av næringsmidler
 - [ekvivalensforskriften](ekvivalensforskriften.md) — Forskrift om særskilte forenklede importvilkår fastsatt i ekvivalensavtaler
 - [elsam-forskriften](elsam-forskriften.md) — Forskrift om elektronisk kommunikasjon med domstolene
@@ -1281,6 +1283,7 @@ _5171 current documents_
 - [endr-i-dyreimportforskriften](endr-i-dyreimportforskriften.md) — Forskrift om endring i dyreimportforskriften for å gjennomføre endringer av tredjelandslista, forordning (EU) 2026/2503
 - [endr-i-eu-gjødselvareforskriften](endr-i-eu-gjødselvareforskriften.md) — Forskrift om endring i forskrift om EU-gjødselvarer
 - [endr-i-fastlegeforskriften](endr-i-fastlegeforskriften.md) — Forskrift om endring i forskrift om fastlegeordning i kommunene
+- [endr-i-finansforetaksforskriften](endr-i-finansforetaksforskriften.md) — Forskrift om endring i forskrift om finansforetak og finanskonsern (finansforetaksforskriften)
 - [endr-i-forordning-om-den-europeiske-banktilsynsmyndighet-om-lokalisering-av-tilsynsmyndigheten](endr-i-forordning-om-den-europeiske-banktilsynsmyndighet-om-lokalisering-av-tilsynsmyndigheten.md) — Forskrift om endring i forordning om Den europeiske banktilsynsmyndighet om lokalisering av tilsynsmyndigheten
 - [endr-i-forskr-om-flyttbare-innretninger](endr-i-forskr-om-flyttbare-innretninger.md) — Forskrift om endring i forskrift for flyttbare innretninger med produksjonstekniske installasjoner og utstyr.
 - [endr-i-forskr-til-petroleumsvirksomhetsloven](endr-i-forskr-til-petroleumsvirksomhetsloven.md) — Forskrift om endring i forskrift til lov om petroleumsvirksomhet.
@@ -1296,26 +1299,25 @@ _5171 current documents_
 - [endr-i-førerkortforskriften](endr-i-førerkortforskriften.md) — Forskrift om endring i forskrift om førerkort m.m. (førerkortforskriften)
 - [endr-i-høstingsforskriften](endr-i-høstingsforskriften.md) — Forskrift om endring i forskrift om gjennomføring av fiske, fangst og høsting av viltlevende marine ressurser
 - [endr-i-ikrafttredelse-av-lov-2012-5](endr-i-ikrafttredelse-av-lov-2012-5.md) — Vedtak om endring i vedtak 20. januar 2012 nr. 37 om ikrafttredelse av lov 20. januar 2012 nr. 5 om endringer i utlendingsloven m.m. (høring av barn mv.)
+- [endr-i-innkrevingsforskriften](endr-i-innkrevingsforskriften.md) — Forskrift om endring i innkrevingsforskriften
 - [endr-i-integreringsforskriften](endr-i-integreringsforskriften.md) — Forskrift om endring i integreringsforskriften
 - [endr-i-klareringsforskriften](endr-i-klareringsforskriften.md) — Forskrift om endring i forskrift om sikkerhetsklarering og annen klarering (klareringsforskriften)
 - [endr-i-kostra-forskriften](endr-i-kostra-forskriften.md) — Forskrift om endring i forskrift om rapportering fra kommuner og fylkeskommuner mv.
 - [endr-i-kringkastingsforskriften](endr-i-kringkastingsforskriften.md) — Forskrift om endring i forskrift 28. februar 1997 nr. 153 om kringkasting og audiovisuelle bestillingstjenester mv.
 - [endr-i-landingsforskriften](endr-i-landingsforskriften.md) — Forskrift om endring av forskrift om landings- og sluttseddel (landingsforskriften)
-- [endr-i-leketøyforskriften](endr-i-leketøyforskriften.md) — Forskrift om endring i forskrift om sikkerhet ved leketøy (leketøyforskriften)
 - [endr-i-medisinsk-fødselsregisterforskriften](endr-i-medisinsk-fødselsregisterforskriften.md) — Forskrift om endringer i forskrift 21. desember 2001 nr. 1483 om innsamling og behandling av helseopplysninger i Medisinsk fødselsregister
 - [endr-i-merverdiavgiftsforskriften](endr-i-merverdiavgiftsforskriften.md) — Forskrift om endring i merverdiavgiftsforskriften
 - [endr-i-merverdiavgiftsforskriften-2026](endr-i-merverdiavgiftsforskriften-2026.md) — Forskrift om endring i merverdiavgiftsforskriften
+- [endr-i-naturgassforskriften](endr-i-naturgassforskriften.md) — Forskrift om endring i forskrift til lov om felles regler for det indre marked for naturgass (naturgassforskriften)
 - [endr-i-pasientreiseforskriften](endr-i-pasientreiseforskriften.md) — Forskrift om endring i forskrift om pasienters, ledsageres og pårørendes rett til dekning av utgifter ved reise til helsetjenester (pasientreiseforskriften)
 - [endr-i-personopplysningsforskriften](endr-i-personopplysningsforskriften.md) — Forskrift om endringer i personopplysningsforskriften
 - [endr-i-politiregisterforskriften](endr-i-politiregisterforskriften.md) — Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten
 - [endr-i-produktforskriften](endr-i-produktforskriften.md) — Forskrift om endring i forskrift om begrensning i bruk av helse- og miljøfarlige kjemikalier og andre produkter (forbud mot visse kvikksølvtilsatte produkter)
+- [endr-i-regnskapsførerforskriften](endr-i-regnskapsførerforskriften.md) — Forskrift om endring i forskrift til lov om regnskapsførere (regnskapsførerforskriften)
 - [endr-i-reseptformidlerforskriften](endr-i-reseptformidlerforskriften.md) — Forskrift om endringer i forskrift 21. desember 2007 nr. 1610 om behandling av helseopplysninger i nasjonal database for elektroniske resepter (Reseptformidlerforskriften)
-- [endr-i-rettsgebyrforskriften](endr-i-rettsgebyrforskriften.md) — Forskrift om endring i rettsgebyrforskriften
 - [endr-i-skattebetalingsforskriften](endr-i-skattebetalingsforskriften.md) — Forskrift om endring i skattebetalingsforskriften
 - [endr-i-strålevernforskriften](endr-i-strålevernforskriften.md) — Forskrift om endring i forskrift om strålevern og bruk av stråling (strålevernforskriften)
-- [endr-i-taubaneforskriften](endr-i-taubaneforskriften.md) — Forskrift om endring i forskrift om taubaner (taubaneforskriften)
 - [endr-i-tollavgiftsforskriften-2026](endr-i-tollavgiftsforskriften-2026.md) — Forskrift om endring i forskrift om tollavgift (tollavgiftsforskriften)
-- [endr-i-trafikklærerforskriften](endr-i-trafikklærerforskriften.md) — Forskrift om endring i forskrift om krav til utdanning, etterutdanning og godkjenning av trafikklærere (trafikklærerforskriften)
 - [endr-i-trafikkopplæringsforskriften](endr-i-trafikkopplæringsforskriften.md) — Forskrift om endring i forskrift om trafikkopplæring og førerprøve m.m. (trafikkopplæringsforskriften)
 - [endr-i-utlendingsforskriften](endr-i-utlendingsforskriften.md) — Forskrift om endringer i utlendingsforskriften (avvikling av au pair-ordningen)
 - [endr-i-utlendingsforskriften-2](endr-i-utlendingsforskriften-2.md) — Forskrift om endring i utlendingsforskriften (forenkling av fireårskravet og melding om adresseendring mv.)
@@ -1323,14 +1325,7 @@ _5171 current documents_
 - [endr-i-vareførselsforskriften](endr-i-vareførselsforskriften.md) — Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)
 - [endr-i-vareførselsforskriften-2](endr-i-vareførselsforskriften-2.md) — Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)
 - [endr-i-vareførselsforskriften-3](endr-i-vareførselsforskriften-3.md) — Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)
-- [endr-i-veglister-12-100-spesialtransport](endr-i-veglister-12-100-spesialtransport.md) — Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger
-- [endr-i-veglister-12-65-mobilkran-m-m](endr-i-veglister-12-65-mobilkran-m-m.md) — Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger
-- [endr-i-veglister-modulvogntog](endr-i-veglister-modulvogntog.md) — Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger
-- [endr-i-veglister-normaltransport](endr-i-veglister-normaltransport.md) — Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger
-- [endr-i-veglister-spesialtransport](endr-i-veglister-spesialtransport.md) — Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger
-- [endr-i-veglister-tømmertransport](endr-i-veglister-tømmertransport.md) — Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger
 - [endr-i-yrkessjåførforskriften](endr-i-yrkessjåførforskriften.md) — Forskrift om endring i forskrift om grunnutdanning og etterutdanning for yrkessjåfører (yrkessjåførforskriften)
-- [endr-i-yrkestransportforskriften](endr-i-yrkestransportforskriften.md) — Forskrift om endring i forskrift om yrkestransport med motorvogn og fartøy (yrkestransportforskriften)
 - [endr-i-yrkestransportforskriften-overgangsbestemmelser](endr-i-yrkestransportforskriften-overgangsbestemmelser.md) — Forskrift om endring i forskrift om yrkestransport med motorvogn og fartøy (yrkestransportforskriften)
 - [endr-i-økonomiforskrift-til-barnehageloven](endr-i-økonomiforskrift-til-barnehageloven.md) — Forskrift om endring i forskrift om regnskapsplikt mv. for private barnehager (økonomiforskrift til barnehageloven)
 - [endr-regulering-av-fiskeeksport-delegering](endr-regulering-av-fiskeeksport-delegering.md) — Forskrift om endring i forskrift om regulering av eksporten av fisk og fiskevarer.
@@ -1909,7 +1904,6 @@ _5171 current documents_
 - [forskrift-om-eksigible-gjeldsbrev](forskrift-om-eksigible-gjeldsbrev.md) — Forskrift om bekreftelse av underskrift på eksigible gjeldsbrev.
 - [forskrift-om-eksplosiver-på-svalbard](forskrift-om-eksplosiver-på-svalbard.md) — Ikrafttredelse av lov av 14. juni 1974 nr. 39 om eksplosive varer for Svalbard med endringsbestemmelser.
 - [forskrift-om-eksport-av-fisk-fiskevarer-og-marine-produkter](forskrift-om-eksport-av-fisk-fiskevarer-og-marine-produkter.md) — Forskrift om regulering av eksporten av fisk, fiskevarer og marine produkter
-- [forskrift-om-eksport-av-forsvarsmateriell-mv](forskrift-om-eksport-av-forsvarsmateriell-mv.md) — Forskrift om eksport av forsvarsmateriell, flerbruksvarer, teknologi og tjenester
 - [forskrift-om-eksport-av-luftfartøy-mv](forskrift-om-eksport-av-luftfartøy-mv.md) — Forskrift om eksport av luftfartøy, flymotor og flypropell
 - [forskrift-om-ekstraordinære-tiltak-i-fisket-etter-anadrome-laksefisk-i-vassdrag-og-sjøområder-i-2026](forskrift-om-ekstraordinære-tiltak-i-fisket-etter-anadrome-laksefisk-i-vassdrag-og-sjøområder-i-2026.md) — Forskrift om ekstraordinære tiltak i fisket etter anadrome laksefisk i vassdrag og sjøområder i 2026
 - [forskrift-om-ekstrautbetaling-av-produksjonstilskudd-i-2022](forskrift-om-ekstrautbetaling-av-produksjonstilskudd-i-2022.md) — Forskrift om ekstrautbetaling av produksjonstilskudd i 2022
@@ -1938,16 +1932,15 @@ _5171 current documents_
 - [forskrift-om-endring-av-motorvogners-avgiftsmessige-status](forskrift-om-endring-av-motorvogners-avgiftsmessige-status.md) — Forskrift om endring av motorvogners avgiftsmessige status
 - [forskrift-om-endring-av-rettskriving-m-v](forskrift-om-endring-av-rettskriving-m-v.md) — Forskrift om endring av rettskriving og læreboknormal
 - [forskrift-om-endring-i-bokføringsforskriften](forskrift-om-endring-i-bokføringsforskriften.md) — Forskrift om endring i bokføringsforskriften
-- [forskrift-om-endring-i-ers-forskriften-og-opphevelse-av-forskrift-om-kystfiskeappen](forskrift-om-endring-i-ers-forskriften-og-opphevelse-av-forskrift-om-kystfiskeappen.md) — Forskrift om endring i ERS-forskriften og opphevelse av forskrift om kystfiskeappen
 - [forskrift-om-endring-i-forskrift-25-april-2025-nr-684-om-forbud-mot-markedsføring-av-visse-næringsmidler-særlig-rettet-mot-barn](forskrift-om-endring-i-forskrift-25-april-2025-nr-684-om-forbud-mot-markedsføring-av-visse-næringsmidler-særlig-rettet-mot-barn.md) — Forskrift om endring i forskrift 25. april 2025 nr. 684 om forbud mot markedsføring av visse næringsmidler særlig rettet mot barn
 - [forskrift-om-endring-i-forskrift-om-adopsjon](forskrift-om-endring-i-forskrift-om-adopsjon.md) — Forskrift om endring i forskrift om adopsjon
-- [forskrift-om-endring-i-forskrift-om-bruk-av-kjøretøy](forskrift-om-endring-i-forskrift-om-bruk-av-kjøretøy.md) — Forskrift om endring i forskrift om bruk av kjøretøy
 - [forskrift-om-endring-i-forskrift-om-bruk-av-personlig-verneutstyr-under-kjøring-med-motorvogn](forskrift-om-endring-i-forskrift-om-bruk-av-personlig-verneutstyr-under-kjøring-med-motorvogn.md) — Forskrift om endring i forskrift om bruk av personlig verneutstyr under kjøring med motorvogn
 - [forskrift-om-endring-i-forskrift-om-bustøtte](forskrift-om-endring-i-forskrift-om-bustøtte.md) — Forskrift om endring i forskrift om bustøtte
+- [forskrift-om-endring-i-forskrift-om-bygging-av-flyttbare-innretninger-forskrift-om-risikoanalyse-for-flyttbare-innretninger-og-forskrift-om-sikringstiltak-mot-brann-og-eksplosjon-på-flyttbare](forskrift-om-endring-i-forskrift-om-bygging-av-flyttbare-innretninger-forskrift-om-risikoanalyse-for-flyttbare-innretninger-og-forskrift-om-sikringstiltak-mot-brann-og-eksplosjon-på-flyttbare.md) — Forskrift om endring i forskrift om bygging av flyttbare innretninger, forskrift om risikoanalyse for flyttbare innretninger og forskrift om sikringstiltak mot brann og eksplosjon på flyttbare innretninger
+- [forskrift-om-endring-i-forskrift-om-elsertifikater](forskrift-om-endring-i-forskrift-om-elsertifikater.md) — Forskrift om endring i forskrift om elsertifikater
 - [forskrift-om-endring-i-forskrift-om-fartsskriververksteder](forskrift-om-endring-i-forskrift-om-fartsskriververksteder.md) — Forskrift om endring i forskrift om fartsskriververksteder
 - [forskrift-om-endring-i-forskrift-om-fiske-etter-anadrome-laksefisk-i-sjøen](forskrift-om-endring-i-forskrift-om-fiske-etter-anadrome-laksefisk-i-sjøen.md) — Forskrift om endring i forskrift om fiske etter anadrome laksefisk i sjøen
 - [forskrift-om-endring-i-forskrift-om-fosterhjem](forskrift-om-endring-i-forskrift-om-fosterhjem.md) — Forskrift om endring i forskrift om fosterhjem
-- [forskrift-om-endring-i-forskrift-om-graden-philosophiae-doctor-ved-handelshøyskolen-bi](forskrift-om-endring-i-forskrift-om-graden-philosophiae-doctor-ved-handelshøyskolen-bi.md) — Forskrift om endring i forskrift om graden philosophiae doctor (ph.d.) ved Handelshøyskolen BI
 - [forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen](forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen.md) — Forskrift om endring i forskrift om håndtering av brannfarlig, reaksjonsfarlig og trykksatt stoff samt utstyr og anlegg som benyttes ved håndteringen (forskrift om håndtering av farlig stoff)
 - [forskrift-om-endring-i-forskrift-om-høyere-yrkesfaglig-utdanning](forskrift-om-endring-i-forskrift-om-høyere-yrkesfaglig-utdanning.md) — Forskrift om endring i forskrift om høyere yrkesfaglig utdanning
 - [forskrift-om-endring-i-forskrift-om-innhold-i-og-merking-og-utforming-av-tobakksvarer-mv](forskrift-om-endring-i-forskrift-om-innhold-i-og-merking-og-utforming-av-tobakksvarer-mv.md) — Forskrift om endring i forskrift om innhold i og merking og utforming av tobakksvarer mv.
@@ -2256,6 +2249,7 @@ _5171 current documents_
 - [forskrift-om-garantitillegg-i-pensjonen](forskrift-om-garantitillegg-i-pensjonen.md) — Forskrift om garantitillegg for å hindre nedgang i samlet pensjon etter samordningsloven
 - [forskrift-om-gassapparater](forskrift-om-gassapparater.md) — Forskrift om gassapparater
 - [forskrift-om-gebyr-etter-dyrevelferdsloven](forskrift-om-gebyr-etter-dyrevelferdsloven.md) — Forskrift om overtredelsesgebyr etter dyrevelferdsloven
+- [forskrift-om-gebyr-for-behandling-av-private-planforslag-i-longyearbyen](forskrift-om-gebyr-for-behandling-av-private-planforslag-i-longyearbyen.md) — Forskrift om gebyr for behandling av private planforslag i Longyearbyen
 - [forskrift-om-gebyr-for-bidragsfastsettelse](forskrift-om-gebyr-for-bidragsfastsettelse.md) — Forskrift om gebyr for offentlig fastsettelse av barnebidrag
 - [forskrift-om-gebyr-for-brudd-på-røykeforbudet-i-private-kjøretøy-med-barn-til-stede](forskrift-om-gebyr-for-brudd-på-røykeforbudet-i-private-kjøretøy-med-barn-til-stede.md) — Forskrift om gebyr for brudd på røykeforbudet i private kjøretøy med barn til stede
 - [forskrift-om-gebyr-for-bruk-av-piggdekk](forskrift-om-gebyr-for-bruk-av-piggdekk.md) — Forskrift om gebyr for bruk av piggdekk og tilleggsgebyr
@@ -3320,6 +3314,7 @@ _5171 current documents_
 - [forskrift-om-regulering-av-fisket-etter-brisling-i-2026-2027](forskrift-om-regulering-av-fisket-etter-brisling-i-2026-2027.md) — Forskrift om regulering av fisket etter brisling i 2026–2027
 - [forskrift-om-regulering-av-fisket-etter-bunnfisk-i-færøyenes-fiskerisone-i-2026](forskrift-om-regulering-av-fisket-etter-bunnfisk-i-færøyenes-fiskerisone-i-2026.md) — Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2026
 - [forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafc-reguleringsområde-i-2026](forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafc-reguleringsområde-i-2026.md) — Forskrift om regulering av fisket etter dyphavsarter i NEAFC' reguleringsområde i 2026
+- [forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafcs-reguleringsområde-i-2027](forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafcs-reguleringsområde-i-2027.md) — Forskrift om regulering av fisket etter dyphavsarter i NEAFCs reguleringsområde i 2027
 - [forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2026](forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2026.md) — Forskrift om regulering av fisket etter hestmakrell i 2026
 - [forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2026](forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2026.md) — Forskrift om regulering av fisket etter hyse i fiskevernsonen ved Svalbard i 2026
 - [forskrift-om-regulering-av-fisket-etter-hyse-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-hyse-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter hyse i Nordsjøen og Skagerrak i 2026
@@ -4516,6 +4511,7 @@ _5171 current documents_
 - [midlertidig-forskrift-om-unntak-fra-plan-og-bygningsloven-for-å-håndtere-høye-ankomster-av-fordrevne-fra-ukraina](midlertidig-forskrift-om-unntak-fra-plan-og-bygningsloven-for-å-håndtere-høye-ankomster-av-fordrevne-fra-ukraina.md) — Midlertidig forskrift om unntak fra plan- og bygningsloven for å håndtere høye ankomster av fordrevne fra Ukraina
 - [midlertidig-suksesjon-for-regjeringens-medlemmer-når-riket-er-i-krig-eller-krig-truer-m-m](midlertidig-suksesjon-for-regjeringens-medlemmer-når-riket-er-i-krig-eller-krig-truer-m-m.md) — Midlertidig suksesjon for regjeringens medlemmer når riket er i krig eller krig truer, eller rikets selvstendighet eller sikkerhet er i fare, eller det foreligger angrep på de høyeste statsorganenes virksomhet
 - [midlertidige-etiske-retningslinjer-for-statens-pensjonsfond-utland](midlertidige-etiske-retningslinjer-for-statens-pensjonsfond-utland.md) — Midlertidige etiske retningslinjer for Statens pensjonsfond utland
+- [midlertidigforskriften](midlertidigforskriften.md) — Forskrift om midlertidig bruk av utenlandsregistrert motorvogn (midlertidigforskriften)
 - [motorsykkelforskriften](motorsykkelforskriften.md) — Forskrift om godkjenning av moped og motorsykkel (motorsykkelforskriften)
 - [msis-forskriften](msis-forskriften.md) — Forskrift om Meldingssystem for smittsomme sykdommer (MSIS-forskriften)
 - [museumsbaneforskriften](museumsbaneforskriften.md) — Forskrift om krav til museumsbane (museumsbaneforskriften)
@@ -4609,6 +4605,7 @@ _5171 current documents_
 - [overføring-av-forvaltningen-av-statens-eierskap-i-mantena-as](overføring-av-forvaltningen-av-statens-eierskap-i-mantena-as.md) — Overføring av forvaltningen av statens eierskap i Mantena AS fra Samferdselsdepartementet til Nærings- og fiskeridepartementet fra 1. januar 2020
 - [overføring-av-forvaltningen-statens-eierskap-i-av-veterinærmedisinsk-oppdragssenter-as](overføring-av-forvaltningen-statens-eierskap-i-av-veterinærmedisinsk-oppdragssenter-as.md) — Overføring av forvaltningen av statens eierskap i Veterinærmedisinsk Oppdragssenter AS fra Landbruks- og matdepartementet til Nærings- og fiskeridepartementet 1. januar 2016
 - [overføring-av-forvaltningsansvar-for-bilansvarslova](overføring-av-forvaltningsansvar-for-bilansvarslova.md) — Overføring av forvaltningsansvar for lov 3. februar 1961 om ansvar for skade som motorvogner gjer (bilansvarslova), frå Samferdselsdepartementet til Justis- og politidepartementet
+- [overføring-av-forvaltningsansvaret-for-ansvarlig-myndighets-oppgaver-etter-artikkel-5-og-17-for-autorisering-av-cbam-deklaranter-i-forordning-2023-956-fra-klima-og-miljødepartementet-til](overføring-av-forvaltningsansvaret-for-ansvarlig-myndighets-oppgaver-etter-artikkel-5-og-17-for-autorisering-av-cbam-deklaranter-i-forordning-2023-956-fra-klima-og-miljødepartementet-til.md) — Overføring av forvaltningsansvaret for ansvarlig myndighets oppgaver etter artikkel 5 og 17 for autorisering av CBAM-deklaranter i forordning (EU) 2023/956 (CBAM-forordningen) fra Klima- og miljødepartementet til Finansdepartementet
 - [overføring-av-forvaltningsansvaret-for-arveloven-99a-fjerde-og-femte-ledd](overføring-av-forvaltningsansvaret-for-arveloven-99a-fjerde-og-femte-ledd.md) — Overføring av forvaltningsansvaret for lov 14. juni 2019 nr. 21 om arv og dødsboskifte § 99a fjerde og femte ledd fra Justis- og beredskapsdepartementet til Landbruks- og matdepartementet
 - [overføring-av-forvaltningsansvaret-for-avhendingslova-3-10-første-ledd-nytt-tredje-punktum](overføring-av-forvaltningsansvaret-for-avhendingslova-3-10-første-ledd-nytt-tredje-punktum.md) — Overføring av forvaltningsansvaret for lov 3. juli 1992 nr. 93 om avhending av fast eigedom § 3-10 første ledd nytt tredje punktum fra Justis- og beredskapsdepartementet til Kommunal- og moderniseringsdepartementet
 - [overføring-av-forvaltningsansvaret-for-elektromedisinsk-utstyr](overføring-av-forvaltningsansvaret-for-elektromedisinsk-utstyr.md) — Overføring av forvaltningsansvaret for elektromedisinsk utstyr etter forskrift om medisinsk utstyr og forskrift om håndtering av medisinsk utstyr § 5, § 13, § 14 og § 16 fra Justis- og beredskapsdepartementet til Helse- og omsorgsdepartementet

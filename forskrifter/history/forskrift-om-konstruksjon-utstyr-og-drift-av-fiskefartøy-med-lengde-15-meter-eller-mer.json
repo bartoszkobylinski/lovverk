@@ -2,6 +2,16 @@
   "doc_id": "sf-20000613-0660",
   "events": [
     {
+      "commit": "12f9fd1",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 47,
+      "lines_removed": 57,
+      "subject": "update(forskrift): forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartøy-med-lengde-15-meter-eller-mer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "fac618e",
       "date": "2026-11-05",
       "from_path": null,

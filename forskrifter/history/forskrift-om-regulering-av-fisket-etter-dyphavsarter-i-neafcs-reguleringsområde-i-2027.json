@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261201-2593",
+  "events": [
+    {
+      "commit": "09e23d4",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 13,
+      "lines_removed": 13,
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafcs-reguleringsområde-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafcs-reguleringsområde-i-2027"
+}

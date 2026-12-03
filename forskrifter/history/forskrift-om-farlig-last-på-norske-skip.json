@@ -2,6 +2,16 @@
   "doc_id": "sf-20140701-0944",
   "events": [
     {
+      "commit": "b7b6d05",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): forskrift-om-farlig-last-på-norske-skip",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "2032c09",
       "date": "2026-07-01",
       "from_path": null,

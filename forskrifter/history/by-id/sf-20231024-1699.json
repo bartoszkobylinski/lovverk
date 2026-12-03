@@ -2,6 +2,17 @@
   "doc_id": "sf-20231024-1699",
   "events": [
     {
+      "commit": "7f113b0",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 10,
+      "path": "forskrifter/veglister-12-65-mobilkran-m-m.md",
+      "subject": "update(forskrift): veglister-12-65-mobilkran-m-m",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "033f864",
       "date": "2026-12-01",
       "from_path": null,

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261127-2556",
+  "events": [
+    {
+      "commit": "74d29bd",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 1602,
+      "lines_removed": 0,
+      "subject": "add(forskrift): cbam-forskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "cbam-forskriften"
+}

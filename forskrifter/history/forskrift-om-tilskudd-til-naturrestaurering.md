@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tilskudd-til-naturrestaurering — Change history
 
-_3 events; doc_id `sf-20251102-2228`._
+_4 events; doc_id `sf-20251102-2228`._
+
+## 2026-12-03 — Content updated
+Lines: +7 -5.
+Subject: `update(forskrift): forskrift-om-tilskudd-til-naturrestaurering`
+Commit: `adf5cfb`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

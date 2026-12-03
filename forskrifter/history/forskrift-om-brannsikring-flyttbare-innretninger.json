@@ -2,6 +2,16 @@
   "doc_id": "sf-19840131-0227",
   "events": [
     {
+      "commit": "e413aeb",
+      "date": "2026-12-03",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "subject": "update(forskrift): forskrift-om-brannsikring-flyttbare-innretninger",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "4507cc6",
       "date": "2026-09-09",
       "from_path": null,

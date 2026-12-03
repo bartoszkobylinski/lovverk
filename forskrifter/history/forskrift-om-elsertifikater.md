@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-elsertifikater — Change history
 
-_4 events; doc_id `sf-20111216-1398`._
+_5 events; doc_id `sf-20111216-1398`._
+
+## 2026-12-03 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-elsertifikater`
+Commit: `90739db`.
 
 ## 2026-10-29 — Content updated
 Lines: +3 -3.
