@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2027-01-01"
-last_change_in_force: "2026-11-24"
+last_change_in_force: "2026-12-01"
 last_updated: null
-xml_hash: "4957c0e03e1d29a178f38b6076862106d482501e9cd3dd62b678d060bb36cdad"
+xml_hash: "004f0043344d7ab47fd99d18c356b475594e1dd323a5aa4f1be5b562d9713ba7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-27T13:32:35.557094+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -886,7 +886,7 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 
 ## Vedlegg III: Spesielle opptakskrav
 
-> Vedlegg endra ved forskrift [24 nov 2026 nr. 2473](forskrift/2026-11-24-2473).
+> Vedlegg endra ved forskrifter [24 nov 2026 nr. 2473](forskrift/2026-11-24-2473), [1 des 2026 nr. 2594](forskrift/2026-12-01-2594).
 
 *Tabell A: Spesielle opptakskrav for opptak til helse- og veterinærfag*
 
@@ -924,12 +924,12 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 
 | *Studium* | *Institusjon* | *Spesielle opptakskrav* |
 | --- | --- | --- |
-| Integrert masterstudium i økonomisk-administrative fag | Alle | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi.<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Integrert masterstudium i økonomi og leiing | Alle | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi.<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Integrert masterstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi.<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Bachelor of Data Science for Business | BI | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi.<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Bachelorstudium i økonomi, leiing og IT | Noregs miljø- og biovitskaplege universitet | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi.<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Bachelorstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2) eller statistikk og matematikk for økonomi.<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Integrert masterstudium i økonomisk-administrative fag | Alle | Matematikk R1 eller matematikk (S1 + S2.<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Integrert masterstudium i økonomi og leiing | Alle | Matematikk R1 eller matematikk (S1 + S2).<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Integrert masterstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2).<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Bachelor of Data Science for Business | BI | Matematikk R1 eller matematikk (S1 + S2).<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Bachelorstudium i økonomi, leiing og IT | Noregs miljø- og biovitskaplege universitet | Matematikk R1 eller matematikk (S1 + S2).<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Bachelorstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2.<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
 
 *Tabell E: Spesielle opptakskrav for opptak til lærarutdanningar*
 
