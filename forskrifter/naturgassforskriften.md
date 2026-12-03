@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2004-01-01"
 last_change_in_force: "2021-06-07"
 last_updated: null
-xml_hash: "906508b4d1301fe401b0ad0891dccda4b64f57d1e3ede120588a6f3c946144c0"
+xml_hash: "9ea5b958c17b76d7433fdf88d348c3b25b21f6c3a1482ab6b45c1f25edb644af"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -58,7 +58,7 @@ I denne forskriften forstås med
 14. *adgang:* mulighet til å bruke systemet til å distribuere naturgass og nødvendig tilknytning for slik distribusjon
 15. *tariffer:* alle priser og annet økonomisk vederlag som systemoperatøren fastsetter for adgang til systemet.
 
-> Endret ved [forskrifter 1 feb 2008 nr. 87](forskrift/2008-02-01-87), [24 okt 2019 nr. 1435](forskrift/2019-10-24-1435) (i kraft 1 nov 2019, tidligere § 1-2).
+> Endret ved [forskrifter 1 feb 2008 nr. 87](forskrift/2008-02-01-87), [24 okt 2019 nr. 1435](forskrift/2019-10-24-1435) (i kraft 1 nov 2019, tidligere § 1-2). **Endres** ved forskrift [18 nov 2026 nr. 2585](forskrift/2026-11-18-2585) (i kraft 1 juli 2027).
 
 ### § 1-4. Reguleringsmyndighet og klagenemnd
 
@@ -312,7 +312,7 @@ Et naturgassforetak som forsyner kunder med naturgass, skal sikre at kunden får
 
 Naturgassforetak skal gi kundene tydelig informasjon om tariffer, avtalevilkår og forbrukernes rettigheter. Dette omfatter informasjon om hvilke opplysninger kunden må oppgi for å skifte gassleverandør.
 
-> Endret ved [forskrift 24 okt 2019 nr. 1435](forskrift/2019-10-24-1435) (i kraft 1 nov 2019, tidligere § 3-6).
+> Endret ved [forskrift 24 okt 2019 nr. 1435](forskrift/2019-10-24-1435) (i kraft 1 nov 2019, tidligere § 3-6). **Endres** ved forskrift [18 nov 2026 nr. 2585](forskrift/2026-11-18-2585) (i kraft 1 juli 2027).
 
 ### § 8-2. Fakturering av forbrukere
 
@@ -320,7 +320,7 @@ Naturgassforetak skal avregne og fakturere forbrukere minst hver tredje måned.
 
 Dersom naturgassforetaket fakturerer en forbruker forskuddsvis, skal forskuddsfaktureringen avspeile forventet bruk.
 
-> Tilføyd ved [forskrift 24 okt 2019 nr. 1435](forskrift/2019-10-24-1435) (i kraft 1 nov 2019).
+> Tilføyd ved [forskrift 24 okt 2019 nr. 1435](forskrift/2019-10-24-1435) (i kraft 1 nov 2019). **Endres** ved forskrift [18 nov 2026 nr. 2585](forskrift/2026-11-18-2585) (i kraft 1 juli 2027).
 
 ### § 8-3. Endring i avtale med forbruker
 
@@ -328,7 +328,7 @@ Naturgassforetak skal varsle forbrukeren to måneder før en endring av kontrakt
 
 Dersom forbrukeren ikke aksepterer de nye vilkårene naturgassforetaket har underrettet om, har forbrukeren rett til å heve kontrakten.
 
-> Tilføyd ved [forskrift 24 okt 2019 nr. 1435](forskrift/2019-10-24-1435) (i kraft 1 nov 2019).
+> Tilføyd ved [forskrift 24 okt 2019 nr. 1435](forskrift/2019-10-24-1435) (i kraft 1 nov 2019). **Endres** ved forskrift [18 nov 2026 nr. 2585](forskrift/2026-11-18-2585) (i kraft 1 juli 2027).
 
 ### § 8-4. Avslutning av kundeavtale
 
@@ -336,7 +336,7 @@ Dersom en kunde avslutter et avtaleforhold om gassforsyning, skal naturgassforet
 
 Naturgassforetak kan ikke ta betalt av kunden for å gjennomføre et skifte av gassleverandør.
 
-> Tilføyd ved [forskrift 24 okt 2019 nr. 1435](forskrift/2019-10-24-1435) (i kraft 1 nov 2019).
+> Tilføyd ved [forskrift 24 okt 2019 nr. 1435](forskrift/2019-10-24-1435) (i kraft 1 nov 2019). **Endres** ved forskrift [18 nov 2026 nr. 2585](forskrift/2026-11-18-2585) (i kraft 1 juli 2027).
 
 ## Kapittel 9. Gasstransmisjonsforordningen
 
