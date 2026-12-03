@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2014-09-15"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2026-11-25"
 last_updated: "2026-01-21"
-xml_hash: "35ce95016185328a0aa5edaa82aad00200a7016accaae445143fa10749125ccd"
+xml_hash: "09f3f9da0988c114131675c28b109d7247a4ee2055fa71a7b0c7c980c100c63d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -39,9 +39,9 @@ Forskriften gjelder for norske
 For lasteskip med bruttotonnasje 500 eller mer i utenriksfart og passasjerskip i utenriksfart gjelder som forskrift:
 
 1. Den internasjonale konvensjon om sikkerhet for menneskeliv til sjøs, 1974 (SOLAS) konsolidert utgave 2020 kapittel II-2, som endret ved MSC.520(106), MSC.532(107) og MSC.550(108).
-2. Det internasjonale regelverket for brannsikkerhetssystem (FSS-koden), jf. MSC.98(73), som endret ved MSC.206(81), MSC.217(82) MSC.292(87), MSC.311(88), MSC.327(90), MSC.339(91), MSC.367(93), MSC.403(96), MSC.410(97), MSC.457(101), MSC.484(103) og MSC.555(108).
+2. Det internasjonale regelverket for brannsikkerhetssystem (FSS-koden) konsolidert utgave 2015, som endret ved MSC.457(101), MSC.484(103) og MSC.555(108).
 
-> Endret ved [forskrifter 7 des 2015 nr. 1628](forskrift/2015-12-07-1628) (i kraft 1 jan 2016), [29 juni 2016 nr. 850](forskrift/2016-06-29-850) (i kraft 1 juli 2016), [27 des 2016 nr. 1884](forskrift/2016-12-27-1884) (i kraft 1 jan 2017), [16 des 2019 nr. 1807](forskrift/2019-12-16-1807) (i kraft 1 jan 2020), [10 okt 2023 nr. 1594](forskrift/2023-10-10-1594) (i kraft 1 jan 2024), [19 des 2025 nr. 2842](forskrift/2025-12-19-2842) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 7 des 2015 nr. 1628](forskrift/2015-12-07-1628) (i kraft 1 jan 2016), [29 juni 2016 nr. 850](forskrift/2016-06-29-850) (i kraft 1 juli 2016), [27 des 2016 nr. 1884](forskrift/2016-12-27-1884) (i kraft 1 jan 2017), [16 des 2019 nr. 1807](forskrift/2019-12-16-1807) (i kraft 1 jan 2020), [10 okt 2023 nr. 1594](forskrift/2023-10-10-1594) (i kraft 1 jan 2024), [19 des 2025 nr. 2842](forskrift/2025-12-19-2842) (i kraft 1 jan 2026), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## § 3. Brannsikring på skip i innenriksfart og lasteskip med bruttotonnasje under 500 i utenriksfart
 
@@ -111,11 +111,13 @@ Kravene til brannpumper etter [SOLAS](traktat/1974-11-01-1) regel II-2/10.2.2 jf
 4. bruttotonnasje 500 eller mer, men under 1000 som har minst to selvstendig drevne brannpumper
 5. bruttotonnasje 1000 eller mer som har brannpumper med kraftkilder og sjøvannsinntak hvorav minst én ikke skal kunne settes ut av drift ved brann i et enkelt rom.
 
-For skip etter første ledd bokstav a til f
+For skip etter første ledd bokstav a til e
 
 1. skal det hvor som helst på skipets brannledning oppnås et trykk på minst 4,0 bar når kombinert strålerør/tåkespreder er i drift
 2. skal brannpumpen(e), ved trykket etter bokstav a, levere en vannmengde som ikke er mindre enn 2/3 av den mengden som lensepumpene skal håndtere når de brukes til lensing
 3. kan sanitær-, ballast-, alminnelige arbeids- eller andre pumper benyttes som brannpumper. Brukes en sentrifugalpumpe som brannpumpe, skal det være en tilbakeslagsventil ved pumpen.
+
+> Endret ved forskrift [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## § 8. Brannhydranter, slanger og strålerør på passasjerskip i innenriksfart
 
