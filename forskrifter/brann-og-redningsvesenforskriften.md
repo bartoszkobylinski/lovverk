@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2022-03-01"
-last_change_in_force: "2023-07-12"
+last_change_in_force: "2026-12-01"
 last_updated: null
-xml_hash: "801d931a20e4618bf0d4142a17db458ee89655ad1ab67af9f6d287f69505dbb6"
+xml_hash: "68009118eca93143953f02a796c36e73c501ac92a03d426c3fd8c063f02b7f42"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -321,59 +321,87 @@ Nødmeldesentralene skal under hendelser samarbeide der dette er hensiktsmessig,
 
 ## Kapittel 8 – Opplæring og kompetanse
 
-### § 36. Yrkesutdanning
+### § 36. Utdanning og opplæring
 
-All yrkesutdanning i Norge skal gjennomføres i samsvar med kurs- og læreplaner som imøtekommer kravene til kvalifikasjoner som er fastsatt i denne forskriften. Kursplaner for personell i brann- og redningsvesenet og læreplaner for personell som utfører feiing og tilsyn med fyringsanlegg fastsettes av Direktoratet for samfunnssikkerhet og beredskap og Utdanningsdirektoratet.
+Brann- og redningsskolen tilbyr fagskoleutdanning og kurs som skal gi kvalifikasjoner til stillinger etter denne forskriften, med unntak av kvalifikasjoner for feiing og tilsyn etter § 38. Kursplaner for personell i brann- og redningsvesenet fastsettes av Direktoratet for samfunnssikkerhet og beredskap. Læreplaner for personell som utfører feiing og tilsyn med fyringsanlegg fastsettes av Utdanningsdirektoratet.
 
-Norges brannskole skal gi tilbud om yrkesutdanning fastsatt i medhold av denne forskriften. Sentral tilsynsmyndighet kan godkjenne yrkesutdanning fra annen utdanningsinstitusjon.
+Direktoratet for samfunnssikkerhet og beredskap, eller den direktoratet bemyndiger, kan godkjenne utdanning fra annen utdanningsinstitusjon.
 
-Norges brannskole kan på anmodning fra ledelsen i brann- og redningsvesenet gi opplysninger om en kandidat har bestått yrkesutdanning.
+Brann- og redningsskolen kan på anmodning fra ledelsen i brann- og redningsvesenet gi opplysninger om en kandidat har bestått yrkesutdanning.
+
+> Endret ved forskrift [1 des 2026 nr. 2591](forskrift/2026-12-01-2591).
 
 ### § 37. Brannkonstabel
 
-Personell som skal arbeide som brannkonstabel i heltidsstilling, skal ha gjennomført yrkesutdanning i samsvar med kursplan for brannkonstabel heltid innen to år fra tilsetting.
+Personell som skal arbeide som brannkonstabel i heltidsstilling, skal ha gjennomført
 
-Personell som skal arbeide som brannkonstabel i deltidsstilling, skal ha gjennomført yrkesutdanning i samsvar med kursplan for brannkonstabel heltid eller deltid innen to år fra tilsetting.
+1. fagskoleutdanningen brann, redning og samfunnssikkerhet eller
+2. yrkesutdanning i samsvar med kursplan for brannkonstabel heltid før 1. januar 2031.
 
-Personell i heltidsstilling som har påbegynt yrkesutdanning i samsvar med kursplan for brannkonstabel deltid før 1. mars 2022, og som har gjennomført yrkesutdanningen innen to år fra tilsetting, likestilles med yrkesutdanning som brannkonstabel heltid.
+Personell i heltidsstilling som har påbegynt yrkesutdanning i samsvar med kursplan for brannkonstabel deltid før 1. mars 2022, og som har gjennomført yrkesutdanningen innen 1. januar 2031, likestilles med personell med yrkesutdanning som brannkonstabel heltid.
 
-Personell i heltidsstilling som har påbegynt yrkesutdanning i samsvar med kursplan for brannkonstabel deltid 1. mars 2022 eller senere, skal gjennomføre supplerende kurs ved Brann- og redningsskolen innen tre år fra ansettelse.
+Personell i heltidsstilling som har påbegynt yrkesutdanning i samsvar med kursplan for brannkonstabel deltid 1. mars 2022 eller senere, skal gjennomføre supplerende kurs ved Brann- og redningsskolen innen 1. januar 2031.
 
-> Endret ved [forskrift 12 juli 2023 nr. 1268](forskrift/2023-07-12-1268).
+Studenter ved fagskoleutdanningen brann, redning og samfunnssikkerhet som har gjennomført praksisperioden i utdanningen, og personell som har gjennomført yrkesutdanning i samsvar med kursplan for brannkonstabel deltid, kan arbeide som vikar for brannkonstabel heltid i inntil fire måneder i året.
+
+Personell som skal arbeide som brannkonstabel i deltidsstilling, skal ha gjennomført
+
+1. fagskoleutdanningen brann, redning og samfunnssikkerhet eller
+2. yrkesutdanning i samsvar med kursplan for brannkonstabel heltid eller deltid innen to år fra ansettelse.
+
+> Endret ved [forskrifter 12 juli 2023 nr. 1268](forskrift/2023-07-12-1268), [1 des 2026 nr. 2591](forskrift/2026-12-01-2591).
 
 ### § 38. Feiing og tilsyn med fyringsanlegg
 
-Personell med oppgaver innenfor feiing og tilsyn med fyringsanlegg etter [forskrift 17. desember 2015 nr. 1710 om brannforebygging § 17](forskrift/2015-12-17-1710/§17), skal ha fagutdanning i henhold til fastsatt læreplan.
+Personell med oppgaver innenfor feiing og tilsyn med fyringsanlegg etter [forskrift 17. desember 2015 nr. 1710 om brannforebygging § 17](forskrift/2015-12-17-1710/§17), skal ha fagutdanning etter læreplan fastsatt av Utdanningsdirektoratet.
 
-Lærlinger og praksiskandidater under fagutdanning kan utføre oppgaver som nevnt i første ledd, med forsvarlig opplæring og oppfølging.
+Lærlinger og praksiskandidater under fagutdanning kan med forsvarlig opplæring og oppfølging, utføre oppgaver som nevnt i første ledd.
+
+> Endret ved forskrift [1 des 2026 nr. 2591](forskrift/2026-12-01-2591).
 
 ### § 39. Operatør på nødmeldesentral
 
-Operatør på nødmeldesentral skal ha gjennomført yrkesutdanning i samsvar med kursplan for operatør innen to år fra tilsetting, og ha enten
+Personell som skal arbeide som operatør på nødmeldesentral skal ha gjennomført
 
-1. gjennomført yrkesutdanning i samsvar med kursplan for brannkonstabel heltid eller deltid, og utrykningsleder deltid eller heltid, jf. forskriften [§ 41](forskrift/2021-09-15-2755/§41), eller
-2. gjennomført forberedende yrkesutdanning i samsvar med kursplan for personell som ikke har brann- og redningsfaglig utdanning.
+1. fagskoleutdanningen brann, redning og samfunnssikkerhet eller
+2. yrkesutdanning i samsvar med kursplan for operatør innen to år fra ansettelse.
 
-> Endret ved [forskrift 12 juli 2023 nr. 1268](forskrift/2023-07-12-1268).
+For å gjennomføre yrkesutdanningen etter første ledd bokstav b skal personell som skal arbeide som operatør på nødmeldesentral ha gjennomført
 
-### § 40. Forebyggende personell
+1. yrkesutdanning i samsvar med kursplan for brannkonstabel heltid etter [§ 37 første ledd bokstav b](forskrift/2021-09-15-2755/§37/ledd/1/bokstav/b) eller for brannkonstabel deltid etter [§ 37 femte ledd bokstav b](forskrift/2021-09-15-2755/§37/ledd/5/bokstav/b) og yrkesutdanning i samsvar med kursplan for utrykningsleder deltid eller heltid etter [§ 41](forskrift/2021-09-15-2755/§41) eller
+2. yrkesutdanning i samsvar med kursplan for forberedende kurs for personell som ikke har brann- og redningsfaglig utdanning.
 
-Personell med oppgaver innen brannforebygging skal ha gjennomført yrkesutdanning i samsvar med kursplan for forebyggende brannvern innen to år fra ansettelse, og ha enten
+> Endret ved [forskrifter 12 juli 2023 nr. 1268](forskrift/2023-07-12-1268), [1 des 2026 nr. 2591](forskrift/2026-12-01-2591).
 
-1. universitets- eller høgskoleutdanning på bachelornivå,
-2. yrkesutdanning som brannkonstabel heltid eller deltid, og kurs for utrykningsleder deltid eller heltid, jf. forskriften [§ 41](forskrift/2021-09-15-2755/§41),
-3. fagutdanning i samsvar med læreplan fastsatt for personell som skal utføre feiing og tilsyn med fyringsanlegg, jf. forskriften [§ 38](forskrift/2021-09-15-2755/§38), eller
+### § 40. Personell med oppgaver innen forebyggende arbeid
+
+Personell med oppgaver innen forebyggende arbeid skal ha gjennomført
+
+1. fagskoleutdanningen brann, redning og samfunnssikkerhet eller
+2. yrkesutdanning i samsvar med kursplan for forebyggende brannvern innen to år fra ansettelse.
+
+For å gjennomføre yrkesutdanning etter første ledd bokstav b skal personell med oppgaver innen forebyggende arbeid ha gjennomført
+
+1. universitets- eller høgskoleutdanning på bachelornivå
+2. yrkesutdanning i samsvar med kursplan for brannkonstabel heltid etter [§ 37 første ledd bokstav b](forskrift/2021-09-15-2755/§37/ledd/1/bokstav/b) eller for brannkonstabel deltid etter [§ 37 femte ledd bokstav b](forskrift/2021-09-15-2755/§37/ledd/5/bokstav/b) og yrkesutdanning i samsvar med kursplan for utrykningsleder deltid eller heltid etter [§ 41](forskrift/2021-09-15-2755/§41)
+3. fagutdanning i samsvar med læreplan fastsatt for personell som skal utføre feiing og tilsyn med fyringsanlegg etter [§ 38](forskrift/2021-09-15-2755/§38) eller
 4. annen relevant fagskole- eller fagutdanning.
 
-> Endret ved [forskrift 12 juli 2023 nr. 1268](forskrift/2023-07-12-1268).
+> Endret ved [forskrifter 12 juli 2023 nr. 1268](forskrift/2023-07-12-1268), [1 des 2026 nr. 2591](forskrift/2026-12-01-2591).
 
 ### § 41. Utrykningsleder
 
-Personell som skal arbeide som utrykningsleder i heltidsstilling, skal ha gjennomført yrkesutdanning i samsvar med kursplan for brannkonstabel, jf. forskriften [§ 37](forskrift/2021-09-15-2755/§37), og kursplan for utrykningsleder heltid.
+Personell som skal arbeide som utrykningsleder i heltidsstilling, skal ha gjennomført
 
-Personell som skal arbeide som utrykningsleder i deltidsstilling, skal ha gjennomført yrkesutdanning i samsvar med kursplan for brannkonstabel, jf. forskriften [§ 37](forskrift/2021-09-15-2755/§37), og kursplan for utrykningsleder deltid eller heltid.
+1. fagskoleutdanningen brann, redning og samfunnssikkerhet og yrkesutdanning i samsvar med kursplan for utrykningsleder heltid eller
+2. yrkesutdanning i samsvar med kursplan for brannkonstabel etter [§ 37](forskrift/2021-09-15-2755/§37) og kursplan for utrykningsleder heltid.
 
-> Endret ved [forskrift 12 juli 2023 nr. 1268](forskrift/2023-07-12-1268).
+Personell som skal arbeide som utrykningsleder i deltidsstilling, skal ha gjennomført
+
+1. fagskoleutdanningen brann, redning og samfunnssikkerhet og yrkesutdanning i samsvar med kursplan for utrykningsleder deltid eller heltid eller
+2. yrkesutdanning i samsvar med kursplan for brannkonstabel etter [§ 37](forskrift/2021-09-15-2755/§37) og kursplan for utrykningsleder deltid eller heltid.
+
+> Endret ved [forskrifter 12 juli 2023 nr. 1268](forskrift/2023-07-12-1268), [1 des 2026 nr. 2591](forskrift/2026-12-01-2591).
 
 ### § 42. Leder av beredskapsarbeidet
 
@@ -382,23 +410,34 @@ Leder av beredskapsarbeidet skal ha gjennomført kurs i overordnet vaktberedskap
 1. universitets- eller høgskoleutdanning på bachelornivå, eller
 2. være kvalifisert som utrykningsleder heltid, jf. forskriften [§ 41](forskrift/2021-09-15-2755/§41).
 
-Direktoratet for samfunnssikkerhet og beredskap kan etter søknad dispensere fra bestemmelsen når det foreligger særlige grunner.
+Direktoratet for samfunnssikkerhet og beredskap, eller den direktoratet bemyndiger, kan etter søknad dispensere fra bestemmelsen når det foreligger særlige grunner.
+
+> Endret ved forskrift [1 des 2026 nr. 2591](forskrift/2026-12-01-2591).
 
 ### § 43. Leder av forebyggendearbeidet
 
-Leder av forebyggendearbeidet skal ha gjennomført yrkesutdanning i samsvar med kursplan for forebyggende brannvern innen to år fra ansettelse, jf. forskriften [§ 40](forskrift/2021-09-15-2755/§40), og ha enten
+Leder av forebyggendearbeidet skal ha gjennomført
 
-1. universitets- eller høgskoleutdanning på bachelornivå,
-2. kvalifikasjoner som utrykningsleder heltid, jf. forskriften [§ 41](forskrift/2021-09-15-2755/§41), eller
-3. minst to års erfaring som forebyggende personell, jf. forskriften [§ 40](forskrift/2021-09-15-2755/§40).
+1. fagskoleutdanningen brann, redning og samfunnssikkerhet og ha minst to års erfaring som forebyggende personell etter [§ 40](forskrift/2021-09-15-2755/§40) eller
+2. yrkesutdanning i samsvar med kursplan for forebyggende brannvern etter [§ 40 bokstav b](forskrift/2021-09-15-2755/§40/bokstav/b) innen to år fra ansettelse.
 
-Direktoratet for samfunnssikkerhet og beredskap kan etter søknad dispensere fra bestemmelsen når det foreligger særlige grunner.
+For å gjennomføre yrkesutdanningen etter første ledd bokstav b skal leder av forebyggendearbeidet ha
+
+1. universitets- eller høgskoleutdanning på bachelornivå
+2. kvalifikasjoner som utrykningsleder heltid etter [§ 41](forskrift/2021-09-15-2755/§41) eller
+3. minst to års erfaring som forebyggende personell etter [§ 40](forskrift/2021-09-15-2755/§40).
+
+Direktoratet for samfunnssikkerhet og beredskap, eller den direktoratet bemyndiger, kan etter søknad dispensere fra bestemmelsen når det foreligger særlige grunner.
+
+> Endret ved forskrift [1 des 2026 nr. 2591](forskrift/2026-12-01-2591).
 
 ### § 44. Personell i overordnet vaktberedskap
 
 Personell i overordnet vaktberedskap skal være kvalifisert som leder av beredskapsarbeidet, jf. forskriften [§ 42](forskrift/2021-09-15-2755/§42), eller leder av forebyggendearbeidet, jf. forskriften [§ 43](forskrift/2021-09-15-2755/§43), og ha gjennomført kurs i overordnet vaktberedskap og innsatsledelse.
 
-Direktoratet for samfunnssikkerhet og beredskap kan etter søknad dispensere fra bestemmelsen når det foreligger særlige grunner.
+Direktoratet for samfunnssikkerhet og beredskap, eller den direktoratet bemyndiger, kan etter søknad dispensere fra bestemmelsen når det foreligger særlige grunner.
+
+> Endret ved forskrift [1 des 2026 nr. 2591](forskrift/2026-12-01-2591).
 
 ### § 45. Leder av brann- og redningsvesenet
 
@@ -422,7 +461,9 @@ Yrkesutdanning i forebyggende brannvern og kurs i overordnet vaktberedskap og in
 
 Stedfortrederen til leder av brann- og redningsvesen skal ha kvalifikasjoner enten som leder av forebyggendearbeidet eller som leder av beredskapsarbeidet.
 
-Direktoratet for samfunnssikkerhet og beredskap kan etter søknad dispensere fra bestemmelsen når det foreligger særlige grunner.
+Direktoratet for samfunnssikkerhet og beredskap, eller den direktoratet bemyndiger, kan etter søknad dispensere fra bestemmelsen når det foreligger særlige grunner.
+
+> Endret ved forskrift [1 des 2026 nr. 2591](forskrift/2026-12-01-2591).
 
 1 Krav om yrkesutdanning i forebyggende brannvern gjelder ikke leder av brann- og redningsvesen som er ansatt før denne forskrifts ikrafttredelsestidspunkt.
 
