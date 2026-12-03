@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "c89e249d63c31aabc31c2dad0a313169d1efc6f9078cbc052a0cb24939b1de89"
+xml_hash: "31da3a9392e9089e68bb1f7df013ffd2bf9294511f6fa19a26e522b7f85223bd"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-01T12:17:33.824154+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -48,7 +48,7 @@ Barnevernstjenesten i omsorgskommunen har ansvar for å følge opp fosterfamilie
 
 Barnevernstjenestens oppfølging av fosterfamilien skal være helhetlig og tilpasset fosterfamiliens behov. Barnevernstjenesten skal også utenfor kontortid gi oppfølging til fosterfamilier som har behov for umiddelbar bistand og som ikke på en forsvarlig måte kan utsettes til neste arbeidsdag. Barnevernstjenesten må jevnlig vurdere behovene for økonomiske, praktiske og faglige virkemidler. Barnevernstjenesten skal gi nødvendig råd, veiledning og støtte til fosterforeldrene og fosterforeldrenes egne barn.
 
-Ny § 12a i kapittel 3 skal lyde:
+Ny [§ 12a](forskrift/2023-10-13-1632/§12a) i kapittel 3 skal lyde:
 
 [§ 13 første ledd andre punktum](forskrift/2023-10-13-1632/§13/ledd/1/setning/2) skal lyde:
 
