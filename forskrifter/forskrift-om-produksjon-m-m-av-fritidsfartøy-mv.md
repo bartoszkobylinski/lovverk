@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2016-01-18"
-last_change_in_force: "2025-06-26"
+last_change_in_force: "2026-11-25"
 last_updated: "2023-08-11"
-xml_hash: "c648d2e025b06716eb64ddedb65084702c5376e06dd7eba71cb9749512566d23"
+xml_hash: "e873613ca8d5576cd6b0ef9398c9fb73ca834895ec4824646203dd6d0c593fb7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1085,14 +1085,14 @@ Produsentens forpliktelser i henhold til nr. 5 kan på dennes vegne og ansvar op
 
 ## Vedlegg 7. Tilleggskrav som gjelder dersom intern produksjonskontroll og overvåket produktprøving angitt i modul A1 brukes
 
-> Endret ved forskrift [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372).
+> Endret ved forskrifter [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 *Konstruksjon og produksjon*
 
 På ett eller flere fritidsfartøy eller vannscootere som er representative for produsentens produksjon, skal én eller flere av følgende prøvinger, tilsvarende beregning eller kontroll utføres av produsenten eller på produsentens vegne.
 
 1. stabilitetsprøving i samsvar med [vedlegg 1](forskrift/2016-01-15-35/vedlegg1) del A nr. 3.2.
-2. prøving av oppdriftsegenskaper i samsvar med [vedlegg 1](forskrift/2016-01-15-35/vedlegg1) del A nr. 3.2.
+2. prøving av oppdriftsegenskaper i samsvar med [vedlegg 1](forskrift/2016-01-15-35/vedlegg1) del A nr. 3.3.
 
 *Støyutslipp*
 
