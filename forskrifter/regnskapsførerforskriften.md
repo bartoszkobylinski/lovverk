@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2023-01-01"
 last_change_in_force: "2023-07-01"
 last_updated: null
-xml_hash: "5b34bd96fc34688112528202a889cf24fc87867c8063815413c34ba79769753e"
+xml_hash: "ea5efcbd01882b3686a470235731b4e181a25904ac57fbe958175ba24547cc04"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -46,6 +46,8 @@ Kravet til variert praksis innebærer at praksisen må omfatte utarbeidelse av �
 Inntil ett år av praksisen kan være skatterevisjon, revisjon av årsregnskap og regnskapsføring etter statlige og kommunale regnskapsprinsipper. Finanstilsynet kan godkjenne annen type relevant praksis etter en konkret vurdering.
 
 Praksisen etter [regnskapsførerloven § 3-2](lov/2022-12-16-90/§3-2) skal være bekreftet av arbeidsgiver på skjema utarbeidet av Finanstilsynet eller på annen egnet måte som Finanstilsynet bestemmer.
+
+> **Endres** ved forskrift [1 des 2026 nr. 2596](forskrift/2026-12-01-2596) (i kraft 1 april 2027).
 
 ## § 3. Adgang til midlertidig og i enkeltstående tilfeller å yte regnskapsførertjenester i Norge i medhold av yrkeskvalifikasjonsloven
 
