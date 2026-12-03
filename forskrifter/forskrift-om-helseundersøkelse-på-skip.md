@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2014-07-01"
-last_change_in_force: "2025-06-26"
+last_change_in_force: "2026-11-25"
 last_updated: "2022-01-27"
-xml_hash: "d7ed83aeed2b8ccac5f27ce8ad17685f5611ada8beadcf5f2db87bdb47aaa615"
+xml_hash: "fe7b00a70f8a40e3e27a9a6a167ce79ee2562d6744096a43704a48d0a7257c62"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -41,11 +41,11 @@ Forskriften gjelder ikke for den som er fylt 18 år og som har sitt arbeid på f
 
 1. fiskefartøy med største lengde opp til 15 meter eller med bruttotonnasje under 100 når fartøyet har en lengde (L) under 24 meter
 2. fiskefartøy med lengde (L) under 24 meter, som er sertifisert for Bankfiske I eller mindre fartsområder
-3. lasteskip med lengde (L) under 15 meter i innenriksfart.
+3. lasteskip med største lengde under 15 meter i innenriksfart.
 
 Forskriften gjelder for sjøfartsleger.
 
-> Endret ved forskrifter [10 nov 2017 nr. 1778](forskrift/2017-11-10-1778) (i kraft 16 nov 2017), [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372).
+> Endret ved forskrifter [10 nov 2017 nr. 1778](forskrift/2017-11-10-1778) (i kraft 16 nov 2017), [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ### § 3. Definisjoner
 
