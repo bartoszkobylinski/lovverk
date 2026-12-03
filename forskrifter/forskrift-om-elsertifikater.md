@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2012-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2023-08-11"
-xml_hash: "b04349bb433a4b8faa3ee865167caf4a8ba083b696fb5b127a0bebed5afa2bfd"
+xml_hash: "dc5c7adba49364d69455778f0fc4a394c990e3f616ce1eea1471dc8dc954332d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-29T10:43:20.895400+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -224,7 +224,7 @@ Den årlige elsertifikatkvoten for den elsertifikatpliktige er et forholdstall o
 | 2034 | 0,016 |
 | 2035 | 0,008 |
 
-> Tilføyd ved [forskrift 27 nov 2017 nr. 1835](forskrift/2017-11-27-1835) (i kraft 1 jan 2018), endret ved forskrifter [31 okt 2018 nr. 1637](forskrift/2018-10-31-1637) (i kraft 1 jan 2019), [16 sep 2019 nr. 1287](forskrift/2019-09-16-1287) (i kraft 1 jan 2020), [8 juli 2020 nr. 1526](forskrift/2020-07-08-1526) (i kraft 1 jan 2021), [21 des 2021 nr. 3870](forskrift/2021-12-21-3870) (i kraft 1 jan 2022), [21 des 2022 nr. 2412](forskrift/2022-12-21-2412) (i kraft 1 jan 2023), [20 des 2023 nr. 2231](forskrift/2023-12-20-2231) (i kraft 1 jan 2024), [5 nov 2024 nr. 2660](forskrift/2024-11-05-2660) (i kraft 1 jan 2025), [2 des 2025 nr. 2408](forskrift/2025-12-02-2408) (i kraft 1 jan 2026).
+> Tilføyd ved [forskrift 27 nov 2017 nr. 1835](forskrift/2017-11-27-1835) (i kraft 1 jan 2018), endret ved forskrifter [31 okt 2018 nr. 1637](forskrift/2018-10-31-1637) (i kraft 1 jan 2019), [16 sep 2019 nr. 1287](forskrift/2019-09-16-1287) (i kraft 1 jan 2020), [8 juli 2020 nr. 1526](forskrift/2020-07-08-1526) (i kraft 1 jan 2021), [21 des 2021 nr. 3870](forskrift/2021-12-21-3870) (i kraft 1 jan 2022), [21 des 2022 nr. 2412](forskrift/2022-12-21-2412) (i kraft 1 jan 2023), [20 des 2023 nr. 2231](forskrift/2023-12-20-2231) (i kraft 1 jan 2024), [5 nov 2024 nr. 2660](forskrift/2024-11-05-2660) (i kraft 1 jan 2025), [2 des 2025 nr. 2408](forskrift/2025-12-02-2408) (i kraft 1 jan 2026). **Endres** ved forskrift [16 nov 2026 nr. 2551](forskrift/2026-11-16-2551) (i kraft 1 jan 2027).
 
 ### § 20. Melding om elsertifikatplikt
 
