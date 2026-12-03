@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2014-07-01"
-last_change_in_force: "2025-06-26"
+last_change_in_force: "2026-11-25"
 last_updated: null
-xml_hash: "27f955e2a14fef6a772fe7caaad386a1ad304244c75a8889a656d37349b3471e"
+xml_hash: "cfebd1a95e578f5d8902c990c9a940454e8be7579ae4ecd3eb30cc6236424f17"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -85,11 +85,13 @@ På de områder hvor det ikke er gitt særlige regler i denne forskriften, skal 
 
 (2) Beregningen av lettskipsdataene skal være godkjent av Sjøfartsdirektoratet før skipet settes i fart.
 
-(3) Hvis det gis tillatelse til å sløyfe krengeprøve i henhold til [§ 6](forskrift/2014-06-17-768/§6) fjerde ledd, skal det utføres en deplasementsmåling. Dersom resultatet av deplasementsmålingen viser avvik fra det tilsvarende resultatet for søsterskipene, skal krengeprøve avholdes.
+(3) Hvis det gis tillatelse til å sløyfe krengeprøve i henhold til [§ 7 fjerde ledd](forskrift/2014-06-17-768/§7/ledd/4), skal det utføres en deplasementsmåling.
 
 (4) Hvis skipets utforming er slik at det er grunn til å anta at en krengeprøve utført etter vanlige prosedyrer ikke vil gi pålitelige lettskipsdata, skal Sjøfartsdirektoratet kontaktes.
 
 (5) For skip som har undergått mindre forandringer eller ombygginger, vil Sjøfartsdirektoratet kunne vurdere om tidligere fastsatte lettskipsdata kan aksepteres med korreksjon for de forandringer som er gjort.
+
+> Endret ved forskrift [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ### § 9. Intakt stabilitet for skip med største lengde 15 meter eller mer
 
