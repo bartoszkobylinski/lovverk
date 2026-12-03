@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1999-10-01"
-last_change_in_force: "2025-08-01"
+last_change_in_force: "2026-11-25"
 last_updated: "2003-08-22"
-xml_hash: "b6f463427e3f5aa70cebff7e178602455204b93822e219b7817d90e3c31f26bf"
+xml_hash: "aeeafbb25a318e23b9b5ae334d9d9c48ecf221afaf747e7c11f2ffd819bbc7ef"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -53,7 +53,7 @@ I denne forskriften gjelder følgende definisjoner:
 
 ## § 4. Registrering
 
-(1) Rederiet skal utpekte en registreringsansvarlig for rapportering av opplysninger etter [§ 5](forskrift/1999-09-06-1047/§5) og [§ 6](forskrift/1999-09-06-1047/§6) i SafeSeaNet Norway.
+(1) Rederiet skal utpeke en registreringsansvarlig for rapportering av opplysninger etter [§ 5](forskrift/1999-09-06-1047/§5) og [§ 6](forskrift/1999-09-06-1047/§6) i SafeSeaNet Norway.
 
 (2) Rederiet skal ha en prosedyre for å sikre riktig og rettidig registrering i SafeSeaNet Norway.
 
@@ -61,7 +61,7 @@ I denne forskriften gjelder følgende definisjoner:
 
 (4) Det skal være likt system for innhenting av opplysninger på samme rute eller på tilsvarende ruter.
 
-> Endret ved [forskrifter 23 juni 2015 nr. 731](forskrift/2015-06-23-731) (i kraft 1 juli 2015), [9 okt 2023 nr. 1596](forskrift/2023-10-09-1596).
+> Endret ved forskrifter [23 juni 2015 nr. 731](forskrift/2015-06-23-731) (i kraft 1 juli 2015), [9 okt 2023 nr. 1596](forskrift/2023-10-09-1596), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## § 5. Opptelling
 
