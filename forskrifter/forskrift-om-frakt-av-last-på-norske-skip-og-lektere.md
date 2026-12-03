@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2014-09-15"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2026-11-25"
 last_updated: "2021-07-13"
-xml_hash: "6c1a25bee4edd3bdd76c4b2a98abfc23a7803ac561a20c7ada0ec61546edd41c"
+xml_hash: "01330bc025673b71461fb83059cc3b8e1e6d7dee1e73fc4cfe6e2e316265e0b2"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -42,9 +42,11 @@ Kornkoden gjelder som forskrift også for et skip som fører tørr bulklast som 
 
 ## § 3. Supplerende bestemmelser om lastsikringsmanual, faktahefte for stabilitet og styrke og laste- og losseplan for lasteskip og lektere
 
-Lasteskip og lektere skal ha om bord lastsikringsmanual etter [SOLAS](traktat/1974-11-01-1) regel VI/5.6.
+Lasteskip og lektere skal ha om bord lastsikringsmanual etter SOLAS regel VI/5.6. Kravet etter SOLAS regel VI/ 5.6 om Sjøfartsdirektoratets godkjenning av lastesikringsmanualen, gjelder ikke lasteskip i innenriksfart eller lektere.
 
-Skip i innenriksfart og lektere kan unnlate å følge kravene etter [SOLAS](traktat/1974-11-01-1) regel VI/7 om faktahefte for stabilitet og styrke, og laste- og losseplan.
+Skip i innenriksfart og lektere kan unnlate å følge kravene etter SOLAS regel VI/7 om faktahefte for stabilitet og styrke, og laste- og losseplan.
+
+> Endret ved forskrift [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 ## § 4. Dispensasjon
 
