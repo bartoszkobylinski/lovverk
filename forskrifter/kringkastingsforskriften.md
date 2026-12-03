@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1997-02-28"
 last_change_in_force: "2026-01-01"
 last_updated: "2022-01-01"
-xml_hash: "60d8d374736870188766db1a0b3ce16d1dbea0c7a4450d8c87047f4207d965d7"
+xml_hash: "6ae98dbbbd2660f7788b414f9e3aa56b121490d4c6f0cd5c38fe1cfe909636ec"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-01T12:17:33.824154+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -143,7 +143,7 @@ Kringkastingsrådet kan likevel vurdere ikke-medieetiske problemstillinger knytt
 
 ## Kapittel 2 – Europeisk programmateriale i fjernsyn og beskyttelse av mindreårige seere mv.
 
-> Endret ved [forskrift 21 sep 2001 nr. 1093](forskrift/2001-09-21-1093) (i kraft 1 okt 2001). Overskrift **endres** ved forskrift [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
+> Endret ved [forskrift 21 sep 2001 nr. 1093](forskrift/2001-09-21-1093) (i kraft 1 okt 2001). **Endres** ved forskrift [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
 
 ### § 2-1. Europeisk programandel i fjernsyn
 
