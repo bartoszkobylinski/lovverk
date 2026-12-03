@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2016-01-01"
-last_change_in_force: "2026-06-16"
+last_change_in_force: "2026-11-30"
 last_updated: "2026-10-01"
-xml_hash: "f6872c7fd32e3e11509b0e78229a6e7f21bd9ffb404c8c57aefd02a93cb4d5b6"
+xml_hash: "e2719b0fb28dd5ed31b804bee19cf18d7194a90fdce2e649fd2ff94a863ee079"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-02T10:26:49.535588+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -599,7 +599,11 @@ gjelder som forskrift med de tilpasninger som følger av [vedlegg IX](avtale/avt
 
 (41) [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 1zzk (Kommisjonens gjennomføringsforordning [(EU) 2026/349](eu/32026r0349) om fastsettelse av tekniske opplysninger til bruk ved beregning av forsikringstekniske avsetninger og basiskapital for rapportering med referansedatoer fra 31. desember 2025 til 30. mars 2026 i samsvar med europaparlaments- og rådsdirektiv [2009/138/EF](eu/32009l0138)) gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
-> Tilføyd ved forskrift [29 okt 2018 nr. 1628](forskrift/2018-10-29-1628) (gjelder femte og sjette ledd), endret ved forskrifter [29 okt 2018 nr. 1628](forskrift/2018-10-29-1628) (i kraft 6 des 2018, endringen endret ved forskrift [6 des 2018 nr. 1816](forskrift/2018-12-06-1816)), [6 des 2018 nr. 1816](forskrift/2018-12-06-1816), [12 feb 2019 nr. 96](forskrift/2019-02-12-96), [21 mai 2019 nr. 644](forskrift/2019-05-21-644), [6 aug 2019 nr. 1046](forskrift/2019-08-06-1046), [28 okt 2019 nr. 1436](forskrift/2019-10-28-1436), [5 mars 2020 nr. 235](forskrift/2020-03-05-235), [6 juli 2020 nr. 1518](forskrift/2020-07-06-1518), [18 des 2020 nr. 2967](forskrift/2020-12-18-2967), [25 mars 2021 nr. 1018](forskrift/2021-03-25-1018), [29 juni 2021 nr. 2286](forskrift/2021-06-29-2286), [21 des 2021 nr. 3822](forskrift/2021-12-21-3822), [23 aug 2022 nr. 1472](forskrift/2022-08-23-1472), [3 feb 2023 nr. 140](forskrift/2023-02-03-140), [10 okt 2023 nr. 1597](forskrift/2023-10-10-1597), [16 nov 2023 nr. 1849](forskrift/2023-11-16-1849), [19 april 2024 nr. 651](forskrift/2024-04-19-651), [30 okt 2024 nr. 2591](forskrift/2024-10-30-2591), [6 nov 2024 nr. 2664](forskrift/2024-11-06-2664), [10 jan 2025 nr. 21](forskrift/2025-01-10-21), [30 juni 2025 nr. 1374](forskrift/2025-06-30-1374), [12 nov 2025 nr. 2262](forskrift/2025-11-12-2262), [16 juni 2026 nr. 1095](forskrift/2026-06-16-1095).
+(42) [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 1zzl (Kommisjonens gjennomføringsforordning [(EU) 2026/1094](eu/32026r1094) om fastsettelse av regler for anvendelsen av europaparlaments- og rådsdirektiv [2009/138/EF](eu/32009l0138) med hensyn til tekniske opplysninger til bruk ved beregning av forsikringstekniske avsetninger og basiskapital for rapportering med referansedatoer fra 31. mars 2026 til 29. juni 2026) gjelder som forskrift med de tilpasninger som følger av [vedlegg IX](avtale/avt-1992-05-02-1-v9), protokoll 1 til avtalen og avtalen for øvrig.
+
+(43) [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 1zzm (Kommisjonens gjennomføringsforordning [(EU) 2026/2041](eu/32026r2041) om fastsettelse av regler for anvendelsen av europaparlaments- og rådsdirektiv [2009/138/EF](eu/32009l0138) med hensyn til tekniske opplysninger til bruk ved beregning av forsikringstekniske avsetninger og basiskapital for rapportering med referansedatoer fra 30. juni 2026 til 29. september 2026) gjelder som forskrift med de tilpasninger som følger av [vedlegg IX](avtale/avt-1992-05-02-1-v9), protokoll 1 til avtalen og avtalen for øvrig.
+
+> Tilføyd ved forskrift [29 okt 2018 nr. 1628](forskrift/2018-10-29-1628) (gjelder femte og sjette ledd), endret ved forskrifter [29 okt 2018 nr. 1628](forskrift/2018-10-29-1628) (i kraft 6 des 2018, endringen endret ved forskrift [6 des 2018 nr. 1816](forskrift/2018-12-06-1816)), [6 des 2018 nr. 1816](forskrift/2018-12-06-1816), [12 feb 2019 nr. 96](forskrift/2019-02-12-96), [21 mai 2019 nr. 644](forskrift/2019-05-21-644), [6 aug 2019 nr. 1046](forskrift/2019-08-06-1046), [28 okt 2019 nr. 1436](forskrift/2019-10-28-1436), [5 mars 2020 nr. 235](forskrift/2020-03-05-235), [6 juli 2020 nr. 1518](forskrift/2020-07-06-1518), [18 des 2020 nr. 2967](forskrift/2020-12-18-2967), [25 mars 2021 nr. 1018](forskrift/2021-03-25-1018), [29 juni 2021 nr. 2286](forskrift/2021-06-29-2286), [21 des 2021 nr. 3822](forskrift/2021-12-21-3822), [23 aug 2022 nr. 1472](forskrift/2022-08-23-1472), [3 feb 2023 nr. 140](forskrift/2023-02-03-140), [10 okt 2023 nr. 1597](forskrift/2023-10-10-1597), [16 nov 2023 nr. 1849](forskrift/2023-11-16-1849), [19 april 2024 nr. 651](forskrift/2024-04-19-651), [30 okt 2024 nr. 2591](forskrift/2024-10-30-2591), [6 nov 2024 nr. 2664](forskrift/2024-11-06-2664), [10 jan 2025 nr. 21](forskrift/2025-01-10-21), [30 juni 2025 nr. 1374](forskrift/2025-06-30-1374), [12 nov 2025 nr. 2262](forskrift/2025-11-12-2262), [16 juni 2026 nr. 1095](forskrift/2026-06-16-1095), [30 nov 2026 nr. 2589](forskrift/2026-11-30-2589).
 
 ### § 53c. Gjennomføring av andre forordninger
 
@@ -615,7 +619,7 @@ gjelder som forskrift med de tilpasninger som følger av [vedlegg IX](avtale/avt
 
 (6) EØS-avtalen vedlegg IX nr. 1h (Kommisjonens gjennomføringsforordning [(EU) 2015/500](eu/32015r0500) om fastsettelse av tekniske gjennomføringsstandarder for framgangsmåtene for tilsynsmyndighetenes godkjenning av anvendelsen av en matching-justering i samsvar med europaparlaments- og rådsdirektiv [2009/138/EF](eu/32009l0138*)) gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
-(7) EØS-avtalen vedlegg IX nr. 1i (Kommisjonens gjennomføringsforordning [(EU) 2015/2011](eu/32015r2011) om fastsettelse av tekniske gjennomføringsstandarder for listene over regionale og lokale myndigheter med eksponeringer som skal behandles som eksponeringer mot sentralmyndigheter i samsvar med europaparlaments- og rådsdirektiv [2009/138/EF](eu/32009l0138*)) gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
+(7) [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 1i (Kommisjonens gjennomføringsforordning [(EU) 2015/2011](eu/32015r2011) om fastsettelse av tekniske gjennomføringsstandarder for listene over regionale og lokale myndigheter med eksponeringer som skal behandles som eksponeringer mot sentralmyndigheter i samsvar med europaparlaments- og rådsdirektiv [2009/138/EF](eu/32009l0138)), som endret ved Kommisjonens gjennomføringsforordning [(EU) 2026/911](eu/32026r0911), gjelder som forskrift med de tilpasninger som følger av [vedlegg IX](avtale/avt-1992-05-02-1-v9), protokoll 1 til avtalen og avtalen for øvrig.
 
 (8) EØS-avtalen vedlegg IX nr. 1j (Kommisjonens gjennomføringsforordning [(EU) 2015/2012](eu/32015r2012) om fastsettelse av tekniske gjennomføringsstandarder for framgangsmåtene for beslutninger om å fastsette, beregne og oppheve kapitalkravtillegg i samsvar med europaparlaments- og rådsdirektiv [2009/138/EF](eu/32009l0138*)) gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
@@ -639,7 +643,7 @@ gjelder som forskrift med de tilpasninger som følger av [vedlegg IX](avtale/avt
 
 (18) [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 1w (Kommisjonens gjennomføringsforordning [(EU) 2016/1800](eu/32016r1800) om fastsettelse av tekniske gjennomføringsstandarder for plasseringen av eksterne kredittvurderingsinstitusjoners kredittvurderinger på en objektiv skala for risikoklasser i samsvar med europaparlaments- og rådsdirektiv [2009/138/EF](eu/32009l0138)), som endret ved Kommisjonens gjennomføringsforordninger [(EU) 2018/633](eu/32018r0633), [(EU) 2020/744](eu/32020r0744), [(EU) 2021/2006](eu/32021r2006) og [(EU) 2024/1820](eu/32024r1820), gjelder som forskrift med de tilpasninger som følger av [vedlegg IX](avtale/avt-1992-05-02-1-v9), protokoll 1 til avtalen og avtalen for øvrig.
 
-> Tilføyd ved forskrift [29 okt 2018 nr. 1628](forskrift/2018-10-29-1628) som endret ved forskrift [6 des 2018 nr. 1816](forskrift/2018-12-06-1816) (i kraft 6 des 2018), endret ved forskrifter [28 juni 2019 nr. 942](forskrift/2019-06-28-942) (i kraft 1 aug 2019), [20 sep 2019 nr. 1142](forskrift/2019-09-20-1142), [6 juli 2020 nr. 1518](forskrift/2020-07-06-1518), [25 mars 2021 nr. 1018](forskrift/2021-03-25-1018), [9 aug 2022 nr. 1414](forskrift/2022-08-09-1414), [16 nov 2023 nr. 1849](forskrift/2023-11-16-1849), [10 jan 2025 nr. 21](forskrift/2025-01-10-21).
+> Tilføyd ved forskrift [29 okt 2018 nr. 1628](forskrift/2018-10-29-1628) som endret ved forskrift [6 des 2018 nr. 1816](forskrift/2018-12-06-1816) (i kraft 6 des 2018), endret ved forskrifter [28 juni 2019 nr. 942](forskrift/2019-06-28-942) (i kraft 1 aug 2019), [20 sep 2019 nr. 1142](forskrift/2019-09-20-1142), [6 juli 2020 nr. 1518](forskrift/2020-07-06-1518), [25 mars 2021 nr. 1018](forskrift/2021-03-25-1018), [9 aug 2022 nr. 1414](forskrift/2022-08-09-1414), [16 nov 2023 nr. 1849](forskrift/2023-11-16-1849), [10 jan 2025 nr. 21](forskrift/2025-01-10-21), [30 nov 2026 nr. 2589](forskrift/2026-11-30-2589).
 
 ## Kapittel 13. Ikrafttreden, overgangsbestemmelser mv.
 
