@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2014-09-15"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2026-11-25"
 last_updated: "2026-01-21"
-xml_hash: "b902a82f6f7f057cd54a62a35af8d78a9b6eaec4188f062901b6426311c3221b"
+xml_hash: "21e843c9f239b3937d97732e35991033605e2d8d54cf97b41ba78334b0e56765"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-03T03:31:10.400978+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1455,9 +1455,7 @@ Opplysninger som skal inngå i skjema i samsvar med § 37 sjette ledd.
 
 ## SOLAS 1974
 
-> Endret ved [forskrifter 7 des 2015 nr. 1628](forskrift/2015-12-07-1628) (i kraft 1 jan 2016), [19 des 2019 nr. 2214](forskrift/2019-12-19-2214) (i kraft 1 jan 2020), [18 des 2023 nr. 2173](forskrift/2023-12-18-2173) (i kraft 1 jan 2024), [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372), [19 des 2025 nr. 2841](forskrift/2025-12-19-2841) (i kraft 1 jan 2026).
-
-### Norsk ikke-autorativ oversettelse av SOLAS 1974 kapittel II-1 sist endret ved IMO-resolusjon MSC.532(107)
+> Endret ved [forskrifter 7 des 2015 nr. 1628](forskrift/2015-12-07-1628) (i kraft 1 jan 2016), [19 des 2019 nr. 2214](forskrift/2019-12-19-2214) (i kraft 1 jan 2020), [18 des 2023 nr. 2173](forskrift/2023-12-18-2173) (i kraft 1 jan 2024), [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372), [19 des 2025 nr. 2841](forskrift/2025-12-19-2841) (i kraft 1 jan 2026), [25 nov 2026 nr. 2586](forskrift/2026-11-25-2586).
 
 Nedenfor gjengis til informasjon Sjøfartsdirektoratets oversettelse av den internasjonale konvensjonen om sikkerhet for menneskeliv til sjøs, 1974 (SOLAS) kapittel II-1 om bygging – konstruksjon, oppdeling og stabilitet, maskineri og elektriske anlegg, tatt inn i konsolidert utgave 2024 med endringer til og med IMO-resolusjon MSC.532(107).
 
