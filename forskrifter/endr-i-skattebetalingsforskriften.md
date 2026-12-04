@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "789ddfa30819d97244b9851e910ea9cf220427aa9a3a99cf9ce53acec7852d50"
+xml_hash: "d4fa8804db15311682dc77fd96b33c1cdb6ad586f32d8ac8732107b63ed215b9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-26T07:34:37.973776+00:00"
+retrieved_at: "2026-12-04T05:01:39.078044+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -29,8 +29,8 @@ I [forskrift 21. desember 2007 nr. 1766 til utfylling og gjennomføring mv. av s
 [§ 10-4-1 første ledd bokstav b](forskrift/2007-12-21-1766/§10-4-1/ledd/1/bokstav/b), [c](forskrift/2007-12-21-1766/§10-4-1/ledd/1/bokstav/c) og [d](forskrift/2007-12-21-1766/§10-4-1/ledd/1/bokstav/d) skal lyde:
 
 1. betaling av krav på tollavgift, merverdiavgift og særavgifter som kreves opp ved innførsel, jf. [skattebetalingsloven §§ 10-30 andre ledd](lov/2005-06-17-67/§10-30/ledd/2), [10-31 andre ledd](lov/2005-06-17-67/§10-31/ledd/2) eller [10-32](lov/2005-06-17-67/§10-32), hvor beløpsgrensen er 50 kroner, unntatt for alkoholholdig drikk og tobakk, hvor det ikke gjelder noen beløpsgrense. Det gjelder heller ingen beløpsgrense for betaling av krav på merverdiavgift og særavgifter fra andre enn næringsdrivende og offentlig virksomhet,
-2. betaling av avgift på tunge kjøretøy etter bestemmelsene om korttidsbruk av tilhenger jf. særavgiftsforskriften § 24-1-7,
-3. engangsavgift på motorvogner mv. jf. særavgiftsforskriften kapittel 22, hvor beløpsgrensen er 200 kroner.
+2. betaling av avgift på tunge kjøretøy etter bestemmelsene om korttidsbruk av tilhenger jf. [særavgiftsforskriften § 24-1-7](forskrift/2026-11-30-2613/§24-1-7),
+3. engangsavgift på motorvogner mv. jf. [særavgiftsforskriften kapittel 22](forskrift/2026-11-30-2613/kap22), hvor beløpsgrensen er 200 kroner.
 
 [§ 10-4-1 første ledd bokstav e](forskrift/2007-12-21-1766/§10-4-1/ledd/1/bokstav/e) oppheves.
 
