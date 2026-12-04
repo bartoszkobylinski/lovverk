@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2022-03-01"
 last_change_in_force: "2024-02-28"
 last_updated: null
-xml_hash: "d9362af235b1390ca36b842c6e7c4134dec1f68c8d744fac031129febd845497"
+xml_hash: "4094b228300e17a079257ca6c1e4b68da5c308839071af1af5f16d151c07cac0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-04T05:01:39.078044+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -322,6 +322,8 @@ Befal gis etter grad et ledertillegg per påbegynt tjenestedøgn med følgende s
 2. lagfører (grad 9): 0,1 % av G
 3. nestleder (grad 8): 0,2 % av G
 4. leder (grad 7): 0,3 % av G.
+
+> **Endres** ved forskrift [2 des 2026 nr. 2617](forskrift/2026-12-02-2617) (i kraft 1 jan 2027).
 
 ### § 33. Godtgjøring for tapt arbeidsinntekt ved tjeneste
 
