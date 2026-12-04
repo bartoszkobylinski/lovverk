@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1991-07-15"
 last_change_in_force: "2026-11-16"
 last_updated: "2021-01-01"
-xml_hash: "b9654059bb7bd0e7d686cb441e91bf4626f1215c5776f6f9fb13de27aa02d154"
+xml_hash: "e11f64a87791cda82263820fa038a194e013262f8c316acbb581ad4acd3f31b3"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-26T07:34:37.973776+00:00"
+retrieved_at: "2026-12-04T05:01:39.078044+00:00"
 status: "current"
 eu_basis: []
 ---
