@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endr-i-merverdiavgiftsforskriften — Change history
 
-_1 events; doc_id `sf-20261116-2362`._
+_2 events; doc_id `sf-20261116-2362`._
+
+## 2026-12-04 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): endr-i-merverdiavgiftsforskriften`
+Commit: `6cc5bcb`.
 
 ## 2026-11-18 — Added to corpus
 Lines: +35 -0.

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261130-2613",
+  "events": [
+    {
+      "commit": "b79a563",
+      "date": "2026-12-04",
+      "from_path": null,
+      "lines_added": 2514,
+      "lines_removed": 0,
+      "subject": "add(forskrift): særavgiftsforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "særavgiftsforskriften"
+}

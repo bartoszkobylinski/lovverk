@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261201-2615",
+  "events": [
+    {
+      "commit": "8f88ce3",
+      "date": "2026-12-04",
+      "from_path": null,
+      "lines_added": 13,
+      "lines_removed": 13,
+      "path": "forskrifter/forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027.md",
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

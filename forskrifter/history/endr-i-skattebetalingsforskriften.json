@@ -2,6 +2,16 @@
   "doc_id": "sf-20261123-2460",
   "events": [
     {
+      "commit": "188d18a",
+      "date": "2026-12-04",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "subject": "update(forskrift): endr-i-skattebetalingsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "7e21136",
       "date": "2026-11-26",
       "from_path": null,

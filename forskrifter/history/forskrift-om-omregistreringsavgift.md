@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-omregistreringsavgift — Change history
 
-_3 events; doc_id `sf-19860702-1430`._
+_4 events; doc_id `sf-19860702-1430`._
+
+## 2026-12-04 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-omregistreringsavgift`
+Commit: `9daab86`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

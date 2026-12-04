@@ -7,10 +7,20 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-årsavgift-for-motorvogn — Change history
 
-_2 events; doc_id `sf-19860704-1433`._
+_4 events; doc_id `sf-19860704-1433`._
+
+## 2026-12-04 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-årsavgift-for-motorvogn`
+Commit: `ce221ed`.
+
+## 2026-04-29 — Content updated
+Lines: +2 -1.
+Subject: `migration: backfill eu_basis for 4523 documents`
+Commit: `3d499af`.
 
 ## 2026-04-27 — Filename renamed
-Renamed: `forskrifter/sf-19860704-1433.md` → `"forskrifter/forskrift-om-\303\245rsavgift-for-motorvogn.md"`.
+Renamed: `forskrifter/sf-19860704-1433.md` → `forskrifter/forskrift-om-årsavgift-for-motorvogn.md`.
 Lines: +2 -1.
 Subject: `migration: rename 4522 documents to slug-based filenames`
 Commit: `3dddeca`.

@@ -2,6 +2,16 @@
   "doc_id": "sf-20000629-0688",
   "events": [
     {
+      "commit": "b4343c6",
+      "date": "2026-12-04",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "subject": "update(forskrift): forskrift-om-vektårsavgift",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

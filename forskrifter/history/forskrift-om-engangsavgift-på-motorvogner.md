@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-engangsavgift-på-motorvogner — Change history
 
-_3 events; doc_id `sf-20010319-0268`._
+_4 events; doc_id `sf-20010319-0268`._
+
+## 2026-12-04 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-engangsavgift-på-motorvogner`
+Commit: `88ba1fd`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

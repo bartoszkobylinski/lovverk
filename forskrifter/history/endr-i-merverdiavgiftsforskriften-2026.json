@@ -2,6 +2,16 @@
   "doc_id": "sf-20261119-2431",
   "events": [
     {
+      "commit": "2094a5f",
+      "date": "2026-12-04",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): endr-i-merverdiavgiftsforskriften-2026",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "9d679cd",
       "date": "2026-11-24",
       "from_path": null,

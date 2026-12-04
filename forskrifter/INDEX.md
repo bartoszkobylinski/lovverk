@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Sentrale forskrifter
 
-_5168 current documents_
+_5174 current documents_
 
 - [12-pax-forskriften](12-pax-forskriften.md) — Forskrift om fartøy under 24 meter som fører 12 eller færre passasjerer
 - [a-kriminformasjonsforskriften](a-kriminformasjonsforskriften.md) — Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)
@@ -73,6 +73,7 @@ _5168 current documents_
 - [bestemmelser-om-økonomistyring-i-staten](bestemmelser-om-økonomistyring-i-staten.md) — Bestemmelser om økonomistyring i staten
 - [bevaringsforskrifta](bevaringsforskrifta.md) — Forskrift om kva dokumentasjon som skal takast vare på for ettertida (bevaringsforskrifta)
 - [bevilgningsreglementet](bevilgningsreglementet.md) — Bevilgningsreglementet
+- [biavlsforskriften](biavlsforskriften.md) — Forskrift om avlsfremmende tiltak på honningbier (biavlsforskriften)
 - [bilforskriften](bilforskriften.md) — Forskrift om godkjenning av bil og tilhenger til bil (bilforskriften)
 - [bilstønadsforskriften](bilstønadsforskriften.md) — Forskrift om stønad til motorkjøretøy eller annet transportmiddel
 - [biocidforskriften](biocidforskriften.md) — Forskrift om biocider (Biocidforskriften)
@@ -1315,6 +1316,7 @@ _5168 current documents_
 - [endr-i-produktforskriften](endr-i-produktforskriften.md) — Forskrift om endring i forskrift om begrensning i bruk av helse- og miljøfarlige kjemikalier og andre produkter (forbud mot visse kvikksølvtilsatte produkter)
 - [endr-i-regnskapsførerforskriften](endr-i-regnskapsførerforskriften.md) — Forskrift om endring i forskrift til lov om regnskapsførere (regnskapsførerforskriften)
 - [endr-i-reseptformidlerforskriften](endr-i-reseptformidlerforskriften.md) — Forskrift om endringer i forskrift 21. desember 2007 nr. 1610 om behandling av helseopplysninger i nasjonal database for elektroniske resepter (Reseptformidlerforskriften)
+- [endr-i-sivilforsvarsforskriften](endr-i-sivilforsvarsforskriften.md) — Forskrift om endring i forskrift om sivilforsvar
 - [endr-i-skattebetalingsforskriften](endr-i-skattebetalingsforskriften.md) — Forskrift om endring i skattebetalingsforskriften
 - [endr-i-strålevernforskriften](endr-i-strålevernforskriften.md) — Forskrift om endring i forskrift om strålevern og bruk av stråling (strålevernforskriften)
 - [endr-i-tollavgiftsforskriften-2026](endr-i-tollavgiftsforskriften-2026.md) — Forskrift om endring i forskrift om tollavgift (tollavgiftsforskriften)
@@ -1644,7 +1646,6 @@ _5168 current documents_
 - [forskrift-om-avkjørsler-fra-offentlig-veg](forskrift-om-avkjørsler-fra-offentlig-veg.md) — Forskrift om alminnelige regler om bygging og vedlikehold av avkjørsler fra offentlig veg.
 - [forskrift-om-avliving-av-dyr](forskrift-om-avliving-av-dyr.md) — Forskrift om avliving av dyr
 - [forskrift-om-avliving-av-hund-og-katt](forskrift-om-avliving-av-hund-og-katt.md) — Forskrift om avliving av hund og katt
-- [forskrift-om-avlsfremmende-tiltak-på-bier](forskrift-om-avlsfremmende-tiltak-på-bier.md) — Forskrift om avlsfremmende tiltak på bier
 - [forskrift-om-avsiling-av-vann-og-prøvetaking-mv-av-industrifangster-ved-landing](forskrift-om-avsiling-av-vann-og-prøvetaking-mv-av-industrifangster-ved-landing.md) — Forskrift om avsiling av vann og prøvetaking mv. av industrifangster ved landing
 - [forskrift-om-avskrivning-på-driftsmidler](forskrift-om-avskrivning-på-driftsmidler.md) — Midlertidig forskrift til skattelovens regler om avskrivning på driftsmidler og behandling av gevinster ved salg eller tap av driftsmidler.
 - [forskrift-om-avtalefestet-pensjon-for-medlemmer-av-statens-pensjonskasse-født-i-1963-eller-senere](forskrift-om-avtalefestet-pensjon-for-medlemmer-av-statens-pensjonskasse-født-i-1963-eller-senere.md) — Forskrift om avtalefestet pensjon for medlemmer av Statens pensjonskasse født i 1963 eller senere (ny ordning)
@@ -1944,6 +1945,7 @@ _5168 current documents_
 - [forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen](forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen.md) — Forskrift om endring i forskrift om håndtering av brannfarlig, reaksjonsfarlig og trykksatt stoff samt utstyr og anlegg som benyttes ved håndteringen (forskrift om håndtering av farlig stoff)
 - [forskrift-om-endring-i-forskrift-om-høyere-yrkesfaglig-utdanning](forskrift-om-endring-i-forskrift-om-høyere-yrkesfaglig-utdanning.md) — Forskrift om endring i forskrift om høyere yrkesfaglig utdanning
 - [forskrift-om-endring-i-forskrift-om-innhold-i-og-merking-og-utforming-av-tobakksvarer-mv](forskrift-om-endring-i-forskrift-om-innhold-i-og-merking-og-utforming-av-tobakksvarer-mv.md) — Forskrift om endring i forskrift om innhold i og merking og utforming av tobakksvarer mv.
+- [forskrift-om-endring-i-forskrift-om-innsendelse-og-offentliggjøring-i-forbindelse-med-flaggepliktig-verdipapirhandel-samt-delegering-av-myndighet-til-å-unnta-fra-språkkrav-etter](forskrift-om-endring-i-forskrift-om-innsendelse-og-offentliggjøring-i-forbindelse-med-flaggepliktig-verdipapirhandel-samt-delegering-av-myndighet-til-å-unnta-fra-språkkrav-etter.md) — Forskrift om endring i forskrift om innsendelse og offentliggjøring i forbindelse med flaggepliktig verdipapirhandel, samt delegering av myndighet til å unnta fra språkkrav etter verdipapirhandelloven
 - [forskrift-om-endring-i-forskrift-om-kjøre-og-hviletid-og-fartsskriver-for-vegtransport-i-eøs](forskrift-om-endring-i-forskrift-om-kjøre-og-hviletid-og-fartsskriver-for-vegtransport-i-eøs.md) — Forskrift om endring i forskrift om kjøre- og hviletid og fartsskriver for vegtransport i EØS
 - [forskrift-om-endring-i-forskrift-om-kjøre-og-hviletid-og-fartsskriver-for-vegtransport-i-eøs-2026](forskrift-om-endring-i-forskrift-om-kjøre-og-hviletid-og-fartsskriver-for-vegtransport-i-eøs-2026.md) — Forskrift om endring i forskrift om kjøre- og hviletid og fartsskriver for vegtransport i EØS
 - [forskrift-om-endring-i-forskrift-om-konkursregisteret-og-om-kunngjøringer-etter-konkursloven](forskrift-om-endring-i-forskrift-om-konkursregisteret-og-om-kunngjøringer-etter-konkursloven.md) — Forskrift om endring i forskrift om konkursregisteret og om kunngjøringer etter konkursloven
@@ -3316,6 +3318,7 @@ _5168 current documents_
 - [forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafc-reguleringsområde-i-2026](forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafc-reguleringsområde-i-2026.md) — Forskrift om regulering av fisket etter dyphavsarter i NEAFC' reguleringsområde i 2026
 - [forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafcs-reguleringsområde-i-2027](forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafcs-reguleringsområde-i-2027.md) — Forskrift om regulering av fisket etter dyphavsarter i NEAFCs reguleringsområde i 2027
 - [forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2026](forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2026.md) — Forskrift om regulering av fisket etter hestmakrell i 2026
+- [forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027](forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027.md) — Forskrift om regulering av fisket etter hestmakrell i 2027
 - [forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2026](forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2026.md) — Forskrift om regulering av fisket etter hyse i fiskevernsonen ved Svalbard i 2026
 - [forskrift-om-regulering-av-fisket-etter-hyse-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-hyse-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter hyse i Nordsjøen og Skagerrak i 2026
 - [forskrift-om-regulering-av-fisket-etter-kolmule-i-2026](forskrift-om-regulering-av-fisket-etter-kolmule-i-2026.md) — Forskrift om regulering av fisket etter kolmule i 2026
@@ -3333,6 +3336,7 @@ _5168 current documents_
 - [forskrift-om-regulering-av-fisket-etter-sild-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-sild-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter sild i Nordsjøen og Skagerrak i 2026
 - [forskrift-om-regulering-av-fisket-etter-snabeluer-nord-for-62-n-i-2026](forskrift-om-regulering-av-fisket-etter-snabeluer-nord-for-62-n-i-2026.md) — Forskrift om regulering av fisket etter snabeluer (S. mentella) nord for 62° N i 2026
 - [forskrift-om-regulering-av-fisket-etter-tobis-i-2026](forskrift-om-regulering-av-fisket-etter-tobis-i-2026.md) — Forskrift om regulering av fisket etter tobis i 2026
+- [forskrift-om-regulering-av-fisket-etter-tobis-i-2027](forskrift-om-regulering-av-fisket-etter-tobis-i-2027.md) — Forskrift om regulering av fisket etter tobis i 2027
 - [forskrift-om-regulering-av-fisket-etter-torsk-hyse-og-sei-nord-for-62-grader-nord-i-2026](forskrift-om-regulering-av-fisket-etter-torsk-hyse-og-sei-nord-for-62-grader-nord-i-2026.md) — Forskrift om regulering av fisket etter torsk, hyse og sei nord for 62 grader nord i 2026
 - [forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2026](forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2026.md) — Forskrift om regulering av fisket etter torsk i fiskevernsonen ved Svalbard i 2026
 - [forskrift-om-regulering-av-fisket-etter-torsk-i-nafo-underområde-3m-i-2026](forskrift-om-regulering-av-fisket-etter-torsk-i-nafo-underområde-3m-i-2026.md) — Forskrift om regulering av fisket etter torsk i NAFO-underområde 3M i 2026
@@ -4948,6 +4952,7 @@ _5168 current documents_
 - [sykkelrittforskriften](sykkelrittforskriften.md) — Forskrift om sykkelritt på veg (sykkelrittforskriften)
 - [sysselmesterens-retningslinjer-for-skytevåpen-og-beskyttelses-og-skremmemidler-mot-isbjørn](sysselmesterens-retningslinjer-for-skytevåpen-og-beskyttelses-og-skremmemidler-mot-isbjørn.md) — Sysselmesterens retningslinjer for skytevåpen og beskyttelses- og skremmemidler mot isbjørn
 - [sysvak-registerforskriften](sysvak-registerforskriften.md) — Forskrift om innsamling og behandling av helseopplysninger i Nasjonalt vaksinasjonsregister (SYSVAK-registerforskriften)
+- [særavgiftsforskriften](særavgiftsforskriften.md) — Forskrift til særavgiftsloven (særavgiftsforskriften)
 - [tapsforskriften-førerrettforskriften](tapsforskriften-førerrettforskriften.md) — Forskrift om tap av retten til å føre motorvogn mv.
 - [taubaneforskriften](taubaneforskriften.md) — Forskrift om taubaner (taubaneforskriften)
 - [teknisk-og-operasjonell-forskrift](teknisk-og-operasjonell-forskrift.md) — Forskrift om tekniske og operasjonelle forhold på landanlegg i petroleumsvirksomheten med mer (teknisk og operasjonell forskrift)
@@ -5151,6 +5156,7 @@ _5168 current documents_
 - [veglister-spesialtransport](veglister-spesialtransport.md) — Forskrift om spesialtransport på riks-, fylkes- og kommunale veger (veglister spesialtransport)
 - [veglister-tømmertransport](veglister-tømmertransport.md) — Forskrift om tømmertransport på riks-, fylkes- og kommunale veger (veglister tømmertransport)
 - [vegsikkerhetsforskriften](vegsikkerhetsforskriften.md) — Forskrift om sikkerhetsforvaltning av veginfrastrukturen (vegsikkerhetsforskriften)
+- [vekt-og-dimensjonsforskriften](vekt-og-dimensjonsforskriften.md) — Forskrift om vekter og dimensjoner ved kjøring på offentlig veg (vekt- og dimensjonsforskriften)
 - [verdighetsgarantiforskriften](verdighetsgarantiforskriften.md) — Forskrift om en verdig eldreomsorg (verdighetsgarantien)
 - [verdipapirfondforskriften](verdipapirfondforskriften.md) — Forskrift til verdipapirfondloven
 - [verdipapirforskriften](verdipapirforskriften.md) — Forskrift til verdipapirhandelloven (verdipapirforskriften)

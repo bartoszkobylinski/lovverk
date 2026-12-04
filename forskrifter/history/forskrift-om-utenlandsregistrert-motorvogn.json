@@ -2,6 +2,16 @@
   "doc_id": "sf-19910620-0381",
   "events": [
     {
+      "commit": "fa0d874",
+      "date": "2026-12-04",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "subject": "update(forskrift): forskrift-om-utenlandsregistrert-motorvogn",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d2213f",
       "date": "2026-11-26",
       "from_path": null,

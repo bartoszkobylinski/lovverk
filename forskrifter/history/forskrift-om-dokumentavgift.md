@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-dokumentavgift — Change history
 
-_3 events; doc_id `sf-19751216-0001`._
+_4 events; doc_id `sf-19751216-0001`._
+
+## 2026-12-04 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-dokumentavgift`
+Commit: `ce99953`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

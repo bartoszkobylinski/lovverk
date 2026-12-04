@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-utenlandsregistrert-motorvogn — Change history
 
-_4 events; doc_id `sf-19910620-0381`._
+_5 events; doc_id `sf-19910620-0381`._
+
+## 2026-12-04 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-utenlandsregistrert-motorvogn`
+Commit: `fa0d874`.
 
 ## 2026-11-26 — Content updated
 Lines: +5 -5.

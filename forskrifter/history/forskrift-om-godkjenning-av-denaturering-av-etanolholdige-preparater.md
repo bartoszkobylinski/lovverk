@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-godkjenning-av-denaturering-av-etanolholdige-preparater — Change history
 
-_3 events; doc_id `sf-20151216-1686`._
+_4 events; doc_id `sf-20151216-1686`._
+
+## 2026-12-04 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-godkjenning-av-denaturering-av-etanolholdige-preparater`
+Commit: `aec73c5`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

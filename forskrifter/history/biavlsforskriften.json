@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261127-2618",
+  "events": [
+    {
+      "commit": "0a74735",
+      "date": "2026-12-04",
+      "from_path": null,
+      "lines_added": 190,
+      "lines_removed": 0,
+      "subject": "add(forskrift): biavlsforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "biavlsforskriften"
+}
