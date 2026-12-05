@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-01-01"
 last_change_in_force: "2026-12-01"
 last_updated: null
-xml_hash: "9f5bd1b30df9fdd42fdcd9d4af68cd77319363db295e63e9cfe35af846eb78da"
+xml_hash: "229fcaa009ef5c303e1b710864eac6101fc03881daea575ef0280276d937531d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-05T13:00:08.748787+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -64,6 +64,8 @@ Innkrevingsmyndigheten krever inn
 3. sakskostnader tilkjent staten i sivile saker
 4. erstatning og andre pengekrav som er tilkjent en fornærmet eller annen skadelidt i en offentlig straffesak, dersom den berettigete ønsker det
 5. erstatning og andre pengekrav tilkjent en skadelidt eller dennes etterlatte i sivil sak på grunn av en straffbar handling som krenker liv, helse eller frihet, etter begjæring fra den berettigede.
+
+> Endret ved forskrifter [1 des 2026 nr. 2595](forskrift/2026-12-01-2595), [2 des 2026 nr. 2620](forskrift/2026-12-02-2620) (i kraft 1 des 2026).
 
 ### § 2-6. Tvangsmulkt og overtredelsesgebyr
 
@@ -119,7 +121,7 @@ Innkrevingsmyndigheten krever inn
 - [verdipapirhandelloven](lov/2007-06-29-75)
 - [åpenhetsloven](lov/2021-06-18-99).
 
-(2) [^1] Innkrevingsmyndigheten krever inn overtredelsesgebyr ilagt med hjemmel i
+(2) Innkrevingsmyndigheten krever inn overtredelsesgebyr ilagt med hjemmel i
 
 - [advokatloven](lov/2022-05-12-28)
 - [angrerettloven](lov/2014-06-20-27)
@@ -129,6 +131,7 @@ Innkrevingsmyndigheten krever inn
 - [arbeidsmiljøloven](lov/2005-06-17-62)
 - [avtaleloven](lov/1918-05-31-4)
 - [bildeprogramloven](lov/2015-02-06-7)
+- [CBAM-loven](lov/2026-06-19-52)
 - [deltakerloven](lov/1999-03-26-15)
 - [ehandelsloven](lov/2003-05-23-35)
 - [el-tilsynsloven](lov/1929-05-24-4)
@@ -179,9 +182,7 @@ Innkrevingsmyndigheten krever inn
 - [yrkestransportlova § 40a](lov/2002-06-21-45/§40a)
 - [åpenhetsloven](lov/2021-06-18-99).
 
-> Endret ved forskrifter [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [1 des 2026 nr. 2595](forskrift/2026-12-01-2595).
-
-1 Inkurie: Ved en inkurie i endringsforskrift [1 des 2026 nr. 2595](forskrift/2026-12-01-2595) ble ikke annet ledd endret.
+> Endret ved forskrifter [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [1 des 2026 nr. 2595](forskrift/2026-12-01-2595), [2 des 2026 nr. 2620](forskrift/2026-12-02-2620) (i kraft 1 des 2026).
 
 ### § 2-7. Gebyrer og avgifter mv.
 
