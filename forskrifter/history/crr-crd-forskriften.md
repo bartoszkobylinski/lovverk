@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # crr-crd-forskriften — Change history
 
-_8 events; doc_id `sf-20140822-1097`._
+_9 events; doc_id `sf-20140822-1097`._
+
+## 2026-12-05 — Content updated
+Lines: +5 -4.
+Subject: `update(forskrift): crr-crd-forskriften`
+Commit: `ab79eeb`.
 
 ## 2026-12-03 — Content updated
 Lines: +8 -5.

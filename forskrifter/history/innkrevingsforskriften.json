@@ -2,6 +2,16 @@
   "doc_id": "sf-20250701-1396",
   "events": [
     {
+      "commit": "1072376",
+      "date": "2026-12-05",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 6,
+      "subject": "update(forskrift): innkrevingsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "b5b0629",
       "date": "2026-12-03",
       "from_path": null,

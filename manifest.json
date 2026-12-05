@@ -69633,14 +69633,14 @@
     },
     "sf-20140822-1097": {
       "doc_type": "forskrift",
-      "embedding_hash": "289fb9fae80b845e2a6ab3d0f68d5c0a1b506dbdcf26ee8b204477dc55c98483",
-      "embedding_input_hash": "121e82ad78bd340db5e49c840c13470e26678f05d108a69c832e0d5924775986",
-      "embedding_sidecar_sha256": "58d665a43f02ba4b691f3941da7c1a25d73884c2c5fe11be0482861e8aecc45c",
+      "embedding_hash": "12c2f3f3b71efc7e2954a73a4583dabe8114a0fdabb88ff3d2a5c536004e79e7",
+      "embedding_input_hash": "be35150b94d61133e8b248d691522d4a7b01ff4aca518e1b15760dde53c730db",
+      "embedding_sidecar_sha256": "d6968e9823c9ceda57297e5914da47123a651ba1a351414636a6d8f51f5d8d5e",
       "embedding_space": "provider=openai;model=text-embedding-3-large;dim=3072;endpoint=default",
       "embedding_space_id": "738c919fa57385d94c558d93c4b0e588",
       "eu_basis": [],
-      "last_changed": "2026-12-03",
-      "last_seen": "2026-12-03T03:31:10.400978Z",
+      "last_changed": "2026-12-05",
+      "last_seen": "2026-12-05T13:00:08.748787Z",
       "markdown_path": "forskrifter/crr-crd-forskriften.md",
       "removed_reason": null,
       "renderer_version": 8,
@@ -69648,8 +69648,8 @@
       "source_dataset": "gjeldende-sentrale-forskrifter",
       "status": "current",
       "title": "Forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften)",
-      "total_changes": 8,
-      "xml_hash": "289fb9fae80b845e2a6ab3d0f68d5c0a1b506dbdcf26ee8b204477dc55c98483"
+      "total_changes": 9,
+      "xml_hash": "12c2f3f3b71efc7e2954a73a4583dabe8114a0fdabb88ff3d2a5c536004e79e7"
     },
     "sf-20140822-1121": {
       "doc_type": "forskrift",
@@ -93955,14 +93955,14 @@
     },
     "sf-20220406-0633": {
       "doc_type": "forskrift",
-      "embedding_hash": "1d3d34dfb26523d75095e651a8d54cdd1b6548947db175e475b43e63b3469619",
-      "embedding_input_hash": "530e40b9817d4885325c9f5c031e3ee14750f76fc178b6d72f1c267734fb1284",
-      "embedding_sidecar_sha256": "e5d2a83c4b54d2a36f1914e138866561a36f2dc0d53c78ab4cb5b2dacfd52782",
+      "embedding_hash": "084e774302cbde53c7ceb2a9137b3e6fd5050d87b5d3ff5c24b6e547f7975bf9",
+      "embedding_input_hash": "0dc97f41b7b36342feb8fcd5d185e20d1c058844606b51eeddab17694ed6fbcd",
+      "embedding_sidecar_sha256": "d13d66998f530b295d802fac6d6aa3cfd65101802a49c80b6542316568396fc7",
       "embedding_space": "provider=openai;model=text-embedding-3-large;dim=3072;endpoint=default",
       "embedding_space_id": "738c919fa57385d94c558d93c4b0e588",
       "eu_basis": [],
-      "last_changed": "2026-12-04",
-      "last_seen": "2026-12-04T05:01:39.078044Z",
+      "last_changed": "2026-12-05",
+      "last_seen": "2026-12-05T13:00:08.748787Z",
       "markdown_path": "forskrifter/dyreimportforskriften.md",
       "removed_reason": null,
       "renderer_version": 8,
@@ -93970,8 +93970,8 @@
       "source_dataset": "gjeldende-sentrale-forskrifter",
       "status": "current",
       "title": "Forskrift som utfyller dyrehelseforskriften med bestemmelser om import av visse levende dyr, avlsmateriale og animalske produkter fra tredjestater (dyreimportforskriften)",
-      "total_changes": 34,
-      "xml_hash": "1d3d34dfb26523d75095e651a8d54cdd1b6548947db175e475b43e63b3469619"
+      "total_changes": 35,
+      "xml_hash": "084e774302cbde53c7ceb2a9137b3e6fd5050d87b5d3ff5c24b6e547f7975bf9"
     },
     "sf-20220406-0634": {
       "doc_type": "forskrift",
@@ -105513,14 +105513,14 @@
     },
     "sf-20250701-1396": {
       "doc_type": "forskrift",
-      "embedding_hash": "9f5bd1b30df9fdd42fdcd9d4af68cd77319363db295e63e9cfe35af846eb78da",
-      "embedding_input_hash": "74ebf8344952a365a723583b7d5124992300d3f5ace475e71552020c4c8f3fbd",
-      "embedding_sidecar_sha256": "e0c58fb9ffe78d14015f0c54b6293c68202b6a428c2470a82ba63dd26d0b8b32",
+      "embedding_hash": "229fcaa009ef5c303e1b710864eac6101fc03881daea575ef0280276d937531d",
+      "embedding_input_hash": "0d07d14af652489454aaa0481a6375cfa56eb650fa19e48d6ce6c0f6fc163329",
+      "embedding_sidecar_sha256": "5c18e4ba4d324b98423468f83d1ca33c9d4cd106c6a65f1e1f025efd4ec41b7a",
       "embedding_space": "provider=openai;model=text-embedding-3-large;dim=3072;endpoint=default",
       "embedding_space_id": "738c919fa57385d94c558d93c4b0e588",
       "eu_basis": [],
-      "last_changed": "2026-12-03",
-      "last_seen": "2026-12-03T03:31:10.400978Z",
+      "last_changed": "2026-12-05",
+      "last_seen": "2026-12-05T13:00:08.748787Z",
       "markdown_path": "forskrifter/innkrevingsforskriften.md",
       "removed_reason": null,
       "renderer_version": 8,
@@ -105528,8 +105528,8 @@
       "source_dataset": "gjeldende-sentrale-forskrifter",
       "status": "current",
       "title": "Forskrift om innkreving av statlige krav mv. (innkrevingsforskriften)",
-      "total_changes": 6,
-      "xml_hash": "9f5bd1b30df9fdd42fdcd9d4af68cd77319363db295e63e9cfe35af846eb78da"
+      "total_changes": 7,
+      "xml_hash": "229fcaa009ef5c303e1b710864eac6101fc03881daea575ef0280276d937531d"
     },
     "sf-20250701-1397": {
       "doc_type": "forskrift",
@@ -115991,6 +115991,6 @@
       "xml_hash": "f2c89bd49540c698f6526ea0c3ba0714116f10d7a77a9168c8e319e71027c5bf"
     }
   },
-  "generated_at": "2026-12-04T05:01:39.078044Z",
+  "generated_at": "2026-12-05T13:00:08.748787Z",
   "version": 1
 }
