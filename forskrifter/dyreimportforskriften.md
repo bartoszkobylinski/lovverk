@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2022-04-28"
 last_change_in_force: "2026-12-03"
 last_updated: "2022-11-16"
-xml_hash: "1d3d34dfb26523d75095e651a8d54cdd1b6548947db175e475b43e63b3469619"
+xml_hash: "084e774302cbde53c7ceb2a9137b3e6fd5050d87b5d3ff5c24b6e547f7975bf9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-04T05:01:39.078044+00:00"
+retrieved_at: "2026-12-05T13:00:08.748787+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -5046,6 +5046,6 @@ Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversette
 
 Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversettelse ikke foreligger per dags dato.
 
-- Forordning (EU) 2026/2658: [pdf-fil](static/SF/32026r2658d-01.pdf).
+- Forordning [(EU) 2026/2658](eu/32026r2658): [pdf-fil](static/SF/32026r2658d-01.pdf).
 
 > Tilføyd ved forskrift [1 des 2026 nr. 2614](forskrift/2026-12-01-2614) (i kraft 2 des 2026).
