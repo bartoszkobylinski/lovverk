@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2004-07-01"
 last_change_in_force: "2022-12-20"
 last_updated: "2024-01-02"
-xml_hash: "f1c649ed9e9db1ee9becaa57e9e5e5ae40554a5318ecaa593dccece2311a2520"
+xml_hash: "06cb0f0f2afe76f3cd7e3ddb792aad7d8c4d59d96036fb75c17a010b5eb4a5da"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-08T15:15:13.254033+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -305,6 +305,8 @@ Ved mottak av melding som er underlagt krav om bruk av avansert elektronisk sign
 
 Hvis en melding som er signert med avansert elektronisk signatur ikke tilfredsstiller kontrollene i første ledd, og dette har betydning for behandling av meldingen i forvaltningsorganet, skal det sendes melding til avsender i henhold til reglene i [§ 7](forskrift/2004-06-25-988/§7).
 
+> **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+
 ### § 28. Arkivering av avansert elektronisk signatur mv.
 
 Melding som er signert med en avansert elektronisk signatur, og som blir arkivert, skal arkiveres sammen med de opplysninger som er nødvendige for å bekrefte signaturen.
@@ -365,6 +367,8 @@ Bestemmelsene i [lov 15. juni 2018 nr. 38 om behandling av personopplysninger (p
 
 ## Kapittel 8. Diverse bestemmelser
 
+> **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+
 ### § 36. Koordinerende organ
 
 Kongen kan utpeke et organ som har koordineringsansvar for forvaltningens bruk av sikkerhetstjenester og -produkter ved elektronisk kommunikasjon med og i forvaltningen.
@@ -375,7 +379,7 @@ Koordineringsorganet kan bestemme at det under tjeneste for forvaltningsorganer 
 
 Koordineringsorganet kan bestemme at det ved elektronisk kommunikasjon med og i forvaltningen bare skal benyttes sertifikater som er oppført på liste publisert i henhold til [forskrift 21. november 2019 nr. 1578 om selvdeklarasjon av ordninger for elektronisk identifikasjon (selvdeklarasjonsforskriften) § 13](forskrift/2019-11-21-1578/§13) første ledd.
 
-> Endret ved forskrift [20 des 2022 nr. 2304](forskrift/2022-12-20-2304).
+> Endret ved forskrift [20 des 2022 nr. 2304](forskrift/2022-12-20-2304). **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
 
 ### § 37. Overgangsbestemmelse – kobling mot register over digital kontaktinformasjon og reservasjon – bruk av samtykker og varslingsadresser
 
@@ -387,14 +391,18 @@ Med mindre et avgitt samtykke er tidsbegrenset, gjelder samtykke til elektronisk
 
 Denne bestemmelsen gjelder ikke utover 1. januar 2016.
 
+> **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+
 ### § 38. Gjenbruk av personopplysninger i kontaktregisteret tilknyttet ID-porten
 
 Personopplysninger som er registrert om den enkelte i kontaktregisteret som er tilknyttet ID-porten kan utleveres til og gjenbrukes i register over digital kontaktinformasjon og reservasjon.
 
 Den enkelte skal informeres om utleveringen og om adgangen til å oppdatere opplysningene, samt om adgangen til å reservere seg mot elektronisk kommunikasjon, jf. [§ 9](forskrift/2004-06-25-988/§9), og om adgang til å slette kontaktopplysningene.
 
+> **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+
 ### § 39. Ikrafttredelse
 
 Forskriften trer i kraft 1. juli 2004.
 
-> Forskriften endret i sin helhet ved [forskrift 7 feb 2014 nr. 102](forskrift/2014-02-07-102) (i kraft straks og 1 juli 2014).
+> Forskriften endret i sin helhet ved [forskrift 7 feb 2014 nr. 102](forskrift/2014-02-07-102) (i kraft straks og 1 juli 2014). **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
