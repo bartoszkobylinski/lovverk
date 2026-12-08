@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-09-30"
 last_change_in_force: "2026-12-02"
 last_updated: "2020-09-02"
-xml_hash: "12c2f3f3b71efc7e2954a73a4583dabe8114a0fdabb88ff3d2a5c536004e79e7"
+xml_hash: "689b170af33cdb17161fc481c9b92140a9364afea50fd1dacc902133eacad97b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-05T13:00:08.748787+00:00"
+retrieved_at: "2026-12-08T15:15:13.254033+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -268,7 +268,7 @@ Fra 1. januar 2025 og frem til og med 30. juni 2025 skal foretak som benytter IR
 
 Fra 1. januar 2025 og frem til og med 31. desember 2026 skal foretak som benytter IRB-metode, ha en gjennomsnittlig risikovekt for eksponeringer med pantesikkerhet i næringseiendom i Norge som ikke er lavere enn 35 prosent.
 
-> Endret ved forskrifter [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [8 des 2020 nr. 2645](forskrift/2020-12-08-2645) (i kraft 31 des 2020), [16 des 2022 nr. 2244](forskrift/2022-12-16-2244) (i kraft 31 des 2022), [6 des 2024 nr. 2951](forskrift/2024-12-06-2951) (i kraft 1 jan 2025).
+> Endret ved forskrifter [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [8 des 2020 nr. 2645](forskrift/2020-12-08-2645) (i kraft 31 des 2020), [16 des 2022 nr. 2244](forskrift/2022-12-16-2244) (i kraft 31 des 2022), [6 des 2024 nr. 2951](forskrift/2024-12-06-2951) (i kraft 1 jan 2025). **Endres** ved forskrift [3 des 2026 nr. 2638](forskrift/2026-12-03-2638) (i kraft 1 jan 2027).
 
 ### § 5. Ren kjernekapital
 
