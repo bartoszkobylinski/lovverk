@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "3f7c628f0ab2fb0b62cfb9e452c002ea1d84b3f2658832b95b34aa8f1aab27c3"
+xml_hash: "e26b684dcdfc187670688ad6a3b6d09ef746dd215b06d182b4e393e552cf88b0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-08T15:15:13.254033+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -43,7 +43,7 @@ Det skal i tillegg innbetales 1000 kroner for hver sak som omhandler kontrollsan
 
 I saker der klager gis delvis medhold, ansees saken som tapt. Det er den innklagede virksomheten som skal betale gebyr for behandlet, trukket eller tapt sak. Dette gjelder også der klager trekker saken som følge av at virksomheten har informert om at kravet skal frafalles, og kravet ikke er frafalt før saken ble bragt inn for Parkeringsklagenemnda.
 
-> Endret ved forskrifter [21 des 2017 nr. 2359](forskrift/2017-12-21-2359) (i kraft 1 jan 2018), [19 des 2018 nr. 2175](forskrift/2018-12-19-2175) (i kraft 1 jan 2019), [13 nov 2019 nr. 1508](forskrift/2019-11-13-1508) (i kraft 1 jan 2020), [14 sep 2020 nr. 1983](forskrift/2020-09-14-1983) (i kraft 1 jan 2021), [27 nov 2023 nr. 1955](forskrift/2023-11-27-1955) (i kraft 1 jan 2024), [14 juni 2024 nr. 1047](forskrift/2024-06-14-1047) (i kraft 1 juli 2024), [21 nov 2025 nr. 2400](forskrift/2025-11-21-2400) (i kraft 1 jan 2026).
+> Endret ved forskrifter [21 des 2017 nr. 2359](forskrift/2017-12-21-2359) (i kraft 1 jan 2018), [19 des 2018 nr. 2175](forskrift/2018-12-19-2175) (i kraft 1 jan 2019), [13 nov 2019 nr. 1508](forskrift/2019-11-13-1508) (i kraft 1 jan 2020), [14 sep 2020 nr. 1983](forskrift/2020-09-14-1983) (i kraft 1 jan 2021), [27 nov 2023 nr. 1955](forskrift/2023-11-27-1955) (i kraft 1 jan 2024), [14 juni 2024 nr. 1047](forskrift/2024-06-14-1047) (i kraft 1 juli 2024), [21 nov 2025 nr. 2400](forskrift/2025-11-21-2400) (i kraft 1 jan 2026). **Endres** ved forskrift [17 sep 2026 nr. 2636](forskrift/2026-09-17-2636) (i kraft 1 jan 2027).
 
 ## § 4. Innrapportering av antallet ilagte kontrollsanksjoner
 
