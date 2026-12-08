@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2026-12-03"
 last_updated: "2017-01-03"
-xml_hash: "60ef2dba5826b309230ad99470a2f19928c1a04ec3e469afb5499e0c8c1a1aee"
+xml_hash: "96f870916c38e5dbc08f4f5863af88d1cc9564861c858019a20b56c8e707ef5b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-08T15:15:13.254033+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -167,6 +167,26 @@ Eieren av internt fordelingsnett skal sikre at det interne fordelingsnettet er i
 ## § 16. Materialer
 
 Vannverkseieren og eieren av internt fordelingsnett skal sikre at de materialene som kommer i kontakt med drikkevannet, er helsemessig trygge. Materialene skal ikke avgi stoffer til drikkevannet i helsefarlige mengder eller i mengder som bidrar til at drikkevannet blir mindre klart eller får framtredende lukt, smak eller farge.
+
+## § 16a. Nasjonalt samsvarssertifikat for materialer og produkter i kontakt med drikkevann til menneskelig konsum
+
+Materialer og produkter i kontakt med drikkevann til menneskelig konsum som oppfyller kravene i [drikkevannsforskriften](forskrift/2016-12-22-1868) eller [byggteknisk forskrift](forskrift/2017-06-19-840), anses å ha nasjonalt samsvarssertifikat dersom et av følgende krav er oppfylt per 31. desember 2026:
+
+1. Produktet er produktsertifisert og dokumentasjonen viser at produktkravene er oppfylt.
+2. Det kan vises til annen dokumentasjon som verifiserer at produktkravene er oppfylt.
+
+Produktsertifisering etter første ledd bokstav a kan være utstedt av et akkreditert sertifiseringsorgan i Norge eller av et akkreditert sertifiseringsorgan i et annet EØS-land. Sertifikatet skal være relevant og egnet for produktets tiltenkte bruksområde og formål. Det skal framgå av sertifikatet at produktet er egnet for kontakt med drikkevann.
+
+Annen dokumentasjon etter første ledd bokstav b skal være relevant for materialet eller produktets tiltenkte formål og anvendelse. Det skal fremgå av dokumentasjonen at materialet eller produktet er egnet for kontakt med drikkevann. Slik annen dokumentasjon kan være, men er ikke begrenset til:
+
+1. SINTEF Teknisk Godkjenning eller tilsvarende produktgodkjennelser,
+2. testrapporter eller lignende fra anerkjente laboratorier eller tredjepartsorganer hjemmehørende i EØS-området,
+3. annen dokumentasjon som viser at materialet eller produktet ikke forringer drikkevannskvaliteten og er vurdert etter anerkjente testmetoder,
+4. dokumentasjon for at produktet eller materialet overholder krav til materialer og produkter i kontakt med næringsmidler i henhold til [forskrift 21. desember 1993 nr. 1381 om materialer og gjenstander i kontakt med næringsmidler](forskrift/1993-12-21-1381),
+5. dokumentasjon som viser at produktet består av materialer som ikke forringer drikkevannskvaliteten,
+6. dokumentasjon som viser at materialet eller produktet er godkjent for bruk i annet EU/EØS-land.
+
+> Tilføyd ved forskrift [3 des 2026 nr. 2639](forskrift/2026-12-03-2639).
 
 ## § 17. Registrering
 
