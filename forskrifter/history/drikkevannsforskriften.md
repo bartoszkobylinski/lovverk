@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # drikkevannsforskriften — Change history
 
-_3 events; doc_id `sf-20161222-1868`._
+_4 events; doc_id `sf-20161222-1868`._
+
+## 2026-12-08 — Content updated
+Lines: +23 -3.
+Subject: `update(forskrift): drikkevannsforskriften`
+Commit: `0da581c`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

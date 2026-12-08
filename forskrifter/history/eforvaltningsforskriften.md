@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # eforvaltningsforskriften — Change history
 
-_3 events; doc_id `sf-20040625-0988`._
+_4 events; doc_id `sf-20040625-0988`._
+
+## 2026-12-08 — Content updated
+Lines: +12 -4.
+Subject: `update(forskrift): eforvaltningsforskriften`
+Commit: `1c377dd`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

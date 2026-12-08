@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261204-2640",
+  "events": [
+    {
+      "commit": "8dc2ca4",
+      "date": "2026-12-08",
+      "from_path": null,
+      "lines_added": 33,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-medlemspremie-i-pensjonstrygden-for-fiskere-for-2027.md",
+      "subject": "add(forskrift): forskrift-om-medlemspremie-i-pensjonstrygden-for-fiskere-for-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

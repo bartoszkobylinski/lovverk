@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Sentrale forskrifter
 
-_5174 current documents_
+_5180 current documents_
 
 - [12-pax-forskriften](12-pax-forskriften.md) — Forskrift om fartøy under 24 meter som fører 12 eller færre passasjerer
 - [a-kriminformasjonsforskriften](a-kriminformasjonsforskriften.md) — Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)
@@ -102,6 +102,7 @@ _5174 current documents_
 - [clp-forskriften](clp-forskriften.md) — Forskrift om klassifisering, merking og emballering av stoffer og stoffblandinger (CLP-forskriften)
 - [cold-response-soneforskrift](cold-response-soneforskrift.md) — Forskrift om krav for å beskytte fiske-, dyre- og plantehelse i forbindelse med militærøvelse Cold Response 2026 (Cold Response-soneforskrift)
 - [crr-crd-forskriften](crr-crd-forskriften.md) — Forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften)
+- [cruiseavgiftforskriften](cruiseavgiftforskriften.md) — Forskrift om kommunal cruiseavgift (cruiseavgiftforskriften)
 - [csm-overvåkning-forskriften](csm-overvåkning-forskriften.md) — Forskrift om gjennomføring av felles sikkerhetsmetode for overvåking som skal anvendes av jernbaneforetak, infrastrukturforvaltere og enheter med ansvar for vedlikehold (CSM overvåkning-forskriften)
 - [csm-ra-forskriften](csm-ra-forskriften.md) — Forskrift om en felles sikkerhetsmetode for risikoevaluering og -vurdering (CSM RA-forskriften)
 - [csm-sikkerhetsmål-forskriften](csm-sikkerhetsmål-forskriften.md) — Forskrift om gjennomføring av vedtak 2009/460/EF om innføring av felles sikkerhetsmetode for vurdering av sikkerhetsmål (CSM sikkerhetsmål-forskriften)
@@ -1275,6 +1276,7 @@ _5174 current documents_
 - [elsam-forskriften](elsam-forskriften.md) — Forskrift om elektronisk kommunikasjon med domstolene
 - [endr-delegering-etter-sjøfartsloven](endr-delegering-etter-sjøfartsloven.md) — Endring vedrørende delegering av myndighet etter sjøfartsloven (kjenningssignal – fiskerifartøyer).
 - [endr-i-aktivitetsforskriften](endr-i-aktivitetsforskriften.md) — Forskrift om endring i forskrift om utføring av aktiviteter i petroleumsvirksomheten (aktivitetsforskriften)
+- [endr-i-crr-crd-forskriften](endr-i-crr-crd-forskriften.md) — Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (IRB-gulv for risikovekting av eiendomslån)
 - [endr-i-delvis-ikrafts-av-lov-2005-101](endr-i-delvis-ikrafts-av-lov-2005-101.md) — Vedtak om endring i delvis ikraftsetting av lov 17. juni 2005 nr. 101 om eigedomsregistrering (matrikkellova)
 - [endr-i-departementsstruktur-og-ansvarsfordeling](endr-i-departementsstruktur-og-ansvarsfordeling.md) — Endring i departementsstrukturen og i ansvarsfordelingen mellom departementene
 - [endr-i-departementsstrukturen-og-ansvarsfordeling](endr-i-departementsstrukturen-og-ansvarsfordeling.md) — Endringer i departementsstrukturen og i ansvarsfordelingen mellom departementer
@@ -1282,6 +1284,7 @@ _5174 current documents_
 - [endr-i-departementsstrukturen-og-i-ansvarsfordelingen-mellom-departementene-2](endr-i-departementsstrukturen-og-i-ansvarsfordelingen-mellom-departementene-2.md) — Endringer i departementsstrukturen og i ansvarsfordelingen mellom departementene
 - [endr-i-departementstrukturen-fra-01-01-2010](endr-i-departementstrukturen-fra-01-01-2010.md) — Endringer i departementstrukturen fra 1. januar 2010
 - [endr-i-dyreimportforskriften](endr-i-dyreimportforskriften.md) — Forskrift om endring i dyreimportforskriften for å gjennomføre endringer av tredjelandslista, forordning (EU) 2026/2503
+- [endr-i-eforvaltningsforskriften](endr-i-eforvaltningsforskriften.md) — Forskrift om endringer i forskrift om elektronisk kommunikasjon med og i forvaltningen (eForvaltningsforskriften)
 - [endr-i-eu-gjødselvareforskriften](endr-i-eu-gjødselvareforskriften.md) — Forskrift om endring i forskrift om EU-gjødselvarer
 - [endr-i-fastlegeforskriften](endr-i-fastlegeforskriften.md) — Forskrift om endring i forskrift om fastlegeordning i kommunene
 - [endr-i-finansforetaksforskriften](endr-i-finansforetaksforskriften.md) — Forskrift om endring i forskrift om finansforetak og finanskonsern (finansforetaksforskriften)
@@ -1935,7 +1938,9 @@ _5174 current documents_
 - [forskrift-om-endring-i-bokføringsforskriften](forskrift-om-endring-i-bokføringsforskriften.md) — Forskrift om endring i bokføringsforskriften
 - [forskrift-om-endring-i-forskrift-25-april-2025-nr-684-om-forbud-mot-markedsføring-av-visse-næringsmidler-særlig-rettet-mot-barn](forskrift-om-endring-i-forskrift-25-april-2025-nr-684-om-forbud-mot-markedsføring-av-visse-næringsmidler-særlig-rettet-mot-barn.md) — Forskrift om endring i forskrift 25. april 2025 nr. 684 om forbud mot markedsføring av visse næringsmidler særlig rettet mot barn
 - [forskrift-om-endring-i-forskrift-om-adopsjon](forskrift-om-endring-i-forskrift-om-adopsjon.md) — Forskrift om endring i forskrift om adopsjon
+- [forskrift-om-endring-i-forskrift-om-bruk-av-kjøretøy-2026](forskrift-om-endring-i-forskrift-om-bruk-av-kjøretøy-2026.md) — Forskrift om endring i forskrift om bruk av kjøretøy
 - [forskrift-om-endring-i-forskrift-om-bruk-av-personlig-verneutstyr-under-kjøring-med-motorvogn](forskrift-om-endring-i-forskrift-om-bruk-av-personlig-verneutstyr-under-kjøring-med-motorvogn.md) — Forskrift om endring i forskrift om bruk av personlig verneutstyr under kjøring med motorvogn
+- [forskrift-om-endring-i-forskrift-om-brukerfinansiering-av-parkeringsklagenemnda](forskrift-om-endring-i-forskrift-om-brukerfinansiering-av-parkeringsklagenemnda.md) — Forskrift om endring i forskrift om brukerfinansiering av Parkeringsklagenemnda
 - [forskrift-om-endring-i-forskrift-om-bustøtte](forskrift-om-endring-i-forskrift-om-bustøtte.md) — Forskrift om endring i forskrift om bustøtte
 - [forskrift-om-endring-i-forskrift-om-bygging-av-flyttbare-innretninger-forskrift-om-risikoanalyse-for-flyttbare-innretninger-og-forskrift-om-sikringstiltak-mot-brann-og-eksplosjon-på-flyttbare](forskrift-om-endring-i-forskrift-om-bygging-av-flyttbare-innretninger-forskrift-om-risikoanalyse-for-flyttbare-innretninger-og-forskrift-om-sikringstiltak-mot-brann-og-eksplosjon-på-flyttbare.md) — Forskrift om endring i forskrift om bygging av flyttbare innretninger, forskrift om risikoanalyse for flyttbare innretninger og forskrift om sikringstiltak mot brann og eksplosjon på flyttbare innretninger
 - [forskrift-om-endring-i-forskrift-om-elsertifikater](forskrift-om-endring-i-forskrift-om-elsertifikater.md) — Forskrift om endring i forskrift om elsertifikater
@@ -2766,6 +2771,7 @@ _5174 current documents_
 - [forskrift-om-medlemskap-i-pensjonsordning-mv](forskrift-om-medlemskap-i-pensjonsordning-mv.md) — Forskrift om medlemskap i pensjonsordning for personer som ikke er pliktig medlem i folketrygden
 - [forskrift-om-medlemskap-i-trygden-fengselsopphold-mv](forskrift-om-medlemskap-i-trygden-fengselsopphold-mv.md) — Forskrift om medlemskap i trygden under fengselsopphold mv.
 - [forskrift-om-medlemspremie-i-pensjonstrygden-for-fiskere-for-2026](forskrift-om-medlemspremie-i-pensjonstrygden-for-fiskere-for-2026.md) — Forskrift om medlemspremie i pensjonstrygden for fiskere for 2026
+- [forskrift-om-medlemspremie-i-pensjonstrygden-for-fiskere-for-2027](forskrift-om-medlemspremie-i-pensjonstrygden-for-fiskere-for-2027.md) — Forskrift om medlemspremie i pensjonstrygden for fiskere for 2027
 - [forskrift-om-medleverordninger-mv](forskrift-om-medleverordninger-mv.md) — Forskrift om arbeidstid i institusjoner som har medleverordninger
 - [forskrift-om-medvirkningsordninger](forskrift-om-medvirkningsordninger.md) — Forskrift om kommunale og fylkeskommunale råd for eldre, personer med funksjonsnedsettelse og ungdom (forskrift om medvirkningsordninger)
 - [forskrift-om-melde-og-rapporteringsplikt-til-sjøs](forskrift-om-melde-og-rapporteringsplikt-til-sjøs.md) — Forskrift om melde- og rapporteringsplikt ved sjøulykker og andre hendelser til sjøs
@@ -3047,8 +3053,8 @@ _5174 current documents_
 - [forskrift-om-opptak-studier-og-eksamen-ved-fagskolen-viken](forskrift-om-opptak-studier-og-eksamen-ved-fagskolen-viken.md) — Forskrift om opptak, studier og eksamen ved Fagskolen Viken
 - [forskrift-om-opptak-studier-og-eksamen-ved-fih](forskrift-om-opptak-studier-og-eksamen-ved-fih.md) — Forskrift om opptak, studier og eksamen ved Fjellhaug Internasjonale Høgskole
 - [forskrift-om-opptak-studier-og-eksamen-ved-handelshøyskolen-bi](forskrift-om-opptak-studier-og-eksamen-ved-handelshøyskolen-bi.md) — Forskrift om opptak, studier og eksamen ved Handelshøyskolen BI
-- [forskrift-om-opptak-studier-og-eksamen-ved-hlt](forskrift-om-opptak-studier-og-eksamen-ved-hlt.md) — Forskrift om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi
 - [forskrift-om-opptak-studier-og-eksamen-ved-høgskolen-i-molde-vitenskapelig-høgskole-i-logistikk](forskrift-om-opptak-studier-og-eksamen-ved-høgskolen-i-molde-vitenskapelig-høgskole-i-logistikk.md) — Forskrift om opptak, studier og eksamen ved Høgskolen i Molde – Vitenskapelig høgskole i logistikk
+- [forskrift-om-opptak-studier-og-eksamen-ved-høyskolen-for-ledelse-og-teologi](forskrift-om-opptak-studier-og-eksamen-ved-høyskolen-for-ledelse-og-teologi.md) — Forskrift om opptak, studier og eksamen ved Høyskolen for Ledelse og Teologi
 - [forskrift-om-opptak-studier-og-eksamen-ved-international-stunt-academy](forskrift-om-opptak-studier-og-eksamen-ved-international-stunt-academy.md) — Forskrift om opptak, studier og eksamen ved International Stunt Academy
 - [forskrift-om-opptak-studier-og-eksamen-ved-jusutdanning-as](forskrift-om-opptak-studier-og-eksamen-ved-jusutdanning-as.md) — Forskrift om opptak, studier og eksamen ved Jusutdanning AS
 - [forskrift-om-opptak-studier-og-eksamen-ved-kbt-fagskole](forskrift-om-opptak-studier-og-eksamen-ved-kbt-fagskole.md) — Forskrift om opptak, studier og eksamen ved KBT fagskole

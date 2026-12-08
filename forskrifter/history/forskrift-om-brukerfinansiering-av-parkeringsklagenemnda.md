@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-brukerfinansiering-av-parkeringsklagenemnda — Change history
 
-_3 events; doc_id `sf-20161220-1787`._
+_4 events; doc_id `sf-20161220-1787`._
+
+## 2026-12-08 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-brukerfinansiering-av-parkeringsklagenemnda`
+Commit: `159cd3a`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20260313-2635",
+  "events": [
+    {
+      "commit": "8a6cd2a",
+      "date": "2026-12-08",
+      "from_path": null,
+      "lines_added": 60,
+      "lines_removed": 59,
+      "subject": "add(forskrift): forskrift-om-opptak-studier-og-eksamen-ved-høyskolen-for-ledelse-og-teologi",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-opptak-studier-og-eksamen-ved-høyskolen-for-ledelse-og-teologi"
+}

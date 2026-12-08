@@ -7,15 +7,9 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-endring-i-forskrift-om-brukerfinansiering-av-parkeringsklagenemnda — Change history
 
-_2 events; doc_id `sf-20251121-2400`._
+_1 events; doc_id `sf-20260917-2636`._
 
-## 2026-04-27 — Filename renamed
-Renamed: `forskrifter/sf-20251121-2400.md` → `forskrifter/forskrift-om-endring-i-forskrift-om-brukerfinansiering-av-parkeringsklagenemnda.md`.
-Lines: +2 -1.
-Subject: `migration: rename 4522 documents to slug-based filenames`
-Commit: `3dddeca`.
-
-## 2026-04-26 — Added to corpus
+## 2026-12-08 — Added to corpus
 Lines: +33 -0.
-Subject: `sync: 4522 new, 0 changed, 0 removed`
-Commit: `57c3052`.
+Subject: `add(forskrift): forskrift-om-endring-i-forskrift-om-brukerfinansiering-av-parkeringsklagenemnda`
+Commit: `59d0d58`.

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261203-2638",
+  "events": [
+    {
+      "commit": "c46f2a1",
+      "date": "2026-12-08",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 0,
+      "path": "forskrifter/endr-i-crr-crd-forskriften.md",
+      "subject": "add(forskrift): endr-i-crr-crd-forskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

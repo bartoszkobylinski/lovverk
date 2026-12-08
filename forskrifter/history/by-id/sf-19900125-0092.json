@@ -1,0 +1,149 @@
+{
+  "doc_id": "sf-19900125-0092",
+  "events": [
+    {
+      "commit": "6fed713",
+      "date": "2026-12-08",
+      "from_path": null,
+      "lines_added": 26,
+      "lines_removed": 22,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "update(forskrift): forskrift-om-bruk-av-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "7551e51",
+      "date": "2026-11-05",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "update(forskrift): forskrift-om-bruk-av-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "7b0b914",
+      "date": "2026-10-02",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "update(forskrift): forskrift-om-bruk-av-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "f6edf97",
+      "date": "2026-09-15",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "update(forskrift): forskrift-om-bruk-av-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "f0ba6a3",
+      "date": "2026-09-12",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "update(forskrift): forskrift-om-bruk-av-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "a0e07e9",
+      "date": "2026-09-09",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "update(forskrift): forskrift-om-bruk-av-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "657d8e1",
+      "date": "2026-06-02",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "update(forskrift): forskrift-om-bruk-av-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "d738be5",
+      "date": "2026-06-01",
+      "from_path": null,
+      "lines_added": 26,
+      "lines_removed": 18,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "update(forskrift): forskrift-om-bruk-av-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "394bb1b",
+      "date": "2026-05-14",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "update(forskrift): forskrift-om-bruk-av-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3172ef3",
+      "date": "2026-05-08",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "update(forskrift): forskrift-om-bruk-av-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-19900125-0092.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/forskrift-om-bruk-av-kjøretøy.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 898,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-19900125-0092.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

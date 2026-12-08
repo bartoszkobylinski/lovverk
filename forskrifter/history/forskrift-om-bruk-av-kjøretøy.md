@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-bruk-av-kjøretøy — Change history
 
-_12 events; doc_id `sf-19900125-0092`._
+_13 events; doc_id `sf-19900125-0092`._
+
+## 2026-12-08 — Content updated
+Lines: +26 -22.
+Subject: `update(forskrift): forskrift-om-bruk-av-kjøretøy`
+Commit: `6fed713`.
 
 ## 2026-11-05 — Content updated
 Lines: +6 -6.

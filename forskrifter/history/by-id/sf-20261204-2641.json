@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261204-2641",
+  "events": [
+    {
+      "commit": "c77621b",
+      "date": "2026-12-08",
+      "from_path": null,
+      "lines_added": 43,
+      "lines_removed": 0,
+      "path": "forskrifter/endr-i-eforvaltningsforskriften.md",
+      "subject": "add(forskrift): endr-i-eforvaltningsforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

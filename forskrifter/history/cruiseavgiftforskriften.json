@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261204-2642",
+  "events": [
+    {
+      "commit": "3106762",
+      "date": "2026-12-08",
+      "from_path": null,
+      "lines_added": 95,
+      "lines_removed": 0,
+      "subject": "add(forskrift): cruiseavgiftforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "cruiseavgiftforskriften"
+}
