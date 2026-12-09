@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Barne- og familiedepartementet"
 date_in_force: "2003-10-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2026-12-04"
 last_updated: "2023-01-13"
-xml_hash: "b3c498590776e1bdbae8e3647322cb60f485f7d927b295a21b2158e096dac7c9"
+xml_hash: "9be3033525a05cd22310d4da308db04936cfe7fd826d9ae82633843665ca0344"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -67,11 +67,11 @@ Ved fastsettingen av grensene for full forsørgelsesevne skal det regnes med per
 
 Med full forsørgelsesevne menes at personinntekten redusert med beregnet skatt og trygdeavgift er tilstrekkelig til å dekke forskottsmottakers egne forbruksutgifter og boutgifter og underholdskostnadene for egne barn i egen husstand. Underholdskostnaden for første barn skal settes lik underholdskostnaden for barn som er 15 år eller eldre. Underholdskostnaden for andre egne barn i egen husstand skal settes lik den underholdskostnad som gjelder for barn med ett bosted ved vurderingen av bidragspliktiges bidragsevne etter barneloven.
 
-Med beregnet skatt og trygdeavgift menes skatt med 22 prosent av personinntekten redusert med minstefradrag og personfradrag og trygdeavgift med 7,6 prosent av personinntekten. Minstefradraget skal beregnes ut fra satsene for pensjonsinntekt.
+Med beregnet skatt menes skatt med 22 prosent av personinntekten redusert med minstefradrag og personfradrag og trygdeavgift. Minstefradraget skal beregnes ut fra satsene for pensjonsinntekt. Trygdeavgiften legges til grunn.
 
 Endringer i inntektsgrensene for full forsørgelsesevne skjer i tilfelle med virkning fra 1. juli i det aktuelle året.
 
-> Endret ved [forskrifter 4 mai 2005 nr. 401](forskrift/2005-05-04-401) (med virkning fra 1 mai 2005), [19 juni 2009 nr. 686](forskrift/2009-06-19-686) (i kraft 1 juli 2009), [19 juni 2014 nr. 808](forskrift/2014-06-19-808) (i kraft 1 juli 2014), [1 juli 2020 nr. 1476](forskrift/2020-07-01-1476), [20 juni 2022 nr. 1100](forskrift/2022-06-20-1100) (i kraft 1 juli 2022), [23 juni 2023 nr. 1124](forskrift/2023-06-23-1124) (i kraft 1 juli 2023), [4 juni 2024 nr. 915](forskrift/2024-06-04-915) (i kraft 1 juli 2024), [16 des 2024 nr. 3139](forskrift/2024-12-16-3139) (i kraft 1 jan 2025), [22 des 2025 nr. 2864](forskrift/2025-12-22-2864) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 4 mai 2005 nr. 401](forskrift/2005-05-04-401) (med virkning fra 1 mai 2005), [19 juni 2009 nr. 686](forskrift/2009-06-19-686) (i kraft 1 juli 2009), [19 juni 2014 nr. 808](forskrift/2014-06-19-808) (i kraft 1 juli 2014), [1 juli 2020 nr. 1476](forskrift/2020-07-01-1476), [20 juni 2022 nr. 1100](forskrift/2022-06-20-1100) (i kraft 1 juli 2022), [23 juni 2023 nr. 1124](forskrift/2023-06-23-1124) (i kraft 1 juli 2023), [4 juni 2024 nr. 915](forskrift/2024-06-04-915) (i kraft 1 juli 2024), [16 des 2024 nr. 3139](forskrift/2024-12-16-3139) (i kraft 1 jan 2025), [22 des 2025 nr. 2864](forskrift/2025-12-22-2864) (i kraft 1 jan 2026), [4 des 2026 nr. 2676](forskrift/2026-12-04-2676).
 
 ## § 6. Ikrafttredelse
 
