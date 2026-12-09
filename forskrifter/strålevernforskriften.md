@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-01-01"
 last_change_in_force: "2026-07-01"
 last_updated: "2023-08-10"
-xml_hash: "2e4051dacd4da9b0407bfce4b5188f748a4ff16d927f0526177e84b261c5c599"
+xml_hash: "23168ee42d464b29a507cbc7359ecf027d8186e2bbe8a9fa03e97f4f5d4e029a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-29T10:43:20.895400+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -2105,7 +2105,7 @@ Medisinsk strålebruk skal gjøre mer nytte enn skade for individet. Bestråling
 
 *Til andre ledd:*
 
-Vurdering av nye metoder eller anvendelser må minimum omfatte fordeler og ulemper med valgt apparatur og metode, men kan også omfatte helsemessige, etiske, organisatoriske, økonomiske og andre samfunnsmessige forhold. Metodevurderinger som er gjennomført i henhold til retningslinjene gitt i Nye Metoder ( [www.nyemetoder.no](https://www.nyemetoder.no)) ansees som tilstrekkelig dokumentasjon dersom vurderingene adresserer strålevern (doser og risiko) på en tilfredsstillende måte. Nasjonale handlingsprogrammer anses også som tilstrekkelig dokumentasjon. Om dette ikke finnes, må virksomheten dokumentere generell berettigelse på annen måte.
+Vurdering av nye metoder eller anvendelser må minimum omfatte fordeler og ulemper med valgt apparatur og metode, men kan også omfatte helsemessige, etiske, organisatoriske, økonomiske og andre samfunnsmessige forhold. Metodevurderinger som er gjennomført i henhold til retningslinjene gitt i Nye Metoder ([www.nyemetoder.no](https://www.nyemetoder.no)) ansees som tilstrekkelig dokumentasjon dersom vurderingene adresserer strålevern (doser og risiko) på en tilfredsstillende måte. Nasjonale handlingsprogrammer anses også som tilstrekkelig dokumentasjon. Om dette ikke finnes, må virksomheten dokumentere generell berettigelse på annen måte.
 
 Individuell berettigelsesvurdering skal ta utgangspunkt i pasientens kliniske opplysninger og symptomer etc., men for asymptomatiske personer skal berettigelsen vurderes ut fra personens familiehistorikk, identifiserte risikofaktorer o.l. Vurderingen av individuell berettigelse skal dokumenteres og foreligge før pasienten eksponeres for strålingen.
 
