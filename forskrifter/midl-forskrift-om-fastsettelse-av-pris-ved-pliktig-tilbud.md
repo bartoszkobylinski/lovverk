@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2020-05-20"
-last_change_in_force: "2025-12-11"
+last_change_in_force: "2026-12-07"
 last_updated: null
-xml_hash: "1ee2f173461456c80dd01760b99058def8f433b18e3324f58892244b26ca4cbe"
+xml_hash: "af779e11def7aa4fd024eeb167705692383368740906c77e7842fda3780e149d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -41,6 +41,6 @@ Tilbudsmyndigheten kan kreve at tilbyder dekker kostnadene ved endring av tilbud
 
 ## § 3. Ikrafttredelse og varighet
 
-Forskriften trer i kraft straks. Forskriften oppheves 1. januar 2027.
+Forskriften trer i kraft straks. Forskriften oppheves 1. januar 2028.
 
-> Endret ved forskrifter [18 des 2020 nr. 3001](forskrift/2020-12-18-3001), [21 des 2021 nr. 3793](forskrift/2021-12-21-3793), [19 des 2022 nr. 2333](forskrift/2022-12-19-2333), [14 des 2023 nr. 2042](forskrift/2023-12-14-2042), [2 des 2024 nr. 2915](forskrift/2024-12-02-2915), [11 des 2025 nr. 2495](forskrift/2025-12-11-2495).
+> Endret ved forskrifter [18 des 2020 nr. 3001](forskrift/2020-12-18-3001), [21 des 2021 nr. 3793](forskrift/2021-12-21-3793), [19 des 2022 nr. 2333](forskrift/2022-12-19-2333), [14 des 2023 nr. 2042](forskrift/2023-12-14-2042), [2 des 2024 nr. 2915](forskrift/2024-12-02-2915), [11 des 2025 nr. 2495](forskrift/2025-12-11-2495), [7 des 2026 nr. 2680](forskrift/2026-12-07-2680).
