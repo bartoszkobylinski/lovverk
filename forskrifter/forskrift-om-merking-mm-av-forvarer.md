@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2011-05-01"
 last_change_in_force: "2025-03-19"
 last_updated: "2011-08-09"
-xml_hash: "e8a2e227f74197b80d86af3e434bd13967a772ec921654564d5d1ae02324255c"
+xml_hash: "77909bd84a042c6e399a9f9cc1c7b1961df8487442a202b74442800af8de65d1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-29T10:43:20.895400+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -829,7 +829,7 @@ Kapittel 2: Fôrmidler som er underlagt begrensninger
 
 1 Toleransene er angitt enten som en absolutt prosentverdi (denne verdien må trekkes fra/legges til det angitte innholdet) eller som en relativ verdi merket med «%» etter verdien (denne prosentverdien må anvendes på det angitte innholdet for å beregne akseptabelt avvik).
 
-2 Toleransene får anvendelse dersom det ikke er fastsatt noen toleranse i samsvar med en EU-metode eller en offisiell nasjonal metode i den medlemsstaten der fôrvaren bringes i omsetning, eller i samsvar med en metode som er vedtatt av Den europeiske standardiseringsorganisasjon ( [https://standards.cen.eu/dyn/www/f?p=204:32:0::::FSP_ORG_ID,FSP_lange_ID:6308,25&cs=1C252307F473504B6354F4EE56B99E235](https://standards.cen.eu/dyn/www/f?p=204:32:0::::FSP_ORG_ID,FSP_lange_ID:6308,25&cs=1C252307F473504B6354F4EE56B99E235)).
+2 Toleransene får anvendelse dersom det ikke er fastsatt noen toleranse i samsvar med en EU-metode eller en offisiell nasjonal metode i den medlemsstaten der fôrvaren bringes i omsetning, eller i samsvar med en metode som er vedtatt av Den europeiske standardiseringsorganisasjon ([https://standards.cen.eu/dyn/www/f?p=204:32:0::::FSP_ORG_ID,FSP_lange_ID:6308,25&cs=1C252307F473504B6354F4EE56B99E235](https://standards.cen.eu/dyn/www/f?p=204:32:0::::FSP_ORG_ID,FSP_lange_ID:6308,25&cs=1C252307F473504B6354F4EE56B99E235)).
 
 ◄ **M3**
 
