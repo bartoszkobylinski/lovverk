@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-01-02"
 last_change_in_force: "2014-10-28"
 last_updated: null
-xml_hash: "b76c56ece2d74f25a4e1a585e82b01adc4464387e363e9df6928460a36c056b3"
+xml_hash: "680fd3a4027d78bd4471356b83b01bb56a11a9da2ee7825d5909c6f69bc82a6f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -59,7 +59,7 @@ Operators of other aircraft/system combinations shall notify the Civil Aviation 
 
 3.1
 
-Several serious incidents have been recorded due to magnetic dip. An example of such can be found in Air Accident Investigation Board Norway ( [www.sht.no](https://www.sht.no)) report no. 2000/34.
+Several serious incidents have been recorded due to magnetic dip. An example of such can be found in Air Accident Investigation Board Norway ([www.sht.no](https://www.sht.no)) report no. 2000/34.
 
 3.2
 
