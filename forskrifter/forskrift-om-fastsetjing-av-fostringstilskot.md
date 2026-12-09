@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Barne- og familiedepartementet"
 date_in_force: "2003-10-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2026-12-04"
 last_updated: null
-xml_hash: "c04c0fa1d897d618615c4cd48d24661a1ce9600c46b25e7f0a663775584a713b"
+xml_hash: "4428770df7e3efc740e5a33bf03ca04387b9677fa59373e20a062eb54e8e4272"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -76,7 +76,7 @@ Der barnet sjølv har ei årleg inntekt på meir enn 30 gonger auka forskott per
 
 Utrekna tilskot etter § 2 til § 5 i forskrifta her skal prøvast mot tilskotsevna til den tilskotspliktige. Det vil seie at tilskotet ikkje skal fastsetjast til eit høgare tilskot enn at den tilskotspliktige har att fastsette midla til skatt, eige underhald, buutgifter og underhald av eigne barn i eigen husstand.
 
-Fastsette midlar til skatt tek omsyn til skatt på allmenn inntekt før frådrag for gjeldsrenter o.a. og trygdeavgift. Som allmenn inntekt reknast i denne samanhengen den inntekta som er fastsett etter denne forskrifta [§ 4](forskrift/2003-01-15-123/§4). Frådraga er minstefrådrag og personfrådrag. Minstefrådraget skal reknast ut frå satsane for pensjonsinntekt. Skattebelastninga i tilskotsevnevurderinga skal setjast til 22 prosent og trygdeavgifta til 7,6 prosent. Trinnskatten skal leggjast til grunn.
+Fastsette midlar til skatt tek omsyn til skatt på allmenn inntekt før frådrag for gjeldsrenter o.a. og trygdeavgift. Som allmenn inntekt reknast i denne samanhengen den inntekta som er fastsett etter denne forskrifta [§ 4](forskrift/2003-01-15-123/§4). Frådraga er minstefrådrag og personfrådrag. Minstefrådraget skal reknast ut frå satsane for pensjonsinntekt. Skattebelastninga i tilskotsevnevurderinga skal setjast til 22 prosent. Trygdeavgifta og trinnskatten skal leggjast til grunn.
 
 Midla til eige underhald er satt som ein fast sats for einslege, og ein fast sats for sambuande/gifte. Satsane skal regulerast årleg i medhald av endringane i konsumprisindeksen frå Statistisk sentralbyrå. Satsane skal regulerast kvart år ut i frå endringa i konsumprisindeksen for januar månad i høve til indeksen ved førre regulering. Satsane skal òg haldast vedlike ved at satsane blir samanlikna med større endringar som gjerast i Forbruksforskningsinstituttet SIFO sitt referansebudsjett for forbruksutgifter.
 
@@ -86,7 +86,7 @@ Midla til underhald av eigne barn i eigen husstand skal reknast gjennomsnittleg 
 
 Når ein tilskotspliktig med fleire barn ikkje har full tilskotsevne, kan avgjerdsorganet etter eige initiativ fastsetje tilskota til barna som nærare fastsett i [barnelova § 75](lov/1981-04-08-7/§75) andre stykke med tilhøyrande forskrift.
 
-> Endra ved [forskrifter 18 mars 2004 nr. 559](forskrift/2004-03-18-559) (i kraft 1 april 2004), [29 juni 2004 nr. 1056](forskrift/2004-06-29-1056) (i kraft 1 juli 2004), [26 april 2005 nr. 370](forskrift/2005-04-26-370) (i kraft 1 juni 2005), [17 des 2013 nr. 1571](forskrift/2013-12-17-1571) (i kraft 1 jan 2014), [17 des 2015 nr. 1734](forskrift/2015-12-17-1734) (i kraft 1 jan 2016), [20 des 2016 nr. 1945](forskrift/2016-12-20-1945) (i kraft 1 jan 2017), [19 des 2017 nr. 2241](forskrift/2017-12-19-2241) (i kraft 1 jan 2018), [20 des 2018 nr. 2244](forskrift/2018-12-20-2244) (i kraft 1 jan 2019), [29 juni 2020 nr. 1421](forskrift/2020-06-29-1421) (i kraft 1 juli 2020), [18 jan 2022 nr. 72](forskrift/2022-01-18-72), [22 des 2022 nr. 2494](forskrift/2022-12-22-2494) (i kraft 1 jan 2023), [18 des 2023 nr. 2099](forskrift/2023-12-18-2099) (i kraft 1 jan 2024), [16 des 2024 nr. 3138](forskrift/2024-12-16-3138) (i kraft 1 jan 2025), [22 des 2025 nr. 2863](forskrift/2025-12-22-2863) (i kraft 1 jan 2026).
+> Endra ved [forskrifter 18 mars 2004 nr. 559](forskrift/2004-03-18-559) (i kraft 1 april 2004), [29 juni 2004 nr. 1056](forskrift/2004-06-29-1056) (i kraft 1 juli 2004), [26 april 2005 nr. 370](forskrift/2005-04-26-370) (i kraft 1 juni 2005), [17 des 2013 nr. 1571](forskrift/2013-12-17-1571) (i kraft 1 jan 2014), [17 des 2015 nr. 1734](forskrift/2015-12-17-1734) (i kraft 1 jan 2016), [20 des 2016 nr. 1945](forskrift/2016-12-20-1945) (i kraft 1 jan 2017), [19 des 2017 nr. 2241](forskrift/2017-12-19-2241) (i kraft 1 jan 2018), [20 des 2018 nr. 2244](forskrift/2018-12-20-2244) (i kraft 1 jan 2019), [29 juni 2020 nr. 1421](forskrift/2020-06-29-1421) (i kraft 1 juli 2020), [18 jan 2022 nr. 72](forskrift/2022-01-18-72), [22 des 2022 nr. 2494](forskrift/2022-12-22-2494) (i kraft 1 jan 2023), [18 des 2023 nr. 2099](forskrift/2023-12-18-2099) (i kraft 1 jan 2024), [16 des 2024 nr. 3138](forskrift/2024-12-16-3138) (i kraft 1 jan 2025), [22 des 2025 nr. 2863](forskrift/2025-12-22-2863) (i kraft 1 jan 2026), [4 des 2026 nr. 2677](forskrift/2026-12-04-2677).
 
 ## § 7. Maksimumsgrense for samla tilskotsplikt
 
@@ -160,22 +160,22 @@ Underhaldskostnaden som skal fordelast mellom foreldra, utgjer kostnader minus b
 
 | *Alderen til barnet* | *0–5 år* | *6–10 år* | *11–14 år* | *15 år og meir* |
 | --- | --- | --- | --- | --- |
-| Forbruksutgifter | 5 870 | 7 523 | 8 789 | 9 764 |
-| Buutgifter | 3 811 | 3 811 | 3 811 | 3 811 |
+| Forbruksutgifter | 5 181 | 6 948 | 8 122 | 9 202 |
+| Buutgifter | 3 679 | 3 679 | 3 679 | 3 679 |
 
 *Utgifter til barnetilsyn når tilskotsmottakaren mottek stønad til barnetilsyn frå folketrygda*
 
 |  | *64 prosent stønad* |
 | --- | --- |
-| Heiltidsbarnehage | 257 |
-| Deltid, park | 103 |
+| Heiltidsbarnehage | 428 |
+| Deltid, park | 171 |
 
 *Utgifter til skolefritidsordning når tilskotsmottakaren mottek stønad til barnetilsyn frå folketrygda*
 
 |  | *64 prosent stønad* |
 | --- | --- |
-| SFO, heltid | 572 |
-| SFO, deltid | 469 |
+| SFO, heltid | 521 |
+| SFO, deltid | 408 |
 
 *Frådrag*
 
@@ -187,25 +187,25 @@ Barnetrygd
 
 |  | *Einslege* | *Gifte/sambuande* |
 | --- | --- | --- |
-| Midlar til eige underhald | 12 330 | 10 442 |
-| Buutgifter | 12 408 | 7 833 |
+| Midlar til eige underhald | 11 902 | 10 079 |
+| Buutgifter | 11 977 | 7 561 |
 
 *Midlar til underhald av eigne barn i eigen husstand*
 
 | *Barnet har ein bustad* | *Barnet har delt bustad* |
 | --- | --- |
-| 4 652 | 2 326 |
+| 4 315 | 2 158 |
 
-Skattebelastninga i tilskotsevnevurderinga skal setjast til 22 prosent og trygdeavgifta til 7,7 prosent. Trinnskatten skal leggjast til grunn. Minstefrådraget og personfrådraget skal reknast inn.
+Skattebelastninga i tilskotsevnevurderinga skal setjast til 22 prosent. Trygdeavgifta og trinnskatten skal leggjast til grunn. Minstefrådraget og personfrådraget skal reknast inn.
 
 *Samværsfrådrag etter [§ 9](forskrift/2003-01-15-123/§9) (kroner per månad)*
 
 | *Alderen til barnet* | *0–5 år* | *6–10 år* | *11–14 år* | *15 år og meir* |
 | --- | --- | --- | --- | --- |
-| Ikkje samvær/samvær mindre enn samværsklasse 1 | 0 | 0 | 0 | 0 |
-| Samværsklasse 1 (2–3 netter eller 2 eller fleire dagar per månad) | 386 | 510 | 627 | 696 |
-| Samværsklasse 2 (4–8 netter per månad) | 1 277 | 1 690 | 2 078 | 2 306 |
-| Samværsklasse 3 (9–13 netter per månad) | 3 249 | 3 825 | 4 366 | 4 684 |
-| Samværsklasse 4 (14–15 netter per månad) | 4 078 | 4 801 | 5 481 | 5 880 |
+| Ikkje samvær / samvær mindre enn samværsklasse 1 | 0 | 0 | 0 | 0 |
+| Samværsklasse 1 (2–3 netter eller 2 eller fleire dagar per månad) | 332 | 469 | 578 | 656 |
+| Samværsklasse 2 (4–8 netter per månad) | 1 099 | 1 553 | 1 915 | 2 172 |
+| Samværsklasse 3 (9–13 netter per månad) | 2 950 | 3 582 | 4 088 | 4 446 |
+| Samværsklasse 4 (14–15 netter per månad) | 3 703 | 4 497 | 5 133 | 5 582 |
 
-> Endra ved [forskrifter 3 juni 2003 nr. 691](forskrift/2003-06-03-691) (i kraft 1 okt 2003), [18 des 2003 nr. 1656](forskrift/2003-12-18-1656) (i kraft 1 jan 2004), [29 juni 2004 nr. 1056](forskrift/2004-06-29-1056) (i kraft 1 juli 2004), [31 mai 2005 nr. 502](forskrift/2005-05-31-502) (i kraft 1 juli 2005), [7 juni 2006 nr. 599](forskrift/2006-06-07-599) (i kraft 1 juli 2006), [12 juni 2007 nr. 610](forskrift/2007-06-12-610) (i kraft 1 juli 2007), [8 juni 2008 nr. 553](forskrift/2008-06-08-553) (i kraft 1 juli 2008), [15 des 2008 nr. 1367](forskrift/2008-12-15-1367) (i kraft 1 jan 2009), [10 juni 2009 nr. 622](forskrift/2009-06-10-622) (i kraft 1 juli 2009), [25 mai 2010 nr. 725](forskrift/2010-05-25-725) (i kraft 1 juli 2010), [11 mai 2011 nr. 489](forskrift/2011-05-11-489) (i kraft 1 juli 2011), [23 mai 2012 nr. 447](forskrift/2012-05-23-447) (i kraft 1 juli 2012), [30 mai 2013 nr. 555](forskrift/2013-05-30-555) (i kraft 1 juli 2013), [17 des 2013 nr. 1571](forskrift/2013-12-17-1571) (i kraft 1 jan 2014), [25 mai 2014 nr. 680](forskrift/2014-05-25-680) (i kraft 1 juli 2014), [19 mai 2015 nr. 543](forskrift/2015-05-19-543) (i kraft 1 juli 2015), [17 des 2015 nr. 1734](forskrift/2015-12-17-1734) (i kraft 1 jan 2016), [6 juni 2016 nr. 580](forskrift/2016-06-06-580) (i kraft 1 juli 2016), [20 des 2016 nr. 1945](forskrift/2016-12-20-1945) (i kraft 1 jan 2017), [30 mai 2017 nr. 678](forskrift/2017-05-30-678) (i kraft 1 juli 2017), [19 des 2017 nr. 2241](forskrift/2017-12-19-2241) (i kraft 1 jan 2018), [5 juni 2018 nr. 843](forskrift/2018-06-05-843) (i kraft 1 juli 2018), [20 des 2018 nr. 2244](forskrift/2018-12-20-2244) (i kraft 1 jan 2019), [21 mai 2019 nr. 678](forskrift/2019-05-21-678) (i kraft 1 juli 2019), [29 juni 2020 nr. 1421](forskrift/2020-06-29-1421) (i kraft 1 juli 2020), [28 mai 2021 nr. 1746](forskrift/2021-05-28-1746) (i kraft 1 juli 2021), [18 jan 2022 nr. 72](forskrift/2022-01-18-72),[8 juni 2022 nr. 1000](forskrift/2022-06-08-1000) (i kraft 1 juli 2022), [22 des 2022 nr. 2494](forskrift/2022-12-22-2494) (i kraft 1 jan 2023), [22 des 2022 nr. 2639](forskrift/2022-12-22-2639) (i kraft 1 jan 2023), [23 juni 2023 nr. 1123](forskrift/2023-06-23-1123) (i kraft 1 juli 2023), [18 des 2023 nr. 2099](forskrift/2023-12-18-2099) (i kraft 1 jan 2024), [4 juni 2024 nr. 914](forskrift/2024-06-04-914) (i kraft 1 juli 2024), [16 des 2024 nr. 3138](forskrift/2024-12-16-3138) (i kraft 1 jan 2025), [28 mai 2025 nr. 917](forskrift/2025-05-28-917) (i kraft 1 juli 2025), [22 des 2025 nr. 2863](forskrift/2025-12-22-2863) (i kraft 1 jan 2026), [5 juni 2026 nr. 1011](forskrift/2026-06-05-1011) (i kraft 1 juli 2026).
+> Endra ved [forskrifter 3 juni 2003 nr. 691](forskrift/2003-06-03-691) (i kraft 1 okt 2003), [18 des 2003 nr. 1656](forskrift/2003-12-18-1656) (i kraft 1 jan 2004), [29 juni 2004 nr. 1056](forskrift/2004-06-29-1056) (i kraft 1 juli 2004), [31 mai 2005 nr. 502](forskrift/2005-05-31-502) (i kraft 1 juli 2005), [7 juni 2006 nr. 599](forskrift/2006-06-07-599) (i kraft 1 juli 2006), [12 juni 2007 nr. 610](forskrift/2007-06-12-610) (i kraft 1 juli 2007), [8 juni 2008 nr. 553](forskrift/2008-06-08-553) (i kraft 1 juli 2008), [15 des 2008 nr. 1367](forskrift/2008-12-15-1367) (i kraft 1 jan 2009), [10 juni 2009 nr. 622](forskrift/2009-06-10-622) (i kraft 1 juli 2009), [25 mai 2010 nr. 725](forskrift/2010-05-25-725) (i kraft 1 juli 2010), [11 mai 2011 nr. 489](forskrift/2011-05-11-489) (i kraft 1 juli 2011), [23 mai 2012 nr. 447](forskrift/2012-05-23-447) (i kraft 1 juli 2012), [30 mai 2013 nr. 555](forskrift/2013-05-30-555) (i kraft 1 juli 2013), [17 des 2013 nr. 1571](forskrift/2013-12-17-1571) (i kraft 1 jan 2014), [25 mai 2014 nr. 680](forskrift/2014-05-25-680) (i kraft 1 juli 2014), [19 mai 2015 nr. 543](forskrift/2015-05-19-543) (i kraft 1 juli 2015), [17 des 2015 nr. 1734](forskrift/2015-12-17-1734) (i kraft 1 jan 2016), [6 juni 2016 nr. 580](forskrift/2016-06-06-580) (i kraft 1 juli 2016), [20 des 2016 nr. 1945](forskrift/2016-12-20-1945) (i kraft 1 jan 2017), [30 mai 2017 nr. 678](forskrift/2017-05-30-678) (i kraft 1 juli 2017), [19 des 2017 nr. 2241](forskrift/2017-12-19-2241) (i kraft 1 jan 2018), [5 juni 2018 nr. 843](forskrift/2018-06-05-843) (i kraft 1 juli 2018), [20 des 2018 nr. 2244](forskrift/2018-12-20-2244) (i kraft 1 jan 2019), [21 mai 2019 nr. 678](forskrift/2019-05-21-678) (i kraft 1 juli 2019), [29 juni 2020 nr. 1421](forskrift/2020-06-29-1421) (i kraft 1 juli 2020), [28 mai 2021 nr. 1746](forskrift/2021-05-28-1746) (i kraft 1 juli 2021), [18 jan 2022 nr. 72](forskrift/2022-01-18-72),[8 juni 2022 nr. 1000](forskrift/2022-06-08-1000) (i kraft 1 juli 2022), [22 des 2022 nr. 2494](forskrift/2022-12-22-2494) (i kraft 1 jan 2023), [22 des 2022 nr. 2639](forskrift/2022-12-22-2639) (i kraft 1 jan 2023), [23 juni 2023 nr. 1123](forskrift/2023-06-23-1123) (i kraft 1 juli 2023), [18 des 2023 nr. 2099](forskrift/2023-12-18-2099) (i kraft 1 jan 2024), [4 juni 2024 nr. 914](forskrift/2024-06-04-914) (i kraft 1 juli 2024), [16 des 2024 nr. 3138](forskrift/2024-12-16-3138) (i kraft 1 jan 2025), [28 mai 2025 nr. 917](forskrift/2025-05-28-917) (i kraft 1 juli 2025), [22 des 2025 nr. 2863](forskrift/2025-12-22-2863) (i kraft 1 jan 2026), [5 juni 2026 nr. 1011](forskrift/2026-06-05-1011) (i kraft 1 juli 2026), [4 des 2026 nr. 2677](forskrift/2026-12-04-2677).
