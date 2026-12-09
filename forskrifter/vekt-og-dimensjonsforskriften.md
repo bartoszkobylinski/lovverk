@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "fcb7e4c08e68bae5a881e6dbbaf03b688debed3f2d2159d8f54c97b28d18d9bc"
+xml_hash: "ad0c60d445fbc6b16f4a8a8b3afbdd8ad726f47b648547d4ca612b9cb1af2de7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-04T05:01:39.078044+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -76,7 +76,7 @@ Formålet med forskriften er å fremme en effektiv, miljøvennlig og trafikksikk
 
 (6) I tillegg til de vektreglene som gjelder i denne forskriften, gjelder følgende:
 
-1. tekniske kjøretøyvekter i forskrift om bruk av kjøretøy § 1-9.
+1. tekniske kjøretøyvekter i [forskrift om bruk av kjøretøy § 1-9](forskrift/1990-01-25-92/§1-9).
 2. ved trekking av tilhenger og tilhengerredskap gjelder begrensningene som følger av [forskrift om bruk av kjøretøy § 4-2](forskrift/1990-01-25-92/§4-2).
 3. kjøring skal ikke skje i strid med skiltet vektbegrensning.
 
