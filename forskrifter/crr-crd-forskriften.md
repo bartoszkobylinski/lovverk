@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-09-30"
 last_change_in_force: "2026-12-02"
 last_updated: "2020-09-02"
-xml_hash: "689b170af33cdb17161fc481c9b92140a9364afea50fd1dacc902133eacad97b"
+xml_hash: "2e9d170310fc0d506ff5cf5cb8e7993b9730be4c8f7e1b771d57a21d2a35d7f3"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-08T15:15:13.254033+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -51,7 +51,7 @@ EØS-avtalen vedlegg IX Europaparlaments- og rådsforordning [(EU) nr. 575/2013]
 13. Europaparlaments- og rådsforordning [(EU) 2017/2401](eu/32017r2401)
 14. Europaparlaments- og rådsforordning [(EU) 2021/558](eu/32021r0558)
 15. Europaparlaments- og rådsforordning [(EU) 2025/1215](eu/32025r1215)
-16. Delegert kommisjonsforordning [(EU) 2025/1496](eu/32025r1496)[^1]
+16. Delegert kommisjonsforordning [(EU) 2025/1496](eu/32025r1496)
 17. Europaparlaments- og rådsforordning [(EU) 2022/2036](eu/32022r2036)
 
 gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig. Når det i lov eller forskrift vises til CRR menes forordning [nr. (EU) 575/2013](eu/32013r0575*) som gjennomført i første punktum.
@@ -235,8 +235,6 @@ Forordning om krav til likviditetsreserve gjelder ikke finansieringsforetak, ver
 Finanstilsynet kan unnta finansieringsforetak, verdipapirforetak, forvaltningsselskaper og AIF-forvaltere fra andre bestemmelser i forordningene dersom disse blir uforholdsmessig krevende i lys av aktiviteten som drives.
 
 > Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), endret ved forskrifter [31 mars 2020 nr. 528](forskrift/2020-03-31-528), [4 mai 2020 nr. 941](forskrift/2020-05-04-941), [9 feb 2021 nr. 373](forskrift/2021-02-09-373), [16 feb 2021 nr. 459](forskrift/2021-02-16-459), [19 mars 2021 nr. 858](forskrift/2021-03-19-858), [28 april 2021 nr. 1339](forskrift/2021-04-28-1339), [2 juni 2021 nr. 1775](forskrift/2021-06-02-1775), [16 aug 2021 nr. 2505](forskrift/2021-08-16-2505), [11 jan 2022 nr. 51](forskrift/2022-01-11-51), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), [7 juli 2022 nr. 1328](forskrift/2022-07-07-1328), [22 juni 2022 nr. 1174](forskrift/2022-06-22-1174) (i kraft 8 juli 2022), [1 juli 2022 nr. 1284](forskrift/2022-07-01-1284) (i kraft 8 juli 2022), [14 juli 2022 nr. 1353](forskrift/2022-07-14-1353), [14 juli 2022 nr. 1354](forskrift/2022-07-14-1354), [15 juli 2022 nr. 1355](forskrift/2022-07-15-1355), [18 juli 2022 nr. 1359](forskrift/2022-07-18-1359), [26 juli 2022 nr. 1383](forskrift/2022-07-26-1383), [28 juli 2022 nr. 1387](forskrift/2022-07-28-1387), [13 okt 2022 nr. 1737](forskrift/2022-10-13-1737), [28 okt 2022 nr. 1918](forskrift/2022-10-28-1918) (i kraft 29 okt 2022), [3 april 2023 nr. 496](forskrift/2023-04-03-496), [2 mai 2023 nr. 670](forskrift/2023-05-02-670), [27 juni 2023 nr. 1133](forskrift/2023-06-27-1133), [23 mars 2023 nr. 398](forskrift/2023-03-23-398) (i kraft 18 juli 2023), [24 juli 2023 nr. 1280](forskrift/2023-07-24-1280), [22 sep 2023 nr. 1614](forskrift/2023-09-22-1614), [25 okt 2023 nr. 1700](forskrift/2023-10-25-1700), [6 nov 2023 nr. 1783](forskrift/2023-11-06-1783), [13 nov 2023 nr. 1827](forskrift/2023-11-13-1827), [15 des 2023 nr. 2045](forskrift/2023-12-15-2045), [8 jan 2024 nr. 46](forskrift/2024-01-08-46), [13 feb 2024 nr. 250](forskrift/2024-02-13-250), [29 mai 2024 nr. 860](forskrift/2024-05-29-860), [27 aug 2024 nr. 2040](forskrift/2024-08-27-2040), [7 okt 2024 nr. 2422](forskrift/2024-10-07-2422), [25 okt 2024 nr. 2555](forskrift/2024-10-25-2555), [29 okt 2024 nr. 2587](forskrift/2024-10-29-2587), [25 okt 2024 nr. 2597](forskrift/2024-10-25-2597), [11 nov 2024 nr. 2714](forskrift/2024-11-11-2714), [7 des 2024 nr. 3132](forskrift/2024-12-07-3132), [6 des 2024 nr. 2952](forskrift/2024-12-06-2952) (i kraft 1 april 2025, endring endret ved forskrift [2 mars 2025 nr. 333](forskrift/2025-03-02-333)), [3 juni 2025 nr. 924](forskrift/2025-06-03-924), [30 juni 2025 nr. 1373](forskrift/2025-06-30-1373), [1 juli 2025 nr. 1394](forskrift/2025-07-01-1394) (i kraft 1 aug 2025), [24 juli 2025 nr. 1555](forskrift/2025-07-24-1555) (i kraft 1 aug 2025), [20 jan 2026 nr. 59](forskrift/2026-01-20-59), [20 jan 2026 nr. 61](forskrift/2026-01-20-61), [13 mars 2026 nr. 410](forskrift/2026-03-13-410), [27 mars 2026 nr. 496](forskrift/2026-03-27-496), [8 mai 2026 nr. 770](forskrift/2026-05-08-770), [26 juni 2026 nr. 1393](forskrift/2026-06-26-1393), [11 nov 2026 nr. 2339](forskrift/2026-11-11-2339), [19 nov 2026 nr. 2432](forskrift/2026-11-19-2432), [27 nov 2026 nr. 2557](forskrift/2026-11-27-2557), [30 nov 2026 nr. 2588](forskrift/2026-11-30-2588) (i kraft 1 des 2026), [1 des 2026 nr. 2592](forskrift/2026-12-01-2592), [2 des 2026 nr. 2621](forskrift/2026-12-02-2621).
-
-1 Inkurie: Ny bokstav p ved endringsforskrift [30 nov 2026 nr. 2588](forskrift/2026-11-30-2588) (i kraft 1 des 2026) falt ut ved endringsforskrift [1 des 2026 nr. 2592](forskrift/2026-12-01-2592).
 
 ### § 2a. Definisjoner
 
