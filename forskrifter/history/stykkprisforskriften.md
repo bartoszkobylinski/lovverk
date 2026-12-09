@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # stykkprisforskriften — Change history
 
-_3 events; doc_id `sf-20051212-1442`._
+_4 events; doc_id `sf-20051212-1442`._
+
+## 2026-12-09 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): stykkprisforskriften`
+Commit: `9ef31b7`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

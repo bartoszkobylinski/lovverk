@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-inntektsprøving-av-forskott — Change history
 
-_5 events; doc_id `sf-20030206-0125`._
+_6 events; doc_id `sf-20030206-0125`._
+
+## 2026-12-09 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-inntektsprøving-av-forskott`
+Commit: `0ab31f9`.
 
 ## 2026-07-01 — Content updated
 Lines: +6 -6.

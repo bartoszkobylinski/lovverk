@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-beskyttelse-av-prosciutto-di-san-daniele-som-opprinnelsesbetegnelse — Change history
 
-_4 events; doc_id `sf-20220308-0346`._
+_5 events; doc_id `sf-20220308-0346`._
+
+## 2026-12-09 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-beskyttelse-av-prosciutto-di-san-daniele-som-opprinnelsesbetegnelse`
+Commit: `b0462d2`.
 
 ## 2026-07-07 — Content updated
 Lines: +44 -2.

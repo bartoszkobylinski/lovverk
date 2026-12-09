@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261204-2675",
+  "events": [
+    {
+      "commit": "c35d0e5",
+      "date": "2026-12-09",
+      "from_path": null,
+      "lines_added": 31,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-uføretrygd-fra-folketrygden.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-uføretrygd-fra-folketrygden",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

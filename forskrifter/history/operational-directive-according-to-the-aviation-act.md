@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # operational-directive-according-to-the-aviation-act — Change history
 
-_5 events; doc_id `sf-20131220-1648`._
+_6 events; doc_id `sf-20131220-1648`._
+
+## 2026-12-09 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): operational-directive-according-to-the-aviation-act`
+Commit: `fe658ad`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

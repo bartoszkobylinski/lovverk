@@ -2,6 +2,16 @@
   "doc_id": "sf-20220211-0250",
   "events": [
     {
+      "commit": "5fd95e6",
+      "date": "2026-12-09",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): forskrift-om-kommunal-og-distriktsdepartementets-tilskudd-til-forskningsbasert-innovasjon-i-regionene-forregion-forvaltet-av-fylkeskommunene",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "8cac2d5",
       "date": "2026-07-07",
       "from_path": null,

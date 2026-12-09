@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-konsesjon-for-landingsplasser — Change history
 
-_5 events; doc_id `sf-20070111-0040`._
+_6 events; doc_id `sf-20070111-0040`._
+
+## 2026-12-09 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-konsesjon-for-landingsplasser`
+Commit: `a35ecf3`.
 
 ## 2026-10-29 — Content updated
 Lines: +4 -4.

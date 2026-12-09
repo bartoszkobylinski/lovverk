@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-uføretrygd-fra-folketrygden — Change history
 
-_4 events; doc_id `sf-20141205-1602`._
+_5 events; doc_id `sf-20141205-1602`._
+
+## 2026-12-09 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-uføretrygd-fra-folketrygden`
+Commit: `556e2c4`.
 
 ## 2026-07-01 — Content updated
 Lines: +39 -15.

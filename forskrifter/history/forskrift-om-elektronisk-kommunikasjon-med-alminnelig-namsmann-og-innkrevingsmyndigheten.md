@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-elektronisk-kommunikasjon-med-alminnelig-namsmann-og-innkrevingsmyndigheten — Change history
 
-_4 events; doc_id `sf-20250709-1509`._
+_5 events; doc_id `sf-20250709-1509`._
+
+## 2026-12-09 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-elektronisk-kommunikasjon-med-alminnelig-namsmann-og-innkrevingsmyndigheten`
+Commit: `38c64d4`.
 
 ## 2026-07-28 — Content updated
 Lines: +5 -5.

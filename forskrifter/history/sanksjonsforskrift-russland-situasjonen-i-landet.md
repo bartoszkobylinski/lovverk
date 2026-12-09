@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # sanksjonsforskrift-russland-situasjonen-i-landet — Change history
 
-_5 events; doc_id `sf-20250314-0472`._
+_6 events; doc_id `sf-20250314-0472`._
+
+## 2026-12-09 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): sanksjonsforskrift-russland-situasjonen-i-landet`
+Commit: `e34c3cb`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

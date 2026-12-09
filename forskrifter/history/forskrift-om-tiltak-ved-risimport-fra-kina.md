@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tiltak-ved-risimport-fra-kina — Change history
 
-_6 events; doc_id `sf-20120112-0035`._
+_7 events; doc_id `sf-20120112-0035`._
+
+## 2026-12-09 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-tiltak-ved-risimport-fra-kina`
+Commit: `a625754`.
 
 ## 2026-07-07 — Content updated
 Lines: +59 -28.

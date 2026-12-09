@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # midl-forskrift-om-fastsettelse-av-pris-ved-pliktig-tilbud — Change history
 
-_3 events; doc_id `sf-20200520-1030`._
+_4 events; doc_id `sf-20200520-1030`._
+
+## 2026-12-09 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): midl-forskrift-om-fastsettelse-av-pris-ved-pliktig-tilbud`
+Commit: `6e0a4fa`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

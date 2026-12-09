@@ -2,6 +2,17 @@
   "doc_id": "sf-20261130-2619",
   "events": [
     {
+      "commit": "13912b8",
+      "date": "2026-12-09",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/vekt-og-dimensjonsforskriften.md",
+      "subject": "update(forskrift): vekt-og-dimensjonsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "69881f8",
       "date": "2026-12-04",
       "from_path": null,

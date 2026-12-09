@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-kosmetikk-og-kroppspleieprodukter — Change history
 
-_8 events; doc_id `sf-20130408-0391`._
+_9 events; doc_id `sf-20130408-0391`._
+
+## 2026-12-09 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): forskrift-om-kosmetikk-og-kroppspleieprodukter`
+Commit: `f3f8a71`.
 
 ## 2026-11-05 — Content updated
 Lines: +14 -14.

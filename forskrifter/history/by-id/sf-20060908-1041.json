@@ -1,0 +1,105 @@
+{
+  "doc_id": "sf-20060908-1041",
+  "events": [
+    {
+      "commit": "24e8415",
+      "date": "2026-12-09",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/sanksjonsforskrift-belarus.md",
+      "subject": "update(forskrift): sanksjonsforskrift-belarus",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "1d984fd",
+      "date": "2026-10-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/sanksjonsforskrift-belarus.md",
+      "subject": "update(forskrift): sanksjonsforskrift-belarus",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "66dadf7",
+      "date": "2026-10-01",
+      "from_path": null,
+      "lines_added": 315,
+      "lines_removed": 131,
+      "path": "forskrifter/sanksjonsforskrift-belarus.md",
+      "subject": "update(forskrift): sanksjonsforskrift-belarus",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "7d8bada",
+      "date": "2026-09-19",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "forskrifter/sanksjonsforskrift-belarus.md",
+      "subject": "update(forskrift): sanksjonsforskrift-belarus",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "a82991a",
+      "date": "2026-09-09",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/sanksjonsforskrift-belarus.md",
+      "subject": "update(forskrift): sanksjonsforskrift-belarus",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "48e0b6c",
+      "date": "2026-07-11",
+      "from_path": null,
+      "lines_added": 2088,
+      "lines_removed": 304,
+      "path": "forskrifter/sanksjonsforskrift-belarus.md",
+      "subject": "update(forskrift): sanksjonsforskrift-belarus",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/sanksjonsforskrift-belarus.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20060908-1041.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/sanksjonsforskrift-belarus.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/sanksjonsforskrift-belarus.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 1628,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20060908-1041.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

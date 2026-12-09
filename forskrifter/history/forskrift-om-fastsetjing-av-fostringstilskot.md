@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-fastsetjing-av-fostringstilskot — Change history
 
-_5 events; doc_id `sf-20030115-0123`._
+_6 events; doc_id `sf-20030115-0123`._
+
+## 2026-12-09 — Content updated
+Lines: +21 -21.
+Subject: `update(forskrift): forskrift-om-fastsetjing-av-fostringstilskot`
+Commit: `e6b0a19`.
 
 ## 2026-07-01 — Content updated
 Lines: +20 -6.

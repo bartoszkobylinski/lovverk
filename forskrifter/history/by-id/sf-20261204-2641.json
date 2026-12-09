@@ -2,6 +2,17 @@
   "doc_id": "sf-20261204-2641",
   "events": [
     {
+      "commit": "fc5d442",
+      "date": "2026-12-09",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/endr-i-eforvaltningsforskriften.md",
+      "subject": "update(forskrift): endr-i-eforvaltningsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "c77621b",
       "date": "2026-12-08",
       "from_path": null,

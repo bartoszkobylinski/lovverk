@@ -2,6 +2,16 @@
   "doc_id": "sf-20030206-0125",
   "events": [
     {
+      "commit": "0ab31f9",
+      "date": "2026-12-09",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): forskrift-om-inntektsprøving-av-forskott",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "2032c09",
       "date": "2026-07-01",
       "from_path": null,

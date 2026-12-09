@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-kommunal-og-distriktsdepartementets-tilskudd-til-forskningsbasert-innovasjon-i-regionene-forregion-forvaltet-av-fylkeskommunene — Change history
 
-_4 events; doc_id `sf-20220211-0250`._
+_5 events; doc_id `sf-20220211-0250`._
+
+## 2026-12-09 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-kommunal-og-distriktsdepartementets-tilskudd-til-forskningsbasert-innovasjon-i-regionene-forregion-forvaltet-av-fylkeskommunene`
+Commit: `5fd95e6`.
 
 ## 2026-07-07 — Content updated
 Lines: +9 -3.

@@ -2,6 +2,16 @@
   "doc_id": "sf-20030115-0123",
   "events": [
     {
+      "commit": "e6b0a19",
+      "date": "2026-12-09",
+      "from_path": null,
+      "lines_added": 21,
+      "lines_removed": 21,
+      "subject": "update(forskrift): forskrift-om-fastsetjing-av-fostringstilskot",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "2032c09",
       "date": "2026-07-01",
       "from_path": null,

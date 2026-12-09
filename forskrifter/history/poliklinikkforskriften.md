@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # poliklinikkforskriften — Change history
 
-_8 events; doc_id `sf-20071219-1761`._
+_9 events; doc_id `sf-20071219-1761`._
+
+## 2026-12-09 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): poliklinikkforskriften`
+Commit: `96d388a`.
 
 ## 2026-09-01 — Content updated
 Lines: +6 -4.

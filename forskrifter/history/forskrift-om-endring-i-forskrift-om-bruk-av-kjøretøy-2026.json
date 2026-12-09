@@ -2,6 +2,16 @@
   "doc_id": "sf-20261130-2637",
   "events": [
     {
+      "commit": "9dfe5e4",
+      "date": "2026-12-09",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): forskrift-om-endring-i-forskrift-om-bruk-av-kjøretøy-2026",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "b534960",
       "date": "2026-12-08",
       "from_path": null,

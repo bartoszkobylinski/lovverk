@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-merking-mm-av-forvarer — Change history
 
-_6 events; doc_id `sf-20110402-0360`._
+_7 events; doc_id `sf-20110402-0360`._
+
+## 2026-12-09 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-merking-mm-av-forvarer`
+Commit: `b6275f6`.
 
 ## 2026-10-29 — Content updated
 Lines: +2 -2.
