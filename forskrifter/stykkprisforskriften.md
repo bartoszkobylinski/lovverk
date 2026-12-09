@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2006-01-01"
 last_change_in_force: "2025-10-15"
 last_updated: "2022-07-04"
-xml_hash: "ca2921c8700ad54ff8e93e447071db9504b22e502a7b19ed2b0c2869029cc826"
+xml_hash: "01480690a64faabdfdc376f62cd29cfdf2736f20e6ebb038077499f84f856ce6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -147,7 +147,7 @@ Bistand i saker som innvilges etter [rettshjelpsloven § 11 fjerde ledd](lov/198
 
 Overstiger faktisk samlet timeforbruk i ett rettsråd det dobbelte av det timeforbruket som er grunnlag for stykkprissatsen, eller er det på et senere tidspunkt behov for ytterligere bistand i samme sak, gjelder [rettshjelpsforskriften § 15](forskrift/2025-09-26-1961/§15).
 
-> Endret ved forskrifter [21 des 2006 nr. 1592](forskrift/2006-12-21-1592) (i kraft 1 jan 2007), [20 des 2007 nr. 1677](forskrift/2007-12-20-1677) (i kraft 1 jan 2008), [1 juli 2008 nr. 773](forskrift/2008-07-01-773), [19 des 2014 nr. 1859](forskrift/2014-12-19-1859) (i kraft 1 jan 2015), [13 juni 2017 nr. 773](forskrift/2017-06-13-773) (i kraft 1 juli 2017), [3 des 2018 nr. 2071](forskrift/2018-12-03-2071) (i kraft 1 jan 2019, kommer til anvendelse på oppdrag påbegynt etter ikrafttredelsen), [12 mai 2021 nr. 1692](forskrift/2021-05-12-1692) (i kraft 1 juni 2021), [27 juni 2022 nr. 1196](forskrift/2022-06-27-1196) (i kraft 1 juli 2022), [23 aug 2022 nr. 1473](forskrift/2022-08-23-1473), [23 sep 2022 nr. 1636](forskrift/2022-09-23-1636) (i kraft 1 jan 2023), [21 mars 2023 nr. 364](forskrift/2023-03-21-364) (i kraft 1 april 2023), [27 juni 2024 nr. 1364](forskrift/2024-06-27-1364) (i kraft 1 sep 2024), [13 des 2024 nr. 3123](forskrift/2024-12-13-3123) (i kraft 1 jan 2025), [24 juni 2025 nr. 1199](forskrift/2025-06-24-1199) (i kraft 1 juli 2025), [26 sep 2025 nr. 1962](forskrift/2025-09-26-1962) (i kraft 15 okt 2025).
+> Endret ved forskrifter [21 des 2006 nr. 1592](forskrift/2006-12-21-1592) (i kraft 1 jan 2007), [20 des 2007 nr. 1677](forskrift/2007-12-20-1677) (i kraft 1 jan 2008), [1 juli 2008 nr. 773](forskrift/2008-07-01-773), [19 des 2014 nr. 1859](forskrift/2014-12-19-1859) (i kraft 1 jan 2015), [13 juni 2017 nr. 773](forskrift/2017-06-13-773) (i kraft 1 juli 2017), [3 des 2018 nr. 2071](forskrift/2018-12-03-2071) (i kraft 1 jan 2019, kommer til anvendelse på oppdrag påbegynt etter ikrafttredelsen), [12 mai 2021 nr. 1692](forskrift/2021-05-12-1692) (i kraft 1 juni 2021), [27 juni 2022 nr. 1196](forskrift/2022-06-27-1196) (i kraft 1 juli 2022), [23 aug 2022 nr. 1473](forskrift/2022-08-23-1473), [23 sep 2022 nr. 1636](forskrift/2022-09-23-1636) (i kraft 1 jan 2023), [21 mars 2023 nr. 364](forskrift/2023-03-21-364) (i kraft 1 april 2023), [27 juni 2024 nr. 1364](forskrift/2024-06-27-1364) (i kraft 1 sep 2024), [13 des 2024 nr. 3123](forskrift/2024-12-13-3123) (i kraft 1 jan 2025), [24 juni 2025 nr. 1199](forskrift/2025-06-24-1199) (i kraft 1 juli 2025), [26 sep 2025 nr. 1962](forskrift/2025-09-26-1962) (i kraft 15 okt 2025). **Endres** ved forskrift [7 des 2026 nr. 2679](forskrift/2026-12-07-2679) (i kraft 1 jan 2027).
 
 ### § 6. Stykkpris i fri sakførselssaker
 
