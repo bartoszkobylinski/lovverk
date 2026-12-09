@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "9bd55973cdac76e5ac0e5f20dc2fd6c31c0ca1cd0dd2c7df0c689c0d46db4cff"
+xml_hash: "0b3d506e2d4d4929cc7529cf4018275e0884ed28c38ab60b8ad9db29858bab95"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-08T15:15:13.254033+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -26,7 +26,7 @@ eu_basis: []
 
 I [forskrift 25. januar 1990 nr. 92 om bruk av kjøretøy](forskrift/1990-01-25-92) gjøres følgende endringer:
 
-Ny § 1-9 skal lyde:
+Ny [§ 1-9](forskrift/1990-01-25-92/§1-9) skal lyde:
 
 Kjøretøy må ikke brukes eller tillates brukt med større aksellast, last fra akselkombinasjon, totalvekt eller last på tilhengerfeste enn det er registrert for.
 
