@@ -13,11 +13,11 @@ ministry:
 date_in_force: "2012-01-12"
 last_change_in_force: "2026-05-15"
 last_updated: "2022-01-06"
-xml_hash: "51d485e6aacd936a3fd37868c0f98de2adbaa8d2ff6f3b12e40745fc52ff3dad"
+xml_hash: "30f07f437d60ed3eb9b4cc94a7794fb08c832bf483a95c6facd42a1049d0dd9b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -201,7 +201,7 @@ The number of incremental samples for the constitution of the bulk sample and th
 
 *3. Analysis of the laboratory sample*
 
-(a) The laboratory analysis at the point of origin shall be carried out in a designated AQSIQ laboratory, and prior to release for free circulation in the Union in a Member State designated official control laboratory. Screening tests shall be performed by real-time PCR according to the method published by the EU-RL GMFF ( [http://gmo-crl.jrc.ec.europa.eu](https://gmo-crl.jrc.ec.europa.eu)), for at least the following genetic elements: the CAMV (Cauliflower Mosaic Virus) 35S promoter, the NOS (nopaline synthase) terminator from Agrobacterium tumefaciens and the engineered CryIAb, CryIAc and/or CryIAb/CryIAc from Bacillus thuringiensis.
+(a) The laboratory analysis at the point of origin shall be carried out in a designated AQSIQ laboratory, and prior to release for free circulation in the Union in a Member State designated official control laboratory. Screening tests shall be performed by real-time PCR according to the method published by the EU-RL GMFF ([http://gmo-crl.jrc.ec.europa.eu](https://gmo-crl.jrc.ec.europa.eu)), for at least the following genetic elements: the CAMV (Cauliflower Mosaic Virus) 35S promoter, the NOS (nopaline synthase) terminator from Agrobacterium tumefaciens and the engineered CryIAb, CryIAc and/or CryIAb/CryIAc from Bacillus thuringiensis.
 
 (b) In the case of grain samples, the designated control laboratory shall take from the homogenised laboratory sample four analytical samples of 240 grams (equivalent 10,000 rice grains). The four analytical samples shall be ground and further analysed separately. Two extractions shall be made from each analytical sample. One PCR test for each GM genetic element shall be made for each extraction in accordance with the screening methods detailed under point 4 below.
 
