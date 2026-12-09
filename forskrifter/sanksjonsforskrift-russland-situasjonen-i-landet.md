@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-03-14"
 last_change_in_force: "2025-03-31"
 last_updated: null
-xml_hash: "6d5e9006572599d8fc5dbcbb17cbb34178fa6bb78cde8ef94b963794cf85d2dc"
+xml_hash: "95d0439d6dfa3542591db95b650c1614fccb3521ece80a83466cc379fd3a4a23"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -425,7 +425,7 @@ Equipment, technology and software under these sections fall within the scope of
 
 For the purpose of this Annex 'monitoring' means acquisition, extraction, decoding, recording, processing, analysis and archiving call content or network data.
 
-1 [Regulation (EU) 2021/821](eu/32021r0821) of the European Parliament and of the Council of 20 May 2021 setting up a Union regime for the control of exports, brokering, technical assistance, transit and transfer of dual-use items (recast) ( [OJ L 206, 11.6.2021, p. 1](https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=OJ:L:2021:206:TOC)).
+1 [Regulation (EU) 2021/821](eu/32021r0821) of the European Parliament and of the Council of 20 May 2021 setting up a Union regime for the control of exports, brokering, technical assistance, transit and transfer of dual-use items (recast) ([OJ L 206, 11.6.2021, p. 1](https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=OJ:L:2021:206:TOC)).
 
 *Footnotes:*
 
