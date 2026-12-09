@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-12-01"
+last_change_in_force: "2026-12-04"
 last_updated: "2025-09-22"
-xml_hash: "6ff00b3ae865638c2feaf54282acf021543337d15a203eed6625b8a4d0c99b68"
+xml_hash: "30f3b0bedb5e22be034fb78a2797d940500ea815e7b69f4e6609b28295e1a79b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1803,7 +1803,9 @@ Følgende utfyllende forordninger gjelder som norsk forskrift med de tilpasninge
 5. [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2017/867](eu/32017r0867) om kategorier av avtaler som skal beskyttes i forbindelse med delvis overføring av eiendom i henhold til artikkel 76 i krisehåndteringsdirektivet [2014/59/EU](eu/32014l0059).
 6. [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2018/344](eu/32018r0344) om utfylling av krisehåndteringsdirektivet [2014/59/EU](eu/32014l0059) med hensyn til tekniske reguleringsstandarder som spesifiserer kriteriene for metoden for å vurdere forskjeller i behandlingen i forbindelse med krisehåndtering.
 7. [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2018/345](eu/32018r0345) om utfylling av krisehåndteringsdirektivet [2014/59/EU](eu/32014l0059) med hensyn til tekniske reguleringsstandarder som spesifiserer kriteriene for metoden for å vurdere verdien av institusjoners eller foretaks eiendeler og forpliktelser.
-8. [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2021/622](eu/32021r0622) om fastsettelse av tekniske gjennomføringsstandarder for anvendelsen av europaparlaments- og rådsdirektiv [2014/59/EU](eu/32014l0059) med hensyn til ensartede rapporteringsmaler, veiledning og metoder for rapportering av minstekravet til ansvarlig kapital og konvertibel gjeld.
+8. [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2021/622](eu/32021r0622) om fastsettelse av tekniske gjennomføringsstandarder for anvendelsen av europaparlaments- og rådsdirektiv [2014/59/EU](eu/32014l0059) med hensyn til ensartede rapporteringsmaler, veiledning og metoder for rapportering av minstekravet til ansvarlig kapital og konvertibel gjeld, som endret ved:
+
+   1. Kommisjonens gjennomføringsforordning [(EU) 2026/519](eu/32026r0519).
 9. [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2015/63](eu/32015r0063) om utfylling av europaparlaments- og rådsdirektiv [2014/59/EU](eu/32014l0059) med hensyn til forhåndsbidrag til ordninger for omstruktureringsfinansiering, som endret ved:
 
    1. Delegert kommisjonsforordning [(EU) 2016/1434](eu/32016r1434)
@@ -1827,7 +1829,7 @@ Følgende utfyllende forordninger gjelder som norsk forskrift med de tilpasninge
 
 Finanstilsynet kan fastsette forskrifter som tilsvarer reglene i forordninger gitt i medhold av direktiv [2014/59/EU](eu/32014l0059) med nødvendige tilpasninger.
 
-> Tilføyd ved forskrift [19 des 2018 nr. 2144](forskrift/2018-12-19-2144) (i kraft 1 jan 2019), endret ved forskrifter [17 jan 2020 nr. 61](forskrift/2020-01-17-61) (i kraft 23 jan 2020), [22 mai 2023 nr. 720](forskrift/2023-05-22-720), [28 juli 2023 nr. 1294](forskrift/2023-07-28-1294) (i kraft 1 aug 2023), [5 feb 2024 nr. 189](forskrift/2024-02-05-189), [22 juli 2025 nr. 1549](forskrift/2025-07-22-1549) (i kraft 23 juli 2025), [3 sep 2025 nr. 1772](forskrift/2025-09-03-1772) (i kraft 4 sep 2025), [5 des 2025 nr. 2818](forskrift/2025-12-05-2818).
+> Tilføyd ved forskrift [19 des 2018 nr. 2144](forskrift/2018-12-19-2144) (i kraft 1 jan 2019), endret ved forskrifter [17 jan 2020 nr. 61](forskrift/2020-01-17-61) (i kraft 23 jan 2020), [22 mai 2023 nr. 720](forskrift/2023-05-22-720), [28 juli 2023 nr. 1294](forskrift/2023-07-28-1294) (i kraft 1 aug 2023), [5 feb 2024 nr. 189](forskrift/2024-02-05-189), [22 juli 2025 nr. 1549](forskrift/2025-07-22-1549) (i kraft 23 juli 2025), [3 sep 2025 nr. 1772](forskrift/2025-09-03-1772) (i kraft 4 sep 2025), [5 des 2025 nr. 2818](forskrift/2025-12-05-2818), [4 des 2026 nr. 2673](forskrift/2026-12-04-2673).
 
 ### § 20-3. Taushetsplikt
 
