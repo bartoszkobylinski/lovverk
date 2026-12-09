@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2022-02-15"
 last_change_in_force: "2024-05-22"
 last_updated: null
-xml_hash: "45b4bb3e9a0c8eaa6632351bf62e6f0516cbb95db70e63d3190f8d586f8533f3"
+xml_hash: "2e8a47736d47f40bc0e67a3b6ece0d81545c8e5055c6e17f6ca3570b34d7c616"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -204,7 +204,7 @@ Norges forskningsråd skal bistå fylkeskommunene i forvaltningen av FORREGION.
 Norges forskningsråd skal levere støttetjenester til fylkeskommunenes forvaltning av FORREGION-midlene gjennom å:
 
 - gi tilgang til relevante IT-systemer for utlysning av midler, søknadsbehandling og rapportering fra tilskuddsmottaker,
-- teknisk drift av hjemmeside, ( [www.regionaleforskningsfond.no](https://www.regionaleforskningsfond.no)) for offentliggjøring av utlysning,
+- teknisk drift av hjemmeside, ([www.regionaleforskningsfond.no](https://www.regionaleforskningsfond.no)) for offentliggjøring av utlysning,
 - bistå med opplæring og kompetanse på FoU-administrasjon og Forskningsrådets IT-systemer som FORREGION anvender.
 
 Norges forskningsråd har ansvar for en kunnskaps- og dialogarena, i dialog med fylkeskommunene. Formålet er å utvikle og dele kunnskap om forskningsbasert innovasjon, igangsette kompetansehevende tiltak knyttet til mobiliseringsaktivteter og sikre erfaringsutveksling mellom fylkeskommunene og mellom regionalt og nasjonalt nivå.
