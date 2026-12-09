@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2007-01-11"
 last_change_in_force: null
 last_updated: null
-xml_hash: "b7e96e1388af3b53a8f19a07201bcf45c32e1e56aa0868f9fc5e046c768803a2"
+xml_hash: "71832eb3b4e7cc9ea95415a977ea9bbf2ed6089e3b14d3776a82934051bcc9cd"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-29T10:43:20.895400+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -272,7 +272,7 @@ Hensikten med avgrensningen i andre punktum er å hindre «hopping» mellom ulik
 
 *Annet ledd:* Gebyret må være innbetalt når søknaden sendes inn til Luftfartstilsynet. Luftfartstilsynet vil ikke påbegynne behandlingen av søknaden før korrekt gebyr er mottatt.
 
-Opplysning om korrekt gebyr finnes i det til enhver tid gjeldende gebyrregulativ (BSL A 1-2). Informasjon om gebyr finnes også på Luftfartstilsynets hjemmeside ( [www.luftfartstilsynet.no](https://www.luftfartstilsynet.no)).
+Opplysning om korrekt gebyr finnes i det til enhver tid gjeldende gebyrregulativ (BSL A 1-2). Informasjon om gebyr finnes også på Luftfartstilsynets hjemmeside ([www.luftfartstilsynet.no](https://www.luftfartstilsynet.no)).
 
 Gebyret betales inn til Luftfartstilsynets kontonr. 7694 05 07681. Det bør opplyses om hva gebyret gjelder, dvs. konsesjon for landingsplass og landingsplassens navn.
 
