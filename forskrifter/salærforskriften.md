@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1998-01-01"
 last_change_in_force: "2026-05-01"
 last_updated: "2022-07-04"
-xml_hash: "868aa31b47ab11ed1da98a8de7e3d9e999487ac5eff30ff04395fba9a57eaa58"
+xml_hash: "3dc3271ecdbe6753a651ea884aa9f0d13d5b9f82909362c210558173eefbd9af"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-05-04T10:13:30.563489+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -55,6 +55,8 @@ Ved salærfastsettelsen skal salæroppgaven honoreres etter den timesats som gja
 Den salærberettigede har ikke krav på noe tillegg til det salær han er berettiget til etter salærforskriftene selv om vedkommende p.g.a. oppdraget går glipp av sin faste lønn eller andre oppdrag eller må betale vikar for den tid oppdraget gjelder.
 
 Den salærberettigede har ikke krav på godtgjøring for ventetid mellom hovedforhandling og domsavsigelse hvor domsavsigelsen finner sted samme dag.
+
+> **Endres** ved forskrift [7 des 2026 nr. 2679](forskrift/2026-12-07-2679) (i kraft 1 jan 2027).
 
 ## § 4. Hvem som fastsetter salæret
 
