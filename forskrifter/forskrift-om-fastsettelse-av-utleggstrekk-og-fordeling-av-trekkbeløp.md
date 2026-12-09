@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "c9ca35613310ad0af7a52c5e8cba74f2b9b1db002ccce3d8607a404f0464b3e9"
+xml_hash: "ad9321595572fb773b5c776dc6e0e3c4dd80781761c4163f21bb02b506125df2"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -92,3 +92,5 @@ Forskriften trer i kraft 1. januar 2026. [§§ 1](forskrift/2025-07-09-1507/§1)
 Frem til 1. januar 2027 fordeles trekkbeløp til krav med prioritet etter [dekningsloven § 2-8 første ledd bokstav a](lov/1984-06-08-59/§2-8/ledd/1/bokstav/a) i samsvar med tidligere praksis.
 
 Frem til 1. januar 2027 gjelder ikke [§ 7](lov/1989-02-17-2/§7) for folketrygdens regresskrav etter [forskotteringsloven § 10](lov/1989-02-17-2/§10), jf. [forskrift 1. juli 2025 nr. 1418 om overgangsregler for innkrevingsloven og endringer i andre lover § 22](forskrift/2025-07-01-1418/§22).
+
+> **Endres** ved forskrift [4 des 2026 nr. 2678](forskrift/2026-12-04-2678) (i kraft 1 jan 2027).
