@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "82c10d015bd2b1b1a0e4baf70db6f6c16cee8c3088f961934f957afb92769041"
+xml_hash: "7a614542b37bb1afa9d9cc60b1844c5834816a863866e04f8c9cff003d981834"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-08T15:15:13.254033+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -28,7 +28,7 @@ Nytt [kapittel 8](forskrift/2004-06-25-988/kap8) skal lyde:
 
 ## II
 
-Nåværende [kapittel 8](forskrift/2004-06-25-988/kap8) blir kapittel 9.
+Nåværende [kapittel 8](forskrift/2004-06-25-988/kap8) blir [kapittel 9](forskrift/2004-06-25-988/a9).
 
 Nåværende [§§ 36](forskrift/2004-06-25-988/§36) til [39](forskrift/2004-06-25-988/§39) blir [§§ 38](forskrift/2004-06-25-988/§38) til 41.
 
