@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2019-11-13"
 last_change_in_force: null
 last_updated: null
-xml_hash: "8b10e151502e802e42e31b4ab714bedbe7fd4e0ad70a8b2938026f9b46cb82fe"
+xml_hash: "c5b24c27080109cc207f190a8d6c12d0e5028ad70e135a573ff1b9d7638e7132"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-09T17:42:05.674472+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -68,7 +68,7 @@ CAE-OAA har to hovedopptak hvert år, i vår- og høstsemester. Skolen kan utvid
 5. Dersom en student kan vise til tidligere delvis gjennomført utdanning ved en annen fagskole kan det søkes om innpass i studiet ved CAE-OAA. Dette står beskrevet under innpass i [§ 2-4](forskrift/2019-11-13-2285/§2-4).
 6. Alle kandidater til opptak må gjennomføre skolens eksterne og bransjegodkjente (EFPA/APA/ITC) opptaksprøve: Adapt-test.
 
-   Adapt testbatteri er utviklet av Symbiotics Ltd ( [www.symbioticsltd.co.uk](https://www.symbioticsltd.co.uk)) for seleksjon av pilotkandidater. Kandidaten blir testet på områder som simultankapasitet, situasjonsoppfatning, matematikk, fysikk, engelsk språk og teknisk forståelse. Obligatoriske intervju med kandidatene er også en del av opptaket.
+   Adapt testbatteri er utviklet av Symbiotics Ltd ([www.symbioticsltd.co.uk](https://www.symbioticsltd.co.uk)) for seleksjon av pilotkandidater. Kandidaten blir testet på områder som simultankapasitet, situasjonsoppfatning, matematikk, fysikk, engelsk språk og teknisk forståelse. Obligatoriske intervju med kandidatene er også en del av opptaket.
 
    Introduksjon til Adapt-test prosedyrer oversendes per e-post til kandidater ved påmelding.
 7. Opptak av søkere med utenlandsk utdanning. Språkkrav:
