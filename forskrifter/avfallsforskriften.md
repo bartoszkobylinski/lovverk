@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2004-07-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2026-01-16"
-xml_hash: "da9215e0b8c5631a06f9be6974bb8d8e2395408bac35d64e6c5783a8424a987e"
+xml_hash: "e73cbf1096ebbfaa8cd85f0f4074168f6b8fd2bf4c597f61e76b9aeade446da1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-10T19:19:11.230559+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -327,7 +327,7 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 1-13b. Årsgebyr for returselskap
 
@@ -343,7 +343,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 1-13c. Kollektivt finansierte returselskapers plikt til likebehandling
 
@@ -1323,7 +1323,7 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 4-5b. Årsgebyr for retursystem
 
@@ -1339,7 +1339,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 4-5c. Plikt til å dekke Miljødirektoratets kostnader til datasystem
 
@@ -1590,7 +1590,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 5-7b. Plikt til å dekke Miljødirektoratets kostnader til datasystem
 
@@ -1735,7 +1735,7 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved [forskrift 18 mai 2022 nr. 982](forskrift/2022-05-18-982), endret ved forskrifter [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved [forskrift 18 mai 2022 nr. 982](forskrift/2022-05-18-982), endret ved forskrifter [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 6-11a. Årsgebyr for retursystem
 
@@ -1751,7 +1751,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 6-11b. Plikt til å dekke Miljødirektoratets kostnader til datasystem
 
@@ -2074,7 +2074,7 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved [forskrift 23 aug 2017 nr. 1289](forskrift/2017-08-23-1289) (i kraft 1 sep 2017), endret ved [forskrifter 18 mai 2022 nr. 988](forskrift/2022-05-18-988), [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [18 juni 2025 nr. 1129](forskrift/2025-06-18-1129) (i kraft 1 juli 2025, tidligere § 7-16), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved [forskrift 23 aug 2017 nr. 1289](forskrift/2017-08-23-1289) (i kraft 1 sep 2017), endret ved [forskrifter 18 mai 2022 nr. 988](forskrift/2022-05-18-988), [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [18 juni 2025 nr. 1129](forskrift/2025-06-18-1129) (i kraft 1 juli 2025, tidligere § 7-16), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7-24a. Årsgebyr for produsentansvarsselskap
 
@@ -2090,7 +2090,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [18 juni 2025 nr. 1129](forskrift/2025-06-18-1129) (i kraft 1 juli 2025, tidligere § 7-16a), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [18 juni 2025 nr. 1129](forskrift/2025-06-18-1129) (i kraft 1 juli 2025, tidligere § 7-16a), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7-25. Overtredelsesgebyr
 
@@ -2464,7 +2464,7 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [12 nov 2025 nr. 2278](forskrift/2025-11-12-2278), endret ved forskrift [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [12 nov 2025 nr. 2278](forskrift/2025-11-12-2278), endret ved forskrift [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7A-28. Årsgebyr for produsentansvarsselskap
 
@@ -2480,7 +2480,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [12 nov 2025 nr. 2278](forskrift/2025-11-12-2278), endret ved forskrift [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [12 nov 2025 nr. 2278](forskrift/2025-11-12-2278), endret ved forskrift [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7A-29. Overtredelsesgebyr
 
@@ -2758,7 +2758,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [18 des 2025 nr. 2839](forskrift/2025-12-18-2839) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [18 des 2025 nr. 2839](forskrift/2025-12-18-2839) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7B-24. Årsgebyr for produsentansvarsselskap
 
@@ -2774,7 +2774,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [18 des 2025 nr. 2839](forskrift/2025-12-18-2839) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [18 des 2025 nr. 2839](forskrift/2025-12-18-2839) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7B-25. Overtredelsesgebyr
 
@@ -6471,7 +6471,7 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 14-4b. Årsgebyr for retursystem
 
@@ -6487,7 +6487,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 14-4c. Plikt til å dekke Miljødirektoratets kostnader til datasystem
 
