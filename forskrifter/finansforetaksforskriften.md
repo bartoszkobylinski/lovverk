@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-01-01"
 last_change_in_force: "2026-12-04"
 last_updated: "2025-09-22"
-xml_hash: "30f3b0bedb5e22be034fb78a2797d940500ea815e7b69f4e6609b28295e1a79b"
+xml_hash: "b18fe47124bf02d5a42562dec25ca8ffc8f2a755edf218c14b6bc5f129685440"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-09T17:42:05.674472+00:00"
+retrieved_at: "2026-12-10T19:19:11.230559+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -588,6 +588,8 @@ Dersom erververen er et foretak, skal det i tillegg gis opplysninger som nevnt i
 Finanstilsynet skal omgående skriftlig bekrefte at melding om erverv av kvalifisert eierandel er mottatt.
 
 I saker som skal avgjøres av Finansdepartementet, skal Finanstilsynet ha avgitt sin tilrådning innen førti arbeidsdager etter at Finanstilsynet har bekreftet å ha mottatt melding som nevnt i første ledd, med mindre annet bestemmes av departementet.
+
+> **Endres** ved forskrift [7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027).
 
 ### § 6-2. Erverver fra annen stat i Det europeisk økonomiske samarbeidsområde
 
