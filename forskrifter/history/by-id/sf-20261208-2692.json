@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261208-2692",
+  "events": [
+    {
+      "commit": "5369099",
+      "date": "2026-12-10",
+      "from_path": null,
+      "lines_added": 60,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fiske-og-fangstfartøy.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fiske-og-fangstfartøy",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

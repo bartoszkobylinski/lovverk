@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261206-2704",
+  "events": [
+    {
+      "commit": "cb28e87",
+      "date": "2026-12-10",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "subject": "add(forskrift): endr-i-forsyningsforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-forsyningsforskriften"
+}

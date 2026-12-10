@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # avfallsforskriften — Change history
 
-_7 events; doc_id `sf-20040601-0930`._
+_8 events; doc_id `sf-20040601-0930`._
+
+## 2026-12-10 — Content updated
+Lines: +17 -17.
+Subject: `update(forskrift): avfallsforskriften`
+Commit: `c6394bc`.
 
 ## 2026-11-05 — Content updated
 Lines: +3 -3.

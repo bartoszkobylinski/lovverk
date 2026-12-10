@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # verdipapirforskriften — Change history
 
-_5 events; doc_id `sf-20070629-0876`._
+_6 events; doc_id `sf-20070629-0876`._
+
+## 2026-12-10 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): verdipapirforskriften`
+Commit: `8a5bc14`.
 
 ## 2026-11-17 — Content updated
 Lines: +5 -5.

@@ -2,6 +2,16 @@
   "doc_id": "sf-20070629-0876",
   "events": [
     {
+      "commit": "8a5bc14",
+      "date": "2026-12-10",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): verdipapirforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "4204c28",
       "date": "2026-11-17",
       "from_path": null,
