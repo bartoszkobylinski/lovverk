@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2009-12-21"
 last_change_in_force: "2026-01-01"
 last_updated: "2023-01-17"
-xml_hash: "062e9aa5e180cdbd318f5dc0f341d0e4ee9816d4e8cd570463424ae7fb08508e"
+xml_hash: "8c978854d378d42fa5343980f51c3452548384d24e5deac7c117891f21d475ec"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-17T08:29:12.672271+00:00"
+retrieved_at: "2026-12-10T19:19:11.230559+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -526,7 +526,7 @@ Meldinger angitt i dette kapittelet sendes via det elektroniske rapporteringssys
 
 Fiske- og fangstfartøy som omfattes av kapittelet, plikter å rette seg etter det Havforskningsinstituttet til enhver tid bestemmer når det gjelder ulike typer utstyr som fartøyet skal ha med om bord under fiskeoperasjoner. Havforskningsinstituttet bærer kostnadene ved det aktuelle utstyret, og eventuelle kostnader ved ombygging, dersom Havforskningsinstituttet krever dette.
 
-> Tilføyd ved forskrift [3 jan 2021 nr. 44](forskrift/2021-01-03-44) (i kraft 15 jan 2021), endret ved forskrifter [14 april 2023 nr. 539](forskrift/2023-04-14-539) (i kraft 1 juli 2023), [28 juni 2024 nr. 1521](forskrift/2024-06-28-1521).
+> Tilføyd ved forskrift [3 jan 2021 nr. 44](forskrift/2021-01-03-44) (i kraft 15 jan 2021), endret ved forskrifter [14 april 2023 nr. 539](forskrift/2023-04-14-539) (i kraft 1 juli 2023), [28 juni 2024 nr. 1521](forskrift/2024-06-28-1521). **Endres** ved forskrift [8 des 2026 nr. 2692](forskrift/2026-12-08-2692) (i kraft 1 jan 2027).
 
 ### § 22. Melding om havneavgang til Havforskningsinstituttet
 
@@ -615,7 +615,7 @@ Melding om fangst til Havforskningsinstituttet skal inneholde opplysninger angit
 
 Fartøy som nevnt i [§ 21](forskrift/2009-12-21-1743/§21) skal sette til side en prøve på om lag 15 kilo fra fiskeoperasjonen. Dersom fartøyet mottar returmelding på HIF-melding om at det skal tas prøve, skal prøven straks pakkes i emballasje fra Havforskningsinstituttet, og fryses inn. Dersom fartøyet ikke har mulighet til å fryse inn prøven, skal denne oppbevares på slik måte som Havforskningsinstituttet bestemmer i det enkelte tilfellet. Prøver som er tatt, skal leveres til det norske mottaksanlegget som fartøyet lander ved, dersom det ikke avtales annet mellom fartøyet og Havforskningsinstituttet.
 
-> Tilføyd ved forskrift [3 jan 2021 nr. 44](forskrift/2021-01-03-44) (i kraft 15 jan 2021).
+> Tilføyd ved forskrift [3 jan 2021 nr. 44](forskrift/2021-01-03-44) (i kraft 15 jan 2021). **Endres** ved forskrift [8 des 2026 nr. 2692](forskrift/2026-12-08-2692) (i kraft 1 jan 2027).
 
 ### § 25. Melding om prøver til Havforskningsinstituttet
 
