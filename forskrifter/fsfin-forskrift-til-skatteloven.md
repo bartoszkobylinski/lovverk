@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2000-01-01"
 last_change_in_force: "2026-09-10"
 last_updated: "2023-08-03"
-xml_hash: "c03616ee2e4d26e355d182dec9fcc726d539c824744d7f872a96dd4335ff8a90"
+xml_hash: "9fe7a334db0cf4cd6b3d9a18fbde6d9bc0f8c3a08a49c21e27b5fc45491f8b36"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-12T08:35:37.528708+00:00"
+retrieved_at: "2026-12-10T19:19:11.230559+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -5726,7 +5726,7 @@ Søksmål til prøving av gyldigheten av vedtak om skatteavregningspris kan ikke
 
 (2) Med slaktevolum menes kilogram sløyd fisk, omregnet etter [forskrift om særavgifter § 3-24-2](forskrift/2001-12-11-1451/§3-24-2).
 
-> Tilføyd ved forskrift [20 des 2023 nr. 2238](forskrift/2023-12-20-2238) (med virkning fra inntektsåret 2024).
+> Tilføyd ved forskrift [20 des 2023 nr. 2238](forskrift/2023-12-20-2238) (med virkning fra inntektsåret 2024). **Endres** ved forskrift [7 des 2026 nr. 2688](forskrift/2026-12-07-2688) (i kraft 1 jan 2027).
 
 ### § 19-7. Rentebestemmelse for skattlegging av havbruksvirksomhet
 
