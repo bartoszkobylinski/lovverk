@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-01-01"
 last_change_in_force: "2026-07-01"
 last_updated: "2022-03-24"
-xml_hash: "0d321da5a463282ce8e2cc8563e1f459d6fed544bd1b0b9b9a372f22d3fa6095"
+xml_hash: "cfa0958a759d573037bc66b59d48170aa930014a639e1b9a711f405354a42b30"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-10T19:19:11.230559+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -884,6 +884,8 @@ Oppdragsgiveren kan gjennomføre en anskaffelse uten konkurranse dersom
 5. anskaffelsen gjelder varer som noteres og kjøpes på en varebørs;
 6. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en gjeldsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
 7. oppdragsgiveren skal inngå en tjenestekontrakt med vinneren av en plan- og designkonkurranse.
+
+> **Endres** ved forskrift [6 des 2026 nr. 2703](forskrift/2026-12-06-2703) (i kraft 1 jan 2027).
 
 ### Kapittel 14. Konkurransegrunnlag
 
