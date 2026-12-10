@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2007-11-01"
 last_change_in_force: "2026-11-12"
 last_updated: "2024-11-06"
-xml_hash: "f495a1ef8e22c7560597a624c6ee10d69f7e24e756199964c841b104874afa22"
+xml_hash: "6ca3e2937f7875da04088ffaae2d03de854b2f9540653de06be89996f4ec5ce1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-10T19:19:11.230559+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1285,7 +1285,7 @@ Følgende skal være medlem i Verdipapirforetakenes sikringsfond:
 
 (4) Fondet kan pålegge medlemmene rapporteringsplikt og å fremlegge dokumenter og opplysninger som er nødvendig for fondets beregning av avgift, utgifter til garanti eller for dekning av krav, eller som fondet ellers anser nødvendig for sin virksomhet. Finanstilsynets taushetsplikt er ikke til hinder for at Finanstilsynet gir opplysninger som nevnt til fondet.
 
-> Endret ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019).
+> Endret ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019). **Endres** ved [forskrift 7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027).
 
 ### § 9-43. Dekning fra fondet
 
@@ -1345,7 +1345,7 @@ Fondets samlede ansvarlige kapital skal minst utgjøre 50 millioner norske krone
 
 (3) For medlemmer som nevnt i [§ 9-41](forskrift/2007-06-29-876/§9-41) annet ledd, skal manglende økonomisk evne anses inntrådt når prosesser som tilsvarer tvangsakkord eller konkurs er åpnet i verdipapirforetakets hjemstat. Fondet har ubegrenset rett til å kontrollere at nevnte krav er oppfylt og for øvrig kontrollere en kundes rettigheter i samsvar med ordningens egne normer og fremgangsmåter før den utbetaler erstatning.
 
-> Endret ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019).
+> Endret ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019). **Endres** ved [forskrift 7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027).
 
 ### § 9-49. Dekning av krav og unntak for enkelte kunder
 
@@ -1403,7 +1403,7 @@ Fondet skal på en hensiktsmessig måte underrette kundene om at et medlem har m
 
 Når fondet utbetaler erstatning, skal fondet ha rett til å tre inn i kundenes rettigheter overfor konkursboet, krav i en tvangsakkord eller krav overfor en kredittinstitusjon der det er gjort vedtak om offentlig administrasjon, i den grad kunden har fått full dekning for sitt krav mot medlemmet.
 
-> Tilføyd ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019).
+> Tilføyd ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019). **Endres** ved [forskrift 7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027).
 
 ### § 9-55. Opplysningsplikt til kunder
 
