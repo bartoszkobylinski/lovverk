@@ -11,11 +11,11 @@ ministry:
 date_in_force: null
 last_change_in_force: "2017-01-01"
 last_updated: "2021-09-09"
-xml_hash: "707e8bf31ee0100fe6ff1ad08a44e4c2f1f0f7dc87b0d6ce2cf07c66e1255df4"
+xml_hash: "719f03654ec5828d1abde781130beba651fe2a23c1cdbd8cc95260143a2955bc"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
