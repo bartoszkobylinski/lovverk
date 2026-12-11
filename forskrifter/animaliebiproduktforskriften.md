@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2016-09-14"
 last_change_in_force: "2026-05-04"
 last_updated: "2025-08-20"
-xml_hash: "ba7101c4be9f5cc22912779e8b9657c5d3a4362b8fcdbba970332f61a5a90a40"
+xml_hash: "fa2c356a684997520908c825581340105494c2ab4bbe5611ceceda3f6393bfde"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -2426,7 +2426,7 @@ Vedkommende myndighet i en medlemsstat skal sørge for at ajourførte lister ove
 1. utarbeidet i samsvar med de tekniske spesifikasjonene som er offentliggjort på Kommisjonens nettsted[^\*],
 2. lagt inn enten i TRACES eller er tilgjengelige via TRACES senest 31. oktober 2021.
 
-\*[https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf](https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf)
+\* [https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf](https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf)
 
 ◄**M16**
 
@@ -4668,7 +4668,7 @@ HANDELSDOKUMENTER OG HYGIENESERTIFIKATER
 
 3 Europaparlaments- og rådsforordning [(EF) nr. 183/2005](eu/32005r0183) av 12. januar 2005 om fastsettelse av krav til fôrvarehygiene (EUT L 35 av 8.2.2005, s. 1).
 
-4[https://www.bic-code.org/identification-number/](https://www.bic-code.org/identification-number/)
+4 [https://www.bic-code.org/identification-number/](https://www.bic-code.org/identification-number/)
 
 5 Kommisjonsvedtak [2009/821/EF](eu/32009d0821) av 28. september 2009 om utarbeiding av ei liste over godkjende grensekontrollstasjonar, om fastsetjing av visse reglar for dei inspeksjonane som veterinærsakkunnige frå Kommisjonen skal utføre, og om fastsetjing av veterinæreiningar i TRACES (EUT L 296 av 12.11.2009, s. 1).
 
