@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2026-03-30"
-last_change_in_force: "2026-08-26"
+last_change_in_force: "2026-12-08"
 last_updated: null
-xml_hash: "6989809ce1e89b7eb9363cbaebf6055bd3813bea6714121451cf186a8cac9279"
+xml_hash: "1ea9dbed356707f9881f31f3c8d8cfad4883c483ffc3eb0f4cf473ca6fb5e605"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-08-29T10:59:44.879799+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -501,9 +501,9 @@ Det er forbudt å innføre og bringe i omsetning i Norge elektroniske sigaretter
 
 Det er forbudt å innføre og bringe i omsetning i Norge vannpipetobakk.
 
-Denne bestemmelsen gjelder inntil 31. desember 2026.
+Denne bestemmelsen gjelder inntil 1. juli 2027.
 
-> Endret ved forskrift [30 juni 2026 nr. 1447](forskrift/2026-06-30-1447).
+> Endret ved forskrifter [30 juni 2026 nr. 1447](forskrift/2026-06-30-1447), [8 des 2026 nr. 2706](forskrift/2026-12-08-2706).
 
 ## Kapittel 10. Administrative bestemmelser
 
