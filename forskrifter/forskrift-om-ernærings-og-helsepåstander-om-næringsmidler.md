@@ -818,7 +818,7 @@ ut fra følgende betraktninger:
 
 1 EUT L 404 av 30.12.2006, s. 9, rettet i EUT L 12 av 18.1.2007, s. 3. Forordningen sist endret ved forordning [(EF) nr. 109/2008](eu/32008r0109) (EUT L 39 av 13.2.2008, s. 14).
 
-2[http://www.efsa.europa.eu/EFSA/efsa_locale-1178620753812_1178623592471.htm](https://www.efsa.europa.eu/EFSA/efsa_locale-1178620753812_1178623592471.htm)
+2 [http://www.efsa.europa.eu/EFSA/efsa_locale-1178620753812_1178623592471.htm](https://www.efsa.europa.eu/EFSA/efsa_locale-1178620753812_1178623592471.htm)
 
 VEDTATT DENNE FORORDNING:
 

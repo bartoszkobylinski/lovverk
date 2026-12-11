@@ -65,7 +65,7 @@ I denne forskrift betyr
       2. akkreditert sertifiseringsorgan,
       3. anerkjent klasseinstitusjon,
       4. annen offentlig eller privat institusjon som anerkjennes av Sjøfartsdirektoratet, eller
-      5. administrasjonen i et land som har ratifisert sjøsikkerhetskonvensjonen ([SOLAS)](traktat/1974-11-01-1)
+      5. administrasjonen i et land som har ratifisert sjøsikkerhetskonvensjonen ([SOLAS](traktat/1974-11-01-1))
    2. Vedrørende arbeidsutførelse: Personell som i henhold til regelkrav skal ha spesielle kvalifikasjoner for å utføre bestemte arbeidsoppgaver, og som er sertifisert av:
 
       1. anerkjent klasseinstitusjon,

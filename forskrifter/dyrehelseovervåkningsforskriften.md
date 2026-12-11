@@ -534,9 +534,9 @@ Diagnostiske metoder
 12. del II kapittel 5 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Bonamia ostreae*,
 13. del II kapittel 6 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med hvitflekksyndromvirus (WSSV).
 
-21[https://www.oie.int/en/standard-setting/terrestrial-manual/access-online](https://www.oie.int/en/standard-setting/terrestrial-manual/access-online/)
+21 [https://www.oie.int/en/standard-setting/terrestrial-manual/access-online](https://www.oie.int/en/standard-setting/terrestrial-manual/access-online/)
 
-22[https://www.oie.int/en/standard-setting/aquatic-manual/access-online](https://www.oie.int/en/standard-setting/aquatic-manual/access-online/)
+22 [https://www.oie.int/en/standard-setting/aquatic-manual/access-online](https://www.oie.int/en/standard-setting/aquatic-manual/access-online/)
 
 ###### Artikkel 7
 

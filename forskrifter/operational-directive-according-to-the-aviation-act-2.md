@@ -30,7 +30,7 @@ This Operational Directive contains mandatory action that is required to establi
 
 1.2.
 
-This Operational Directive is applicable to commercial air transport ([CAT)](traktat/1984-12-10-1) operators conducting scheduled passenger flights with airplanes over mountainous land areas in the Kingdom of Norway.
+This Operational Directive is applicable to commercial air transport ([CAT](traktat/1984-12-10-1)) operators conducting scheduled passenger flights with airplanes over mountainous land areas in the Kingdom of Norway.
 
 > Endret ved [forskrift 7 okt 2020 nr. 1985](forskrift/2020-10-07-1985).
 

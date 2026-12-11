@@ -169,7 +169,7 @@ Ved innkjøp av skipsmedisin skal skipsfører påse at selger utsteder en forteg
 
 > Endret ved [forskrifter 10 juni 2002 nr. 530](forskrift/2002-06-10-530), [17 jan 2013 nr. 61](forskrift/2013-01-17-61), [14 feb 2013 nr. 199](forskrift/2013-02-14-199), [29 okt 2024 nr. 2589](forskrift/2024-10-29-2589).
 
-1[Forskrift 2. juni 2022 nr. 977 om rekvirering og utlevering av legemidler m.m.](forskrift/2022-06-02-977)
+1 [Forskrift 2. juni 2022 nr. 977 om rekvirering og utlevering av legemidler m.m.](forskrift/2022-06-02-977)
 
 ### § 17. Tap av rekvisisjonsrett
 
@@ -177,7 +177,7 @@ Dersom Helsedirektoratet finner at skipsførers eller rederis rekvirering av res
 
 > Endret ved forskrifter [10 juni 2002 nr. 530](forskrift/2002-06-10-530), [17 jan 2013 nr. 61](forskrift/2013-01-17-61), [29 okt 2024 nr. 2589](forskrift/2024-10-29-2589).
 
-1[Forskrift 2. juni 2022 nr. 977 om rekvirering og utlevering av legemidler m.m.](forskrift/2022-06-02-977)
+1 [Forskrift 2. juni 2022 nr. 977 om rekvirering og utlevering av legemidler m.m.](forskrift/2022-06-02-977)
 
 ## Kap. VI. Oppbevaring av skipsmedisin
 

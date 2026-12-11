@@ -1574,7 +1574,7 @@ Fire-arms, ammunition and related accessories therefor, as follows:
 
 1.1.
 
-Firearms not controlled by ML 1 and ML 2 of the Common Military List of the European Union (['Common Military List')](https://eur-lex.europa.eu/legal-content/en/all/?uri=celex:02006r0765-20150715#e0004);
+Firearms not controlled by ML 1 and ML 2 of the Common Military List of the European Union (['Common Military List'](https://eur-lex.europa.eu/legal-content/en/all/?uri=celex:02006r0765-20150715#e0004));
 
 1.2.
 

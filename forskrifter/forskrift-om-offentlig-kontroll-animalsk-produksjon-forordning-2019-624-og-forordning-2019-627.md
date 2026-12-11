@@ -1671,7 +1671,7 @@ Dersom resultatene bestrides, skal metoden beskrevet i standard EN 14526 som nev
 
 \* Bestemmelse av toksiner i saksitoksin-gruppen i skjell – HPLC med prekolonnederivatisering med peroksid- eller pe-riodat-oksidasjon.
 
-\*\*[http://www.aecosan.msssi.gob.es/en/CRLMB/web/home.html](https://www.aecosan.msssi.gob.es/en/CRLMB/web/home.html)
+\*\* [http://www.aecosan.msssi.gob.es/en/CRLMB/web/home.html](https://www.aecosan.msssi.gob.es/en/CRLMB/web/home.html)
 
 ◄**M2**
 
@@ -1967,7 +1967,7 @@ ut fra følgende betraktninger:
 
 13 Kommisjonsvedtak [2007/777/EF](eu/32007d0777*) av 29. november 2007 om fastsettelse av krav til dyrehelse og hygiene samt sertifikatmodeller for import fra tredjestater av visse kjøttprodukter og behandlede mager, blærer og tarmer beregnet på konsum og om oppheving av vedtak [2005/432/EF](eu/32005d0432) (EUT L 312 av 30.11.2007, s. 49).
 
-14[http://www.iss.it/crlp/index.php](https://www.iss.it/crlp/index.php)
+14 [http://www.iss.it/crlp/index.php](https://www.iss.it/crlp/index.php)
 
 15 Europaparlaments- og rådsdirektiv [2003/99/EF](eu/32003l0099) av 17. november 2003 om overvåking av zoonoser og visse zoonotiske smittestoffer, om endring av rådsvedtak [90/424/EØF](eu/31990d0424*) og om oppheving av rådsdirektiv [92/117/EØF](eu/31992l0117) (EUT L 325 av 12.12.2003, s. 31).
 

@@ -1703,7 +1703,7 @@ Kandidaten skal under utdannelsen være innehaver av gyldige rettigheter tilknyt
 
 2.1.4
 
-Regler til forebygging av sammenstøt på sjøen ([sjøveisreglene)](traktat/1972-10-20-1) fastsatt av Sjøfartsdirektoratet 1. desember 1975 nr. 5.
+Regler til forebygging av sammenstøt på sjøen ([sjøveisreglene](traktat/1972-10-20-1)) fastsatt av Sjøfartsdirektoratet 1. desember 1975 nr. 5.
 
 - Regel 1- Anvendelse
 - Regel 2 – Ansvar

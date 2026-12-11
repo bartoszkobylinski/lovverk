@@ -209,7 +209,7 @@ All flora og fauna med egg, reir og bo er fredet om ikke annet er fastsatt med h
 
 Innførsel av levende eksemplarer av vill flora og fauna som er etablert eller kan etablere seg i vill tilstand på Svalbard kan bare skje i samsvar med tillatelse fra departementet eller forskrift i medhold av annet ledd. Bestemmelsen gjelder også for rogn og egg av slike arter.
 
-For å gjennomføre konvensjonen av 3. mars 1973 om internasjonal handel med truede arter av vill flora og fauna ([CITES)](traktat/1973-03-03-1) eller andre internasjonale forpliktelser, eller for øvrig for å bevare naturlig viltlevende arter, kan Kongen gi forskrift om inn- og utførsel, transport, omsetning og oppbevaring eller besittelse av levende eller døde eksemplarer eller deler av slike.
+For å gjennomføre konvensjonen av 3. mars 1973 om internasjonal handel med truede arter av vill flora og fauna ([CITES](traktat/1973-03-03-1)) eller andre internasjonale forpliktelser, eller for øvrig for å bevare naturlig viltlevende arter, kan Kongen gi forskrift om inn- og utførsel, transport, omsetning og oppbevaring eller besittelse av levende eller døde eksemplarer eller deler av slike.
 
 > Endret ved lov [20 apr 2012 nr. 20](lov/2012-04-20-20) (ikr. 1 juli 2012 iflg. [res. 20 apr 2012 nr. 332](forskrift/2012-04-20-332)).
 

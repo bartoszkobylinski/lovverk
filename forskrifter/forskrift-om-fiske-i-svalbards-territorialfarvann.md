@@ -80,7 +80,7 @@ Meldingen skal inneholde følgende opplysninger:
 
 ### § 4. Melding om fangst ved rapportering per telefaks
 
-Fartøy som nevnt i [§ 1](forskrift/2010-08-30-1230/§1) som rapporterer per telefaks skal sende melding om fangst ([CAT)](traktat/1984-12-10-1) ved overgang til fiske i annet ICES-statistikkområde, og ellers ukentlig, ved utløpet av hver sjuende dag etter at melding om fiskestart (COE) er sendt.
+Fartøy som nevnt i [§ 1](forskrift/2010-08-30-1230/§1) som rapporterer per telefaks skal sende melding om fangst ([CAT](traktat/1984-12-10-1)) ved overgang til fiske i annet ICES-statistikkområde, og ellers ukentlig, ved utløpet av hver sjuende dag etter at melding om fiskestart (COE) er sendt.
 
 Melding om fangst skal inneholde følgende opplysninger:
 
@@ -251,7 +251,7 @@ Meldinger sendt per telefaks til Fiskeridirektoratet i henhold til denne forskri
 
 ### § 11. Adgang til å korrigere og kansellere meldinger
 
-Melding om havneanløp (POR), melding om omlasting (TRA) og melding om fangst ([CAT)](traktat/1984-12-10-1) kan korrigeres. Melding om fangst ([CAT)](traktat/1984-12-10-1) kan korrigeres frem til klokken 12.00 UTC dagen etter at slik melding er sendt eller inntil melding om havneanløp (POR) eller melding om avslutning av fiske (COX) er sendt.
+Melding om havneanløp (POR), melding om omlasting (TRA) og melding om fangst ([CAT](traktat/1984-12-10-1)) kan korrigeres. Melding om fangst ([CAT](traktat/1984-12-10-1)) kan korrigeres frem til klokken 12.00 UTC dagen etter at slik melding er sendt eller inntil melding om havneanløp (POR) eller melding om avslutning av fiske (COX) er sendt.
 
 Dataelementet kvantum om bord (OB) i melding om fiskestart (COE) kan korrigeres frem til fartøyet går inn i Svalbards territorialfarvann.
 

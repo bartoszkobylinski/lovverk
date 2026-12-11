@@ -124,7 +124,7 @@ må fremlegge politiattest som nevnt i [helsepersonelloven § 20a](lov/1999-07-0
 
 1 [Lov 2. juli 1999 nr. 64 om helsepersonell](lov/1999-07-02-64).
 
-2[Lov 24. juni 2011 nr. 30 om kommunale helse- og omsorgstjenester m.m.](lov/2011-06-24-30)
+2 [Lov 24. juni 2011 nr. 30 om kommunale helse- og omsorgstjenester m.m.](lov/2011-06-24-30)
 
 ### § 2-7. Skikkethetsvurdering
 

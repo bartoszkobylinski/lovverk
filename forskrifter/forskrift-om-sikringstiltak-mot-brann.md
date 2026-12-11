@@ -824,7 +824,7 @@ Brannslanger skal være godkjente.
 
 ### § 26. Bygningsmåte, brannpumper, brannledninger m.m.
 
-Arrangement, utstyr og bygningstekniske sikringstiltak mot brann skal være i overensstemmelse med bestemmelsene i [forskrift av 22. juni 1990 nr. 536](forskrift/1990-06-22-536) om sikringstiltak mot brann på skip som omfattes av sjøsikkerhetskonvensjonen ([SOLAS-74)](traktat/1974-11-01-1) dersom ikke annet bestemmes av Sjøfartsdirektoratet.
+Arrangement, utstyr og bygningstekniske sikringstiltak mot brann skal være i overensstemmelse med bestemmelsene i [forskrift av 22. juni 1990 nr. 536](forskrift/1990-06-22-536) om sikringstiltak mot brann på skip som omfattes av sjøsikkerhetskonvensjonen ([SOLAS-74](traktat/1974-11-01-1)) dersom ikke annet bestemmes av Sjøfartsdirektoratet.
 
 > Endret ved [forskrift 1 juli 1994 nr. 715](forskrift/1994-07-01-715).
 

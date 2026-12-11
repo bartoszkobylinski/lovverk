@@ -4815,7 +4815,7 @@ ut fra følgende betraktninger:
 
 7 Horwitz, W., Protocol for the design, conduct and interpretation of method-performance studies. Pure and Applied Chemistry, 1995. 67(2): s. 331–343.
 
-8[http://www.irmm.jrc.be/html/activities/intense_sweeteners_and_smoke_flavourings/liquid_smoke_components.xls](https://www.irmm.jrc.be/html/activities/intense_sweeteners_and_smoke_flavourings/liquid_smoke_components.xls)
+8 [http://www.irmm.jrc.be/html/activities/intense_sweeteners_and_smoke_flavourings/liquid_smoke_components.xls](https://www.irmm.jrc.be/html/activities/intense_sweeteners_and_smoke_flavourings/liquid_smoke_components.xls)
 
 Faix, O., et al., Holz als Roh- & Werkstoff, 1991. 49: s. 213–219.
 

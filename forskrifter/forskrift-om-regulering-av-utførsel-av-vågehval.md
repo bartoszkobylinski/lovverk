@@ -28,7 +28,7 @@ eu_basis: []
 
 Enhver som vil utføre varer, deler, eller andre identifiserbare produkter eller biprodukter av vågehval, må være registrert som eksportør av vågehval i henhold til [§ 2](forskrift/2001-06-29-799/§2).
 
-For hver enkelt forsendelse kreves det utførselstillatelse fra Direktoratet for naturforvaltning. Slik utførselstillatelse innvilges dersom vilkårene i [§ 3](forskrift/2001-06-29-799/§3), samt vilkårene som følger av Konvensjonen for internasjonal handel med truede dyre- og plantearter ([CITES)](traktat/1973-03-03-1) er oppfylt.
+For hver enkelt forsendelse kreves det utførselstillatelse fra Direktoratet for naturforvaltning. Slik utførselstillatelse innvilges dersom vilkårene i [§ 3](forskrift/2001-06-29-799/§3), samt vilkårene som følger av Konvensjonen for internasjonal handel med truede dyre- og plantearter ([CITES](traktat/1973-03-03-1)) er oppfylt.
 
 Utførsel kan kun skje til mottakerland som ikke etter [CITES-konvensjonen](traktat/1973-03-03-1) er forpliktet til å behandle vågehval etter bestemmelsene om arter som er oppført på konvensjonens liste I.
 

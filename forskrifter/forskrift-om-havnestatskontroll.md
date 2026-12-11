@@ -46,7 +46,7 @@ Følgende konvensjoner med senere tilføyelser og endringer gjelder som forskrif
 2. Den internasjonale konvensjon om lastelinjer, 1966 (LL 66)
 3. Den internasjonale konvensjon om hindring av forurensning fra skip, 1973, og tilhørende protokoll av 1978 (MARPOL 73/78)
 4. Den internasjonale konvensjon om normer for opplæring, sertifikater og vakthold for sjøfolk, 1978 (STCW 78/95)
-5. Konvensjonen om internasjonale regler til forebygging av sammenstøt på sjøen, 1972 ([Colreg 72)](traktat/1972-10-20-1)
+5. Konvensjonen om internasjonale regler til forebygging av sammenstøt på sjøen, 1972 ([Colreg 72](traktat/1972-10-20-1))
 6. Den internasjonale konvensjon om måling av fartøyer, 1969 (ITC 69)
 7. Den internasjonale konvensjon om erstatningsansvar for oljesølskade, 1992 (CLC 92)
 8. Den internasjonale konvensjon om regulering av skadelige bunnstoffsystemer på skip (AFS-konvensjonen)

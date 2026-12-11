@@ -2192,7 +2192,7 @@ ut fra følgende betraktninger:
 
 3 Europaparlaments- og rådsforordning [(EF) nr. 998/2003](eu/32003r0998) av 26. mai 2003 om kravene til dyrehelse som får anvendelse på ikke-kommersiell forflytning av kjæledyr, og om endring av rådsdirektiv [92/65/EØF](eu/31992l0065*) (EUT L 146 av 13.6.2003, s. 1).
 
-4[http://www.efsa.europa.eu/sites/default/files/scientific_output/files/main_documents/4373.pdf](https://www.efsa.europa.eu/sites/default/files/scientific_output/files/main_documents/4373.pdf)
+4 [http://www.efsa.europa.eu/sites/default/files/scientific_output/files/main_documents/4373.pdf](https://www.efsa.europa.eu/sites/default/files/scientific_output/files/main_documents/4373.pdf)
 
 5 Rådsdirektiv [92/65/EØF](eu/31992l0065*) av 13. juli 1992 om fastsettelse av krav til dyrehelse ved handel innenfor Fellesskapet med dyr, sæd, egg og embryoer som ikke omfattes av kravene til dyrehelse fastsatt i de særlige fellesskapsregler oppført i vedlegg A del I til direktiv [90/425/EØF](eu/31990l0425) (EFT L 268 av 14.9.1992, s. 54).
 

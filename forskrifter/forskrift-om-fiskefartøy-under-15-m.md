@@ -972,13 +972,13 @@ Fartøy skal være utstyrt med tilstrekkelige og ajourførte kart, farvannsbeskr
 
 (3) Fartøy som kan påregne bruk av los, eller fartøy som skal anløpe utenlandsk havn, skal minst være utstyrt med signalflaggene G og H, samt de flagg som inngår i fartøyets kjenningssignal.
 
-(4) Alle fartøy skal kunne gi signaler for havsnød i henhold til [forskrift 1. desember 1975 nr. 5](forskrift/1975-12-01-5) om forebygging av sammenstøt på sjøen ([Sjøveisreglene)](traktat/1972-10-20-1) vedlegg IV.
+(4) Alle fartøy skal kunne gi signaler for havsnød i henhold til [forskrift 1. desember 1975 nr. 5](forskrift/1975-12-01-5) om forebygging av sammenstøt på sjøen ([Sjøveisreglene](traktat/1972-10-20-1)) vedlegg IV.
 
 (5) Fartøy som anvendes utenfor Norges økonomiske sone, skal ha det norske handelsflagg.
 
 ### § 88. Lydsignalapparater
 
-(1) Fartøy med største lengde 12 til 15 meter skal ha fast montert horn/fløyte som oppfyller krav i [forskrift 1. desember 1975 nr. 5](forskrift/1975-12-01-5) om forebygging av sammenstøt på sjøen ([Sjøveisreglene)](traktat/1972-10-20-1) vedlegg III.
+(1) Fartøy med største lengde 12 til 15 meter skal ha fast montert horn/fløyte som oppfyller krav i [forskrift 1. desember 1975 nr. 5](forskrift/1975-12-01-5) om forebygging av sammenstøt på sjøen ([Sjøveisreglene](traktat/1972-10-20-1)) vedlegg III.
 
 (2) Fløyten skal til enhver tid være klar til bruk og kunne betjenes fra navigatørens og ev. rorgjengerens vanlige plass(er).
 

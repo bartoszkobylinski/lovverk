@@ -41,7 +41,7 @@ I denne forskrift betyr:
 3. *Fritidsbåt:* Seil-, motor- og robåt eller liknende som ikke benyttes i næring, samt seil-, motor- og robåt eller liknende som leies eller lånes ut for å benyttes i fritidsøyemed.
 4. *ISO:* Den internasjonale standardiseringsorganisasjon
 5. *NS:* Norsk Standard
-6. *Sjøsikkerhetskonvensjonen:* Den internasjonale [konvensjon om sikkerhet for menneskeliv til sjøs, 1974, med](traktat/1974-11-01-1) senere endringer ([SOLAS-74)](traktat/1974-11-01-1)
+6. *Sjøsikkerhetskonvensjonen:* Den internasjonale [konvensjon om sikkerhet for menneskeliv til sjøs, 1974, med](traktat/1974-11-01-1) senere endringer ([SOLAS-74](traktat/1974-11-01-1))
 
 > Endret ved [forskrift 3 feb 1999 nr. 191](forskrift/1999-02-03-191) (i kraft 1 mars 1999).
 

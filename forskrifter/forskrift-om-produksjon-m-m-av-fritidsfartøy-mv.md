@@ -749,7 +749,7 @@ Fritidsfartøy skal være utstyr med brannslokkingsutstyr som står i forhold ti
 
 5.7.*Navigasjonslys, signalfigurer og lydsignaler*
 
-Dersom det er montert navigasjonslys, signalfigurer og lydsignaler, skal de være i samsvar med [forskrift 1. desember 1975 nr. 5](forskrift/1975-12-01-5) om forebygging av sammenstøt på sjøen ([COLREG)](traktat/1972-10-20-1) eller Det europeiske regelverk for innlands vannveier (CEVNI), etter hva som er relevant.
+Dersom det er montert navigasjonslys, signalfigurer og lydsignaler, skal de være i samsvar med [forskrift 1. desember 1975 nr. 5](forskrift/1975-12-01-5) om forebygging av sammenstøt på sjøen ([COLREG](traktat/1972-10-20-1)) eller Det europeiske regelverk for innlands vannveier (CEVNI), etter hva som er relevant.
 
 5.8*Forebygging av utslipp og anlegg som forenkler transport av avfall inn til land*
 
