@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-02-01"
 last_change_in_force: "2026-09-01"
 last_updated: null
-xml_hash: "fdca6d2a69646540a666f27dd81df420843f0b896c59bca70079fe331fa653c2"
+xml_hash: "534d48cee64d34fff6a583e1c7d5a9d656d6e0bf6f47805e7e05092da52a0318"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-01T09:21:21.266839+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -173,7 +173,7 @@ $$r = (1 - G) \\cdot [\\frac{Rf + Infl + β_{e} \\cdot MP}{1 - s}] + G \\cdot (S
 
 - *G:* Fast gjeldsandel fastsatt til 60 prosent
 - *Rf:* Fast nøytral realrente fastsatt til 1,5 prosent
-- *Infl:* Årlig justering for inflasjon beregnet som gjennomsnittet av de to siste årenes faktiske inflasjon basert på KPI og anslag for inflasjon de to neste årene. Alle tall publisert av SSB. Dersom beregnet gjennomsnitt er negativt settes det til
+- *Infl:* Årlig justering for inflasjon beregnet som gjennomsnittet av de to siste årenes faktiske inflasjon basert på KPI og anslag for inflasjon de to neste årene. Alle tall publisert av SSB. Dersom beregnet gjennomsnitt er negativt settes det til null
 - *βe:* Egenkapitalbeta fastsatt til 0,875
 - *MP:* Fast markedspremie fastsatt til 5 prosent
 - *Swap:* Årlig gjennomsnitt av 5-årig swaprente
