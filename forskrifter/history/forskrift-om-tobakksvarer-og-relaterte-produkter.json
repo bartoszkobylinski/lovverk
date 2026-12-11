@@ -2,6 +2,16 @@
   "doc_id": "sf-20260327-0526",
   "events": [
     {
+      "commit": "5d81498",
+      "date": "2026-12-11",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): forskrift-om-tobakksvarer-og-relaterte-produkter",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "c8f94c7",
       "date": "2026-08-29",
       "from_path": null,

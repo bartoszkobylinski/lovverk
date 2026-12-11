@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-beregning-av-arbeidsgiverandel-m-m — Change history
 
-_3 events; doc_id `sf-20091222-1804`._
+_4 events; doc_id `sf-20091222-1804`._
+
+## 2026-12-11 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-beregning-av-arbeidsgiverandel-m-m`
+Commit: `e58467e`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

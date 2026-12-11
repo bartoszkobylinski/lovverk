@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # positivlisten-2021 — Change history
 
-_4 events; doc_id `sf-20220602-1010`._
+_5 events; doc_id `sf-20220602-1010`._
+
+## 2026-12-11 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): positivlisten-2021`
+Commit: `174cdda`.
 
 ## 2026-10-06 — Content updated
 Lines: +32 -23.

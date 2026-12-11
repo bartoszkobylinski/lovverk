@@ -2,6 +2,16 @@
   "doc_id": "sf-20251219-2806",
   "events": [
     {
+      "commit": "e6b298d",
+      "date": "2026-12-11",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 7,
+      "subject": "update(forskrift): forskrift-om-forbud-mot-fiske-i-gyteområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-i-2026",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

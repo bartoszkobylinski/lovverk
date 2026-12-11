@@ -2,6 +2,16 @@
   "doc_id": "sf-20171010-1631",
   "events": [
     {
+      "commit": "8e45400",
+      "date": "2026-12-11",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "subject": "update(forskrift): forskrift-om-trykkpåkjent-utstyr",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "7c18dd5",
       "date": "2026-11-05",
       "from_path": null,

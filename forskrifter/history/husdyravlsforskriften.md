@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # husdyravlsforskriften — Change history
 
-_5 events; doc_id `sf-20180131-0145`._
+_6 events; doc_id `sf-20180131-0145`._
+
+## 2026-12-11 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): husdyravlsforskriften`
+Commit: `7544493`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-brannsikring-på-skip — Change history
 
-_8 events; doc_id `sf-20140701-1099`._
+_9 events; doc_id `sf-20140701-1099`._
+
+## 2026-12-11 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-brannsikring-på-skip`
+Commit: `2bd1aea`.
 
 ## 2026-12-03 — Content updated
 Lines: +8 -6.

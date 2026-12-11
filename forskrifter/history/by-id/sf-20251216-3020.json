@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20251216-3020",
+  "events": [
+    {
+      "commit": "45c1a37",
+      "date": "2026-12-11",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/forskrift-om-høyere-yrkesfaglig-utdanning-ved-nordland-fagskole.md",
+      "subject": "update(forskrift): forskrift-om-høyere-yrkesfaglig-utdanning-ved-nordland-fagskole",
+      "to_path": null,
+      "type": "updated"
+    }
+  ],
+  "schema_version": 1
+}

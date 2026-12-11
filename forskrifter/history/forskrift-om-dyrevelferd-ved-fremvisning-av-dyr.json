@@ -2,6 +2,16 @@
   "doc_id": "sf-20160905-1035",
   "events": [
     {
+      "commit": "d0b039b",
+      "date": "2026-12-11",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "subject": "update(forskrift): forskrift-om-dyrevelferd-ved-fremvisning-av-dyr",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

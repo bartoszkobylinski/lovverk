@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # f-ranalyseforskriften — Change history
 
-_7 events; doc_id `sf-20200228-0702`._
+_8 events; doc_id `sf-20200228-0702`._
+
+## 2026-12-11 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): f-ranalyseforskriften`
+Commit: `042bcd2`.
 
 ## 2026-11-05 — Content updated
 Lines: +2 -2.

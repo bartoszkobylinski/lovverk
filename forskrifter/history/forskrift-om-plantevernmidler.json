@@ -2,6 +2,16 @@
   "doc_id": "sf-20150506-0455",
   "events": [
     {
+      "commit": "097e5f6",
+      "date": "2026-12-11",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "subject": "update(forskrift): forskrift-om-plantevernmidler",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "0ac99ef",
       "date": "2026-11-05",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-trykkpåkjent-utstyr — Change history
 
-_5 events; doc_id `sf-20171010-1631`._
+_6 events; doc_id `sf-20171010-1631`._
+
+## 2026-12-11 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-trykkpåkjent-utstyr`
+Commit: `8e45400`.
 
 ## 2026-11-05 — Content updated
 Lines: +3 -3.

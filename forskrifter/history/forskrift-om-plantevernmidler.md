@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-plantevernmidler — Change history
 
-_13 events; doc_id `sf-20150506-0455`._
+_14 events; doc_id `sf-20150506-0455`._
+
+## 2026-12-11 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-plantevernmidler`
+Commit: `097e5f6`.
 
 ## 2026-11-05 — Content updated
 Lines: +34 -32.

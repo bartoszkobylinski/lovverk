@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tobakksvarer-og-relaterte-produkter — Change history
 
-_5 events; doc_id `sf-20260327-0526`._
+_6 events; doc_id `sf-20260327-0526`._
+
+## 2026-12-11 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-tobakksvarer-og-relaterte-produkter`
+Commit: `5d81498`.
 
 ## 2026-08-29 — Content updated
 Lines: +6 -4.

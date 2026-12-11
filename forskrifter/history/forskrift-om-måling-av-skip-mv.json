@@ -2,6 +2,16 @@
   "doc_id": "sf-20150630-0823",
   "events": [
     {
+      "commit": "c2f022a",
+      "date": "2026-12-11",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): forskrift-om-måling-av-skip-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "676adb1",
       "date": "2026-06-27",
       "from_path": null,

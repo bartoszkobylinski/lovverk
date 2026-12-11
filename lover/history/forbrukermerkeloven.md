@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forbrukermerkeloven — Change history
 
-_4 events; doc_id `nl-19811218-090`._
+_5 events; doc_id `nl-19811218-090`._
+
+## 2026-12-11 — Content updated
+Lines: +2 -2.
+Subject: `update(lov): forbrukermerkeloven`
+Commit: `2d2fe76`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

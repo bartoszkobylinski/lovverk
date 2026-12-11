@@ -1,0 +1,28 @@
+{
+  "doc_id": "sf-20260918-1836",
+  "events": [
+    {
+      "commit": "82886a4",
+      "date": "2026-12-11",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-beskyttelse-av-røros-smør-som-geografisk-betegnelse.md",
+      "subject": "update(forskrift): forskrift-om-beskyttelse-av-røros-smør-som-geografisk-betegnelse",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "6a1afb7",
+      "date": "2026-09-22",
+      "from_path": null,
+      "lines_added": 71,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-beskyttelse-av-røros-smør-som-geografisk-betegnelse.md",
+      "subject": "add(forskrift): forskrift-om-beskyttelse-av-røros-smør-som-geografisk-betegnelse",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

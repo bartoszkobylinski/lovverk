@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # menneskerettsloven-mrl — Change history
 
-_3 events; doc_id `nl-19990521-030`._
+_4 events; doc_id `nl-19990521-030`._
+
+## 2026-12-11 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): menneskerettsloven-mrl`
+Commit: `e75f148`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

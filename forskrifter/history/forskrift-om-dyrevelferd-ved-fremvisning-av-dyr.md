@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-dyrevelferd-ved-fremvisning-av-dyr — Change history
 
-_3 events; doc_id `sf-20160905-1035`._
+_4 events; doc_id `sf-20160905-1035`._
+
+## 2026-12-11 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-dyrevelferd-ved-fremvisning-av-dyr`
+Commit: `d0b039b`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

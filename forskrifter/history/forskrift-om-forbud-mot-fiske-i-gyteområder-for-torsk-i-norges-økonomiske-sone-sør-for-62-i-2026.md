@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-forbud-mot-fiske-i-gyteområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-i-2026 — Change history
 
-_3 events; doc_id `sf-20251219-2806`._
+_4 events; doc_id `sf-20251219-2806`._
+
+## 2026-12-11 — Content updated
+Lines: +9 -7.
+Subject: `update(forskrift): forskrift-om-forbud-mot-fiske-i-gyteområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-i-2026`
+Commit: `e6b298d`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

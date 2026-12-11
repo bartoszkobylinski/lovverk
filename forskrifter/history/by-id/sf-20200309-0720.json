@@ -1,0 +1,94 @@
+{
+  "doc_id": "sf-20200309-0720",
+  "events": [
+    {
+      "commit": "af9c215",
+      "date": "2026-11-05",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627.md",
+      "subject": "update(forskrift): forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "c6341ad",
+      "date": "2026-10-30",
+      "from_path": null,
+      "lines_added": 17,
+      "lines_removed": 9,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627.md",
+      "subject": "update(forskrift): forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "c1fe4e9",
+      "date": "2026-10-25",
+      "from_path": null,
+      "lines_added": 3399,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627.md",
+      "subject": "add(forskrift): forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627",
+      "to_path": null,
+      "type": "added"
+    },
+    {
+      "commit": "283638c",
+      "date": "2026-07-12",
+      "from_path": null,
+      "lines_added": 0,
+      "lines_removed": 25,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627.md",
+      "subject": "remove(forskrift): forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627",
+      "to_path": null,
+      "type": "removed"
+    },
+    {
+      "commit": "1c8a099",
+      "date": "2026-05-09",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 1395,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627.md",
+      "subject": "update(forskrift): forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20200309-0720.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/forskrift-om-offentlig-kontroll-animalsk-produksjon-forordning-2019-624-og-forordning-2019-627.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 1415,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20200309-0720.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

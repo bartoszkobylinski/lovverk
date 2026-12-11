@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-økt-tilleggspensjon-omsorgspoeng — Change history
 
-_3 events; doc_id `sf-20041221-1742`._
+_4 events; doc_id `sf-20041221-1742`._
+
+## 2026-12-11 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-økt-tilleggspensjon-omsorgspoeng`
+Commit: `b985b77`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

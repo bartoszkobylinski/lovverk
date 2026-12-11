@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # vinforskriften — Change history
 
-_7 events; doc_id `sf-20130321-0370`._
+_8 events; doc_id `sf-20130321-0370`._
+
+## 2026-12-11 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): vinforskriften`
+Commit: `00400b8`.
 
 ## 2026-11-05 — Content updated
 Lines: +5 -5.
