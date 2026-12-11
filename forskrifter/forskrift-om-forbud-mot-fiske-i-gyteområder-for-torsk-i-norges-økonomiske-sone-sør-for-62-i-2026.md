@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2026-01-01"
-last_change_in_force: null
+last_change_in_force: "2026-12-08"
 last_updated: null
-xml_hash: "aca34a99a2c41a0f63325554bafcefec553219f61d181f32acfb9c1db1420e61"
+xml_hash: "053aff11df01b8b2d23c14558a31afac96b9380f4207024f9bfa6a8787f4e12f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -30,15 +30,17 @@ Forskriften gjelder for norske og utenlandske fartøy.
 
 Det er forbudt å fiske i Norges økonomiske sone i følgende avgrensede områder tidsperioder:
 
-Tidsbegrenset stengning
+*Tidsbegrenset stengning*
 
 | *Nr.* | *Områdenavn* | *Koordinater* | *Tidsperiode, f.o.m./t.o.m.* | *Tilleggsinformasjon* |
 | --- | --- | --- | --- | --- |
 | 1. | Stanhope ground | 60° 25 N–01° 45 Ø<br>60° 25 N–02° 00 Ø<br>60° 10 N–02° 00 Ø<br>60° 10 N–01° 45 Ø | 1. januar–30. april | Denne forskriften gjelder området som ligger i Norges økonomiske sone. |
-| 2. | Coral edge | 58° 51.70 N–03° 26.70 Ø<br>58° 40.66 N–03° 34.60 Ø<br>58° 24 00 N–03° 12.40 Ø<br>58° 24 00 N–02° 55.00 Ø<br>58° 35 65 N–02° 56.30 Ø | 1. desember–28. februar |  |
-| 3. | Egersundbanken | 58° 07.40 N–04° 33.0 Ø<br>57° 53.00 N–05° 12.0 Ø<br>57° 40.00 N–05° 10.9 Ø<br>57° 57.90 N–04° 31.9 Ø | 1. desember–31. mars | (10 x 25 nautiske mil) |
-| 4. | Vestbanken | 57° 15 N–05° 01 Ø<br>56° 56 N–05° 00 Ø<br>56° 56 N–06° 20 Ø<br>57° 15 N–06° 20 Ø | 1. januar–15. mars | (18 x 40 nautiske mil) |
+| 1. | Coral edge | 58° 51.70 N–03° 26.70 Ø<br>58° 40.66 N–03° 34.60 Ø<br>58° 24 00 N–03° 12.40 Ø<br>58° 24 00 N–02° 55.00 Ø<br>58° 35 65 N–02° 56.30 Ø | 1. januar–28. februar<br>og<br>1. desember–31. desember |  |
+| 3. | Egersundbanken | 58° 07.40 N–04° 33.0 Ø<br>57° 53.00 N–05° 12.0 Ø<br>57° 40.00 N–05° 10.9 Ø<br>57° 57.90 N–04° 31.9 Ø | 1. januar–31. mars<br>og<br>1. desember–31. desember | (10 × 25 nautiske mil) |
+| 4. | Vestbanken | 57° 1 5 N–05° 01 Ø<br>56° 56 N–05° 00 Ø<br>56° 56 N–06° 20 Ø<br>57° 15 N–06° 20 Ø | 1. januar–15. mars | (18 × 40 nautiske mil) |
 | 5. | Revet | 57° 28.43 N–08° 05.66 Ø<br>57° 27.44 N–08° 07.20 Ø<br>57° 51.77 N–09° 26.33 Ø<br>57° 52.88 N–09° 25.00 Ø | 1. januar–15. mars | Denne forskriften gjelder området som ligger i Norges økonomiske sone. |
+
+> Endret ved forskrift [8 des 2026 nr. 2707](forskrift/2026-12-08-2707).
 
 ## § 3. Unntak
 
