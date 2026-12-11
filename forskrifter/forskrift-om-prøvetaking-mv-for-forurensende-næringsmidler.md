@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2015-07-03"
 last_change_in_force: "2026-06-09"
 last_updated: "2026-10-01"
-xml_hash: "449db3f292d62d9f3b8dbab70e87769913836e2a0e5983d823e612ec73cdfa42"
+xml_hash: "4b9fd05504c3c7180eebb075fb4b38f08da73f42291e13550a6f70f51b3370d5"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -489,7 +489,7 @@ Dersom samleprøven veier mindre enn 30 kg, skal den deles opp i laboratorieprø
 
 C.5.**Prøvetakingsmetode for avledede/bearbeidede produkter og næringsmidler som er sammensatt av flere ingredienser**
 
-C.5.1.*Avledede/bearbeidede**produkter med svært liten partikkelstørrelse (homogen fordeling av mykotoksinforurensningen)*
+C.5.1.Avledede/bearbeidede*produkter med svært liten partikkelstørrelse (homogen fordeling av mykotoksinforurensningen)*
 
 - Partier med fikenmasse har ofte ikke en homogen fordeling av mykotoksinforurensning, derfor skal prøvetakingsmetoden og godkjenningen som gjelder for tørkede fikener (under punkt C.3 og C.4) benyttes for fikenmasse.
 - Antall enkeltprøver: 100. For partier under 50 tonn bør antall enkeltprøver være mellom 10 og 100, avhengig av partiets vekt (se tabell 3).
@@ -507,7 +507,7 @@ C.5.1.*Avledede/bearbeidede**produkter med svært liten partikkelstørrelse (hom
 - Enkeltprøven skal veie ca. 100 gram. For partier i forbrukerpakninger/enkeltemballasje avhenger enkeltprøvens vekt av forbrukerpakningens/enkeltemballasjens vekt.
 - Samleprøvens vekt = 1–10 kg, tilstrekkelig blandet.
 
-C.5.2.*Andre**avledede/bearbeidede produkter med relativt stor partikkelstørrelse (heterogen fordeling av mykotoksinforurensningen)*
+C.5.2.Andre*avledede/bearbeidede produkter med relativt stor partikkelstørrelse (heterogen fordeling av mykotoksinforurensningen)*
 
 Prøvetakingsmetode og godkjenning som for tørkede fikener (C.3 og C.4).
 
@@ -2916,7 +2916,7 @@ Den som foretar analysen, skal ta hensyn til «Report on the relationship betwee
 
 \* M. Thompson and R. Wood, Accred. Qual. Assur., 2006, p. 10 and 471–478.
 
-\*\*[http://ec.europa.eu/food/food//chemicalsafety/contaminants/report-sampling_analysis_2004_en.pdf](https://ec.europa.eu/food/food/chemicalsafety/contaminants/report-sampling_analysis_2004_en.pdf)
+\*\* [http://ec.europa.eu/food/food//chemicalsafety/contaminants/report-sampling_analysis_2004_en.pdf](https://ec.europa.eu/food/food/chemicalsafety/contaminants/report-sampling_analysis_2004_en.pdf)
 
 ◄**M1**
 
@@ -2951,7 +2951,7 @@ Analyseresultatet skal rapporteres som x +/– U, der x er analyseresultatet og 
 
 Den som foretar analysen, skal ta hensyn til «Report on the relationship between analytical results, measurement uncertainty, recovery factors and the provisions in EU food and feed legislation».[^\*]
 
-\*[http://ec.europa.eu/food/food/chemicalsafety/contaminants/report-sampling_analysis_2004_en.pdf](https://ec.europa.eu/food/food/chemicalsafety/contaminants/report-sampling_analysis_2004_en.pdf)
+\* [http://ec.europa.eu/food/food/chemicalsafety/contaminants/report-sampling_analysis_2004_en.pdf](https://ec.europa.eu/food/food/chemicalsafety/contaminants/report-sampling_analysis_2004_en.pdf)
 
 ◄**M1**
 
@@ -3262,7 +3262,7 @@ PRØVTETAKINGSMETODER FOR OFFENTLIG KONTROLL AV INNHOLDET AV DIOKSINER (PCDD/PCD
 
 12 Kommisjonsvedtak [97/747/EF](eu/31997d0747) av 27. oktober 1997 om fastsettelse av omfang og hyppighet av prøvetakingen omhandlet i rådsdirektiv [96/23/EF](eu/31996l0023) med sikte på overvåking av visse stoffer og deres restmengder i levende dyr og animalske produkter (EFT L 303 av 6.11.1997, s. 12).
 
-13[https://ec.europa.eu/food/sites/food/files/safety/docs/cs_contaminants_catalog_dioxins_guidance-sampling_exemples-dec2006_en.pdf](https://ec.europa.eu/food/sites/food/files/safety/docs/cs_contaminants_catalog_dioxins_guidance-sampling_exemples-dec2006_en.pdf)
+13 [https://ec.europa.eu/food/sites/food/files/safety/docs/cs_contaminants_catalog_dioxins_guidance-sampling_exemples-dec2006_en.pdf](https://ec.europa.eu/food/sites/food/files/safety/docs/cs_contaminants_catalog_dioxins_guidance-sampling_exemples-dec2006_en.pdf)
 
 14 Prinsippene som er beskrevet i «Guidance Document on Measurement Uncertainty for Laboratories performing PCDD/F and PCB Analysis using Isotope Dilution Mass Spectrometry» [ [lenke til nettsted](https://orbi.ulg.ac.be/handle//2268/208914)] skal følges dersom det er relevant.
 
