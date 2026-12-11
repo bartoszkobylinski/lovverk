@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2015-07-01"
 last_change_in_force: "2026-06-23"
 last_updated: "2023-08-07"
-xml_hash: "a074188ea83e8561c68d97d48f4978ea840f4292fa808cae2dedaa046de895f1"
+xml_hash: "f7dcc97f005e43790731690618c4d48d70f3731616b2392d8eb97a48a67054f7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -473,7 +473,7 @@ Nettotonnasje
       - d = dypgående midtskips som definert i punkt 2 i denne regelen, og målt i meter,
       - N1 = antall passasjerer i lugarer med ikke flere enn 8 køyer,
       - N2 = antall øvrige passasjerer,
-      - N1 + N2 = største antall passasjerer fartøyet har tillatelse til å føre i henhold til dets passasjersertifikat. Når N1 + N2 er mindre enn 13, skal N1 og N2 settes til ,
+      - N1 + N2 = største antall passasjerer fartøyet har tillatelse til å føre i henhold til dets passasjersertifikat. Når N1 + N2 er mindre enn 13, skal N1 og N2 settes til null,
       - GT = fartøyets bruttotonnasje beregnet og fastsatt i samsvar med bestemmelsene i regel 3.
 2. Det dypgående (d) som er nevnt i punkt 1 i denne regelen, skal være ett av følgende:
 
