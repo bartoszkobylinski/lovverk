@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-09-15"
 last_change_in_force: "2026-11-25"
 last_updated: "2026-01-21"
-xml_hash: "09f3f9da0988c114131675c28b109d7247a4ee2055fa71a7b0c7c980c100c63d"
+xml_hash: "3ee4a885daf54baf1a125af50d1ef7bd8196cd51dc2344b676b0e3b0fb95f787"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -239,7 +239,7 @@ Forskriften trer i kraft 15. september 2014.
 
 Fra samme tidspunkt oppheves
 
-- [forskrift 22. juni 1990 nr. 536](forskrift/1990-06-22-536) om sikringstiltak mot brann på skip som omfattes av Sjøsikkerhetskonvensjonen ([SOLAS-74)](traktat/1974-11-01-1)
+- [forskrift 22. juni 1990 nr. 536](forskrift/1990-06-22-536) om sikringstiltak mot brann på skip som omfattes av Sjøsikkerhetskonvensjonen ([SOLAS-74](traktat/1974-11-01-1))
 - [forskrift 17. juni 1986 nr. 1296](forskrift/1986-06-17-1296) om sikringstiltak mot brann på skip som ikke omfattes av sjøsikkerhetskonvensjonen ([SOLAS-74).](traktat/1974-11-01-1)
 
 ## § 21. Endringer i andre forskrifter
@@ -3005,7 +3005,7 @@ Andre pumper enn de som betjener brannledningen, og som kreves for å skaffe van
 
 Maskinrom av kategori A som inneholder oljefyrte kjeler eller brennoljeenheter, skal være utstyrt med ett av de fastmonterte brannslokkingsanleggene i nr. 4.1. Hvis maskin- og kjelerommene ikke er fullstendig atskilt, eller hvis det kan komme brennolje fra kjelerommet inn i maskinrommet, skal de kombinerte maskin- og kjelerommene i hvert enkelt tilfelle betraktes som ett rom.
 
-*5.1.2**Ekstra brannslokkingsarrangementer*[^39]
+5.1.2*Ekstra brannslokkingsarrangementer*[^39]
 
 5.1.2.1
 
@@ -3025,7 +3025,7 @@ På hver fyrdørk skal det være en beholder med minst 0,1 m3 sand, sagflis impr
 
 Maskinrom av kategori A som inneholder forbrenningsmotorer, skal være utstyrt med ett av de fastmonterte brannslokkingsanleggene i nr. 4.1.
 
-*5.2.2**Ekstra brannslokkingsarrangementer*[^40]
+5.2.2*Ekstra brannslokkingsarrangementer*[^40]
 
 5.2.2.1
 
