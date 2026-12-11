@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2010-01-01"
-last_change_in_force: "2015-01-01"
+last_change_in_force: "2026-12-08"
 last_updated: null
-xml_hash: "11d1d49823cd3a77e0e2a5660519601e0e0b857e9c25a64a49ac394d4ac12c22"
+xml_hash: "78584cdeab9ef652e5884a9d0476b418d4d49ec447631396327b3719bd9cad53"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -61,11 +61,11 @@ Premie for hendelser som ikke er forsikringsbare er premie som skal dekke den å
 
 Statens pensjonskasse foretar beregningen og fastsettelsen av premien etter første ledd. Beregningen skal skje etter forsikringstekniske prinsipper, og ut fra et beregningsgrunnlag som er godkjent av departementet.
 
-Statens pensjonskasse skal innen 1. juni sende informasjon om påfølgende års premie til virksomheten. Premien forfaller etterskuddsvis med avtalt antall terminer per år. Etter forfall kan Statens pensjonskasse kreve rente, jf. lov Statens pensjonskasse § 17 andre ledd andre punktum.
+Statens pensjonskasse skal hvert år sende informasjon om påfølgende års premie til virksomheten. Premien forfaller etterskuddsvis med avtalt antall terminer per år. Etter forfall kan Statens pensjonskasse kreve rente, jf. lov Statens pensjonskasse § 17 andre ledd andre punktum.
 
 Statens pensjonskasse kan bestemme at en virksomhet skal inngå i en fellesordning i forbindelse med fastsettelsen av premie.
 
-> Endret ved [forskrift 2 des 2014 nr. 1501](forskrift/2014-12-02-1501) (i kraft 1 jan 2015).
+> Endret ved forskrifter [2 des 2014 nr. 1501](forskrift/2014-12-02-1501) (i kraft 1 jan 2015), [8 des 2026 nr. 2705](forskrift/2026-12-08-2705).
 
 ## § 5. Kontoutskrift og årsoppgjør
 
