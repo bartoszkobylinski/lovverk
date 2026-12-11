@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2018-11-01"
 last_change_in_force: "2023-07-10"
 last_updated: "2021-04-06"
-xml_hash: "dfaa7036ad79be154b75f3fb80590b87939e2af398f4a1bb445677f518816f67"
+xml_hash: "7f4895caa0ee36a34e5e8b054f1386724707d7fc9385e6f73fd0ef4f5b55b7a1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -2017,7 +2017,7 @@ TERRITORIER NEVNT I ARTIKKEL 2 NR. 21
 - Republikken Finlands territorium
 - Kongeriket Sveriges territorium
 - Det forente kongerike Storbritannia og Nord-Irlands territorium
-- ►**EØS** 29. Kongeriket Norges territorium, unntatt Svalbard.◄**EØS**
+- 29\. Kongeriket Norges territorium, unntatt Svalbard.◄**EØS**
 
 _________
 
