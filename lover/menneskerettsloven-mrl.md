@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1999-05-21"
 last_change_in_force: "2026-01-01"
 last_updated: "2025-03-12"
-xml_hash: "fecdf638884a97b420b3f916f034db999c456756af373b926b833769499440ee"
+xml_hash: "f7b3586d29f05f829d45029f6001598558db877663100fdb4fc71f72635b2858"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -6054,7 +6054,7 @@ For the purposes of the present Convention:
 
 - “Communication” includes languages, display of text, Braille, tactile communication, large print, accessible multimedia as well as written, audio, plain-language, human-reader and augmentative and alternative modes, means and formats of communication, including accessible information and communication technology;
 - “Language” includes spoken and signed languages and other forms of non spoken languages;
-- “Discrimination on the basis of disability” means any distinction, exclusion or restriction on the basis of disability which has the purpose or effect of impairing or ifying the recognition, enjoyment or exercise, on an equal basis with others, of all human rights and fundamental freedoms in the political, economic, social, cultural, civil or any other field. It includes all forms of discrimination, including denial of reasonable accommodation;
+- “Discrimination on the basis of disability” means any distinction, exclusion or restriction on the basis of disability which has the purpose or effect of impairing or nullifying the recognition, enjoyment or exercise, on an equal basis with others, of all human rights and fundamental freedoms in the political, economic, social, cultural, civil or any other field. It includes all forms of discrimination, including denial of reasonable accommodation;
 - “Reasonable accommodation” means necessary and appropriate modification and adjustments not imposing a disproportionate or undue burden, where needed in a particular case, to ensure to persons with disabilities the enjoyment or exercise on an equal basis with others of all human rights and fundamental freedoms;
 - “Universal design” means the design of products, environments, programmes and services to be usable by all people, to the greatest extent possible, without the need for adaptation or specialized design. “Universal design” shall not exclude assistive devices for particular groups of persons with disabilities where this is needed.
 
