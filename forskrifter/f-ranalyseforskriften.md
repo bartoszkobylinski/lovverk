@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2020-04-07"
 last_change_in_force: "2025-09-30"
 last_updated: "2026-10-05"
-xml_hash: "fbb06fb17281d21b272dc110115e08c4dda39fc77730d8445ebb214fd30ea13e"
+xml_hash: "8b7ce7891ba927a90f8eb1c18225d5134690398f9d5c300e4bdd8fc8307717a0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -3537,7 +3537,7 @@ Dersom apparatet som brukes, har et annet volum enn Scheibler-Dietrich-apparatet
 
 Detaljert framgangsmåte for bruk av Scheibler-Dietrich-apparatet
 
-- Plasser prøveporsjonen i spesialkolben (nr. 4 i diagrammet) på apparatet, som er utstyrt med et lite rør av bruddsikkert materiale, og som inneholder 10 ml saltsyre (punkt 3.1), og forbind kolben med apparatet. Drei treveisventilen (nr. 5 i diagrammet) slik at det graderte røret (nr. 1 i diagrammet) har forbindelse med utsiden. Ved å bruke det bevegelige røret (nr. 2 i diagrammet) som er fylt med farget svovelsyre (punkt 3.3 over) og forbundet med måleglasset (nr. 1 i diagrammet), bringes væskenivået opp til merket. Drei treveisventilen (nr. 5 i diagrammet) slik at rørene (nr. 1 og 3 i diagrammet) kommer i forbindelse med hverandre, og kontroller at nivået står på null.
+- Plasser prøveporsjonen i spesialkolben (nr. 4 i diagrammet) på apparatet, som er utstyrt med et lite rør av bruddsikkert materiale, og som inneholder 10 ml saltsyre (punkt 3.1), og forbind kolben med apparatet. Drei treveisventilen (nr. 5 i diagrammet) slik at det graderte røret (nr. 1 i diagrammet) har forbindelse med utsiden. Ved å bruke det bevegelige røret (nr. 2 i diagrammet) som er fylt med farget svovelsyre (punkt 3.3 over) og forbundet med måleglasset (nr. 1 i diagrammet), bringes væskenivået opp til nullmerket. Drei treveisventilen (nr. 5 i diagrammet) slik at rørene (nr. 1 og 3 i diagrammet) kommer i forbindelse med hverandre, og kontroller at nivået står på null.
 - Hell saltsyren (punkt 3.1 over) langsomt over prøveporsjonen, mens spesialkolben (nr. 4 i diagrammet) skråstilles. Sørg for at trykket utlignes ved å senke det mobile røret (nr. 2 i diagrammet). Rist spesialkolben (nr. 4 i diagrammet) til frigjøringen av karbondioksid har stoppet helt.
 - Gjenopprett trykket ved å bringe væsken tilbake til samme nivå i rørene (nr. 1 og 2 i diagrammet). Etter noen minutter, når gassvolumet er blitt konstant, foretas avlesning.
 - Utfør en kontrollprøve under samme forhold på 0,5 g kalsiumkarbonat (punkt 3.2 over).
