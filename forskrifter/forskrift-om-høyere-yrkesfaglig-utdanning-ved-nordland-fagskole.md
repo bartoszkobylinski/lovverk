@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-03-15"
 last_change_in_force: null
 last_updated: null
-xml_hash: "c955dca085ec378302c18e94dd3f3e3f2ecb0fce30e68eb6b04dd6c5811adca4"
+xml_hash: "d84f174644ffbafd86150ce1da7e2cc416bc869ffab367a39c48e8fc5a27e21c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-11T20:32:23.433448+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -388,7 +388,7 @@ Leder og varamedlem for leder skal fylle de lovfestede kravene for lagdommere og
 
 (4) Nasjonal klagenemnd for fagskoleutdanning, jf. [forskrift om høyere yrkesfaglig utdanning § 43](forskrift/2019-07-11-1005/§43) er klageinstans for klager på enkeltvedtak truffet med hjemmel i følgende paragrafer i [lov om høyere yrkesfaglig utdanning](lov/2018-06-08-28):
 
-- [§ 24](lov/2018-06-08-28/§24) Anering av eksamen eller prøve
+- [§ 24](lov/2018-06-08-28/§24) Annullering av eksamen eller prøve
 - [§ 25](lov/2018-06-08-28/§25) Bortvisning og utestenging
 - [§ 26](lov/2018-06-08-28/§26) Vurdering av skikkethet
 - [§ 27](lov/2018-06-08-28/§27) Krav om politiattest.
