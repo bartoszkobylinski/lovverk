@@ -8,14 +8,14 @@ short_title: "Endringslov til bilansvarslova"
 language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
-date_in_force: null
+date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "a8507b87a5f1610612a201afa36328c9cfe6806824fba7fa8cc8d2f312784cec"
+xml_hash: "5cc5f82adee5d62a5b47786eddd9989b17c077e1fb14107d4acd6f8b075128f5"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-13T11:40:11.848780+00:00"
+retrieved_at: "2026-12-12T19:21:19.291181+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -38,4 +38,6 @@ I [kapittel II](lov/1961-02-03/kapII) skal ny [§ 10 a](lov/1961-02-03/§10a) ly
 
 ## II
 
-Loven gjelder fra den tid Kongen bestemmer. Departementet kan gi overgangsregler.
+Loven gjelder fra den tid[^1] Kongen bestemmer. Departementet kan gi overgangsregler.
+
+1 Fra 1. januar 2027 iflg. [res. 11 des 2026 nr. 2763](forskrift/2026-12-11-2763).
