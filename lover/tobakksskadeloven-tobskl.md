@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1975-07-01"
 last_change_in_force: "2026-03-30"
 last_updated: "2023-03-15"
-xml_hash: "aca8ac8dc5a86b08152c15691641597043e2653b4f0b9e283e8a2e04ba437b74"
+xml_hash: "52f555ce6ac9b1239d037a410513bd4a1fb2d79753c246bcb6b9687099db5a69"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-12T19:21:19.291181+00:00"
 status: "current"
 eu_basis:
   - "32014L0040"
@@ -70,7 +70,7 @@ Med karakteristisk aroma menes en fremtredende lukt eller smak av annet enn toba
 
 Departementet kan gi forskrifter om hvilke produkter som skal regnes som tobakksvarer, tobakkssurrogater, tobakksimitasjoner, tobakksutstyr, elektroniske sigaretter og gjenoppfyllingsbeholdere, og nærmere kriterier for hva som menes med spesialforretning. I tvilstilfeller kan departementet avgjøre spørsmålene med bindende virkning.
 
-> Endret ved lover [15 apr 1977 nr. 29](lov/1977-04-15-29), [17 feb 1995 nr. 10](lov/1995-02-17-10) (ikr. 1 jan 1996), [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515)), [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)).
+> Endret ved lover [15 apr 1977 nr. 29](lov/1977-04-15-29), [17 feb 1995 nr. 10](lov/1995-02-17-10) (ikr. 1 jan 1996), [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515)), [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ### § 3. Virkeområde
 
@@ -227,7 +227,7 @@ Gebyr og avgifter i medhold av denne bestemmelsen er tvangsgrunnlag for utlegg.
 
 Departementet kan i forskrift gi nærmere bestemmelser om satser for og innbetaling av gebyr og avgifter etter denne paragrafen.
 
-> Tilføyd ved lov [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2017 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515) som endret ved [res. 18 des 2015 nr. 1586](forskrift/2015-12-18-1586)), opphevet ved lov [21 juni 2017 nr. 89](lov/2017-06-21-89) (ikr. 1 juli 2017 iflg. [res. 21 juni 2017 nr. 908](forskrift/2017-06-21-908)), tilføyd ved lov [22 juni 2018 nr. 77](lov/2018-06-22-77) (ikr. 1 nov 2020 iflg. [res. 23 okt 2020 nr. 2122](forskrift/2020-10-23-2122)), [17 juni 2022 nr. 52](lov/2022-06-17-52) (i kraft 1 juli 2022 iflg. [res. 17 juni 2022 nr. 1065](forskrift/2022-06-17-1065)).
+> Tilføyd ved lov [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2017 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515) som endret ved [res. 18 des 2015 nr. 1586](forskrift/2015-12-18-1586)), opphevet ved lov [21 juni 2017 nr. 89](lov/2017-06-21-89) (ikr. 1 juli 2017 iflg. [res. 21 juni 2017 nr. 908](forskrift/2017-06-21-908)), tilføyd ved lov [22 juni 2018 nr. 77](lov/2018-06-22-77) (ikr. 1 nov 2020 iflg. [res. 23 okt 2020 nr. 2122](forskrift/2020-10-23-2122)), [17 juni 2022 nr. 52](lov/2022-06-17-52) (i kraft 1 juli 2022 iflg. [res. 17 juni 2022 nr. 1065](forskrift/2022-06-17-1065)). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft fra den tid Kongen bestemmer).
 
 ### § 16. Destruksjon av produksjonsutstyr
 
@@ -556,7 +556,7 @@ Departementet kan gi forskrifter om tobakksvarer og tobakkssurrogaters innhold, 
 
 Departementet kan i forskrift fastsette gebyrer for myndighetenes arbeid med og kontroll av ingredienser og utslippsmålinger.
 
-> Endret ved lover [14 juni 1985 nr. 71](lov/1985-06-14-71), [6 mai 1988 nr. 24](lov/1988-05-06-24), [20 juli 1991 nr. 66](lov/1991-07-20-66), [17 jan 1997 nr. 13](lov/1997-01-17-13) (ikr. 1 mars 1997), [23 mai 2003 nr. 34](lov/2003-05-23-34) (ikr. 1 juli 2003 iflg. [res. 23 mai 2003 nr. 626](forskrift/2003-05-23-626)), [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515), tidligere § 10), [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 for annet og tredje ledd iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), [10 feb 2017 nr. 5](lov/2017-02-10-5) (i kraft 30 mars 2026 iflg. [res. 27 mars 2026 nr. 498](forskrift/2026-03-27-498), endring endret ved lov [20 des 2023 nr. 107](lov/2023-12-20-107), gjelder første ledd).
+> Endret ved lover [14 juni 1985 nr. 71](lov/1985-06-14-71), [6 mai 1988 nr. 24](lov/1988-05-06-24), [20 juli 1991 nr. 66](lov/1991-07-20-66), [17 jan 1997 nr. 13](lov/1997-01-17-13) (ikr. 1 mars 1997), [23 mai 2003 nr. 34](lov/2003-05-23-34) (ikr. 1 juli 2003 iflg. [res. 23 mai 2003 nr. 626](forskrift/2003-05-23-626)), [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515), tidligere § 10), [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 for annet og tredje ledd iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), [10 feb 2017 nr. 5](lov/2017-02-10-5) (i kraft 30 mars 2026 iflg. [res. 27 mars 2026 nr. 498](forskrift/2026-03-27-498), endring endret ved lov [20 des 2023 nr. 107](lov/2023-12-20-107), gjelder første ledd). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft fra den tid Kongen bestemmer).
 
 ### § 32 a. Forbud mot karakteristisk aroma i elektroniske sigaretter mv.
 
@@ -606,7 +606,7 @@ Helsedirektoratet skal ta stilling til en søknad om godkjenning av et nytt prod
 
 Departementet kan i forskrift fastsette nærmere bestemmelser om vilkår for godkjenning, nødvendig dokumentasjon, krav om undersøkelser, rapporteringsplikter og gebyrer for godkjenning.
 
-> Tilføyd ved lov [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 juli 2021 iflg. [res. 23. juni 2021 nr. 2065](forskrift/2021-06-23-2065)), endret ved lover [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)).
+> Tilføyd ved lov [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 juli 2021 iflg. [res. 23. juni 2021 nr. 2065](forskrift/2021-06-23-2065)), endret ved lover [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ## Kapittel 8. Tilsyn og reaksjoner på regelbrudd
 
@@ -709,7 +709,7 @@ Enkeltvedtak fattet av kommunen etter [§§ 36](lov/1973-03-09-14/§36), [36 a](
 
 Enkeltvedtak fattet av Sysselmesteren på Svalbard etter [§§ 36](lov/1973-03-09-14/§36), [36 a](lov/1973-03-09-14/§36a) og [36 b](lov/1973-03-09-14/§36b) kan påklages til departementet. Hvis Sysselmesteren har delegert myndighet til Longyearbyen lokalstyre, er Sysselmesteren klageinstans for lokalstyrets vedtak.
 
-> Tilføyd ved lov [22 juni 2018 nr. 77](lov/2018-06-22-77) (ikr. 1 nov 2020 iflg. [res. 23 okt 2020 nr. 2122](forskrift/2020-10-23-2122)), endret ved lover [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)), [11 juni 2021 nr. 68](lov/2021-06-11-68) (ikr. 1 juli 2021). **Tilføyes** ved lov [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. fra den tid Kongen bestemmer).
+> Tilføyd ved lov [22 juni 2018 nr. 77](lov/2018-06-22-77) (ikr. 1 nov 2020 iflg. [res. 23 okt 2020 nr. 2122](forskrift/2020-10-23-2122)), endret ved lover [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)), [11 juni 2021 nr. 68](lov/2021-06-11-68) (ikr. 1 juli 2021).
 
 ## Kapittel 9. Opplysnings- og rapporteringsplikter
 
@@ -731,7 +731,7 @@ Departementet kan i forskrift gi nærmere bestemmelser om gjennomføringen av ra
 
 Departementet kan i forskrift pålegge produsenter og importører å betale gebyrer og avgifter for myndighetenes arbeid med mottak, lagring, håndtering, analyse og offentliggjøring av opplysningene som er omtalt i annet, tredje og sjette ledd.
 
-> Tilføyd ved lov [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), endret ved lover [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515), tidligere § 15), [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), [22 juni 2018 nr. 77](lov/2018-06-22-77) (ikr. 1 nov 2020 iflg. [res. 23 okt 2020 nr. 2122](forskrift/2020-10-23-2122)), [17 juni 2022 nr. 52](lov/2022-06-17-52) (i kraft 1 juli 2022 iflg. [res. 17 juni 2022 nr. 1065](forskrift/2022-06-17-1065)), [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [10 feb 2017 nr. 5](lov/2017-02-10-5) (i kraft 30 mars 2026 iflg. [res. 27 mars 2026 nr. 498](forskrift/2026-03-27-498), gjelder tredje ledd).
+> Tilføyd ved lov [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), endret ved lover [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515), tidligere § 15), [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), [22 juni 2018 nr. 77](lov/2018-06-22-77) (ikr. 1 nov 2020 iflg. [res. 23 okt 2020 nr. 2122](forskrift/2020-10-23-2122)), [17 juni 2022 nr. 52](lov/2022-06-17-52) (i kraft 1 juli 2022 iflg. [res. 17 juni 2022 nr. 1065](forskrift/2022-06-17-1065)), [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [10 feb 2017 nr. 5](lov/2017-02-10-5) (i kraft 30 mars 2026 iflg. [res. 27 mars 2026 nr. 498](forskrift/2026-03-27-498), gjelder tredje ledd). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ### § 38 a. Forholdet til taushetsplikten som følger av lov, pålegg eller avtale
 
@@ -783,13 +783,13 @@ Eksportforbudet gjelder ikke for snus som tas med av en reisende til dennes pers
 
 Med snus menes i denne bestemmelse tobakksvarer beregnet på oral bruk, laget helt eller delvis av tobakk, med unntak av de tobakksvarer som er beregnet på å røykes eller tygges.
 
-> Tilføyd ved lov [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), endret ved lov [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515), tidligere § 18).
+> Tilføyd ved lov [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), endret ved lov [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515), tidligere § 18). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ### § 42. Forbud mot enkelte produktkategorier
 
 Departementet kan forby innførsel og salg av bestemte produktkategorier på bakgrunn av særlige forhold dersom dette anses nødvendig for å beskytte folkehelsen.
 
-> Tilføyd ved lov [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)).
+> Tilføyd ved lov [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ### § 43. Beslag og destruksjon av ulovlige varer
 
@@ -815,7 +815,7 @@ Denne bestemmelse får ikke anvendelse på [§ 28 første ledd](lov/1973-03-09-1
 
 Departementet kan ved forskrift bestemme at straff for uaktsom overtredelse ikke skal anvendes uten etter advarsel fra politiet.
 
-> Tilføyd ved lov [24 mai 2013 nr. 17](lov/2013-05-24-17) (i kraft 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515)), endret ved lover [19 juni 2015 nr. 65](lov/2015-06-19-65) (i kraft 1 okt 2015), [10 feb 2017 nr. 5](lov/2017-02-10-5) (i kraft 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415), tidligere § 42), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)).
+> Tilføyd ved lov [24 mai 2013 nr. 17](lov/2013-05-24-17) (i kraft 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515)), endret ved lover [19 juni 2015 nr. 65](lov/2015-06-19-65) (i kraft 1 okt 2015), [10 feb 2017 nr. 5](lov/2017-02-10-5) (i kraft 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415), tidligere § 42), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ### § 44 a. Gebyr for røyking i private kjøretøy med barn til stede
 
