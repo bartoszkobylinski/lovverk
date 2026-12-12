@@ -11,16 +11,18 @@ ministry:
 date_in_force: "2004-07-01"
 last_change_in_force: "2023-03-27"
 last_updated: null
-xml_hash: "17abe5e958d9df8f92616f313995fe75a63913b2a66d5f1124b2c7780dca273b"
+xml_hash: "a47416a7abe2223f2e3d55710e98ec1ae41441ac0dcf021e0e547be6e1a02263"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-12T19:21:19.291181+00:00"
 status: "current"
 eu_basis: []
 ---
 
 # Forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)
+
+> **Endres** ved forskrift [6 des 2026 nr. 2719](forskrift/2026-12-06-2719) (i kraft 1 juli 2027).
 
 ## Kapittel 1: Generelle bestemmelser
 
@@ -38,7 +40,7 @@ eu_basis: []
 
 (3) [§ 18](forskrift/2004-06-22-972/§18) til [§ 24](forskrift/2004-06-22-972/§24) gjelder for seiling i, til eller fra et område med beredskapsnivå 2 eller 3, likevel bare seiling sør for 46 grader nordlig bredde.
 
-> Endret ved [forskrifter 29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [1 juli 2011 nr. 731](forskrift/2011-07-01-731), [27 april 2012 nr. 371](forskrift/2012-04-27-371) (i kraft 1 mai 2012), [7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017).
+> Endret ved [forskrifter 29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [1 juli 2011 nr. 731](forskrift/2011-07-01-731), [27 april 2012 nr. 371](forskrift/2012-04-27-371) (i kraft 1 mai 2012), [7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017). **Endres** ved forskrift [6 des 2026 nr. 2719](forskrift/2026-12-06-2719) (i kraft 1 juli 2027).
 
 ### § 2. Definisjoner
 
@@ -307,7 +309,7 @@ Før væpnede vakter benyttes, skal rederiet i rimelig tid varsle forsikringsgiv
 
 ## Kapittel 6: Sikring av rutegående passasjerskip i innenriksfart som tilbyr overnatting
 
-> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017).
+> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017). **Oppheves** ved forskrift [6 des 2026 nr. 2719](forskrift/2026-12-06-2719) (i kraft 1 juli 2027).
 
 ### § 25. Sikringsvurdering
 
@@ -319,7 +321,7 @@ Før væpnede vakter benyttes, skal rederiet i rimelig tid varsle forsikringsgiv
 
 (4) Sikringsvurderingen skal sendes til Sjøfartsdirektoratet.
 
-> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017).
+> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017). **Oppheves** ved forskrift [6 des 2026 nr. 2719](forskrift/2026-12-06-2719) (i kraft 1 juli 2027).
 
 ### § 26. Gjennomsøkning av skipet
 
@@ -327,7 +329,7 @@ Før væpnede vakter benyttes, skal rederiet i rimelig tid varsle forsikringsgiv
 
 (2) Rederiet skal sørge for at det finnes prosedyre og nødvendig opplæring av mannskapet for håndtering og isolering av gjenstander som er beskrevet i første ledd.
 
-> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017).
+> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017). **Oppheves** ved forskrift [6 des 2026 nr. 2719](forskrift/2026-12-06-2719) (i kraft 1 juli 2027).
 
 ### § 27. Adgangs- og stikkprøvekontroll
 
@@ -335,25 +337,25 @@ Før væpnede vakter benyttes, skal rederiet i rimelig tid varsle forsikringsgiv
 
 (2) Det skal gjennomføres stikkprøvekontroll av bagasje, kjøretøy og last. Omfanget av stikkprøvekontrollen bestemmes på grunnlag av sikringsvurderingen etter [§ 25](forskrift/2004-06-22-972/§25).
 
-> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017).
+> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017). **Oppheves** ved forskrift [6 des 2026 nr. 2719](forskrift/2026-12-06-2719) (i kraft 1 juli 2027).
 
 ### § 28. Informasjon om tilsyn med bagasje
 
 Passasjerene skal på hensiktsmessig måte informeres om at all bagasje som ikke er plassert i lugaren må oppbevares under tilsyn. Slik informasjon skal gis over skipets høyttaleranlegg eller video og ved annet informasjonsmateriell om bord.
 
-> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017).
+> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017). **Oppheves** ved forskrift [6 des 2026 nr. 2719](forskrift/2026-12-06-2719) (i kraft 1 juli 2027).
 
 ### § 29. Sikring av autorisert adgang
 
 Skipet skal ha en prosedyre for å sikre at uvedkommende ikke får adgang til områder på skipet som er forbeholdt mannskapet.
 
-> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017).
+> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017). **Oppheves** ved forskrift [6 des 2026 nr. 2719](forskrift/2026-12-06-2719) (i kraft 1 juli 2027).
 
 ### § 30. Beredskapsplan
 
 Skipet skal ha en hensiktsmessig beredskapsplan for håndtering av sikkerhetstrusler som er identifisert i sikringsvurderingen.
 
-> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017).
+> Tilføyd ved [forskrift 7 juli 2016 nr. 907](forskrift/2016-07-07-907) (i kraft 1 jan 2017). **Oppheves** ved forskrift [6 des 2026 nr. 2719](forskrift/2026-12-06-2719) (i kraft 1 juli 2027).
 
 ## Kapittel 7: Avsluttende bestemmelser
 
