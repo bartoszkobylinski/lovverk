@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2005-07-01"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "02adb4d3ebe262f60d405b8feeebf4dd34953b5222ddc97fc95e7f8638942961"
+xml_hash: "ae589bebce92ba61775391bd8de1c98bdf8076c8be47bb14a0da7071c7c1101a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-12T19:21:19.291181+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -232,7 +232,7 @@ Gebyret skal betales etter følgende satser:
 
 Bevillingsgebyret utgjør pr. år minimum kr 2130 for salg og kr 6600 for skjenking. Bevillingsmyndigheten kan likevel i særlige tilfeller bestemme at gebyret skal settes lavere. For ambulerende bevilling kan bevillingsmyndigheten kreve et gebyr på inntil kr 470 pr. gang.
 
-> Endret ved forskrifter [8 des 2011 nr. 1218](forskrift/2011-12-08-1218) (i kraft 1 jan 2012), [5 des 2012 nr. 1142](forskrift/2012-12-05-1142) (i kraft 1 jan 2013), [26 nov 2013 nr. 1381](forskrift/2013-11-26-1381) (i kraft 1 jan 2014), [8 des 2014 nr. 1547](forskrift/2014-12-08-1547) (i kraft 1 jan 2015), [4 nov 2015 nr. 1294](forskrift/2015-11-04-1294) (i kraft 1 jan 2016), [24 juni 2016 nr. 816](forskrift/2016-06-24-816) (i kraft 1 juli 2016), [23 nov 2016 nr. 1361](forskrift/2016-11-23-1361) (i kraft 1 jan 2017), [21 nov 2017 nr. 1818](forskrift/2017-11-21-1818) (i kraft 1 jan 2018), [20 nov 2018 nr. 1730](forskrift/2018-11-20-1730) (i kraft 1 jan 2019), [29 nov 2019 nr. 1595](forskrift/2019-11-29-1595) (i kraft 1 jan 2020), [26 okt 2020 nr. 2167](forskrift/2020-10-26-2167) (i kraft 1 jan 2021), [25 nov 2021 nr. 3526](forskrift/2021-11-25-3526) (i kraft 1 jan 2022), [31 okt 2022 nr. 1914](forskrift/2022-10-31-1914) (i kraft 1 jan 2023), [3 nov 2023 nr. 1791](forskrift/2023-11-03-1791) (i kraft 1 jan 2024), [26 nov 2024 nr. 2856](forskrift/2024-11-26-2856) (i kraft 1 jan 2025), [28 nov 2025 nr. 2361](forskrift/2025-11-28-2361) (i kraft 1 jan 2026).
+> Endret ved forskrifter [8 des 2011 nr. 1218](forskrift/2011-12-08-1218) (i kraft 1 jan 2012), [5 des 2012 nr. 1142](forskrift/2012-12-05-1142) (i kraft 1 jan 2013), [26 nov 2013 nr. 1381](forskrift/2013-11-26-1381) (i kraft 1 jan 2014), [8 des 2014 nr. 1547](forskrift/2014-12-08-1547) (i kraft 1 jan 2015), [4 nov 2015 nr. 1294](forskrift/2015-11-04-1294) (i kraft 1 jan 2016), [24 juni 2016 nr. 816](forskrift/2016-06-24-816) (i kraft 1 juli 2016), [23 nov 2016 nr. 1361](forskrift/2016-11-23-1361) (i kraft 1 jan 2017), [21 nov 2017 nr. 1818](forskrift/2017-11-21-1818) (i kraft 1 jan 2018), [20 nov 2018 nr. 1730](forskrift/2018-11-20-1730) (i kraft 1 jan 2019), [29 nov 2019 nr. 1595](forskrift/2019-11-29-1595) (i kraft 1 jan 2020), [26 okt 2020 nr. 2167](forskrift/2020-10-26-2167) (i kraft 1 jan 2021), [25 nov 2021 nr. 3526](forskrift/2021-11-25-3526) (i kraft 1 jan 2022), [31 okt 2022 nr. 1914](forskrift/2022-10-31-1914) (i kraft 1 jan 2023), [3 nov 2023 nr. 1791](forskrift/2023-11-03-1791) (i kraft 1 jan 2024), [26 nov 2024 nr. 2856](forskrift/2024-11-26-2856) (i kraft 1 jan 2025), [28 nov 2025 nr. 2361](forskrift/2025-11-28-2361) (i kraft 1 jan 2026). **Endres** ved forskrift [9 des 2026 nr. 2725](forskrift/2026-12-09-2725) (i kraft 1 jan 2027).
 
 ### § 6-3
 
