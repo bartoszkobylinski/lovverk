@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261204-2717",
+  "events": [
+    {
+      "commit": "11e200e",
+      "date": "2026-12-12",
+      "from_path": null,
+      "lines_added": 26,
+      "lines_removed": 0,
+      "path": "forskrifter/delegering-av-forskriftskompetanse-etter-cbam-loven-fra-klima-og-miljødepartementet-til-tolletaten.md",
+      "subject": "add(forskrift): delegering-av-forskriftskompetanse-etter-cbam-loven-fra-klima-og-miljødepartementet-til-tolletaten",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

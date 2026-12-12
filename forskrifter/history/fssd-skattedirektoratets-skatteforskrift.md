@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # fssd-skattedirektoratets-skatteforskrift — Change history
 
-_3 events; doc_id `sf-19991122-1160`._
+_4 events; doc_id `sf-19991122-1160`._
+
+## 2026-12-12 — Content updated
+Lines: +14 -12.
+Subject: `update(forskrift): fssd-skattedirektoratets-skatteforskrift`
+Commit: `efd278b`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261209-2725",
+  "events": [
+    {
+      "commit": "ce4bfef",
+      "date": "2026-12-12",
+      "from_path": null,
+      "lines_added": 33,
+      "lines_removed": 0,
+      "path": "forskrifter/endr-i-alkoholforskriften.md",
+      "subject": "add(forskrift): endr-i-alkoholforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

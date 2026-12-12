@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261209-2724",
+  "events": [
+    {
+      "commit": "7e757a4",
+      "date": "2026-12-12",
+      "from_path": null,
+      "lines_added": 72,
+      "lines_removed": 0,
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-for-fartøy-som-fører-færøysk-flagg-i-norges-økonomiske-sone-og-i-fiskerisonen-ved-jan-mayen-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-regulering-av-fisket-for-fartøy-som-fører-færøysk-flagg-i-norges-økonomiske-sone-og-i-fiskerisonen-ved-jan-mayen-i-2027"
+}

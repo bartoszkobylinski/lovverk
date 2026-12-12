@@ -2,6 +2,16 @@
   "doc_id": "sf-19991122-1160",
   "events": [
     {
+      "commit": "efd278b",
+      "date": "2026-12-12",
+      "from_path": null,
+      "lines_added": 14,
+      "lines_removed": 12,
+      "subject": "update(forskrift): fssd-skattedirektoratets-skatteforskrift",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

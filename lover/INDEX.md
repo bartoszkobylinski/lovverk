@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Lover
 
-_753 current documents_
+_754 current documents_
 
 - [a-opplysningsloven](a-opplysningsloven.md) — Lov om arbeidsgivers innrapportering av ansettelses- og inntektsforhold m.m. (a-opplysningsloven)
 - [abortloven](abortloven.md) — Lov om abort (abortloven)
@@ -192,6 +192,7 @@ _753 current documents_
 - [endringslov-til-tobakkskadeloven](endringslov-til-tobakkskadeloven.md) — Lov om endringer i tobakksskadeloven (ulovlig handel med tobakksvarer mv.)
 - [endringslov-til-tobakksskadeloven](endringslov-til-tobakksskadeloven.md) — Lov om endringer i tobakksskadeloven (gjennomføring av direktiv 2014/40/EU og standardiserte tobakkspakninger)
 - [endringslov-til-tobakksskadeloven-2](endringslov-til-tobakksskadeloven-2.md) — Lov om endringer i tobakksskadeloven (strengere regulering av e-sigaretter)
+- [endringslov-til-tobakksskadeloven-2026](endringslov-til-tobakksskadeloven-2026.md) — Lov om endringer i tobakksskadeloven (endringer i gebyr- og avgiftssystemet og høyere strafferammer)
 - [endringslov-til-tomtefesteloven](endringslov-til-tomtefesteloven.md) — Lov om endringer i tomtefesteloven (festeavgift ved forlengelse m.m.)
 - [endringslov-til-trygderettsloven-mv](endringslov-til-trygderettsloven-mv.md) — Lov om endringer i trygderettsloven mv. (ankeerklæring til Trygderetten, avgjørelse innen seks måneder mv.)
 - [endringslov-til-utlendingsloven](endringslov-til-utlendingsloven.md) — Lov om endringer i utlendingsloven (partsbegrepet mv. i utlendingssaker)

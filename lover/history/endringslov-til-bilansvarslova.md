@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-bilansvarslova — Change history
 
-_4 events; doc_id `nl-20250620-080`._
+_5 events; doc_id `nl-20250620-080`._
+
+## 2026-12-12 — Content updated
+Lines: +6 -4.
+Subject: `update(lov): endringslov-til-bilansvarslova`
+Commit: `962b1e3`.
 
 ## 2026-10-13 — Content updated
 Lines: +3 -3.

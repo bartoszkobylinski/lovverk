@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # bilansvarslova-bal — Change history
 
-_3 events; doc_id `nl-19610203-000`._
+_4 events; doc_id `nl-19610203-000`._
+
+## 2026-12-12 — Content updated
+Lines: +4 -4.
+Subject: `update(lov): bilansvarslova-bal`
+Commit: `1b2301e`.
 
 ## 2026-04-29 — Content updated
 Lines: +3 -1.

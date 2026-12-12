@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # blåreseptforskriften — Change history
 
-_14 events; doc_id `sf-20070628-0814`._
+_15 events; doc_id `sf-20070628-0814`._
+
+## 2026-12-12 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): blåreseptforskriften`
+Commit: `0347d34`.
 
 ## 2026-11-01 — Content updated
 Lines: +47 -30.

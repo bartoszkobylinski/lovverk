@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261207-2721",
+  "events": [
+    {
+      "commit": "c956109",
+      "date": "2026-12-12",
+      "from_path": null,
+      "lines_added": 128,
+      "lines_removed": 153,
+      "subject": "add(forskrift): forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ved-kunsthøgskolen-i-oslo",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ved-kunsthøgskolen-i-oslo"
+}

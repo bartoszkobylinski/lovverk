@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261206-2719",
+  "events": [
+    {
+      "commit": "6a44a32",
+      "date": "2026-12-12",
+      "from_path": null,
+      "lines_added": 53,
+      "lines_removed": 0,
+      "subject": "add(forskrift): endr-i-sikkerhetsforskriften-skip-mv",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-sikkerhetsforskriften-skip-mv"
+}
