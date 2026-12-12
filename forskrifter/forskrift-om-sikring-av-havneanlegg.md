@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2013-07-01"
 last_change_in_force: "2022-07-06"
 last_updated: "2021-03-25"
-xml_hash: "428500e08f2250180f4c3a9c34261790fdb9a0ffd31807b38c6b477a764b820c"
+xml_hash: "f380c619285bd3d1a432e2c162e14cc767962ee0a91d7a71cd33499fc736a7e5"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-12T19:21:19.291181+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -33,6 +33,8 @@ eu_basis: []
 3. flyttbare boreinnretninger som forflyttes ved hjelp av eget fremdriftsmaskineri.
 
 (2) Alle skip som har et internasjonalt sikringssertifikat (ISSC) regnes til enhver tid for å være i internasjonal fart.
+
+> **Endres** ved forskrift [6 des 2026 nr. 2718](forskrift/2026-12-06-2718) (i kraft 1 juli 2027).
 
 ### § 2. Internasjonale regler om sikring av havneanlegg
 
