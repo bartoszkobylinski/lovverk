@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1961-06-01"
 last_change_in_force: "2022-07-01"
 last_updated: "2022-02-24"
-xml_hash: "f128f8ed06889ceda50a10dc8ea7f2b369a728457e95dac2b46998900b3f0b80"
+xml_hash: "c40d0513d328a747e5c5e006a267becfe6e8f9acf85ab0330d609d5d1e8d97db"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-12T19:21:19.291181+00:00"
 status: "current"
 eu_basis:
   - "32009L0103"
@@ -135,7 +135,7 @@ Har ei motorvogn gjort skade på folk, fast eigedom eller dyr, men ingen veit å
 
 ### § 10 a. (skadebot ved insolvens m.m.)
 
-> **Vert føyd til** ved lov [20 juni 2025 nr. 80](lov/2025-06-20-80) (i kraft frå den tid Kongen bestemmer).
+> **Vert føyd til** ved lov [20 juni 2025 nr. 80](lov/2025-06-20-80) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2763](forskrift/2026-12-11-2763)).
 
 ## Kapitel III. Eige ansvar. Attsøkjingsrett.
 
@@ -211,7 +211,7 @@ Departementet kan gje nærare føresegner om trafikktrygding, m a om
 
 Departementet kan vidare gje nærare føresegner om oppretting og drift av informasjonssenter og erstatningsorgan i samsvar med dei plikter staten har påtatt seg gjennom EØS-avtalen. I den utstrekning departementet finn det tenleg, kan ein leggje oppgåver i samband med dette til Trafikkforsikringsforeningen.
 
-> Endra med lover [27 nov 1992 nr. 113](lov/1992-11-27-113) (ikr. 1 jan 1994), [21 juni 2002 nr. 41](lov/2002-06-21-41) (ikr. 1 jan 2003), [8 juni 2007 nr. 19](lov/2007-06-08-19) (ikr. 11 juni 2007), [26 mai 2020 nr. 46](lov/2020-05-26-46) (ikr. 1 jan 2021 iflg. [res. 26 mai 2020 nr. 1054](forskrift/2020-05-26-1054)). **Vert endra** ved lov [20 juni 2025 nr. 80](lov/2025-06-20-80) (i kraft frå den tid Kongen bestemmer).
+> Endra med lover [27 nov 1992 nr. 113](lov/1992-11-27-113) (ikr. 1 jan 1994), [21 juni 2002 nr. 41](lov/2002-06-21-41) (ikr. 1 jan 2003), [8 juni 2007 nr. 19](lov/2007-06-08-19) (ikr. 11 juni 2007), [26 mai 2020 nr. 46](lov/2020-05-26-46) (ikr. 1 jan 2021 iflg. [res. 26 mai 2020 nr. 1054](forskrift/2020-05-26-1054)). **Vert endra** ved lov [20 juni 2025 nr. 80](lov/2025-06-20-80) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2763](forskrift/2026-12-11-2763)).
 
 1 Jf. [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 8 (direktiv [2009/103](eu/32009l0103)).
 
