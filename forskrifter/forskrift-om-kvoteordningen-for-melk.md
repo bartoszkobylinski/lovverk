@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2012-01-01"
 last_change_in_force: "2026-06-30"
 last_updated: "2012-02-07"
-xml_hash: "9f8f5e076c2a76ade29bf55c0fdc0e62cc27aa6536927d1e6afa40f233a78eb5"
+xml_hash: "a2cb32e97e56a13205b0f76b5827b498ca6142aef96f737945234cd74a66d4bc"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-12T19:21:19.291181+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -73,7 +73,7 @@ Disponibel kvote for et enkelt foretak eller fra en enkelt landbrukseiendom kan 
 
 For foretak som produserer både ku- og geitemelk, omregnes geitemelkkvote til kumelkkvote i forholdet 1:2.
 
-> Endret ved forskrifter [25 jan 2012 nr. 96](forskrift/2012-01-25-96) (i kraft 1 mars 2012), [28 juni 2012 nr. 699](forskrift/2012-06-28-699), [29 nov 2012 nr. 1252](forskrift/2012-11-29-1252), [23 jan 2013 nr. 57](forskrift/2013-01-23-57) (i kraft 1 mars 2013), [25 juni 2013 nr. 762](forskrift/2013-06-25-762) (i kraft 1 juli 2013), [25 nov 2013 nr. 1379](forskrift/2013-11-25-1379), [19 feb 2014 nr. 197](forskrift/2014-02-19-197) (i kraft 1 mars 2014), [27 juni 2014 nr. 891](forskrift/2014-06-27-891) (i kraft 1 juli 2014 og 1 jan 2015) som endret ved [forskrift 24 nov 2014 nr. 1521](forskrift/2014-11-24-1521), [18 nov 2015 nr. 1330](forskrift/2015-11-18-1330) (i kraft 1 jan 2016), [18 nov 2016 nr. 1401](forskrift/2016-11-18-1401) (i kraft 1 jan 2017), [23 aug 2018 nr. 1264](forskrift/2018-08-23-1264), [18 des 2018 nr. 2133](forskrift/2018-12-18-2133) (i kraft 1 jan 2019), [6 des 2019 nr. 1655](forskrift/2019-12-06-1655) (i kraft 1 jan 2020), [3 april 2020 nr. 691](forskrift/2020-04-03-691), [8 juni 2020 nr. 1660](forskrift/2020-06-08-1660), [18 des 2020 nr. 2966](forskrift/2020-12-18-2966) (i kraft 1 jan 2021), [22 des 2021 nr. 3857](forskrift/2021-12-22-3857) (i kraft 1 jan 2022), [19 des 2022 nr. 2324](forskrift/2022-12-19-2324) (i kraft 1 jan 2023), [13 nov 2023 nr. 1817](forskrift/2023-11-13-1817), [21 des 2023 nr. 2333](forskrift/2023-12-21-2333) (i kraft 1 jan 2024), [29 feb 2024 nr. 472](forskrift/2024-02-29-472), [29 nov 2024 nr. 3066](forskrift/2024-11-29-3066) (i kraft 1 jan 2025), [30 juni 2025 nr. 1367](forskrift/2025-06-30-1367), [17 des 2025 nr. 2623](forskrift/2025-12-17-2623) (i kraft 1 jan 2026).
+> Endret ved forskrifter [25 jan 2012 nr. 96](forskrift/2012-01-25-96) (i kraft 1 mars 2012), [28 juni 2012 nr. 699](forskrift/2012-06-28-699), [29 nov 2012 nr. 1252](forskrift/2012-11-29-1252), [23 jan 2013 nr. 57](forskrift/2013-01-23-57) (i kraft 1 mars 2013), [25 juni 2013 nr. 762](forskrift/2013-06-25-762) (i kraft 1 juli 2013), [25 nov 2013 nr. 1379](forskrift/2013-11-25-1379), [19 feb 2014 nr. 197](forskrift/2014-02-19-197) (i kraft 1 mars 2014), [27 juni 2014 nr. 891](forskrift/2014-06-27-891) (i kraft 1 juli 2014 og 1 jan 2015) som endret ved [forskrift 24 nov 2014 nr. 1521](forskrift/2014-11-24-1521), [18 nov 2015 nr. 1330](forskrift/2015-11-18-1330) (i kraft 1 jan 2016), [18 nov 2016 nr. 1401](forskrift/2016-11-18-1401) (i kraft 1 jan 2017), [23 aug 2018 nr. 1264](forskrift/2018-08-23-1264), [18 des 2018 nr. 2133](forskrift/2018-12-18-2133) (i kraft 1 jan 2019), [6 des 2019 nr. 1655](forskrift/2019-12-06-1655) (i kraft 1 jan 2020), [3 april 2020 nr. 691](forskrift/2020-04-03-691), [8 juni 2020 nr. 1660](forskrift/2020-06-08-1660), [18 des 2020 nr. 2966](forskrift/2020-12-18-2966) (i kraft 1 jan 2021), [22 des 2021 nr. 3857](forskrift/2021-12-22-3857) (i kraft 1 jan 2022), [19 des 2022 nr. 2324](forskrift/2022-12-19-2324) (i kraft 1 jan 2023), [13 nov 2023 nr. 1817](forskrift/2023-11-13-1817), [21 des 2023 nr. 2333](forskrift/2023-12-21-2333) (i kraft 1 jan 2024), [29 feb 2024 nr. 472](forskrift/2024-02-29-472), [29 nov 2024 nr. 3066](forskrift/2024-11-29-3066) (i kraft 1 jan 2025), [30 juni 2025 nr. 1367](forskrift/2025-06-30-1367), [17 des 2025 nr. 2623](forskrift/2025-12-17-2623) (i kraft 1 jan 2026). **Endres** ved forskrift [10 des 2026 nr. 2728](forskrift/2026-12-10-2728) (i kraft 1 jan 2027).
 
 ## § 5. Historiske leveringsretter
 
