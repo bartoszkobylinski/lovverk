@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-10-26"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "961578ddb980c852bfba15f40fd664f5cc0ebad8f722b0ad5663254bd943ffa2"
+xml_hash: "9b73832b08582737f1b15e0d6c0784137d5ac582e69442508fd4879dd744e0eb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-12T19:21:19.291181+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -355,7 +355,7 @@ Tilsynsmyndigheten kan kreve en årlig tilsynsavgift fra salgssteder for tobakks
 
 Fra midlertidige salgssteder kan tilsynsmyndigheten kreve en årlig tilsynsavgift på 1580 kroner.
 
-> Endret ved [forskrifter 13 des 2018 nr. 2004](forskrift/2018-12-13-2004) (i kraft 1 jan 2019), [19 des 2019 nr. 2007](forskrift/2019-12-19-2007) (i kraft 1 jan 2020), [29 okt 2020 nr. 2178](forskrift/2020-10-29-2178) (i kraft 1 nov 2020, tidligere § 24), [18 nov 2020 nr. 2390](forskrift/2020-11-18-2390) (i kraft 1 jan 2021), [25 nov 2021 nr. 3525](forskrift/2021-11-25-3525) (i kraft 1 jan 2022), [31 okt 2022 nr. 1915](forskrift/2022-10-31-1915) (i kraft 1 jan 2023), [3 nov 2023 nr. 1792](forskrift/2023-11-03-1792) (i kraft 1 jan 2024), [26 nov 2024 nr. 2857](forskrift/2024-11-26-2857) (i kraft 1 jan 2025), [28 nov 2025 nr. 2360](forskrift/2025-11-28-2360) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 13 des 2018 nr. 2004](forskrift/2018-12-13-2004) (i kraft 1 jan 2019), [19 des 2019 nr. 2007](forskrift/2019-12-19-2007) (i kraft 1 jan 2020), [29 okt 2020 nr. 2178](forskrift/2020-10-29-2178) (i kraft 1 nov 2020, tidligere § 24), [18 nov 2020 nr. 2390](forskrift/2020-11-18-2390) (i kraft 1 jan 2021), [25 nov 2021 nr. 3525](forskrift/2021-11-25-3525) (i kraft 1 jan 2022), [31 okt 2022 nr. 1915](forskrift/2022-10-31-1915) (i kraft 1 jan 2023), [3 nov 2023 nr. 1792](forskrift/2023-11-03-1792) (i kraft 1 jan 2024), [26 nov 2024 nr. 2857](forskrift/2024-11-26-2857) (i kraft 1 jan 2025), [28 nov 2025 nr. 2360](forskrift/2025-11-28-2360) (i kraft 1 jan 2026). **Endres** ved forskrift [9 des 2026 nr. 2726](forskrift/2026-12-09-2726) (i kraft 1 jan 2027).
 
 ### § 34. (Opphevet)
 
