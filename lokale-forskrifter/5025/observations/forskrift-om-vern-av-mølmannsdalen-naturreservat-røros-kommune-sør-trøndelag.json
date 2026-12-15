@@ -7,10 +7,16 @@
     {
       "content_hash": "42e95d37c42400ba6098db0affb85536b3238935f631c520fa3f16949e5a5cc2",
       "promotion": {
+        "approval_carried": {
+          "approved_at_extractor": 14,
+          "basis": "byte-identical rendering",
+          "carried_at": "2026-12-15T08:08:55.994571Z",
+          "carried_to_extractor": 16
+        },
         "classifier": null,
         "decided_at": "2026-10-29T09:07:14.238895Z",
         "decision": "approve",
-        "extractor_version": 14,
+        "extractor_version": 16,
         "identity": {
           "candidates": [
             "lf-20171201-1897"

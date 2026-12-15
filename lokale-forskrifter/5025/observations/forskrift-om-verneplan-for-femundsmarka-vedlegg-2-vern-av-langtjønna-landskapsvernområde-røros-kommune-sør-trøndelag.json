@@ -7,10 +7,16 @@
     {
       "content_hash": "027eb2d6352601c5d303ca0218a0b30ebbf18e91f8ba2f7a1e2662c92d0eda0b",
       "promotion": {
+        "approval_carried": {
+          "approved_at_extractor": 14,
+          "basis": "byte-identical rendering",
+          "carried_at": "2026-12-15T08:08:55.994571Z",
+          "carried_to_extractor": 16
+        },
         "classifier": null,
         "decided_at": "2026-10-29T09:07:05.660079Z",
         "decision": "approve",
-        "extractor_version": 14,
+        "extractor_version": 16,
         "identity": {
           "candidates": [
             "lf-20030221-0182"

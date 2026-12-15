@@ -7,10 +7,16 @@
     {
       "content_hash": "6e8d5fbf53e8c351086647f2b1a787636a8aa83f451c7022b091c9705661b532",
       "promotion": {
+        "approval_carried": {
+          "approved_at_extractor": 14,
+          "basis": "byte-identical rendering",
+          "carried_at": "2026-12-15T08:08:55.994571Z",
+          "carried_to_extractor": 16
+        },
         "classifier": null,
         "decided_at": "2026-10-29T09:07:10.130967Z",
         "decision": "approve",
-        "extractor_version": 14,
+        "extractor_version": 16,
         "identity": {
           "candidates": [
             "lf-20061222-1627"

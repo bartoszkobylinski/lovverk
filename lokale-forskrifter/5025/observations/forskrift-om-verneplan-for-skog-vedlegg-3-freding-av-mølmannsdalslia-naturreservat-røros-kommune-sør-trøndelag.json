@@ -10,13 +10,13 @@
         "approval_carried": {
           "approved_at_extractor": 14,
           "basis": "byte-identical rendering",
-          "carried_at": "2026-11-26T07:37:47.330551Z",
-          "carried_to_extractor": 15
+          "carried_at": "2026-12-15T08:08:55.994571Z",
+          "carried_to_extractor": 16
         },
         "classifier": null,
         "decided_at": "2026-10-29T09:07:12.231316Z",
         "decision": "approve",
-        "extractor_version": 15,
+        "extractor_version": 16,
         "identity": {
           "candidates": [
             "lf-20081219-1456"
