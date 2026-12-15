@@ -10,23 +10,17 @@
   },
   "versions": [
     {
-      "content_hash": "1494d8d8f30561563ad0b1261d2092974b5d8a90caa36f1bcac2e91df60b350e",
+      "content_hash": "d5f9b7a81831d39423cacc5582e7745275df35715777586c75c7798ac3f85c15",
       "corroborating_urls": [],
       "observation_count": 1,
       "observed_at_first": "2026-08-24T15:43:41.738992Z",
       "observed_at_last": "2026-08-24T15:43:41.738992Z",
       "primary_url": "https://www.orkland.kommune.no/download/18.33a2660519545e0ea912ffdf/1741614422473/forskrift_om_feie_og_tilsynsgebyr_rev2.pdf",
       "promotion": {
-        "approval_carried": {
-          "approved_at_extractor": 6,
-          "basis": "byte-identical rendering",
-          "carried_at": "2026-10-29T07:48:12.854713Z",
-          "carried_to_extractor": 14
-        },
         "classifier": null,
-        "decided_at": "2026-10-08T18:05:22.411831Z",
+        "decided_at": "2026-12-15T08:18:11.393168Z",
         "decision": "approve",
-        "extractor_version": 14,
+        "extractor_version": 16,
         "identity": {
           "candidates": [],
           "doc_id": "lk-5059-4d485d1816b3",
@@ -41,7 +35,7 @@
           }
         ],
         "observations_through": "2026-10-08T18:05:22.411831Z",
-        "reason": "Enacted forskrift; rendered text read in full (preview 2026-10-08, identical at extractor v6).",
+        "reason": "Enacted forskrift; re-read at extractor v16 (pypdf 7.3.1): joins words and drops stray spaces pypdf 6 left, no other change (preview 2026-12-15).",
         "renderer_version": 1,
         "reviewed_by_role": "project owner",
         "reviewed_in_sample": true,

@@ -1,6 +1,6 @@
 {
   "basis": "source_explicit",
-  "content_hash": "1494d8d8f30561563ad0b1261d2092974b5d8a90caa36f1bcac2e91df60b350e",
+  "content_hash": "d5f9b7a81831d39423cacc5582e7745275df35715777586c75c7798ac3f85c15",
   "doc_id": "lk-5059-4d485d1816b3",
   "evidence_version": 1,
   "ikraft": {
@@ -18,7 +18,7 @@
   },
   "relations": [
     {
-      "evidence": "Hjemmel: Fastsatt av Orkland kommunestyre 18.12.2019 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann - og eksplosjonsvernloven) § 28 og forskrift 17. desember 2015 nr. 1710 om brannforebygging § 17.",
+      "evidence": "Hjemmel: Fastsatt av Orkland kommunestyre 18.12.2019 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) § 28 og forskrift 17. desember 2015 nr. 1710 om brannforebygging § 17.",
       "kind": "hjemmel",
       "target": {
         "address": "brann-og-eksplosjonsvernloven",
@@ -29,14 +29,18 @@
       "unresolved": null
     },
     {
-      "evidence": "Hjemmel: Fastsatt av Orkland kommunestyre 18.12.2019 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann - og eksplosjonsvernloven) § 28 og forskrift 17. desember 2015 nr. 1710 om brannforebygging § 17.",
+      "evidence": "Hjemmel: Fastsatt av Orkland kommunestyre 18.12.2019 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) § 28 og forskrift 17. desember 2015 nr. 1710 om brannforebygging § 17.",
       "kind": "hjemmel",
-      "target": null,
-      "target_text": "eksplosjonsvernloven",
-      "unresolved": "not_in_corpus"
+      "target": {
+        "address": "brann-og-eksplosjonsvernloven",
+        "dataset": "lover",
+        "doc_id": "nl-20020614-020"
+      },
+      "target_text": "brann- og eksplosjonsvernloven",
+      "unresolved": null
     },
     {
-      "evidence": "Hjemmel: Fastsatt av Orkland kommunestyre 18.12.2019 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann - og eksplosjonsvernloven) § 28 og forskrift 17. desember 2015 nr. 1710 om brannforebygging § 17.",
+      "evidence": "Hjemmel: Fastsatt av Orkland kommunestyre 18.12.2019 med hjemmel i lov 14. juni 2002 nr. 20 om vern mot brann, eksplosjon og ulykker med farlig stoff og om brannvesenets redningsoppgaver (brann- og eksplosjonsvernloven) § 28 og forskrift 17. desember 2015 nr. 1710 om brannforebygging § 17.",
       "kind": "hjemmel",
       "target": {
         "address": "forskrift-om-brannforebygging",

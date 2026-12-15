@@ -435,9 +435,9 @@
     "lk-5059-4d485d1816b3": {
       "authority_id": "5059",
       "authority_type": "kommune",
-      "content_hash": "1494d8d8f30561563ad0b1261d2092974b5d8a90caa36f1bcac2e91df60b350e",
+      "content_hash": "d5f9b7a81831d39423cacc5582e7745275df35715777586c75c7798ac3f85c15",
       "doc_type": "lokal-forskrift",
-      "extractor_version": 14,
+      "extractor_version": 16,
       "last_seen": "2026-08-24T15:43:41.738992Z",
       "markdown_path": "lokale-forskrifter/5059/forskrift-om-feie-og-tilsynsgebyr-orkland-kommune-trøndelag-fylke.md",
       "removed_reason": null,
