@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-08-21"
 last_change_in_force: null
 last_updated: "2025-11-12"
-xml_hash: "41bb0495c08ccf27419918c2e72c793606350bbb3d90c4ad9d9a92ae8f318861"
+xml_hash: "7e572e2fbba5ca094c688b641893f86eb176cdb2e7e5756819316422f0867dcf"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -175,6 +175,8 @@ Skolen skal føre avdelingsregnskap hvor det skilles mellom virksomhet etter [fo
 
 Årsregnskap, årsberetning og revisors beretning skal uten oppfordring sendes departementet innen 1. juni året etter regnskapsåret. Dersom skolen driver øvrig virksomhet, skal skolen også sende inn avdelingsregnskap.
 
+> **Endres** ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
+
 ### § 16. Revisjon
 
 Revisjon skal utføres av statsautorisert revisor i samsvar med [revisorloven](lov/2020-11-20-128). Skoler som fører regnskap etter [kommuneloven](lov/2018-06-22-83), jf. [§ 15 andre ledd](lov/2018-06-22-83/§15/ledd/2), kan benytte revisor i tråd med [kommuneloven](lov/2018-06-22-83).
@@ -182,6 +184,8 @@ Revisjon skal utføres av statsautorisert revisor i samsvar med [revisorloven](l
 Revisor skal i tillegg til regnskapsrevisjon bekrefte elevtallet på skolen, herunder kontrollere om elevtallet er dokumentert i henhold til [§§ 12](forskrift/2025-08-21-1693/§12), [14](forskrift/2025-08-21-1693/§14) og [17](forskrift/2025-08-21-1693/§17). Bekreftelsen skal gis med standardtekst som departementet fastsetter.
 
 Styret skal gjøre revisor kjent med [folkehøgskoleloven](lov/2025-06-20-99), forskrift til folkehøgskoleloven og andre relevante dokumenter.
+
+> **Endres** ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
 
 ### § 17. Folkehøgskolens kontroll
 
