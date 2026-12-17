@@ -3,7 +3,7 @@ id: "sf-19271021-9733"
 slug: "forskrift-om-bruk-av-flagg-flaggforskriften"
 type: "forskrift"
 ref_id: "forskrift/1927-10-21-9733"
-title: "Forskrift angående bruk av statsflagget og handelsflagget."
+title: "Forskrift angående bruk av statsflagget og handelsflagget"
 short_title: "Forskrift om bruk av flagg [flaggforskriften]"
 language: "no"
 ministry:
@@ -11,16 +11,16 @@ ministry:
 date_in_force: "1927-10-21"
 last_change_in_force: "2005-01-01"
 last_updated: "2003-12-10"
-xml_hash: "66fe05aa93a6603abb5f5c6a863eadcb899227de8f9eb8270364dfd6f7c293a8"
+xml_hash: "100653b103c12953875ba46ef9d07da69130bfa7341d901e3786291bc1b31e1f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
 
-# Forskrift angående bruk av statsflagget og handelsflagget.
+# Forskrift angående bruk av statsflagget og handelsflagget
 
 ## § 1.
 
@@ -47,6 +47,8 @@ Videre bør fartøier, leiet av tollvesenet og av statens havnevesen være beret
 Postførende fartøier kan bruke postflagg bare når skibet er norsk og rederiet har kontrakt med staten om postførsel, og kun i de ruter kontrakten om postførselen gjelder. Skib som bare fører skibsbrev eller kun har postkasse ombord, må bare bruke postflagg efter poststyrets spesielle tillatelse.
 
 Ved utstillinger, dyrskuer, fester o.lign., som ikke arrangeres av staten, må statsflagg ikke benyttes.
+
+> **Endres** ved forskrift [11 des 2026 nr. 2731](forskrift/2026-12-11-2731) (i kraft 1 jan 2027).
 
 ## § 4.
 
@@ -77,7 +79,7 @@ Dessuten kan der også flagges med statsflagg ved andre høytidelige og festlige
 
 Derimot må statsflagget ikke heises ved høytideligheter av helt privat karakter uten i forbindelse med vedkommende statsinstitusjons utøvende virksomhet.
 
-> Endret ved [forskrift 3 des 2004 nr. 1542](forskrift/2004-12-03-1542) (i kraft 1 jan 2005).
+> Endret ved [forskrift 3 des 2004 nr. 1542](forskrift/2004-12-03-1542) (i kraft 1 jan 2005). **Endres** ved forskrift [11 des 2026 nr. 2731](forskrift/2026-12-11-2731) (i kraft 1 jan 2027).
 
 ## § 5.
 
