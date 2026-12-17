@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-01-01"
 last_change_in_force: "2026-07-01"
 last_updated: "2023-08-10"
-xml_hash: "23168ee42d464b29a507cbc7359ecf027d8186e2bbe8a9fa03e97f4f5d4e029a"
+xml_hash: "35b81ec2bdd410d4ee45997ec216503d70632677277df478b0b94dffd2473fc9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-09T17:42:05.674472+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -520,7 +520,7 @@ Det er forbudt for virksomheter å tilby solarier til kosmetisk formål ved salg
 
 Virksomhetene skal redegjøre for alderskontrollsystemet i meldingen til Direktoratet for strålevern og atomsikkerhet, jf. [§ 13](forskrift/2016-12-16-1659/§13). Systemet skal ivareta brukernes personvern.
 
-> Endret ved [forskrifter 15 sep 2017 nr. 1396](forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](forskrift/2018-12-20-2067) (i kraft 1 jan 2019).
+> Endret ved [forskrifter 15 sep 2017 nr. 1396](forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](forskrift/2026-12-14-2797) (i kraft 1 april 2027).
 
 ### § 38. Andre krav til virksomhet som tilbyr soling i solarier
 
@@ -538,7 +538,7 @@ Virksomheten skal sørge for
 
 Virksomhetene skal ikke ha andre oppslag som tar oppmerksomheten bort fra den obligatoriske advarselsteksten, jf. tredje ledd bokstav d.
 
-> Endret ved [forskrifter 15 sep 2017 nr. 1396](forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](forskrift/2018-12-20-2067) (i kraft 1 jan 2019).
+> Endret ved [forskrifter 15 sep 2017 nr. 1396](forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](forskrift/2026-12-14-2797) (i kraft 1 april 2027).
 
 ## Kapittel VI. Bestemmelser om medisinsk strålebruk
 
@@ -752,7 +752,7 @@ Direktoratet for strålevern og atomsikkerhet skal gi virksomheten skriftlig rap
 
 Direktoratet for strålevern og atomsikkerhets tilsynsmyndighet for solarier, herunder myndighet til å treffe nødvendige enkeltvedtak, delegeres til kommunene, jf. [lov 12. mai 2000 nr. 36](lov/2000-05-12-36) om strålevern [§ 18](lov/2000-05-12-36/§18).
 
-> Endret ved [forskrifter 15 sep 2017 nr. 1396](forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](forskrift/2018-12-20-2067) (i kraft 1 jan 2019).
+> Endret ved [forskrifter 15 sep 2017 nr. 1396](forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](forskrift/2026-12-14-2797) (i kraft 1 jan 2027).
 
 ### § 60a. Overtredelsesgebyr
 
