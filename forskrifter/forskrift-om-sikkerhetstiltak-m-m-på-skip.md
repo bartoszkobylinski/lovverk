@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1987-07-01"
 last_change_in_force: "2026-11-25"
 last_updated: "2026-01-21"
-xml_hash: "5e596d8de0a8d0fa3c270cb5e2b4724260c2b06c1130c728aa736406553f6df4"
+xml_hash: "1aaf45b7c3c6f7787c7ab2d6a7dbabd2650d8eee2cd901733ea3d1aa99898b4d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -95,6 +95,8 @@ Sjøfartsdirektoratet kan unnta et skip fra ett eller flere av kravene i forskri
 
 (3) Når det føres dekkslast, skal det settes opp holdetau eventuelt anordnes passasjer over lasten på steder der folk om bord må ferdes. Holdetau eller avsperringer skal ellers også settes opp når det er fare for at noen kan falle over bord, ned i rom, tanker o.l.
 
+> **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+
 ### § 8. (Opphevet)
 
 > Opphevet ved forskrift [5 sep 2014 nr. 1159](forskrift/2014-09-05-1159) (i kraft 15 sep 2014).
@@ -124,7 +126,7 @@ Sjøfartsdirektoratet kan unnta et skip fra ett eller flere av kravene i forskri
 
 (8) Heisanlegg skal vedlikeholdes og kontrolleres i henhold til ISO-standard 8383–1985.
 
-> Endret ved [forskrift 5 sep 2014 nr. 1159](forskrift/2014-09-05-1159) (i kraft 15 sep 2014).
+> Endret ved [forskrift 5 sep 2014 nr. 1159](forskrift/2014-09-05-1159) (i kraft 15 sep 2014). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Lukningsanordninger, plassering av last m.m.
 
@@ -413,6 +415,8 @@ Sjøfartsdirektoratet kan unnta et skip fra ett eller flere av kravene i forskri
 ### § 19. Føring av truck eller kran
 
 Besetningsmedlemmer som pålegges å kjøre truck eller kran, skal være opplært til dette, og skal være over 18 år.
+
+> **Oppheves** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## Kapittel 5. Sikkerhetstiltak under helikopteroperasjoner på skip med helikopterdekk/landingsdekk/landingsområde/nødlandingsområde/område for vinsjoperasjoner
 
