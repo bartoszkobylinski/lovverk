@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-09-15"
 last_change_in_force: "2026-11-25"
 last_updated: "2026-01-21"
-xml_hash: "21e843c9f239b3937d97732e35991033605e2d8d54cf97b41ba78334b0e56765"
+xml_hash: "00d7d545ce78112fe73769ba843a6a0d3ccfb379350704285e52c80b67c48347"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -140,6 +140,8 @@ Passasjerskip i innenriksfart med største lengde under 15 meter som bygges, dim
 (4) I stedet for krav som følger av et anerkjent klassifikasjonsselskaps regler om skansekledning og rekkverk jf. [§ 3](forskrift/2014-07-01-1072/§3) eller [§ 4](forskrift/2014-07-01-1072/§4), kan Sjøfartsdirektoratet godta at skip med største lengde under 15 meter har 750 millimeter høyde på skansekledninger eller tilsvarende faste rekkverk på alle utsatte deler av fribords- og overbygningsdekk, når det godtgjøres at kompenserende tiltak vil opprettholde samme sikkerhetsnivå.
 
 (5) En bemannet lekter skal ha fast rekkverk på utsatte steder hvor personer ferdes.
+
+> **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 11. Sikkerhetstiltak på støttefartøy
 
