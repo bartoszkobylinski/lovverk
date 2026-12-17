@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1997-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2014-12-05"
-xml_hash: "0ac725ce33e1a9e4eba6e4377526285ed3e19a0c61940d3df32215822f3452ba"
+xml_hash: "aae5f626306b8beaed95b5abe3f254b2b830ce3a3bd18699cb7efa83d58bd4bb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -56,7 +56,7 @@ Denne forskrift kommer ikke til anvendelse på
 - virksomhet som nevnt i [arbeidsmiljøloven § 1-3](lov/2005-06-17-62/§1-3)
 - landanlegg i petroleumsvirksomheten som nevnt i [forskrift 12. februar 2010 nr. 158](forskrift/2010-02-12-158) om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg ([rammeforskriften) § 6](forskrift/2010-02-12-158/§6), med unntak av aktiviteter som faller inn under [sivilbeskyttelsesloven § 23](lov/2010-06-25-45/§23).
 
-> Endret ved [forskrifter 17 des 1999 nr. 1352](forskrift/1999-12-17-1352) (i kraft 1 jan 2000), [19 des 2003 nr. 1599](forskrift/2003-12-19-1599) (i kraft 1 jan 2004), [28 jan 2005 nr. 51](forskrift/2005-01-28-51) (i kraft 1 feb 2005), [12 feb 2010 nr. 159](forskrift/2010-02-12-159) (i kraft 1 jan 2011), [2 des 2011 nr. 1148](forskrift/2011-12-02-1148), [6 juni 2025 nr. 941](forskrift/2025-06-06-941) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 17 des 1999 nr. 1352](forskrift/1999-12-17-1352) (i kraft 1 jan 2000), [19 des 2003 nr. 1599](forskrift/2003-12-19-1599) (i kraft 1 jan 2004), [28 jan 2005 nr. 51](forskrift/2005-01-28-51) (i kraft 1 feb 2005), [12 feb 2010 nr. 159](forskrift/2010-02-12-159) (i kraft 1 jan 2011), [2 des 2011 nr. 1148](forskrift/2011-12-02-1148), [6 juni 2025 nr. 941](forskrift/2025-06-06-941) (i kraft 1 jan 2026). **Endres** ved forskrift [11 des 2026 nr. 2732](forskrift/2026-12-11-2732) (i kraft 1 jan 2027).
 
 ## § 3. Definisjoner
 
