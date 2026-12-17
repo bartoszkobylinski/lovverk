@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # sikkerhetsforskriften-skip-mv — Change history
 
-_4 events; doc_id `sf-20040622-0972`._
+_5 events; doc_id `sf-20040622-0972`._
+
+## 2026-12-17 — Content updated
+Lines: +2 -4.
+Subject: `update(forskrift): sikkerhetsforskriften-skip-mv`
+Commit: `a40bc9f`.
 
 ## 2026-12-12 — Content updated
 Lines: +12 -10.

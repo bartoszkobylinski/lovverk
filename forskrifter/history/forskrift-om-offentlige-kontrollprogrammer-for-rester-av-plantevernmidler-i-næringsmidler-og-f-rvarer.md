@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-offentlige-kontrollprogrammer-for-rester-av-plantevernmidler-i-næringsmidler-og-f-rvarer — Change history
 
-_6 events; doc_id `sf-20220519-0902`._
+_7 events; doc_id `sf-20220519-0902`._
+
+## 2026-12-17 — Content updated
+Lines: +8 -8.
+Subject: `update(forskrift): forskrift-om-offentlige-kontrollprogrammer-for-rester-av-plantevernmidler-i-næringsmidler-og-f-rvarer`
+Commit: `c467883`.
 
 ## 2026-09-30 — Content updated
 Lines: +10 -6.

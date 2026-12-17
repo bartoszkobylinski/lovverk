@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # dyrehelseforskriften — Change history
 
-_7 events; doc_id `sf-20220406-0631`._
+_8 events; doc_id `sf-20220406-0631`._
+
+## 2026-12-17 — Content updated
+Lines: +20 -12.
+Subject: `update(forskrift): dyrehelseforskriften`
+Commit: `f92f840`.
 
 ## 2026-11-05 — Content updated
 Lines: +4 -4.

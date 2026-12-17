@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # produktforskriften — Change history
 
-_12 events; doc_id `sf-20040601-0922`._
+_13 events; doc_id `sf-20040601-0922`._
+
+## 2026-12-17 — Content updated
+Lines: +51 -51.
+Subject: `update(forskrift): produktforskriften`
+Commit: `ba87448`.
 
 ## 2026-11-05 — Content updated
 Lines: +28 -28.

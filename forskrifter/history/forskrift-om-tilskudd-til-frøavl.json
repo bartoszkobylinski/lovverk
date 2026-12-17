@@ -2,6 +2,16 @@
   "doc_id": "sf-20161212-1567",
   "events": [
     {
+      "commit": "b8a960a",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 115,
+      "lines_removed": 115,
+      "subject": "update(forskrift): forskrift-om-tilskudd-til-frøavl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

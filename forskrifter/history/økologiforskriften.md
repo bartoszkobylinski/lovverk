@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # økologiforskriften — Change history
 
-_9 events; doc_id `sf-20220611-1171`._
+_10 events; doc_id `sf-20220611-1171`._
+
+## 2026-12-17 — Content updated
+Lines: +12 -9.
+Subject: `update(forskrift): økologiforskriften`
+Commit: `f79ef29`.
 
 ## 2026-07-28 — Content updated
 Lines: +12 -11.

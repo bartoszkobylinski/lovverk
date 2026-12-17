@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # folkehøgskoleforskriften — Change history
 
-_3 events; doc_id `sf-20250821-1693`._
+_4 events; doc_id `sf-20250821-1693`._
+
+## 2026-12-17 — Content updated
+Lines: +6 -2.
+Subject: `update(forskrift): folkehøgskoleforskriften`
+Commit: `217e718`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

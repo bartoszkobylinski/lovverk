@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen — Change history
 
-_3 events; doc_id `sf-20260204-0140`._
+_4 events; doc_id `sf-20260204-0140`._
+
+## 2026-12-17 — Content updated
+Lines: +6 -2.
+Subject: `update(forskrift): forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen`
+Commit: `65c9fea`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

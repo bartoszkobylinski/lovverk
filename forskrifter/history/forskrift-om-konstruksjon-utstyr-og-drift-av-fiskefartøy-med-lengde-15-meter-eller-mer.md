@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartøy-med-lengde-15-meter-eller-mer — Change history
 
-_6 events; doc_id `sf-20000613-0660`._
+_7 events; doc_id `sf-20000613-0660`._
+
+## 2026-12-17 — Content updated
+Lines: +6 -6.
+Subject: `update(forskrift): forskrift-om-konstruksjon-utstyr-og-drift-av-fiskefartøy-med-lengde-15-meter-eller-mer`
+Commit: `e39442a`.
 
 ## 2026-12-03 — Content updated
 Lines: +47 -57.

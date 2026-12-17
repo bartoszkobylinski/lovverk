@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # kringkastingsforskriften — Change history
 
-_5 events; doc_id `sf-19970228-0153`._
+_6 events; doc_id `sf-19970228-0153`._
+
+## 2026-12-17 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): kringkastingsforskriften`
+Commit: `669f7f7`.
 
 ## 2026-12-03 — Content updated
 Lines: +3 -3.

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2806",
+  "events": [
+    {
+      "commit": "3c78cc3",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 74,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-økonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel-6a-og-forskrift-til-folkehøgskoleloven.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-økonomiforskrift-til-privatskolelova-forskrift-til-privatskolelova-kapittel-6a-og-forskrift-til-folkehøgskoleloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

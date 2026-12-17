@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # aif-forskriften — Change history
 
-_3 events; doc_id `sf-20140626-0877`._
+_4 events; doc_id `sf-20140626-0877`._
+
+## 2026-12-17 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): aif-forskriften`
+Commit: `389d143`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

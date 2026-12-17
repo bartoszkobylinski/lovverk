@@ -2,6 +2,16 @@
   "doc_id": "nl-20190614-021",
   "events": [
     {
+      "commit": "f053b53",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 20,
+      "lines_removed": 20,
+      "subject": "update(lov): arveloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "bbfd628",
       "date": "2026-11-17",
       "from_path": null,

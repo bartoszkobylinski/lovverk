@@ -2,6 +2,17 @@
   "doc_id": "nl-19990129-006",
   "events": [
     {
+      "commit": "3621b70",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 16,
+      "lines_removed": 16,
+      "path": "lover/iks-loven.md",
+      "subject": "update(lov): iks-loven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "94e83b6",
       "date": "2026-11-17",
       "from_path": null,

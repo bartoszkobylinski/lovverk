@@ -2,6 +2,16 @@
   "doc_id": "sf-20220406-0634",
   "events": [
     {
+      "commit": "b7c1b9a",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 1424,
+      "lines_removed": 606,
+      "subject": "update(forskrift): dyresykdomsbekjempelsesforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "7d1e5a6",
       "date": "2026-09-09",
       "from_path": null,

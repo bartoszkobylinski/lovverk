@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-kraner-i-åpent-farvann — Change history
 
-_4 events; doc_id `sf-19860113-0031`._
+_5 events; doc_id `sf-19860113-0031`._
+
+## 2026-12-17 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-kraner-i-åpent-farvann`
+Commit: `c5ae642`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

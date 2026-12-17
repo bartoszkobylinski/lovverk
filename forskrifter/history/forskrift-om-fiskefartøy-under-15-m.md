@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-fiskefartøy-under-15-m — Change history
 
-_4 events; doc_id `sf-20131122-1404`._
+_5 events; doc_id `sf-20131122-1404`._
+
+## 2026-12-17 — Content updated
+Lines: +8 -8.
+Subject: `update(forskrift): forskrift-om-fiskefartøy-under-15-m`
+Commit: `4235e04`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

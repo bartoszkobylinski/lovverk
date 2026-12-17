@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # dyresykdomsbekjempelsesforskriften — Change history
 
-_4 events; doc_id `sf-20220406-0634`._
+_5 events; doc_id `sf-20220406-0634`._
+
+## 2026-12-17 — Content updated
+Lines: +1424 -606.
+Subject: `update(forskrift): dyresykdomsbekjempelsesforskriften`
+Commit: `b7c1b9a`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder — Change history
 
-_3 events; doc_id `sf-20211124-3370`._
+_4 events; doc_id `sf-20211124-3370`._
+
+## 2026-12-17 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-opptak-til-studier-og-emner-ved-universitetet-i-agder`
+Commit: `48c1c68`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

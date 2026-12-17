@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forvaltningsloven — Change history
 
-_3 events; doc_id `nl-20250620-081`._
+_4 events; doc_id `nl-20250620-081`._
+
+## 2026-12-17 — Content updated
+Lines: +2 -2.
+Subject: `update(lov): forvaltningsloven`
+Commit: `8cc5461`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

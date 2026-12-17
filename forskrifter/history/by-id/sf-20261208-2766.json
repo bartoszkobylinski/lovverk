@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261208-2766",
+  "events": [
+    {
+      "commit": "7d3aa1d",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 33,
+      "lines_removed": 0,
+      "path": "forskrifter/endr-i-produktgebyrforskriften.md",
+      "subject": "add(forskrift): endr-i-produktgebyrforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

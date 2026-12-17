@@ -2,6 +2,17 @@
   "doc_id": "sf-20140701-1072",
   "events": [
     {
+      "commit": "aa54d7a",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-bygging-av-skip.md",
+      "subject": "update(forskrift): forskrift-om-bygging-av-skip",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "b3d4199",
       "date": "2026-12-03",
       "from_path": null,

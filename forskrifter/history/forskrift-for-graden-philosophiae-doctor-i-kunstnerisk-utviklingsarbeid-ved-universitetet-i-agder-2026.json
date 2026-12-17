@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261118-2783",
+  "events": [
+    {
+      "commit": "df6fbce",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 166,
+      "lines_removed": 202,
+      "subject": "add(forskrift): forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agder-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-for-graden-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ved-universitetet-i-agder-2026"
+}

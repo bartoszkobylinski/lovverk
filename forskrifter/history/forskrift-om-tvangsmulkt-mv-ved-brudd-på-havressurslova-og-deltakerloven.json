@@ -2,6 +2,16 @@
   "doc_id": "sf-20111220-1437",
   "events": [
     {
+      "commit": "f744c65",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "subject": "update(forskrift): forskrift-om-tvangsmulkt-mv-ved-brudd-på-havressurslova-og-deltakerloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "f44213f",
       "date": "2026-11-05",
       "from_path": null,

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261207-2752",
+  "events": [
+    {
+      "commit": "0bf9a2c",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 91,
+      "lines_removed": 476,
+      "path": "forskrifter/endr-i-opptaksforskrifta.md",
+      "subject": "add(forskrift): endr-i-opptaksforskrifta",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

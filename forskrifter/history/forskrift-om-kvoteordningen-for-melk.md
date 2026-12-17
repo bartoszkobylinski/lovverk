@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-kvoteordningen-for-melk — Change history
 
-_6 events; doc_id `sf-20111223-1502`._
+_7 events; doc_id `sf-20111223-1502`._
+
+## 2026-12-17 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-kvoteordningen-for-melk`
+Commit: `170c10f`.
 
 ## 2026-12-12 — Content updated
 Lines: +3 -3.

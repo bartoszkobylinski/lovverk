@@ -1,0 +1,61 @@
+{
+  "doc_id": "nl-20260619-041",
+  "events": [
+    {
+      "commit": "8e068c7",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "lover/særavgiftsloven-2.md",
+      "subject": "update(lov): særavgiftsloven-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "cc0135b",
+      "date": "2026-10-31",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 4,
+      "path": "lover/særavgiftsloven-2.md",
+      "subject": "update(lov): særavgiftsloven-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "60310bb",
+      "date": "2026-10-13",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "lover/særavgiftsloven-2.md",
+      "subject": "update(lov): særavgiftsloven-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2b201d0",
+      "date": "2026-06-23",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "lover/særavgiftsloven-2.md",
+      "subject": "update(lov): særavgiftsloven-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2ae6627",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 902,
+      "lines_removed": 0,
+      "path": "lover/særavgiftsloven-2.md",
+      "subject": "add(lov): særavgiftsloven-2",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

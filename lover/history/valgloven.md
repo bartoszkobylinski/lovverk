@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # valgloven — Change history
 
-_4 events; doc_id `nl-20230616-062`._
+_5 events; doc_id `nl-20230616-062`._
+
+## 2026-12-17 — Content updated
+Lines: +2 -2.
+Subject: `update(lov): valgloven`
+Commit: `0f77521`.
 
 ## 2026-06-20 — Content updated
 Lines: +4 -2.

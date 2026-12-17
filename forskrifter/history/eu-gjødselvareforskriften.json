@@ -2,6 +2,16 @@
   "doc_id": "sf-20240306-0538",
   "events": [
     {
+      "commit": "b24885f",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "subject": "update(forskrift): eu-gjødselvareforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "185f02c",
       "date": "2026-11-05",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # universitets-og-høyskoleforskriften — Change history
 
-_6 events; doc_id `sf-20240628-1392`._
+_7 events; doc_id `sf-20240628-1392`._
+
+## 2026-12-17 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): universitets-og-høyskoleforskriften`
+Commit: `155ac3c`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

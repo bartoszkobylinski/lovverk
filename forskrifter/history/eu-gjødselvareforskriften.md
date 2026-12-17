@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # eu-gjødselvareforskriften — Change history
 
-_9 events; doc_id `sf-20240306-0538`._
+_10 events; doc_id `sf-20240306-0538`._
+
+## 2026-12-17 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): eu-gjødselvareforskriften`
+Commit: `b24885f`.
 
 ## 2026-11-05 — Content updated
 Lines: +4 -4.

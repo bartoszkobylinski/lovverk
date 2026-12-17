@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-til-privatskolelova-kapittel-6a — Change history
 
-_4 events; doc_id `sf-20201123-2476`._
+_5 events; doc_id `sf-20201123-2476`._
+
+## 2026-12-17 — Content updated
+Lines: +6 -2.
+Subject: `update(forskrift): forskrift-til-privatskolelova-kapittel-6a`
+Commit: `a2fc3b7`.
 
 ## 2026-05-20 — Content updated
 Lines: +23 -5.

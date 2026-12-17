@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-tobakksskadeloven-2026 — Change history
 
-_1 events; doc_id `nl-20261211-078`._
+_2 events; doc_id `nl-20261211-078`._
+
+## 2026-12-17 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): endringslov-til-tobakksskadeloven-2026`
+Commit: `82cfdc5`.
 
 ## 2026-12-12 — Added to corpus
 Lines: +85 -0.

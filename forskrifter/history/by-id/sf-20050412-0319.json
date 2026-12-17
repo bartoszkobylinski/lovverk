@@ -1,0 +1,127 @@
+{
+  "doc_id": "sf-20050412-0319",
+  "events": [
+    {
+      "commit": "27976a0",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 42,
+      "lines_removed": 25,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "update(forskrift): forskrift-om-tilsetningsstoffer-i-forvarer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "98826dd",
+      "date": "2026-10-29",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 7,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "update(forskrift): forskrift-om-tilsetningsstoffer-i-forvarer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "88bbca5",
+      "date": "2026-10-13",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "update(forskrift): forskrift-om-tilsetningsstoffer-i-forvarer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "f12b5a3",
+      "date": "2026-10-10",
+      "from_path": null,
+      "lines_added": 30,
+      "lines_removed": 18,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "update(forskrift): forskrift-om-tilsetningsstoffer-i-forvarer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "e39f41d",
+      "date": "2026-09-09",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "update(forskrift): forskrift-om-tilsetningsstoffer-i-forvarer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "901ab2c",
+      "date": "2026-07-18",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "update(forskrift): forskrift-om-tilsetningsstoffer-i-forvarer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "06833ac",
+      "date": "2026-06-19",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "update(forskrift): forskrift-om-tilsetningsstoffer-i-forvarer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "1d547fc",
+      "date": "2026-05-12",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "update(forskrift): forskrift-om-tilsetningsstoffer-i-forvarer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20050412-0319.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 444,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20050412-0319.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

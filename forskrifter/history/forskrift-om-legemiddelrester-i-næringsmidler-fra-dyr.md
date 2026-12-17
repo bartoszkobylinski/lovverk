@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-legemiddelrester-i-næringsmidler-fra-dyr — Change history
 
-_6 events; doc_id `sf-20120530-0512`._
+_7 events; doc_id `sf-20120530-0512`._
+
+## 2026-12-17 — Content updated
+Lines: +7 -6.
+Subject: `update(forskrift): forskrift-om-legemiddelrester-i-næringsmidler-fra-dyr`
+Commit: `89596ae`.
 
 ## 2026-10-01 — Content updated
 Lines: +9 -13.

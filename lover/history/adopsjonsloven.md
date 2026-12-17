@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # adopsjonsloven — Change history
 
-_3 events; doc_id `nl-20170616-048`._
+_4 events; doc_id `nl-20170616-048`._
+
+## 2026-12-17 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): adopsjonsloven`
+Commit: `fdcc2e6`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

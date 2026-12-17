@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261118-2799",
+  "events": [
+    {
+      "commit": "83ae365",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 64,
+      "lines_removed": 62,
+      "path": "forskrifter/forskrift-om-graden-doctor-philosophiae-ved-universitetet-i-agder.md",
+      "subject": "add(forskrift): forskrift-om-graden-doctor-philosophiae-ved-universitetet-i-agder",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

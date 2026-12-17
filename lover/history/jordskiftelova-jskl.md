@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # jordskiftelova-jskl — Change history
 
-_3 events; doc_id `nl-20130621-100`._
+_4 events; doc_id `nl-20130621-100`._
+
+## 2026-12-17 — Content updated
+Lines: +22 -22.
+Subject: `update(lov): jordskiftelova-jskl`
+Commit: `33ba909`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

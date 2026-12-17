@@ -1,0 +1,149 @@
+{
+  "doc_id": "sf-20040601-0922",
+  "events": [
+    {
+      "commit": "ba87448",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 51,
+      "lines_removed": 51,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "update(forskrift): produktforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "8def221",
+      "date": "2026-11-05",
+      "from_path": null,
+      "lines_added": 28,
+      "lines_removed": 28,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "update(forskrift): produktforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "e5dba9d",
+      "date": "2026-09-25",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 9,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "update(forskrift): produktforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "0bd385a",
+      "date": "2026-09-14",
+      "from_path": null,
+      "lines_added": 32,
+      "lines_removed": 32,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "update(forskrift): produktforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "7af31c1",
+      "date": "2026-09-12",
+      "from_path": null,
+      "lines_added": 32,
+      "lines_removed": 32,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "update(forskrift): produktforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "69c81b3",
+      "date": "2026-09-09",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "update(forskrift): produktforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 18,
+      "lines_removed": 7,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "038ff11",
+      "date": "2026-06-26",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "update(forskrift): produktforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "ae1c03f",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "update(forskrift): produktforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "8b8068c",
+      "date": "2026-05-19",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "update(forskrift): produktforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20040601-0922.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/produktforskriften.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 1643,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20040601-0922.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -2,6 +2,16 @@
   "doc_id": "sf-20140626-0877",
   "events": [
     {
+      "commit": "389d143",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "subject": "update(forskrift): aif-forskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

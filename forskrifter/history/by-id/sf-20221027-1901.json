@@ -1,0 +1,193 @@
+{
+  "doc_id": "sf-20221027-1901",
+  "events": [
+    {
+      "commit": "aeebc93",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "29e3971",
+      "date": "2026-11-01",
+      "from_path": null,
+      "lines_added": 20,
+      "lines_removed": 19,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "48832af",
+      "date": "2026-10-25",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "b01f6da",
+      "date": "2026-09-16",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "6010fc5",
+      "date": "2026-09-15",
+      "from_path": null,
+      "lines_added": 77,
+      "lines_removed": 69,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "65d864c",
+      "date": "2026-09-14",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "4a31e71",
+      "date": "2026-09-12",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "34b23d1",
+      "date": "2026-09-04",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 7,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "e40b806",
+      "date": "2026-09-01",
+      "from_path": null,
+      "lines_added": 22,
+      "lines_removed": 21,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "fe05b8e",
+      "date": "2026-08-29",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 4,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "8c17e2e",
+      "date": "2026-08-25",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 3,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "7e6df32",
+      "date": "2026-07-07",
+      "from_path": null,
+      "lines_added": 1962,
+      "lines_removed": 3,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 8,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "8333de9",
+      "date": "2026-05-09",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 2,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "update(forskrift): vareførselsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20221027-1901.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/vareførselsforskriften.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/vareførselsforskriften.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 2423,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20221027-1901.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

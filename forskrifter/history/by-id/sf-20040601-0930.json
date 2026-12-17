@@ -2,6 +2,17 @@
   "doc_id": "sf-20040601-0930",
   "events": [
     {
+      "commit": "e8a02e2",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/avfallsforskriften.md",
+      "subject": "update(forskrift): avfallsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "fe8b842",
       "date": "2026-12-11",
       "from_path": null,

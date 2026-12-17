@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2805",
+  "events": [
+    {
+      "commit": "80cbdaa",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 26,
+      "lines_removed": 29,
+      "path": "forskrifter/forskrift-om-regulering-av-fisket-etter-blåkveite-nord-for-62-n-i-2027.md",
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-blåkveite-nord-for-62-n-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

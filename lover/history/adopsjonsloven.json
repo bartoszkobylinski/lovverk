@@ -2,6 +2,16 @@
   "doc_id": "nl-20170616-048",
   "events": [
     {
+      "commit": "fdcc2e6",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(lov): adopsjonsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

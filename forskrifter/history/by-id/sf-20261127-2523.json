@@ -2,6 +2,17 @@
   "doc_id": "sf-20261127-2523",
   "events": [
     {
+      "commit": "a2ae3f5",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/endr-i-kringkastingsforskriften.md",
+      "subject": "update(forskrift): endr-i-kringkastingsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "ece1241",
       "date": "2026-12-01",
       "from_path": null,

@@ -1,0 +1,50 @@
+{
+  "doc_id": "sf-19990823-0957",
+  "events": [
+    {
+      "commit": "e11b3dc",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 7,
+      "path": "forskrifter/forskrift-om-årsregnskap-for-verdipapirforetak-m-m.md",
+      "subject": "update(forskrift): forskrift-om-årsregnskap-for-verdipapirforetak-m-m",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-årsregnskap-for-verdipapirforetak-m-m.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-19990823-0957.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-årsregnskap-for-verdipapirforetak-m-m.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/forskrift-om-årsregnskap-for-verdipapirforetak-m-m.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 265,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-19990823-0957.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

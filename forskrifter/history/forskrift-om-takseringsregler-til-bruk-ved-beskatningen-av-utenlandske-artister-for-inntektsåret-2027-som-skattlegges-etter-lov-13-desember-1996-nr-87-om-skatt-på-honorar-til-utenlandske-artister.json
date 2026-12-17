@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2795",
+  "events": [
+    {
+      "commit": "f6a97f3",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 16,
+      "lines_removed": 16,
+      "subject": "add(forskrift): forskrift-om-takseringsregler-til-bruk-ved-beskatningen-av-utenlandske-artister-for-inntektsåret-2027-som-skattlegges-etter-lov-13-desember-1996-nr-87-om-skatt-på-honorar-til-utenlandske-artister",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-takseringsregler-til-bruk-ved-beskatningen-av-utenlandske-artister-for-inntektsåret-2027-som-skattlegges-etter-lov-13-desember-1996-nr-87-om-skatt-på-honorar-til-utenlandske-artister"
+}

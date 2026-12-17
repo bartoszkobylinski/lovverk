@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-høyere-yrkesfaglig-utdanning-ved-norges-grønne-fagskole-vea — Change history
 
-_3 events; doc_id `sf-20240612-1347`._
+_4 events; doc_id `sf-20240612-1347`._
+
+## 2026-12-17 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-høyere-yrkesfaglig-utdanning-ved-norges-grønne-fagskole-vea`
+Commit: `8071218`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

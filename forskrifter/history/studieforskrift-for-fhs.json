@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261026-2765",
+  "events": [
+    {
+      "commit": "6a7061b",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 334,
+      "lines_removed": 0,
+      "subject": "add(forskrift): studieforskrift-for-fhs",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "studieforskrift-for-fhs"
+}

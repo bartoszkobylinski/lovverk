@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # vareførselsforskriften — Change history
 
-_16 events; doc_id `sf-20221027-1901`._
+_17 events; doc_id `sf-20221027-1901`._
+
+## 2026-12-17 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): vareførselsforskriften`
+Commit: `aeebc93`.
 
 ## 2026-11-01 — Content updated
 Lines: +20 -19.

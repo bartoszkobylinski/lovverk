@@ -2,6 +2,16 @@
   "doc_id": "sf-20260204-0140",
   "events": [
     {
+      "commit": "65c9fea",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 2,
+      "subject": "update(forskrift): forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

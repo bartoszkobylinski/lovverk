@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2808",
+  "events": [
+    {
+      "commit": "aaefe15",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 140,
+      "lines_removed": 0,
+      "subject": "add(forskrift): forskrift-om-tilskot-til-utvikling-av-pedagogisk-barnehagemateriell-og-læremiddel-utan-marknadsgrunnlag",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-tilskot-til-utvikling-av-pedagogisk-barnehagemateriell-og-læremiddel-utan-marknadsgrunnlag"
+}

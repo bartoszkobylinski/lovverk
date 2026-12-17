@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-eksplosive-varer-svalbard — Change history
 
-_3 events; doc_id `nl-19740614-039`._
+_4 events; doc_id `nl-19740614-039`._
+
+## 2026-12-17 — Content updated
+Lines: +15 -15.
+Subject: `update(lov): lov-om-eksplosive-varer-svalbard`
+Commit: `db9fe09`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

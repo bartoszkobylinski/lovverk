@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261210-2759",
+  "events": [
+    {
+      "commit": "501d4ef",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 37,
+      "lines_removed": 0,
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-studium-og-eksamen-ved-høgskulen-på-vestlandet",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-endring-i-forskrift-om-studium-og-eksamen-ved-høgskulen-på-vestlandet"
+}

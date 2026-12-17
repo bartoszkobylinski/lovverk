@@ -2,6 +2,16 @@
   "doc_id": "sf-20040622-0972",
   "events": [
     {
+      "commit": "a40bc9f",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 4,
+      "subject": "update(forskrift): sikkerhetsforskriften-skip-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "68148dc",
       "date": "2026-12-12",
       "from_path": null,

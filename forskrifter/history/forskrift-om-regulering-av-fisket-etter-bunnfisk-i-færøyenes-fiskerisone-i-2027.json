@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2802",
+  "events": [
+    {
+      "commit": "6a2a8cd",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 18,
+      "lines_removed": 22,
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-bunnfisk-i-færøyenes-fiskerisone-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-regulering-av-fisket-etter-bunnfisk-i-færøyenes-fiskerisone-i-2027"
+}

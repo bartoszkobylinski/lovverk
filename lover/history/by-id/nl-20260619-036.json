@@ -1,0 +1,28 @@
+{
+  "doc_id": "nl-20260619-036",
+  "events": [
+    {
+      "commit": "56d9eab",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "lover/dataforvaltningsloven.md",
+      "subject": "update(lov): dataforvaltningsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "7120b1d",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 178,
+      "lines_removed": 0,
+      "path": "lover/dataforvaltningsloven.md",
+      "subject": "add(lov): dataforvaltningsloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

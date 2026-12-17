@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # fiskesalslagslova — Change history
 
-_3 events; doc_id `nl-20130621-075`._
+_4 events; doc_id `nl-20130621-075`._
+
+## 2026-12-17 — Content updated
+Lines: +10 -10.
+Subject: `update(lov): fiskesalslagslova`
+Commit: `3646a36`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # barnelova — Change history
 
-_4 events; doc_id `nl-20250620-040`._
+_5 events; doc_id `nl-20250620-040`._
+
+## 2026-12-17 — Content updated
+Lines: +2 -2.
+Subject: `update(lov): barnelova`
+Commit: `647ce17`.
 
 ## 2026-10-13 — Content updated
 Lines: +6 -6.

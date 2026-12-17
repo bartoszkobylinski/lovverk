@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261210-2760",
+  "events": [
+    {
+      "commit": "e2d5d04",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 0,
+      "subject": "add(forskrift): endr-i-avfallsforskriften-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-avfallsforskriften-2026"
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # verdipapirfondforskriften — Change history
 
-_3 events; doc_id `sf-20111221-1467`._
+_4 events; doc_id `sf-20111221-1467`._
+
+## 2026-12-17 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): verdipapirfondforskriften`
+Commit: `ff7ea7f`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

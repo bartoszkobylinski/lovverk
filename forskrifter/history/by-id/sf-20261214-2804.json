@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2804",
+  "events": [
+    {
+      "commit": "98c3c23",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 12,
+      "lines_removed": 14,
+      "path": "forskrifter/forskrift-om-regulering-av-fisket-med-fartøy-som-fører-svensk-flagg-i-norges-økonomiske-sone-sør-for-62-n-i-2027.md",
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-med-fartøy-som-fører-svensk-flagg-i-norges-økonomiske-sone-sør-for-62-n-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

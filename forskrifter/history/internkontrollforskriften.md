@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # internkontrollforskriften — Change history
 
-_3 events; doc_id `sf-19961206-1127`._
+_4 events; doc_id `sf-19961206-1127`._
+
+## 2026-12-17 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): internkontrollforskriften`
+Commit: `d2bdb19`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

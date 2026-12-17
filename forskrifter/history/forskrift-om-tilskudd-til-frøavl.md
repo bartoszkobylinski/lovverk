@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tilskudd-til-frøavl — Change history
 
-_3 events; doc_id `sf-20161212-1567`._
+_4 events; doc_id `sf-20161212-1567`._
+
+## 2026-12-17 — Content updated
+Lines: +115 -115.
+Subject: `update(forskrift): forskrift-om-tilskudd-til-frøavl`
+Commit: `b8a960a`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

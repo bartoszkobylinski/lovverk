@@ -2,6 +2,16 @@
   "doc_id": "sf-20180901-1295",
   "events": [
     {
+      "commit": "032c602",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 3,
+      "subject": "update(forskrift): økonomiforskrift-til-privatskolelova",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3ccefbb",
       "date": "2026-05-20",
       "from_path": null,

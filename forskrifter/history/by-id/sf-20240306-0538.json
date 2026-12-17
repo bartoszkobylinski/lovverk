@@ -1,0 +1,116 @@
+{
+  "doc_id": "sf-20240306-0538",
+  "events": [
+    {
+      "commit": "b24885f",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/eu-gjødselvareforskriften.md",
+      "subject": "update(forskrift): eu-gjødselvareforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "185f02c",
+      "date": "2026-11-05",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "forskrifter/eu-gjødselvareforskriften.md",
+      "subject": "update(forskrift): eu-gjødselvareforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "54f70a0",
+      "date": "2026-09-26",
+      "from_path": null,
+      "lines_added": 19,
+      "lines_removed": 15,
+      "path": "forskrifter/eu-gjødselvareforskriften.md",
+      "subject": "update(forskrift): eu-gjødselvareforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "74f8de1",
+      "date": "2026-09-19",
+      "from_path": null,
+      "lines_added": 17,
+      "lines_removed": 10,
+      "path": "forskrifter/eu-gjødselvareforskriften.md",
+      "subject": "update(forskrift): eu-gjødselvareforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "21d0ba0",
+      "date": "2026-09-14",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/eu-gjødselvareforskriften.md",
+      "subject": "update(forskrift): eu-gjødselvareforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "77cfdba",
+      "date": "2026-09-12",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/eu-gjødselvareforskriften.md",
+      "subject": "update(forskrift): eu-gjødselvareforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "9e1ee18",
+      "date": "2026-09-09",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/eu-gjødselvareforskriften.md",
+      "subject": "update(forskrift): eu-gjødselvareforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/eu-gjødselvareforskriften.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20240306-0538.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/eu-gjødselvareforskriften.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/eu-gjødselvareforskriften.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 1985,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20240306-0538.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

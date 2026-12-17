@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # økonomiforskrift-til-privatskolelova — Change history
 
-_4 events; doc_id `sf-20180901-1295`._
+_5 events; doc_id `sf-20180901-1295`._
+
+## 2026-12-17 — Content updated
+Lines: +5 -3.
+Subject: `update(forskrift): økonomiforskrift-til-privatskolelova`
+Commit: `032c602`.
 
 ## 2026-05-20 — Content updated
 Lines: +23 -5.

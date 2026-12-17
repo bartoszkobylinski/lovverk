@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-offentlig-kontroll-lister-over-tredjestater-det-er-tillatt-å-innføre-visse-dyr-og-varer-fra-forordning-eu-2021-405 — Change history
 
-_6 events; doc_id `sf-20210826-2617`._
+_7 events; doc_id `sf-20210826-2617`._
+
+## 2026-12-17 — Content updated
+Lines: +8 -6.
+Subject: `update(forskrift): forskrift-om-offentlig-kontroll-lister-over-tredjestater-det-er-tillatt-å-innføre-visse-dyr-og-varer-fra-forordning-eu-2021-405`
+Commit: `fe4e9a9`.
 
 ## 2026-10-31 — Content updated
 Lines: +5 -5.

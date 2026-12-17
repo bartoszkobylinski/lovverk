@@ -2,6 +2,16 @@
   "doc_id": "sf-20151218-1764",
   "events": [
     {
+      "commit": "71aa6eb",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 2,
+      "subject": "update(forskrift): forskrift-om-konsolidering-mv-i-tverrsektorielle-grupper",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

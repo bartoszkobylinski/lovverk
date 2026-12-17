@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-gebyr-for-uforsikret-motorvogn-mv — Change history
 
-_3 events; doc_id `sf-20180214-0230`._
+_4 events; doc_id `sf-20180214-0230`._
+
+## 2026-12-17 — Content updated
+Lines: +4 -2.
+Subject: `update(forskrift): forskrift-om-gebyr-for-uforsikret-motorvogn-mv`
+Commit: `159fdc8`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

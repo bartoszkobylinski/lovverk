@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # strålevernforskriften — Change history
 
-_9 events; doc_id `sf-20161216-1659`._
+_10 events; doc_id `sf-20161216-1659`._
+
+## 2026-12-17 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): strålevernforskriften`
+Commit: `c031cc7`.
 
 ## 2026-12-09 — Content updated
 Lines: +3 -3.

@@ -2,6 +2,16 @@
   "doc_id": "sf-19990823-0957",
   "events": [
     {
+      "commit": "e11b3dc",
+      "date": "2026-12-17",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 7,
+      "subject": "update(forskrift): forskrift-om-årsregnskap-for-verdipapirforetak-m-m",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,
