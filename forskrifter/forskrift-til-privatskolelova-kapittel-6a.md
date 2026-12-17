@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2021-01-01"
 last_change_in_force: "2026-05-18"
 last_updated: "2022-07-14"
-xml_hash: "e42048fad5cd802d9ffaf61296bb4b6180f021ef43d8d1574c6967b5b17986dc"
+xml_hash: "ca5d5ef2f82588a16280d5d05c8700fdc28b15f749eef386c3039d9dce200452"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -253,6 +253,8 @@ I tillegg til de kravene [regnskapsloven](lov/1998-07-17-56) stiller til regnska
 4. handel med eierne til skolen eller deres nærstående. Spesifiseringen skal vise hvem skolen handler med, hva slags vare eller tjeneste som er kjøpt og totalbeløpene for de ulike varene og tjenestene. Skoler som ikke har hatt handel med eiere eller nærstående, skal spesifisere dette.
 5. tilleggsvirksomhet. Driver skolen tilleggsvirksomhet etter [§ 2-4](forskrift/2020-11-23-2476/§2-4) og [§ 7-1](forskrift/2020-11-23-2476/§7-1), skal det i note til årsregnskapet gi særskilte opplysninger om avdelingsvis fordeling av felleskostnader.
 
+> **Endres** ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
+
 ### § 8-3. Krav til revisor og revisjon
 
 Revisjonen skal utføres av en statsautorisert eller registrert revisor i samsvar med revisorloven.
@@ -266,6 +268,8 @@ Revisor skal sende revisors brev med påpekninger fra regnskapsrevisjonen til Ut
 Hvis revisor sier fra seg revisjonsoppdraget for en skole som en følge av at revisoren har avdekket vesentlige brudd på lov og forskrifter, jf. [revisorloven § 7-1](lov/1999-01-15-2/§7-1), skal revisor uten ugrunnet opphold varsle Utdanningsdirektoratet. Det skal begrunnes hvorfor revisor sier fra seg oppdraget.
 
 Utdanningsdirektoratet kan også kreve andre bekreftelser eller opplysninger av revisor enn de som er nevnt i denne bestemmelsen.
+
+> **Endres** ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
 
 ### § 8-5. Skolen sin informasjonsplikt til revisor
 
