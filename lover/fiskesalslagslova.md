@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-01-01"
 last_change_in_force: "2015-10-01"
 last_updated: "2021-08-25"
-xml_hash: "56534e2d08a4172b10dd2e24bb6a4fd9cd03db5b3089ef8ba8df4d7a90477f05"
+xml_hash: "2d60ef3d1211eebed4ca93b1ba6c874250432b31be447819bc644e633126aca7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,15 +34,15 @@ Lova gjeld førstehandsomsetning av viltlevande marine ressursar, krav til råst
 
 Førstehandsomsetning er omsetning av viltlevande marine ressursar frå den som har hausta dei, og den første omsetninga etter ilandføring dersom fangsten ikkje tidlegare er omsett gjennom eller med godkjenning av eit fiskesalslag. Sal frå eit fiskesalslag er uansett å rekne som førstehandsomsetning.
 
-Viltlevande marine ressursar er fisk, sjøpattedyr med heilt eller delvis tilhald i sjøen, andre marine organismar og plantar med tilhald i sjøen eller på eller under havbotnen. Lova gjeld likevel ikkje hausting og anna utnytting av anadrome laksefiskar slik det er definert i [lakse- og innlandsfiskloven § 5](lov/1992-05-15-47/§5) bokstav a.
+Viltlevande marine ressursar er fisk, sjøpattedyr med heilt eller delvis tilhald i sjøen, andre marine organismar og plantar med tilhald i sjøen eller på eller under havbotnen. Lova gjeld likevel ikkje hausting og anna utnytting av anadrome laksefiskar slik det er definert i [lakse- og innlandsfiskloven § 5 bokstav a](lov/1992-05-15-47/§5/ledd/1/bokstav/a).
 
 ### § 3. Stadleg verkeområde
 
-Lova gjeld på norsk landterritorium unnateke Jan Mayen og Svalbard, i norsk sjøterritorium og indre farvatn, på den norske kontinentalsokkelen og i område oppretta etter [lov 17. desember 1976 nr. 91](lov/1976-12-17-91) om Norges økonomiske sone [§§ 1](lov/1976-12-17-91/§1) og 5.
+Lova gjeld på norsk landterritorium unnateke Jan Mayen og Svalbard, i norsk sjøterritorium og indre farvatn, på den norske kontinentalsokkelen og i område oppretta etter [lov 17. desember 1976 nr. 91 om Norges økonomiske sone §§ 1](lov/1976-12-17-91/§1) og [5](lov/1976-12-17-91/§5).
 
 Kongen kan fastsetje at heile eller delar av lova skal gjelde på norsk landterritorium på Jan Mayen, Svalbard, Peter Is øy og Dronning Maud Land.
 
-For fartøy som fell inn under [deltakerloven](lov/1999-03-26-15), gjeld lova også utanfor områda i første ledd. Departementet kan i forskrift fastsetje at lova skal gjelde for andre fartøy som fell inn under [sjøloven §§ 1](lov/1994-06-24-39/§1) og [4](lov/1994-06-24-39/§4) og lov [12](lov/1994-06-24-39/§12). juni 1987 nr. 48 om norsk internasjonalt skipsregister [§ 1](lov/2013-06-21-75/§1).
+For fartøy som fell inn under [deltakerloven](lov/1999-03-26-15), gjeld lova også utanfor områda i første ledd. Departementet kan i forskrift fastsetje at lova skal gjelde for andre fartøy som fell inn under [sjøloven §§ 1](lov/1994-06-24-39/§1) og [4](lov/1994-06-24-39/§4) og [lov 12. juni 1987 nr. 48 om norsk internasjonalt skipsregister § 1](lov/1987-06-12-48/§1).
 
 Lova gjeld ikkje førstehandsomsetning av viltlevande marine ressursar som er hausta med utanlandsk fartøy når fangsten vert ført til utanlandsk hamn.
 
@@ -198,7 +198,7 @@ Departementet kan fastsetje forskrift om mellombels tilbakehald av fangstverdi.
 
 ### § 22. Straffansvar
 
-Den som med vilje eller aktlaust bryt føresegner eller let vere å etterkome pålegg fastsette i eller etter [§§ 5](lov/2013-06-21-75/§5) andre ledd, 8, 10 tredje ledd, 11 tredje ledd, 13, 14 og 18, vert straffa med bøter eller fengsel i inntil eitt år.
+Den som med vilje eller aktlaust bryt føresegner eller let vere å etterkome pålegg fastsette i eller etter [§§ 5 andre ledd](lov/2013-06-21-75/§5/ledd/2), [8](lov/2013-06-21-75/§8), [10 tredje ledd](lov/2013-06-21-75/§10/ledd/3), [11 tredje ledd](lov/2013-06-21-75/§11/ledd/3), [13](lov/2013-06-21-75/§13), [14](lov/2013-06-21-75/§14) og [18](lov/2013-06-21-75/§18), vert straffa med bøter eller fengsel i inntil eitt år.
 
 Grovt brot på føresegnene etter første ledd, som er gjort med grov aktløyse eller med vilje, kan straffast med fengsel i inntil seks år. Ved vurderinga av om brotet er grovt, skal det særleg leggjast vekt på om den økonomiske eller potensielle økonomiske verdien av brotet er stor, om brotet har skjedd systematisk og over tid, om brotet er grenseoverskridande og om brotet har skjedd som ledd i organisert verksemd.
 
@@ -210,7 +210,7 @@ Fartøyføraren kan vedta førelegg på vegner av oppdragsgjevaren. Oppdragsgjev
 
 ### § 23. Inndraging
 
-Ved brot på føresegner etter [§ 22](lov/2013-06-21-75/§22) første ledd kan fangsten inndragast. Det same gjeld reiskapar, gjenstandar, eigedomar, anlegg eller fartøy som er brukte ved lovbrotet. Dette gjeld utan omsyn til kven som er eigar. I staden for tingen kan verdien heilt eller delvis inndragast hos den skuldige eller den det er handla på vegner av, eller hos eigaren.
+Ved brot på føresegner etter [§ 22 første ledd](lov/2013-06-21-75/§22/ledd/1) kan fangsten inndragast. Det same gjeld reiskapar, gjenstandar, eigedomar, anlegg eller fartøy som er brukte ved lovbrotet. Dette gjeld utan omsyn til kven som er eigar. I staden for tingen kan verdien heilt eller delvis inndragast hos den skuldige eller den det er handla på vegner av, eller hos eigaren.
 
 Det kan fastsetjast at panterett og andre rettar i ting som vert inndregne, heilt eller delvis fell bort. Føresegnene i [straffeloven § 74](lov/2005-05-20-28/§74) gjeld tilsvarande.
 
@@ -222,15 +222,15 @@ Når lovleg og ulovleg fangst er blanda saman, kan heile fangsten inndragast.
 
 ### § 24. Iverksetjing
 
-Lova gjeld frå den tid Kongen fastset.[^1] Frå same tid vert [lov 14. desember 1951 nr. 3](lov/1951-12-14-3) om omsetning av råfisk oppheva.
+Lova gjeld frå den tid Kongen fastset.[^1] Frå same tid vert [lov 14. desember 1951 nr. 3 om omsetning av råfisk](lov/1951-12-14-3) oppheva.
 
-Forskrifter og enkeltvedtak som er fastsette i eller i medhald av [lov 14. desember 1951 nr. 3](lov/1951-12-14-3) om omsetning av råfisk, gjeld framleis inntil dei vert oppheva.
+Forskrifter og enkeltvedtak som er fastsette i eller i medhald av [lov 14. desember 1951 nr. 3 om omsetning av råfisk](lov/1951-12-14-3), gjeld framleis inntil dei vert oppheva.
 
 1 Frå 1 jan 2014 iflg. [res. 21 juni 2013 nr. 726](forskrift/2013-06-21-726).
 
 ### § 25. Overgangsregel
 
-Fiskesalslag som har godkjende vedtekter etter [lov 14. desember 1951 nr. 3](lov/1951-12-14-3) om omsetning av råfisk, kan utan ny godkjenning halde fram med verksemda i inntil to år etter at lova her vert sett i verk.
+Fiskesalslag som har godkjende vedtekter etter [lov 14. desember 1951 nr. 3 om omsetning av råfisk](lov/1951-12-14-3), kan utan ny godkjenning halde fram med verksemda i inntil to år etter at lova her vert sett i verk.
 
 ### § 26. Endringar i andre lover
 
