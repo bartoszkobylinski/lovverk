@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2018-03-01"
 last_change_in_force: "2022-09-12"
 last_updated: null
-xml_hash: "4d40aeea61785d2f96186c3b285978b0a070f22c652838a3723906e9ffd5f407"
+xml_hash: "781ed1eedc63ebabf061273b776f8a594e5e8cf1d087e82ce5c9e81384738d49"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -103,6 +103,8 @@ Utgifter ved innkreving av gebyr skal betales av den som har plikt til å betale
 ## § 11. Bruk av gebyrinntekter
 
 Inntektene fra gebyret skal tilfalle Trafikkforsikringsforeningen og skal utelukkende brukes til å dekke Trafikkforsikringsforeningens drifts- og inndrivingskostnader, kostnader for skader som forårsakes av uforsikrede motorvogner, kostnader for skader som forårsakes av uidentifiserte motorvogner, og avgifter til staten.
+
+> **Endres** ved forskrift [11 sep 2026 nr. 2749](forskrift/2026-09-11-2749) (i kraft 1 jan 2027).
 
 ## § 12. Ikrafttredelse
 
