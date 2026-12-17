@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2000-01-01"
 last_change_in_force: "2024-01-01"
 last_updated: "2021-07-07"
-xml_hash: "bb04f89af401c15ebc829e0b178a37f280a048bf539b35a87f5c02f30b7bd69a"
+xml_hash: "af89fbf84a6ead856e5d03dbe719a9170d37ffb58efbe255e6392c60db076735"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -88,7 +88,7 @@ Det kan fastsettes i selskapsavtalen at visse arter saker som ellers vil høre u
 
 Representantskapets leder innkaller til møte i representantskapet når det er nødvendig for behandling av en sak som etter loven her eller selskapsavtalen skal behandles av representantskapet, og når det ellers er nødvendig for behandling av en bestemt sak. Representantskapets leder plikter å innkalle representantskapet til møte når styret, revisor, minst en av deltakerne eller minst en tredel av representanskapets medlemmer krever det for behandling av en bestemt angitt sak.
 
-Møter i representantskapet i et interkommunalt selskap som er omfattet av [offentleglova](lov/2006-05-19-16), skal kunngjøres på en hensiktsmessig måte, også hvis det antas at møte vil bli helt eller delvis lukket etter [§ 8 a](lov/2006-05-19-16/§8a) første ledd.
+Møter i representantskapet i et interkommunalt selskap som er omfattet av [offentleglova](lov/2006-05-19-16), skal kunngjøres på en hensiktsmessig måte, også hvis det antas at møte vil bli helt eller delvis lukket etter [§ 8 a første ledd](lov/1999-01-29-6/§8a/ledd/1).
 
 Innkallingen til et representantskapsmøte skal skje med minst fire ukers varsel og skal inneholde sakliste. De enkelte deltakerne skal med samme frist varsles om innkallingen og saklisten.
 
@@ -110,7 +110,7 @@ Representantskapet kan treffe vedtak om at møter kan gjennomføres som fjernmø
 
 Hver representant har én stemme med mindre annet er fastsatt i selskapsavtalen. Representantskapet er beslutningsdyktig når minst halvdelen av medlemmene er til stede, og disse representerer minst to tredeler av stemmene.
 
-Saker som ikke er meddelt representantene etter de regler som gjelder for innkalling, kan ikke behandles av representantskapet med mindre samtlige representanter samtykker. Foruten de som har rett til å kreve representantskapet innkalt etter [§ 8](lov/1999-01-29-6/§8) første ledd annet punktum, kan styrets leder og daglig leder foreslå en sak tatt opp til behandling etter første punktum.
+Saker som ikke er meddelt representantene etter de regler som gjelder for innkalling, kan ikke behandles av representantskapet med mindre samtlige representanter samtykker. Foruten de som har rett til å kreve representantskapet innkalt etter [§ 8 første ledd annet punktum](lov/1999-01-29-6/§8/ledd/1/setning/2), kan styrets leder og daglig leder foreslå en sak tatt opp til behandling etter første punktum.
 
 Representantskapsmøtet ledes av leder eller, i dennes fravær, av nestleder. Dersom ingen av disse er til stede, velges en møteleder.
 
@@ -144,7 +144,7 @@ Styremedlemmene velges for to år med mindre annet er avtalt. Valgperioden kan i
 
 Når særlige forhold foreligger, har et styremedlem rett til å tre tilbake før valgperioden er ute. Om tilbaketreden skal det gis rimelig forhåndsvarsel til styret og til representantskapet.
 
-I selskap som har 30 eller færre ansatte, har representanter for de ansatte i selskapet tilsvarende møterett i styret som etter [kommuneloven § 13-4](lov/2018-06-22-83/§13-4) første ledd.
+I selskap som har 30 eller færre ansatte, har representanter for de ansatte i selskapet tilsvarende møterett i styret som etter [kommuneloven § 13-4 første ledd](lov/2018-06-22-83/§13-4/ledd/1).
 
 I selskap som har flere enn 30 ansatte, kan et flertall av de ansatte kreve at ett styremedlem og en observatør med varamedlemmer velges av og blant de ansatte.
 
@@ -170,7 +170,7 @@ Styret er beslutningsdyktig når minst halvparten av medlemmene er tilstede.
 
 Styremøtet ledes av leder eller, i dennes fravær, av nestleder. Dersom ingen av disse er til stede, velges en møteleder.
 
-Styret kan treffe vedtak om at møter kan gjennomføres som fjernmøter i samsvar med reglene i [§ 8 a](lov/1999-01-29-6/§8a) andre ledd. Kravene som ellers gjelder for styremøter, gjelder også for fjernmøter.
+Styret kan treffe vedtak om at møter kan gjennomføres som fjernmøter i samsvar med reglene i [§ 8 a andre ledd](lov/1999-01-29-6/§8a/ledd/2). Kravene som ellers gjelder for styremøter, gjelder også for fjernmøter.
 
 Som styrets beslutning gjelder det som flertallet av de møtende har stemt for dersom ikke annet er fastsatt i selskapsavtalen. De som stemmer for et forslag, må likevel utgjøre mer enn en tredel av samtlige styremedlemmer for at forslaget skal anses som vedtatt. Ved stemmelikhet er møtelederens stemme avgjørende.
 
@@ -225,7 +225,7 @@ Daglig leder representerer selskapet utad i saker som faller inn under dennes my
 
 ## § 17. Overskridelse av representasjonsretten
 
-Bestemmelse om signaturrett som nevnt i [§ 16](lov/1999-01-29-6/§16) annet ledd kan bare gjøres gjeldende overfor en tredjeperson når opplysning om beslutningen er registrert i Foretaksregisteret eller når tredjepersonen kjente eller burde kjent begrensningen.
+Bestemmelse om signaturrett som nevnt i [§ 16 annet ledd](lov/1999-01-29-6/§16/ledd/2) kan bare gjøres gjeldende overfor en tredjeperson når opplysning om beslutningen er registrert i Foretaksregisteret eller når tredjepersonen kjente eller burde kjent begrensningen.
 
 Har noen som representerer selskapet utad ved handling på vegne av selskapet overskredet sin myndighet, er handlingen ikke bindende for selskapet dersom medkontrahenten innså eller burde innsett at myndigheten ble overskredet, og det derfor ville stride mot redelighet og god tro å gjøre rett etter handlingen gjeldende.
 
@@ -259,7 +259,7 @@ Vedtaket om årsbudsjett skal angi hvor mye lån som skal tas opp i budsjettåre
 
 1. være realistiske, fullstendige og oversiktlige
 2. settes opp i balanse slik at all bruk av midler i budsjettåret har dekning i årets tilgang på midler
-3. dekke inn negativ egenkapital i årsregnskapet etter [§ 27](lov/1999-01-29-6/§27) femte ledd tredje punktum.
+3. dekke inn negativ egenkapital i årsregnskapet etter [§ 27 femte ledd tredje punktum](lov/1999-01-29-6/§27/ledd/5/setning/3).
 
 Økonomiplanen, årsbudsjettet og årsregnskapet skal stilles opp på samme måte.
 
@@ -309,7 +309,7 @@ Selskapet skal forvalte finansielle midler og gjeld på en måte som ikke inneb�
 
 ## § 23. Utlegg, arrest, konkurs m.v.
 
-Selskapets eiendeler kan ikke være gjenstand for utlegg eller arrest. Konkurs og gjeldsforhandling etter [lov av 8. juni 1984 nr. 58](lov/1984-06-08-58) om gjeldsforhandling og konkurs kan ikke åpnes i selskapet.
+Selskapets eiendeler kan ikke være gjenstand for utlegg eller arrest. Konkurs og gjeldsforhandling etter [lov av 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs](lov/1984-06-08-58) kan ikke åpnes i selskapet.
 
 > **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
@@ -345,7 +345,7 @@ Selskapet har regnskapsplikt etter [regnskapsloven](lov/1998-07-17-56). Årsbere
 1. vesentlige beløpsmessige avvik mellom årsbudsjettet og årsregnskapet og vesentlige avvik fra representantskapets premisser for bruken av de økonomiske rammene
 2. selskapets måloppnåelse og andre ikke-økonomiske forhold som er av vesentlig betydning for deltakerne eller innbyggerne.
 
-Det kan bestemmes i selskapsavtalen at selskapet i stedet skal utarbeide årsregnskap og årsberetning etter [kommuneloven § 14-6](lov/2018-06-22-83/§14-6) andre til fjerde ledd og [§ 14-7](lov/2018-06-22-83/§14-7) andre ledd.
+Det kan bestemmes i selskapsavtalen at selskapet i stedet skal utarbeide årsregnskap og årsberetning etter [kommuneloven § 14-6 andre](lov/2018-06-22-83/§14-6/ledd/2) til [fjerde ledd](lov/2018-06-22-83/§14-6/ledd/4) og [§ 14-7 andre ledd](lov/2018-06-22-83/§14-7/ledd/2).
 
 Selskapet har bokføringsplikt etter [bokføringsloven](lov/2004-11-19-73).
 
@@ -381,7 +381,7 @@ Hvor utløsning er krevd etter annet ledd, fastsettes utløsningssummen til ande
 
 Er deltakerens andel negativ, er dette deltakerens tap som skal innbetales, om ikke annet er avtalt.
 
-Den uttredende deltaker fortsetter å hefte overfor kreditorene for sin andel av selskapsforpliktelsene på uttredelsestidspunktet inntil den uttredende deltaker må anses for å være fritatt av kreditor, jf. [§ 26](lov/1999-01-29-6/§26) fjerde ledd som gjelder tilsvarende ved uttreden. For deltaker som må innfri andel av selskapsforpliktelser etter uttreden, gjelder [§ 3](lov/1999-01-29-6/§3) siste ledd tilsvarende.
+Den uttredende deltaker fortsetter å hefte overfor kreditorene for sin andel av selskapsforpliktelsene på uttredelsestidspunktet inntil den uttredende deltaker må anses for å være fritatt av kreditor, jf. [§ 26 fjerde ledd](lov/1999-01-29-6/§26/ledd/4) som gjelder tilsvarende ved uttreden. For deltaker som må innfri andel av selskapsforpliktelser etter uttreden, gjelder [§ 3](lov/1999-01-29-6/§3) siste ledd tilsvarende.
 
 > Endret ved lov [2 juni 2023 nr. 22](lov/2023-06-02-22) (i kraft 1 juli 2023 iflg. [res. 2 juni 2023 nr. 769](forskrift/2023-06-02-769)).
 
@@ -391,9 +391,9 @@ Dersom en deltaker vesentlig misligholder sine forpliktelser i selskapsforholdet
 
 Deltakere som det er truffet vedtak om betalingsinnstilling for, jf. [kommuneloven § 29-2](lov/2018-06-22-83/§29-2), kan så lenge betalingsinnstillingen er i kraft, ikke utelukkes på grunn av mislighold av betalingsforpliktelser overfor selskapet.
 
-Den deltaker som utelukkes, har krav på utløsning i selskapet etter reglene i [§ 30](lov/1999-01-29-6/§30) tredje ledd. Verdien av deltakerens andel skal i tilfelle fastsettes på grunnlag av selskapets nettoverdi umiddelbart før det forhold oppsto som førte til krav om utelukkelse. Er andelens verdi negativ, er dette deltakerens tapsandel som skal innbetales. Bestemmelsen i dette ledd kan fravikes ved avtale.
+Den deltaker som utelukkes, har krav på utløsning i selskapet etter reglene i [§ 30 tredje ledd](lov/1999-01-29-6/§30/ledd/3). Verdien av deltakerens andel skal i tilfelle fastsettes på grunnlag av selskapets nettoverdi umiddelbart før det forhold oppsto som førte til krav om utelukkelse. Er andelens verdi negativ, er dette deltakerens tapsandel som skal innbetales. Bestemmelsen i dette ledd kan fravikes ved avtale.
 
-Den utelukkede deltaker fortsetter å hefte for sin andel av forpliktelser som påhviler selskapet på det tidspunkt kravet om utelukkelse ble reist, inntil deltakeren eventuelt er fritatt eller kan anses fritatt av kreditor, jf. [§ 26](lov/1999-01-29-6/§26) fjerde ledd som får tilsvarende anvendelse.
+Den utelukkede deltaker fortsetter å hefte for sin andel av forpliktelser som påhviler selskapet på det tidspunkt kravet om utelukkelse ble reist, inntil deltakeren eventuelt er fritatt eller kan anses fritatt av kreditor, jf. [§ 26 fjerde ledd](lov/1999-01-29-6/§26/ledd/4) som får tilsvarende anvendelse.
 
 > Endret ved lover [22 juni 2018 nr. 83](lov/2018-06-22-83) (ikr. 1 nov 2019 iflg. [res. 25 juni 2019 nr. 879](forskrift/2019-06-25-879)), [2 juni 2023 nr. 22](lov/2023-06-02-22) (i kraft 1 juli 2023 iflg. [res. 2 juni 2023 nr. 769](forskrift/2023-06-02-769)).
 
@@ -431,7 +431,7 @@ Avviklingsstyret skal oppta fortegnelse over selskapets eiendeler og forpliktels
 
 Selskapets virksomhet kan fortsettes i den utstrekning avviklingsstyret finner det hensiktsmessig.
 
-Selskapets midler skal omgjøres i penger om ikke samtlige deltakere er enige om naturaldeling eller annet følger av bestemmelse departementet har fastsatt for avviklingen, jf. [§ 32](lov/1999-01-29-6/§32) tredje ledd.
+Selskapets midler skal omgjøres i penger om ikke samtlige deltakere er enige om naturaldeling eller annet følger av bestemmelse departementet har fastsatt for avviklingen, jf. [§ 32 tredje ledd](lov/1999-01-29-6/§32/ledd/3).
 
 Dersom midlene skal omgjøres i penger, kan den enkelte deltaker kreve at tingretten avgjør hvordan dette skal skje. Rettens avgjørelse treffes ved kjennelse som kan ankes.
 
@@ -449,11 +449,11 @@ Dersom det er avsatt midler til dekning av fremtidige forpliktelser, bestemmer a
 
 ## § 36. Deltakernes ansvar etter avvikling
 
-Dersom det er avsatt midler til dekning av selskapets forpliktelser, jf. [§ 34](lov/1999-01-29-6/§34) femte ledd, skal kreditor først søke dekning av disse midler. Overfor kreditor som ikke har fått dekning, har deltakerne samme ansvar som tidligere. Bestemmelsen i [§ 3](lov/1999-01-29-6/§3) annet og tredje ledd gjelder tilsvarende.
+Dersom det er avsatt midler til dekning av selskapets forpliktelser, jf. [§ 34 femte ledd](lov/1999-01-29-6/§34/ledd/5), skal kreditor først søke dekning av disse midler. Overfor kreditor som ikke har fått dekning, har deltakerne samme ansvar som tidligere. Bestemmelsen i [§ 3 annet](lov/1999-01-29-6/§3/ledd/2) og [tredje ledd](lov/1999-01-29-6/§3/ledd/3) gjelder tilsvarende.
 
 ## § 37. Foreldelse
 
-Alle krav foreldes etter senest 3 år regnet fra det tidspunkt da selskapets avvikling ble registrert i Foretaksregisteret, jf. [§ 34](lov/1999-01-29-6/§34) syvende ledd. Bestemmelsen i første punktum gjelder bare krav som forfaller før utløpet av denne foreldelsesfristen. Slike krav foreldes likevel ikke før seks måneder etter forfall.
+Alle krav foreldes etter senest 3 år regnet fra det tidspunkt da selskapets avvikling ble registrert i Foretaksregisteret, jf. [§ 34 syvende ledd](lov/1999-01-29-6/§34/ledd/7). Bestemmelsen i første punktum gjelder bare krav som forfaller før utløpet av denne foreldelsesfristen. Slike krav foreldes likevel ikke før seks måneder etter forfall.
 
 ## § 38. Erstatningsansvar
 
