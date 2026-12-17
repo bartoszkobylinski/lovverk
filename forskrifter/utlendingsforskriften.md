@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2010-01-01"
 last_change_in_force: "2026-11-16"
 last_updated: "2026-11-10"
-xml_hash: "27f28884a48bd300900e550aeeef64bfc98adcf3665b2ae283c131802fc3df18"
+xml_hash: "608ef0ce90d3b7389329d030bf2efc6a48af91cd8231069153009eead42cbc34"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-12T19:21:19.291181+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -166,9 +166,7 @@ I stedet for pass, jf. lovens § 8, kan godtas gyldig legitimasjonsdokument utst
 
 For militærpersonell som tilhører medlemsstat i NATO, herunder militærpersonell tilknyttet et alliert hovedkvarter på tjenesteoppdrag, kan det i stedet for pass godtas personlig identitetskort sammen med individuell eller kollektiv reiseordre. Identitetskortet må være utstedt av senderstaten og inneholde fotografi av innehaveren og opplysninger om navn, fødselsdato, grad og eventuelt tjenestenummer. Reiseordren må være utstedt av vedkommende myndighet i senderstaten eller i NATO og bekrefte enkeltpersonens eller gruppens status som medlem eller som medlemmer av en styrke, og den reise det er gitt ordre om.
 
-> Endret ved forskrift [27 feb 2023 nr. 258](forskrift/2023-02-27-258).
-
-> **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrift [27 feb 2023 nr. 258](forskrift/2023-02-27-258). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 1-8. Særregler om visum
 
@@ -554,7 +552,7 @@ Reglene i [§ 3-9](forskrift/2009-10-15-1286/§3-9) annet ledd om innreisefrist 
 
 Utlendingsdirektoratet kan gi nærmere retningslinjer.
 
-> Endret ved [forskrifter 5 juli 2012 nr. 738](forskrift/2012-07-05-738) (i kraft 15 aug 2012), [4 jan 2013 nr. 11](forskrift/2013-01-04-11) (i kraft 15 jan 2013), [11 juni 2021 nr. 1926](forskrift/2021-06-11-1926) (i kraft 1 juli 2021).
+> Endret ved [forskrifter 5 juli 2012 nr. 738](forskrift/2012-07-05-738) (i kraft 15 aug 2012), [4 jan 2013 nr. 11](forskrift/2013-01-04-11) (i kraft 15 jan 2013), [11 juni 2021 nr. 1926](forskrift/2021-06-11-1926) (i kraft 1 juli 2021). **Endres** ved forskrift [14 des 2026 nr. 2807](forskrift/2026-12-14-2807) (i kraft 1 feb 2027).
 
 ### Lovens § 13. Vedtaksmyndighet og utstedelse av visum
 
