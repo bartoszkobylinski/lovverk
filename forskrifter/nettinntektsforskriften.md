@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-02-01"
 last_change_in_force: "2026-09-01"
 last_updated: null
-xml_hash: "534d48cee64d34fff6a583e1c7d5a9d656d6e0bf6f47805e7e05092da52a0318"
+xml_hash: "464be2709f1649da293fe25f969929cbbfd35ba848ed0588b64e34ee764bbefb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-11T20:32:23.433448+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -214,6 +214,8 @@ Avbruddskostnader som følge av systemvernutløsning som kompenseres økonomisk 
 Avbruddskostnader som følge av rasjonering, jf. [energiloven § 6-2](lov/1990-06-29-50/§6-2), inngår ikke i KILE-ordningen, men skal fremkomme i nettselskapets rapportering til Reguleringsmyndigheten for energi.
 
 Hvem som er ansvarlig og berørt konsesjonær ved avbrutt effekt, ikke levert energi og KILE er definert i [forskrift 30. november 2004 nr. 1557 om leveringskvalitet i kraftsystemet § 2A-3](forskrift/2004-11-30-1557/§2A-3).
+
+> **Endres** ved forskrift [11 des 2026 nr. 2791](forskrift/2026-12-11-2791) (i kraft 1 jan 2027).
 
 ### § 4-2. Avbruddskostnader
 
