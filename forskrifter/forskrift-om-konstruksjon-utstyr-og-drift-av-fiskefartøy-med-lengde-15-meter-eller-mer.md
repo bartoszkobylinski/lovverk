@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2000-07-01"
 last_change_in_force: "2026-11-25"
 last_updated: "2012-05-01"
-xml_hash: "823f471d1523e7e906e5b1bb786cc10573218f39b7c946a174832553452f8b39"
+xml_hash: "325592152706bb1380b38a574a4f897c221747f7264263719172c540be35d4d8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -584,7 +584,7 @@ Med hensyn til plassering av innredning vises til kravene i [kapittel 11](forskr
 
 (5) Hydraulisk manøvrerbart opphengningsarrangement for kraftblokk skal være slik anordnet at svikt i oljetilførsel, slangebrudd, e.l. ikke forårsaker at arrangementet faller ned på en ukontrollert måte.
 
-> Endret ved [forskrift 28 nov 2008 nr. 1318](forskrift/2008-11-28-1318) (i kraft 1 jan 2009).
+> Endret ved [forskrift 28 nov 2008 nr. 1318](forskrift/2008-11-28-1318) (i kraft 1 jan 2009). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 1 Se [§ 6-4](forskrift/2000-06-13-660/§6-4) femte ledd.
 
@@ -592,7 +592,7 @@ Med hensyn til plassering av innredning vises til kravene i [kapittel 11](forskr
 
 Bygging, installasjon og drift av personheis og kombinert vare- og personheis skal være i samsvar med regler fra et anerkjent klassifikasjonsselskap, men minst tilsvare kravene som nærmere angitt i vedlegg 2. Kontroll og utstedelse av dokumentasjon skal foretas av kvalifisert person i henhold til [§ 6-7](forskrift/2000-06-13-660/§6-7) fjerde ledd. Rene vareheiser skal tilfredsstille [forskrift av 17. januar 1978 nr. 4](forskrift/1978-01-17-4) om laste- og losseinnretninger på skip.
 
-> Endret ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021).
+> Endret ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021). **Oppheves** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Stabilitet og tilhørende sjødyktighet
 
@@ -2494,7 +2494,7 @@ For besetningens sikkerhet skal det anordnes trappeoppganger og leidere av tilst
 1. Heisanlegg skal holdes i god stand. Skipsføreren eller rederiet skal sørge for at en kvalifisert person årlig utfører heiskontroll i henhold til [§ 2-21](forskrift/2000-06-13-660/§2-21). Etter kontrollen skal kvalifisert person utstede et dokument som bekrefter at kontrollen er utført. Dette dokumentet skal være anbrakt i heisstolen.
 2. Med kvalifisert person menes her en person med kvalifikasjoner til å foreta beregninger, konstruksjon, kontroll, prøving og sertifisering av personheis og kombinert vare- og personheis som blir installert på fartøy.
 
-> Endret ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021).
+> Endret ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 6-8. Krav til opphengningsarrangement for fallrep mv.
 
@@ -4838,7 +4838,7 @@ Vedlegget gjengis ikke her, men kan anskaffes ved henvendelse til Sjøfartsdirek
 
 \* International Code for Application of Fire Test Procedure.
 
-> Tilføyd ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021), endret ved forskrift [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372).
+> Tilføyd ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021), endret ved forskrift [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## Vedlegg 3. Funksjonskrav for brovaktalarm
 
