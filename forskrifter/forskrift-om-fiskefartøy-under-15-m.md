@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-01-01"
 last_change_in_force: "2025-06-26"
 last_updated: "2023-09-06"
-xml_hash: "2792347de68ac9a936a566db4ea4543d8ae531dadf799148728687efc399df60"
+xml_hash: "4e1f6a9effac236ee28af017a3718b6e320f5a5f8a908f2cf33e2563b9c62b2f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -50,7 +50,7 @@ I denne forskrift betyr:
 
    brukt sammen eller enkeltvis.
 
-> Endret ved [forskrifter 20 des 2017 nr. 2379](forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022).
+> Endret ved [forskrifter 20 des 2017 nr. 2379](forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## 2. Konstruksjon
 
@@ -85,7 +85,7 @@ I denne forskrift betyr:
 5. Tau skal ha en sikkerhetsfaktor mot brudd på 7.
 6. Tau kan brukes som mantel/heisetau når dette er spesifisert av kranprodusenten. Tau skal være egnet til formålet og følge leverandørens retningslinjer for bruk og kassering.
 
-> Endret ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022).
+> Endret ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 5. Krav til lasterom for føring av fisk i vann og i bulk
 
@@ -105,7 +105,7 @@ I denne forskrift betyr:
 
 (4) På arrangement installert etter 1. januar 2023 skal hydraulisk manøvrerbart opphengningsarrangement for kraftblokk være slik anordnet at svikt i oljetilførsel, slangebrudd e.l. ikke forårsaker at arrangementet faller ned på en ukontrollert måte.
 
-> Tilføyd ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022).
+> Tilføyd ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 6. Skansekledninger, rekkverk og beskyttelsesanordninger
 
@@ -1135,7 +1135,7 @@ Alle fartøy med største lengde 10,67 til 15 meter skal
 
 (2) Det skal gjennomføres et årlig ettersyn av løfteutstyret. Det årlige ettersynet skal omfatte funksjonstest og visuell kontroll for å avdekke strekk, slitasje, tæring, brudd og sprekkdannelser mv. Det årlige ettersynet kan gjennomføres av verksted, godkjent foretak eller annen virksomhet, eller av person med kompetanse til å utføre dette.
 
-> Tilføyd ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022).
+> Tilføyd ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Oppheves** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 100. Kontroll av det elektriske anlegget ved akseptert elektroforetak
 
@@ -1178,7 +1178,7 @@ Ved bygging eller ombygging av fartøy med største lengde 8 til 15 meter skal t
 
 (8) Dokumentasjon for trykkprøving/tetthetsprøving av redningsdrakt skal oppbevares om bord.
 
-> Endret ved [forskrifter 4 mai 2015 nr. 445](forskrift/2015-05-04-445) (i kraft 6 mai 2015), [26 okt 2020 nr. 2142](forskrift/2020-10-26-2142), [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022).
+> Endret ved [forskrifter 4 mai 2015 nr. 445](forskrift/2015-05-04-445) (i kraft 6 mai 2015), [26 okt 2020 nr. 2142](forskrift/2020-10-26-2142), [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## 10. Avsluttende bestemmelser
 
@@ -1253,7 +1253,7 @@ EPIRB uten innebygd posisjonsangivelse, som er anskaffet før dato 1. juli 2014 
 
 ## Vedlegg 2. Liste over dokumentasjon som skal oppbevares om bord på fartøyet
 
-> Endret ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022).
+> Endret ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 (Se også kapittel 8 for dokumentasjon av radioutstyr.)
 
