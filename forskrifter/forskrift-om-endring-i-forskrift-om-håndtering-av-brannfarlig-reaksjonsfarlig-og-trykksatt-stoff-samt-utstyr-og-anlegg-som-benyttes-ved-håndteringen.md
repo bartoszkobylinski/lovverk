@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: "2026-02-20"
 last_updated: null
-xml_hash: "02ad49ebb4b73e113711cea3c959bac27ef74a4392dcc82e8efafe21bb6afc7b"
+xml_hash: "8377eb0829030f5f69395135b68fd54a0999544f50c8e6df1efe78c0cde2b14f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -374,6 +374,8 @@ Alkoholholdig drikk etter [lov 2. juni 1989 nr. 27](lov/1989-06-02-27) om alkoho
 | Giftig stoff med innåndingsfare av gass, damp, støv eller tåke kategori 2 | Stoffer med fareklasse akutt giftighet kategori 2, med faresetning H330 |
 | Giftig stoff med innåndingsfare av gass, damp, støv eller tåke kategori 3 | Stoffer med fareklasse akutt giftighet kategori 3, med faresetning H331 |
 
+> **Endres** ved forskrift [13 des 2026 nr. 2800](forskrift/2026-12-13-2800) (i kraft 1 jan 2027).
+
 Vedlegg 2 skal lyde:
 
 Dersom et farlig stoff har flere klassifiseringer, skal klassifiseringen med lavest innmeldingsgrense velges for innmelding.
@@ -422,6 +424,8 @@ Dersom et farlig stoff har flere klassifiseringer, skal klassifiseringen med lav
 | Giftig stoff med innåndingsfare av gass, damp, støv eller tåke kategori 2 og 3, flytende | 6,0 m3 |
 
 \* Kriterium for innmelding av kjelanlegg: Gjelder kjeler som er beregnet for produksjon av damp eller hetvann med temperatur over 110 °C, og hvor produktet av trykk i bar og volum i liter er større enn 3 000 og hvor trykket er større enn 0,5 bar overtrykk og volumet er større enn 100 liter.
+
+> **Endres** ved forskrift [13 des 2026 nr. 2800](forskrift/2026-12-13-2800) (i kraft 1 jan 2027).
 
 ## II
 
