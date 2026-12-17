@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1977-04-01"
 last_change_in_force: "2015-10-01"
 last_updated: "2021-08-24"
-xml_hash: "4b60744ecd3f326d15d15fd0ead5dacd53312d06413bbd1522b71a354f1cc7d8"
+xml_hash: "4ed466d4daea8080827d9dff63f9975f638d96c9b9961aa6aa161e0e154380aa"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -64,7 +64,7 @@ Kongen kan fastsette at loven ikke skal gjelde eksplosiv vare som er bestemt til
 
 ### § 3. Godkjenning av eksplosiv vare.
 
-Det er forbudt å eie eller inneha eksplosiv vare som ikke er godkjent av departementet. Forbudet gjelder likevel ikke mindre mengder eksplosiv vare til forsøk som nevnt i §[§ 17](lov/1974-06-14-39/§17) og [18](lov/1974-06-14-39/§18).
+Det er forbudt å eie eller inneha eksplosiv vare som ikke er godkjent av departementet. Forbudet gjelder likevel ikke mindre mengder eksplosiv vare til forsøk som nevnt i [§§ 17](lov/1974-06-14-39/§17) og [18](lov/1974-06-14-39/§18).
 
 Ved vurderingen av om eksplosiv vare skal godkjennes, skal departementet i tillegg til sikkerhetsmessige hensyn blant annet legge vekt på varens nytteverdi og hensynet til den alminnelige orden.
 
@@ -252,7 +252,7 @@ Den som har tillatelse til å tilvirke eksplosiv vare for salg, kan i forsøksø
 
 I laboratorium på universitet, høgskole, vidaregåande skole som nevnt i [lov 17. juli 1998 nr. 61 om grunnskolen og den vidaregåande opplæringa](lov/1998-07-17-61) og på forskningsanstalt som tilhører staten eller som har statsstøtte, kan tilvirkes eksplosiv vare, derunder eksplosiv vare som ikke er godkjent etter [§ 3](lov/1974-06-14-39/§3), i den utstrekning som trenges til laboratoriemessige forsøk hvis tilvirkingen kan skje på betryggende måte. Tilvirkingen skal skje under ledelse og tilsyn av kyndig lærer eller forsker. Eksplosiv vare som ikke går med til forsøket, skal snarest mulig gjøres uskadelig.
 
-Den som etter [lov av 9 juni 1961 nr. 1](lov/1961-06-09-1) om skytevåpen og ammunisjon m.v. har tillatelse til å inneha skytevåpen, kan selv lade opp ammunisjon til våpenet.
+Den som etter [lov av 9 juni 1961 nr. 1 om skytevåpen og ammunisjon m.v.](lov/1961-06-09-1) har tillatelse til å inneha skytevåpen, kan selv lade opp ammunisjon til våpenet.
 
 Forbudet i [§ 20](lov/1974-06-14-39/§20) mot tilvirking i tettbygd strøk og kravet i [§ 9](lov/1974-06-14-39/§9) om ansvarshavende får ikke anvendelse på tilvirking som nevnt i annet og tredje ledd.
 
@@ -290,7 +290,7 @@ Departementet kan forby framgangsmåte som fører med seg særlig fare under til
 
 Den som vil oppbevare eksplosiv vare, må ha tillatelse. For søknad herom gjelder [§ 16](lov/1974-06-14-39/§16) tredje ledd tilsvarende.
 
-Unntatt fra kravet om tillatelse er ammunisjon som går inn under [§ 18](lov/1974-06-14-39/§18) tredje ledd i denne lov og ammunisjon som erverves eller overlates etter reglene i [lov av 9 juni 1961 nr. 1](lov/1961-06-09-1) om skytevåpen og ammunisjon m.v. eller etter forskrifter i medhold av nevnte lov.
+Unntatt fra kravet om tillatelse er ammunisjon som går inn under [§ 18](lov/1974-06-14-39/§18) tredje ledd i denne lov og ammunisjon som erverves eller overlates etter reglene i [lov av 9 juni 1961 nr. 1 om skytevåpen og ammunisjon m.v.](lov/1961-06-09-1) eller etter forskrifter i medhold av nevnte lov.
 
 Departementet kan i forskrift unnta oppbevaring som nevnt i første ledd fra kravet om tillatelse.
 
@@ -322,7 +322,7 @@ Den som vil kjøpe eller på annen måte erverve eksplosiv vare må ha tillatels
 
 Unntatt fra kravet om tillatelse etter første ledd er erverv av:
 
-1. ammunisjon som erverves eller overlates etter reglene i [lov av 9 juni 1961 nr. 1](lov/1961-06-09-1) om skytevåpen og ammunisjon m.v.,
+1. ammunisjon som erverves eller overlates etter reglene i [lov av 9 juni 1961 nr. 1 om skytevåpen og ammunisjon m.v.](lov/1961-06-09-1),
 2. eksplosiv vare som tilvirker med tillatelse etter [§ 16](lov/1974-06-14-39/§16) jfr. [§ 18](lov/1974-06-14-39/§18) første ledd, og [§ 17](lov/1974-06-14-39/§17) erverver for tilvirkingen eller vare som han har tillatelse til å tilvirke,
 3. eksplosiv vare som handlende med tillatelse etter [§ 26](lov/1974-06-14-39/§26) erverver for videresalg,
 4. pyroteknisk vare som kan erverves etter forskrifter fastsatt av departementet.
@@ -345,7 +345,7 @@ Den som vil drive handel med eksplosiv vare må ha tillatelse. For søknad herom
 
 Unntatt fra kravet om tillatelse er handel med:
 
-1. ammunisjon etter [kap. IV i lov om skytevåpen og ammunisjon m.v](lov/1961-06-09-1/kapiv). av 9 juni 1961,
+1. ammunisjon etter [kap. IV i lov om skytevåpen og ammunisjon m.v.](lov/1961-06-09-1/kapiv) av 9 juni 1961,
 2. de pyrotekniske varer departementet bestemmer,
 3. de varer av egen eller annens tilvirking som tilvirkingstillatelse for salg etter [§ 16](lov/1974-06-14-39/§16) første ledd omfatter. Handel som her nevnt kan bare drives av tilvirkeren fra tilvirkingsstedet eller fra tillatt oppbevaringssted. For tilvirker av sprengstoff eller krutt gjelder unntaket også tennmidler.
 
@@ -371,7 +371,7 @@ Flytting av eksplosiv vare på ferdselsåre som er åpen for alminnelig ferdsel,
 
 ### § 28. Ammunisjon til håndvåpen.
 
-Reglene i dette kapittel gjelder ikke håndvåpenammunisjon opp til 2.500 patroner som er ervervet eller overlatt etter [lov av 9 juni 1961 nr. 1](lov/1961-06-09-1) om skytevåpen og ammunisjon m.v. eller forskrifter i medhold av nevnte lov, og som vedkommende selv fører med seg.
+Reglene i dette kapittel gjelder ikke håndvåpenammunisjon opp til 2.500 patroner som er ervervet eller overlatt etter [lov av 9 juni 1961 nr. 1 om skytevåpen og ammunisjon m.v.](lov/1961-06-09-1) eller forskrifter i medhold av nevnte lov, og som vedkommende selv fører med seg.
 
 1 Loven gjelder bare for Svalbard.
 
@@ -413,7 +413,7 @@ Departementet kan i forskrifter også fastsette bestemmelser om flytting av eksp
 
 Den som vil innføre eller utføre eksplosiv vare må ha tillatelse av departementet. For søknad herom gjelder [§ 16](lov/1974-06-14-39/§16) tredje ledd tilsvarende. Tillatelse til innførsel og utførsel gjelder også som tillatelse til overføring når dette kreves i henhold til regelverk som Norge gjennom internasjonal avtale er forpliktet til å følge.[^2] Tillatelse til overføring kreves også for innførsel og utførsel av ammunisjon som er omfattet av andre ledd så langt dette er nødvendig som følge av slik internasjonal avtale.
 
-Unntatt fra kravet om tillatelse etter første ledd er ammunisjon som innføres eller utføres etter reglene i lov av 9 juni 1961 om skytevåpen og ammunisjon m.v. samt de pyrotekniske varer som kan innføres eller utføres etter forskrifter fastsatt av departementet.
+Unntatt fra kravet om tillatelse etter første ledd er ammunisjon som innføres eller utføres etter reglene i [lov av 9 juni 1961 om skytevåpen og ammunisjon m.v.](lov/1961-06-09-1) samt de pyrotekniske varer som kan innføres eller utføres etter forskrifter fastsatt av departementet.
 
 Tillatelsen skal angi varens art og mengde og gjelde for et bestemt tidsrom som etter søknad kan forlenges.
 
@@ -441,7 +441,7 @@ Departementet kan gi forskrifter om inn- og utførsel av eksplosiv vare, ammunis
 
 ### § 35. Forskrifter om bruk.
 
-Departementet kan gi forskrifter om bruk av eksplosiv vare, herunder om utlevering til bruk, om stedet der bruk kan foregå, om godkjenning av dem som skal forestå bruken og om tilintetgjøring av varen. Denne bestemmelse gjelder ikke ammunisjon i den utstrekning bruken er regulert ved lov av 9 juni 1961 om skytevåpen og ammunisjon m.v. eller ved forskrifter i medhold av nevnte lov.
+Departementet kan gi forskrifter om bruk av eksplosiv vare, herunder om utlevering til bruk, om stedet der bruk kan foregå, om godkjenning av dem som skal forestå bruken og om tilintetgjøring av varen. Denne bestemmelse gjelder ikke ammunisjon i den utstrekning bruken er regulert ved [lov av 9 juni 1961 om skytevåpen og ammunisjon m.v.](lov/1961-06-09-1) eller ved forskrifter i medhold av nevnte lov.
 
 1 Loven gjelder bare for Svalbard.
 
@@ -477,7 +477,7 @@ Dispensasjoner og pålegg skal gis skriftlig. Dersom pålegg ikke oppfylles inne
 
 ### § 38. Klage.
 
-Om klage over enkeltvedtak gjelder bestemmelsene i [forvaltningsloven kap. VI](lov/1967-02-10/kapvi) med de tilleggsbestemmelser som er fastsatt i [§ 38](lov/1967-02-10/§38) i [lov av 21 mai 1971 nr. 47](lov/1971-05-21-47) om brannfarlige varer.
+Om klage over enkeltvedtak gjelder bestemmelsene i [forvaltningsloven kap. VI](lov/1967-02-10/kapvi) med de tilleggsbestemmelser som er fastsatt i [§ 38](lov/1971-05-21-47/§38) i [lov av 21 mai 1971 nr. 47 om brannfarlige varer](lov/1971-05-21-47).
 
 1 Loven gjelder bare for Svalbard.
 
@@ -491,7 +491,7 @@ Om klage over enkeltvedtak gjelder bestemmelsene i [forvaltningsloven kap. VI](l
 
 ### § 40. Avgiftsplikt.
 
-[Lov av 21. mai 1971 nr. 47](lov/1971-05-21-47) om brannfarlige varer samt væsker og gasser under trykk [§ 43](lov/1974-06-14-39/§43) første og tredje til femte ledd gjelder tilsvarende.
+[Lov av 21. mai 1971 nr. 47 om brannfarlige varer samt væsker og gasser under trykk § 43](lov/1971-05-21-47/§43) første og tredje til femte ledd gjelder tilsvarende.
 
 Kongen kan også pålegge avgift for tillatelse til handel og til inn- og utførsel samt for godkjenning av eksplosiv vare.
 
@@ -545,10 +545,10 @@ Ved overhengende fare kan pålegg fullbyrdes etter reglene i [tvangsfullbyrdelse
 
 – – –
 
-1. Tillatelse eller bevilling til tilvirkning av sprengstoff, krutt, tennmidler, ammunisjon eller fyrverkerisaker gitt etter lov av 3 mai 1871 angående Behandling av ildsfarlige Gjenstande, [lov av 9 juni 1961 nr. 1](lov/1961-06-09-1) om skytevåpen og ammunisjon m.v. og samtykke til forarbeiding av fyrverkerisaker gitt etter [lov av 19 november 1954](lov/1954-11-19) om brannvesenet eller bestemmelser i medhold av disse lover, blir fortsatt gjeldende. Likeledes blir fortsatt gjeldende tillatelse eller bevilling til erverv av handel med eller inn- eller utførsel av sprengstoff, krutt, tennmidler eller fyrverkerisaker gitt etter [lov av 9 juni 1961 nr. 1](lov/1961-06-09-1) eller forskrifter i medhold av loven.
+1. Tillatelse eller bevilling til tilvirkning av sprengstoff, krutt, tennmidler, ammunisjon eller fyrverkerisaker gitt etter [lov av 3 mai 1871 angående Behandling av ildsfarlige Gjenstande](lov/1871-05-03-4), [lov av 9 juni 1961 nr. 1 om skytevåpen og ammunisjon m.v.](lov/1961-06-09-1) og samtykke til forarbeiding av fyrverkerisaker gitt etter [lov av 19 november 1954 om brannvesenet](lov/1954-11-19) eller bestemmelser i medhold av disse lover, blir fortsatt gjeldende. Likeledes blir fortsatt gjeldende tillatelse eller bevilling til erverv av handel med eller inn- eller utførsel av sprengstoff, krutt, tennmidler eller fyrverkerisaker gitt etter [lov av 9 juni 1961 nr. 1](lov/1961-06-09-1) eller forskrifter i medhold av loven.
 
    Reglene i denne lovs § 7 annet ledd, tredje ledd annet punktum, fjerde ledd og femte ledd første punktum får anvendelse på tillatelse, bevilling, samtykke eller godkjenning gitt før lovens ikrafttreden.
-2. Forskrifter og andre alminnelige bestemmelser om sprengstoff, krutt, tennmidler, ammunisjon og fyrverkerisaker gitt i medhold av lov av 3 mai 1871 angående Behandling av ildsfarlige Gjenstande, [lov av 9 juni 1961 nr. 1](lov/1961-06-09-1) om skytevåpen og ammunisjon m.v. og [lov av 29 mai 1970 nr. 32](lov/1970-05-29-32) om brannvern m.v. gjelder inntil videre i den utstrekning de ikke strider mot denne lov eller bestemmelser gitt i medhold av loven.
+2. Forskrifter og andre alminnelige bestemmelser om sprengstoff, krutt, tennmidler, ammunisjon og fyrverkerisaker gitt i medhold av [lov av 3 mai 1871 angående Behandling av ildsfarlige Gjenstande](lov/1871-05-03-4), [lov av 9 juni 1961 nr. 1 om skytevåpen og ammunisjon m.v.](lov/1961-06-09-1) og [lov av 29 mai 1970 nr. 32 om brannvern m.v.](lov/1970-05-29-32) gjelder inntil videre i den utstrekning de ikke strider mot denne lov eller bestemmelser gitt i medhold av loven.
 
 – – –
 
@@ -557,7 +557,7 @@ Ved overhengende fare kan pålegg fullbyrdes etter reglene i [tvangsfullbyrdelse
 ### § 45. Ikrafttreden. Oppheving og endring av andre lover.
 
 1. Denne lov trer i kraft fra den tid Kongen bestemmer.[^1] Det kan fastsettes særskilt tidspunkt for lovens ikrafttreden på Svalbard.[^2]
-2. Fra samme tid oppheves lov av 3 mai 1871 angående Behandling av ildsfarlige Gjenstande §§ 1-13, [§ 21](lov/1974-06-14-39/§21) og §§ 23-27.
+2. Fra samme tid oppheves [lov av 3 mai 1871 angående Behandling av ildsfarlige Gjenstande](lov/1871-05-03-4) §§ 1-13, § 21 og §§ 23-27.
 3. Fra samme tid gjøres følgende endringer: – – –.
 
 1 For Norge utenom Svalbard fra 1 apr 1977, iflg. res. 18 mars 1977, med unntak av § 3 (1) som trådte i kraft 1 apr 1978. Se note til lovens tittel.
