@@ -11,13 +11,13 @@ ministry:
   - "Landbruks- og matdepartementet"
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2005-04-12"
-last_change_in_force: "2026-10-26"
+last_change_in_force: "2026-12-16"
 last_updated: "2017-06-01"
-xml_hash: "b0971bc2efa4b999fc46826435c22112c36e4c3c6c2681698637f52ed26ad50b"
+xml_hash: "7547b4d7fce68354759d7e90b12bcbcad9409f9d0c8c965dc9a840cd9532b595"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-29T10:43:20.895400+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -32,9 +32,9 @@ Med tilsetningsstoffer menes her stoffer, mikroorganismer og preparater herunder
 
 ## § 2. Gjennomføring av forordning (EF) nr. 1831/2003
 
-[EØS-avtalen vedlegg I](avtale/avt-1992-05-02-1-v1), kapittel II, nr. 1 (forordning [(EF) nr. 1831/2003](eu/32003r1831) som endret ved forordning [(EF) nr. 378/2005](eu/32005r0378), forordning [(EF) nr. 850/2007](eu/32007r0850), forordning [(EF) nr. 386/2009](eu/32009r0386), forordning [(EU) 2015/327](eu/32015r0327), forordning [(EU) 2015/2294](eu/32015r2294), forordning [(EU) 2019/962](eu/32019r0962) og forordning [(EU) 2019/1381](eu/32019r1381)) om tilsetningsstoffer i fôrvarer, gjelder som forskrift, med de EØS-tilpasninger som følger av vedlegg I, kapittel II, protokoll 1 til avtalen og [EØS-avtalen](lov/1992-11-27-109/eøsl) for øvrig.
+[EØS-avtalen vedlegg I, kapittel II](avtale/avt-1992-05-02-1-v1/kapII), nr. 1 ([forordning (EF) nr. 1831/2003](eu/32003r1831) som endret ved forordning [(EF) nr. 378/2005](eu/32005r0378), forordning [(EF) nr. 386/2009](eu/32009r0386), forordning [767/2009](eu/32009r0767), forordning [(EU) 2015/327](eu/32015r0327), forordning [(EU) 2015/2294](eu/32015r2294), forordning [(EU) 2019/962](eu/32019r0962) og forordning [(EU) 2019/1381](eu/32019r1381)) om tilsetningsstoffer i fôrvarer, gjelder som forskrift, med de EØS-tilpasninger som følger av vedlegg I, kapittel II, protokoll 1 til avtalen og [EØS-avtalen](lov/1992-11-27-109/eøsl) for øvrig.
 
-> Endret ved [forskrifter 6 juni 2008 nr. 927](forskrift/2008-06-06-927), [24 mars 2010 nr. 453](forskrift/2010-03-24-453), [8 juli 2010 nr. 1084](forskrift/2010-07-08-1084), [23 juni 2015 nr. 791](forskrift/2015-06-23-791), [22 feb 2016 nr. 214](forskrift/2016-02-22-214), [10 juni 2016 nr. 661](forskrift/2016-06-10-661), [15 okt 2019 nr. 1371](forskrift/2019-10-15-1371), [12 mai 2022 nr. 960](forskrift/2022-05-12-960) (i kraft 1 juni 2022). **Endres** ved forskrift [1 okt 2026 nr. 1998](forskrift/2026-10-01-1998) (i kraft 16 des 2026).
+> Endret ved [forskrifter 6 juni 2008 nr. 927](forskrift/2008-06-06-927), [24 mars 2010 nr. 453](forskrift/2010-03-24-453), [8 juli 2010 nr. 1084](forskrift/2010-07-08-1084), [23 juni 2015 nr. 791](forskrift/2015-06-23-791), [22 feb 2016 nr. 214](forskrift/2016-02-22-214), [10 juni 2016 nr. 661](forskrift/2016-06-10-661), [15 okt 2019 nr. 1371](forskrift/2019-10-15-1371), [12 mai 2022 nr. 960](forskrift/2022-05-12-960) (i kraft 1 juni 2022), [1 okt 2026 nr. 1998](forskrift/2026-10-01-1998) (i kraft 16 des 2026).
 
 ## § 3. Godkjente tilsetningsstoffer
 
@@ -794,11 +794,11 @@ For bruk av kopper i fôr til smågris er høyeste tillatt innhold på 35 mg kop
 Ved søknad om godkjenning av et tilsetningsstoff eller søknad om ny anvendelse av et tilsetningsstoff gjelder [EØS-avtalen vedlegg I kapittel II](avtale/avt-1992-05-02-1-v1/kapII) med følgende forordninger:
 
 - forordning [(EF) nr. 378/2005](eu/32005r0378) (endret ved forordning [(EF) nr. 850/2007](eu/32007r0850), forordning [(EF) nr. 885/2009](eu/32009r0885), forordning [(EU) 2015/1761](eu/32015r1761) og forordning [(EU) 2026/94](eu/32026r0094))
-- forordning [(EF) nr. 429/2008](eu/32008r0429) (endret ved forordning [(EU) 2020/1773](eu/32020r1773))
+- forordning [(EF) nr. 429/2008](eu/32008r0429) (endret ved forordning [(EU) 2020/1773](eu/32020r1773) og forordning [(EU) 2026/1115](eu/32026r1115))
 
 som forskrift med de tilpasninger som følger av [EØS-avtalen vedlegg I](avtale/avt-1992-05-02-1-v1), protokoll 1 til avtalen og avtalen for øvrig.
 
-> Tilføyd ved [forskrift 23 jan 2006 nr. 81](forskrift/2006-01-23-81), endret ved [forskrifter 6 juni 2008 nr. 927](forskrift/2008-06-06-927), [18 mars 2009 nr. 343](forskrift/2009-03-18-343), [5 april 2013 nr. 390](forskrift/2013-04-05-390), [22 feb 2016 nr. 214](forskrift/2016-02-22-214), [7 nov 2019 nr. 1483](forskrift/2019-11-07-1483) (tidligere § 3a), [17 nov 2022 nr. 1989](forskrift/2022-11-17-1989), [1 okt 2026 nr. 1997](forskrift/2026-10-01-1997). **Endres** ved forskrift [1 okt 2026 nr. 1998](forskrift/2026-10-01-1998) (i kraft 16 des 2026).
+> Tilføyd ved [forskrift 23 jan 2006 nr. 81](forskrift/2006-01-23-81), endret ved [forskrifter 6 juni 2008 nr. 927](forskrift/2008-06-06-927), [18 mars 2009 nr. 343](forskrift/2009-03-18-343), [5 april 2013 nr. 390](forskrift/2013-04-05-390), [22 feb 2016 nr. 214](forskrift/2016-02-22-214), [7 nov 2019 nr. 1483](forskrift/2019-11-07-1483) (tidligere § 3a), [17 nov 2022 nr. 1989](forskrift/2022-11-17-1989), [1 okt 2026 nr. 1997](forskrift/2026-10-01-1997), [1 okt 2026 nr. 1998](forskrift/2026-10-01-1998) (i kraft 16 des 2026).
 
 ## § 4. Tilsyn og vedtak
 
@@ -822,26 +822,21 @@ Denne forskrift trer i kraft straks.
 
 ### Konsolidert forordning (EF) nr. 1831/2003
 
-> Forordning tilføyd ved [forskrift 30 april 2014 nr. 605](forskrift/2014-04-30-605), endret ved [forskrifter 23 juni 2015 nr. 791](forskrift/2015-06-23-791), [22 feb 2016 nr. 214](forskrift/2016-02-22-214), [10 juni 2016 nr. 661](forskrift/2016-06-10-661), [6 nov 2020 nr. 2268](forskrift/2020-11-06-2268), [12 mai 2022 nr. 960](forskrift/2022-05-12-960) (i kraft 1 juni 2022).
-**Endres** ved forskrift [1 okt 2026 nr. 1998](forskrift/2026-10-01-1998) (i kraft 16 des 2026).
+> Forordning tilføyd ved [forskrift 30 april 2014 nr. 605](forskrift/2014-04-30-605), endret ved [forskrifter 23 juni 2015 nr. 791](forskrift/2015-06-23-791), [22 feb 2016 nr. 214](forskrift/2016-02-22-214), [10 juni 2016 nr. 661](forskrift/2016-06-10-661), [6 nov 2020 nr. 2268](forskrift/2020-11-06-2268), [12 mai 2022 nr. 960](forskrift/2022-05-12-960) (i kraft 1 juni 2022), [1 okt 2026 nr. 1998](forskrift/2026-10-01-1998) (i kraft 16 des 2026).
 
-Nedenfor gjengis til informasjon norsk oversettelse av forordning [(EF) nr. 1831/2003](eu/32003r1831). Dette er grunnrettsakten. Grunnrettsakten er endret ved forordning [(EF) nr. 378/2005](eu/32005r0378), forordning [(EF) nr. 386/2009](eu/32009r0386), forordning [(EU) 2015/327](eu/32015r0327), forordning [(EU) 2015/2294](eu/32015r2294), forordning [(EU) 2019/962](eu/32019r0962) og forordning [(EU) 2019/1381](eu/32019r1381) med de endringer og tillegg som følger av EØS-tilpasningen av rettsakten i samsvar med vedlegg I og protokoll 1 til [EØS-avtalen](lov/1992-11-27-109/eøsl).
+Nedenfor gjengis til informasjon norsk oversettelse av forordning [(EF) nr. 1831/2003](eu/32003r1831). Dette er grunnrettsakten. Grunnrettsakten er endret ved forordning [(EF) nr. 378/2005](eu/32005r0378), forordning [(EF) nr. 386/2009](eu/32009r0386), forordning [767/2009](eu/32009r0767), forordning [(EU) 2015/327](eu/32015r0327), forordning [(EU) 2015/2294](eu/32015r2294), forordning [(EU) 2019/962](eu/32019r0962) og forordning [(EU) 2019/1381](eu/32019r1381) med de endringer og tillegg som følger av EØS-tilpasningen av rettsakten i samsvar med vedlegg I og protokoll 1 til [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
-Forordning [(EF) nr. 1831/2003](eu/32003r1831) er konsolidert til og med endringer gjennomført ved forordning [(EF) nr. 378/2005](eu/32005r0378), forordning [(EF) nr. 386/2009](eu/32009r0386), forordning [(EU) 2015/327](eu/32015r0327), forordning [(EU) 2015/2294](eu/32015r2294), forordning [(EU) 2019/962](eu/32019r0962) og forordning [(EU) 2019/1381](eu/32019r1381).
+Forordning [(EF) nr. 1831/2003](eu/32003r1831) er konsolidert til og med endringer gjennomført ved forordning [(EF) nr. 378/2005](eu/32005r0378), forordning [(EF) nr. 386/2009](eu/32009r0386), forordning [(EU) nr. 767/2009](eu/32009r0767), forordning [(EU) 2015/327](eu/32015r0327), forordning [(EU) 2015/2294](eu/32015r2294), forordning [(EU) 2019/962](eu/32019r0962) og forordning [(EU) 2019/1381](eu/32019r1381).
 
 ► **B** Forordning [(EF) nr. 1831/2003](eu/32003r1831) av 22. september 2003 om tilsetningsstoffer i fôrvarer som endret ved
 
-► **M1** Forordning [(EU) 2015/327](eu/32015r0327)
-
-► **M2** Forordning [(EF) nr. 378/2005](eu/32005r0378)
-
-► **M3** Forordning [(EF) nr. 386/2009](eu/32009r0386)
-
-► **M4** Forordning [(EU) 2015/2294](eu/32015r2294)
-
-► **M5** Forordning [(EU) 2019/962](eu/32019r0962)
-
-► **M6** Forordning [(EU) 2019/1381](eu/32019r1381)
+- ► **M1** Forordning [(EU) 2015/327](eu/32015r0327)
+- ► **M2** Forordning [(EF) nr. 378/2005](eu/32005r0378)
+- ► **M3** Forordning [(EF) nr. 386/2009](eu/32009r0386)
+- ► **M4** Forordning [(EU) 2015/2294](eu/32015r2294)
+- ► **M5** Forordning [(EU) 2019/962](eu/32019r0962)
+- ► **M6** Forordning [(EU) 2019/1381](eu/32019r1381)
+- ► **M7** Forordning [(EU) nr. 767/2009](eu/32009r0767)
 
 ### EUROPAPARLAMENTS- OG RÅDSFORORDNING [(EF) nr. 1831/2003](eu/32003r1831)
 
@@ -1200,20 +1195,42 @@ MERKING OG EMBALLERING
 1. navnet på den funksjonelle gruppen nevnt i godkjenningen, etterfulgt av det bestemte navnet som tilsetningsstoffet fikk ved godkjenningen,
 2. navnet eller firmaet og adressen eller forretningskontoret til den som har ansvaret for opplysningene nevnt i denne artikkel,
 3. nettovekten, eller når det gjelder flytende tilsetningsstoffer og premikser, nettovolumet eller nettovekten,
-4. når det er relevant, det godkjenningsnummeret som virksomheten eller mellommannen har fått tildelt i henhold til artikkel 5 i direktiv [95/69/EF](eu/31995l0069), eller det registreringsnummeret som virksomheten eller mellommannen har fått tildelt i henhold til artikkel 10 i nevnte direktiv,
+
+   ►**M7**
+4. når det er relevant, det godkjenningsnummeret til virksomheten som framstiller eller omsetter tilsetningsstoff til fôrvarer eller premiks i samsvar med artikkel 10 i europaparlaments- og rådsforordning [(EF) nr. 183/2005](eu/32005r0183) av 12. januar 2005 om fastsettelse av krav til fôrvarehygiene[^\*] eller, etter dersom det er relevant, til artikkel 5 i [direktiv 95/69/EF](eu/31995l0069),
+
+   ◄**M7**
 5. bruksanvisning og eventuelle sikkerhetstilrådinger for bruk, og når det er relevant, særlige krav som er nevnt i godkjenningen, herunder dyrearter og -kategorier som tilsetningsstoffet eller premiksen av tilsetningsstoffer er beregnet på,
 6. identifikasjonsnummeret,
 7. referansenummer for partiet og produksjonsdato.
 
+►**M7**
+
+Når det gjelder fôrblandinger, får bokstav b), d), e) og g) ikke anvendelse på de tilsetningsstoffene som inngår i fôret.
+
+◄**M7**
+
 2\. Når det gjelder aromastoffer, kan listen over tilsetningsstoffer erstattes med ordene «blanding av aromastoffer». Dette gjelder ikke for aromastoffer som omfattes av en kvantitativ begrensning når det brukes i fôr og drikkevann.
 
-3\. I tillegg til opplysningene angitt i nr. 1, skal emballasjen eller beholderen for et tilsetningsstoff som tilhører en funksjonell gruppe angitt i vedlegg III, være forsynt med opplysningene angitt i vedlegg III, og disse skal være tydelige, lett leselige og skal ikke kunne slettes.
+►**M7**
 
-4\. Når det gjelder premikser, skal dessuten ordet «PREMIKS» (med store bokstaver) være tydelig angitt på merkingen, og bærestoffet skal angis.
+3\. I tillegg til opplysningene angitt i nr. 1, skal emballasjen eller beholderen for et tilsetningsstoff som tilhører en funksjonell gruppe angitt i vedlegg III, eller for en premiks som inneholder et tilsetningsstoff som tilhører en funksjonell gruppe angitt i vedlegg III, være forsynt med opplysningene angitt i vedlegg III, og disse skal være tydelige, lett leselige og skal ikke kunne slettes.
+
+4\. Når det gjelder premikser, skal dessuten ordet «premiks» være angitt på etiketten. Bærestoff skal være angitt når det gjelder fôrmidler, i samsvar med artikkel 17 nr. 1 bokstav e) i europaparlaments- og rådsforordning [(EF) nr. 767/2009](eu/32009r0767) av 13. juli 2009 om omsetning og bruk av fôrvarer[^\*\*], og når vann brukes som bærestoff, skal vanninnholdet i premiksen være angitt. Det kan bare angis én holdbarhetsgrense for fôret som helhet, og den fastslås på grunnlag av holdbarhetsgrensen for hver enkelt av fôrets bestanddeler.
+
+◄**M7**
 
 5\. Tilsetningsstoffer og premikser skal bare omsettes i lukkede emballasjer eller beholdere, hvor lukkemekanismen ødelegges ved åpning og ikke kan brukes om igjen.
 
 6\. Endringer i vedlegg III for å ta hensyn til teknologiske framskritt og vitenskapelig utvikling, kan vedtas etter framgangsmåten fastsatt i artikkel 22 nr. 2.
+
+►**M7**
+
+\* EUT L 35 av 8.2.2005, s. 1.
+
+\*\* EFT L 229 av 1.9.2009, s. 1.
+
+◄**M7**
 
 ### Kapittel IV
 
