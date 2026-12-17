@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-12-11"
 last_change_in_force: null
 last_updated: null
-xml_hash: "e1ad8d7450092284bace40a782509ee9b119cc4ea2b774c917bac2e10801c27f"
+xml_hash: "3745b59d29c90ce093e057f7888ff553f29a79a97122a715a5888b63055b1c69"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-12T19:21:19.291181+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis:
   - "32014L0040"
@@ -74,7 +74,7 @@ Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd.
 
 I [lov 10. februar 2017 nr. 5 om endringer i tobakksskadeloven (gjennomføring av direktiv 2014/40/EU og standardiserte tobakkspakninger)](lov/2017-02-10-5) gjøres følgende endringer:
 
-[§ 37 a](lov/1973-03-09-14/§37a) oppheves.
+– – –
 
 ## III
 
