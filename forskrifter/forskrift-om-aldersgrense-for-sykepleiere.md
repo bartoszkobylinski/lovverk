@@ -3,30 +3,32 @@ id: "sf-20000105-0004"
 slug: "forskrift-om-aldersgrense-for-sykepleiere"
 type: "forskrift"
 ref_id: "forskrift/2000-01-05-4"
-title: "Forskrift om aldersgrenser for sykepleiere."
+title: "Forskrift om aldersgrenser for sykepleiere"
 short_title: "Forskrift om aldersgrense for sykepleiere"
 language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2000-02-01"
-last_change_in_force: null
+last_change_in_force: "2026-12-11"
 last_updated: null
-xml_hash: "ba042b7ca5b55932c63b69995144e9a0a229b2c73a27a5f3bc124ff73c622976"
+xml_hash: "bd552a76d7ab80a2619f289cba641fd5d42ddc905c0af9350610b359e298335a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-04-29T11:20:30.048320+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
 
-# Forskrift om aldersgrenser for sykepleiere.
+# Forskrift om aldersgrenser for sykepleiere
 
 ## I
 
 ### § 1
 
-Som overordnede sykepleiere eller administrative stillinger regnes sykepleiere som er tillagt ledelsesfunksjon eller andre administrative oppgaver i minst 50 prosent av sin arbeidstid. Disse har dermed aldersgrense 70 år.
+Som overordnede sykepleiere eller administrative stillinger regnes sykepleiere som er tillagt ledelsesfunksjon eller andre administrative oppgaver i minst 50 prosent av sin arbeidstid. Disse har dermed aldersgrense 72 år.
+
+> Endret ved forskrift [11 des 2026 nr. 2787](forskrift/2026-12-11-2787).
 
 ### § 2
 
@@ -34,7 +36,9 @@ Den del av stillingen som medfører regelmessig fysisk kontakt med pasienter ell
 
 ### § 3
 
-Sykepleiere som er ansatt i stilling som innebærer at minst 50 prosent av arbeidstiden skal benyttes til undervisning, regnes som ansatt i undervisningsstilling og har dermed aldersgrense 70 år.
+Sykepleiere som er ansatt i stilling som innebærer at minst 50 prosent av arbeidstiden skal benyttes til undervisning, regnes som ansatt i undervisningsstilling og har dermed aldersgrense 72 år.
+
+> Endret ved forskrift [11 des 2026 nr. 2787](forskrift/2026-12-11-2787).
 
 ### § 4
 
@@ -46,7 +50,9 @@ I tvilstilfeller fastsetter styret i Pensjonsordningen for sykepleiere aldersgre
 
 ### § 6
 
-Styret i Pensjonsordningen for sykepleiere kan dessuten fastsette at sykepleiere som er ansatt i andre stillingskategorier som ville medført aldersgrense 65 år i Statens Pensjonskasse eller i Felles kommunal pensjonsordning, skal ha aldersgrense som for underordnede sykepleiere.
+Styret i Pensjonsordningen for sykepleiere kan dessuten fastsette at sykepleiere som er ansatt i andre stillingskategorier som ville medført aldersgrense 65 år i Statens pensjonskasse eller i Felles kommunal pensjonsordning, skal ha aldersgrense som for underordnede sykepleiere.
+
+> Endret ved forskrift [11 des 2026 nr. 2787](forskrift/2026-12-11-2787).
 
 ## II
 
