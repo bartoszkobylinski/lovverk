@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2024-07-01"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "8585b5a83c6346b91ac48cfc7d112ed6b0f42b5e1079a342e0ba5788f7af1c15"
+xml_hash: "e09ba7d7cb1447dceaa0072e98317b9b7a5882e7c40fe2c50bcefffe9cb0b7f7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -64,7 +64,7 @@ Ved kontroll skal den ansvarlige for virksomheten betale gebyr etter følgende s
 | 5 | kr 10 800 | kr 64 600 | kr 10 200 | kr 4 100 |
 | 6 | kr 5 300 | kr 53 800 | kr 5 100 | kr 2 800 |
 
-> Endret ved forskrifter [6 des 2024 nr. 3029](forskrift/2024-12-06-3029) (i kraft 1 jan 2025), [14 nov 2025 nr. 2413](forskrift/2025-11-14-2413) (i kraft 1 jan 2026).
+> Endret ved forskrifter [6 des 2024 nr. 3029](forskrift/2024-12-06-3029) (i kraft 1 jan 2025), [14 nov 2025 nr. 2413](forskrift/2025-11-14-2413) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2766](forskrift/2026-12-08-2766) (i kraft 1 jan 2027).
 
 ## § 5. Tidsavgrensede kontrollaksjoner
 
