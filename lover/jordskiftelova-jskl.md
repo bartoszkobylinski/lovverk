@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2016-01-01"
 last_change_in_force: "2025-07-01"
 last_updated: "2021-07-01"
-xml_hash: "1f48f05a59a0e934cb40593777c7c66570f4e9ee48777e12ecb98210767f3102"
+xml_hash: "33c38f272d62a3d2ec17febf01961c905e6519e86896341d72b78d98febd936b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -56,7 +56,7 @@ Jordskifteretten kan behandle krav om
 
 1. endring i eigedomstilhøve og rettar for å skape meir tenlege tilhøve, jf. [kapittel 3](lov/2013-06-21-100/kap3)
 2. fastsetjing av eigedomstilhøve og rettar, jf. [§ 4-1](lov/2013-06-21-100/§4-1)
-3. fastsetjing av grenser, jf. [§§ 4-2](lov/2013-06-21-100/§4-2) og 4-3
+3. fastsetjing av grenser, jf. [§§ 4-2](lov/2013-06-21-100/§4-2) og [4-3](lov/2013-06-21-100/§4-3)
 4. skjønn og andre avgjerder etter andre lover, slik det går fram av [kapittel 5](lov/2013-06-21-100/kap5) og av reglane i særlovene.
 
 ### § 1-5. Kven som kan reise sak
@@ -89,7 +89,7 @@ Domstolloven gjeld for jordskifterettane om ikkje anna er fastsett, jf. [domstol
 
 Jordskifteretten skal ha ein jordskifterettsleiar som òg er jordskiftedommar, og så mange jordskiftedommarar som til kvar tid er bestemt.
 
-Jordskifteretten skal ha teknisk personale. For teknisk personale gjeld reglane i [kapittel 6](lov/2013-06-21-100/kap6) i domstolloven så langt dei høver. Domstoladministrasjonen kan skipe ei eiga eining med faglege og tekniske støttefunksjonar for jordskifterettane. Eininga kan anten vere sjølvstendig eller vere knytt til ein domstol.
+Jordskifteretten skal ha teknisk personale. For teknisk personale gjeld reglane i [kapittel 6 i domstolloven](lov/1915-08-13-5/kap6) så langt dei høver. Domstoladministrasjonen kan skipe ei eiga eining med faglege og tekniske støttefunksjonar for jordskifterettane. Eininga kan anten vere sjølvstendig eller vere knytt til ein domstol.
 
 Jordskifteretten kan ha minst ein jordskiftedommarfullmektig som kan utføre oppgåver på vegner av jordskiftedommaren. Domstoladministrasjonen kan gi forskrift om kva for myndigheit dommarfullmektigen skal ha, og kven som kan gi slik myndigheit til dommarfullmektigen.
 
@@ -139,7 +139,7 @@ Domstoladministrasjonen fastset ordlyden i lovnaden.
 
 ### § 3-1. Verkemiddel for å bøte på utenlege eigedomstilhøve
 
-Jordskifteretten kan bruke verkemidla i [§§ 3-4](lov/2013-06-21-100/§3-4) til 3-10 for å bøte på utenlege eigedomstilhøve slik det går fram av [§ 3-2](lov/2013-06-21-100/§3-2). Ei jordskiftesak kan omfatte eitt eller fleire av desse verkemidla. Om jordskifteretten brukar verkemiddel etter [§§ 3-4](lov/2013-06-21-100/§3-4) til 3-10, kan han òg bruke verkemidla i [§§ 3-11](lov/2013-06-21-100/§3-11) og 3-12.
+Jordskifteretten kan bruke verkemidla i [§§ 3-4](lov/2013-06-21-100/§3-4) til [3-10](lov/2013-06-21-100/§3-10) for å bøte på utenlege eigedomstilhøve slik det går fram av [§ 3-2](lov/2013-06-21-100/§3-2). Ei jordskiftesak kan omfatte eitt eller fleire av desse verkemidla. Om jordskifteretten brukar verkemiddel etter [§§ 3-4](lov/2013-06-21-100/§3-4) til [3-10](lov/2013-06-21-100/§3-10), kan han òg bruke verkemidla i [§§ 3-11](lov/2013-06-21-100/§3-11) og [3-12](lov/2013-06-21-100/§3-12).
 
 For jordskifte i bygdeallmenningar gjeld [lov 19. juni 1992 nr. 59 om bygdeallmenninger § 1-4](lov/1992-06-19-59/§1-4). For jordskifte i statsallmenningar gjeld [lov 6. juni 1975 nr. 31 om utnytting av rettar og lunnende m.m. i statsallmenningane § 16](lov/1975-06-06-31/§16) og [lov 19. juni 1992 nr. 60 om skogsdrift mv. i statsallmenningene § 4-2](lov/1992-06-19-60/§4-2). For jordskifte i dei samiske reinbeiteområda gjeld [lov 15. juni 2007 nr. 40 om reindrift § 62 a](lov/2007-06-15-40/§62a).
 
@@ -147,13 +147,13 @@ For jordskifte i bygdeallmenningar gjeld [lov 19. juni 1992 nr. 59 om bygdeallme
 
 ### § 3-2. Utenlege eigedomstilhøve
 
-Jordskifteretten kan halde jordskifte etter [§§ 3-4](lov/2013-06-21-100/§3-4) til 3-10 dersom minst éin eigedom eller bruksrett i jordskifteområdet er vanskeleg å bruke på tenleg måte etter tida og tilhøva. Det same gjeld dersom det er grunn til å rekne med at minst éin eigedom eller bruksrett vil bli vanskeleg å bruke på tenleg måte som følgje av eit offentleg eller privat tiltak. Som offentleg tiltak skal òg reknast offentleg regulering av eigarrådvelde eller vedteken reguleringsplan med tilhøyrande omsynssone.
+Jordskifteretten kan halde jordskifte etter [§§ 3-4](lov/2013-06-21-100/§3-4) til [3-10](lov/2013-06-21-100/§3-10) dersom minst éin eigedom eller bruksrett i jordskifteområdet er vanskeleg å bruke på tenleg måte etter tida og tilhøva. Det same gjeld dersom det er grunn til å rekne med at minst éin eigedom eller bruksrett vil bli vanskeleg å bruke på tenleg måte som følgje av eit offentleg eller privat tiltak. Som offentleg tiltak skal òg reknast offentleg regulering av eigarrådvelde eller vedteken reguleringsplan med tilhøyrande omsynssone.
 
 Jordskifteretten kan ikkje gjere andre endringar enn dei som er nødvendige for å bøte på dei utenlege eigedomstilhøva som partane har teke opp i jordskiftet.
 
 ### § 3-3. Meir tenlege eigedomstilhøve i jordskifteområdet
 
-Jordskifteretten kan berre halde jordskifte etter [§§ 3-4](lov/2013-06-21-100/§3-4) til 3-10 for å skape meir tenlege eigedomstilhøve i jordskifteområdet.
+Jordskifteretten kan berre halde jordskifte etter [§§ 3-4](lov/2013-06-21-100/§3-4) til [3-10](lov/2013-06-21-100/§3-10) for å skape meir tenlege eigedomstilhøve i jordskifteområdet.
 
 ### II. Verkemiddel
 
@@ -255,7 +255,7 @@ Jordskifteløysinga skal ikkje føre til at kostnadene og ulempene blir større 
 
 ### § 3-19. Korleis jordskifteretten legg ut grunn og bruksrett
 
-Jordskifteretten skal leggje ut grunn og bruksrettar etter [§§ 3-20](lov/2013-06-21-100/§3-20) til 3-26 på tenleg måte ut frå grunnlaget for jordskiftet.
+Jordskifteretten skal leggje ut grunn og bruksrettar etter [§§ 3-20](lov/2013-06-21-100/§3-20) til [3-26](lov/2013-06-21-100/§3-26) på tenleg måte ut frå grunnlaget for jordskiftet.
 
 Jordskifteretten skal med unntak av [§ 3-20](lov/2013-06-21-100/§3-20) andre og tredje ledd, [§ 3-21](lov/2013-06-21-100/§3-21), [§ 3-25](lov/2013-06-21-100/§3-25) eller [§ 3-26](lov/2013-06-21-100/§3-26) leggje ut grunn og bruksrettar i jordskifteområdet slik at kvar eigedom får att tilsvarande den verdien som eigedommen misser.
 
@@ -353,7 +353,7 @@ Jordskifteretten skal i samsvar med [§ 6-27](lov/2013-06-21-100/§6-27) setje d
 
 ### § 3-37. Sperretid for nytt jordskifte
 
-Det som før har vore under jordskifte etter [§§ 3-4](lov/2013-06-21-100/§3-4) til 3-12 eller etter tidlegare jordskiftelov, kan ikkje takast opp til ny jordskiftebehandling før ti år etter at det førre jordskiftet var rettskraftig avgjort.
+Det som før har vore under jordskifte etter [§§ 3-4](lov/2013-06-21-100/§3-4) til [3-12](lov/2013-06-21-100/§3-12) eller etter tidlegare jordskiftelov, kan ikkje takast opp til ny jordskiftebehandling før ti år etter at det førre jordskiftet var rettskraftig avgjort.
 
 Det er òg ein frist på ti år for behandling av nytt krav der jordskifte er nekta fordi vilkåra i [§§ 3-2](lov/2013-06-21-100/§3-2), 3-3 eller 3-18 ikkje var oppfylte. Er vilkåra oppfylte på eit seinare tidspunkt, kan nytt krav om jordskifte takast opp til behandling utan omsyn til tiårsfristen.
 
@@ -426,7 +426,7 @@ Jordskifteretten held skjønn og tek andre avgjerder i samband med sak for jords
 3. [lov 23. oktober 1959 nr. 3](lov/1959-10-23-3) om oreigning av fast eigedom [§§ 17](lov/1959-10-23-3/§17), [19](lov/1959-10-23-3/§19), [26](lov/1959-10-23-3/§26) og [27](lov/1959-10-23-3/§27)
 4. [lov 5. mai 1961](lov/1961-05-05) om grannegjerde
 5. [lov 16. juni 1961 nr. 12](lov/1961-06-16-12) om ymse beitespørsmål [§§ 7](lov/1961-06-16-12/§7), [9](lov/1961-06-16-12/§9) og [14](lov/1961-06-16-12/§14)
-6. [lov 21. juni 1963 nr. 23](lov/1963-06-21-23) om vegar kapittel [VII](lov/1963-06-21-23/kapvii)
+6. [lov 21. juni 1963 nr. 23](lov/1963-06-21-23) om vegar [kapittel VII](lov/1963-06-21-23/kapvii)
 7. [lov 29. november 1968](lov/1968-11-29) um særlege råderettar over framand eigedom
 8. [lov 9. juni 1978 nr. 50](lov/1978-06-09-50) om kulturminner [§ 11](lov/1978-06-09-50/§11)
 9. [lov 9. desember 1994 nr. 64](lov/1994-12-09-64) om løysingsrettar [§ 22](lov/1994-12-09-64/§22)
@@ -448,17 +448,17 @@ Jordskifteretten held skjønn og tek andre avgjerder som eiga sak etter dei love
 
 ### § 5-5. Avtaleskjønn som eiga sak
 
-Jordskifteretten kan òg halde skjønn i andre tilfelle enn dei som er nemnde i [§§ 5-1](lov/2013-06-21-100/§5-1) til 5-4, dersom partane er samde om det.
+Jordskifteretten kan òg halde skjønn i andre tilfelle enn dei som er nemnde i [§§ 5-1](lov/2013-06-21-100/§5-1) til [5-4](lov/2013-06-21-100/§5-4), dersom partane er samde om det.
 
 ### § 5-6. Skjønn og andre avgjerder i samband med sak for jordskifteretten skilt ut som eiga sak
 
-Jordskifteretten kan bestemme at skjønn og andre avgjerder etter [§§ 5-1](lov/2013-06-21-100/§5-1) til 5-3, skal behandlast som eiga sak.
+Jordskifteretten kan bestemme at skjønn og andre avgjerder etter [§§ 5-1](lov/2013-06-21-100/§5-1) til [5-3](lov/2013-06-21-100/§5-3), skal behandlast som eiga sak.
 
 > Endra ved lov [9 juni 2023 nr. 32](lov/2023-06-09-32) (i kraft 9 juni 2023 iflg. [res. 9 juni 2023 nr. 829](forskrift/2023-06-09-829)).
 
 ### § 5-7. Behandlinga av saker etter kapittel 5
 
-Kapitla 1, 2, 6 og 8 gjeld så langt dei høver for skjønn og andre avgjerder som jordskifteretten held eller tek etter [§§ 5-1](lov/2013-06-21-100/§5-1) til 5-3. I tillegg gjeld [§ 7-1](lov/2013-06-21-100/§7-1) andre ledd og [§ 7-10](lov/2013-06-21-100/§7-10). Reglane for skjønn styrt av tingretten i lov 1. juni 1917 nr. 1 om skjønn og ekspropriasjonssaker gjeld så langt kapittel 1, 2, 6 og 8 ikkje har reglar om behandlinga. I tillegg gjeld reglane i dei lovene som er nemnde i [§ 5-3](lov/2013-06-21-100/§5-3), for behandlinga.
+Kapitla 1, 2, 6 og 8 gjeld så langt dei høver for skjønn og andre avgjerder som jordskifteretten held eller tek etter [§§ 5-1](lov/2013-06-21-100/§5-1) til [5-3](lov/2013-06-21-100/§5-3). I tillegg gjeld [§ 7-1](lov/2013-06-21-100/§7-1) andre ledd og [§ 7-10](lov/2013-06-21-100/§7-10). Reglane for skjønn styrt av tingretten i lov 1. juni 1917 nr. 1 om skjønn og ekspropriasjonssaker gjeld så langt kapittel 1, 2, 6 og 8 ikkje har reglar om behandlinga. I tillegg gjeld reglane i dei lovene som er nemnde i [§ 5-3](lov/2013-06-21-100/§5-3), for behandlinga.
 
 Avgjerder som jordskifteretten tek som eiga sak etter §§ 5-4 til 5-6, følgjer reglane for skjønn styrt av tingretten i [lov 1. juni 1917 nr. 1](lov/1917-06-01-1) om skjønn og ekspropriasjonssaker. I tillegg gjeld reglane i dei lovene som er nemnde i [§ 5-3](lov/2013-06-21-100/§5-3), for behandlinga.
 
@@ -478,11 +478,11 @@ Dersom det i skjønn etter [§ 5-1](lov/2013-06-21-100/§5-1) første punktum er
 
 ### § 6-1. Saksbehandlinga og tilhøvet til tvisteloven og lov om skjønn og ekspropriasjonssaker
 
-Reglane om saksbehandling i dette kapitlet gjeld for jordskiftesak etter [kapittel 3](lov/2013-06-21-100/kap3), rettsutgreiing og grensefastsetjing etter [kapittel 4](lov/2013-06-21-100/kap4), og skjønn og andre avgjerder etter [§§ 5-1](lov/2013-06-21-100/§5-1) til 5-3 i samband med sak for jordskifteretten.
+Reglane om saksbehandling i dette kapitlet gjeld for jordskiftesak etter [kapittel 3](lov/2013-06-21-100/kap3), rettsutgreiing og grensefastsetjing etter [kapittel 4](lov/2013-06-21-100/kap4), og skjønn og andre avgjerder etter [§§ 5-1](lov/2013-06-21-100/§5-1) til [5-3](lov/2013-06-21-100/§5-3) i samband med sak for jordskifteretten.
 
 Desse delane, kapitla og paragrafane i [tvisteloven](lov/2005-06-17-90) gjeld slik det går fram av paragrafane i lova her, og elles så langt dei høver: kapittel [2](lov/2005-06-17-90/kap2), [3](lov/2005-06-17-90/kap3) og [8](lov/2005-06-17-90/kap8), [§ 9-6](lov/2005-06-17-90/§9-6) første og andre ledd, tredje ledd første og andre punktum og fjerde ledd, [§§ 9-10](lov/2005-06-17-90/§9-10) og [9-13](lov/2005-06-17-90/§9-13) til [9-17](lov/2005-06-17-90/§9-17), [§ 10-5](lov/2005-06-17-90/§10-5) første og andre ledd, [kapittel 11](lov/2005-06-17-90/kap11), [§ 12-1](lov/2005-06-17-90/§12-1) første til tredje ledd, [§ 13-1](lov/2005-06-17-90/§13-1) andre til sjette ledd, [§§ 13-3](lov/2005-06-17-90/§13-3) og [13-4](lov/2005-06-17-90/§13-4), [kapittel 13](lov/2005-06-17-90/kap13) II, [kapittel 14](lov/2005-06-17-90/kap14), [§ 15-2](lov/2005-06-17-90/§15-2) første ledd bokstav b, [§§ 15-6](lov/2005-06-17-90/§15-6) til [15-8](lov/2005-06-17-90/§15-8), [kapittel 16](lov/2005-06-17-90/kap16) I, II og III, [§ 16-18](lov/2005-06-17-90/§16-18), [kapittel 17](lov/2005-06-17-90/kap17), [§§ 18-1](lov/2005-06-17-90/§18-1) og [18-2](lov/2005-06-17-90/§18-2), [kapittel 19](lov/2005-06-17-90/kap19) og [20](lov/2005-06-17-90/kap20), [femte del](lov/2005-06-17-90/del5) og [sjette del](lov/2005-06-17-90/del6).
 
-[Lov 1. juni 1917 nr. 1](lov/1917-06-01-1) om skjønn og ekspropriasjonssaker gjeld for behandlinga av skjønn og andre avgjerder som eiga sak etter [§§ 5-4](lov/2013-06-21-100/§5-4) til 5-6, jf. [§ 5-7](lov/2013-06-21-100/§5-7) andre ledd.
+[Lov 1. juni 1917 nr. 1](lov/1917-06-01-1) om skjønn og ekspropriasjonssaker gjeld for behandlinga av skjønn og andre avgjerder som eiga sak etter [§§ 5-4](lov/2013-06-21-100/§5-4) til [5-6](lov/2013-06-21-100/§5-6), jf. [§ 5-7](lov/2013-06-21-100/§5-7) andre ledd.
 
 > Endra med lover [11 des 2015 nr. 100](lov/2015-12-11-100) (ikr. 1 jan 2016 iflg. [res. 11 des 2015 nr. 1445](forskrift/2015-12-11-1445)), [17 juni 2022 nr. 58](lov/2022-06-17-58) (i kraft 1 juli 2022 iflg. [res. 17 juni 2022 nr. 1035](forskrift/2022-06-17-1035)).
 
@@ -798,10 +798,10 @@ Før saka er rettskraftig avgjord og om jordskiftedommaren finn grunn til det, k
 
 For sak etter [kapittel 3 og](lov/2013-06-21-100/kap3) [4](lov/2013-06-21-100/kap4) skal partane betale
 
-1. gebyr etter [§§ 7-2](lov/2013-06-21-100/§7-2) til 7-5
-2. godtgjering til jordskiftemeddommarar etter domstolloven § 105 a
+1. gebyr etter [§§ 7-2](lov/2013-06-21-100/§7-2) til [7-5](lov/2013-06-21-100/§7-5)
+2. godtgjering til jordskiftemeddommarar etter [domstolloven § 105 a](lov/1915-08-13-5/§105a)
 3. kostnader til grensemerke
-4. godtgjering til ekstrahjelp til verdsetjing etter [§ 3-14](lov/2013-06-21-100/§3-14) og til måling og merking av grenser etter [§§ 4-2](lov/2013-06-21-100/§4-2) og 6-29
+4. godtgjering til ekstrahjelp til verdsetjing etter [§ 3-14](lov/2013-06-21-100/§3-14) og til måling og merking av grenser etter [§§ 4-2](lov/2013-06-21-100/§4-2) og [6-29](lov/2013-06-21-100/§6-29)
 5. godtgjering til rettstolkar og til sakkunnige oppnemnd av retten etter [lov 21. juli 1916 nr. 2](lov/1916-07-21-2) om vidners og sakkyndiges godtgjørelse
 6. kostnader til utskrifter eller kopiar av tinglyste dokument eller dokument frå statsarkivet som jordskifteretten hentar inn på vegner av partane
 7. sideutgifter etter [rettsgebyrloven § 2](lov/1982-12-17-86/§2) andre ledd.
@@ -824,11 +824,11 @@ Partane skal betale gebyr for merking og koordinatfesting av nye grenser og for 
 
 ### § 7-4. Partsgebyr
 
-Partane skal betale to gonger rettsgebyret for kvar part i sak etter [kapittel 3 og](lov/2013-06-21-100/kap3) 4.
+Partane skal betale to gonger rettsgebyret for kvar part i sak etter [kapittel 3](lov/2013-06-21-100/kap3) og [4](lov/2013-06-21-100/kap4).
 
 ### § 7-5. Samla gebyr og arbeidstid
 
-Jordskifteretten kan endre dei samla gebyra etter [§§ 7-2](lov/2013-06-21-100/§7-2) til 7-4 dersom arbeidstida i sak etter [kapittel 3 og](lov/2013-06-21-100/kap3) [4](lov/2013-06-21-100/kap4) avvik nemnande frå det vanlege.
+Jordskifteretten kan endre dei samla gebyra etter [§§ 7-2](lov/2013-06-21-100/§7-2) til [7-4](lov/2013-06-21-100/§7-4) dersom arbeidstida i sak etter [kapittel 3 og](lov/2013-06-21-100/kap3) [4](lov/2013-06-21-100/kap4) avvik nemnande frå det vanlege.
 
 ### III. Fordeling av sakskostnader
 
@@ -920,9 +920,9 @@ Ved anke over dom, orskurd eller vedtak, gjeld reglane i tvisteloven.
 
 Ved anke over jordskifteavgjerd etter [§ 6-23](lov/2013-06-21-100/§6-23) gjeld reglane i [kapittel 6](lov/2013-06-21-100/kap6) så langt dei høver. I tillegg gjeld tvisteloven slik det går fram av paragrafane i kapitlet her.
 
-Ved anke over skjønn eller andre avgjerder tekne i medhald av [§§ 5-1](lov/2013-06-21-100/§5-1) til 5-3 gjeld reglane i tredje ledd.
+Ved anke over skjønn eller andre avgjerder tekne i medhald av [§§ 5-1](lov/2013-06-21-100/§5-1) til [5-3](lov/2013-06-21-100/§5-3) gjeld reglane i tredje ledd.
 
-Skjønn eller andre avgjerder tekne av jordskifteretten i eiga sak etter [§§ 5-4](lov/2013-06-21-100/§5-4) til 5-6, kan prøvast ved krav om overskjønn til lagmannsretten etter [lov 1. juni 1917 nr. 1](lov/1917-06-01-1) om skjønn og ekspropriasjonssaker.
+Skjønn eller andre avgjerder tekne av jordskifteretten i eiga sak etter [§§ 5-4](lov/2013-06-21-100/§5-4) til [5-6](lov/2013-06-21-100/§5-6), kan prøvast ved krav om overskjønn til lagmannsretten etter [lov 1. juni 1917 nr. 1](lov/1917-06-01-1) om skjønn og ekspropriasjonssaker.
 
 Er det i same sak anka over fleire avgjerder etter [§ 6-23](lov/2013-06-21-100/§6-23) samtidig, kan anken behandlast som ei sak for lagmannsretten. Førstelagmannen avgjer om anken skal behandlast som ei sak. Avgjerda kan ikkje ankast.
 
