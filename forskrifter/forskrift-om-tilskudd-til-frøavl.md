@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Landbruks- og matdepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2022-07-01"
+last_change_in_force: "2026-12-09"
 last_updated: null
-xml_hash: "01b71d911f4bb80525bc1ef6d0a630cdb9a2f6e7266e67a0351abba3c57022d5"
+xml_hash: "288960965100c516d533d5046be11cbe86cceb6651c9e732c0036251d531e955"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -197,128 +197,128 @@ Forskriften trer i kraft 1. januar 2017. Fra samme tidspunkt oppheves [forskrift
 
 | *Art/sort* | *Sats, kr pr. kg* |
 | --- | --- |
-| Bladfaks | 10 |
-| Engkvein | 30 |
-| Engrapp | 25 |
-| Hvitkløver | 15 |
-| Krypkvein | 30 |
-| Løkfrø | 300 |
-| Rødsvingel | 20 |
-| Sauesvingel | 25 |
-| Strandrør | 10 |
-| Tetraploid rødkløver | 15 |
-| Økologisk stikkløk | 7 |
+| Bladfaks | 15 |
+| Engkvein | 46 |
+| Engrapp | 38 |
+| Hvitkløver | 23 |
+| Krypkvein | 46 |
+| Løkfrø | 456 |
+| Rødsvingel | 30 |
+| Sauesvingel | 38 |
+| Strandrør | 15 |
+| Tetrapoid rødkløver | 23 |
+| Økologisk stikkløk | 11 |
 
 ### Arealtilskudd
 
-1\. *Gjenlegg*
+1. *Gjenlegg*
 
-| *Art/sort* | *Sats, kr pr. dekar* |
-| --- | --- |
-| Bladfaks | 700 |
-| Engrapp | 700 |
-| Krypkvein | 700 |
-| Rødsvingel | 700 |
-| Sauesvingel | 700 |
-| Strandrør | 700 |
+   | *Art/Sort* | *Sats, kr pr. dekar* |
+   | --- | --- |
+   | Bladfaks | 1064 |
+   | Engrapp | 1064 |
+   | Krypkvein | 1064 |
+   | Rødsvingel | 1064 |
+   | Sauesvingel | 1064 |
+   | Strandrør | 1064 |
+2. *Garantitilskudd*
 
-2\. *Garantitilskudd*
+   | *Art/Sort* | *Sats. kr pr. dekar* |
+   | --- | --- |
+   | Brytsukkerert Aslaug | 15200 |
+   | Hvitkløver | 1500 |
+   | Rødkløver | 1500 |
+   | Rotvekster, vinterlagrer inne | 22800 |
+   | Rotvekster, vernalisert i kjølelager | 22800 |
+   | Rotvekstet, overvintrer ute | 4560 |
+3. *Slått av 1. års eng ved økologisk frøavl*
 
-| *Art/sort* | *Sats, kr pr. dekar* |
-| --- | --- |
-| Brytsukkerert Aslaug | 10 000 |
-| Hvitkløver | 800 |
-| Rødkløver | 800 |
-| Rotvekster, vinterlagrer inne | 15 000 |
-| Rotvekster, vernalisert i kjølelager | 15 000 |
-| Rotvekster, overvintrer ute | 3 000 |
-
-3\. *Slått av 1. års eng ved økologisk frøavl*
-
-Sats, 500 kr pr dekar for alle arter.
+   Sats, 760 kr pr dekar for alle arter.
 
 ### Tilskudd til overlagring
 
 | *Art/sort* | *Maksimal sats, kr pr. kg* |
 | --- | --- |
-| Alsikekløver | 8,90 |
-| Bladfaks | 6,80 |
-| Engkvein | 5,20 |
-| Engrapp | 6,60 |
-| Engsvingel | 4,60 |
-| Hundegras | 4,40 |
-| Hvitkløver | 10,00 |
-| Krypkvein | 5,20 |
-| Luserne | 10,00 |
-| Raigras | 4,30 |
-| Sauesvingel | 6,60 |
-| Strandrør | 6,10 |
-| Timotei | 4,30 |
-| Rødkløver | 10,00 |
-| Rødsvingel | 4,90 |
+| Alsikekløver | 14 |
+| Bladfaks | 10 |
+| Engkvein | 8 |
+| Engrapp | 10 |
+| Engsvingel | 7 |
+| Hundegras | 7 |
+| Hvitkløver | 15 |
+| Krypkvein | 8 |
+| Luserne | 15 |
+| Raigras | 7 |
+| Sauesvingel | 10 |
+| Strandrør | 9 |
+| Timotei | 7 |
+| Rødkløver | 15 |
+| Rødsvingel | 7 |
+
+> Endret ved forskrift [9 des 2026 nr. 2757](forskrift/2026-12-09-2757).
 
 ## Vedlegg 2
 
-Artsliste blomstrende arter
+### Artsliste blomstrende arter
 
-| *Norsk navn:* | *Vitenskapelig navn:* | *Sats*<br>*Pristilskudd per kg* | *Sats*<br>*Gjenlegg per daa* | *Sats*<br>*Garantitilskudd per daa* | *Sats*<br>*Overlagrings-*<br>*tilskudd per kg* |
+| *Norsk navn:* | *Vitenskapelig navn:* | *Sats<br>Pris­tilskudd kr per kg* | *Sats<br>gjenlegg kr per daa* | *Sats<br>Garanti­tilskudd kr per daa* | *Sats<br>Overlagrings­tilskudd kr per kg* |
 | --- | --- | --- | --- | --- | --- |
-| Aksveronika | *Veronica spicata* | 1000 | 1400 | 3400 | 500 |
-| Aurikkelsveve | *Pilosella lactucella* | 1000 | 1400 | 3400 | 500 |
-| Ballblom | *Trollius europaeus* | 1000 | 1400 | 3400 | 500 |
-| Bergmynte | *Origanum vulgare* | 1000 | 1400 | 3400 | 500 |
-| Blodtopp | *Saguisorba officinalis* | 1000 | 1400 | 3400 | 500 |
-| Blåklokke | *Campanula rotundifolia* | 1000 | 1400 | 3400 | 500 |
-| Blåknapp | *Succica pratensis* | 1000 | 1400 | 3400 | 500 |
-| Blåkoll | *Prunella vulgaris* | 1000 | 1400 | 3400 | 500 |
-| Blåmunke | *Jasione montana* | 1000 | 1400 | 3400 | 500 |
-| Engfiol | *Viola canina* | 1000 | 1400 | 3400 | 500 |
-| Enghumleblom | *Geum rivale* | 1000 | 1400 | 3400 | 500 |
-| Engknoppurt | *Centaurea jacea* | 1000 | 1400 | 3400 | 500 |
-| Engnellik | *Dianthus deltoides* | 1000 | 1400 | 3400 | 500 |
-| Engsmelle | *Silene vulgaris* | 1000 | 1400 | 3400 | 500 |
-| Engsoleie | *Ranunculus acris* | 1000 | 1400 | 3400 | 500 |
-| Engtjæreblom | *Lychnis viscaria* | 1000 | 1400 | 3400 | 500 |
-| Fagerknoppurt | *Centaurea scabiosa* | 1000 | 1400 | 3400 | 500 |
-| Firkantperikum | *Hypericum maculatum* | 1000 | 1400 | 3400 | 500 |
-| Fjellgullris | *Solidago virgaurea* subsp. *lapponica* | 1000 | 1400 | 3400 | 500 |
-| Fjellsmelle | *Silene acaulis* | 1000 | 1400 | 3400 | 500 |
-| Fjellsyre | *Oxyria digyna* | 1000 | 1400 | 3400 | 500 |
-| Fjelltistel | *Saussurea alpina* | 1000 | 1400 | 3400 | 500 |
-| Flekkgrisøre | *Hypochaeris maculata* | 1000 | 1400 | 3400 | 500 |
-| Fuglevikke | *Vicia cracca* | 1000 | 1400 | 3400 | 500 |
-| Føllblom | *Scorzoneroides autumnalis* | 1000 | 1400 | 3400 | 500 |
-| Gjeldkarve | *Pimpinella saxifraga* | 1000 | 1400 | 3400 | 500 |
-| Gjerdevikke | *Vicia sepium* | 1000 | 1400 | 3400 | 500 |
-| Gulflatbelg | *Lathyrus pratensis* | 1000 | 1400 | 3400 | 500 |
-| Gullkløver | *Trifolium aureum* | 1000 | 1400 | 3400 | 500 |
-| Gullris | *Solidago virgaurea* | 1000 | 1400 | 3400 | 500 |
-| Gulmaure | *Galium verum* | 1000 | 1400 | 3400 | 500 |
-| Hanekam | *Lychnis flos-cuculi* | 1000 | 1400 | 3400 | 500 |
-| Harekløver | *Trifolium arvense* | 1000 | 1400 | 3400 | 500 |
-| Harerug | *Bistorta vivipara* | 1000 | 1400 | 3400 | 500 |
-| Hårsveve | *Pilosella officinarum* | 1000 | 1400 | 3400 | 500 |
-| Jordnøtt | *Conopodium majus* | 1000 | 1400 | 3400 | 500 |
-| Kattefot | *Antennaria dioica* | 1000 | 1400 | 3400 | 500 |
-| Kvitbladtistel | *Cirsium heterophyllum* | 1000 | 1400 | 3400 | 500 |
-| Marianøkleblom | *Primula veris* | 1000 | 1400 | 3400 | 500 |
-| Markjordbær | *Fragaria vesca* | 1000 | 1400 | 3400 | 500 |
-| Nyseryllik | *Achillea ptarmica* | 1000 | 1400 | 3400 | 500 |
-| Ormehode | *Echium vulgare* | 1000 | 1400 | 3400 | 500 |
-| Prestekrage | *Leucantemum vulgare* | 1000 | 1400 | 3400 | 500 |
-| Prikkperikum | *Hypericum perforatum* | 1000 | 1400 | 3400 | 500 |
-| Rundbelg | *Anthyllis vulneraria* | 1000 | 1400 | 3400 | 500 |
-| Ryllik | *Achillea millefolium* | 1000 | 1400 | 3400 | 500 |
-| Rød jonsokblom | *Silene dioca* | 1000 | 1400 | 3400 | 500 |
-| Rødknapp | *Knautia arvensis* | 1000 | 1400 | 3400 | 500 |
-| Setermjelt | *Astragalus alpinus* | 1000 | 1400 | 3400 | 500 |
-| Smalkjempe | *Plantago lanceolata* | 1000 | 1400 | 3400 | 500 |
-| Smørbukk | *Hylotelephium maximum* | 1000 | 1400 | 3400 | 500 |
-| Småengkall | *Rhinanthus minor* | 1000 | – | 3400 | 500 |
-| Stemorsblomst | *Viola tricolor* | 1000 | 1400 | 3400 | 500 |
-| Svartknoppurt | *Centaurea nigra* | 1000 | 1400 | 3400 | 500 |
-| Sølvmure | *Potentilla argentea* | 1000 | 1400 | 3400 | 500 |
-| Søstermarihånd | *Dactylorhiza samhicina* | 1000 | 1400 | 3400 | 500 |
-| Tepperot | *Potentilla erecta* | 1000 | 1400 | 3400 | 500 |
+| Aksveronika | *Veronica spicata* | 1200 | 1680 | 4080 | 600 |
+| Aurikkelsveve | *Pilosella lactucella* | 1200 | 1680 | 4080 | 600 |
+| Ballblom | *Trollius europaeus* | 1200 | 1680 | 4080 | 600 |
+| Bergmynte | *Origanum vulgare* | 1200 | 1680 | 4080 | 600 |
+| Blodtopp | *Saguisorba officinalis* | 1200 | 1680 | 4080 | 600 |
+| Blåklokke | *Campanula rotundifolia* | 1200 | 1680 | 4080 | 600 |
+| Blåknapp | *Succica pratensis* | 1200 | 1680 | 4080 | 600 |
+| Blåkoll | *Prunella vulgaris* | 1200 | 1680 | 4080 | 600 |
+| Blåmunke | *Jasione montana* | 1200 | 1680 | 4080 | 600 |
+| Engfiol | *Viola canina* | 1200 | 1680 | 4080 | 600 |
+| Enghumleblom | *Geum rivale* | 1200 | 1680 | 4080 | 600 |
+| Engknoppurt | *Centaurea jacea* | 1200 | 1680 | 4080 | 600 |
+| Engnellik | *Dianthus deltoides* | 1200 | 1680 | 4080 | 600 |
+| Engsmelle | *Silene vulgaris* | 1200 | 1680 | 4080 | 600 |
+| Engsoleie | *Ranunculus acris* | 1200 | 1680 | 4080 | 600 |
+| Engtjæreblom | *Lychnis viscaria* | 1200 | 1680 | 4080 | 600 |
+| Fagerknoppurt | *Centaurea scabiosa* | 1200 | 1680 | 4080 | 600 |
+| Firkantperikum | *Hypericum maculatum* | 1200 | 1680 | 4080 | 600 |
+| Fjellgullris | *Solidago virgaurea* subsp. *lapponica* | 1200 | 1680 | 4080 | 600 |
+| Fjellsmelle | *Silene acaulis* | 1200 | 1680 | 4080 | 600 |
+| Fjellsyre | *Oxyria digyna* | 1200 | 1680 | 4080 | 600 |
+| Fjelltistel | *Saussurea alpina* | 1200 | 1680 | 4080 | 600 |
+| Flekkgrisøre | *Hypochaeris maculata* | 1200 | 1680 | 4080 | 600 |
+| Fuglevikke | *Vicia cracca* | 1200 | 1680 | 4080 | 600 |
+| Føllblom | *Scorzoneroides autumnalis* | 1200 | 1680 | 4080 | 600 |
+| Gjeldkarve | *Pimpinella saxifraga* | 1200 | 1680 | 4080 | 600 |
+| Gjerdevikke | *Vicia sepium* | 1200 | 1680 | 4080 | 600 |
+| Gulflatbelg | *Lathyrus pratensis* | 1200 | 1680 | 4080 | 600 |
+| Gullkløver | *Trifolium aureum* | 1200 | 1680 | 4080 | 600 |
+| Gullris | *Solidago virgaurea* | 1200 | 1680 | 4080 | 600 |
+| Gulmaure | *Galium verum* | 1200 | 1680 | 4080 | 600 |
+| Hanekam | *Lychnis flos-cuculi* | 1200 | 1680 | 4080 | 600 |
+| Harekløver | *Trifolium arvense* | 1200 | 1680 | 4080 | 600 |
+| Harerug | *Bistorta vivipara* | 1200 | 1680 | 4080 | 600 |
+| Hårsveve | *Pilosella officinarum* | 1200 | 1680 | 4080 | 600 |
+| Jordnøtt | *Conopodium majus* | 1200 | 1680 | 4080 | 600 |
+| Kattefot | *Antennaria dioica* | 1200 | 1680 | 4080 | 600 |
+| Kvitbladtistel | *Cirsium heterophyllum* | 1200 | 1680 | 4080 | 600 |
+| Marianøklablom | *Primula veris* | 1200 | 1680 | 4080 | 600 |
+| Markjordbær | *Fragaria vesca* | 1200 | 1680 | 4080 | 600 |
+| Nyseryllik | *Achillea ptarmica* | 1200 | 1680 | 4080 | 600 |
+| Ormehode | *Echium vulgare* | 1200 | 1680 | 4080 | 600 |
+| Prestekrage | *Leucantemum vulgare* | 1200 | 1680 | 4080 | 600 |
+| Prikkperikum | *Hypericum perforatum* | 1200 | 1680 | 4080 | 600 |
+| Rundbelg | *Anthyllis vulneraria* | 1200 | 1680 | 4080 | 600 |
+| Ryllik | *Achillea millefolium* | 1200 | 1680 | 4080 | 600 |
+| Rød jonsokblom | *Silene dioca* | 1200 | 1680 | 4080 | 600 |
+| Rødknapp | *Knautia arvensis* | 1200 | 1680 | 4080 | 600 |
+| Setermjelt | *Astragalus alpinus* | 1200 | 1680 | 4080 | 600 |
+| Smalkjempe | *Plantago lanceolata* | 1200 | 1680 | 4080 | 600 |
+| Smørbukk | *Hylotelephium maximum* | 1200 | 1680 | 4080 | 600 |
+| Småengkall | *Rhinanthus minor* | 1200 | 1680 | 4080 | 600 |
+| Stemorsblomst | *Viola tricolor* | 1200 | 1680 | 4080 | 600 |
+| Svartknoppurt | *Centaurea nigra* | 1200 | 1680 | 4080 | 600 |
+| Sølvmure | *Potentilla argentea* | 1200 | 1680 | 4080 | 600 |
+| Søstermarihånd | *Dactylorhiza samhicina* | 1200 | 1680 | 4080 | 600 |
+| Tepperot | *Potentilla erecta* | 1200 | 1680 | 4080 | 600 |
 
-> Tilføyd ved forskrift [29 juni 2022 nr. 1249](forskrift/2022-06-29-1249) (i kraft 1 juli 2022).
+> Tilføyd ved forskrift [29 juni 2022 nr. 1249](forskrift/2022-06-29-1249) (i kraft 1 juli 2022), endret ved forskrift [9 des 2026 nr. 2757](forskrift/2026-12-09-2757).
