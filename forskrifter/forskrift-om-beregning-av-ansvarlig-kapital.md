@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1991-03-31"
 last_change_in_force: "2024-01-01"
 last_updated: "2019-09-24"
-xml_hash: "72b58d8e66d1de02801379824c780f85d4ad93a1ce2720c8d0d91f6b530f1a22"
+xml_hash: "7ec67040e113fe73a85fcae441b862d4b83f28a0894b0593525daa1420b6518e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -28,11 +28,11 @@ Del A i denne forskrift gjelder for forvaltningsselskaper for verdipapirfond og 
 
 Del B i denne forskrift gjelder for banker, kredittforetak, finansieringsforetak, holdingforetak i finanskonsern som ikke er forsikringskonsern, verdipapirforetak og forvaltningsselskaper for verdipapirfond og forvaltere av alternative investeringsfond som har tillatelse til å drive aktiv forvaltning, og angir hvordan den ansvarlige kapital i disse foretakene defineres og beregnes i samsvar med de lovmessige minstekrav og krav om forsvarlig kapitaldekning.
 
-> Endret ved [forskrifter 17 juli 1996 nr. 781](forskrift/1996-07-17-781) (i kraft 31 des 1996), [7 nov 1997 nr. 1153](forskrift/1997-11-07-1153) (i kraft 1 des 1997), [14 des 2006 nr. 1507](forskrift/2006-12-14-1507) (i kraft 1 jan 2007), [22 aug 2014 nr. 1103](forskrift/2014-08-22-1103) (i kraft 30 sep 2014), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017).
+> Endret ved [forskrifter 17 juli 1996 nr. 781](forskrift/1996-07-17-781) (i kraft 31 des 1996), [7 nov 1997 nr. 1153](forskrift/1997-11-07-1153) (i kraft 1 des 1997), [14 des 2006 nr. 1507](forskrift/2006-12-14-1507) (i kraft 1 jan 2007), [22 aug 2014 nr. 1103](forskrift/2014-08-22-1103) (i kraft 30 sep 2014), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ## Del A
 
-> Tilføyd ved [forskrift 22 aug 2014 nr. 1103](forskrift/2014-08-22-1103) (i kraft 30 sep 2014).
+> Tilføyd ved [forskrift 22 aug 2014 nr. 1103](forskrift/2014-08-22-1103) (i kraft 30 sep 2014). Overskriften **oppheves** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ### § 2. Ansvarlig kapital
 
@@ -113,9 +113,13 @@ Tilleggskapitalen kan bestå av følgende poster:
 
 > Endret ved [forskrifter 17 juli 1996 nr. 781](forskrift/1996-07-17-781) (i kraft 31 des 1996), [11 jan 2000 nr. 22](forskrift/2000-01-11-22) (fom regnskapsåret 1999), [14 des 2006 nr. 1507](forskrift/2006-12-14-1507) (i kraft 1 jan 2007), [18 des 2009 nr. 1726](forskrift/2009-12-18-1726) (i kraft 21 des 2009), [20 des 2010 nr. 1717](forskrift/2010-12-20-1717) (i kraft 1 jan 2011), [22 aug 2014 nr. 1103](forskrift/2014-08-22-1103) (i kraft 30 sep 2014), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017).
 
-### § 5. (Opphevet 1 jan 2007 ved forskrift 14 des 2006 nr. 1507.)
+### § 5. (Opphevet)
 
-### § 6. (Opphevet ved forskrift 23 des 1992 nr. 1202.)
+> Opphevet ved [forskrift 14 des 2006 nr. 1507](forskrift/2006-12-14-1507) (i kraft 1 jan 2007).
+
+### § 6. (Opphevet)
+
+> Opphevet ved [forskrift 23 des 1992 nr. 1202](forskrift/1992-12-23-1202).
 
 ### § 7. Fradragsposter
 
@@ -181,7 +185,7 @@ Fondsobligasjonskapital opptatt før 31. desember 2010 som teller med som kjerne
 
 ## Del B
 
-> Tilføyd ved [forskrift 22 aug 2014 nr. 1103](forskrift/2014-08-22-1103) (i kraft 30 sep 2014), opphevet ved [forskrift 19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, unntatt § 22).
+> Tilføyd ved [forskrift 22 aug 2014 nr. 1103](forskrift/2014-08-22-1103) (i kraft 30 sep 2014), opphevet ved [forskrift 19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, unntatt § 22). Overskrifen **oppheves** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 **§ 12 – § 21** (Opphevet)
 
@@ -191,4 +195,4 @@ Fondsobligasjonskapital opptatt før 31. desember 2010 som teller med som kjerne
 
 Denne forskrift trer i kraft samtidig med forskrift om minstekrav til kapitaldekning i finansinstitusjoner, jf. [lov 10. juni 1988 nr. 40](lov/1988-06-10-40) om finansieringsvirksomhet og finansinstitusjoner [§§ 2-9](lov/1988-06-10-40/§2-9) tredje ledd og [3-17](lov/1988-06-10-40/§3-17).
 
-> Endret ved [forskrifter 14 des 2006 nr. 1507](forskrift/2006-12-14-1507) (i kraft 1 jan 2007, tidligere § 9), [22 aug 2014 nr. 1103](forskrift/2014-08-22-1103) (i kraft 30 sep 2014, tidligere § 10).
+> Endret ved [forskrifter 14 des 2006 nr. 1507](forskrift/2006-12-14-1507) (i kraft 1 jan 2007, tidligere § 9), [22 aug 2014 nr. 1103](forskrift/2014-08-22-1103) (i kraft 30 sep 2014, tidligere § 10). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
