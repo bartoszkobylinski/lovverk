@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2018-09-01"
 last_change_in_force: "2026-05-18"
 last_updated: "2022-04-26"
-xml_hash: "52646f09125c019feaaf2185883f309133459c08801dd493d710a3aa836aa8dc"
+xml_hash: "9d923fd0270d31daa8126b3c06161ab7e45ff20ba55328a0d4f1b3c7221d171e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -280,6 +280,8 @@ I tillegg til dei krava [rekneskapslova](lov/1998-07-17-56) stiller til rekneska
 4. handel med eigarane til skolen eller deira nærståande. Spesifiseringa skal vise kven skolen handlar med, kva slags vare eller teneste som er kjøpt og totalbeløpa for dei ulike varene og tenestene. Skolar som ikkje har hatt handel med eigarar eller nærståande, skal spesifisere dette.
 5. tilleggsverksemd. Driv skolen tilleggsverksemd etter [§ 2-2](forskrift/2018-09-01-1295/§2-2) og [§ 7-1](forskrift/2018-09-01-1295/§7-1), skal skolen vise korleis felleskostnadene er fordelte på avdelingane.
 
+> **Vert endra** ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
+
 ### § 8-3. Krav til revisor og revisjon
 
 Revisjonen skal utførast av ein statsautorisert eller registrert revisor i samsvar med [revisorlova](lov/1999-01-15-2).
@@ -294,7 +296,7 @@ Dersom revisor seier frå seg revisjonsoppdraget for ein privatskole som følgje
 
 Utdanningsdirektoratet kan også krevje andre stadfestingar eller opplysningar frå revisor enn dei som er nemnde i denne paragrafen.
 
-> Endra ved forskrifter [11 des 2020 nr. 2746](forskrift/2020-12-11-2746), [11 nov 2025 nr. 2261](forskrift/2025-11-11-2261).
+> Endra ved forskrifter [11 des 2020 nr. 2746](forskrift/2020-12-11-2746), [11 nov 2025 nr. 2261](forskrift/2025-11-11-2261). **Vert endra** ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
 
 ### § 8-5. Skolen si informasjonsplikt overfor revisor
 
