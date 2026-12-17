@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2007-11-01"
 last_change_in_force: "2026-11-12"
 last_updated: "2024-11-06"
-xml_hash: "6ca3e2937f7875da04088ffaae2d03de854b2f9540653de06be89996f4ec5ce1"
+xml_hash: "4ab4052ac7eeb6f52dd24e519844cee462bb6f272486705df8f9cb74eba64817"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-10T19:19:11.230559+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1445,7 +1445,7 @@ Medlemmet skal, før det gjør forretninger med kunde, informere denne om Verdip
 
 Verdipapirforetak er inntil videre unntatt fra bestemmelsen i [verdipapirhandelloven § 9-42](lov/2007-06-29-75/§9-42) om krav til bevaringsbuffer, systemrisikobuffer, buffer for systemviktige foretak og motsyklisk kapitalbuffer.
 
-> Tilføyd ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019).
+> Tilføyd ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019). **Oppheves** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ### Kapittel 10. Verdipapirforetakets virksomhet mv.
 
