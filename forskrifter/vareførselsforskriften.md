@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2023-01-01"
 last_change_in_force: "2026-11-01"
 last_updated: "2024-07-30"
-xml_hash: "630acb634bcc396d0ba9fd9a3257e1778038e018947bd7e8506d7b8017f3c7ab"
+xml_hash: "789d8990666e3de3ed47b0c230e3efbb3cf49fe28e03d7928b527f17550dc53b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-01T11:01:32.195391+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1843,7 +1843,7 @@ Personer som skal reise til utlandet kan kjøpe varer som ikke har gått over i 
 
 (2) Bilaterale landbruksavtaler som er inngått i henhold til frihandelsavtalene, kan inneholde avvikende regler. Disse vil i tilfelle gjelde foran bestemmelsene i første ledd. Vilkårene i henhold til første ledd gjelder også for bilaterale avtaler om landbruksvarer, i den utstrekning disse ikke inneholder egne vilkår.
 
-> Endret ved forskrifter [24 nov 2023 nr. 1921](forskrift/2023-11-24-1921) (med virkning fra 1 sep 2023), [24 nov 2023 nr. 1921](forskrift/2023-11-24-1921) (i kraft 1 des 2023), [24 sep 2025 nr. 1918](forskrift/2025-09-24-1918) (i kraft 1 okt 2025), [19 des 2025 nr. 2803](forskrift/2025-12-19-2803) (i kraft 1 jan 2026), [19 des 2025 nr. 2803](forskrift/2025-12-19-2803) (i kraft 1 feb 2026), [17 feb 2026 nr. 229](forskrift/2026-02-17-229) (i kraft 1 mars 2026), [21 aug 2026 nr. 1660](forskrift/2026-08-21-1660) (i kraft 1 sep 2026), [15 okt 2026 nr. 2076](forskrift/2026-10-15-2076) (i kraft 1 nov 2026).
+> Endret ved forskrifter [24 nov 2023 nr. 1921](forskrift/2023-11-24-1921) (med virkning fra 1 sep 2023), [24 nov 2023 nr. 1921](forskrift/2023-11-24-1921) (i kraft 1 des 2023), [24 sep 2025 nr. 1918](forskrift/2025-09-24-1918) (i kraft 1 okt 2025), [19 des 2025 nr. 2803](forskrift/2025-12-19-2803) (i kraft 1 jan 2026), [19 des 2025 nr. 2803](forskrift/2025-12-19-2803) (i kraft 1 feb 2026), [17 feb 2026 nr. 229](forskrift/2026-02-17-229) (i kraft 1 mars 2026), [21 aug 2026 nr. 1660](forskrift/2026-08-21-1660) (i kraft 1 sep 2026), [15 okt 2026 nr. 2076](forskrift/2026-10-15-2076) (i kraft 1 nov 2026). **Endres** ved forskrift [15 des 2026 nr. 2809](forskrift/2026-12-15-2809) (i kraft 1 jan 2027).
 
 ### § 5-11-2. Krav til fysisk eller bokføringsmessig atskillelse – frihandelsavtale
 
