@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2018-07-01"
 last_change_in_force: "2023-01-01"
 last_updated: "2022-03-23"
-xml_hash: "a0c45fcc261a718afdf5f27797bde82ed5b943c610b7de75025fb0b67e9dd8ac"
+xml_hash: "4414ec0e01d65cd4b4e192e1a24c8079f02c3f4060e9ac751f613d249d39c641"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -201,7 +201,7 @@ Kommunen skal bistå med opplysninger til oppfølgningsrapportene og utarbeide o
 
 ### § 24. Likestilling mellom adoptivbarn og andre barn
 
-Et adoptivbarn og dets etterkommere får samme rettslige stilling som om adoptivbarnet var adoptivforeldrenes egenfødte barn, dersom ikke noe annet følger av [odelslova §§ 12](lov/1974-06-28-58/§12) og [52](lov/1974-06-28-58/§52), statsborgerloven [§ 5](lov/1974-06-28-58/§5) og navneloven [§ 5](lov/1974-06-28-58/§5).
+Et adoptivbarn og dets etterkommere får samme rettslige stilling som om adoptivbarnet var adoptivforeldrenes egenfødte barn, dersom ikke noe annet følger av [odelslova §§ 12](lov/1974-06-28-58/§12) og [52](lov/1974-06-28-58/§52), [statsborgerloven § 5](lov/2005-06-10-51/§5) og [navneloven § 5](lov/2002-06-07-19/§5).
 
 Dersom en ektefelle eller samboer har adoptert den andre ektefellens eller samboerens barn, får barnet samme rettslige stilling som det ville ha fått om det var deres felles barn. Det samme gjelder dersom barnet adopteres av forelderens tidligere ektefelle eller samboer.
 
@@ -380,7 +380,7 @@ Brudd på taushetsplikten etter [§ 35](lov/2017-06-16-48/§35) andre ledd straf
 
 ### § 52. Ikrafttredelse
 
-Loven gjelder fra det tidspunktet[^1] Kongen bestemmer. Fra samme tidspunkt oppheves [lov 28. februar 1986 nr. 8](lov/1986-02-28-8) om adopsjon.
+Loven gjelder fra det tidspunktet[^1] Kongen bestemmer. Fra samme tidspunkt oppheves [lov 28. februar 1986 nr. 8 om adopsjon](lov/1986-02-28-8).
 
 Kongen kan bestemme at enkelte nye bestemmelser trer i kraft på et senere tidspunkt.
 
@@ -388,7 +388,7 @@ Kongen kan bestemme at enkelte nye bestemmelser trer i kraft på et senere tidsp
 
 ### § 53. Overgangsregler
 
-Loven gjelder for adopsjoner etter tidligere lovgivning, men for adopsjoner fra før 1. juli 1957 gjelder den bare dersom det er fastsatt utvidet arverett etter [lov 2. april 1917 nr. 1](lov/1917-04-02-1) om adoption § 15 b, slik den lød etter [lov 24. mai 1935 nr. 2](lov/1935-05-24-2) om endring i adopsjonsloven.
+Loven gjelder for adopsjoner etter tidligere lovgivning, men for adopsjoner fra før 1. juli 1957 gjelder den bare dersom det er fastsatt utvidet arverett etter [lov 2. april 1917 nr. 1 om adoption § 15 b](lov/1917-04-02-1/§15b), slik den lød etter [lov 24. mai 1935 nr. 2 om endring i adopsjonsloven](lov/1935-05-24-2).
 
 Loven gjelder bare for adopsjonssøknader som mottas av adopsjonsmyndigheten etter lovens ikrafttredelse.
 
