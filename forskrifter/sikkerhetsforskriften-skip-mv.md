@@ -11,18 +11,16 @@ ministry:
 date_in_force: "2004-07-01"
 last_change_in_force: "2023-03-27"
 last_updated: null
-xml_hash: "a47416a7abe2223f2e3d55710e98ec1ae41441ac0dcf021e0e547be6e1a02263"
+xml_hash: "3c392b7994fdb56a354b3584ca4237093234cb83cc86398d1b34ba0f24c21c7f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-12T19:21:19.291181+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
 
 # Forskrift om sikkerhet, pirat- og terrorberedskapstiltak og bruk av maktmidler om bord på skip og flyttbare boreinnretninger (sikkerhetsforskriften)
-
-> **Endres** ved forskrift [6 des 2026 nr. 2719](forskrift/2026-12-06-2719) (i kraft 1 juli 2027).
 
 ## Kapittel 1: Generelle bestemmelser
 
