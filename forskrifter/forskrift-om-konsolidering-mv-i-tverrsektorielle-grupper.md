@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2016-01-31"
 last_change_in_force: "2023-11-03"
 last_updated: "2021-02-12"
-xml_hash: "5b9e065340d290e093e0997c81d7554f9f6df78ef45132ccd7750b5af2615862"
+xml_hash: "cedc8822ba8391f8785e11757cec18fe9073e683226e7929e38bd77e50d21182"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -38,6 +38,8 @@ Forskriften gjelder ikke for foretak i tverrsektorielle finansielle grupper som 
 
 Konsolidering etter [finansforetaksloven § 18-2](lov/2015-04-10-17/§18-2), [verdipapirhandelloven § 9-21](lov/2007-06-29-75/§9-21) og denne forskrift skal foretas når foretaket har deltakerinteresser i eller felles ledelse med et annet foretak slik at de sammen utgjør en tverrsektoriell finansiell gruppe. Plikten gjelder øverste norske foretak i gruppen.
 
+> **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
+
 ## § 2. Definisjoner
 
 Som tverrsektoriell finansiell gruppe regnes en gruppe som i tillegg til å omfatte forsikringsforetak også omfatter minst ett av følgende foretak: bank, kredittforetak, finansieringsforetak, verdipapirforetak, forvaltningsselskap for verdipapirfond med tillatelse til å yte aktiv forvaltning eller forvalter av alternative investeringsfond med tillatelse til å yte aktiv forvaltning.
@@ -55,6 +57,8 @@ Som risikokonsentrasjon regnes eksponeringer som kan true soliditeten eller den 
 
 Som konserninterne transaksjoner regnes transaksjoner og engasjementer mellom foretak i et finanskonsern, mellom finansforetak og tilknyttet foretak, og mellom finansforetak og deltakende foretak, samt transaksjoner gjennomført med en person som har nære forbindelser til gruppen.
 
+> **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
+
 ## § 3. Oppfyllelse av soliditetskrav på konsolidert basis
 
 Summen av ansvarlig kapital for kredittinstitusjonsvirksomheten og verdipapirforetaksvirksomheten og ansvarlig kapital for forsikringsvirksomheten, begge beregnet på konsolidert basis, skal være tilstrekkelig til å dekke summen av sektorkravene som nevnt i annet og tredje ledd.
@@ -65,6 +69,8 @@ Som sektorkrav for kredittinstitusjonsvirksomheten og verdipapirforetaksvirksomh
 2. kravet til kapital for verdipapirforetak, forvaltningsselskap for verdipapirfond med tillatelse til å yte aktiv forvaltning og forvalter av alternative investeringsfond med tillatelse til å yte aktiv forvaltning etter [verdipapirhandelloven § 9-15](lov/2007-06-29-75/§9-15) og [§ 9-15](lov/2007-06-29-75/§9-15)a samt eventuelle kapitalkrav etter [§ 9-16](lov/2007-06-29-75/§9-16) sjette ledd.
 
 Som sektorkrav for forsikringsforetak regnes solvenskapitalkravet etter [finansforetaksloven § 14-10](lov/2015-04-10-17/§14-10) medregnet eventuelle kapitalkravstillegg etter [finansforetaksloven § 14-13](lov/2015-04-10-17/§14-13).
+
+> **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ## § 4. Konsolideringsmetode
 
@@ -95,6 +101,8 @@ For forsikringsforetak kan følgende kapitalelementer bare medregnes på sektorn
 Finanstilsynet kan ved enkeltvedtak bestemme at også andre særskilte kapitalelementer bare skal kunne medregnes på sektornivå.
 
 Annen ansvarlig kapital enn den som er nevnt i annet til fjerde ledd og som ikke skal elimineres etter [§ 6](forskrift/2015-12-18-1764/§6), medregnes fullt ut ved beregningen av dekningen av det konsoliderte kapitalkravet.
+
+> **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ## § 6. Medregning av ansvarlig kapital fra datterforetak etter sektorregler
 
