@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2012-01-01"
 last_change_in_force: "2025-08-20"
 last_updated: "2021-03-16"
-xml_hash: "9224bd7cfe191104842e5f461cba844118ad729eb7dd354b0f8f8d8635239c62"
+xml_hash: "f696f920198617c9003360d38b7d983fea941706f1d91eff7eb15a055319c654"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -46,7 +46,7 @@ eu_basis: []
 
 (1) For forvaltningsselskap med tillatelse etter [verdipapirfondloven § 2-1](lov/2011-11-25-44/§2-1) annet ledd og tredje ledd nr. 1, gjelder [verdipapirhandelloven § 9-16](lov/2007-06-29-75/§9-16), [§ 9-18](lov/2007-06-29-75/§9-18), [§ 9-19](lov/2007-06-29-75/§9-19), [§ 9-21](lov/2007-06-29-75/§9-21) første ledd, [§ 9-38](lov/2007-06-29-75/§9-38) til [§ 9-43](lov/2007-06-29-75/§9-43) og [§ 9-45](lov/2007-06-29-75/§9-45) til [§ 9-49](lov/2007-06-29-75/§9-49), [§ 10-3](lov/2007-06-29-75/§10-3) tredje ledd, [§ 10-4](lov/2007-06-29-75/§10-4), [§ 10-5](lov/2007-06-29-75/§10-5), [§ 10-9](lov/2007-06-29-75/§10-9) til [§ 10-17](lov/2007-06-29-75/§10-17) og [§ 10-22](lov/2007-06-29-75/§10-22) og forskrifter gitt i medhold av disse bestemmelsene så langt de passer.
 
-> Endret ved [forskrifter 16 nov 2018 nr. 1710](forskrift/2018-11-16-1710) (i kraft 1 jan 2019), [6 april 2020 nr. 694](forskrift/2020-04-06-694).
+> Endret ved [forskrifter 16 nov 2018 nr. 1710](forskrift/2018-11-16-1710) (i kraft 1 jan 2019), [6 april 2020 nr. 694](forskrift/2020-04-06-694). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ## Kapittel 2. Forvaltningsselskap
 
@@ -96,7 +96,7 @@ eu_basis: []
 
 (6) For foretak som ikke oppfyller kravet til ansvarlig kapital, kan Finanstilsynet i særlige tilfeller og for en begrenset tidsperiode samtykke i at et forvaltningsselskap kan ha lavere ansvarlig kapital for å rette opp forholdet eller avslutte virksomheten.
 
-> Endret ved [forskrift 19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Endret ved [forskrift 19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ### II. Utkontraktering
 
