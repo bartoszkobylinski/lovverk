@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: "2026-12-01"
 last_updated: null
-xml_hash: "004f0043344d7ab47fd99d18c356b475594e1dd323a5aa4f1be5b562d9713ba7"
+xml_hash: "21caa7a0e48de04724cbbcffb8cff0c58a71fcdb5b1eb98246c673a2d340ddb9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -50,11 +50,15 @@ Søkarar som har utanlandsk vidaregåande opplæring frå land utanfor Norden, s
 
 Søkarar som har utanlandsk vidaregåande opplæring frå land utanfor Norden og som ikkje oppfyller krava i andre ledd, er kvalifisert når dei kan dokumentere å ha bestått fag i samsvar med [§ 2-2 andre ledd](forskrift/2025-09-11-1850/§2-2/ledd/2).
 
+> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+
 ### § 2-4. Opptak på grunnlag av utdanning frå International Baccalaureate (IB)
 
 Søkarar med Diplom frå IB som enten har teke norsk A på minst lågare nivå («standard level»), eller norsk B på høgare nivå («higher level»), eller fyller kravet til norsk i [vedlegg I](forskrift/2025-09-11-1850/vedleggI) (GSU-lista), får generell studiekompetanse. Sjå også [§ 7-2](forskrift/2025-09-11-1850/§7-2).
 
 Søkarar som ikkje har oppnådd Diplom frå IB, men som har fått IB Diploma Programme Course Result (tidlegare IB-Certificate), får generell studiekompetanse om dei oppfyller norskkravet i første ledd, har meir enn 20 poeng og enten har bestått tre fag på lågare nivå («standard level») og tre fag på høgare nivå («higher level»), eller bestått to fag på lågare nivå («standard level») og fire fag på høgare nivå («higher level»). Slike søkarar kan ikkje ha lågare karakter enn 3 i desse faga. For begge alternativa må faget Theory of Knowledge, Creativity, Action and Service og Extended Essay vere bestått.
+
+> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 ### § 2-5. Opptak på grunnlag av høgare yrkesfagleg utdanning og høgare utdanning
 
@@ -108,6 +112,8 @@ Universitet og høgskular kan gjere unntak frå kravet om generell studiekompeta
 1. Studium i utøvande og skapande kunst, scenekunst og musikk
 2. Studium i film, audiovisuelle media, og tv ved Høyskolen Kristiania
 3. Studium ved Den norske filmskolen ved Universitetet i Innlandet.
+
+> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 ### § 3-8. Opptak med unntak frå kravet om norskkunnskapar
 
@@ -209,6 +215,8 @@ Søkarar med utanlandsk vidaregåande opplæring skal rangerast på grunnlag av 
 
 For søkarar med utanlandsk vidaregåande opplæring som kvalifiserer for opptak etter [§ 2-3 tredje ledd](forskrift/2025-09-11-1850/§2-3/ledd/3) skal tilleggspoeng for fag som nemnd i [§ 5-7](forskrift/2025-09-11-1850/§5-7) som er avlagt i norsk vidaregåande opplæring, reknast inn i karakterpoengsummen etter ei gjennomsnittsutrekning som om søkaren hadde 25 karakterar frå det utanlandske vitnemålet.
 
+> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+
 ### § 5-7. Tilleggspoeng for realfag og samisk frå vidaregåande opplæring
 
 Søkarar får inntil to tilleggspoeng for programfag frå programområde for realfag og eitt tilleggspoeng for samisk som førstespråk frå vidaregåande opplæring. Faga må vere bestått. Søkarar skal ikkje få utteljing for fag som overlappar kvarandre. Alle programfag frå programområde for realfag med eit omfang på 140 timar gir 0,25 tilleggspoeng, med unntak av faga matematikk R2 og fysikk 2, som gir 0,5 tilleggspoeng. Søkarar får ikkje tilleggspoeng for samisk som førstespråk ved opptak til studium med kvote for søkarar med samisk språkkompetanse.
@@ -298,6 +306,8 @@ Opptaksprøvar skal brukast som einaste rangeringsgrunnlag, etter reglar fastset
 
 Institusjonane som har rangerande opptaksprøvar skal i utforming og gjennomføring av slike opptaksprøvar ta omsyn til at studiet reelt sett skal vere ope for søkarar frå heile landet.
 
+> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+
 ## Kapittel 6. Det samordna opptaket
 
 ### § 6-1. Det samordna opptaket
@@ -305,6 +315,8 @@ Institusjonane som har rangerande opptaksprøvar skal i utforming og gjennomfør
 Direktoratet for høgare utdanning og kompetanse er ansvarleg for å samordne opptaket til grunnutdanningar ved universitet og høgskular i Noreg.
 
 Ved endringar som institusjonane kan fastsette sjølv i opptakskrav eller rangeringsreglar for studium i det samordna opptaket, skal institusjonane informere direktoratet for høgare utdanning og kompetanse minst eitt år før endringane tek til å gjelde.
+
+> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 ### § 6-2. Behandling av personopplysningar i opptaket
 
@@ -370,6 +382,8 @@ Søkarar som dokumenterer fastsette spesielle opptakskrav med studieretningsfag 
 Forskrifta trer i kraft 1. januar 2027. Frå same dato blir [forskrift 6. januar 2017 nr. 13 om opptak til høgare utdanning](forskrift/2017-01-06-13) oppheva.
 
 ## Vedlegg I: Generell studiekompetanse for søkarar med utanlandsk utdanning – GSU-lista
+
+> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 Krav til generell studiekompetanse for søkarar med utanlandsk utdanning er sett saman av eit utdanningskrav og to språkkrav: norsk og engelsk.
 
@@ -645,6 +659,8 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 
 ## Vedlegg II: Tabellar for omrekning av karakterar frå utanlandsk vidaregåande utdanning
 
+> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+
 ### Omrekning av utanlandske karakterar
 
 For å gi søkjarar med utanlandsk vidaregåande opplæring ein karakterpoengsum dei kan bruke i opptaket til grunnutdanningar, må ein rekne om karakterane frå den utanlandske karakterskalaen til den som er brukt i norsk vidaregåande opplæring (1–6, med 2 som lågaste ståkarakter). Til dette brukar ein omrekningstabellar, om mogleg. Departementet har gitt Direktoratet for høgare utdanning og kompetanse ved tenesta Samordna opptak i oppgåve å utarbeide dei fleste omrekningstabellar. Samordna opptak har òg som oppgåve å halde ved like og gjere tabellane kjende.
@@ -886,7 +902,7 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 
 ## Vedlegg III: Spesielle opptakskrav
 
-> Vedlegg endra ved forskrifter [24 nov 2026 nr. 2473](forskrift/2026-11-24-2473), [1 des 2026 nr. 2594](forskrift/2026-12-01-2594).
+> Vedlegg endra ved forskrifter [24 nov 2026 nr. 2473](forskrift/2026-11-24-2473), [1 des 2026 nr. 2594](forskrift/2026-12-01-2594). **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 *Tabell A: Spesielle opptakskrav for opptak til helse- og veterinærfag*
 
