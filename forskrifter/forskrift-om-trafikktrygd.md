@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1974-05-15"
 last_change_in_force: "2022-09-28"
 last_updated: null
-xml_hash: "41c8ba23a2a489331b5135d49c6422f2a396c56bb876cd23be66030429fd8680"
+xml_hash: "dfa8bee356ba97d6e8f9e550be551ab355e4d4134c2f675e07ec2630e59c48d8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -103,7 +103,7 @@ Forsikringstakeren har rett til når som helst å anmode om en erklæring om tre
 
 Sentralorganet skal treffe alle egnede tiltak for å lette de skadelidtes, deres forsikringsforetaks eller deres juridiske representanters tilgang til de grunnleggende opplysninger som er nødvendige for å behandle erstatningskrav. Disse grunnleggende opplysningene skal ved behov gjøres tilgjengelige i elektronisk form i et sentralt register og gjøres tilgjengelige for de berørte parter når de uttrykkelig anmoder om det.
 
-> Tilføyd ved [forskrift 24 juni 2002 nr. 711](forskrift/2002-06-24-711) (i kraft 1 jan 2003), endret ved [forskrifter 22 juni 2007 nr. 700](forskrift/2007-06-22-700), [18 mars 2022 nr. 415](forskrift/2022-03-18-415) (i kraft 12 sep 2022).
+> Tilføyd ved [forskrift 24 juni 2002 nr. 711](forskrift/2002-06-24-711) (i kraft 1 jan 2003), endret ved [forskrifter 22 juni 2007 nr. 700](forskrift/2007-06-22-700), [18 mars 2022 nr. 415](forskrift/2022-03-18-415) (i kraft 12 sep 2022). **Endres** ved forskrift [2 des 2026 nr. 2751](forskrift/2026-12-02-2751) (i kraft 1 jan 2027).
 
 ## § 1e.
 
@@ -122,7 +122,7 @@ Erstatningsorganet skal straks det har mottatt erstatningskrav fra den skadelidt
 
 Dersom erstatningsorganet utbetaler erstatning til skadelidte, kan det kreve refusjon for det utbetalte erstatningsbeløp av erstatningsorganet i den EØS-stat hvor skadevolders trygdelag har sitt etablerte forretningssted. Sistnevnte erstatningsorgan trer da inn i skadelidtes rettigheter overfor skadevolderen eller dennes trygdelag, i den utstrekning erstatningsorganet i den EØS-stat hvor skadelidte er bosatt har utbetalt denne erstatning for skaden.
 
-> Tilføyd ved [forskrift 24 juni 2002 nr. 711](forskrift/2002-06-24-711) (i kraft 1 jan 2003).
+> Tilføyd ved [forskrift 24 juni 2002 nr. 711](forskrift/2002-06-24-711) (i kraft 1 jan 2003). **Endres** ved forskrift [2 des 2026 nr. 2751](forskrift/2026-12-02-2751) (i kraft 1 jan 2027).
 
 ## § 1f.
 
@@ -145,6 +145,10 @@ Dersom trygdelaget, skadebehandlingsrepresentanter, informasjonssenter eller ers
 Dersom pålegg etter første ledd ikke blir oppfylt kan Finanstilsynet fastsette at de personer eller den institusjon som skal oppfylle pålegget, skal betale løpende daglig mulkt til forholdet er rettet. Pålegg om mulkt er tvangsgrunnlaget for utlegg.
 
 > Tilføyd ved [forskrift 29 nov 2002 nr. 1337](forskrift/2002-11-29-1337) (i kraft 1 jan 2003), endret ved [forskrift 18 des 2009 nr. 1726](forskrift/2009-12-18-1726) (i kraft 21 des 2009).
+
+## § 1h.
+
+> **Tilføyes** ved forskrift [2 des 2026 nr. 2751](forskrift/2026-12-02-2751) (i kraft 1 jan 2027).
 
 ## § 2.
 
