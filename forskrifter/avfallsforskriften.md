@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2004-07-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2026-01-16"
-xml_hash: "9eebb0b249b5bc99aa8f74fba3e8f5eb1e458d3dc469e7362b91abf75756b2ab"
+xml_hash: "01887cb2908f5e8b779debb949d168261ae8496c60d3da3a4d97d5c2596ef88c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-11T20:32:23.433448+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -6345,7 +6345,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring av konsump
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets arbeid med søknader etter denne bestemmelsen endres.
 
-> Tilføyd ved [forskrift 25 juni 2008 nr. 766](forskrift/2008-06-25-766) som endret ved [vedtak 2 feb 2009 nr. 105](forskrift/2009-02-02-105) (i kraft 2 feb 2009), endret ved [forskrifter 26 okt 2012 nr. 995](forskrift/2012-10-26-995), [15 mars 2013 nr. 284](forskrift/2013-03-15-284) (i kraft 1 juli 2013), [18 nov 2014 nr. 1450](forskrift/2014-11-18-1450) (i kraft 1 jan 2015), [22 feb 2016 nr. 172](forskrift/2016-02-22-172), [17 nov 2016 nr. 1342](forskrift/2016-11-17-1342) (i kraft 1 jan 2017), [20 nov 2017 nr. 1800](forskrift/2017-11-20-1800) (i kraft 1 jan 2018), [14 des 2018 nr. 2030](forskrift/2018-12-14-2030) (i kraft 1 jan 2019), [19 nov 2021 nr. 3236](forskrift/2021-11-19-3236) (i kraft 1 jan 2022), [4 des 2023 nr. 1954](forskrift/2023-12-04-1954) (i kraft 1 jan 2024), [12 juni 2024 nr. 974](forskrift/2024-06-12-974) (i kraft 1 juli 2024), [12 des 2024 nr. 3072](forskrift/2024-12-12-3072) (i kraft 1 jan 2025), [5 des 2025 nr. 2427](forskrift/2025-12-05-2427) (i kraft 1 jan 2026).
+> Tilføyd ved [forskrift 25 juni 2008 nr. 766](forskrift/2008-06-25-766) som endret ved [vedtak 2 feb 2009 nr. 105](forskrift/2009-02-02-105) (i kraft 2 feb 2009), endret ved [forskrifter 26 okt 2012 nr. 995](forskrift/2012-10-26-995), [15 mars 2013 nr. 284](forskrift/2013-03-15-284) (i kraft 1 juli 2013), [18 nov 2014 nr. 1450](forskrift/2014-11-18-1450) (i kraft 1 jan 2015), [22 feb 2016 nr. 172](forskrift/2016-02-22-172), [17 nov 2016 nr. 1342](forskrift/2016-11-17-1342) (i kraft 1 jan 2017), [20 nov 2017 nr. 1800](forskrift/2017-11-20-1800) (i kraft 1 jan 2018), [14 des 2018 nr. 2030](forskrift/2018-12-14-2030) (i kraft 1 jan 2019), [19 nov 2021 nr. 3236](forskrift/2021-11-19-3236) (i kraft 1 jan 2022), [4 des 2023 nr. 1954](forskrift/2023-12-04-1954) (i kraft 1 jan 2024), [12 juni 2024 nr. 974](forskrift/2024-06-12-974) (i kraft 1 juli 2024), [12 des 2024 nr. 3072](forskrift/2024-12-12-3072) (i kraft 1 jan 2025), [5 des 2025 nr. 2427](forskrift/2025-12-05-2427) (i kraft 1 jan 2026). **Endres** ved forskrift [10 des 2026 nr. 2760](forskrift/2026-12-10-2760) (i kraft 1 jan 2027).
 
 ### § 13-4. Overtredelsesgebyr
 
