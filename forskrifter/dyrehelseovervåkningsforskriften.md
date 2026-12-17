@@ -10,13 +10,13 @@ ministry:
   - "Landbruks- og matdepartementet"
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2022-04-28"
-last_change_in_force: "2026-09-28"
+last_change_in_force: "2026-12-11"
 last_updated: "2022-08-11"
-xml_hash: "3bacfbb864ee61502efa20c9e3b1755e7e9273f74886bed5fce315dc33a2781a"
+xml_hash: "0dfe89bc82419cc87dcb8f241b24f2d88250c963a701b57fc68d776d0f3a8c59"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -27,7 +27,7 @@ eu_basis: []
 
 ### § 1. Saklig virkeområde
 
-Forskriften utfyller bestemmelsene i [dyrehelseforskriften 6. april 2022 nr. 631](forskrift/2022-04-06-631) som gjennomfører forordning [(EU) 2016/429](eu/32016r0429) ved å gi utfyllende bestemmelser om:
+Forskriften utfyller bestemmelsene i [forskrift 6. april 2022 nr. 631 om dyrehelse](forskrift/2022-04-06-631), som gjennomfører forordning [(EU) 2016/429](eu/32016r0429) ved å gi utfyllende bestemmelser om:
 
 1. Overvåkning, utryddelsesprogram og sykdomsfri status for listeførte og nye sykdommer.
 2. Innhold, søknad, godkjenning og kontroll av obligatoriske utryddelsesprogram for B-sykdommer og frivillige utryddelsesprogrammer for C-sykdommer, samt regler om godkjenning av sykdomsfri status for land, soner og segmenter.
@@ -35,51 +35,77 @@ Forskriften utfyller bestemmelsene i [dyrehelseforskriften 6. april 2022 nr. 631
 4. Melding og rapportering av listeførte sykdommer til Unionen, utforming av skjema og framgangsmåten for søknader og rapportering av resultater fra overvåknings- og utryddelsesprogram, samt godkjenning av sykdomsfri status, og Unionens datainformasjonssystem.
 5. Godkjenning av nasjonale tiltak i henhold til dyrehelseforordningens artikkel 226 (3).
 
+> Endret ved forskrift [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
+
 ### § 2. Stedlig virkeområde
 
 Forskriften gjelder for norsk land- og sjøterritorium, på norske luft- og sjøfartøyer, innretninger på norsk kontinentalsokkel og Norges økonomiske sone.
 
 ### § 3. Overvåkning, utryddelsesprogrammer og sykdomsfri status
 
-[EØS-avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13h (forordning [(EU) 2020/689](eu/32020r0689) sist endret ved forordning [(EU) 2023/1798](eu/32023r1798)) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer, gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2020/689](eu/32020r0689) om utfylling av forordning [(EU) 2016/429](eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer, som inntatt i [EØS-avtalen vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13h, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2021/881](eu/32021r0881) og forordning [(EU) 2023/1798](eu/32023r1798).
 
-> Endret ved forskrift [15 feb 2024 nr. 278](forskrift/2024-02-15-278).
+> Endret ved forskrifter [15 feb 2024 nr. 278](forskrift/2024-02-15-278), [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
 
 ### § 4. EØS-overvåkningsprogrammer og segmenter
 
-[EØS-avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13b (forordning [(EU) 2020/690](eu/32020r0690) endret ved forordning [(EU) 2024/2043](eu/32024r2043)) med utfyllende bestemmelser til europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med bestemmelser om hvilke listeførte sykdommer som kan omfattes av et av Unionens overvåkningsprogrammer, programmets geografiske omfang og de listeførte sykdommene som det kan fastsettes segmenter med sykdomsfri status for, gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2020/690](eu/32020r0690) med utfyllende bestemmelser til forordning [(EU) 2016/429](eu/32016r0429) med bestemmelser om hvilke listeførte sykdommer som kan omfattes av et av Unionens overvåkningsprogrammer, programmets geografiske omfang og de listeførte sykdommene som det kan fastsettes segmenter med sykdomsfri status for, som inntatt i [EØS-avtalen vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13b, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2024/2043](eu/32024r2043).
 
-> Endret ved forskrift [10 feb 2025 nr. 169](forskrift/2025-02-10-169).
+> Endret ved forskrifter [10 feb 2025 nr. 169](forskrift/2025-02-10-169), [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
 
 ### § 4a. Godkjenning og anerkjenning av sykdomsfri status for Newcastlesyke og høypatogen fugleinfluensa i segmenter av fjørfeanlegg
 
-[EØS-avtalens vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13y (forordning [(EU) 2024/2623](eu/32024r2623)) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til regler for godkjenning og anerkjennelse av sykdomsfri status for segmenter der det holdes landdyr, gjelder som forskrift med de tilpasninger som følger av [vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI), protokoll I til avtalen og avtalen for øvrig.
+Forordning [(EU) 2024/2623](eu/32024r2623) om utfylling av forordning [(EU) 2016/429](eu/32016r0429) med hensyn til regler for godkjenning og anerkjennelse av sykdomsfri status for segmenter der det holdes landdyr, som inntatt i [EØS-avtalen vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13y, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I kapittel I, protokoll I til avtalen og avtalen for øvrig.
 
-> Tilføyd ved forskrift [17 mars 2025 nr. 468](forskrift/2025-03-17-468).
+> Tilføyd ved forskrift [17 mars 2025 nr. 468](forskrift/2025-03-17-468), endret ved forskrift [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
 
 ### § 5. Melding, rapportering og søknader
 
-[EØS-avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13k (forordning [(EU) 2020/2002](eu/32020r2002) sist endret ved forordning [(EU) 2023/1451](eu/32023r1451)) med utfyllende bestemmelser til europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) om melding og rapportering av listeførte sykdommer til Unionen, utforming av skjema og framgangsmåten for søknader og rapportering av resultater fra overvåknings- og utryddelsesprogram, samt godkjenning av sykdomsfri status, og Unionens datainformasjonssystem, gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2020/2002](eu/32020r2002) med utfyllende bestemmelser til forordning [(EU) 2016/429](eu/32016r0429) om melding og rapportering av listeførte sykdommer til Unionen, utforming av skjema og framgangsmåten for søknader og rapportering av resultater fra overvåknings- og utryddelsesprogram, samt godkjenning av sykdomsfri status, og Unionens datainformasjonssystem, som inntatt i [EØS-avtalen vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13k, gjelder som forskrift. Forordningen gjelder med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2022/1183](eu/32022r1183) og forordning [(EU) 2023/1451](eu/32023r1451).
 
-> Endret ved forskrifter [21 mars 2023 nr. 406](forskrift/2023-03-21-406), [14 des 2023 nr. 2086](forskrift/2023-12-14-2086).
+> Endret ved forskrifter [21 mars 2023 nr. 406](forskrift/2023-03-21-406), [14 des 2023 nr. 2086](forskrift/2023-12-14-2086), [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
 
 ### § 6. Godkjent sykdomsfri status og utryddelsesprogram i EØS-stater
 
-[EØS-avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13r (forordning [(EU) 2021/620](eu/32021r0620) sist endret ved forordning [(EU) 2026/293](eu/32026r0293))) med utfyllende bestemmelser til europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) om godkjent sykdomsfri status og ikke-vaksinerende status for visse medlemsland, eller soner eller segmenter av disse, for visse listeførte sykdommer, og godkjente utryddelsesprogrammer for disse listeførte sykdommene, gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2021/620](eu/32021r0620) med utfyllende bestemmelser til forordning [(EU) 2016/429](eu/32016r0429) om godkjent sykdomsfri status og ikke-vaksinerende status for visse medlemsland, eller soner eller segmenter av disse, for visse listeførte sykdommer, og godkjente utryddelsesprogrammer for disse listeførte sykdommene, som inntatt i [EØS-avtalen vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13r, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
+
+- forordning [(EU) 2021/1008](eu/32021r1008)
+- forordning [(EU) 2021/1911](eu/32021r1911)
+- forordning [(EU) 2022/214](eu/32022r0214)
+- forordning [(EU) 2022/1218](eu/32022r1218)
+- forordning [(EU) 2023/150](eu/32023r0150)
+- forordning [(EU) 2023/1071](eu/32023r1071)
+- forordning [(EU) 2023/2057](eu/32023r2057)
+- forordning [(EU) 2023/2618](eu/32023r2618)
+- forordning [(EU) 2024/566](eu/32024r0566)
+- forordning [(EU) 2024/1332](eu/32024r1332)
+- forordning [(EU) 2024/2032](eu/32024r2032)
+- forordning [(EU) 2024/2692](eu/32024r2692)
+- forordning [(EU) 2025/330](eu/32025r0330)
+- forordning [(EU) 2025/1401](eu/32025r1401)
+- forordning [(EU) 2026/293](eu/32026r0293)
+- forordning [(EU) 2026/766](eu/32026r0766).
 
 Norges sykdomsfrie statuser for sykdommer hos landdyr fremgår av forskriftens vedlegg 1.
 
 Norges sykdomsfrie statuser for sykdommer hos akvatiske dyr fremgår av forskriftens vedlegg 2.
 
-> Endret ved forskrifter [14 juni 2022 nr. 1054](forskrift/2022-06-14-1054), [11 juli 2022 nr. 1361](forskrift/2022-07-11-1361), [21 mars 2023 nr. 406](forskrift/2023-03-21-406), [26 sep 2023 nr. 1517](forskrift/2023-09-26-1517), [30 okt 2023 nr. 1731](forskrift/2023-10-30-1731), [11 des 2023 nr. 1992](forskrift/2023-12-11-1992), [8 juli 2024 nr. 1722](forskrift/2024-07-08-1722), [28 okt 2024 nr. 2599](forskrift/2024-10-28-2599), [10 feb 2025 nr. 169](forskrift/2025-02-10-169), [17 mars 2025 nr. 468](forskrift/2025-03-17-468), [16 juni 2025 nr. 1046](forskrift/2025-06-16-1046), [27 okt 2025 nr. 2132](forskrift/2025-10-27-2132), [4 mai 2026 nr. 740](forskrift/2026-05-04-740).
+> Endret ved forskrifter [14 juni 2022 nr. 1054](forskrift/2022-06-14-1054), [11 juli 2022 nr. 1361](forskrift/2022-07-11-1361), [21 mars 2023 nr. 406](forskrift/2023-03-21-406), [26 sep 2023 nr. 1517](forskrift/2023-09-26-1517), [30 okt 2023 nr. 1731](forskrift/2023-10-30-1731), [11 des 2023 nr. 1992](forskrift/2023-12-11-1992), [8 juli 2024 nr. 1722](forskrift/2024-07-08-1722), [28 okt 2024 nr. 2599](forskrift/2024-10-28-2599), [10 feb 2025 nr. 169](forskrift/2025-02-10-169), [17 mars 2025 nr. 468](forskrift/2025-03-17-468), [16 juni 2025 nr. 1046](forskrift/2025-06-16-1046), [27 okt 2025 nr. 2132](forskrift/2025-10-27-2132), [4 mai 2026 nr. 740](forskrift/2026-05-04-740), [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
 
 ### § 7. Godkjenning av nasjonale tiltak for visse akvatiske sykdommer
 
-[EØS-avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13o (beslutning [(EU) 2021/260](eu/32021d0260) endret ved beslutning [(EU) 2023/749](eu/32023d0749), beslutning [(EU) 2023/2626](eu/32023d2626), beslutning [(EU) 2025/403](eu/32025d0403) og beslutning [(EU) 2026/837](eu/32026d0837)) om godkjenning av nasjonale tiltak som har som formål å begrense virkningene av visse sykdommer hos akvatiske dyr i samsvar med artikkel 226 nr. 3 i europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429), og om oppheving av kommisjonsbeslutning [2010/221/EU](eu/32010d0221), gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I protokoll 1 til avtalen og avtalen for øvrig.
+Beslutning [(EU) 2021/260](eu/32021d0260) om godkjenning av nasjonale tiltak som har som formål å begrense virkningene av visse sykdommer hos akvatiske dyr i samsvar med artikkel 226 nr. 3 i forordning [(EU) 2016/429](eu/32016r0429), og om oppheving av kommisjonsbeslutning 2010/221/EU, som inntatt i [EØS-avtalen vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13o, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
+
+- beslutning [(EU) 2022/181](eu/32022d0181)
+- beslutning [(EU) 2022/1188](eu/32022d1188)
+- beslutning [(EU) 2023/749](eu/32023d0749)
+- beslutning [(EU) 2023/2626](eu/32023d2626)
+- beslutning [(EU) 2025/403](eu/32025d0403)
+- beslutning [(EU) 2026/837](eu/32026d0837).
 
 Områder i Norge med godkjente nasjonale tiltak for *Gyrodactylus salaris* fremgår av forskriftens vedlegg 3.
 
-> Endret ved forskrifter [11 juli 2022 nr. 1361](forskrift/2022-07-11-1361), [20 mars 2023 nr. 362](forskrift/2023-03-20-362), [14 des 2023 nr. 2085](forskrift/2023-12-14-2085), [29 april 2024 nr. 688](forskrift/2024-04-29-688), [16 juni 2025 nr. 1045](forskrift/2025-06-16-1045), [28 sep 2026 nr. 1927](forskrift/2026-09-28-1927).
+> Endret ved forskrifter [11 juli 2022 nr. 1361](forskrift/2022-07-11-1361), [20 mars 2023 nr. 362](forskrift/2023-03-20-362), [14 des 2023 nr. 2085](forskrift/2023-12-14-2085), [29 april 2024 nr. 688](forskrift/2024-04-29-688), [16 juni 2025 nr. 1045](forskrift/2025-06-16-1045), [28 sep 2026 nr. 1927](forskrift/2026-09-28-1927), [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
 
 ## Kapittel II. Utfyllende nasjonale bestemmelser – tiltak ved kategori C-sykdommer hos akvatiske dyr i områder med sykdomsfri status eller utryddelsesprogram
 
@@ -5849,9 +5875,9 @@ Opplysninger som skal inngå i programmer for utryddelse av kategori B- og C-syk
 
 ### Konsolidert forordning (EU) 2021/620 om godkjent sykdomsfri status og utryddelsesprogram i EU-stater
 
-> Endret ved forskrifter [14 juni 2022 nr. 1054](forskrift/2022-06-14-1054), [11 juli 2022 nr. 1361](forskrift/2022-07-11-1361), [21 mars 2023 nr. 406](forskrift/2023-03-21-406), [26 sep 2023 nr. 1517](forskrift/2023-09-26-1517), [30 okt 2023 nr. 1731](forskrift/2023-10-30-1731), [11 des 2023 nr. 1992](forskrift/2023-12-11-1992), [8 juli 2024 nr. 1722](forskrift/2024-07-08-1722), [28 okt 2024 nr. 2599](forskrift/2024-10-28-2599), [10 feb 2025 nr. 169](forskrift/2025-02-10-169), [17 mars 2025 nr. 468](forskrift/2025-03-17-468), [16 juni 2025 nr. 1046](forskrift/2025-06-16-1046), [27 okt 2025 nr. 2132](forskrift/2025-10-27-2132), [4 mai 2026 nr. 740](forskrift/2026-05-04-740).
+> Endret ved forskrifter [14 juni 2022 nr. 1054](forskrift/2022-06-14-1054), [11 juli 2022 nr. 1361](forskrift/2022-07-11-1361), [21 mars 2023 nr. 406](forskrift/2023-03-21-406), [26 sep 2023 nr. 1517](forskrift/2023-09-26-1517), [30 okt 2023 nr. 1731](forskrift/2023-10-30-1731), [11 des 2023 nr. 1992](forskrift/2023-12-11-1992), [8 juli 2024 nr. 1722](forskrift/2024-07-08-1722), [28 okt 2024 nr. 2599](forskrift/2024-10-28-2599), [10 feb 2025 nr. 169](forskrift/2025-02-10-169), [17 mars 2025 nr. 468](forskrift/2025-03-17-468), [16 juni 2025 nr. 1046](forskrift/2025-06-16-1046), [27 okt 2025 nr. 2132](forskrift/2025-10-27-2132), [4 mai 2026 nr. 740](forskrift/2026-05-04-740), [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
 
-Nedenfor gjengis til informasjon norsk oversettelse av forordning [(EU) 2021/620](eu/32021r0620). Dette er grunnrettsakten. Grunnrettsakten er endret ved forordning [(EU) 2021/1008](eu/32021r1008), forordning [(EU) 2021/1911](eu/32021r1911), forordning [(EU) 2022/214](eu/32022r0214), forordning [(EU) 2023/150](eu/32023r0150), forordning [(EU) 2023/1071](eu/32023r1071), forordning [(EU) 2023/2057](eu/32023r2057) forordning [(EU) 2023/2618](eu/32023r2618), forordning [(EU) 2024/566](eu/32024r0566), forordning [(EU) 2024/1332](eu/32024r1332), forordning [(EU) 2024/2032](eu/32024r2032), forordning [(EU) 2024/2692](eu/32024r2692), forordning [(EU) 2025/330](eu/32025r0330), forordning [(EU) 2025/1401](eu/32025r1401) og forordning [(EU) 2026/293](eu/32026r0293). Alle endringer av grunnrettsakten samt de endringer og tillegg som følger av EØS-tilpasningen av grunnrettsakten i samsvar med vedlegg I, er innarbeidet nedenfor.
+Nedenfor gjengis til informasjon norsk oversettelse av forordning [(EU) 2021/620](eu/32021r0620). Dette er grunnrettsakten. Grunnrettsakten er endret ved forordning [(EU) 2021/1008](eu/32021r1008), forordning [(EU) 2021/1911](eu/32021r1911), forordning [(EU) 2022/214](eu/32022r0214), forordning [(EU) 2023/150](eu/32023r0150), forordning [(EU) 2023/1071](eu/32023r1071), forordning [(EU) 2023/2057](eu/32023r2057) forordning [(EU) 2023/2618](eu/32023r2618), forordning [(EU) 2024/566](eu/32024r0566), forordning [(EU) 2024/1332](eu/32024r1332), forordning [(EU) 2024/2032](eu/32024r2032), forordning [(EU) 2024/2692](eu/32024r2692), forordning [(EU) 2025/330](eu/32025r0330), forordning [(EU) 2025/1401](eu/32025r1401), forordning [(EU) 2026/293](eu/32026r0293) og forordning [(EU) 2026/766](eu/32026r0766). Alle endringer av grunnrettsakten samt de endringer og tillegg som følger av EØS-tilpasningen av grunnrettsakten i samsvar med vedlegg I, er innarbeidet nedenfor.
 
 ►**B** Forordning [(EU) 2021/620](eu/32021r0620) om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til godkjenning av sykdomsfri status og ikke-vaksinert status for visse medlemsstater eller for soner eller segmenter i disse medlemsstatene med hensyn til visse listeførte sykdommer og godkjenning av utryddelsesprogrammer for disse listeførte sykdommene
 
@@ -5872,6 +5898,7 @@ som endret ved
 - ►**M13** Forordning [(EU) 2025/330](eu/32025r0330) av 19. februar 2025
 - ►**M14** Forordning [(EU) 2025/1401](eu/32025r1401) av 14. juli 2025
 - ►**M15** Forordning [(EU) 2026/293](eu/32026r0293) av 9. februar 2026
+- ►**M16** Forordning [(EU) 2026/766](eu/32026r0766) av 8. april 2026
 
 ### KOMMISJONENS GJENNOMFØRINGSFORORDNING (EU) 2021/620
 
@@ -6130,6 +6157,14 @@ Segmenter i medlemsstater som er frie for HPAI, skal oppføres i vedlegg XI.
 1. Medlemsstater der hele territoriet har et godkjent utryddelsesprogram for infeksjon med WSSV.
 2. Soner og segmenter i medlemsstater der mer enn 75 % av medlemsstatens territorium har et godkjent utryddelsesprogram for infeksjon med WSSV.
 3. Soner og segmenter i medlemsstater med et godkjent utryddelsesprogram for infeksjon med WSSV, der nedbørfeltet som forsyner disse sonene eller segmentene i medlemsstaten, deles med en annen medlemsstat eller et tredjeland.
+
+►**M16**
+
+### Artikkel 19a. Infestasjon med Echinococcus multilocularis
+
+Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infestasjon med *Echinococcus multilocularis* skal oppføres i vedlegg XIX.
+
+◄**M16**
 
 ### Artikkel 20. Oppheving
 
@@ -6575,7 +6610,7 @@ Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infeksjon
 | ►**M15** – ◄**M15** |  |
 | ►**M12**–◄**M12** | ►**M12**–◄**M12** |
 | ►**M15** – ◄**M15** |  |
-| ►**M15** ►**M13** Polen | Hele territoriet til Polen unntatt:<br>województwo dolnośląskie;<br>województwo kujawsko-pomorskie;<br>województwo lubuskie;<br>województwo łódzkie;<br>województwo opolskie;<br>województwo pomorskie;<br>województwo śląskie;<br>województwo wielkopolskie;<br>województwo zachodniopomorskie;<br>w województwie małopolskim:<br>– powiat chrzanowski,<br>– powiat krakowski,<br>– miasto na prawach powiatu Kraków,<br>– powiat limanowski,<br>– powiat miechowski,<br>– powiat myślenicki,<br>– powiat nowotarski,<br>– powiat olkuski,<br>– powiat oświęcimski,<br>– powiat suski,<br>– powiat wadowicki,<br>– w powiecie proszowickim: gmina Koniusza, gmina Radziemice,<br>– w powiecie wielickim: gmina Biskupice, gmina Gdów, gmina Niepołomice, gmina Wieliczka;<br>w województwie mazowieckim:<br>– powiat gostyniński,<br>– powiat mławski,<br>– powiat płocki,<br>– miasto na prawach powiatu Płock,<br>– powiat przasnyski,<br>– powiat sierpecki,<br>– powiat żuromiński,<br>– w powiecie ciechanowskim: gmina Ciechanów, miasto Ciechanów, gmina Glinojeck, gmina Grudusk, gmina Opinogóra Górna, gmina Regimin,<br>– w powiecie makowskim: gmina Krasnosielc, gmina Płoniawy-Bramura, gmina Sypniewo,<br>– w powiecie ostrołęckim: gmina Baranowo, gmina Czarnia, gmina Kadzidło, gmina Lelis, gmina Łyse, gmina Myszyniec, gmina Olszewo-Borki,<br>– w powiecie płońskim: gmina Baboszewo, gmina Czerwińsk nad Wisłą, gmina Dzierzążnia, gmina Naruszewo, gmina Raciąż, miasto Raciąż,<br>– w powiecie sochaczewskim: gmina Brochów, gmina Iłów, gmina Młodzieszyn, gmina Nowa Sucha, gmina Rybno, gmina Sochaczew, miasto Sochaczew;<br>w województwie podlaskim:<br>– w powiecie kolneńskim: gmina Kolno, miasto Kolno, gmina Turośl,<br>– w powiecie łomżyńskim: gmina Zbójna;<br>w województwie świętokrzyskim:<br>– w powiecie jędrzejowskim: gmina Nagłowice, gmina Sędziszów, gmina Słupia (Jędrzejowska), gmina Wodzisław,<br>– w powiecie włoszczowskim: gmina Kluczewsko, gmina Moskorzew, gmina Radków, gmina Secemin, gmina Włoszczowa;<br>w województwie warmińsko-mazurskim:<br>powiat bartoszycki,<br>powiat braniewski,<br>powiat działdowski,<br>powiat elbląski,<br>miasto na prawach powiatu Elbląg,<br>powiat giżycki,<br>powiat iławski,<br>powiat kętrzyński,<br>powiat lidzbarski,<br>powiat mrągowski,<br>powiat nidzicki,<br>powiat nowomiejski,<br>powiat olsztyński,<br>miasto na prawach powiatu Olsztyn,<br>powiat ostródzki,<br>powiat piski,<br>powiat szczycieński,<br>powiat węgorzewski,<br>w powiecie ełckim: gmina Ełk, miasto Ełk, gmina Stare Juchy,<br>w powiecie gołdapskim: gmina Banie Mazurskie, gmina Gołdap,<br>w powiecie oleckim: gmina Kowale Oleckie, gmina Świętajno. ◄**M13** ◄**M15** |
+| ►**M16** ►**M15** ►**M13** Polen | Hele territoriet til Polen unntatt:<br>województwo dolnośląskie<br>województwo kujawsko-pomorskie<br>województwo lubuskie<br>województwo łódzkie<br>województwo opolskie<br>województwo pomorskie<br>województwo śląskie<br>województwo warmińsko-mazurskie<br>województwo wielkopolskie<br>województwo zachodniopomorskie<br>w województwie wielkopolskim:<br>powiat chrzanowski<br>powiat olkuski<br>powiat oświęcimski<br>w województwie mazowieckim:<br>powiat ciechanowski<br>powiat gostyniński<br>powiat makowski<br>powiat mławski<br>powiat ostrołęcki<br>miasto na prawach powiatu Ostrołęka<br>powiat płocki<br>miasto na prawach powiatu Płock<br>powiat przasnyski<br>powiat pułtuski<br>powiat sierpecki<br>powiat żuromiński<br>w powiecie nowodworskim: gmina Nasielsk<br>w powiecie ostrowskim: gmina Andrzejewo, gmina Ostrów Mazowiecka, miasto Ostrów Mazowiecka, gmina Stary Lubotyń, gmina Wąsewo<br>w powiecie płońskim: gmina Baboszewo, gmina Czerwińsk nad Wisłą, gmina Dzierzążnia, gmina Joniec, gmina Naruszewo, gmina Nowe Miasto, gmina Płońsk, miasto Płońsk, gmina Raciąż, miasto Raciąż, gmina Sochocin<br>w powiecie sochaczewskim: gmina Brochów, gmina Iłów, gmina Młodzieszyn, gmina Nowa Sucha, gmina Rybno, gmina Sochaczew, miasto Sochaczew<br>w powiecie wyszkowskim: gmina Długosiodło, gmina Rząśnik, gmina Somianka<br>w województwie podlaskim:<br>powiat augustowski<br>powiat białostocki<br>miasto na prawach powiatu Białystok<br>powiat grajewski<br>powiat kolneński<br>powiat łomżyński<br>miasto na prawach powiatu Łomża<br>powiat moniecki<br>powiat sejneński<br>powiat sokólski<br>powiat suwalski<br>miasto na prawach powiatu Suwałki<br>powiat zambrowski<br>w powiecie wysokomazowieckim: gmina Czyżew, gmina Kobylin-Borzymy, gmina Kulesze Kościelne, gmina Nowe Piekuty, gmina Sokoły, gmina Szepietowo, gmina Wysokie Mazowieckie, miasto Wysokie Mazowieckie. ◄**M13** ◄**M15** ◄**M16** |
 | ►**M5** Portugal | Região Autónoma dos Açores<br>Região Autónoma da Madeira ◄**M5** |
 | ►**M14**–◄**M14** | ►**M14**–◄**M14** |
 | Slovakia | Hele territoriet |
@@ -6840,6 +6875,34 @@ soner og segmenter i medlemsstater der mer enn 75 % av medlemsstatens territori
 soner og segmenter i medlemsstater med et godkjent utryddelsesprogram for infeksjon med WSSV, der nedbørfeltet som forsyner disse sonene eller segmentene i medlemsstaten, deles med en annen medlemsstat eller et tredjeland
 
 Ingen på det nåværende tidspunkt.
+
+►**M16**
+
+### VEDLEGG XIX
+
+INFESTASJON MED *ECHINOCOCCUS MULTILOCULARIS*
+
+### DEL I
+
+Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infestasjon med *Echinococcus multilocularis* i samsvar med vilkårene fastsatt i vedlegg V del V avsnitt 2 nr. 1 i delegert forordning [(EU) 2020/689](eu/32020r0689).
+
+| *Medlemsstat* | *Territorium* |
+| --- | --- |
+| Malta | Hele territoriet |
+
+### DEL II
+
+Medlemsstater eller soner i disse med sykdomsfri status med hensyn til infestasjon med *Echinococcus multilocularis* i samsvar med vilkårene fastsatt i vedlegg V del V avsnitt 2 nr. 2 i delegert forordning [(EU) 2020/689](eu/32020r0689).
+
+| *Medlemsstat[^\*]* | *Territorium* |
+| --- | --- |
+| Finland | Hele territoriet |
+| Irland | Hele territoriet |
+| Det forente kongerike (Nord-Irland) | Nord-Irland |
+
+\* I samsvar med avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap, særlig artikkel 5 nr. 4 i Windsor-avtalen (se felleserklæring nr. 1/2023 fra Unionen og Det forente kongerike i felleskomiteen nedsatt ved avtalen om Det forente kongerike Storbritannia og Nord-Irlands utmelding av Den europeiske union og Det europeiske atomenergifellesskap (EUT L 102 av 17. april 2023, s. 87), sammenholdt med vedlegg 2 til nevnte avtale, omfatter henvisninger til medlemsstater i dette vedlegget Det forente kongerike med hensyn til Nord-Irland.
+
+◄**M16**
 
 ### Konsolidert beslutning (EU) 2021/260 om godkjente nasjonale tiltak for visse akvatiske dyr
 
