@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-07-01"
 last_change_in_force: "2026-04-01"
 last_updated: "2021-08-01"
-xml_hash: "3ca3f244cefd0ec904132c6b5d5e99413cb70681587d88ac92a01ff502883521"
+xml_hash: "7085463b8122d8a41d2a64a52382f57128c42a68d3652bfae50426d990e10cac"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -43,7 +43,7 @@ Unntaket i [lov 20. juni 2014 nr. 28](lov/2014-06-20-28) om forvaltning av alter
 
 For forvaltere av alternative investeringsfond som har tillatelse til å yte tjenester etter [lov om forvaltning av alternative investeringsfond § 2-2](lov/2014-06-20-28/§2-2) tredje ledd og fjerde ledd bokstav a og b, gjelder [verdipapirhandelloven § 9-16](lov/2007-06-29-75/§9-16), [§ 9-18](lov/2007-06-29-75/§9-18), [§ 9-19](lov/2007-06-29-75/§9-19), [§ 9-38](lov/2007-06-29-75/§9-38) til [§ 9-43](lov/2007-06-29-75/§9-43) og [§ 9-46](lov/2007-06-29-75/§9-46) til [§ 9-49](lov/2007-06-29-75/§9-49), og [§ 10-9](lov/2007-06-29-75/§10-9) til [§ 10-17](lov/2007-06-29-75/§10-17) og forskrifter gitt i medhold av disse bestemmelsene så langt de passer.
 
-> Endret ved [forskrift 16 nov 2018 nr. 1711](forskrift/2018-11-16-1711) (i kraft 1 jan 2019).
+> Endret ved [forskrift 16 nov 2018 nr. 1711](forskrift/2018-11-16-1711) (i kraft 1 jan 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ## Kapittel 2. Søknad om tillatelse, kapitalkrav mv.
 
@@ -77,7 +77,7 @@ Som startkapital regnes innbetalt aksjekapital, overkursfond og annen egenkapita
 
 (3) Finanstilsynet kan tilpasse kravet basert på faste kostnader dersom det skjer en vesentlig endring i forvalterens virksomhet i forhold til det foregående år. Hvis forvalteren har drevet virksomhet i mindre enn ett år, skal ansvarlig kapital tilsvare en fjerdedel av de faste kostnadene fastsatt i budsjettet for inneværende år.
 
-> Tilføyd ved [forskrift 19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved [forskrift 19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Forvalterens virksomhet
 
