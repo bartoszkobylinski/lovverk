@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1983-03-01"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "6ae76183eaad2a772ba6a8f59da085a47bc77299d8cf8b63c12ab34431191d74"
+xml_hash: "3c9a0a92cc2c7533bc8a18a5190d7d0a2a95366eb3c76e7e7d752ec0c287ce2d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-01T12:17:33.824154+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -106,7 +106,7 @@ Adgangen til etterskuddsvis betaling av gebyr og sideutgifter kan fratas advokat
 
 Beslutning om å kreve forskuddsvis betaling av gebyr eller sideutgifter, kan ikke angripes ved kjæremål eller klage.
 
-> Endret ved forskrifter [4 mars 1998 nr. 174](forskrift/1998-03-04-174) (i kraft 1 april 1998), [26 okt 2005 nr. 1238](forskrift/2005-10-26-1238) (i kraft 1 nov 2005).
+> Endret ved forskrifter [4 mars 1998 nr. 174](forskrift/1998-03-04-174) (i kraft 1 april 1998), [26 okt 2005 nr. 1238](forskrift/2005-10-26-1238) (i kraft 1 nov 2005). **Endres** ved forskrift [14 des 2026 nr. 2796](forskrift/2026-12-14-2796) (i kraft 1 april 2027)
 
 ### § 3-2. Forliksklage
 
