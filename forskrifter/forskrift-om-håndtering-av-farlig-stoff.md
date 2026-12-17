@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2009-06-08"
 last_change_in_force: "2015-07-01"
 last_updated: null
-xml_hash: "6965d272e0de8be906c4fcc4444ff7efea142a6b8f2426d2f8270e4c1d420687"
+xml_hash: "819a94a162cc64d37e5b4d7f63b4e66927fc5d10e3545067ab5caf20e1d1da83"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-17T20:58:44.948376+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -412,7 +412,7 @@ For å bestemme om et stoff eller en stoffblanding er en gass, væske eller et f
   | Giftig stoff med innåndingsfare av damp, støv eller tåke, kategori 2. | Stoff som avgir damp med 0,5 < LC50 ≤ 2,0 mg/l og stoff med 0,05 < LC50 ≤ 0,5 mg/l i støv eller tåkeform. Tilsvarende GHS kategori 2. |
   | Giftig stoff med innåndingsfare av damp, støv eller tåke, kategori 3. | Stoff som avgir damp med 2,0 < LC50 ≤ 10 mg/l og stoff med 0,5 < LC50 ≤ 1,0 mg/l i støv eller tåkeform. Tilsvarende GHS kategori 3. |
 
-> **Endres** ved forskrift [4 feb 2026 nr. 140](forskrift/2026-02-04-140) (i kraft 1 jan 2027).
+> **Endres** ved forskrift [4 feb 2026 nr. 140](forskrift/2026-02-04-140) (i kraft 1 jan 2027, endring endret ved forskrift [13 des 2026 nr. 2800](forskrift/2026-12-13-2800)).
 
 ## Vedlegg. 2 Melding av farlig stoff
 
@@ -462,4 +462,4 @@ For å bestemme om et stoff eller en stoffblanding er en gass, væske eller et f
 
 \* Kriterium for innmelding av kjelanlegg: Gjelder kjeler som er beregnet for produksjon av damp eller hetvann med temperatur over 110 °C, og hvor produktet av trykk i bar og volum i liter er større enn 3 000 og hvor trykket er større enn 0,5 bar overtrykk og volumet er større enn 100 liter.
 
-> **Endres** ved forskrift [4 feb 2026 nr. 140](forskrift/2026-02-04-140) (i kraft 1 jan 2027).
+> **Endres** ved forskrift [4 feb 2026 nr. 140](forskrift/2026-02-04-140) (i kraft 1 jan 2027, endring endret ved forskrift [13 des 2026 nr. 2800](forskrift/2026-12-13-2800)).
