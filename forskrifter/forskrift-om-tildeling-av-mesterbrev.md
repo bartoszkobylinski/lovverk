@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2000-12-08"
 last_change_in_force: "2023-03-17"
 last_updated: null
-xml_hash: "eccac6e961ef8a71c302757a784e3a8e46b50fa06ff23448e8a0ed616a5027fc"
+xml_hash: "18e10b8cca53115a13646046c51f10c9b73229ba4f1806cb8d53476fd04d86dc"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -36,6 +36,8 @@ Vilkår for tildeling av Mesterbrev skal i alminnelighet være at søkeren:
 4. har avlagt eksamen i fagets mesterprøve fastsatt av Mesterbrevnemnda.
 
 Mesterbrevnemnda kan også godta annen utdanning og praksis, samt likeverdig utdanning fra utlandet.
+
+> **Endres** ved forskrift [4 des 2026 nr. 2873](forskrift/2026-12-04-2873) (i kraft 1 jan 2027).
 
 ## § 3.
 
