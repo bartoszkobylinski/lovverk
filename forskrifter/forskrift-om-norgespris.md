@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-09-15"
 last_change_in_force: null
 last_updated: null
-xml_hash: "b67405dc600e7eb19c7cd35311ba1f1a0dc4b8f68aa7b01963d5f7bf6a4f07e0"
+xml_hash: "0a19d20fbaa4bcc37a3f3b813db212cf49fec39ff7cd7ea6b472774cce28925f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -83,6 +83,8 @@ Nettselskapet skal informere om hvordan nettkunden kan bestille ordning for sikr
 
 Nettselskapet kan åpne for bestilling av ordning for sikring av strømpris etter at referansepris er vedtatt og før referanseprisen trer i kraft.
 
+> **Endres** ved forskrift [15 des 2026 nr. 2868](forskrift/2026-12-15-2868) (i kraft 1 jan 2027).
+
 ### § 6. Nærmere om bestillingsskjema
 
 Bestillingsskjema skal inneholde nødvendig informasjon om ordning for sikring av strømpris, inkludert nettselskapenes adgang til å kreve inn og betale ut netto prissikringsbeløp, og informasjon om referansepris, avbestillingsrett, bindingstid og forbrukstak.
@@ -128,6 +130,8 @@ Ved bindingstidens utløp, er ikke lenger nettkundens målepunkt bundet til ordn
 ### § 10. Referansepris
 
 Referansepris for perioden 1. oktober 2025 til 31. desember 2026 er 40 øre per kWh, eksklusiv merverdiavgift.
+
+> **Endres** ved forskrift [15 des 2026 nr. 2868](forskrift/2026-12-15-2868) (i kraft 1 jan 2027).
 
 ### § 11. Beregning av prissikringsverdi og prissikringsbeløp
 
