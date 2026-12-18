@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Energidepartementet"
 date_in_force: "2022-11-01"
-last_change_in_force: "2025-12-15"
+last_change_in_force: "2026-12-15"
 last_updated: null
-xml_hash: "530fd23722985316f4bb5379b38542b5bf027a9c010abee1fb514ef214a2d4c1"
+xml_hash: "f2b0393df2c77c8d24233ca8043c5cf34a97b0748e793abcfbfdbb6d3070f93a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -38,9 +38,9 @@ I denne forskrift forstås:
 
 ### § 3. Virkeområde
 
-Forskriften gjelder flaskehalsinntekter mellom budområder internt i Norge og fra mellomlandsforbindelsen til Storbritannia som er opparbeidet fra 1. januar 2022 til 31. desember 2026.
+Forskriften gjelder flaskehalsinntekter mellom budområder internt i Norge og fra mellomlandsforbindelsen til Storbritannia som er opparbeidet fra 1. januar 2022 til 31. desember 2027.
 
-> Endret ved forskrifter [7 des 2023 nr. 1974](forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](forskrift/2025-12-15-2591).
+> Endret ved forskrifter [7 des 2023 nr. 1974](forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](forskrift/2025-12-15-2591), [15 des 2026 nr. 2881](forskrift/2026-12-15-2881).
 
 ## Kapittel 2. Fastsettelse av beløp til utbetaling
 
@@ -48,11 +48,11 @@ Forskriften gjelder flaskehalsinntekter mellom budområder internt i Norge og fr
 
 Statnett SF skal så snart som mulig og senest innen 7 dager etter at forskriften trer i kraft, rapportere summen av flaskehalsinntekter tilgjengelig for utbetaling for de første tre kvartalene i 2022 og for siste kvartal 2022 til Reguleringsmyndigheten for energi.
 
-For 2023, 2024, 2025 og 2026 skal Statnett SF rapportere summen av flaskehalsinntekter tilgjengelig for utbetaling innen 14 dager før inngangen av hvert kvartal.
+For 2023, 2024, 2025, 2026 og 2027 skal Statnett SF rapportere summen av flaskehalsinntekter tilgjengelig for utbetaling innen 14 dager før inngangen av hvert kvartal.
 
 Rapporteringen av tilgjengelig beløp skal basere seg på en helhetlig vurdering av Statnett SFs inntekter og kostnader over tid, hvor målet er at flaskehalsinntekter som ikke er nødvendige for å dekke Statnett SFs kostnader, bør overføres til underliggende nett. Overførte flaskehalsinntekter skal ikke overstige Statnett SFs merinntekt.
 
-> Endret ved forskrifter [7 des 2023 nr. 1974](forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](forskrift/2025-12-15-2591).
+> Endret ved forskrifter [7 des 2023 nr. 1974](forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](forskrift/2025-12-15-2591), [15 des 2026 nr. 2881](forskrift/2026-12-15-2881).
 
 ### § 5. Vedtak om utbetaling
 
@@ -88,6 +88,6 @@ Vedtak fattet av Reguleringsmyndigheten for energi kan påklages til Energiklage
 
 ### § 10. Varighet
 
-Forskriften trer i kraft 1. november 2022 og oppheves 1. juni 2027.
+Forskriften trer i kraft 1. november 2022 og oppheves 1. juni 2028.
 
-> Endret ved forskrifter [7 des 2023 nr. 1974](forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](forskrift/2025-12-15-2591).
+> Endret ved forskrifter [7 des 2023 nr. 1974](forskrift/2023-12-07-1974), [11 des 2024 nr. 3053](forskrift/2024-12-11-3053), [15 des 2025 nr. 2591](forskrift/2025-12-15-2591), [15 des 2026 nr. 2881](forskrift/2026-12-15-2881).
