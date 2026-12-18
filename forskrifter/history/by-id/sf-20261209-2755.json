@@ -2,6 +2,17 @@
   "doc_id": "sf-20261209-2755",
   "events": [
     {
+      "commit": "ad56113",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 4,
+      "path": "forskrifter/forskrift-om-takseringsregler-2026.md",
+      "subject": "update(forskrift): forskrift-om-takseringsregler-2026",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "73dcc22",
       "date": "2026-12-17",
       "from_path": null,

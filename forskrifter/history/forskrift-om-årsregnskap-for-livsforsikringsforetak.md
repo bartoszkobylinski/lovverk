@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-årsregnskap-for-livsforsikringsforetak — Change history
 
-_5 events; doc_id `sf-20151218-1824`._
+_6 events; doc_id `sf-20151218-1824`._
+
+## 2026-12-18 — Content updated
+Lines: +11 -11.
+Subject: `update(forskrift): forskrift-om-årsregnskap-for-livsforsikringsforetak`
+Commit: `cf9a0dc`.
 
 ## 2026-10-29 — Content updated
 Lines: +2 -2.

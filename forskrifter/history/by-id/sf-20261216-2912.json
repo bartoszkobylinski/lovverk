@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261216-2912",
+  "events": [
+    {
+      "commit": "d927a2e",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 14,
+      "lines_removed": 14,
+      "path": "forskrifter/forskrift-om-regulering-av-fisket-med-fartøy-som-fører-britisk-flagg-i-norges-økonomiske-sone-i-2027.md",
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-med-fartøy-som-fører-britisk-flagg-i-norges-økonomiske-sone-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

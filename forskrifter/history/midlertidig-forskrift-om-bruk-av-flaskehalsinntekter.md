@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # midlertidig-forskrift-om-bruk-av-flaskehalsinntekter — Change history
 
-_3 events; doc_id `sf-20221027-1806`._
+_4 events; doc_id `sf-20221027-1806`._
+
+## 2026-12-18 — Content updated
+Lines: +9 -9.
+Subject: `update(forskrift): midlertidig-forskrift-om-bruk-av-flaskehalsinntekter`
+Commit: `24263e4`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

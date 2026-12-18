@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # sanksjonsforskrift-belarus — Change history
 
-_9 events; doc_id `sf-20060908-1041`._
+_10 events; doc_id `sf-20060908-1041`._
+
+## 2026-12-18 — Content updated
+Lines: +426 -310.
+Subject: `update(forskrift): sanksjonsforskrift-belarus`
+Commit: `886511b`.
 
 ## 2026-12-09 — Content updated
 Lines: +3 -3.

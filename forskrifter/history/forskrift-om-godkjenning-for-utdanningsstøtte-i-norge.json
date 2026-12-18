@@ -2,6 +2,16 @@
   "doc_id": "sf-20200327-0562",
   "events": [
     {
+      "commit": "5bc7536",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 3,
+      "subject": "update(forskrift): forskrift-om-godkjenning-for-utdanningsstøtte-i-norge",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

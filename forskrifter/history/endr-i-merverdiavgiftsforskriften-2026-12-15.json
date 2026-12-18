@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261215-2860",
+  "events": [
+    {
+      "commit": "dac7c52",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 0,
+      "subject": "add(forskrift): endr-i-merverdiavgiftsforskriften-2026-12-15",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-merverdiavgiftsforskriften-2026-12-15"
+}

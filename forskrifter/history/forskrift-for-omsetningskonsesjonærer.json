@@ -2,6 +2,16 @@
   "doc_id": "sf-19990311-0302",
   "events": [
     {
+      "commit": "954261a",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): forskrift-for-omsetningskonsesjonærer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "9b976cf",
       "date": "2026-06-19",
       "from_path": null,

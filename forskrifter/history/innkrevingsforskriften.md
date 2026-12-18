@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # innkrevingsforskriften — Change history
 
-_7 events; doc_id `sf-20250701-1396`._
+_8 events; doc_id `sf-20250701-1396`._
+
+## 2026-12-18 — Content updated
+Lines: +13 -11.
+Subject: `update(forskrift): innkrevingsforskriften`
+Commit: `16cda91`.
 
 ## 2026-12-05 — Content updated
 Lines: +7 -6.

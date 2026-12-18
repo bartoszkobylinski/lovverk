@@ -2,6 +2,17 @@
   "doc_id": "sf-20220628-1233",
   "events": [
     {
+      "commit": "a50f838",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/bilforskriften.md",
+      "subject": "update(forskrift): bilforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "d1393f3",
       "date": "2026-12-17",
       "from_path": null,

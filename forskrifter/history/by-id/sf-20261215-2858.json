@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261215-2858",
+  "events": [
+    {
+      "commit": "4059dc6",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 43,
+      "lines_removed": 0,
+      "path": "forskrifter/endr-i-forskrift-for-omsetningskonsesjonærer.md",
+      "subject": "add(forskrift): endr-i-forskrift-for-omsetningskonsesjonærer",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

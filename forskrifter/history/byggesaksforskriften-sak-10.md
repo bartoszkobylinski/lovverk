@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # byggesaksforskriften-sak-10 — Change history
 
-_7 events; doc_id `sf-20100326-0488`._
+_8 events; doc_id `sf-20100326-0488`._
+
+## 2026-12-18 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): byggesaksforskriften-sak-10`
+Commit: `42e17d3`.
 
 ## 2026-07-07 — Content updated
 Lines: +23 -15.

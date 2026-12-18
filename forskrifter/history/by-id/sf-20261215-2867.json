@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261215-2867",
+  "events": [
+    {
+      "commit": "b8b693d",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 69,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-fulltidsstudiene-ved-norges-handelshøyskole-nhh-2026.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-fulltidsstudiene-ved-norges-handelshøyskole-nhh-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

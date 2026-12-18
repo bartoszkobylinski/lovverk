@@ -7,15 +7,9 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-endring-i-forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode — Change history
 
-_2 events; doc_id `sf-20251208-2461`._
+_1 events; doc_id `sf-20261109-2871`._
 
-## 2026-04-27 — Filename renamed
-Renamed: `forskrifter/sf-20251208-2461.md` → `forskrifter/forskrift-om-endring-i-forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode.md`.
-Lines: +2 -1.
-Subject: `migration: rename 4522 documents to slug-based filenames`
-Commit: `3dddeca`.
-
-## 2026-04-26 — Added to corpus
-Lines: +31 -0.
-Subject: `sync: 4522 new, 0 changed, 0 removed`
-Commit: `57c3052`.
+## 2026-12-18 — Added to corpus
+Lines: +43 -0.
+Subject: `add(forskrift): forskrift-om-endring-i-forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode`
+Commit: `986e90e`.

@@ -1,0 +1,39 @@
+{
+  "doc_id": "sf-20260612-1130",
+  "events": [
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 0,
+      "lines_removed": 56,
+      "path": "forskrifter/endr-i-byggesaksforskriften-sak-10.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "ba96e1d",
+      "date": "2026-06-24",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/endr-i-byggesaksforskriften-sak-10.md",
+      "subject": "update(forskrift): endr-i-byggesaksforskriften-sak-10",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "df2be37",
+      "date": "2026-06-23",
+      "from_path": null,
+      "lines_added": 56,
+      "lines_removed": 0,
+      "path": "forskrifter/endr-i-byggesaksforskriften-sak-10.md",
+      "subject": "add(forskrift): endr-i-byggesaksforskriften-sak-10",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

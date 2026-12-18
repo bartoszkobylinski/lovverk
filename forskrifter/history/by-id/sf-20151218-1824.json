@@ -1,0 +1,72 @@
+{
+  "doc_id": "sf-20151218-1824",
+  "events": [
+    {
+      "commit": "cf9a0dc",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 11,
+      "lines_removed": 11,
+      "path": "forskrifter/forskrift-om-årsregnskap-for-livsforsikringsforetak.md",
+      "subject": "update(forskrift): forskrift-om-årsregnskap-for-livsforsikringsforetak",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "c66fc14",
+      "date": "2026-10-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-årsregnskap-for-livsforsikringsforetak.md",
+      "subject": "update(forskrift): forskrift-om-årsregnskap-for-livsforsikringsforetak",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "10a42f6",
+      "date": "2026-09-09",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-årsregnskap-for-livsforsikringsforetak.md",
+      "subject": "update(forskrift): forskrift-om-årsregnskap-for-livsforsikringsforetak",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-årsregnskap-for-livsforsikringsforetak.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20151218-1824.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-årsregnskap-for-livsforsikringsforetak.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/forskrift-om-årsregnskap-for-livsforsikringsforetak.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 931,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20151218-1824.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-for-omsetningskonsesjonærer — Change history
 
-_4 events; doc_id `sf-19990311-0302`._
+_5 events; doc_id `sf-19990311-0302`._
+
+## 2026-12-18 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-for-omsetningskonsesjonærer`
+Commit: `954261a`.
 
 ## 2026-06-19 — Content updated
 Lines: +5 -5.

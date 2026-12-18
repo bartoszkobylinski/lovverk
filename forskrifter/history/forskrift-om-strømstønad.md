@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-strømstønad — Change history
 
-_3 events; doc_id `sf-20250908-1791`._
+_4 events; doc_id `sf-20250908-1791`._
+
+## 2026-12-18 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-strømstønad`
+Commit: `3578e69`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

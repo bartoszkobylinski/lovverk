@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-norgespris-og-strømstønad-til-husholdninger-som-bruker-fjernvarme — Change history
 
-_3 events; doc_id `sf-20250908-1792`._
+_4 events; doc_id `sf-20250908-1792`._
+
+## 2026-12-18 — Content updated
+Lines: +7 -3.
+Subject: `update(forskrift): forskrift-om-norgespris-og-strømstønad-til-husholdninger-som-bruker-fjernvarme`
+Commit: `a96a7d8`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

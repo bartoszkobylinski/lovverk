@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261215-2909",
+  "events": [
+    {
+      "commit": "c8db4b4",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 33,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-strømstønad.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-strømstønad",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

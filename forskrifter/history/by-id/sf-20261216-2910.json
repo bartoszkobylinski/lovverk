@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261216-2910",
+  "events": [
+    {
+      "commit": "841b0c1",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 82,
+      "lines_removed": 0,
+      "path": "forskrifter/endr-i-forskrift-om-losavgifter.md",
+      "subject": "add(forskrift): endr-i-forskrift-om-losavgifter",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

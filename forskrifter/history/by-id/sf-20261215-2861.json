@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261215-2861",
+  "events": [
+    {
+      "commit": "71cf7c6",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 61,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-forbud-mot-å-fiske-makrellstørje-i-2027.md",
+      "subject": "add(forskrift): forskrift-om-forbud-mot-å-fiske-makrellstørje-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

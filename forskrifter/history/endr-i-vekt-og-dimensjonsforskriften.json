@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2856",
+  "events": [
+    {
+      "commit": "b17f93d",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 71,
+      "lines_removed": 0,
+      "subject": "add(forskrift): endr-i-vekt-og-dimensjonsforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-vekt-og-dimensjonsforskriften"
+}

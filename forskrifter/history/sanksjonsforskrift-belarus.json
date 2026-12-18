@@ -2,6 +2,16 @@
   "doc_id": "sf-20060908-1041",
   "events": [
     {
+      "commit": "886511b",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 426,
+      "lines_removed": 310,
+      "subject": "update(forskrift): sanksjonsforskrift-belarus",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "24e8415",
       "date": "2026-12-09",
       "from_path": null,

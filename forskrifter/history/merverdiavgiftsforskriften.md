@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # merverdiavgiftsforskriften — Change history
 
-_6 events; doc_id `sf-20091215-1540`._
+_7 events; doc_id `sf-20091215-1540`._
+
+## 2026-12-18 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): merverdiavgiftsforskriften`
+Commit: `b36b917`.
 
 ## 2026-11-24 — Content updated
 Lines: +3 -3.

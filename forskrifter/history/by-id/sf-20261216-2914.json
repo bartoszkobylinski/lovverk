@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261216-2914",
+  "events": [
+    {
+      "commit": "c1e5092",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 797,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-satser-for-frakttilskudd-til-transport-av-kraftf-r-2026.md",
+      "subject": "add(forskrift): forskrift-om-satser-for-frakttilskudd-til-transport-av-kraftf-r-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

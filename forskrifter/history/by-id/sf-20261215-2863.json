@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261215-2863",
+  "events": [
+    {
+      "commit": "f7f09eb",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 15,
+      "lines_removed": 15,
+      "path": "forskrifter/forskrift-om-regulering-av-fisket-etter-vassild-og-strømsild-i-2027.md",
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-vassild-og-strømsild-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

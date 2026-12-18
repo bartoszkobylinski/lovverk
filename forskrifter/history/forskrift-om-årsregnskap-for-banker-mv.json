@@ -2,6 +2,16 @@
   "doc_id": "sf-19981216-1240",
   "events": [
     {
+      "commit": "36d6e81",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 113,
+      "lines_removed": 55,
+      "subject": "update(forskrift): forskrift-om-årsregnskap-for-banker-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

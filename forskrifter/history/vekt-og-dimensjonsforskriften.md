@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # vekt-og-dimensjonsforskriften — Change history
 
-_2 events; doc_id `sf-20261130-2619`._
+_3 events; doc_id `sf-20261130-2619`._
+
+## 2026-12-18 — Content updated
+Lines: +14 -2.
+Subject: `update(forskrift): vekt-og-dimensjonsforskriften`
+Commit: `316077a`.
 
 ## 2026-12-09 — Content updated
 Lines: +3 -3.

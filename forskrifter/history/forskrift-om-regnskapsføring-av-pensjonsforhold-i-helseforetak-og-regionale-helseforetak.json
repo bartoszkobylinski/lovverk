@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261215-2875",
+  "events": [
+    {
+      "commit": "3c410d2",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 88,
+      "lines_removed": 0,
+      "subject": "add(forskrift): forskrift-om-regnskapsføring-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-regnskapsføring-av-pensjonsforhold-i-helseforetak-og-regionale-helseforetak"
+}

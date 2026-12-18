@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-losavgifter — Change history
 
-_3 events; doc_id `sf-19941223-1128`._
+_4 events; doc_id `sf-19941223-1128`._
+
+## 2026-12-18 — Content updated
+Lines: +8 -8.
+Subject: `update(forskrift): forskrift-om-losavgifter`
+Commit: `bd8fc99`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

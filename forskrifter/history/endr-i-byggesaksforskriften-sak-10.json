@@ -1,21 +1,11 @@
 {
-  "doc_id": "sf-20260612-1130",
+  "doc_id": "sf-20261215-2879",
   "events": [
     {
-      "commit": "ba96e1d",
-      "date": "2026-06-24",
+      "commit": "9f2aa49",
+      "date": "2026-12-18",
       "from_path": null,
-      "lines_added": 2,
-      "lines_removed": 2,
-      "subject": "update(forskrift): endr-i-byggesaksforskriften-sak-10",
-      "to_path": null,
-      "type": "updated"
-    },
-    {
-      "commit": "df2be37",
-      "date": "2026-06-23",
-      "from_path": null,
-      "lines_added": 56,
+      "lines_added": 46,
       "lines_removed": 0,
       "subject": "add(forskrift): endr-i-byggesaksforskriften-sak-10",
       "to_path": null,

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261215-2877",
+  "events": [
+    {
+      "commit": "2c55bb7",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 259,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-i-private-medisinske-laboratorie-og-røntgenvirksomheter.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-i-private-medisinske-laboratorie-og-røntgenvirksomheter",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

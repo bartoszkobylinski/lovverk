@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-årsregnskap-for-banker-mv — Change history
 
-_3 events; doc_id `sf-19981216-1240`._
+_4 events; doc_id `sf-19981216-1240`._
+
+## 2026-12-18 — Content updated
+Lines: +113 -55.
+Subject: `update(forskrift): forskrift-om-årsregnskap-for-banker-mv`
+Commit: `36d6e81`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

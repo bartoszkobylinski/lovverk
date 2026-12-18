@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2874",
+  "events": [
+    {
+      "commit": "9921e09",
+      "date": "2026-12-18",
+      "from_path": null,
+      "lines_added": 188,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-forsvarsdepartementets-tilskudd-til-økt-produksjonskapasitet-i-forsvarsindustrien.md",
+      "subject": "add(forskrift): forskrift-om-forsvarsdepartementets-tilskudd-til-økt-produksjonskapasitet-i-forsvarsindustrien",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

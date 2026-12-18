@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder — Change history
 
-_4 events; doc_id `sf-20200622-1400`._
+_5 events; doc_id `sf-20200622-1400`._
+
+## 2026-12-18 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder`
+Commit: `d46c1ad`.
 
 ## 2026-07-01 — Content updated
 Lines: +11 -5.

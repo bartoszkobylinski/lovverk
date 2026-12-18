@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil — Change history
 
-_3 events; doc_id `sf-20250620-1152`._
+_4 events; doc_id `sf-20250620-1152`._
+
+## 2026-12-18 — Content updated
+Lines: +8 -2.
+Subject: `update(forskrift): forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil`
+Commit: `9d76d8a`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.
