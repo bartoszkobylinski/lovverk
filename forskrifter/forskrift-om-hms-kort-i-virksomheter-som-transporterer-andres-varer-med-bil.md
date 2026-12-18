@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "7b9c0708605dfe66d8c08d56039ca5839a608ffe4fb2264641d2ea367bf166e0"
+xml_hash: "c2dd24244d56a07e8742ef99c2196248eb4bbf1fa140fdb9c12283fc94fec38b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -159,10 +159,16 @@ Virksomheten skal straks sørge for at HMS-kortet blir makulert når
 
 ## Kapittel 3. Avsluttende bestemmelser
 
+> **Endres** ved forskrift [15 des 2026 nr. 2865](forskrift/2026-12-15-2865) (i kraft 1 jan 2027).
+
 ### § 3-1. Straff
 
 Forsettlig eller uaktsom overtredelse av denne forskriften eller vedtak gitt i medhold av denne, eller medvirkning til dette, er straffbart i henhold til [arbeidsmiljøloven kapittel 19](lov/2005-06-17-62/kap19).
 
+> **Endres** ved forskrift [15 des 2026 nr. 2865](forskrift/2026-12-15-2865) (i kraft 1 jan 2027).
+
 ### § 3-2. Ikrafttredelse
 
 Forskriften trer i kraft 1. januar 2026.
+
+> **Endres** ved forskrift [15 des 2026 nr. 2865](forskrift/2026-12-15-2865) (i kraft 1 jan 2027).
