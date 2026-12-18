@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2022-07-01"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "528a3519f5125271b05b9b08df7f6252aaee297e2633deeb9514e9e8e8553350"
+xml_hash: "8a51316b205905fbe532777624229ab8c4fdc704977733b1ec816464a9a4b685"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -86,7 +86,7 @@ Støtten kan gis for forbruk inntil 20 000 kWt per foretak per måned. Fra og m
 
 Som stønadsgrunnlag etter første ledd benyttes gjennomsnittlig månedlig elspotpris for hvert prisområde. Prisen skal beregnes som et aritmetisk gjennomsnitt av alle timepriser.
 
-> Endret ved forskrifter [23 nov 2022 nr. 2004](forskrift/2022-11-23-2004), [25 jan 2023 nr. 89](forskrift/2023-01-25-89), [21 aug 2023 nr. 1346](forskrift/2023-08-21-1346), [14 des 2023 nr. 2035](forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](forskrift/2024-01-11-58), [18 des 2024 nr. 3312](forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](forskrift/2025-12-18-2723) (i kraft 1 jan 2026).
+> Endret ved forskrifter [23 nov 2022 nr. 2004](forskrift/2022-11-23-2004), [25 jan 2023 nr. 89](forskrift/2023-01-25-89), [21 aug 2023 nr. 1346](forskrift/2023-08-21-1346), [14 des 2023 nr. 2035](forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](forskrift/2024-01-11-58), [18 des 2024 nr. 3312](forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](forskrift/2025-12-18-2723) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2862](forskrift/2026-12-15-2862) (i kraft 1 jan 2027).
 
 ## § 6. Utmåling av støtte til veksthusforetak
 
@@ -106,7 +106,7 @@ For forbruk fra og med januar 2026 beregnes støttebeløp etter følgende formel
 
 $$(\\text{foretakets faktiske kostnader per kWt} - \\text{77 øre per kWt eksklusive merverdiavgift}) \\cdot 0{,}80 \\cdot 1{,}25 \\cdot \\text{antall kWt forbruk}$$
 
-> Endret ved forskrifter [14 des 2023 nr. 2035](forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](forskrift/2024-01-11-58), [18 des 2024 nr. 3312](forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](forskrift/2025-12-18-2723) (i kraft 1 jan 2026).
+> Endret ved forskrifter [14 des 2023 nr. 2035](forskrift/2023-12-14-2035), [11 jan 2024 nr. 58](forskrift/2024-01-11-58), [18 des 2024 nr. 3312](forskrift/2024-12-18-3312) (i kraft 1 jan 2025), [18 des 2025 nr. 2723](forskrift/2025-12-18-2723) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2862](forskrift/2026-12-15-2862) (i kraft 1 jan 2027).
 
 ## § 7. Utmåling av støtte til vanningslag
 
