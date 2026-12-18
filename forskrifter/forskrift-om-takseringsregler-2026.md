@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: null
-last_change_in_force: null
+last_change_in_force: "2026-12-16"
 last_updated: null
-xml_hash: "54f0c7807947fe7267531b1c19effa3bdd7af88ae1b3d810beaaeb80cf55d0ba"
+xml_hash: "bb8c3d75d28fc7a88cb8862a449870d74e3e29cdbe8501df4bda3eef75888e97"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -884,7 +884,9 @@ Den årlige sluttbalansen (utgående balanse) blir uten endringer å regne som �
 
 ## Vedlegg
 
-### Pris- og kostnadssoner til bruk ved fastsetting av formuesverdier for skog per 1. januar 2025
+### Pris- og kostnadssoner til bruk ved fastsetting av formuesverdier for skog per 1. januar 2027
+
+> Endret ved forskrift [16 des 2026 nr. 2869](forskrift/2026-12-16-2869).
 
 *Pris- og kostnadssoner*
 
