@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2010-01-01"
 last_change_in_force: "2026-11-16"
 last_updated: "2026-11-10"
-xml_hash: "608ef0ce90d3b7389329d030bf2efc6a48af91cd8231069153009eead42cbc34"
+xml_hash: "63eba5cf83684ac4f39c156404fece4e2808b3cbf47069e3419fdf157749709c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -111,7 +111,7 @@ Det er et vilkår at utlendingen er tilmeldt og akseptert av Utenriksdepartement
 
 Bestemmelsene i første ledd gjelder også for utlendinger som er hjelpepersonale ved diplomatisk eller konsulær stasjon eller i privat tjeneste hos en utlending som nevnt i første ledd. Det samme gjelder bestemmelsen i annet ledd om at utlendingen må være tilmeldt og akseptert av Utenriksdepartementet, eventuelt annen norsk myndighet, og at det ikke gis tillatelse til annet arbeid i tillegg til det aktuelle ansettelsesforholdet. For utlendinger som er hjelpepersonale ved diplomatisk eller konsulær stasjon, gjelder videre vilkåret i annet ledd om at utlendingen må være utsendt til stillingen av senderstatens myndighet i henhold til beordring eller tidsbegrenset tjenesteavtale.
 
-> Endret ved [forskrift 11 sep 2011 nr. 924](forskrift/2011-09-11-924) (i kraft 1 des 2011).
+> Endret ved [forskrift 11 sep 2011 nr. 924](forskrift/2011-09-11-924) (i kraft 1 des 2011). **Endres** ved forskrift [16 des 2026 nr. 2883](forskrift/2026-12-16-2883) (i kraft 15 jan 2027).
 
 ### § 1-5. Opphold for ektefelle eller samboer og barn av diplomater mv.
 
@@ -123,7 +123,7 @@ En erklæring fra Utenriksdepartementet, eventuelt annen norsk myndighet, som do
 
 Ektefelle eller samboer, jf. lovens § 40 til § 41, og barn, jf. lovens § 42 første og annet ledd, av utlendinger som nevnt i forskriftens [§ 1-4](forskrift/2009-10-15-1286/§1-4) tredje ledd, kan gis oppholdstillatelse når sterke menneskelige hensyn taler for det. Det er en forutsetning at underhold og bolig er sikret. Tillatelsen gis ikke ut over varigheten av referansepersonens ansettelsesforhold, og opphører idet ansettelsesforholdet avsluttes. Tillatelsen danner ikke grunnlag for permanent oppholdstillatelse, men kan fornyes.
 
-> Endret ved [forskrift 11 sep 2011 nr. 924](forskrift/2011-09-11-924) (i kraft 1 des 2011).
+> Endret ved [forskrift 11 sep 2011 nr. 924](forskrift/2011-09-11-924) (i kraft 1 des 2011). **Endres** ved forskrift [16 des 2026 nr. 2883](forskrift/2026-12-16-2883) (i kraft 15 jan 2027).
 
 ### § 1-5A. Oppholdskort for personell ved utenlandsk representasjon i Norge
 
@@ -133,7 +133,7 @@ Reglene i forskriftens [§ 12-16](forskrift/2009-10-15-1286/§12-16) om plikt ti
 
 Utenriksdepartementet kan utarbeide nærmere retningslinjer om utstedelse, oppbevaring og innlevering av oppholdskort til personer som nevnt i første ledd. Utenriksdepartementet kan også gjøre unntak fra kravet om fingeravtrykk for personer omfattet av [§ 1-4](forskrift/2009-10-15-1286/§1-4) første ledd og [§ 1-5](forskrift/2009-10-15-1286/§1-5) første ledd når dette er begrunnet i diplomatiske eller konsulære rettigheter eller privilegier som følger av folkeretten eller vertslandsavtaler.
 
-> Tilføyd ved [forskrift 4 des 2013 nr. 1407](forskrift/2013-12-04-1407), endret ved forskrifter [2 juni 2025 nr. 907](forskrift/2025-06-02-907), [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00).
+> Tilføyd ved [forskrift 4 des 2013 nr. 1407](forskrift/2013-12-04-1407), endret ved forskrifter [2 juni 2025 nr. 907](forskrift/2025-06-02-907), [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [16 des 2026 nr. 2883](forskrift/2026-12-16-2883) (i kraft 15 jan 2027).
 
 ### § 1-6. Unntak fra kravet om oppholdstillatelse for militærpersonell mv.
 
@@ -180,7 +180,7 @@ Unntatt fra visumplikt er
 2. militært personell som skal stasjoneres eller delta i øvelser på norsk territorium med hjemmel i Avtale mellom de stater som er parter i Traktat for det nordatlantiske område og de øvrige deltakerstater i Partnerskap for fred, om status for deres styrker av 19. juni 1995 (NATO PFP SOFA)
 3. militært og sivilt personell i den amerikanske styrken og deres medfølgende familiemedlemmer, jf. Tilleggsavtale om forsvarssamarbeid mellom Norge og USA av 16. april 2021 (SDCA) artikkel 2 nr. 6, samt kontraktører, som er i Norge i forbindelse med gjennomføringen av SDCA.
 
-> Endret ved forskrift [27 feb 2023 nr. 258](forskrift/2023-02-27-258).
+> Endret ved forskrift [27 feb 2023 nr. 258](forskrift/2023-02-27-258). **Endres** ved forskrift [16 des 2026 nr. 2883](forskrift/2026-12-16-2883) (i kraft 15 jan 2027).
 
 ### § 1-9. Særregler om bortvisning og utvisning
 
@@ -3219,7 +3219,7 @@ Folkeregistermyndigheten skal etter anmodning fra offentlige myndigheter nevnt i
 
 Folkeregistermyndigheten skal, uten hinder av taushetsplikt, gi opplysninger registrert etter [folkeregisterloven § 3-1](lov/2016-12-09-88/§3-1) og [§ 3-2](lov/2016-12-09-88/§3-2) til de offentlige myndigheter nevnt i første ledd i forbindelse med utlendingsmyndighetenes rekvirering av d-nummer og innsending av opplysninger for tildeling av fødselsnummer til utlendinger som oppholder seg i Norge.
 
-> Tilføyd ved forskrift [31 juli 2013 nr. 952](forskrift/2013-07-31-952), opphevet ved forskrift [20 des 2013 nr. 1683](forskrift/2013-12-20-1683) (i kraft 1 jan 2014), tilføyd ved forskrift [18 sep 2017 nr. 1410](forskrift/2017-09-18-1410) (i kraft 1 okt 2017), endret ved forskrifter [31 jan 2018 nr. 155](forskrift/2018-01-31-155) (i kraft 1 mars 2018), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7g), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7i), [29 april 2022 nr. 668](forskrift/2022-04-29-668) (i kraft 1 mai 2022), [25 april 2025 nr. 699](forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [31 juli 2013 nr. 952](forskrift/2013-07-31-952), opphevet ved forskrift [20 des 2013 nr. 1683](forskrift/2013-12-20-1683) (i kraft 1 jan 2014), tilføyd ved forskrift [18 sep 2017 nr. 1410](forskrift/2017-09-18-1410) (i kraft 1 okt 2017), endret ved forskrifter [31 jan 2018 nr. 155](forskrift/2018-01-31-155) (i kraft 1 mars 2018), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7g), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7i), [29 april 2022 nr. 668](forskrift/2022-04-29-668) (i kraft 1 mai 2022), [25 april 2025 nr. 699](forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrifter [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027), [16 des 2026 nr. 2883](forskrift/2026-12-16-2883) (i kraft 15 jan 2027).
 
 ### § 17-7k. Fylkeskommunene, universiteter, høyskoler, frittstående skoler, studentsamskipnadene og Direktoratet for høyere utdanning og kompetanse
 
@@ -3717,7 +3717,7 @@ En utlending som oppholder seg i Norge og som blir innkalt til kontroll eller op
 
 For behandling av fingeravtrykk og ansiktsfoto i henhold til Eurodac-forordningen, jf. lovens [§ 101](lov/2008-05-15-35/§101), gjelder reglene i [§ 18-5](forskrift/2009-10-15-1286/§18-5) til [§ 18-7](forskrift/2009-10-15-1286/§18-7).
 
-> Endret ved forskrifter [17 des 2013 nr. 1568](forskrift/2013-12-17-1568) (i kraft 1 jan 2014), [11 mars 2021 nr. 736](forskrift/2021-03-11-736) (i kraft 15 april 2021), [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrifter [17 des 2013 nr. 1568](forskrift/2013-12-17-1568) (i kraft 1 jan 2014), [11 mars 2021 nr. 736](forskrift/2021-03-11-736) (i kraft 15 april 2021), [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrifter [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027), [16 des 2026 nr. 2883](forskrift/2026-12-16-2883) (i kraft 15 jan 2027).
 
 ### § 18-2. Registrering av ansiktsfoto og fingeravtrykk i utlendingsregisteret
 
