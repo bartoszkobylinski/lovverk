@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2016-01-01"
-last_change_in_force: "2024-11-01"
+last_change_in_force: "2026-12-15"
 last_updated: "2022-09-13"
-xml_hash: "f9a2e2f993e2f8059cc2307311a4f777866e479a38924924dca3f47525d279c6"
+xml_hash: "434a2999dec0dc32d610c707c48221cdd3d84747c843bb167937f82275270cf4"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-29T10:43:20.895400+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -559,13 +559,13 @@ Kostnadsføring skal skje i takt med inntektsføring av premien, men minst med e
 
 ### § 4-13. Andre inntekter og kostnader – resultatpost 19
 
-(1) Andre inntekter og kostnader omfatter inntekts- og kostnadsposter som ikke blir innregnet i resultatet i henhold til IFRS, jf. IAS 1.7.
+(1) Andre inntekter og kostnader omfatter inntekts- og kostnadsposter som ikke blir innregnet i resultatet i henhold til IFRS, jf. IFRS 18.86 litra b).
 
-(2) Resultatpost 19.1 omfatter andre inntekter og kostnader som etter IFRS ikke vil bli omklassifisert til resultatet, jf. IAS 1.82A litra a). Resultatpost 19.1.2 omfatter estimatendringer knyttet til ytelsesbaserte pensjonsordninger, jf. IAS 19.120 litra c).
+(2) Resultatpost 19.1 omfatter andre inntekter og kostnader som etter IFRS ikke vil bli omklassifisert til resultatet, jf. IFRS 18.88 litra b). Resultatpost 19.1.2 omfatter estimatendringer knyttet til ytelsesbaserte pensjonsordninger, jf. IAS 19.120 litra c).
 
-(3) Resultatpost 19.2 omfatter andre inntekter og kostnader som etter IFRS senere vil bli omklassifisert til resultatet når særlige vilkår er oppfylt, jf. IAS 1.82A litra b). Resultatpost 19.2.1 omfatter verdiendringer på renteinstrumenter som regnskapsføres etter IFRS 9.4.1.2A.
+(3) Resultatpost 19.2 omfatter andre inntekter og kostnader som etter IFRS senere vil bli omklassifisert til resultatet når særlige vilkår er oppfylt, jf. IFRS 18.88 litra a). Resultatpost 19.2.1 omfatter verdiendringer på renteinstrumenter som regnskapsføres etter IFRS 9.4.1.2A.
 
-> Endret ved [forskrifter 20 des 2018 nr. 2208](forskrift/2018-12-20-2208) (med virkning fra regnskapsåret 2018), [20 des 2018 nr. 2208](forskrift/2018-12-20-2208) (i kraft 1 jan 2023, endringen endret ved [forskrift 12 feb 2021 nr. 1225](forskrift/2021-02-12-1225)).
+> Endret ved [forskrifter 20 des 2018 nr. 2208](forskrift/2018-12-20-2208) (med virkning fra regnskapsåret 2018), [20 des 2018 nr. 2208](forskrift/2018-12-20-2208) (i kraft 1 jan 2023, endringen endret ved [forskrift 12 feb 2021 nr. 1225](forskrift/2021-02-12-1225)), [15 des 2026 nr. 2857](forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).
 
 ### III. Balanse
 
@@ -681,13 +681,13 @@ Alle garantier som foretaket har avgitt og eiendeler som er stilt som sikkerhet 
 
 ### § 5-4. Opplysninger om regnskapsprinsipper mv.
 
-(1) Det skal gis opplysninger om viktige regnskapsprinsipper og viktige kilder til estimeringsusikkerhet i samsvar med IAS 1.117-133. Endringer i hvilke prinsipper som anvendes skal begrunnes.
+(1) Det skal gis opplysninger om viktige regnskapsprinsipper og viktige kilder til estimeringsusikkerhet i samsvar med IAS 8.31A-I. Endringer i hvilke prinsipper som anvendes skal begrunnes.
 
 (2) Det skal opplyses om datterforetak anvender andre regnskapsprinsipper enn de som anvendes i morselskapets selskapsregnskap.
 
 (3) Kontinuitet ved regnskapsføring av fusjon skal opplyses og begrunnes.
 
-> Endret ved [forskrift 16 des 2016 nr. 1656](forskrift/2016-12-16-1656) (med virkning fra regnskapsåret 2016).
+> Endret ved [forskrifter 16 des 2016 nr. 1656](forskrift/2016-12-16-1656) (med virkning fra regnskapsåret 2016), [15 des 2026 nr. 2857](forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).
 
 ### § 5-5. Virkning av endring av regnskapsprinsipp mv.
 
@@ -1127,7 +1127,7 @@ Balansepost 17.5 skal spesifiseres på de viktigste enkeltbeløp, dersom disse e
 
 (3) Det skal gis opplysninger om aksjer og andeler i foretak i samme konsern i henhold til norsk regnskapsstandard nr. 17 *Virksomhetskjøp*. Det skal gis opplysninger om aksjer og andeler i tilknyttede foretak og felleskontrollert virksomhet i henhold til foreløpig norsk regnskapsstandard *Investering i tilknyttet foretak og felleskontrollert virksomhet*.
 
-(4) For investeringer i datterforetak som innregnes og måles i samsvar med IAS 39, skal det gis opplysninger i henhold til IFRS 13. For investeringer i datterforetak som innregnes og måles etter egenkapitalmetoden, skal det gis følgende opplysninger for hver investering og samlet:
+(4) For investeringer i datterforetak som innregnes og måles i samsvar med IFRS 9, skal det gis opplysninger i henhold til IFRS 13. For investeringer i datterforetak som innregnes og måles etter egenkapitalmetoden, skal det gis følgende opplysninger for hver investering og samlet:
 
 - Verdi i balansen ved periodens begynnelse
 - +/– Tilgang/avgang i perioden
@@ -1143,7 +1143,7 @@ Balansepost 17.5 skal spesifiseres på de viktigste enkeltbeløp, dersom disse e
 
 (5) For andeler i tilknyttet foretak og felleskontrollert virksomhet som er kjøpt i perioden og regnskapsføres etter egenkapitalmetoden, skal det i tillegg til opplysninger som nevnt i fjerde ledd annet punktum opplyses om anskaffelseskost og balanseført egenkapital på kjøpstidspunktet.
 
-> Endret ved [forskrifter 16 des 2016 nr. 1656](forskrift/2016-12-16-1656) (med virkning fra regnskapsåret 2016), [20 des 2018 nr. 2208](forskrift/2018-12-20-2208) (i kraft 1 jan 2023, endringen endret ved [forskrift 12 feb 2021 nr. 1225](forskrift/2021-02-12-1225), tidligere § 5-39).
+> Endret ved [forskrifter 16 des 2016 nr. 1656](forskrift/2016-12-16-1656) (med virkning fra regnskapsåret 2016), [20 des 2018 nr. 2208](forskrift/2018-12-20-2208) (i kraft 1 jan 2023, endringen endret ved [forskrift 12 feb 2021 nr. 1225](forskrift/2021-02-12-1225), tidligere § 5-39), [15 des 2026 nr. 2857](forskrift/2026-12-15-2857).
 
 ### § 5-41. Fordringer på og verdipapirer utstedt av foretak i samme konsern og tilknyttede foretak
 
