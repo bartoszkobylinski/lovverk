@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2020-01-01"
-last_change_in_force: "2023-12-12"
+last_change_in_force: "2026-12-15"
 last_updated: null
-xml_hash: "089cf944eba02460933d9352014342c92f3c4e6aa4b885605df9272c1881a54d"
+xml_hash: "7361edcc4c18bbeac6bff022e2320d121b2adf658b831eb21d79b7b40eb03200"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -36,13 +36,18 @@ eu_basis: []
 
 (6) [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2017/394](eu/32017r0394) (om fastsettelse av tekniske gjennomføringsstandarder for standardskjemaer, -maler og -framgangsmåter for tildeling av tillatelse til, gjennomgåelse og vurdering av verdipapirsentraler, for samarbeidet mellom myndigheter i hjemstaten og vertsstaten, for samrådet med myndigheter som medvirker ved tildeling av tillatelser til å yte tilknyttede banktjenester, for tilgang knyttet til verdipapirsentraler og for formatet på de registrene som verdipapirsentralene skal føre i samsvar med verdipapirsentralforordningen [(EU) nr. 909/2014](eu/32014r0909*)) gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
-(7) [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2018/1229](eu/32018r1229) (om utfylling av verdipapirsentralforordningen [(EU) nr. 909/2014](eu/32014r0909) med hensyn til tekniske reguleringsstandarder for oppgjørsdisiplin) som endret ved forordning [(EU) 2021/70](eu/32021r0070), forordning [(EU) 2022/1930](eu/32022r1930) og forordning [(EU) 2023/1626](eu/32023r1626) gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
+(7) Forordning [(EU) 2018/1229](eu/32018r1229) (om utfylling av verdipapirsentralforordningen [(EU) nr. 909/2014](eu/32014r0909) med hensyn til tekniske reguleringsstandarder for oppgjørsdisiplin), som inntatt i [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 31bfh, gjelder som forskrift. Forordningen gjelder med de tilpasningene som følger av [vedlegg IX](avtale/avt-1992-05-02-1-v9), [protokoll 1](avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig, og med de endringene som følger av
+
+- forordning [(EU) 2021/70](eu/32021r0070)
+- forordning [(EU) 2022/1930](eu/32022r1930)
+- forordning [(EU) 2023/1626](eu/32023r1626)
+- forordning [(EU) 2026/1536](eu/32026r1536).
 
 (8) [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) beslutning [(EU) 2018/2030](eu/32018d2030) (om fastsettelse av at rammereglene som gjelder for verdipapirsentraler i Det forente kongerike Storbritannia og Nord-Irland, i et begrenset tidsrom er likeverdige i samsvar med verdipapirsentralforordningen [(EU) nr. 909/2014](eu/32014r0909*)) som endret ved beslutning [(EU) 2019/545](eu/32019d0545) gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
 (9) [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) beslutning [(EU) 2020/1766](eu/32020d1766) (om fastsettelse av at rammereglene som gjelder for verdipapirsentraler i Det forente kongerike Storbritannia og Nord-Irland, i et begrenset tidsrom er likeverdige i samsvar med verdipapirsentralforordningen [(EU) nr. 909/2014)](eu/32014r0909) gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
-> Endret ved forskrifter [3 jan 2020 nr. 2](forskrift/2020-01-03-2), [22 des 2020 nr. 3149](forskrift/2020-12-22-3149) (i kraft 1 jan 2021), [11 aug 2021 nr. 2492](forskrift/2021-08-11-2492), [24 mars 2023 nr. 409](forskrift/2023-03-24-409), [12 des 2023 nr. 2017](forskrift/2023-12-12-2017).
+> Endret ved forskrifter [3 jan 2020 nr. 2](forskrift/2020-01-03-2), [22 des 2020 nr. 3149](forskrift/2020-12-22-3149) (i kraft 1 jan 2021), [11 aug 2021 nr. 2492](forskrift/2021-08-11-2492), [24 mars 2023 nr. 409](forskrift/2023-03-24-409), [12 des 2023 nr. 2017](forskrift/2023-12-12-2017), [15 des 2026 nr. 2859](forskrift/2026-12-15-2859).
 
 ## § 2. Unntak fra plikt til å innføre ihendehaverobligasjoner i en verdipapirsentral
 
