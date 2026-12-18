@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-09-15"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "b262e5d9e46804a4af4e6d8457a04c4e4b234af4794441e7e4efbc17a90aa497"
+xml_hash: "aa8e5eb1802febba3273cddf04f4dc7855a6a89c1cea6e1129cfd366cb192107"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -106,7 +106,7 @@ Strømstønad til fjernvarmekunder skal beregnes etter [lov om Norgespris og str
 
 For forbruk fra og med 1. oktober 2025 til og med 31. desember 2025, er terskelverdien 75 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent. For forbruk fra og med 1. januar 2026 til og med 31. desember 2026, er terskelverdien 77 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent.
 
-> Endret ved forskrift [18 des 2025 nr. 2720](forskrift/2025-12-18-2720) (i kraft 1 jan 2026).
+> Endret ved forskrift [18 des 2025 nr. 2720](forskrift/2025-12-18-2720) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2908](forskrift/2026-12-15-2908) (i kraft 1 jan 2027).
 
 ### § 10. Forbrukstak
 
@@ -165,6 +165,8 @@ Kunder som ikke har mulighet til å benytte elektronisk ID og bestille ordning f
 
 Spesifikasjoner for fjernvarmeselskapets bestillingsskjema kan fastsettes av Norges vassdrags- og energidirektorat.
 
+> **Endres** ved forskrift [15 des 2026 nr. 2908](forskrift/2026-12-15-2908) (i kraft 1 jan 2027).
+
 ### § 16. Bekreftelse på bestilling av ordning for sikring av fjernvarmepris
 
 Ved bestilling av ordning for sikring av fjernvarmepris, skal kunden motta bekreftelse fra fjernvarmeselskapet på bestilling med informasjon om oppstartstidspunkt, referansepris i prisperioden, avbestillingsrett og bindingstid.
@@ -198,6 +200,8 @@ Ved bindingstidens utløp, er ikke lenger kundens energimåler bundet til ordnin
 ### § 19. Referansepris
 
 For perioden 1. oktober 2025 til 31. desember 2026, skal referanseprisen være 40 øre per kWh eksklusiv merverdiavgift.
+
+> **Endres** ved forskrift [15 des 2026 nr. 2908](forskrift/2026-12-15-2908) (i kraft 1 jan 2027).
 
 ### § 20. Beregning av prissikringsverdi og prissikringsbeløp
 
