@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2010-01-01"
 last_change_in_force: "2026-07-01"
 last_updated: "2021-07-05"
-xml_hash: "5093f3434e63ca048037a9424efe63e9af84cb4a8c721329fea38afbc80b5b4f"
+xml_hash: "93082c980540f72d24f4acfa8dd5dc3725764c157bb7df17983880182e5eb825"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-24T14:38:00.321769+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -317,7 +317,7 @@ Ved bilforhandleres omsetning av nye motorkjøretøy der det foreligger et inter
 
 (2) Fordringen anses å gjelde nærstående i [merverdiavgiftsloven § 4-7 første ledd annet punktum](lov/2009-06-19-58/§4-7/ledd/1/setning/2) når kreditor på noe tidspunkt i fordringens levetid har eid 90 prosent eller mer av aksjene eller selskapsandelene i debitorselskapet, eller omvendt. Det samme gjelder ved indirekte eie der kravet til eierandel er oppfylt i hvert ledd i eierkjeden. Kreditor- og debitorselskap anses også som nærstående når selskapene sammen med ett eller flere andre nærstående selskap oppfyller kravet til eierandel i kreditor- eller debitorselskapet. Kreditor- og debitorselskap som begge eies av et selskap med eierandel som nevnt i første eller annet punktum, anses som nærstående.
 
-> Tilføyd ved forskrift [22 des 2025 nr. 2848](forskrift/2025-12-22-2848) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [22 des 2025 nr. 2848](forskrift/2025-12-22-2848) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2860](forskrift/2026-12-15-2860) (i kraft 1 jan 2027).
 
 ### § 4-8. (Opphevet)
 
