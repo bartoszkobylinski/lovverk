@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2026-12-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "ed6b5c2217e4c50797f814383fde5b4f56cfb6c49739790fe6b00db0c03fd7cb"
+xml_hash: "60f328dbb2e58fcc21b2384ab2424147877c61b642ef87217399459f3cde9afc"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -68,6 +68,8 @@ Vedtak truffet av Miljødirektoratet, kan påklages til Klima- og miljødepartem
 Forskriften trer i kraft 1. desember 2026.
 
 ## Vedlegg 1. Varekoder
+
+> **Endres** ved forskrift [16 des 2026 nr. 2913](forskrift/2026-12-16-2913) (i kraft 1 jan 2027).
 
 Sement
 
