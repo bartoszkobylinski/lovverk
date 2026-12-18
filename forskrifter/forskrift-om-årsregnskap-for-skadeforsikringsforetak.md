@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2016-01-01"
-last_change_in_force: "2024-11-01"
+last_change_in_force: "2026-12-15"
 last_updated: "2023-01-01"
-xml_hash: "0e9f039f6fe2a6df877a7fda0d3b1ed3e1cda537e1bf2ea77339fc8ef0924144"
+xml_hash: "952dfb4a951ee071a8794df33371f88208c58a5c2d47749d7ff632ce08c6ac1a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -56,13 +56,13 @@ eu_basis: []
 1. Skadeforsikringsforetak som inngår i konsern der konsernregnskapet utarbeides etter IFRS i samsvar med [regnskapsloven § 3-9](lov/1998-07-17-56/§3-9) og
 2. Skadeforsikringsforetak som har utstedt verdipapirer på regulert marked i en EØS-stat, men som ikke har konsernregnskapsplikt etter IFRS.
 
-(2) Som små skadeforsikringsforetak regnes skadeforsikringsforetak, som ikke omfattes av første ledd, med forfalte bruttopremier som ikke overstiger 40 millioner kroner på balansedagen. Foretak som har mer enn 40 millioner kroner i forfalte bruttopremier på balansedagen, men som var omfattet av første ledd foregående balanseår, regnes likevel som små skadeforsikringsforetak. Foretak som i de to foregående regnskapsår har hatt mer enn 40 millioner kroner i forfalte bruttopremier, men som på balansedagen har mindre enn 40 millioner kroner i forfalte brutto premieinntekter, regnes likevel ikke som små foretak.
+(2) Som små skadeforsikringsforetak regnes skadeforsikringsforetak, som ikke omfattes av første ledd, med forfalte bruttopremier som ikke overstiger 40 millioner kroner på balansedagen. Foretak som har mer enn 40 millioner kroner i forfalte bruttopremier på balansedagen, men som var omfattet av første punktum foregående balanseår, regnes likevel som små skadeforsikringsforetak. Foretak som i de to foregående regnskapsår har hatt mer enn 40 millioner kroner i forfalte bruttopremier, men som på balansedagen har mindre enn 40 millioner kroner i forfalte brutto premieinntekter, regnes likevel ikke som små foretak.
 
 (3) Som mellomstore skadeforsikringsforetak regnes skadeforsikringsforetak som verken er store, jf. første ledd, eller små, jf. andre ledd.
 
 (4) Med IAS og IFRS i denne forskrift menes internasjonale regnskapsstandarder inntatt som vedlegg til [forskrift 17. desember 2004 nr. 1852 om gjennomføring av EØS-regler om vedtatte internasjonale regnskapsstandarder](forskrift/2004-12-17-1852), jf. [regnskapsloven § 3-9](lov/1998-07-17-56/§3-9) annet ledd.
 
-> Tilføyd ved forskrift [17 aug 2022 nr. 1453](forskrift/2022-08-17-1453) (i kraft 1 jan 2023), endret ved forskrift [4 juli 2023 nr. 1243](forskrift/2023-07-04-1243).
+> Tilføyd ved forskrift [17 aug 2022 nr. 1453](forskrift/2022-08-17-1453) (i kraft 1 jan 2023), endret ved forskrift [4 juli 2023 nr. 1243](forskrift/2023-07-04-1243), [15 des 2026 nr. 2857](forskrift/2026-12-15-2857).
 
 ### § 1-3. Regnskapsmodell i selskapsregnskapet
 
@@ -536,13 +536,13 @@ Kostnadsføring skal skje i takt med inntektsføring av premien, men minst med e
 
 ### § 4-13. Andre inntekter og kostnader – resultatpost 15
 
-(1) Andre inntekter og kostnader omfatter inntekts- og kostnadsposter som ikke blir innregnet i resultatet i henhold til IFRS, jf. IAS 1.7.
+(1) Andre inntekter og kostnader omfatter inntekts- og kostnadsposter som ikke blir innregnet i resultatet i henhold til IFRS, jf. IFRS 18.86 litra b).
 
-(2) Resultatpost 15.1 omfatter andre inntekter og kostnader som etter IFRS ikke vil bli omklassifisert til resultatet, jf. IAS 1.82A litra a). Resultatpost 15.1.2 omfatter estimatendringer knyttet til ytelsesbaserte pensjonsordninger, jf. IAS 19.120 litra c).
+(2) Resultatpost 15.1 omfatter andre inntekter og kostnader som etter IFRS ikke vil bli omklassifisert til resultatet, jf. IFRS 18.88 litra b). Resultatpost 15.1.2 omfatter estimatendringer knyttet til ytelsesbaserte pensjonsordninger, jf. IAS 19.120 litra c).
 
-(3) Resultatpost 15.2 omfatter andre inntekter og kostnader som etter IFRS senere vil bli omklassifisert til resultatet når særlige vilkår er oppfylt, jf. IAS 1.82A litra b). Resultatpost 15.2.1 omfatter verdiendringer på renteinstrumenter som regnskapføres etter IFRS 9.4.1.2A.
+(3) Resultatpost 15.2 omfatter andre inntekter og kostnader som etter IFRS senere vil bli omklassifisert til resultatet når særlige vilkår er oppfylt, jf. IFRS 18.88 litra a). Resultatpost 15.2.1 omfatter verdiendringer på renteinstrumenter som regnskapsføres etter IFRS 9.4.1.2A.
 
-> Endret ved [forskrifter 20 des 2018 nr. 2208](forskrift/2018-12-20-2208) (med virkning fra regnskapsåret 2018), [17 aug 2022 nr. 1453](forskrift/2022-08-17-1453) (i kraft 1 jan 2023, tidligere § 4-12).
+> Endret ved [forskrifter 20 des 2018 nr. 2208](forskrift/2018-12-20-2208) (med virkning fra regnskapsåret 2018), [17 aug 2022 nr. 1453](forskrift/2022-08-17-1453) (i kraft 1 jan 2023, tidligere § 4-12), [15 des 2026 nr. 2857](forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).
 
 ### III. Balanse
 
@@ -646,13 +646,13 @@ Store skadeforsikringsforetak som nevnt i [§ 1-2](forskrift/2015-12-18-1775/§1
 
 ### § 5-4. Opplysninger om regnskapsprinsipper mv.
 
-(1) Det skal gis opplysninger om viktige regnskapsprinsipper og viktige kilder til estimeringsusikkerhet i samsvar med IAS 1.117–133. Endringer i hvilke prinsipper som anvendes skal begrunnes.
+(1) Det skal gis opplysninger om viktige regnskapsprinsipper og viktige kilder til estimeringsusikkerhet i samsvar med IAS 8.31A–8.31I. Endringer i hvilke prinsipper som anvendes skal begrunnes.
 
 (2) Det skal opplyses om datterforetak anvender andre regnskapsprinsipper enn de som anvendes i morselskapets selskapsregnskap.
 
 (3) Kontinuitet ved regnskapsføring av fusjon skal opplyses og begrunnes.
 
-> Endret ved [forskrift 16 des 2016 nr. 1637](forskrift/2016-12-16-1637) (med virkning fra regnskapsåret 2016).
+> Endret ved [forskrifter 16 des 2016 nr. 1637](forskrift/2016-12-16-1637) (med virkning fra regnskapsåret 2016), [15 des 2026 nr. 2857](forskrift/2026-12-15-2857) (med virkning for regnskapsår påbegynt 1 jan 2027 eller senere).
 
 ### § 5-5. Virkning av endring av regnskapsprinsipp mv.
 
