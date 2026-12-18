@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2006-09-08"
 last_change_in_force: "2026-10-01"
 last_updated: "2026-01-09"
-xml_hash: "47cc2b97edb1100aeacb641c51bcd2c91b2ad2a001053e7802898a3aa23b9637"
+xml_hash: "2bba09ad473a41fd53113b865d04d418a727b2ad629248dfbdfcc976b8f468e4"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-09T17:42:05.674472+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -98,7 +98,7 @@ Denne forskrift trer i kraft straks.
 
 ## Vedlegg A:
 
-> Vedlegg A tilføyd ved forskrift [7 okt 2015 nr. 1220](forskrift/2015-10-07-1220), endret ved forskrifter [8 des 2015 nr. 1450](forskrift/2015-12-08-1450), [18 juli 2016 nr. 938](forskrift/2016-07-18-938), [19 feb 2018 nr. 249](forskrift/2018-02-19-249), [28 juli 2021 nr. 2461](forskrift/2021-07-28-2461), [14 jan 2022 nr. 89](forskrift/2022-01-14-89), [7 april 2022 nr. 546](forskrift/2022-04-07-546), [5 mai 2022 nr. 756](forskrift/2022-05-05-756), [21 juni 2022 nr. 1134](forskrift/2022-06-21-1134), [11 des 2023 nr. 1996](forskrift/2023-12-11-1996), [7 okt 2024 nr. 2530](forskrift/2024-10-07-2530), [14 sep 2026 nr. 1810](forskrift/2026-09-14-1810) (i kraft 1 okt 2026).
+> Vedlegg A tilføyd ved forskrift [7 okt 2015 nr. 1220](forskrift/2015-10-07-1220), endret ved forskrifter [8 des 2015 nr. 1450](forskrift/2015-12-08-1450), [18 juli 2016 nr. 938](forskrift/2016-07-18-938), [19 feb 2018 nr. 249](forskrift/2018-02-19-249), [28 juli 2021 nr. 2461](forskrift/2021-07-28-2461), [14 jan 2022 nr. 89](forskrift/2022-01-14-89), [7 april 2022 nr. 546](forskrift/2022-04-07-546), [5 mai 2022 nr. 756](forskrift/2022-05-05-756), [21 juni 2022 nr. 1134](forskrift/2022-06-21-1134), [11 des 2023 nr. 1996](forskrift/2023-12-11-1996), [7 okt 2024 nr. 2530](forskrift/2024-10-07-2530), [14 sep 2026 nr. 1810](forskrift/2026-09-14-1810) (i kraft 1 okt 2026, endring endret ved kunngjøring [14 des 2026 nr. 2768](forskrift/2026-12-14-2768)).
 
 ### RÅDSFORORDNING (EF) nr. 765/2006
 
@@ -1737,7 +1737,7 @@ For the purpose of this Annex, «monitoring» means acquisition, extraction, dec
 
 ### Vedlegg V
 
-Fysiske og juridiske personer, enheter og organer som det er henvist til i artiklene 1e (7), 1f (7) og 1fa (1)
+Fysiske og juridiske personer, enheter og organer som det er henvist til i artiklene 1e nr. 7, 1f nr. 7, 1fa nr. 1 og 1fa nr. 1a
 
 - Belarus Ministry of Defence
 - 140 Repair Plant JSC
@@ -1755,6 +1755,7 @@ Fysiske og juridiske personer, enheter og organer som det er henvist til i artik
 - Internal Troops of the Ministry of Internal Affairs of the Republic of Belarus
 - KGB Alpha
 - Kidma Tech OJSC
+- Legmash Plant OJSC
 - Minotor-Service
 - Minsk Wheeled Tractor Plant
 - Oboronnye Initsiativy LLC
@@ -1773,9 +1774,9 @@ Varer og teknologi som det er henvist til i artiklene 1f nr. 1 og 1fa nr. 1
 
 General Notes, Acronyms and Abbreviations, and Definitions in Annex I to [Regulation (EU) 2021/821](eu/32021r0821) apply to this Annex, with the exception of «Part I – General Notes, Acronyms and Abbreviations, and Definitions, General Notes to Annex I, point 2».
 
-Definitions of terms used in the Common Military List (CML) of the European Union apply to this Annex.
+Definitions of Terms used in the Common Military List (CML) of the European Union (C/2024/1945) apply to this Annex.
 
-Without prejudice to Article 1m of this Regulation, non-controlled items containing one or more components listed in this Annex are not subject to the controls under Articles 1f and 1fa of this Regulation.
+Without prejudice to Article 1m of this Regulation, non-controlled items containing one or more components listed in this Annex are not subject to the controls under Articles 1f(1) and 1fa(1) of this Regulation.
 
 ###### Category I – Electronics
 
@@ -1831,8 +1832,8 @@ X.A.I.001 Electronic devices and components.
    Technical Note: For the purpose of X.A.I.001.i «Frequency side-lobe rejection» is the maximum rejection value specified in data sheet.
 10. «Cells» as follows:
 
-    1. «Primary cells» having an «energy density» of 550 Wh/kg or less at 293 K (20 °C);
-    2. «Secondary cells» having an «energy density» of 350 Wh/kg or less at 293 K (20 °C);
+    1. «Primary cells» having an «energy density» of 550 Wh/kg or less at 293 K (20 °C);
+    2. «Secondary cells» having an «energy density» of 350 Wh/kg or less at 293 K (20 °C);
 
     Note: X.A.I.001.j does not control batteries, including single cell batteries.
 
@@ -1858,11 +1859,12 @@ X.A.I.001 Electronic devices and components.
 14. Ceramic frequency filters;
 15. Solar cells, cell-interconnect-coverglass (CIC) assemblies, solar panels, and solar arrays, which are «space qualified» and not controlled by 3A001.e.4;
 16. Cermet trimmers.
+17. Surface Mounted Device (SMD) inductors.
 
 X.A.I.002 General purpose «electronic assemblies», modules and equipment.
 
 1. Electronic test equipment, other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821);
-2. Digital instrumentation magnetic tape data recorders having any of the following characteristics;
+2. Digital instrumentation magnetic tape data recorders having any of the following characteristics:
 
    1. A maximum digital interface transfer rate exceeding 60 Mbit/s and employing helical scan techniques;
    2. A maximum digital interface transfer rate exceeding 120 Mbit/s and employing fixed head techniques; or
@@ -1917,7 +1919,7 @@ X.B.I.001 Equipment for the manufacture of electronic components or materials, a
          2. «Stored program controlled» crystal pullers having any of the following characteristics:
 
             1. Rechargeable without replacing the crucible container;
-            2. Capable of operation at pressures above 2,5 x 105 Pa; or
+            2. Capable of operation at pressures above 2,5 × 105 Pa; or
             3. Capable of pulling crystals of a diameter exceeding 100 mm;
       4. «Stored program controlled» equipment for epitaxial growth having any of the following characteristics:
 
@@ -1948,7 +1950,7 @@ X.B.I.001 Equipment for the manufacture of electronic components or materials, a
 
          1. «Batch types» refers to machines not specially designed for production processing of single wafers. Such machines can process two or more wafers simultaneously with common process parameters, e.g., RF power, temperature, etch gas species, flow rates.
          2. «Single wafer types» refers to machines specially designed for production processing of single wafers. These machines may use automatic wafer handling techniques to load a single wafer into the equipment for processing. The definition includes equipment that can load and process several wafers but where the etching parameters, e.g., RF power or end point, can be independently determined for each individual wafer.
-      9. Chemical vapour deposition (CVD) equipment, e.g., plasmaenhanced CVD (PECVD) or photo-enhanced CVD, for semiconductor device manufacturing, having either of the following capabilities, for deposition of oxides, nitrides, metals or polysilicon:
+      9. Chemical vapour deposition (CVD) equipment, e.g., plasma-enhanced CVD (PECVD) or photo-enhanced CVD, for semiconductor device manufacturing, having either of the following capabilities, for deposition of oxides, nitrides, metals or polysilicon:
 
          1. Chemical vapour deposition equipment operating below 105 Pa; or
          2. PECVD equipment operating either below 60 Pa or having automatic cassette-to-cassette and load lock wafer handling;
@@ -1975,7 +1977,7 @@ X.B.I.001 Equipment for the manufacture of electronic components or materials, a
           1. Positioning accuracy less than ± 1 μm; or
           2. Spot size (kerf width) less than 3 μm.
 
-      Technical Note: For the purpose of X.B.I.001.b.1, «sputtering» is an overlay coating process wherein positively charged ions are accelerated by an electric field towards the surface of a target (coating material). The kinetic energy of the impacting ions is sufficient to cause target surface atoms to be released and deposited on the substrate. (Note: Triode, magnetron or radio frequency sputtering to increase adhesion of coating and rate of deposition are ordinary modifications of the process).
+      Technical Note: For the purpose of X.B.I.001.b.1, «sputtering» is an overlay coating process wherein positively charged ions are accelerated by an electric field towards the surface of a target (coating material). The kinetic energy of the impacting ions is sufficient to cause target surface atoms to be released and deposited on the substrate. ( Note: Triode, magnetron or radio frequency sputtering to increase adhesion of coating and rate of deposition are ordinary modifications of the process.)
    2. Masks, mask substrates, mask-making equipment and image transfer equipment for the manufacture of devices and components as specified in the heading of X.B.I.001, as follows:
 
       Note: The term masks refers to those used in electron beam lithography, X-ray lithography, and ultraviolet lithography, as well as the usual ultraviolet and visible photo-lithography.
@@ -1989,29 +1991,29 @@ X.B.I.001 Equipment for the manufacture of electronic components or materials, a
             2. The design does not include special features to alter the intended use by means of production equipment or «software»;
       2. Mask substrates as follows:
 
-         1. Hard surface (e.g., chromium, silicon, molybdenum) coated «substrates» (e.g., glass, quartz, sapphire) for the preparation of masks having dimensions exceeding 125 mm x 125 mm; or
+         1. Hard surface (e.g., chromium, silicon, molybdenum) coated «substrates» (e.g., glass, quartz, sapphire) for the preparation of masks having dimensions exceeding 125 mm × 125 mm; or
          2. Substrates specially designed for X-ray masks;
       3. Equipment, other than general purpose computers, specially designed for computer aided design (CAD) of semiconductor devices or integrated circuits;
       4. Equipment or machines, as follows, for mask or reticle fabrication:
 
-         1. Photo-optical step and repeat cameras capable of producing arrays larger than 100 mm x 100 mm, or capable of producing a single exposure larger than 6 mm x 6 mm in the image (i.e., focal) plane, or capable of producing line widths of less than 2,5 μm in the photoresist on the «substrate»;
+         1. Photo-optical step and repeat cameras capable of producing arrays larger than 100 mm × 100 mm, or capable of producing a single exposure larger than 6 mm × 6 mm in the image (i.e., focal) plane, or capable of producing line widths of less than 2,5 μm in the photoresist on the «substrate»;
          2. Mask or reticle fabrication equipment using ion or «laser» beam lithography capable of producing line widths of less than 2,5 μm; or
          3. Equipment or holders for altering masks or reticles or adding pellicles to remove defects;
 
-         Note: X.B.I.001.b.2.d.1 and b.2.d.2 do not control mask fabrication equipment using photo-optical methods which was either commercially available before 1 January 1980, or has a performance no better than such equipment.
-      5. «Stored program controlled» equipment for the inspection of masks, reticles or pellicles with:
+            Note: X.B.I.001.b.2.d.1 and b.2.d.2 do not control mask fabrication equipment using photo-optical methods which was either commercially available before 1 January 1980, or has a performance no better than such equipment.
+      5. 'Stored program controlled' equipment for the inspection of masks, reticles or pellicles with:
 
          1. A resolution of 0,25 μm or finer; and
          2. A precision of 0,75 μm or finer over a distance in one or two coordinates of 63,5 mm or more;
 
          Note: X.B.I.001.b.2.e does not control general purpose scanning electron microscopes except when specially designed and instrumented for automatic pattern inspection.
-      6. Align and expose equipment for wafer production using photooptical or X-ray methods, e.g., lithography equipment, including both projection image transfer equipment and step and repeat (direct step on wafer) or step and scan (scanner) equipment, capable of performing any of the following functions:
+      6. Align and expose equipment for wafer production using photo-optical or X-ray methods, e.g., lithography equipment, including both projection image transfer equipment and step and repeat (direct step on wafer) or step and scan (scanner) equipment, capable of performing any of the following functions:
 
          Note: X.B.I.001.b.2.f does not control photo-optical contact and proximity mask align and expose equipment or contact image transfer equipment.
 
          1. Production of a pattern size of less than 2,5 μm;
-         2. Alignment with a precision finer than ± 0,25 μm (3 sigma);
-         3. Machine-to-machine overlay no better than ± 0,3 μm; or
+         2. Alignment with a precision finer than ±0,25 μm (3 sigma);
+         3. Machine-to-machine overlay no better than ±0,3 μm; or
          4. A light source wavelength shorter than 400 nm;
       7. Electron beam, ion beam or X-ray equipment for projection image transfer capable of producing patterns less than 2,5 μm;
 
@@ -2022,7 +2024,7 @@ X.B.I.001 Equipment for the manufacture of electronic components or materials, a
       1. «Stored program controlled» die bonders having all of the following characteristics:
 
          1. Specially designed for «hybrid integrated circuits»;
-         2. X-Y stage positioning travel exceeding 37,5 x 37,5 mm; and
+         2. X-Y stage positioning travel exceeding 37,5 × 37,5 mm; and
          3. Placement accuracy in the X-Y plane of finer than ± 10 μm;
       2. «Stored program controlled» equipment for producing multiple bonds in a single operation (e.g., beam lead bonders, chip carrier bonders, tape bonders);
       3. Semi-automatic or automatic hot cap sealers, in which the cap is heated locally to a higher temperature than the body of the package, specially designed for ceramic microcircuit packages controlled by 3A001 and that have a throughput equal to or more than one package per minute.
@@ -2073,7 +2075,7 @@ X.B.I.002 Equipment for the inspection or testing of electronic components and m
 
          1. Using scanning light spot diameters of less than 0,12 mm;
          2. Designed for measuring photosensitive performance parameters and for evaluating frequency response, modulation transfer function, uniformity of responsivity or noise; or
-         3. Designed for evaluating arrays capable of creating images with more than 32 x 32 line elements;
+         3. Designed for evaluating arrays capable of creating images with more than 32 × 32 line elements;
    5. Electron beam test systems designed for operation at 3 keV or below, or «laser» beam systems, for non-contactive probing of powered-up semiconductor devices having any of the following:
 
       1. Stroboscopic capability with either beam blanking or detector strobing;
@@ -2123,7 +2125,7 @@ X.C.I.002 Chemicals and materials of the type used in the production of Printed 
    1. Aluminium;
    2. Polytetrafluoroethylene (PTFE); or
    3. Ceramic materials (e.g. alumina, titanium oxide, etc.);
-3. Etchant chemicals;
+3. Etchant chemicals:
 
    1. Ferric chloride (7705-08-0);
    2. Cupric chloride (7447-39-4);
@@ -2140,11 +2142,11 @@ X.C.I.002 Chemicals and materials of the type used in the production of Printed 
    3. Benzocyclobutenes (BCBs); or
    4. Polybenzoxazoles.
 
-X.D.I.0010 «Software» specially designed for the «development», «production», or «use» of electronic devices or components controlled by X.A.I.001, general purpose electronic equipment controlled by X.A.I.002, or manufacturing and test equipment controlled by X.B.I.001 and X.B.I.002; or «software» specially designed for the «use» of equipment controlled by 3B001.g and 3B001.h.
+X.D.I.001 «Software» specially designed for the «development», «production», or «use» of electronic devices or components controlled by X.A.I.001, general purpose electronic equipment controlled by X.A.I.002, or manufacturing and test equipment controlled by X.B.I.001 and X.B.I.002; or «software» specially designed for the «use» of equipment controlled by 3B001.g and 3B001.h.
 
 X.D.I.002 «Software» specially designed for the test, «development» or «production» of Printed Circuit Boards (PCBs).
 
-X.D.I.001 «Technology» for the «development», «production» or «use» of electronic devices or components controlled by X.A.I.001, general purpose electronic equipment controlled by X.A.I.002, or manufacturing and test equipment controlled by X.B.I.001 or X.B.I.002, or materials controlled by X.C.I.001.
+X.E.I.001 «Technology» for the «development», «production» or «use» of electronic devices or components controlled by X.A.I.001, general purpose electronic equipment controlled by X.A.I.002, or manufacturing and test equipment controlled by X.B.I.001 or X.B.I.002, or materials controlled by X.C.I.001.
 
 X.E.I.002 «Technology» for the «development», «production» or «use» of Printed Circuit Boards (PCBs).
 
@@ -2163,35 +2165,33 @@ Note: The control status of the «digital computers» and related equipment desc
 
    N.B.2: For the control status of «digital computers» or related equipment for telecommunications equipment, see Category 5, Part 1 (Telecommunications).
 3. The «technology» for the «digital computers» and related equipment is determined by 4E.
+4. Electronic computers and related equipment, and «electronic assemblies» and specially designed components therefor, rated for operation at an ambient temperature above 343 K (70 °C);
+5. «Digital computers», including equipment of «signal processing» or «image enhancement», having an «Adjusted Peak Performance» («APP») equal to or greater than 0,0128 Weighted TeraFLOPS (WT);
+6. «Electronic assemblies» that are specially designed or modified to enhance performance by aggregation of processors, as follows:
 
-   1. Electronic computers and related equipment, and «electronic assemblies» and specially designed components therefor, rated for operation at an ambient temperature above 343 K (70 °C);
-   2. «Digital computers», including equipment of «signal processing» or «image enhancement», having an «Adjusted Peak Performance» («APP») equal to or greater than 0,0128 Weighted TeraFLOPS (WT);
-   3. «Electronic assemblies» that are specially designed or modified to enhance performance by aggregation of processors, as follows:
-
-      1. Designed to be capable of aggregation in configurations of 16 or more processors;
-      2. Not used;
-
-   Note 1: X.A.II.001.c applies only to «electronic assemblies» and programmable interconnections with a «APP» not exceeding the limits in X.A.II.001.b, when shipped as unintegrated «electronic assemblies». It does not apply to «electronic assemblies» inherently limited by nature of their design for use as related equipment controlled by X.A.II.001.k.
-
-   Note 2: X.A.II.001.c does not control any «electronic assembly» specially designed for a product or family of products whose maximum configuration does not exceed the limits of X.A.II.001.b.
-
-   1. Not used;
+   1. Designed to be capable of aggregation in configurations of 16 or more processors;
    2. Not used;
-   3. Equipment for «signal processing» or «image enhancement» having an «Adjusted Peak Performance» («APP») equal to or greater than 0,0128 Weighted TeraFLOPS WT;
-   4. Not used;
-   5. Not used;
-   6. Equipment containing «terminal interface equipment» exceeding the limits in X.A.III.101;
 
-      Technical Note: For the purpose of X.A.II.001.i, «terminal interface equipment» means equipment at which information enters or leaves the telecommunication system, e.g. telephone, data device, computer, etc.
-   7. Equipment specially designed to provide external interconnection of «digital computers» or associated equipment that allows communications at data rates exceeding 80 Mbyte/s.
+      Note 1: X.A.II.001.c applies only to «electronic assemblies» and programmable interconnections with a «APP» not exceeding the limits in X.A.II.001.b, when shipped as unintegrated «electronic assemblies». It does not apply to «electronic assemblies» inherently limited by nature of their design for use as related equipment controlled by X.A.II.001.k.
 
-      Note: X.A.II.001.j does not control internal interconnection equipment (e.g., backplanes, buses) passive interconnection equipment, «network access controllers» or «communication channel controllers».
+      Note 2: X.A.II.001.c does not control any «electronic assembly» specially designed for a product or family of products whose maximum configuration does not exceed the limits of X.A.II.001.b.
+7. Not used;
+8. Not used;
+9. Equipment for «signal processing» or «image enhancement» having an «Adjusted Peak Performance» («APP») equal to or greater than 0,0128 Weighted TeraFLOPS WT;
+10. Not used;
+11. Not used;
+12. Equipment containing «terminal interface equipment» exceeding the limits in X.A.III.101;
 
-      Technical Note: For the purpose of X.A.II.001.j, «communication channel controllers» is the physical interface which controls the flow of synchronous or asynchronous digital information. It is an assembly that can be integrated into computer or telecommunications equipment to provide communications access.
-   8. Hybrid computers and «electronic assemblies» and specially designed components therefor containing analogue-to-digital converters having all of the following characteristics:
+    Technical Note: For the purpose of X.A.II.001.i, «terminal interface equipment» means equipment at which information enters or leaves the telecommunication system, e.g. telephone, data device, computer, etc.
+13. Equipment specially designed to provide external interconnection of «digital computers» or associated equipment that allows communications at data rates exceeding 80 Mbyte/s.
 
-      1. 32 channels or more; and
-      2. A resolution of 14 bit (plus sign bit) or more with a conversion rate of 200 000 Hz or more.
+    Note: X.A.II.001.j does not control internal interconnection equipment (e.g., backplanes, buses) passive interconnection equipment, «network access controllers» or «communication channel controllers».
+
+    Technical Note: For the purpose of X.A.II.001.j, «communication channel controllers» is the physical interface which controls the flow of synchronous or asynchronous digital information. It is an assembly that can be integrated into computer or telecommunications equipment to provide communications access.
+14. Hybrid computers and «electronic assemblies» and specially designed components therefor containing analogue-to-digital converters having all of the following characteristics:
+
+    1. 32 channels or more; and
+    2. A resolution of 14 bit (plus sign bit) or more with a conversion rate of 200 000 Hz or more.
 
 X.D.II.001 «Program» proof and validation «software», «software» allowing the automatic generation of «source codes», and operating system «software» that are specially designed for «real-time processing» equipment.
 
@@ -2203,7 +2203,7 @@ Technical Note: For the purpose of X.D.II.001, «global interrupt latency time»
 
 X.D.II.002 «Software» other than that controlled in 4D001 specially designed or modified for the «development», «production» or «use» of equipment controlled by 4A101.
 
-X.D.II.001 «Technology» for the «development», «production» or «use» of equipment controlled by X.A.II.001, or «software» controlled by X.D.II.001 or X.D.II.002.
+X.E.II.001 «Technology» for the «development», «production» or «use» of equipment controlled by X.A.II.001, or «software» controlled by X.D.II.001 or X.D.II.002.
 
 X.E.II.002 «Technology» for the «development» or «production» of equipment designed for «multi-data-stream processing».
 
@@ -2220,7 +2220,7 @@ Note: Category III. Part 1 does not control goods for the personal use of the na
 
 X.A.III.101 Telecommunication equipment.
 
-1. Any type of telecommunications equipment, not controlled by 5A001.a, specially designed to operate outside the temperature range from 219 K (-54 °C) to 397 K (124 °C).
+1. Any type of telecommunications equipment, not controlled by 5A001.a, specially designed to operate outside the temperature range from 219 K (– 54 °C) to 397 K (124 °C).
 2. Telecommunication transmission equipment and systems, and specially designed components and accessories therefor, having any of the following characteristics, functions or features:
 
    Note: Telecommunication transmission equipment:
@@ -2256,15 +2256,14 @@ X.A.III.101 Telecommunication equipment.
      1. «Network access controllers» and their related common medium having a «digital transfer rate» exceeding 33 Mbit/s; or
      2. «Communication channel controllers» with a digital output having a «data signalling rate» exceeding 64 000 bit/s per channel;
 
-        Note: If any uncontrolled equipment contains a «network access controller», it cannot have any type of telecommunications interface, except those described in, but not controlled by X.A.III.101.b.4.
+     Note: If any uncontrolled equipment contains a «network access controller», it cannot have any type of telecommunications interface, except those described in, but not controlled by X.A.III.101.b.4.
    - Employing a «laser» and having any of the following characteristics:
 
      1. A transmission wavelength exceeding 1 000 nm; or
-     2. Employing analogue techniques and having a bandwidth exceeding
-     3. 45 MHz;
-     4. Employing coherent optical transmission or coherent optical detection techniques (also called optical heterodyne or homodyne techniques);
-     5. Employing wavelength division multiplexing techniques; or
-     6. Performing «optical amplification»;
+     2. Employing analogue techniques and having a bandwidth exceeding 45 MHz;
+     3. Employing coherent optical transmission or coherent optical detection techniques (also called optical heterodyne or homodyne techniques);
+     4. Employing wavelength division multiplexing techniques; or
+     5. Performing «optical amplification»;
    - Radio equipment operating at input or output frequencies exceeding:
 
      1. 31 GHz for satellite-earth station applications; or
@@ -2280,7 +2279,7 @@ X.A.III.101 Telecommunication equipment.
 
      Notes:
 
-     1. X.A.III.101.b.7 does not control equipment specially designed to beintegrated and operated in any satellite system for civil use.
+     1. X.A.III.101.b.7 does not control equipment specially designed to be integrated and operated in any satellite system for civil use.
      2. X.A.III.101.b.7 does not control radio relay equipment for operation in an International Telecommunications Union (ITU) allocated band:
 
         1. Having any of the following:
@@ -2296,25 +2295,26 @@ X.A.III.101 Telecommunication equipment.
    2. Not used;
    3. Routing or switching of «datagram» packets;
 
-      Note: X.A.III.101.c.3 does not control networks restricted to using only «network access controllers» or to «network access controllers» themselves.
-   4. Not used;
-   5. Multi-level priority and pre-emption for circuit switching;
+   Note: X.A.III.101.c.3 does not control networks restricted to using only «network access controllers» or to «network access controllers» themselves.
+
+   1. Not used;
+   2. Multi-level priority and pre-emption for circuit switching;
 
       Note: X.A.III.101.c.5 does not control single-level call preemption.
-   6. Designed for automatic hand-off of cellular radio calls to other cellular switches or automatic connection to a centralised subscriber data base common to more than one switch;
-   7. Containing «stored program controlled» digital cross connect equipment with «digital transfer rate» exceeding 8,5 Mbit/s per port:
-   8. «Common channel signalling» operating in either non-associated or quasi-associated mode of operation;
-   9. «Dynamic adaptive routing»;
-   10. Being packet switches, circuit switches and routers with ports or lines exceeding any of the following:
+   3. Designed for automatic hand-off of cellular radio calls to other cellular switches or automatic connection to a centralised subscriber data base common to more than one switch;
+   4. Containing «stored program controlled» digital cross connect equipment with «digital transfer rate» exceeding 8,5 Mbit/s per port:
+   5. «Common channel signalling» operating in either non-associated or quasi-associated mode of operation;
+   6. «Dynamic adaptive routing»;
+   7. Being packet switches, circuit switches and routers with ports or lines exceeding any of the following:
 
-       1. A «data signalling rate» of 64 000 bit/s per channel for a «communications channel controller»; or
+      1. A «data signalling rate» of 64 000 bit/s per channel for a «communications channel controller»; or
 
-          Note: X.A.III.101.c.10.a does not control multiplex composite links composed only of communication channels not individually controlled by X.A.III.101.b.1.
-       2. A «digital transfer rate» of 33 Mbit/s for a «network access controller» and related common media;
+         Note: X.A.III.101.c.10.a does not control multiplex composite links composed only of communication channels not individually controlled by X.A.III.101.b.1.
+      2. A «digital transfer rate» of 33 Mbit/s for a «network access controller» and related common media;
 
-       Note: X.A.III.101.c.10 does not control packet switches or routers with ports or lines not exceeding the limits in X.A.III.101.c.10.
-   11. «Optical switching»;
-   12. Employing «Asynchronous Transfer Mode» («ATM») techniques.
+      Note: X.A.III.101.c.10 does not control packet switches or routers with ports or lines not exceeding the limits in X.A.III.101.c.10.
+   8. «Optical switching»;
+   9. Employing «Asynchronous Transfer Mode» («ATM») techniques.
 4. Optical fibres and optical fibre cables of more than 50 m in length designed for single mode operation;
 5. Centralised network control having all of the following characteristics:
 
@@ -2325,8 +2325,9 @@ X.A.III.101 Telecommunication equipment.
 
    Note 2: X.A.III.101.e does not preclude control of traffic as a function of predictable statistical traffic conditions.
 6. Phased array antennas, operating above 10,5 GHz, containing active elements and distributed components, and designed to permit electronic control of beam shaping and pointing, except for landing systems with instruments meeting International Civil Aviation Organization (ICAO) standards (microwave landing systems (MLS));
-7. Mobile communications equipment other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821), «electronic assemblies» and components therefor; or
-8. Radio relay communications equipment designed for use at frequencies equal to or exceeding 19,7 GHz and components therefor, other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821).
+7. Mobile communications equipment other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821), «electronic assemblies» and components therefor;
+8. Radio relay communications equipment designed for use at frequencies equal to or exceeding 19,7 GHz and components therefor, other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821); or
+9. Video game controllers, gaming controllers, flight simulator controllers, gamepads, joysticks and other input units, for video game consoles or entertainment systems, either corded or cordless.
 
 Technical Note: For the purpose of X.A.III.101:
 
@@ -2340,16 +2341,16 @@ Technical Note: For the purpose of X.A.III.101:
 8. «Packet» is a group of binary digits including data and call control signals that is switched as a composite whole. The data, call control signals, and possible error control information are arranged in a specified format.
 9. «Common channel signalling» means the transmission of control information (signalling) via a separate channel than that used for the messages. The signalling channel usually controls multiple message channels.
 10. «Data signalling rate» means the rate, as defined in ITU Recommendation 53-36, taking into account that, for non-binary modulation, baud and bit per second are not equal. Bits for coding, checking and synchronization functions are to be included.
-11. «Dynamic adaptive routing» means Automatic rerouting of traffic based on sensing and analysis of current actual network conditions
+11. «Dynamic adaptive routing» means Automatic rerouting of traffic based on sensing and analysis of current actual network conditions.
 12. «Media access unit» means equipment that contains one or more communication interfaces («network access controller», «communications channel controller», modem or computer bus) to connect terminal equipment to a network.
-13. «Spectral effiency» is the «digital transfer rate» [bits/s] / 6 dB spectrum bandwidth in Hz.
+13. «Spectral efficiency» is the «digital transfer rate» [bits/s] / 6 dB spectrum bandwidth in Hz.
 14. «Stored program controlled» is a control using instructions stored in an electronic storage that a processor can execute in order to direct the performance of predetermined functions.
 
-    Note: Equipment may be «stored program controlled» whether the electronic storage is internal or external to the equipment.
+Note: Equipment may be «stored program controlled» whether the electronic storage is internal or external to the equipment.
 
 X.B.III.101 Telecommunications test equipment, other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821).
 
-X.C.III.101 Preforms of glass or of any other material optimised for the manu-facture of optical fibres controlled by X.A.III.101.
+X.C.III.101 Preforms of glass or of any other material optimised for the manufacture of optical fibres controlled by X.A.III.101.
 
 X.D.III.101 «Software» specially designed or modified for the «development», «production» or «use» of equipment controlled by X.A.III.101 and X.B.III.101, and dynamic adaptive routing «software» as described as follows:
 
@@ -2365,9 +2366,7 @@ X.E.III.101 «Technology» for the «development», «production» or «use» of
 
 Technical Note: For the purpose of X.E.III.101:
 
-1. «Synchronous digital hierarchy» (SDH) is a digital hierarchy providing a means to manage, multiplex, and access various forms of digital traffic using a synchronous transmission format on different types of media. The format is based on the Synchronous Transport Module (STM) that is defined by CCITT Recommendation G.703, G.707, G.708, G.709 and others yet to be published.
-
-   The first level rate of «SDH» is 155,52 Mbits/s.
+1. «Synchronous digital hierarchy» (SDH) is a digital hierarchy providing a means to manage, multiplex, and access various forms of digital traffic using a synchronous transmission format on different types of media. The format is based on the Synchronous Transport Module (STM) that is defined by CCITT Recommendation G.703, G.707, G.708, G.709 and others yet to be published. The first level rate of «SDH» is 155,52 Mbits/s.
 2. «Synchronous optical network» (SONET) is a network providing a means to manage, multiplex and access various forms of digital traffic using a synchronous transmission format on fibre optics. The format is the North America version of «SDH» and also uses the Synchronous Transport Module (STM). However, it uses the Synchronous Transport Signal (STS) as the basic transport module with a first level rate of 51,81 Mbits/s. The SONET standards are being integrated into those of «SDH».
 
 ###### Category III. Part 2 – Information Security
@@ -2436,7 +2435,7 @@ Note: X.A.IV.004 does not control optical filters with fixed air gaps or Lyot-ty
       2. Instantaneous optical bandpass of 1,25 nm or less;
       3. Wavelength resettable within 0,1 ms to an accuracy of 1 nm or better within the tunable spectral range; and
       4. A single peak transmission of 91 % or more;
-   3. Optical opacity switches (filters) with a field of view of 30° or wider and a response time equal to or less than 1 ns;
+   3. Optical opacity switches (filters) with a field of view of 30 o or wider and a response time equal to or less than 1 ns;
 2. «Fluoride fibre» cable, or optical fibres therefor, having an attenuation of less than 4 dB/km in the wavelength range exceeding 1 000 nm but not exceeding 3 000 nm;
 
    Technical Note: For the purpose of X.A.IV.004.b «Fluoride fibres» are fibres manufactured from bulk fluoride compounds.
@@ -2517,7 +2516,7 @@ X.A.IV.006 «Magnetometers», «Superconductive» electromagnetic sensors, and s
    3. Having any of the following characteristics:
 
       1. Incorporating thin-film SQUIDS with a minimum feature size of less than 2 μm and with associated input and output coupling circuits;
-      2. Designed to operate with a magnetic field slew rate exceeding 1 x 106 magnetic flux quanta per second;
+      2. Designed to operate with a magnetic field slew rate exceeding 1 × 10 6 magnetic flux quanta per second;
       3. Designed to function without magnetic shielding in the earth's ambient magnetic field; or
       4. Having a temperature coefficient less (smaller) than 0,1 magnetic flux quantum/K.
 
@@ -2536,6 +2535,11 @@ X.A.IV.008 Radar systems, equipment and major components, other than those speci
    2. An average output power of less than 20 mW;
    3. Radar beam width of 1 degree; and
    4. Operating range equal to or greater than 1 500 m.
+
+Technical Notes:
+
+1. For the purpose of X.A.IV.008, a «major component» includes any assembled element which forms a portion of an «end item» without which the «end item» is inoperable.
+2. For the purpose of X.A.IV.008, an «end item» is a system, equipment or assembled commodity ready for its intended use.
 
 X.A.IV.009 Specific processing equipment, as follows:
 
@@ -2575,7 +2579,7 @@ Technical Note: For the purpose of X.C.IV.002:
 
 X.D.IV.001 «Software», other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821), specially designed for the «development», «production», or «use» of goods controlled by 6A002, 6A003, X.A.IV.001, X.A.IV.006, X.A.IV.007, or X.A.IV.008.
 
-X.D.IV.002 «Software» specially designed for the «development» or «production» of equipment controlled by X.A.IV.002, X.A.IV.004, or X.A.IV.005.
+X.D.IV.002 «Software» specially designed for the «development» or «production»of equipment controlled by X.A.IV.002, X.A.IV.004, or X.A.IV.005.
 
 X.D.IV.003 Other «software», as follows:
 
@@ -2593,12 +2597,12 @@ X.E.IV.003 Other «technology» as follows:
 
    1. Area exceeding 1 m2; and
    2. Surface figure exceeding λ/10 (rms) at the designed wavelength;
-2. «Technology» for optical filters with a bandwidth equal to or less than 10 nm, a field of view (FOV) exceeding 40° and a resolution exceeding 0,75 line pairs per milliradian;
+2. «Technology» for optical filters with a bandwidth equal to or less than 10 nm, a field of view (FOV) exceeding 40 o and a resolution exceeding 0,75 line pairs per milliradian;
 3. «Technology» for the «development» or «production» of cameras controlled by X.A.IV.003;
 4. «Technology» «required» for the «development» or «production» of non-triaxial fluxgate «magnetometers» or non-triaxial fluxgate «magnetometer» systems, having any of the following:
 
    1. «Sensitivity» lower (better) than 0,05 nT (rms) per square root Hz at frequencies of less than 1 Hz; or
-   2. «Sensitivity» lower (better) than 1 x 10-3 nT (rms) per square root Hz at frequencies of 1 Hz or more.
+   2. «Sensitivity» lower (better) than 1 × 10 – 3 nT (rms) per square root Hz at frequencies of 1 Hz or more.
 5. «Technology» «required» for the «development» or «production» of infrared up-conversion devices having all of the following:
 
    1. A response in the wavelength range exceeding 700 nm but not exceeding 1 500 nm; and
@@ -2614,11 +2618,11 @@ Note 1: X.A.V.001. does not control headsets or microphones.
 
 Note 2: X.A.V.001. does not control goods for the personal use of the natural persons.
 
-X.A.V.001 Other equipment specially designed for the test, inspection, or «production» of navigation and avionics equipment.
+X.B.V.001 Other equipment specially designed for the test, inspection, or «production» of navigation and avionics equipment.
 
 X.D.V.001 «Software», other than specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821), for the «development», «production», or «use» of navigation, airborne communication and other avionics.
 
-X.D.V.001 «Technology», other than specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821), for the «development», «production» or «use» of navigation, airborne communication, and other avionics equipment.
+X.E.V.001 «Technology», other than specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821), for the «development», «production» or «use» of navigation, airborne communication, and other avionics equipment.
 
 ###### Category VI – Marine
 
@@ -2629,7 +2633,7 @@ X.A.VI.001 Vessels, marine systems or equipment, and specially designed componen
    1. Television systems (comprising camera, lights, monitoring and signal transmission equipment) having a limiting resolution when measured in air of more than 500 lines and specially designed or modified for remote operation with a submersible vehicle; or
    2. Underwater television cameras having a limiting resolution when measured in air of more than 700 lines;
 
-   Technical Note: Limiting resolution in television is a measure of horizontal resolution usually expressed in terms of the maximum number of lines per picture height discriminated on a test chart, using IEEE Standard 208/1960 or any equivalent standard.
+      Technical Note: Limiting resolution in television is a measure of horizontal resolution usually expressed in terms of the maximum number of lines per picture height discriminated on a test chart, using IEEE Standard 208/1960 or any equivalent standard.
 2. Photographic still cameras specially designed or modified for underwater use, having a film format of 35 mm or larger, and having autofocusing or remote focusing specially designed for underwater use;
 3. Stroboscopic light systems, specially designed or modified for underwater use, capable of a light output energy of more than 300 J per flash;
 4. Other underwater camera equipment, other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821);
@@ -2654,7 +2658,7 @@ X.D.VI.001 «Software» specially designed or modified for the «development», 
 
 X.D.VI.002 «Software» specially designed for the operation of unmanned submersible vehicles used in the oil and gas industry.
 
-X.D.VI.001 «Technology» for the «development», «production» or «use» of equipment controlled by X.A.VI.001.
+X.E.VI.001 «Technology» for the «development», «production» or «use» of equipment controlled by X.A.VI.001.
 
 ###### Category VII – Aerospace and Propulsion
 
@@ -2664,9 +2668,14 @@ X.A.VII.001 Diesel engines, and tractors and specially designed components there
 2. Off highway wheel tractors of carriage capacity 9 tonnes or more; and major components and accessories, other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821).
 3. Road tractors for semi-trailers, with single or tandem rear axles rated for 9 tonnes per axel or more and specially designed major components.
 
-   Note: X.A.VII.001.b and X.A.VII.001.c do not control vehicles on temporary sojourn, used for private transport or for the transport of passengers or goods from or through the customs territory of the Union.
+Note: X.A.VII.001.b and X.A.VII.001.c do not control vehicles on temporary sojourn, used for private transport or for the transport of passengers or goods from or through the customs territory of the Union.
 
-X.AVII.002 Gas turbine engines and components, other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821).
+Technical Notes:
+
+1. For the purpose of X.A.VII.001, a «major component» includes any assembled element which forms a portion of an «end item» without which the «end item» is inoperable.
+2. For the purpose of X.A.VII.001, an «end item» is a system, equipment or assembled commodity ready for its intended use.
+
+X.A.VII.002 Gas turbine engines and components, other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821).
 
 1. Not used.
 2. Not used.
@@ -2801,9 +2810,7 @@ X.A.VIII.018 Oil and gas exploration equipment, «software», and data, as follo
    2. Hydraulic fracturing «proppant», «fracking fluid», and chemical additives therefor; or
    3. High pressure pumps.
 
-   Technical Note:
-
-   A «proppant» is a solid material, typically treated sand or man-made ceramic materials, designed to keep an induced hydraulic fracture open, during or following a fracturing treatment. It is added to a «fracking fluid» which may vary in composition depending on the type of fracturing used, and can be gel, foam or slickwater-based.
+Technical Note: A «proppant» is a solid material, typically treated sand or man-made ceramic materials, designed to keep an induced hydraulic fracture open, during or following a fracturing treatment. It is added to a «fracking fluid» which may vary in composition depending on the type of fracturing used, and can be gel, foam or slickwater-based.
 
 X.A.VIII.019 Specific processing equipment, as follows (see List of Items Controlled):
 
@@ -2838,7 +2845,7 @@ X.A.VIII.021 Weapons and equipment disseminating incapacitating or irritating ch
    Note 1: This item does not control sauces and preparations therefor, soups or preparations therefor and mixed condiments or seasonings, provided that PAVA or OC is not the only constituent flavour in them.
 
    Note 2: This item does not control medicinal products for which a marketing authorisation has been granted in accordance with Union law.
-5. Fixed equipment for the dissemination of incapacitating or irritating chemical substances, which can be attached to a wall or to a ceiling inside a building, comprises a canister of irritating or incapacitating chemical agents and is activated using a remote control system; or
+5. Fixed equipment for the dissemination of incapacitating or irritating chemical substances, which can be attached to a wall or to a ceiling inside a building, comprises a canister of irritating or incapacitating chemical agents and is activated using a remote control system;
 
    Note: In addition to relevant chemical substances, such as riot control agents or PAVA, the goods controlled by items X.A.VIII.021.c and X.A.VIII.021.d shall be deemed to be incapacitating or irritating chemical substances.
 6. Fixed or mountable equipment for the dissemination of incapacitating or irritating chemical agents that covers a wide area and is not designed to be attached to a wall or to a ceiling inside a building;
@@ -2858,6 +2865,16 @@ X.A.VIII.021 Weapons and equipment disseminating incapacitating or irritating ch
    8. Cis-4-acetylaminodicyclohexylmethane (CAS 37794-87-9);
    9. N,N'-Bis(isopropyl)ethylenediimine; or
    10. N,N'-Bis(tert-butyl)ethylenediimine.
+8. Chemical precursors to Riot Control Agents (RCAs) or irritating substances, as follows:
+
+   1. Malononitril (CAS 109-77-3);
+   2. 2-Chlorobenzaldehyde (CAS 89-98-5);
+   3. 2-Chlorobenzyl alcohol (CAS 17849-38-6);
+   4. 2-Chlorobenzylamine (CAS 89-97-4);
+   5. 1-Chloro-2-(dimethoxymethyl)-benzene (CAS 70380-66-4);
+   6. Acetophenone (CAS 98-86-2);
+   7. Chloroacetyl chloride (CAS 79-04-9); or
+   8. 2-Aminophenol (CAS 95-55-6).
 
 X.A.VIII.022 Products which could be used for the execution of human beings by means of lethal injection, as follows:
 
@@ -2873,14 +2890,13 @@ X.A.VIII.022 Products which could be used for the execution of human beings by m
    8. Thiopental sodium salt (CAS 71-73-8), also known as thiopentone sodium;
 2. Products containing one of the anaesthetic agents listed under X.A.VIII.022.a.
 
-X.A.VIII.023 Nettings, canopies, tents, blankets and apparel, specially designed for camouflage.
+X.A.VIII.023 Nettings, canopies, tents, blankets, and apparel (including tactical clothing, footwear, vests, carrying systems, and related accessories), specially designed or suitable for use in military combat, field operations, or for camouflage purposes.
 
 X.A.VIII.024 «All-terrain vehicles».
 
-Technical Note:
-«All-terrain vehicle» means any motorised vehicle designed to travel on three or four low pressure (less than 0.9 bar gauge pressure) tires on unpaved surfaces, typically having a seat designed to be straddled by the operator and handlebars for steering control. «All-terrain vehicle» may include, for example, quad bikes, offroad vehicles, utility terrain vehicles.
+Technical Note: «All-terrain vehicles» means any motorised vehicle designed to travel on three or four low pressure (less than 0,9 bar gauge pressure) tires on unpaved surfaces, typically having a seat designed to be straddled by the operator and handlebars for steering control. All-terrain vehicles may include, for example, quad bikes, off-road vehicles, utility terrain vehicles.
 
-X.A.VIII.001 Specific processing equipment, as follows (see List of Items Controlled):
+X.B.VIII.001 Specific processing equipment, as follows (see List of Items Controlled):
 
 1. Hot cells; or
 2. Glove boxes suitable for use with radioactive materials.
@@ -2904,7 +2920,7 @@ X.C.VIII.004 Energetic materials as follows and mixtures thereof:
 2. Black powder;
 3. Hexanitrodiphenylamine (CAS 131-73-7);
 4. Difluoroamine (CAS 10405-27-3);
-5. Nitrostarch (CAS9056-38-6);
+5. Nitrostarch (CAS 9056-38-6);
 6. Not used;
 7. Tetranitronaphthalene;
 8. Trinitroanisole;
@@ -2925,11 +2941,28 @@ X.C.VIII.004 Energetic materials as follows and mixtures thereof:
 23. Diethyldiphenylurea (CAS 85-98-3); dimethyldiphenylurea (CAS 611-92-7); methylethyldiphenyl urea.
 24. N,N-diphenylurea (unsymmetrical diphenylurea) (CAS 603-54-3);
 25. Methyl-N,N-diphenylurea (methyl unsymmetrical diphenylurea) (CAS 13114-72-2);
-26. Ethyl-N,N-diphenylurea (ethyl unsymmetrical diphenylurea)
+26. Ethyl-N,N-diphenylurea (ethyl unsymmetrical diphenylurea) (CAS 64544-71-4);
 27. Not used;
-28. Nitrodiphenylamine (4-NDPA)(CAS 836-30-6);
-29. 2,2-dinitropropanol (CAS 918-52-5);
+28. 4-Nitrodiphenylamine (4-NDPA)(CAS 836-30-6);
+29. 2,2-dinitropropanol (CAS 918-52-5); or
 30. Not used.
+
+X.C.VIII.005 Precursors and constituent chemicals for propellants, and related auxiliary agents, as follows:
+
+1. Toluene Diisocyanate, in any isomeric form (CAS 584-84-9, 91-08-7, 26471-62-5, 9002-68-2, 26628-22-8);
+2. Methyl Diphenyl Diisocyanate (CAS 101-68-8);
+3. Isophorone Diisocyanate (CAS 4098-71-9);
+4. Xylidine in any isomeric form (CAS 87-59-2, 95-68-1, 95-78-3, 87-62-7, 95-63-6 or 108-69-0);
+5. Hydroxy Terminated Polyether (HTPE);
+6. Hydroxy Terminated Caprolactone Ether (HTCE);
+7. Methyl trichlorosilane (CAS 75-79-6);
+8. Auxiliary agents as follows:
+
+   1. Ethylenediaminetetraacetic acid (EDTA) (CAS 60-00-4);
+   2. Disodium salt of EDTA (CAS 139-33-3 and CAS 6381-92-6); or
+   3. Tetrasodium salt of EDTA (CAS 64-02-8). Technical Note: This item refers to pure substance and any mixture containing at least 50 % of one of the chemicals mentioned above.'
+
+Technical Note: This item refers to pure substance and any mixture containing at least 50 % of one of the chemicals mentioned above.
 
 X.D.VIII.001 «Software», specially designed for the «development», «production» or «use» of equipment specified in X.A.VIII.005 to X.A.VIII.0013.
 
@@ -2955,7 +2988,7 @@ X.E.VIII.004 «Technology» for the «development», «production» or «use» o
 
 X.E.VIII.005 «Technology» «required» for the «development» or «production» of commodities controlled by X.A.VIII.014.
 
-X.E.VIII.006 «Technology» «required» for the «development» or «production» of commodities controlled by X.A.VIII.017.
+X.E.VIII.006 «Technology» exclusively for the «development» or «production» of equipment controlled by X.A.VIII.017.
 
 ###### Category IX – Special Materials and Related Equipment
 
@@ -3013,7 +3046,7 @@ X.C.IX.001 Separate chemically defined compounds according to Note 1 to Chapters
    24. Ethyl chloride (CAS 75-00-3);
    25. Ethylamine (CAS 75-04-7);
    26. Hexamine (CAS 100-97-0);
-   27. Isopropanol (CAS 67- 63-0);
+   27. Isopropanol (CAS 67-63-0);
    28. Isopropyl bromide (CAS 75-26-3);
    29. Isopropyl ether (CAS 108-20-3);
    30. Methylamine (CAS 74-89-5);
@@ -3076,7 +3109,7 @@ X.C.IX.001 Separate chemically defined compounds according to Note 1 to Chapters
    44. 2,2-dimethylpropylchloride (CAS 753-89-9);
    45. 2-methylbutene (CAS 26760-64-5);
    46. 2-chloro-3-methylbutane (CAS 631-65-2);
-   47. 2,3-dimethyl-2,3-butanediol (CAS 76-09-5);
+   47. 2,3-dimethyl- 2,3-butanediol (CAS 76-09-5);
    48. 2-methyl-2-butene (CAS 513-35-9);
    49. Butyl lithium (CAS 109-72-8);
    50. Bromo(methyl)magnesium (CAS 75-16-1);
@@ -3089,7 +3122,40 @@ X.C.IX.001 Separate chemically defined compounds according to Note 1 to Chapters
    57. 3-Quinuclidinone hydrochloride (CAS 1193-65-3);
    58. 3-Quinuclidinol hydrochloride (CAS 6238-13-7);
    59. (R)-3- Quinuclidinol hydrochloride (CAS 42437-96-7);
-   60. N,N-Diethylaminoethanol hydrochloride (CAS 14426-20-1).
+   60. N,N-Diethylaminoethanol hydrochloride (CAS 14426-20-1);
+   61. Dialkyl(≤C10) chlorophosphates;
+   62. Dialkyl(≤C10) fluorophosphates;
+   63. N,N-Methylisopropylacetamidine (CAS 1339185-57-7);
+   64. N,N-Methylethylacetamidine (CAS 1339632-40-4);
+   65. N,N-Ethylisopropylacetamidine(CAS 1339156-10-3);
+   66. N,N-Methylpropylacetamidine(CAS 1344238-28-3);
+   67. N,N-Ethylpropylacetamidine(CAS 1339737-43-7);
+   68. N,N-Isopropylpropylacetamidine(CAS 1341389-98-7);
+   69. N,N-Methylethylpropanamidine (CAS 1339424-26-8);
+   70. N,N-Ethylisopropylpropanamidine (CAS 1344354-09-1);
+   71. N,N-Methylpropylpropanamidine (CAS 1340216-25-2);
+   72. N,N-Ethylpropylpropanamidine (CAS 1341493-60-4);
+   73. N,N-Isopropylpropylpropanamidine (CAS 1343225-93-3);
+   74. N,N-Methylisopropylpropanamidine (CAS 1339042-55-5);
+   75. N,N-Methylethylbutanamidine (CAS 1341049-51-1);
+   76. N,N-Methylpropylbutanamidine (CAS 1343721-02-7);
+   77. N,N-Ethylpropylbutanamidine (CAS 1343806-12-1);
+   78. N,N-Isopropylpropylbutanamidine (CAS 1343316-02-8);
+   79. N,N-Methylisopropylbutanamidine (CAS 1340219-94-4);
+   80. N,N-Ethylisopropylbutanamidine (CAS 1342204-10-7);
+   81. N,N-Methylethylisobutanamidine (CAS 1342365-47-2);
+   82. N,N-Ethylpropylisobutanamidine (CAS 1342566-58-8);
+   83. N,N-Methylpropylisobutanamidine (CAS 1342270-21-6);
+   84. N,N-Isopropylpropylisobutanamidine (CAS 1342156-11-9);
+   85. N,N-Methylisopropylisobutanamidine (CAS 1341992-96-8);
+   86. N,N-Ethylisopropylisobutanamidine (CAS 1339048-76-8);
+   87. N,N-Dimethylacetamidine hydrobromide (CAS 1801188-12-4);
+   88. N,N-Dimethylacetamidine hydrochloride (CAS 2909-15-1);
+   89. N,N-Diethylacetamidine hydrochloride (CAS 91400-32-7);
+   90. N,N-Diethylacetamidine hydrobromide (CAS 78053-54-0);
+   91. N,N-Dimethylpropanamidine dihydrochloride (CAS 79972-73-9);
+   92. N,N-Dimethylpropanamidine hydrochloride (CAS 56776-15-9); or
+   93. Chloroform (CAS 67-66-3).
 
 X.C.IX.002 Fentanyl and its derivatives Alfentanil, Sufentanil, Remifentanil, Carfentanil, and salts thereof.
 
@@ -3100,12 +3166,12 @@ X.C.IX.003 Chemical precursors to Central Nervous System Acting Chemicals, as fo
 1. 4-anilino-N-phenethylpiperidine (CAS 21409-26-7); or
 2. N-phenethyl-4-piperidone (CAS 39742-60-4).
 
-Notes:
+   Notes:
 
-1. X.C.IX.003 does not control «chemical mixtures» containing one or more of the chemicals specified in entry X.C.IX.003 in which no individually specified chemical constitutes more than 1 % by the weight of the mixture.
-2. X.C.IX.003 does not control products identified as consumer goods packaged for retail sale for personal use or packaged for individual use.
+   1. X.C.IX.003 does not control «chemical mixtures» containing one or more of the chemicals specified in entry X.C.IX.003 in which no individually specified chemical constitutes more than 1 % by the weight of the mixture.
+   2. X.C.IX.003 does not control products identified as consumer goods packaged for retail sale for personal use or packaged for individual use.
 
-X.C.IX.004 Fibrous and filamentary materials, not controlled by 1C010 or 1C210, for use in «composite» structures and with a specific modulus of 3,18 x 106 m or greater and a specific tensile strength of 7,62 x 104 m or greater.
+X.C.IX.004 Fibrous and filamentary materials, not controlled by 1C010 or 1C210, for use in «composite» structures and with a specific modulus of 3,18 × 106 m or greater and a specific tensile strength of 7,62 × 104 m or greater.
 
 X.C.IX.005 «Vaccines», «immunotoxins», «medical products», «diagnostic and food testing kits», as follows (see List of Items controlled):
 
@@ -3120,7 +3186,7 @@ X.C.IX.005 «Vaccines», «immunotoxins», «medical products», «diagnostic an
    1. Botulinum toxins controlled by 1C351.d.1;
    2. Conotoxins controlled by 1C351.d.3; or
    3. Genetically modified organisms or genetic elements controlled by 1C353.a.3 that contain, or code for, botulinum toxins controlled by 1C351.d.1 or conotoxins controlled by 1C351.d.3; or
-5. «Diagnostic and food testing kits» containing items controlled by 1C351.d (except for items controlled for CW reasons under 1C351.d.4 or d.5).
+5. «Diagnostic and food testing kits» containing items controlled by 1C351.d (except for items controlled for CW reasons under 1C351.d.4 or.d.5).
 
 Technical Notes:
 
@@ -3140,7 +3206,7 @@ X.C.IX.006 Commercial charges and devices containing energetic materials, other 
 4. Cartridge power devices, that contain less than or equal to 0,70 kg of «controlled materials» in the deflagration material;
 5. Detonators (electric or nonelectric) and assemblies thereof, that contain less than or equal to 0,01 kg of «controlled materials»;
 6. Igniters, that contain less than or equal to 0,01 kg of «controlled materials»;
-7. Oil well cartridges, that contain less than or equal to 0,015 kg of «controlled materials»;
+7. Oil well cartridges, that contain less than or equal to 0,015 kg of controlled «energetic materials»;
 8. Commercial cast or pressed boosters containing less than or equal to 1,0 kg of «controlled materials»;
 9. Commercial prefabricated slurries and emulsions containing less than or equal to 10,0 kg and less than or equal to 35 % by weight of ML8 «controlled materials»;
 10. Cutters and severing tools containing less than or equal to 3,5 kg of «controlled materials»;
@@ -3148,12 +3214,12 @@ X.C.IX.006 Commercial charges and devices containing energetic materials, other 
 12. Other commercial explosive devices and charges not controlled by X.C.IX.006.a through.k containing less than or equal to 1,0 kg of «controlled materials»; or
 
     Note: X.C.IX.006.l includes automotive safety devices; extinguishing systems; cartridges for riveting guns; explosive charges for agricultural, oil and gas operations, sporting goods, commercial mining, or public works purposes; and delay tubes used in the assembly of commercial explosive devices.
-13. Nitrogen trifluoride (NF3) in a gaseous state.
+13. Nitrogen trifluoride (NF 3 ) in a gaseous state.
 
-Notes:
+    Notes:
 
-1. «Controlled materials» means controlled energetic materials (see 1C011, 1C111, 1C239 or ML8).
-2. Nitrogen trifluoride when not in a gaseous state is controlled under ML8.d by the CML.
+    1. «Controlled materials» means controlled energetic materials (see 1C011, 1C111, 1C239 or ML8).
+    2. Nitrogen trifluoride when not in a gaseous state is controlled under ML8.d by the CML.
 
 X.C.IX.007 Mixtures not controlled by 1C350 or 1C450 that contain chemicals controlled by 1C350 or 1C450 and medical, analytical, diagnostic, and food testing kits not controlled by 1C350 or 1C450 that contain chemicals controlled by 1C350, as follows (see List of Items Controlled):
 
@@ -3171,11 +3237,9 @@ X.C.IX.007 Mixtures not controlled by 1C350 or 1C450 that contain chemicals cont
       1. Mixtures containing 1 % or less, by weight, of any single CWC Schedule 2 chemical controlled by 1C450.a.1 and a.2 (i.e., mixtures containing Amiton or PFIB); or
       2. Mixtures containing 10 % or less, by weight, of any single CWC Schedule 2 chemical controlled by 1C450.b.1, b.2, b.3, b.4, b.5, or b.6;
    2. Mixtures containing less than 30 %, by weight, of any single CWC Schedule 3 chemical controlled by 1C450.a.4, a.5., a.6., a.7, or 1C450.b.8;
-3. «Medical, analytical, diagnostic, and food testing kits» that contain precursor chemicals controlled by 1C350 in an amount not exceeding 300 grams per chemical.
+3. 'Medical, analytical, diagnostic, and food testing kits' that contain precursor chemicals controlled by 1C350 in an amount not exceeding 300 grams per chemical.
 
-   Technical Note:
-
-   For the purpose of this entry, «medical, analytical, diagnostic, and food testing kits» are pre-packaged materials of defined composition that are specifically developed, packaged and marketed for medical, analytical, diagnostic, or public health purposes. Replacement reagents for medical, analytical, diagnostic, and food testing kits described in X.C.IX.007.c are controlled by 1C350 if the reagents contain at least one of the precursor chemicals identified in that entry in concentrations equal to or greater than the control levels for mixtures indicated in 1C350.
+Technical Note: For the purpose of this entry, «medical, analytical, diagnostic, and food testing kits» are pre-packaged materials of defined composition that are specifically developed, packaged and marketed for medical, analytical, diagnostic, or public health purposes. Replacement reagents for medical, analytical, diagnostic, and food testing kits described in X.C.IX.007.c are controlled by 1C350 if the reagents contain at least one of the precursor chemicals identified in that entry in concentrations equal to or greater than the control levels for mixtures indicated in 1C350.
 
 X.C.IX.008 Non-fluorinated polymeric substances, not controlled by 1C008, as follows (see List of Items Controlled):
 
@@ -3214,7 +3278,7 @@ X.C.IX.011 Nanomaterials as follows (see List of Items Controlled):
 3. Any of the following carbon-based nanomaterials:
 
    1. Carbon nanotubes;
-   2. Carbon nanofibers;
+   2. Carbon nanofibres;
    3. Fullerenes;
    4. Graphenes; or
    5. Carbon onions.
@@ -3235,7 +3299,7 @@ Note 3: X.C.IX.012 does not control mixtures in which no individually metal or c
 
 X.C.IX.013 Tungsten, tungsten carbide and alloys, not controlled by 1C117 or 1C226, containing more than 90 % tungsten by weight.
 
-Note 1: For the purpose of the control X.C.IX.013, wire is excluded
+Note 1: For the purpose of the control X.C.IX.013, wire is excluded.
 
 Note 2: For the purpose of the control X.C.IX.013, surgical or medical instruments are excluded.
 
@@ -3260,6 +3324,10 @@ X.C.IX.015 Ultra-High-Molecular-Weight Polyethylene (UHMWPE), not controlled by 
 5. Staple or chopped fibres;
 6. Fabrics;
 7. Pulp or flocks.
+
+X.C.IX.016 Molybdenum and alloys, not controlled by 1C117, containing more than 90 % molybdenum by weight.
+
+Note: For the purpose of the control X.C.IX.016, surgical or medical instruments are excluded.
 
 X.D.IX.001 Specific «software», other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821), as follows (see List of Items Controlled):
 
@@ -3290,42 +3358,39 @@ X.A.X.002 Concealed object detection equipment operating in the frequency range 
 
 Note: Concealed object detection equipment includes but is not limited to equipment for screening people, documents, baggage, other personal effects, cargo and/or mail.
 
-Technical Note:
-The range of frequencies span what is generally considered as the millimetre-wave, submillimetre-wave and terahertz frequency regions.
+Technical Note: The range of frequencies span what is generally considered as the millimetre-wave, submillimetre-wave and terahertz frequency regions.
 
 X.A.X.003 Bearings and bearing systems not controlled by 2A001 (see List of Items Controlled):
 
 1. Ball bearings or Solid ball bearings, having tolerances specified by the manufacturer in accordance with ABEC 7, ABEC 7P, or ABEC 7T or ISO Standard Class 4 or better (or equivalents) and having any of the following characteristics;
 
-   1. Manufactured for use at operating temperatures above 573 K (300 °C) either by using special materials or by special heat treatment; or
+   1. Manufactured for use at operating temperatures above 573 K (300 °C) either by using special materials or by special heat treatment; or
    2. With lubricating elements or component modifications that, according to the manufacturer's specifications, are specially designed to enable the bearings to operate at speeds exceeding 2,3 million «DN»;
 2. Solid tapered roller bearings, having tolerances specified by the manufacturer in accordance with ANSI/AFBMA Class 00 (inch) or Class A (metric) or better (or equivalents) and having either of the following characteristics:
 
    1. With lubricating elements or component modifications that, according to the manufacturer's specifications, are specially designed to enable the bearings to operate at speeds exceeding 2,3 million «DN»; or
-   2. Manufactured for use at operating temperatures below 219 K (-54 °C) or above 423 K (150 °C);
-3. Gas-lubricated foil bearing manufactured for use at operating temperatures of 561 K (288 °C) or higher and a unit load capacity exceeding 1 MPa;
+   2. Manufactured for use at operating temperatures below 219 K (– 54 °C) or above 423 K (150 °C);
+3. Gas-lubricated foil bearing manufactured for use at operating temperatures of 561 K (288 °C) or higher and a unit load capacity exceeding 1 MPa;
 4. Active magnetic bearing systems;
-5. Fabric-lined self-aligning or fabric-lined journal sliding bearings manufactured for use at operating temperatures below 219 K (-54 °C) or above 423 K (150 °C).
+5. Fabric-lined self-aligning or fabric-lined journal sliding bearings manufactured for use at operating temperatures below 219 K (– 54 °C) or above 423 K (150 °C).
 
 Technical Notes:
 
-1\. «DN» is the product of the bearing bore diameter in mm and the bearing rotational velocity in rpm.
-
-2\. Operating temperatures include those temperatures obtained when a gas turbine engine has stopped after operation.
+1. «DN» is the product of the bearing bore diameter in mm and the bearing rotational velocity in rpm.
+2. Operating temperatures include those temperatures obtained when a gas turbine engine has stopped after operation.
 
 X.A.X.004 Piping, fittings and valves made of, or lined with stainless, copper-nickel alloy or other alloy steel containing 10 % or more nickel and/or chromium:
 
-1. Pressure tube, pipe, and fittings of 200 mm or more inside diameter, and suitable for operation at pressures of 3,4 MPa or greater;
-2. Pipe valves having all of the following characteristics that are not controlled by 2B350.g:
+- Pressure tube, pipe, and fittings of 200 mm or more inside diameter, and suitable for operation at pressures of 3,4 MPa or greater;
+- Pipe valves having all of the following characteristics that are not controlled by 2B350.g:
+- A pipe size connection of 200 mm or more inside diameter; and
+- Rated at 10,3 MPa or more.
 
-   1. A pipe size connection of 200 mm or more inside diameter; and
-   2. Rated at 10,3 MPa or more.
+  Notes:
 
-Notes:
-
-1. See X.D.X.005 for «software» for items controlled under this entry.
-2. See 2E001 («development»), 2E002 («production»), and X.E.X.003 («use») for technology for items controlled under this entry.
-3. See related controls 2A226, 2B350 and X.B.X.010.
+  1. See X.D.X.005 for «software» for items controlled under this entry.
+  2. See 2E001 («development»), 2E002 («production»), and X.E.X.003 («use») for technology for items controlled under this entry.
+  3. See related controls 2A226, 2B350 and X.B.X.010.
 
 X.A.X.005 Pumps designed to move molten metals by electromagnetic forces.
 
@@ -3337,8 +3402,7 @@ Notes:
 
 X.A.X.006 «Portable electric generators» and specially designed components.
 
-Technical Note:
-«Portable electric generators» – The generators that are in X.A.X.006 are portable – 2 268 kg or less on wheels or transportable in a 2,5 tonnes truck without a special set up requirement.
+Technical Note: «Portable electric generators» – The generators that are in X.A.X.006 are portable – 2 268 kg or less on wheels or transportable in a 2,5 tonnes truck without a special set up requirement.
 
 X.A.X.007 Specific processing equipment, other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821), as follows (see List of Items Controlled):
 
@@ -3350,7 +3414,7 @@ X.B.X.001 «Continuous flow reactors» and their «modular components».
 Technical Notes:
 
 1. For the purposes of X.B.X.001, «continuous flow reactors» consist of plug and play systems where reactants are continuously fed into the reactor and the resultant product is collected at the outlet.
-2. For purposes of X.B.X.001, «modular components» are fluidic modules, liquid pumps, valves, packed-bed modules, mixer modules, pressure gauges, liquidliquid separators, etc.
+2. For purposes of X.B.X.001, «modular components» are fluidic modules, liquid pumps, valves, packed-bed modules, mixer modules, pressure gauges, liquid-liquid separators, etc.
 
 X.B.X.002 Nucleic acid assemblers and synthesizers not controlled by 2B352.i, which are partly or entirely automated, and designed to generate nucleic acids greater than 50 bases.
 
@@ -3390,7 +3454,7 @@ X.B.X.004 Numerical control units for machine tools and «numerically controlled
 
          Note: X.B.X.004.d.1.b. applies to machine tools for turning only.
       3. «Run-out» (out-of-true running) in one revolution of the spindle less (better) than 0,0006 mm total indicator reading (TIR); or
-      4. The positioning accuracies, with all compensations available, are less (better) than: 0,001° on any rotary axis;
+      4. The positioning accuracies, with all compensations available, are less (better) than: 0,001 o on any rotary axis;
    2. Electrical discharge machines (EDM) of the wire feed type that have five or more axes that can be coordinated simultaneously for contouring control.
 
 X.B.X.005 Non-«numerically controlled» machine tools for generating optical quality surfaces, (see List of Items Controlled) and specially designed components therefor:
@@ -3403,8 +3467,7 @@ X.B.X.005 Non-«numerically controlled» machine tools for generating optical qu
    4. Angular deviation of the slide movement (yaw, pitch and roll) less (better) than 2 seconds of arc, TIR, over full travel; and
    5. Slide perpendicularity less (better) than 0,001 mm per 300 mm of travel;
 
-   Technical Note:
-   The bidirectional slide positioning repeatability (R) of an axis is the maximum value of the repeatability of positioning at any position along or around the axis determined using the procedure and under the conditions specified in part 2.11 of ISO 230/2: 1988.
+      Technical Note: The bidirectional slide positioning repeatability (R) of an axis is the maximum value of the repeatability of positioning at any position along or around the axis determined using the procedure and under the conditions specified in part 2.11 of ISO 230/2: 1988.
 2. Fly cutting machines having all of the following characteristics:
 
    1. Spindle «run-out» and «camming» less (better) than 0,0004 mm TIR; and
@@ -3431,8 +3494,7 @@ X.B.X.009 Assemblies, circuit boards or inserts specially designed for machine t
    3. Cutting radius out-of-roundness less (better) than 0,002 mm TIR.
 3. Specially designed printed circuit boards with mounted components capable of upgrading, according to the manufacturer's specifications, «numerical control» units, machine tools or feed-back devices to or above the levels specified in X.B.X.004, X.B.X.006, X.B.X.007, X.B.X.008, or X.B.X.009.
 
-Technical Note:
-This entry does not control measuring interferometer systems, without closed or open loop feedback, containing a laser to measure slide movement errors of machine-tools, dimensional inspection machines or similar equipment.
+Technical Note: This entry does not control measuring interferometer systems, without closed or open loop feedback, containing a laser to measure slide movement errors of machine-tools, dimensional inspection machines or similar equipment.
 
 X.B.X.010 Specific processing equipment, other than those specified in the CML or in [Regulation (EU) 2021/821](eu/32021r0821), as follows (see List of Items Controlled):
 
@@ -3462,7 +3524,7 @@ X.B.X.012 Class II biosafety cabinets and glove boxes.
 
 X.B.X.013 Batch centrifuges with a rotor capacity of 4 litres or greater, usable with biological materials.
 
-X.B.X.014 Fermenters with an internal volume of 10–20 litres, usable with biological materials.
+X.B.X.014 Fermenters with an internal volume of 10-20 litres, usable with biological materials.
 
 X.B.X.015 Reaction vessels, reactors, agitators, heat exchangers, condensers, pumps (including single seal pumps), valves, storage tanks, containers, receivers, and distillation or absorption columns that meet performance parameters of the control 2B350, regardless of their materials of construction.
 
@@ -3486,9 +3548,9 @@ X.B.X.023 Asbestos diaphragms specially designed for use in chlor-alkali cells.
 
 X.B.X.024 Fluoropolymer based diaphragms specially designed for use in chlor-alkali cells.
 
-X.B.X.025 Fluoropolymer based ion exchange membranes specially designed for use in chlor alkali cells.
+X.B.X.025 Fluoropolymer based ion exchange membranes specially designed for use in chlor-alkali cells.
 
-X.B.X.026 Compressors specially designed to compress wet or dry chlorine, regardless of material or construction.
+X.B.X.026 Compressors specially designed to compress wet or dry chlorine, regardless of material of construction.
 
 X.B.X.027 Microwave reactors – Machinery, plant or laboratory equipment, whether or not electrically heated, for the treatment of materials by a process involving a change of temperature such as heating.
 
@@ -3513,7 +3575,7 @@ X.D.X.004 Specific «software», as follows (see List of Items Controlled):
       6. Force measurement; and
       7. Torque measurement.
 
-   Note: X.D.X.004.a does not control «software» which only provides rescheduling of functionally identical equipment within flexible manufacturing units using pre-stored part programs and a pre-stored strategy for the distribution of the part programs.
+   Note: X.D.X.004.a does not control «software» which only provides rescheduling of functionally identical equipment within «flexible manufacturing units» using pre-stored part programs and a pre-stored strategy for the distribution of the part programs.
 2. Not used.
 
 X.D.X.005 «Software» specially designed or modified for the «development,» «production,» or «use» of items controlled by X.A.X.004 or X.A.X.005.
@@ -3521,6 +3583,8 @@ X.D.X.005 «Software» specially designed or modified for the «development,» �
 Note: See 2E001 («development») for «technology» for «software» controlled under this entry.
 
 X.D.X.006 «Software» specially designed for the «development» or «production» of portable electric generators controlled by X.A.X.006.
+
+X.D.X.007 «Software» for the «development», «production», or «use» of CNC equipment, classified in any of the headings from 8456 to 8465 of the Common Customs Tariff, not covered in X.D.X.003.
 
 X.E.X.001 «Technology» «required» for the «development,» «production» or «use» of equipment controlled by X.A.X.002 or «required» for the «development» of «software» controlled by X.D.X.002.
 
@@ -3570,7 +3634,7 @@ X.E.X.004 «Technology» for the «use» of portable electric generators control
 | 9030 39 | Instruments and apparatus for measuring or checking voltage, current, resistance or electrical power, with recording device |
 | 9030 82 | Instruments and apparatus for measuring or checking semiconductor wafers or devices |
 
-3\. Photographic cameras and optical components
+3\. Photographic cameras, sensors and optical components
 
 | *CN Code* | *Description* |
 | --- | --- |
@@ -3578,8 +3642,9 @@ X.E.X.004 «Technology» for the «use» of portable electric generators control
 | 8529 90 | Other parts suitable for use solely or principally with the apparatus of headings 8524 to 8528 |
 | 9006 30 | Cameras specially designed for underwater use, for aerial survey or for medical or surgical examination of internal organs; comparison cameras for forensic or criminological purposes |
 | 9006 91 | Parts and accessories for cameras |
-| 9013 10 | Telescopic sights for fitting to arms; periscopes; telescopes designed to form parts of machines, appliances, instruments or apparatus of this Chapter or Section XVI |
+| 9013 10 | Telescopic sights for fitting to arms; periscopes; telescopes designed to form parts of machines, appliances, instruments or apparatus of this chapter or Section XVI |
 | 9013 80 | Other optical devices, appliances and instruments |
+| 9015 10 00 | Rangefinders |
 | 9025 19 | Other thermometers and pyrometers, not combined with other instruments |
 | 9032 10 | Thermostats |
 
@@ -3611,14 +3676,16 @@ X.E.X.004 «Technology» for the «use» of portable electric generators control
 
 | *CN Code* | *Description* |
 | --- | --- |
-| 8205 59 80 | Hand tools, including glaziers' diamonds, excluding household tools, and tool for masons, moulders, cement workers, plasterers and painters |
+| 8205 59 80 | Hand tools, including glaziers' diamonds, excluding household tools, and tools for masons, moulders, cement workers, plasterers and painters |
 | 8456 11 | Machine tools for working any material by removal of material, operated by laser |
+| 8456 30 | Operated by electrodischarge processes |
+| 8456 50 | Water-jet cutting machines |
 | 8457 10 | Machining centres for working metal |
 | 8458 11 | Horizontal lathes, including turning centres, for removing metal, numerically controlled |
 | 8458 91 | Lathes (including turning centres) for removing metal, numerically controlled (excluding horizontal lathes) |
-| 8459 61 | Milling machines for metals, numerically controlled (excluding lathes and turning centres of heading 8458, way-type unit head machines, drilling machines, boringmilling machines, boring machines, and knee-type milling machines) |
+| 8459 61 | Milling machines for metals, numerically controlled (excluding lathes and turning centres of heading 8458, way-type unit head machines, drilling machines, boring-milling machines, boring machines, and knee-type milling machines) |
 | 8466 10 | Tool holders, for any type of tool for working in the hand and for machine tools; self-opening dieheads |
-| 8466 93 | Parts and accessories suitable for use solely or principally with the machines under headings 8456 to 8461, n.e.s. |
+| 8466 93 | Parts and accessories suitable for use solely or principally with the machines of headings 8456 to 8461, n.e.s. |
 | 8485 20 | Machines for additive manufacturing by plastics or rubber deposit |
 | 8485 30 | Machines for additive manufacturing by plaster, cement, ceramics or glass deposit |
 | 8485 90 | Parts of machines for additive manufacturing |
@@ -3627,14 +3694,23 @@ X.E.X.004 «Technology» for the «use» of portable electric generators control
 
 | *CN Code* | *Description* |
 | --- | --- |
+| 2804 50 10 | Boron |
+| 2829 11 00 | Chlorates of sodium |
+| 2829 19 00 | Other chlorates |
 | 2829 90 | Perchlorates; bromates and perbromates; iodates and periodates |
+| 3912 11 00 | Non-plasticised cellulose acetates, in primary forms |
+| 3912 12 00 | Plasticised cellulose acetates, in primary forms |
+| 3912 39 | Cellulose ethers, in primary forms (excl. carboxymethylcellulose and its salts) |
 | 4706 10 | Pulps of fibres derived from recovered (waste and scrap) paper or paperboard or of other fibrous cellulosic material: Cotton linters pulp |
+| 7603 10 00 | Powders of non-lamellar structure |
+| 7603 20 00 | Powders of lamellar structure; flakes |
+| 8104 30 00 | Magnesium raspings, turnings and granules, graded according to size; powders |
 
 7\. Electronic devices, modules and assemblies
 
 | *CN Code* | *Description* |
 | --- | --- |
-| 8471 50 | Processing units other than those of subheading 8471 41 or 8471 49, whether or not containing in the same housing one or two of the following types of unit:<br>storage units, input units, output units |
+| 8471 50 | Processing units other than those of subheading 8471 41 or 8471 49, whether or not containing in the same housing one or two of the following types of unit: storage units, input units, output units |
 | 8471 70 98 | Other storage units |
 | 8471 80 | Units for automatic data-processing machines (excl. processing units, input or output units and storage units) |
 | 8517 62 | Machines for the reception, conversion and transmission or regeneration of voice, images or other data, including switching and routing apparatus |
@@ -3648,8 +3724,21 @@ X.E.X.004 «Technology» for the «use» of portable electric generators control
 
 | *CN Code* | *Description* |
 | --- | --- |
+| 2610 00 | Chromium ores and concentrates |
+| 2819 10 | Chromium trioxide |
+| 2819 90 | Other chromium oxides and hydroxides |
+| 2825 80 00 | Antimony oxides |
+| 8103 20 00 | Unwrought tantalum, including bars and rods obtained simply by sintering; powders |
+| 8103 30 00 | Tantalum waste and scrap |
+| 8103 91 00 | Tantalum crucibles |
+| 8103 99 | Articles of tantalum |
+| 8112 21 | Chromium: unwrought; powders |
+| 8112 22 | Chromium: Waste and scrap |
+| 8112 29 | Chromium: Other |
 | 8112 41 | Unwrought rhenium and rhenium waste, scrap and powders |
 | 8112 49 | Rhenium, other than unwrought, waste, scrap and powders |
+| 8112 92 | Unwrought niobium ('columbium'), gallium, indium, vanadium and germanium; powders and waste and scrap of these metals |
+| 8112 99 | Articles of niobium ('columbium'), gallium, indium, vanadium and germanium |
 
 9\. Machinery parts, assemblies and components
 
@@ -3658,7 +3747,12 @@ X.E.X.004 «Technology» for the «use» of portable electric generators control
 | 8482 10 | Ball bearings |
 | 8482 20 | Tapered roller bearings, including cone and tapered roller assemblies |
 | 8482 30 | Spherical roller bearings |
+| 8482 40 00 | Needle roller bearings, including cage and needle roller assemblies |
+| 8482 91 | Balls, needles and rollers |
 | 8482 50 | Other cylindrical roller bearings, including cage and roller assemblies |
+| 8483 40 30 | Ball or roller screws |
+| 8484 90 00 | Sets or assortments of gaskets and similar joints, dissimilar in composition, put up in pouches, envelopes or similar packings: other |
+| 9031 80 20 | Other instruments, appliances and machines, for measuring or checking geometrical quantities |
 
 10\. Miscellaneous
 
@@ -3668,13 +3762,13 @@ X.E.X.004 «Technology» for the «use» of portable electric generators control
 
 ### Vedlegg Vb
 
-Partnerland som det er henvist til i artiklene 1e(4), 1f(4) og 1fc(4)
+Partnerland som det er henvist til i artiklene 1bb nr. 7, 1e nr. 4, 1f nr. 4, 1fc nr. 4, 1ga nr. 4, 1jc nr. 13, 1s nr. 4 og 1zb nr. 1a
 
 [...]
 
 ### Vedlegg Vba
 
-Land som det er henvist til i artiklene 8g nr. 1 og 8ga nr. 2
+Land som det er henvist til i artiklene 1v nr. 1a, 1v nr. 1b, 1za nr. 2, 7 nr. 2a, 8g nr. 1 og 8ga nr. 2
 
 - NORWAY
 - SWITZERLAND
@@ -3866,27 +3960,7 @@ Maskiner som det er henvist til i artikkel 1s
 | Waste and scrap of primary cells, primary batteries and electric accumulators; spent primary cells, spent primary batteries and spent electric accumulators; electrical parts of machinery or apparatus, not specified elsewhere in Chapter 85 | 8548 |
 | Confidential products under Chapter 85; goods under Chapter 85 transported by post or by parcel post (extra)/reconstituted code for statistical distribution |  |
 
-### Vedlegg XIVa
-
-Varer og teknologi som det er henvist til i artikkel 1s nr. 1a om forbud mot transitt gjennom Belarus
-
-| *CN Code* | *Description* |
-| --- | --- |
-| 8407 10 | Spark-ignition reciprocating or rotary internal combustion piston engine, for aircraft |
-| 8409 10 | Parts suitable for use solely or principally with internal combustion piston engine for aircraft |
-| 8409 99 | Parts suitable for use solely or principally with compression-ignition internal combustion piston engine (diesel or semi-diesel engine), n.e.s. |
-| 8412 21 | Hydraulic power engines and motors, linear acting (cylinders) |
-| 8413 50 | Reciprocating positive displacement pumps for liquids, power-driven, n.e.s. |
-| 8421 23 | Oil or petrol-filters for internal combustion engines |
-| 8421 31 | Intake air filters for internal combustion engines |
-| 8428 39 | Continuous-action elevators and conveyors, for goods or materials (excluding those for underground use and bucket, belt or pneumatic types) |
-| 8429 59 | Self-propelled mechanical shovels, excavators and shovel loaders (excluding machinery with a 360° revolving superstructure and front-end shovel loaders) |
-| 8431 39 | Parts suitable for use solely or principally with the machinery of heading 8428, (excluding parts of lifts, skip hoists or escalators), n.e.s. |
-| 8471 30 | Portable automatic data-processing machines, weighing not more than 10 kg, consisting of at least a central processing unit, a keyboard and a display |
-| 8471 70 | Storage units for automatic data-processing machines |
-| 8481 20 | Valves for oleohydraulic or pneumatic transmission |
-| 8502 20 | Generating sets with spark-ignition internal combustion piston engines |
-| 8507 10 | Lead-acid accumulators of a kind used for starting piston engines |
+### Vedlegg XIVa *CN Code* *Description* 8407 10 Spark-ignition reciprocating or rotary internal combustion piston engine, for aircraft 8409 10 Parts suitable for use solely or principally with internal combustion piston engine for aircraft 8409 99 Parts suitable for use solely or principally with compression-ignition internal combustion piston engine (diesel or semi-diesel engine), n.e.s. 8412 21 Hydraulic power engines and motors, linear acting (cylinders) 8413 50 Reciprocating positive displacement pumps for liquids, power-driven, n.e.s. 8421 23 Oil or petrol-filters for internal combustion engines 8421 31 Intake air filters for internal combustion engines 8425 11 Pulley tackle and hoists other than skip hoists or hoists of a kind used for raising vehicles, powered by electric motor 8428 39 Continuous-action elevators and conveyors, for goods or materials (excluding those for underground use and bucket, belt or pneumatic types) 8429 59 Self-propelled mechanical shovels, excavators and shovel loaders (excluding machinery with a 360° revolving superstructure and front-end shovel loaders) 8431 39 Parts suitable for use solely or principally with the machinery of heading 8428, (excluding parts of lifts, skip hoists or escalators), n.e.s. 8466 20 Work holders for machine tools 8467 29 Electromechanical tools for working in the hand, with self-contained electric motor (excluding saws and drills) 8471 30 Portable automatic data-processing machines, weighing not more than 10 kg, consisting of at least a central processing unit, a keyboard and a display 8471 70 Storage units for automatic data-processing machines 8474 39 Machinery for mixing or kneading solid mineral substances, including those in powder or paste form (excluding concrete and mortar mixers, machines for mixing mineral substances with bitumen and calenders) 8479 82 Mixing, kneading, crushing, grinding, screening, sifting, homogenising, emulsifying or stirring machines 8481 20 Valves for oleohydraulic or pneumatic transmission 8482 99 Parts of ball or roller bearings (excluding balls, needles and rollers) 8483 50 Flywheels and pulleys, including pulley blocks 8502 20 Generating sets with spark-ignition internal combustion piston engines 8507 10 Lead-acid accumulators of a kind used for starting piston engines 8511 10 Sparking plugs of a kind used for spark-ignition or compression-ignition internal combustion engines
 
 ### Vedlegg XV
 
@@ -3936,52 +4010,49 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 
 | *CN Code* | *Description* |
 | --- | --- |
-| 0601 | Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, dormant, in growth or in flower, chicory plants and roots other than roots of heading 1212: |
+| 0601 | Bulbs, tubers, tuberous roots, corms, crowns and rhizomes, dormant, in growth or in flower, chicory plants and roots other than roots of heading 1212 |
 | 0602 30 | Rhododendrons and azaleas, grafted or not |
 | 0602 40 | Roses, grafted or not |
 | 0602 90 | Other live plants (including their roots), cuttings and slips; mushroom spawn – Other |
 | 0604 20 | Foliage, branches and other parts of plants, without flowers or flower buds, and grasses, mosses and lichens, being goods of a kind suitable for bouquets or for ornamental purposes, fresh, dried, dyed, bleached, impregnated or otherwise prepared – Fresh |
-| 2508 | Clays, andalusite, kyanite and sillimanite, whether or not calcined; mullite; chamotte or dinas earths (excl. kaolin and other kaolinic clays, and expanded clay) |
-| 2509 | Chalk |
-| 2512 | Siliceous fossil meals (for example, kieselguhr, tripolite and diatomite) and similar siliceous earths, whether or not calcined, of an apparent specific gravity of 1 or less |
-| 2515 | Marble, travertine, ecaussine and other calcareous monumental or building stone of an apparent specific gravity of ≥ 2,5, and alabaster, whether or not roughly trimmed or merely cut, by sawing or otherwise, into blocks or slabs of a square or rectangular shape |
-| 2518 20 | Calcined or sintered dolomite |
-| 2519 10 | Natural magnesium carbonate (magnesite) |
-| 2520 10 | Gypsum; anhydrite |
-| 2521 | Limestone flux; limestone and other calcareous stone, of a kind used for the manufacture of lime or cement |
-| 2522 | Quicklime, slaked lime and hydraulic lime other than calcium oxide and hydroxide of heading 2825 |
-| 2525 | Mica, whether or not rifted into sheets or splittings; mica waste |
-| 2526 | Natural steatite, whether or not roughly trimmed or merely cut, by sawing or otherwise, into blocks or slabs of a rectangular (including square) shape; talc |
-| 2530 20 | Kieserite, epsomite (natural magnesium sulphates) |
-| 2602 | Manganese ores |
+| 25 | Salt; sulphur; earths and stone; plastering materials, lime and cement |
+| 26 | Ores, slag and ash |
 | 2701 | Coal; briquettes, ovoids and similar solid fuels manufactured from coal |
 | 2702 | Lignite, whether or not agglomerated, excluding jet |
 | 2703 | Peat (including peat litter), whether or not agglomerated |
 | 2704 | Coke and semi-coke of coal, of lignite or of peat, whether or not agglomerated; retort carbon |
-| 2707 30 | Xylol (xylenes) |
+| 2707 | Oils and other products of the distillation of high temperature coal tar; similar products in which the weight of the aromatic constituents exceeds that of the non-aromatic constituents |
 | 2708 | Pitch and Pitch coke, obtained from coal tar or from other mineral tars |
 | 2710 | Petroleum oils and oils obtained from bituminous minerals (excl. crude); preparations containing ≥ 70 % by weight of petroleum oils or of oils obtained from bituminous minerals, these oils being the basic constituents of the preparations, n.e.s.; waste oils containing mainly petroleum or bituminous minerals |
 | 2712 | Petroleum jelly, paraffin wax, micro-crystalline petroleum wax, slack wax, ozokerite, lignite wax, peat wax, other mineral waxes, and similar products obtained by synthesis or by other processes, whether or not coloured |
 | 2715 | Bituminous mastics, cut-backs and other bituminous mixtures based on natural asphalt, on natural bitumen, on petroleum bitumen, on mineral tar or on mineral tar pitch – Other |
-| Ex 2804 | Hydrogen and other non-metals (excluding rare gases) |
+| 2801 | Fluorine, chlorine, bromine and iodine |
+| 2802 | Sulphur, sublimed or precipitated; colloidal sulphur |
+| 2803 | Carbon (carbon blacks and other forms of carbon not elsewhere specified or included) |
+| 2804 | Hydrogen, rare gases and other non-metals |
 | 2806 | Hydrogen chloride «hydrochloric acid»; chlorosulphuric acid |
 | 2811 | Other inorganic acids and other inorganic oxygen compounds of non-metals |
 | 2813 | Sulphides of non-metals; commercial phosphorus trisulphide |
 | 2814 | Ammonia, anhydrous or in aqueous solution |
 | 2815 | Sodium hydroxide «caustic soda», potassium hydroxide «caustic potash»; peroxides of sodium or potassium |
+| 2817 | Zinc oxide; zinc peroxide |
 | 2818 30 | Aluminium hydroxide |
 | 2819 | Chromium oxides and hydroxides |
 | 2820 | Manganese oxides |
+| 2821 | Iron oxides and hydroxides; earth colours containing 70 % or more by weight of combined iron evaluated as Fe2O3 |
+| 2822 | Cobalt oxides and hydroxides; commercial cobalt oxides |
+| 2823 | Titanium oxides |
 | 2825 | Hydrazine and hydroxylamine and their inorganic salts; inorganic bases, metal oxides, hydroxides and peroxides, n.e.s. |
 | 2827 | Chlorides, chloride oxides and chloride hydroxides; bromides and bromide oxides; iodides and iodide oxides |
 | 2828 | Hypochlorites; commercial calcium hypochlorite; chlorites; hypobromites |
 | 2829 | Chlorates and perchlorates; bromates and perbromates; iodates and periodates |
 | 2832 20 | Sulphites (excluding sodium) |
 | 2833 | Sulphates; alums; peroxosulphates «persulphates» |
-| 2834 10 | Nitrites |
+| 2834 | Nitrites; nitrates |
+| 2835 | Phosphinates (hypophosphites), phosphonates (phosphites) and phosphates; polyphosphates, whether or not chemically defined |
 | 2836 | Carbonates; peroxocarbonates «percarbonates»; commercial ammonium carbonate containing ammonium carbamate |
 | 2839 | Silicates; commercial alkali metal silicates |
-| 2840 30 | Peroxoborates (perborates) |
+| 2840 | Borates; Peroxoborates (perborates) |
 | 2841 | Salts of oxometallic or peroxometallic acids |
 | 2843 | Colloidal precious metals; inorganic or organic compounds of precious metals, whether or not chemically defined; amalgams of precious metals |
 | 2846 | Compounds, inorganic or organic, of rare-earth metals, of yttrium or of scandium or of mixtures of these metals |
@@ -4001,48 +4072,59 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 | 2915 | Saturated acyclic monocarboxylic acids and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives |
 | 2916 | Unsaturated acyclic monocarboxylic acids, cyclic monocarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives |
 | 2917 | Polycarboxylic acids, their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives |
-| 2920 | Esters of inorganic acids of non-metals and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives |
-| 2921 22 | Hexamethylenediamine and its salts |
-| 2921 41 | Aniline and its salts |
-| 2922 11 | Monoethanolamine and its salts |
-| 2922 43 | Anthranilic acid and its salts |
-| 2923 20 | Lecithins and other phosphoaminolipids |
+| 2918 | Carboxylic acids with additional oxygen function and their anhydrides, halides, peroxides and peroxyacids; their halogenated, sulphonated, nitrated or nitrosated derivatives |
+| 2920 | Esters of other inorganic acids of non-metals (excluding esters of hydrogen halides) and their salts; their halogenated, sulphonated, nitrated or nitrosated derivatives |
+| 2921 | Amine-function compounds |
+| 2922 | Oxygen-function amino-compounds |
+| 2923 | Quaternary ammonium salts and hydroxides; Lecithins and other phosphoaminolipids, whether or not chemically defined |
 | 2924 | Carboxyamide-function compounds; amide-function compounds of carbonic acid |
 | 2925 | Carboxyimide-function compounds, incl. saccharin and its salts, and imine-function compounds |
 | 2926 | Nitrile-function compounds |
+| 2929 | Compounds with other nitrogen function |
 | 2930 | Organo-sulphur compounds |
-| 2933 29 | Heterocyclic compounds with nitrogen hetero-atom[s] only, containing an unfused imidazole ring, whether or not hydrogenated, in the structure (excl. hydantoin and its derivatives, and products of subheading 3002 10) |
+| 2933 29 | Heterocyclic compounds with nitrogen hetero-atom(s) only, containing an unfused imidazole ring, whether or not hydrogenated, in the structure (excluding hydantoin and its derivatives, and products of subheading 3002 10) |
 | 2933 54 | Other derivatives of malonylurea (barbituric acid); salts thereof |
 | 2933 71 | 6-Hexanelactam (epsilon-caprolactam) |
-| 293379 | Lactams (excl. 6-hexanelactam «epsilon-caprolactam», clobazam (inn), methyprylon (inn), and inorganic or organic compounds of mercury) |
-| 2933 99 | Heterocyclic compounds with nitrogen hetero-atom[s] only (excl. those containing an unfused pyrazole, imidazole, pyridine or triazine ring, whether or not hydrogenated, a quinoline or isoquinoline ring-system, not further fused, whether or not hydrogenated, a pyrimidine ring, whether or not hydrogenated, or piperazine ring in the structure, and lactams, alprazolam (inn), camazepam (inn), chlordiazepoxide (inn), clonazepam (inn), clorazepate, delorazepam (inn), diazepam (inn), estazolam (inn), ethyl loflazepate (inn), fludiazepam (inn), flunitrazepam (inn), flurazepam (inn), halazepam (inn), lorazepam (inn), lormetazepam (inn), mazindol (inn), medazepam (inn), midazolam (inn), nimetazepam (inn), nitrazepam (inn), nordazepam (inn), oxazepam (inn), pinazepam (inn), prazepam (inn), pyrovalerone (inn), temazepam (inn), tetrazepam (inn) and triazolam (inn), salts thereof and azinphos-methyl (iso)) |
+| 2933 79 | Lactams (excl. 6-hexanelactam «epsilon-caprolactam», clobazam (inn), methyprylon (inn), and inorganic or organic compounds of mercury) |
+| 2933 99 | Heterocyclic compounds with nitrogen hetero-atom(s) only (excluding: – Compounds containing in the structure an unfused pyrazole ring (whether or not hydrogenated) or an unfused imidazole ring (whether or not hydrogenated) or an unfused pyridine ring (whether or not hydrogenated) or a quinoline or isoquinoline ring- system (whether or not hydrogenated), not further fused or a pyrimidine ring (whether or not hydrogenated) or piperazine ring or an unfused triazine ring (whether or not hydrogenated) – Lactams – Alprazolam (INN), camazepam (INN), chlordiazepoxide (INN), clonazepam (INN), clorazepate, delorazepam (INN), diazepam (INN), estazolam (INN), ethyl loflazepate (INN), fludiazepam (INN), flunitrazepam (INN), flurazepam (INN), halazepam (INN), lorazepam (INN), lormetazepam (INN), mazindol (INN), medazepam (INN), midazolam (INN), nimetazepam (INN), nitrazepam (INN), nordazepam (INN), oxazepam (INN), pinazepam (INN), prazepam (INN), pyrovalerone (INN), temazepam (INN), tetrazepam (INN) and triazolam (INN); salts thereof – Azinphos-methyl (ISO)) |
+| 2938 | Glycosides, natural or reproduced by synthesis, and their salts, ethers, esters and other derivatives |
+| 2940 | Sugars, chemically pure, other than sucrose, lactose, maltose, glucose and fructose; sugar ethers, sugar acetals and sugar esters, and their salts, other than products of heading 2937, 2938 or 2939 |
 | 3201 | Tanning extracts of vegetable origin; tannins and their salts, ethers, esters and other derivatives |
 | 3202 | Synthetic organic tanning substances; inorganic tanning substances; tanning preparations, whether or not containing natural tanning substances; enzymatic preparations for pre-tanning |
 | 3203 | Colouring matter of vegetable or animal origin, incl. dye extracts (excl. animal black), whether or not chemically defined; preparations based on colouring matter of vegetable or animal origin of a kind used to dye fabrics or produce colorant preparations (excl. preparations of heading 3207, 3208, 3209, 3210, 3213 and 3215) – Other |
-| 3204 90 | Synthetic organic colouring matter, whether or not chemically defined; preparations as specified in note 3 to this Chapter based on synthetic organic colouring matter; synthetic organic products of a kind used as fluorescent brightening agents or as luminophores, whether or not chemically defined |
+| 3204 | Synthetic organic colouring matter, whether or not chemically defined; preparations as specified in note 3 to this Chapter based on synthetic organic colouring matter; synthetic organic products of a kind used as fluorescent brightening agents or as luminophores, whether or not chemically defined |
 | 3205 | Colour lakes (other than chinese or japanese lacquer and paints); preparations based on colour lakes of a kind used to dye fabrics or produce colorant preparations (excl. preparations of heading 3207, 3208, 3209, 3210, 3213 and 3215) |
-| 3206 41 | Ultramarine and preparations based thereon of a kind used for colouring any material or produce colorant preparations (excl. preparations of heading 3207, 3208, 3209, 3210, 3213 and 3215) |
-| 3206 49 | Inorganic or mineral colouring matter, n.e.s.; preparations based on inorganic or mineral colouring matter of a kind used for colouring any material or produce colorant preparations, n.e.s. (excl. preparations of heading 3207, 3208, 3209, 3210, 3213 and 3215 and inorganic products of a kind used as liminophores) – Other |
+| 3206 | Other colouring matter; preparations as specified in note 3 to this chapter, other than those of heading 3203, 3204 or 3205; inorganic products of a kind used as luminophores, whether or not chemically defined |
 | 3207 | Prepared pigments, prepared opacifiers and prepared colours, vitrifiable enamels and glazes, engobes, liquid lustres and similar preparations of a kind used in the ceramic, enamelling or glass industry; glass frit and other glass in the form of powder, granules or flakes |
 | 3208 | Paints and varnishes, incl. enamels and lacquers, based on synthetic polymers or chemically modified natural polymers, dispersed or dissolved in a non-aqueous medium; solutions of products of headings 3901 to 3913 in volatile organic solvents, containing > 50 % solvent by weight (excl. solutions of collodion) |
 | 3209 | Paints and varnishes, incl. enamels and lacquers, based on synthetic polymers or chemically modified natural polymers, dispersed or dissolved in an aqueous medium |
 | 3210 | Other paints and varnishes (including enamels, lacquers and distempers); prepared water pigments of a kind used for finishing leather |
+| 3211 | Prepared driers |
 | 3212 90 | Pigments (including metallic powders and flakes) dispersed in non- aqueous media, in liquid or paste form, of a kind used in the manufacture of paints (including enamels); stamping foils; dyes and other colouring matter put up in forms or packings for retail sale – Other |
 | 3214 | Glaziers' putty, grafting putty, resin cements, caulking compounds and other mastics; painters' fillings; non-refractory surfacing preparations for façades, indoor walls, floors, ceilings or the like |
-| 3215 11 | Printing ink – Black |
-| 3215 19 | Printing ink – Other |
+| 3215 | Printing ink, writing or drawing ink and other inks, whether or not concentrated or solid |
+| 3302 90 | Mixtures of odoriferous substances and mixtures, incl. alcoholic solutions, based on one or more of these substances, of a kind used as raw materials in industry (excl. of a kind used in the food or drink industries) |
+| 3402 | Organic surface-active agents (other than soap); surface-active preparations, washing preparations (including auxiliary washing preparations) and cleaning preparations, whether or not containing soap, other than those of heading 3401 |
 | 3403 | Lubricant preparations, incl. cutting-oil preparations, bolt or nut release preparations, anti-rust or anti-corrosion preparations and mould-release preparations based on lubricants; textile lubricant preparations and preparations of a kind used for the oil or grease treatment of textile materials, leather, furskins or other materials (excl. preparations containing, as basic constituents, ≥ 70 % petroleum oil or bituminous mineral oil by weight) |
+| 3404 | Artificial waxes and prepared waxes |
+| 3405 | Polishes and creams, for footwear, furniture, floors, coachwork, glass or metal, scouring pastes and powders and similar preparations (whether or not in the form of paper, wadding, felt, nonwovens, cellular plastics or cellular rubber, impregnated, coated or covered with such preparations), excluding waxes of heading 3404 |
 | 3505 10 | Dextrins and other modified starches |
-| 3506 99 | Prepared glues and other prepared adhesives, not elsewhere specified or included; products suitable for use as glues or adhesives, put up for retail sale as glues or adhesives, not exceeding a net weight of 1 kg – Other |
-| 3701 20 | Instant print film |
-| 3701 91 | For colour photography (polychrome) |
+| 3506 | Prepared glues and other prepared adhesives, not elsewhere specified or included; products suitable for use as glues or adhesives, put up for retail sale as glues or adhesives, not exceeding a net weight of 1 kg |
+| 3507 90 | Enzymes and prepared enzymes, not elsewhere specified or included (excl. rennet and concentrates thereof) |
+| 3604 | Fireworks, signalling flares, rain rockets, fog signals and other pyrotechnic articles |
+| 3605 | Matches, other than pyrotechnic articles of heading 3604 |
+| 3606 | Ferro-cerium and other pyrophoric alloys in all forms; articles of combustible materials as specified in note 2 to Chapter 36 |
+| 3701 | Photographic plates and film in the flat, sensitised, unexposed, of any material other than paper, paperboard or textiles; instant print film in the flat, sensitised, unexposed, whether or not in packs |
 | 3702 | Photographic film in rolls, sensitised, unexposed, of any material other than paper, paperboard or textiles; instant print film in rolls, sensitised, unexposed |
 | 3703 | Photographic paper, paperboard and textiles, sensitised, unexposed |
 | 3705 | Photographic plates and film, exposed and developed (excl. products made of paper, paperboard or textiles, cinematographic film and ready-to-use printing plates) |
 | 3706 | Cinematographic film, exposed and developed, whether or not incorporating soundtrack or consisting only of soundtrack |
-| 3801 20 | Colloidal or semi-colloidal graphite |
-| 3806 20 | Salts of rosin, of resin acids or of derivatives of rosin or resin acids (excl. salts of rosin adducts) |
+| 3707 | Chemical preparations for photographic uses (other than varnishes, glues, adhesives and similar preparations); unmixed products for photographic uses, put up in measured portions or put up for retail sale in a form ready for use |
+| 3801 | Artificial graphite; colloidal or semi-colloidal graphite; preparations based on graphite or other carbon in the form of pastes, blocks, plates or other semi-manufactures |
+| 3802 | Activated carbon; activated natural mineral products; animal black, whether or not spent |
+| 3806 | Rosin and resin acids, and derivatives thereof; rosin spirit and rosin oils; run gums |
 | 3807 | Wood tar; wood tar oils; wood creosote; wood naphtha; vegetable pitch; brewer's pitch and similar preparations based on rosin, resin acids or vegetable pitch (excl. burgundy pitch, yellow pitch, stearin pitch, fatty acid pitch, fatty tar and glycerin pitch) |
+| 3808 94 | Disinfectants, put up in forms or packings for retail sale or as preparations or articles |
 | 3809 | Finishing agents, dye carriers to accelerate the dyeing or fixing of dyestuffs and other products and preparations such as dressings and mordants of a kind used in the textile, paper, leather or like industries, n.e.s. |
 | 3810 | Pickling preparations for metal surfaces; fluxes and other auxiliary preparations for soldering, brazing or welding; soldering, brazing or welding pastes and powders consisting of metal and other materials; preparations of a kind used as coatings or cores for welding electrodes or rods |
 | 3811 | Anti-knock preparations, oxidation inhibitors, gum inhibitors, viscosity improvers, anti-corrosive preparations and other prepared additives, for mineral oils, incl. gasoline, or for other liquids used for the same purposes as mineral oils |
@@ -4054,54 +4136,54 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 | 3817 | Mixed alkylbenzenes and mixed alkylnaphthalenes produced by the alkylation of benzene and naphthalene (excl. mixed isomers of cyclic hydrocarbons) |
 | 3819 | Hydraulic brake fluids and other prepared liquids for hydraulic transmission not containing petroleum oil or bituminous mineral oil, or containing < 70 % petroleum oil or bituminous mineral oil by weight |
 | 3820 | Anti-freezing preparations and prepared de-icing fluids (excl. prepared additives for mineral oils or other liquids used for the same purposes as mineral oils) |
-| 3823 13 | Tall oil fatty acids, industrial |
-| 3827 90 | Mixtures containing halogenated derivatives of methane, ethane or propane (excl. those of subheadings 3824.71.00 to 3824.78.00) |
-| 3824 | Prepared binders for foundry moulds or cores; chemical products and preparations for the chemical or allied industries, incl. mixtures of natural products, n.e.s. |
+| 3823 | Industrial monocarboxylic fatty acids; acid oils from refining; industrial fatty alcohols |
+| 3824 | Prepared binders for foundry moulds or cores; chemical products and preparations of the chemical or allied industries (including those consisting of mixtures of natural products), not elsewhere specified or included |
 | 3825 90 | Residual products of the chemical or allied industries, n.e.s. (excl. waste) |
 | 3826 | Biodiesel and mixtures thereof, not containing or containing < 70 % by weight of petroleum oils or oils obtained from bituminous minerals |
-| 3901 40 | Ethylene-alpha-olefin copolymers, having a specific gravity of < 0,94, in primary forms |
+| 3827 90 | Mixtures containing halogenated derivatives of methane, ethane or propane, not else specified in other sub-headings pertaining to Heading 3827 |
+| 3901 | Polymers of ethylene, in primary forms |
 | 3902 | Polymers of propylene or of other olefins, in primary forms |
 | 3903 | Polymers of styrene, in primary forms |
 | 3904 | Polymers of vinyl chloride or of other halogenated olefins, in primary forms |
 | 3905 | Polymers of vinyl acetate or of other vinyl esters, in primary forms; other vinyl polymers, in primary forms |
 | 3906 | Acrylic polymers, in primary forms |
-| 3907 29 | Polyethers, in primary forms (excl. polyacetals, bis(polyoxythylene) methylphosphonate and goods of 3002) |
-| 3907 40 | Polycarbonates, in primary forms |
-| 3907 70 | Poly«lactic acid», in primary forms |
-| 3907 91 | Unsaturated polyallyl esters and other polyesters, in primary forms (excl. polycarbonates, alkyd resins, poly«ethylene terephthalate» and poly«lactic acid») |
+| 3907 | Polyacetals, other polyethers and epoxide resins, in primary forms; polycarbonates, alkyd resins, polyallyl esters and other polyesters, in primary forms |
 | 3908 | Polyamides, in primary forms |
 | 3909 | Amino-resins, phenolic resins and polyurethanes, in primary forms |
 | 3910 | Silicones in primary forms |
-| 3911 | Petroleum resins, coumarone-indene resins, polyterpenes, polysulphides, polysulphones and other polymers and prepolymers produced by chemical synthesis, not else specified, in primary forms |
+| 3911 | Petroleum resins, coumarone-indene resins, polyterpenes, polysulphides, polysulphones and other products specified in note 3 to Chapter 39, not elsewhere specified or included, in primary forms |
 | 3912 | Cellulose and its chemical derivatives, not elsewhere specified or included, in primary forms |
-| 3915 20 | Waste, parings and scrap, of polymers of styrene |
+| 3913 | Natural polymers (for example, alginic acid) and modified natural polymers (for example, hardened proteins, chemical derivatives of natural rubber), not elsewhere specified or included, in primary forms |
+| 3914 | Ion-exchangers based on polymers of headings 3901 to 3913, in primary forms |
+| 3915 | Waste, parings and scrap, of plastics |
+| 3916 | Monofilament of which any cross-sectional dimension exceeds 1 mm, rods, sticks and profile shapes, whether or not surface-worked but not otherwise worked, of plastics |
 | 3917 | Tubes, pipes and hoses, and fittings therefor (for example joints, elbows, flanges), of plastics |
-| 3920 | Plates, sheets, film, foil and strip, of non-cellular plastics, not reinforced, laminated, supported or similarly combined with other materials, without backing, unworked or merely surface-worked or merely cut into squares or rectangles |
-| 3921 | Plates, sheets, film, foil and strip, of plastics, reinforced, laminated, supported or similarly combined with other materials, or of cellular plastic, unworked or merely surface-worked or merely cut into squares or rectangles |
+| 3920 | Other plates, sheets, film, foil and strip, of plastics, non-cellular and not reinforced, laminated, supported or similarly combined with other materials |
+| 3921 | Other plates, sheets, film, foil and strip, of plastics |
 | 3922 90 | Bidets, lavatory pans, flushing cisterns and similar sanitary ware, of plastics (excl. baths, shower-baths, sinks, washbasins, lavatory seats and covers) |
 | 3925 | Builders' ware of plastics, not elsewhere specified or included |
+| 3926 90 | Articles of plastics and articles of other materials of heading 3901 to 3914 [excluding: office or school supplies; articles of apparel and clothing accessories (including gloves, mittens and mitts); fittings for furniture, coachwork or the like; statuettes and other ornamental articles] |
 | 4002 | Synthetic rubber and factice derived from oils, in primary forms or in plates, sheets or strip; mixtures of natural rubber, balata, gutta-percha, guayule, chicle or similar types of natural rubber with synthetic rubber or factice, in primary forms or in plates, sheets or strip |
 | 4005 | Compounded rubber, unvulcanised, in primary forms or in plates, sheets or strip |
 | 4006 10 | «Camel-back» strips of unvulcanised rubber, for retreading rubber tyres |
-| 4008 21 | Plates, sheets and strip, of non-cellular rubber |
-| 4009 12 | Tubes, pipes and hoses, of vulcanised rubber (excl. hard rubber), not reinforced or otherwise combined with other materials, with fittings |
-| 4009 41 | Tubes, pipes and hoses, of vulcanised rubber (excl. hard rubber), reinforced or otherwise combined with materials other than metal or textile materials, without fittings |
+| 4008 | Plates, sheets, strip, rods and profile shapes, of vulcanised rubber other than hard rubber |
+| 4009 | Tubes, pipes and hoses, of vulcanised rubber other than hard rubber, with or without their fittings (for example, joints, elbows, flanges) |
 | 4010 | Conveyor or transmission belts or belting, of vulcanised rubber |
-| 4011 20 | New pneumatic tyres, of rubber, of a kind used for buses and lorries |
-| 4011 80 | New pneumatic tyres, of rubber, of a kind used on construction, mining or industrial handling vehicles and machines |
+| Ex 4011 | New pneumatic tyres, of rubber, except CN code 4011 30 00 |
 | 4012 | Retreaded or used pneumatic tyres of rubber; solid or cushion tyres, tyre treads and tyre flaps, of rubber |
+| 4013 | Inner tubes, of rubber |
 | 4016 93 | Gaskets, washers and other seals, of vulcanised rubber (excl. hard rubber and those of cellular rubber) |
 | 4407 | Wood sawn or chipped lengthwise, sliced or peeled, whether or not planed, sanded or end-jointed, of a thickness of > 6 mm |
-| 4408 10 | Sheets for veneering, incl. those obtained by slicing laminated wood, for coniferous plywood or for other similar laminated coniferous wood and other coniferous wood, sawn lengthwise, sliced or peeled, whether or not planed, sanded, spliced or endjointed, of a thickness of ≤ 6 mm |
+| 4408 10 | Sheets for veneering, incl. those obtained by slicing laminated wood, for coniferous plywood or for other similar laminated coniferous wood and other coniferous wood, sawn lengthwise, sliced or peeled, whether or not planed, sanded, spliced or end-jointed, of a thickness of ≤ 6 mm |
 | 4411 13 | Medium density fibreboard «mdf» of wood, of a thickness > 5 mm but ≤ 9 mm |
 | 4411 94 | Fibreboard of wood or other ligneous materials, whether or not agglomerated with resins or other organic bonding agents, of a density of ≤ 0,5 g/cm3 (excl. medium density fibreboard «mdf»; particle board, whether or not bonded with one or more sheets of fibreboard; laminated wood with a layer of plywood; cellular wood panels of which both sides are fibreboard; paperboard; identifiable furniture components) |
-| 4412 | Plywood, veneered panel and similar laminated wood |
+| 4412 | Plywood, veneered panels and similar laminated wood |
 | 4416 | Casks, barrels, vats, tubs and other coopers' products parts thereof, of wood, incl. staves |
 | 4418 40 | Wooden shuttering for concrete constructional work (excl. plywood boarding) |
 | 4418 60 | Posts and beams, of wood |
 | 4418 79 | Flooring panels, assembled, of wood other than bamboo (excl. multilayer panels and panels for mosaic floors) |
 | 4503 | Articles of natural cork |
-| 4504 | Agglomerated cork (with or without a binding substance) and articles of agglomerated cork: |
+| 4504 | Agglomerated cork (with or without a binding substance) and articles of agglomerated cork |
 | 4701 | Mechanical wood pulp, not chemically treated |
 | 4703 | Chemical wood pulp, soda or sulphate (excl. dissolving grades) |
 | 4704 | Chemical wood pulp, sulphite (excl. dissolving grades) |
@@ -4119,11 +4201,7 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 | 4808 | Corrugated paper and paperboard «with or without glued flat surface sheets», creped, crinkled, embossed or perforated, in rolls of a width > 36 cm or in square or rectangular sheets with one side > 36 cm and the other side > 15 cm in the unfolded state (excl. goods of heading 4803) |
 | 4809 | Carbon paper, self-copy paper and other copying or transfer papers, incl. coated or impregnated paper for duplicator stencils or offset plates, whether or not printed, in rolls of a width > 36 cm or in square or rectangular sheets with one side > 36 cm and the other side > 15 cm in the unfolded state |
 | 4810 | Paper and paperboard, coated on one or both sides with kaolin «china clay» or other inorganic substances, with or without a binder, and with no other coating, whether or not surface-coloured, surface-decorated or printed, in rolls or in square or rectangular sheets, of any size (excl. all other coated papers and paperboards) |
-| 4811 10 | Tarred, bituminised or asphalted paper and paperboard, in rolls or in square or rectangular sheets, of any size |
-| 4811 51 | Paper and paperboard, surface-coloured, surface-decorated or printed, coated, impregnated or covered with artificial resins or plastics, in rolls or in square or rectangular sheets, of any size, bleached and weighing > 150 g/m2 (excl. adhesives) |
-| 4811 59 | Paper and paperboard, surface-coloured, surface-decorated or printed, coated, impregnated or covered with artificial resins or plastics, in rolls or in square or rectangular sheets, of any size (excl. bleached and weighing > 150 g/m2, and adhesives) |
-| 4811 60 | Paper and paperboard, coated, impregnated or covered with wax, paraffin wax, stearin, oil or glycerol, in rolls or in square or rectangular sheets, of any size (excl. goods of heading 4803, 4809 and 4818) |
-| 4811 90 | Paper, paperboard, cellulose wadding and webs of soft cellulose, coated, impregnated, covered, surface-coloured, surface-decorated or printed, in rolls or in square or rectangular sheets, of any size (excl. goods of heading 4803, 4809, 4810 and 4818, and of subheading 4811.10 to 4811.60) |
+| 4811 | Paper, paperboard, cellulose wadding and webs of cellulose fibres, coated, impregnated, covered, surface-coloured, surface-decorated or printed, in rolls or in square or rectangular sheets, of any size, other than goods of heading 4803, 4809 and 4810 |
 | 4814 90 | Wallpaper and similar wallcoverings of paper, and window transparencies of paper (excl. wallcoverings of paper, consisting of paper coated or covered, on the face side, with a grained, embossed, coloured or design-printed or otherwise decorated layer of plastics) |
 | 4819 20 | Folding cartons, boxes and cases, of non-corrugated paper or paperboard |
 | 4822 | Bobbins, spools, cops and similar supports of paper pulp, paper or paperboard, whether or not perforated or hardened |
@@ -4152,7 +4230,7 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 | 5512 99 | Woven fabrics containing ≥ 85 % synthetic staple fibres by weight, dyed, made of yarn of different colours or printed (excl. those of acrylic, modacrylic or polyester staple fibres) |
 | 5516 | Woven fabrics of artificial staple fibres |
 | 5601 29 | wadding of textile materials and articles thereof (excl. of cotton or man-made fibres; sanitary towels and tampons, napkins and napkin liners for babies and similar sanitary articles, wadding and articles thereof, impregnated or covered with medicated substances or put up for retail for medical, surgical, dental or veterinary purposes, or impregnated, coated or covered with perfumes, make-up, soaps, cleansing agents, etc.) |
-| 5601 30 | textile flock and dust and mill neps |
+| 5601 30 | Textile flock and dust and mill neps |
 | 5604 | Textile-covered rubber thread and cord; textile yarn, strip and the like of heading 5404 and 5405, impregnated, coated, covered or sheathed with rubber or plastics (excl. imitation catgut, thread and cord with fish-hook attachments or otherwise put up as fishing line) |
 | 5605 | Metallised yarn, whether or not gimped, being textile yarn, or strip or the like of heading 5404 or 5405, of textile fibres, combined with metal in the form of thread, strip or powder or covered with metal (excl. yarns manufactured from a mixture of textile fibres and metal fibres, with anti-static properties; yarns reinforced with metal wire; articles with the character of trimmings) |
 | 5607 41 | Binder or baler twine, of polyethylene or polypropylene |
@@ -4174,27 +4252,29 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 | 6006 10 | Fabrics, knitted or crocheted, of a width of > 30 cm, of wool or fine animal hair (excl. warp knit fabrics «incl. those made on galloon knitting machines», those containing by weight ≥ 5 % of elastomeric yarn or rubber thread, and pile fabrics, incl. «long pile», looped pile fabrics, labels, badges and similar articles, and knitted or crocheted fabrics, impregnated, coated, covered or laminated) |
 | 6309 | Worn clothing and clothing accessories, blankets and travelling rugs, household linen and articles for interior furnishing, of all types of textile materials, incl. all types of footwear and headgear, showing signs of appreciable wear and presented in bulk or in bales, sacks or similar packings (excl. carpets, other floor coverings and tapestries) |
 | 6802 92 | Calcareous stone, in any form (excl. marble, travertine and alabaster, tiles, cubes and similar articles of subheading 6802.10, imitation jewellery, clocks, lamps and lighting fittings and parts thereof, original sculptures and statuary, setts, curbstones and flagstones) |
-| 6804 23 | Millstones, grindstones, grinding wheels and the like, without frameworks, for sharpening, polishing, trueing or cutting, of natural stone (excl. of agglomerated natural abrasives or ceramics, perfumed pumice stones, hand sharpening or polishing stones, and grinding wheels etc. specifically for dental drill engines) |
-| 6806 | Slag-wool, rock-wool and similar mineral wools; exfoliated vermiculite, expanded clays, foamed slag and similar expanded mineral materials; mixtures and articles of heat-insulating, sound-insulating or soundabsorbing mineral materials, other than those of heading 6811 or 6812 or of Chapter 69 |
+| 6804 | Millstones, grindstones, grinding wheels and the like, without frameworks, for grinding, sharpening, polishing, trueing or cutting, hand sharpening or polishing stones, and parts thereof, of natural stone of agglomerated natural or artificial abrasives, or of ceramics, with or without parts of other materials |
+| 6806 | Slag-wool, rock-wool and similar mineral wools; exfoliated vermiculite, expanded clays, foamed slag and similar expanded mineral materials; mixtures and articles of heat-insulating, sound-insulating or sound-absorbing mineral materials, other than those of heading 6811 or 6812 or of Chapter 69 |
 | 6807 | Articles of asphalt or of similar materials, e.g. petroleum bitumen or coal tar pitch |
 | 6809 19 | Boards, sheets, panels, tiles and similar articles, of plaster or compositions based on plaster (excl. ornamented, faced or reinforced with paper or paperboard only, and with plaster agglomerated articles for heat-insulation, sound-insulation or sound absorption) |
-| 6810 91 | Prefabricated structural components for building or civil engineering of cement, concrete or artificial stone, whether or not reinforced |
+| 6810 | Articles of cement, of concrete or of artificial stone, whether or not reinforced |
 | 6811 | Articles of asbestos-cement, cellulose fibre-cement or the like |
 | 6813 | Friction material and articles thereof, e.g., sheets, rolls, strips, segments, discs, washers, pads, not mounted, for brakes, clutches or the like, with a basis of asbestos, other mineral substances or cellulose, whether or not combined with textile or other materials (excl. mounted friction material) |
-| 6814 90 | Worked mica and articles of mica (excl. electrical insulators, insulating fittings, resistors and capacitors, protective goggles of mica and their glasses, mica in the form of christmas tree decorations, and plates, sheets and strips of agglomerated or reconstituted mica, whether or not on supports) |
+| 6814 | Worked mica and articles of mica, including agglomerated or reconstituted mica, whether or not on a support of paper, paperboard or other materials |
+| 6815 | Articles of stone or of other mineral substances (including carbon fibres, articles of carbon fibres and articles of peat), not elsewhere specified or included |
 | 6901 | Bricks, blocks, tiles and other ceramic goods of siliceous fossil meals, e.g. kieselguhr, tripolite or diatomite, or of similar siliceous earths |
+| 6902 | Refractory bricks, blocks, tiles and similar refractory ceramic constructional goods, other than those of siliceous fossil meals or similar siliceous earths |
+| 6903 | Other refractory ceramic goods (for example, retorts, crucibles, muffles, nozzles, plugs, supports, cupels, tubes, pipes, sheaths, rods and slide gates), other than those of siliceous fossil meals or of similar siliceous earths |
 | 6904 10 | Building bricks (excl. those of siliceous fossil meals or similar siliceous earths, and refractory bricks of heading 6902) |
 | 6905 | Roofing tiles, chimney pots, cowls, chimney liners, architectural ornaments and other ceramic constructional goods |
 | 6906 00 | Ceramic pipes, conduits, guttering and pipe fittings (excl. of siliceous fossil meals or similar siliceous earths, refractory ceramic goods, chimney liners, pipes specifically manufactured for laboratories, insulating tubing and fittings and other piping for electrotechnical purposes) |
 | 6907 22 | Ceramic flags and paving, hearth or wall tiles, of a water absorption coefficient by weight > 0,5 % but ≤ 10 % (excl. mosaic cubes and finishing ceramics) |
 | 6907 40 | Finishing ceramics |
-| 6909 90 | Ceramic troughs, tubs and similar receptacles of a kind used in agriculture; ceramic pots, jars and similar articles of a kind used for the conveyance or packing of goods (excl. general-purpose storage vessels for laboratories, containers for shops and household articles) |
+| 6909 | Ceramic wares for laboratory, chemical or other technical uses; ceramic troughs, tubs and similar receptacles of a kind used in agriculture; ceramic pots, jars and similar articles of a kind used for the conveyance or packing of goods |
 | 7002 | Glass in balls (other than microspheres of heading 7018), rods or tubes, unworked |
 | 7003 | Cast glass and rolled glass, in sheets or profiles, whether or not having an absorbent, reflecting or non-reflecting layer, but not otherwise worked |
 | 7004 | Sheets of glass, drawn or blown, whether or not having an absorbent, reflecting or non-reflecting layer, but not otherwise worked |
 | 7005 | Float glass and surface ground or polished glass, in sheets, whether or not having an absorbent, reflecting or non-reflecting layer, but not otherwise worked |
-| 7007 11 | Toughened «tempered» safety glass, of size and shape suitable for incorporation in motor vehicles, aircraft, spacecraft, vessels and other vehicles |
-| 7007 29 | Laminated safety glass (excl. glass of size and shape suitable for incorporation in motor vehicles, aircraft, spacecraft, vessels or other vehicles, multiple-walled insulating units) |
+| 7007 | Safety glass, consisting of toughened (tempered), or laminated glass |
 | 7011 10 | Glass envelopes, incl. bulbs and tubes, open, and glass parts thereof, without fittings, for electric lighting |
 | 72 | Iron and steel |
 | 7301 | Sheet piling of iron or steel, whether or not drilled, punched or made from assembled elements; welded angles, shapes and sections, of iron or steel |
@@ -4208,56 +4288,48 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 | 7309 | Reservoirs, tanks, vats and similar containers for any material (other than compressed or liquefied gas), of iron or steel, of a capacity exceeding 300 l, whether or not lined or heat-insulated, but not fitted with mechanical or thermal equipment |
 | 7310 | Tanks, casks, drums, cans, boxes and similar containers, of iron or steel, for any material «other than compressed or liquefied gas», of a capacity of ≤ 300 l, not fitted with mechanical or thermal equipment, whether or not lined or heat-insulated, n.e.s. |
 | 7311 | Containers of iron or steel, for compressed or liquefied gas (excl. containers specifically constructed or equipped for one or more types of transport) |
-| 7314 12 | Endless bands of stainless steel wire, for machinery |
+| 7312 | Stranded wire, ropes, cables, plaited bands, slings and the like, of iron or steel, not electrically insulated |
+| 7313 | Barbed wire of iron or steel; twisted hoop or single flat wire, barbed or not, and loosely twisted double wire, of a kind used for fencing, of iron or steel |
+| 7314 | Cloth (including endless bands), grill, netting and fencing, of iron or steel wire; expanded metal of iron or steel |
+| 7315 | Chain and parts thereof, of iron or steel: |
 | 7318 24 | Cotters and cotter pins, of iron or steel |
-| 7320 20 | Helical springs, of iron or steel (excl. flat spiral springs, clock and watch springs, springs for sticks and handles of umbrellas or parasols, and shock absorbers of section 17) |
+| 7320 | Springs and leaves for spring, of iron or steel |
 | 7322 90 | Air heaters and hot-air distributors, incl. distributors which can also distribute fresh or conditioned air, non-electrically heated, incorporating a motor-driven fan or blower, and parts thereof, of iron or steel |
 | 7324 29 | Baths of steel sheet |
-| 7407 | Copper bars, rods and profiles |
-| 7408 | Copper wire |
-| 7409 | Copper plates, sheets and strip, of a thickness exceeding 0,15 mm |
-| 7411 | Copper tubes and pipes |
-| 7412 | Copper tube or pipe fittings (for example couplings, elbows, sleeves) |
-| 7413 | Stranded wire, cables, plaited bands and the like, of copper (not electrically insulated) |
-| 7415 21 | Washers, «incl. spring washers and spring lock washers», of copper |
+| 7326 | Other articles of iron or steel |
+| Ex 74 | Copper and articles thereof, except CN code 7401 00 00 |
 | 7505 | Nickel bars, rods, profiles and wire |
 | 7506 | Nickel plates, sheets, strip and foil |
 | 7507 | Tubes, pipes and tube or pipe fittings «e.g., couplings, elbows, sleeves», of nickel |
 | 7508 | Other articles of nickel |
-| 7605 | Aluminium wire |
-| 7606 | Aluminium plates, sheets and strip, of a thickness exceeding 0,2 mm |
-| 7607 20 | Aluminium foil, backed, of a thickness (excl. any backing) of ≤ 0,2 mm (excl. stamping foils of heading 3212, and foil made up as christmas tree decorating material) |
-| 7608 | Aluminium tubes and pipes |
-| 7609 | Aluminium tube or pipe fittings (for example couplings, elbows, sleeves) |
-| 7610 | Structures and parts of structures «e.g., bridges and bridge-sections, towers, lattice masts, pillars and columns, roofs, roofing frameworks, doors and windows and their frames and thresholds for doors, shutters, balustrades», of aluminium (excl. prefabricated buildings of heading 9406); plates, rods, profiles, tubes and the like, prepared for use in structures, of aluminium |
-| 7611 | Reservoirs, tanks, vats and similar containers, of aluminium, for any material (other than compressed or liquefied gas), of a capacity of > 300 l, not fitted with mechanical or thermal equipment, whether or not lined or heat-insulated (excl. containers specifically constructed or equipped for one or more types of transport) |
-| 7612 | Casks, drums, cans, boxes and similar containers, incl. rigid or collapsible tubular containers, of aluminium, for any material (other than compressed or liquefied gas), of a capacity of ≤ 300 l, not fitted with mechanical or thermal equipment, whether or not lined or heat-insulated, n.e.s. |
-| 7613 | Aluminium containers for compressed or liquefied gas |
-| 7616 10 | Nails, tacks, staples (other than those of heading 8305), screws, bolts, nuts, screw hooks, rivets, cotters, cotter pins, washers and similar articles |
+| 76 | Aluminium and articles thereof |
 | 7804 | Lead plates, sheets, strip and foil; lead powders and flakes |
 | 7905 | Zinc plates, sheets, strip and foil |
 | 8001 | Unwrought tin |
 | 8003 | Tin bars, rods, profiles and wire |
 | 8007 | Articles of tin |
-| 8101 10 | Tungsten powders |
+| 8101 | Tungsten (wolfram) and articles thereof, including waste and scrap |
 | 8102 | Molybdenum and articles thereof, including waste and scrap |
-| 8105 90 | Articles of cobalt |
+| 8105 | Cobalt mattes and other intermediate products of cobalt metallurgy; cobalt and articles thereof, including waste and scrap |
 | 8109 | Zirconium and articles thereof, including waste and scrap |
 | 8111 | Manganese and articles thereof, including waste and scrap |
-| 8202 20 | Bandsaw blades of base metal |
+| 8202 | Handsaws; blades for saws of all kinds (including slitting, slotting or toothless saw blades) |
+| 8203 | Files, rasps, pliers (including cutting pliers), pincers, tweezers, metalcutting shears, pipe-cutters, bolt croppers, perforating punches and similar hand tools |
+| 8204 | Hand-operated spanners and wrenches (including torque meter wrenches but not including tap wrenches); interchangeable spanner sockets, with or without handles |
 | 8207 | Interchangeable tools, for hand tools, whether or not power-operated, or for machine tools (for example for pressing, stamping, punching, tapping, threading, drilling, boring, broaching, milling, turning or screw driving), including dies for drawing or extruding metal, and rock-drilling or earth-boring tools |
 | 8208 10 | Knives and cutting blades, for machines or for mechanical appliances – for metalworking |
-| 8208 20 | Knives and cutting blades, for machines or for mechanical appliances – for woodworking |
+| 8208 20 | Knives and cutting blades, for machines or for mechanical appliances – for wood-working |
 | 8208 30 | Knives and cutting blades, for machines or for mechanical appliances – used by the food industry |
 | 8208 90 | Knives and cutting blades, for machines or for mechanical appliances – other |
 | 8301 20 | Locks used for motor vehicles, of base metal |
 | 8301 70 | Keys presented separately |
-| 8302 30 | Other mountings, fittings and similar articles suitable for motor vehicles |
+| 8302 | Base-metal mountings, fittings and similar articles suitable for furniture, doors, staircases, windows, blinds, coachwork, saddlery, trunks, chests, caskets or the like; base-metal hat-racks, hat-pegs, brackets and similar fixtures; castors with mountings of base metal; automatic door closers of base metal |
 | 8307 | Flexible tubing of base metal, with or without fittings |
 | 8309 | Stoppers, caps and lids, incl. crown corks, screw caps and pouring stoppers, capsules for bottles, threaded bungs, bung covers, seals and other packing accessories, of base metal |
-| 8414 10 | Vacuum pumps |
-| 8414 90 | Air or vacuum pumps, air or other gas compressors and fans; ventilating or recycling hoods incorporating a fan, whether or not fitted with filters; gas-tight biological safety cabinets, whether or not fitted with filters – Parts |
+| 8411 | Turbojets, turbopropellers and other gas turbines |
+| 8414 | Air or vacuum pumps, air or other gas compressors and fans; ventilating or recycling hoods incorporating a fan, whether or not fitted with filters; gas-tight biological safety cabinets, whether or not fitted with filters |
 | 8417 | Industrial or laboratory furnaces and ovens, including incinerators, non-electric |
+| 8419 39 | Dryers (excl. lyophilisation apparatus, freeze drying units and spray dryers; dryers for agricultural products; dryers for wood, paper pulp, paper or paperboard) |
 | 8419 40 | Distilling or rectifying plant |
 | 8419 50 | Heat-exchange units (excl. those used with boilers) |
 | 8419 60 | Machinery for liquefying air or other gases |
@@ -4267,7 +4339,7 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 | 8451 29 | Drying machines – Other |
 | 8451 30 | Ironing machines and presses (including fusing presses) |
 | 8451 90 | Machinery (other than machines of heading 8450) for washing, cleaning, wringing, drying, ironing, pressing (including fusing presses), bleaching, dyeing, dressing, finishing, coating or impregnating textile yarns, fabrics or made-up textile articles and machines for applying the paste to the base fabric or other support used in the manufacture of floor coverings such as linoleum; machines for reeling, unreeling, folding, cutting or pinking textile fabrics – Parts |
-| 8456 | Machine tools for working any material by removal of material, by laser or other light or photon beam, ultrasonic, electro-discharge, electro-chemical, electron beam, ionicbeam or plasma arc processes; water-jet cutting machines |
+| 8456 | Machine tools for working any material by removal of material, by laser or other light or photon beam, ultrasonic, electro-discharge, electro-chemical, electron beam, ionic-beam or plasma arc processes; water-jet cutting machines |
 | 8459 | Machine tools, incl. way-type unit head machines, for drilling, boring, milling, threading or tapping (excl. lathes and turning centres of heading 8458, gear cutting machines of heading 8461 and hand-operated machines) |
 | 8460 | Machine tools for deburring, sharpening, grinding, honing, lapping, polishing or otherwise finishing metal or cermets by means of grinding stones, abrasives or polishing products (excl. gear cutting, gear grinding or gear finishing machines of heading 8461 and machines for working in the hand) |
 | 8461 | Machine tools for planing, shaping, slotting, broaching, gear cutting, gear grinding or gear finishing, sawing, cutting-off and other machine tools working by removing metal, or cermets, not elsewhere specified or included |
@@ -4276,15 +4348,15 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 | 8464 | Machine tools for working stone, ceramics, concrete, asbestos-cement or like mineral materials or for cold-working glass (excl. machines for working in the hand) |
 | 8465 | Machine tools (including machines for nailing, stapling, glueing or otherwise assembling) for working wood, cork, bone, hard rubber, hard plastics or similar hard materials |
 | 8470 | Calculating machines and pocket-size data-recording, reproducing and displaying machines with calculating functions; accounting machines, postage-franking machines, ticket-issuing machines and similar machines, incorporating a calculating device, cash registers |
-| 8472 | Other office machines (for example, hectograph or stencil duplicating machines, addressing machines, automatic banknote dispensers, coin-sorting machines, coincounting or -wrapping machines, sharpening machines, perforating or stapling machines) |
+| 8472 | Other office machines (for example, hectograph or stencil duplicating machines, addressing machines, automatic banknote dispensers, coin-sorting machines, coin-counting or -wrapping machines, pencil-sharpening machines, perforating or stapling machines) |
 | 8473 | Parts and accessories (other than covers, carrying cases and the like) suitable for use solely or principally with machines of headings 8470 to 8472 |
-| 8478 | Machinery for preparing or making up tobacco, not specified or included elsewhere in this Chapter |
+| 8478 | Machinery for preparing or making up tobacco, not specified or included elsewhere in Chapter 84 |
 | 8485 | Machines for additive manufacturing |
-| 8486 | Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers, semiconductor devices, electronic integrated circuits or flat panel displays; machines and apparatus specified in note 11(C) to Chapter 84; parts and accessories, n.e.s. |
+| 8486 | Machines and apparatus of a kind used solely or principally for the manufacture of semiconductor boules or wafers, semiconductor devices, electronic integrated circuits or flat panel displays; machines and apparatus specified in note 11(C) to Chapter 84; parts and accessories |
 | 8487 | Machinery parts, not containing electrical connectors, insulators, coils, contacts or other electrical features, not specified or included elsewhere in Chapter 84 |
 | 8506 | Primary cells and primary batteries; parts thereof |
-| 8512 | Electrical lighting or signalling equipment (excl. lamps of heading 8539), windscreen wipers, defrosters and demisters, of a kind used for cycles or motor vehicles; parts thereof |
-| 8513 | Portable electric lamps designed to function by their own source of energy, e.g. dry batteries, accumulators and magnetos; parts thereof |
+| 8512 | Electrical lighting or signalling equipment (excluding articles of heading 8539), windscreen wipers, defrosters and demisters, of a kind used for cycles or motor vehicles |
+| 8513 | Portable electric lamps designed to function by their own source of energy (for example, dry batteries, accumulators, magnetos), other than lighting equipment of heading 8512 |
 | 8515 | Electric (including electrically heated gas), laser or other light or photon beam, ultrasonic, electron beam, magnetic pulse or plasma arc soldering, brazing or welding machines and apparatus, whether or not capable of cutting; electric machines and apparatus for hot spraying of metals, or cermets; parts thereof |
 | 8517 | Telephone sets, including smartphones and other telephones for cellular networks or for other wireless networks; other apparatus for the transmission or reception of voice, images or other data, including apparatus for communication in a wired or wireless network (such as a local or wide area network), other than transmission or reception apparatus of heading 8443, 8525, 8527 or 8528 |
 | 8518 | Microphones and stands therefor; loudspeakers, whether or not mounted in their enclosures; headphones and earphones, whether or not combined with a microphone, and sets consisting of a microphone and one or more loudspeakers; audio-frequency electric amplifiers; electric sound amplifier sets |
@@ -4305,14 +4377,14 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 | 8536 | Electrical apparatus for switching or protecting electrical circuits, or for making connections to or in electrical circuits (for example, switches, relays, fuses, surge suppressors, plugs, sockets, lamp holders and other connectors, junction boxes), for a voltage not exceeding 1 000 V; connectors for optical fibres, optical fibre bundles or cables |
 | 8540 | Thermionic, cold cathode or photo-cathode valves and tubes, e.g. vacuum or vapour or gas filled valves and tubes, mercury arc rectifying valves and tubes, cathode ray tubes and television camera tubes; parts thereof |
 | 8541 | Semiconductor devices (for example, diodes, transistors, semiconductor-based transducers); photosensitive semiconductor devices, including photovoltaic cells whether or not assembled in modules or made up into panels; light-emitting diodes (LED), whether or not assembled with other light-emitting diodes (LED); mounted piezo-electric crystals |
-| 8543 | Electrical machines and apparatus, having individual functions, not specified or included elsewhere in this Chapter |
+| 8543 | Electrical machines and apparatus, having individual functions, not specified or included elsewhere in Chapter 85 |
 | 8546 | Electrical insulators of any material |
 | 8549 | Electrical and electronic waste and scrap |
 | 8602 | Rail locomotives (excl. those powered from an external source of electricity or by accumulators); locomotive tenders |
 | 8604 | Railway or tramway maintenance or service vehicles, whether or not self-propelled (for example, workshops, cranes, ballast tampers, trackliners, testing coaches and track inspection vehicles) |
 | 8606 | Railway or tramway goods vans and wagons (excluding self-propelled and luggage vans and post office coaches) |
 | 8607 | Parts of railway or tramway locomotives or rolling stock |
-| 8608 | Railway or tramway track fixtures and fittings (excl. sleepers of wood, concrete or steel, sections of track and other track fixtures not yet assembled and railway or tramway track construction material); mechanical, incl. electromechanical, signalling, safety or traffic control equipment for railways, tramways, roads, inland waterways, parking facilities, port installations or airfields; parts of the foregoing |
+| 8608 | Railway or tramway track fixtures and fittings; mechanical (including electromechanical) signalling, safety or traffic control equipment for railways, tramways, roads, inland waterways, parking facilities, port installations or airfields; parts of the foregoing |
 | 8609 | Containers, incl. containers for the transport of fluids, specially designed and equipped for carriage by one or more modes of transport |
 | 8701 21 | Road tractors for semi-trailers – With only compression-ignition internal combustion piston engine (diesel or semi-diesel) |
 | 8701 22 | Road tractors for semi-trailers – With both compression-ignition internal combustion piston engine (diesel or semi-diesel) and electric motor as motors for propulsion |
@@ -4322,40 +4394,44 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 | 8701 30 | Track-laying tractors (excluding pedestrian-controlled) |
 | 8703 10 | Vehicles for the transport of < 10 persons on snow; golf cars and similar vehicles |
 | Ex 8703 23 | Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with only spark-ignition internal combustion reciprocating piston engine of a cylinder capacity > 1 900 cm3 but ≤ 3 000 cm3, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm (excluding ambulances) |
-| Ex 8703 24 | Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with only spark-ignition internal combustion reciprocating piston engine of a cylinder capacity > 3 000 cm3, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm (excluding ambulances) |
+| Ex 8703 | 24 Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with only spark-ignition internal combustion reciprocating piston engine of a cylinder capacity > 3 000 cm3, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm (excluding ambulances) |
 | Ex 8703 32 | Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with only diesel engine of a cylinder capacity > 1 900 cm3 but ≤ 2 500 cm3, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm (excluding ambulances) |
 | Ex 8703 33 | Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with only diesel engine of a cylinder capacity > 2 500 cm3, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm (excluding ambulances) |
-| Ex 8703 40 | Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with both spark-ignition internal combustion reciprocating piston engine and electric motor as motors for propulsion, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm(excl. plug-in hybrids) |
+| Ex 8703 40 | Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with both spark-ignition internal combustion reciprocating piston engine and electric motor as motors for propulsion, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm (excl. plug-in hybrids) |
 | Ex 8703 50 | Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with both diesel engine and electric motor as motors for propulsion, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm (excl. plug-in hybrids) |
 | Ex 8703 60 | Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with both spark-ignition internal combustion reciprocating piston engine and electric motor as motors for propulsion, capable of being charged by plugging to external source of electric power, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm |
 | Ex 8703 70 | Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with both diesel engine and electric motor as motors for propulsion, capable of being charged by plugging to external source of electric power, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm |
 | Ex 8703 80 | Motor cars and other motor vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with only electric motor for propulsion, having a vertical distance between the underside of a car chassis and the road («ground clearance») equal to or above 165 mm |
 | 8703 90 | Motor cars and other vehicles principally designed for the transport of < 10 persons, incl. station wagons and racing cars, with engines other than internal combustion piston engine or electric motor |
-| Ex 8704 | Motor vehicles for the transport of goods, incl. chassis with engine and cab, excluding vehicles of CN codes 87042191 and 87042199 with engines of a cylinder capacity not exceeding 1 900 cm3 |
+| Ex 8704 | Motor vehicles for the transport of goods, incl. chassis with engine and cab, excluding vehicles of CN codes 8704 21 91 and 8704 21 99 with engines of a cylinder capacity not exceeding 1 900 cm3 |
 | 8705 | Special purpose motor vehicles (other than those principally designed for the transport of persons or goods), e.g. breakdown lorries, crane lorries, fire fighting vehicles, concrete-mixer lorries, road sweeper lorries, spraying lorries, mobile workshops and mobile radiological units |
-| 8708 99 | Parts and accessories, for tractors, motor vehicles for the transport of ten or more persons, motor cars and other motor vehicles principally designed for the transport of persons, motor vehicles for the transport of goods and special purpose motor vehicles, n.e.s. |
-| 8709 | Works trucks, self-propelled, not fitted with lifting or handling equipment, of the type used in factories, warehouses, dock areas or airports for short distance transport of goods; tractors of the type used on railway station platforms; parts of the foregoing vehicles, n.e.s. |
-| 8716 | Trailers and semi-trailers; other vehicles, not mechanically propelled (excl. railway and tramway vehicles); parts thereof, n.e.s. |
+| 8708 99 | Other parts and accessories of the motor vehicles of headings 8701 to 8705 (excluding sub-headings from 8708 10 to 8708 95) |
+| 8709 | Works trucks, self-propelled, not fitted with lifting or handling equipment, of the type used in factories, warehouses, dock areas or airports for short distance transport of goods; tractors of the type used on railway station platforms; parts of the foregoing vehicles |
+| 8716 | Trailers and semi-trailers; other vehicles, not mechanically propelled; parts thereof |
 | 8903 | Yachts and other vessels for pleasure or sports; rowing boats and canoes |
 | 8904 | Tugs and pusher craft |
 | 8905 | Light-vessels, fire-floats, dredgers, floating cranes, and other vessels the navigability of which is subsidiary to their main function; floating docks, floating or submersible drilling or production platforms |
 | 9001 10 | Optical fibres, optical fibre bundles and cables (excl. made up of individually sheathed fibres of heading 8544) |
 | 9002 11 | Objective lenses for cameras, projectors or photographic enlargers or reducers |
 | 9002 19 | Objective lenses (excl. for cameras, projectors or photographic enlargers or reducers) |
-| 9005 | Binoculars, monoculars, other optical telescopes, and mountings therefor; other astronomical instruments and mountings therefor (excl. instruments for radioastronomy and other instruments or apparatus specified elsewhere) |
+| 9005 | Binoculars, monoculars, other optical telescopes, and mountings therefor; other astronomical instruments and mountings therefor (excl. instruments for radio-astronomy and other instruments or apparatus specified elsewhere) |
 | 9007 | Cinematographic cameras and projectors, whether or not incorporating sound recording or reproducing apparatus (excl. video equipment) |
 | 9010 | Apparatus and equipment for photographic or cinematographic laboratories, not elsewhere specified in Chapter 90; negatoscopes; projection screens |
 | 9013 | Lasers, other than laser diodes; other optical appliances and instruments, not specified or included elsewhere in Chapter 90 |
 | 9014 | Direction finding compasses; other navigational instruments and appliances (excl. radio navigational equipment); parts thereof |
 | 9015 | Surveying, incl. photogrammetrical surveying, hydrographic, oceanographic, hydrological, meteorological or geophysical instruments and appliances (excl. compasses); rangefinders |
+| 9016 | Balances of a sensitivity of 5 cg or better, with or without weights |
+| 9017 | Drawing, marking-out or mathematical calculating instruments (for example, drafting machines, pantographs, protractors, drawing sets, slide rules, disc calculators); instruments for measuring length, for use in the hand (for example, measuring rods and tapes, micrometers, callipers), not specified or included elsewhere in Chapter 90 |
 | 9024 | Machines and appliances for testing the hardness, strength, compressibility, elasticity or other mechanical properties of materials (for example, metals, wood, textiles, paper, plastics); parts thereof |
-| 9025 90 | Parts and accessories for hydrometers, areometers and similar floating instruments, thermometers, pyrometers, barometers, hygrometers and psychrometers, n.e.s. |
+| 9025 | Hydrometers and similar floating instruments, thermometers, pyrometers, barometers, hygrometers and psychrometers, recording or not, and any combination of these instruments |
 | 9026 | Instruments and apparatus for measuring or checking the flow, level, pressure or other variables of liquids or gases (for example, flow meters, level gauges, manometers, heat meters), excluding instruments and apparatus of heading 9014, 9015, 9028 or 9032 |
 | 9027 | Instruments and apparatus for physical or chemical analysis, (for example polarimeters, refractometers, spectrometers, gas or smoke analysis apparatus); instruments and apparatus for measuring or checking viscosity, porosity, expansion, surface tension or the like; instruments and apparatus for measuring or checking quantities of heat, sound or light, (including exposure meters); microtomes |
+| 9028 | Gas, liquid or electricity supply or production meters, including calibrating meters therefor |
 | 9029 | Revolution counters, production counters, taximeters, milometers, pedometers and the like (excl. gas, liquid and electricity meters); speed indicators and tachometers (excl. those of heading 9014 and 9015); stroboscopes |
 | 9030 | Oscilloscopes, spectrum analysers and other instruments and apparatus for measuring or checking electrical quantities (excluding meters of heading 9028); instruments and apparatus for measuring or detecting alpha, beta, gamma, x-ray, cosmic or other ionising radiations |
 | 9031 | Measuring or checking instruments, appliances and machines not elsewhere specified in Chapter 90; profile projectors |
-| 9032 81 | Other automatic regulating or controlling instruments and apparatus – Hydraulic or pneumatic – Other |
+| 9032 | Automatic regulating or controlling instruments and apparatus |
+| 9033 | Parts and accessories (not specified or included elsewhere in Chapter 90) for machines, appliances, instruments or apparatus of Chapter 90 |
 | 9401 10 | Seats for aircraft |
 | 9401 20 | Seats for motor vehicles |
 | 9403 30 | Wooden furniture of a kind used in offices |
@@ -4367,14 +4443,32 @@ Varer og teknologi som kan bidra til å forbedre Belarus' industrielle kapasitet
 
 ### Vedlegg XIX
 
-Varer og teknologi som det er henvist til i artikkel 1bb nr. 1 om forbud mot transitt gjennom Belarus
+Varer og teknologi som det er henvist til i artikkel 1bb nr. 2 om forbud mot transitt gjennom Belarus
 
 | *CN Code* | *Description* |
 | --- | --- |
 | 2710 19 21 | Jet fuel, kerosene type |
 | 2710 19 29 | Medium oils and preparations, of petroleum or bituminous minerals |
 | 3811 | Anti-knock preparations, oxidation inhibitors, gum inhibitors, viscosity improvers, anti-corrosive preparations and other prepared additives, for mineral oils, incl. gasoline, or for other liquids used for the same purposes as mineral oils |
+| 3815 12 | Supported catalysts with precious metal or a precious-metal compound as the active substance, not else specified |
+| 7219 21 | Flat-rolled products of stainless steel, of a width of 600 mm or more, not further worked than hot-rolled, not in coils, of a thickness of exceeding 10 mm |
+| 7225 40 | Flat-rolled products of other alloy steel other than stainless, of a width of 600 mm or more, not further worked than hot-rolled, not in coils (excluding products of silicon-electrical steel) |
+| 7304 29 | Casing and tubing, seamless, of iron or steel, of a kind used in drilling for oil or gas (excluding products of cast iron) |
+| 7308 90 | Structures and parts of structures, of iron or steel (excl. bridges and bridge-sections, towers and lattice masts, doors and windows and their frames, thresholds for doors, equipment for scaffolding, shuttering, propping or pit-propping) |
+| 7311 00 | Containers of iron or steel, for compressed or liquefied gas (excluding containers specifically constructed or equipped for one or more types of transport) |
+| 8419 50 | Heat-exchange units |
+| 8419 89 | Machinery, plant or laboratory equipment, whether or not electrically heated, for the treatment of materials by a process involving a change of temperature such as heating, cooking, roasting, sterilising, pasteurising, steaming, evaporating, vaporising, condensing or cooling, (excl. machinery used for domestic purposes and furnaces, ovens and other equipment of heading 8514 ) |
+| 8419 90 | Parts of machinery, plant and laboratory equipment, whether or not electrically heated, for the treatment of materials by a process involving a change of temperature, and of non-electric instantaneous and storage water heaters. |
+| 8456 30 | Machine tools for working any material by removal of material, operated by electro-discharge processes |
+| 8460 | Machine tools for deburring, sharpening, grinding, honing, lapping, polishing or otherwise finishing metal or cermets by means of grinding stones, abrasives or polishing products, other than gear cutting, gear grinding or gear finishing machines of heading 8461 |
+| 8515 19 | Brazing or soldering machines (excluding soldering irons and guns) |
+| 8543 30 | Machines and apparatus for electroplating, electrolysis or electrophoresis |
+| 8701 21 | Road tractors for semi-trailers, with only compression-ignition internal combustion piston engine «diesel or semi-diesel» |
 | 8705 10 | Crane lorries |
+| 8708 99 | Parts and accessories of the motor vehicles of headings 8701 to 8705 (tractors, motor vehicles for the transport of ten or more persons, motor cars and other motor vehicles principally designed for the transport of persons, motor vehicles for the transport of goods and special purpose motor vehicles), not else specified |
+| 8716 39 | Trailers and semi-trailers for the transport of goods, not designed for running on rails (excl. self-loading or self-unloading trailers and semi-trailers for agricultural purposes and tanker trailers and tanker semi-trailers) |
+| 8716 | 90 Parts of trailers and semi-trailers and other vehicles not mechanically propelled, n.e.s. |
+| 9024 | Machines and appliances for testing the hardness, strength, compressibility, elasticity or other mechanical properties of materials, for example metals, wood, textiles, paper or plastics'. |
 
 ### Vedlegg XX
 
@@ -4508,15 +4602,10 @@ The nomenclature codes are taken from the Combined Nomenclature as defined in Ar
 
 |  |  |  |
 | --- | --- | --- |
-| ex | 8519 00 00 | Sound recording or sound reproducing apparatus |
-| ex | 8521 00 00 | Video recording or reproducing apparatus, whether or not incorporating a video tuner |
-| ex | 8527 00 00 | Reception apparatus for radio-broadcasting, whether or not combined, in the same housing, with sound recording or reproducing apparatus or a clock |
-| ex | 8528 71 00 | Not designed to incorporate a video display or screen |
-| ex | 8528 72 00 | Other, colour |
 | ex | 9006 00 00 | Photographic (other than cinematographic) cameras; photographic flashlight apparatus and flashbulbs other than discharge lamps of heading 8539 |
-| ex | 9007 00 00 | Cinematographic cameras and projectors, whether or not incorporating sound recording or reproducing apparatus |
+| ex | 9007 00 00 | Cinematographic cameras and projectors, whether or not incorporating sound recording or reproducing apparatus' |
 
-(9) Vehicles for the transport of persons on earth, air or sea of a value exceeding EUR 50 000 each, teleferics, chairlifts, ski-draglines, traction mechanisms for funiculars, motorbikes of a value exceeding EUR 5 000 each, as well as their accessories and spare parts
+(9) Vehicles for the transport of persons on earth, air or sea of a value exceeding EUR 50 000 each, teleferics, chairlifts, ski-draglines, traction mechanisms for funiculars, motorbikes and bicycles of a value exceeding EUR 5 000 each, as well as their accessories and spare parts
 
 |  |  |  |
 | --- | --- | --- |
@@ -4524,13 +4613,9 @@ The nomenclature codes are taken from the Combined Nomenclature as defined in Ar
 | ex | 4011 40 00 | Of a kind used on motorcycles |
 | ex | 4011 90 00 | Other |
 | ex | 7009 10 00 | Rear-view mirrors for vehicles |
-| ex | 8411 00 00 | Turbojets, turbopropellers and other gas turbines |
-| ex | 8512 20 00 | Other lighting or visual signalling equipment |
-| ex | 8512 30 10 | Burglar alarms of a kind used for motor vehicles |
-| ex | 8512 30 90 | Other |
+| ex | 8407 00 00 | Spark-ignition reciprocating or rotary internal combustion piston engines |
 | ex | 8603 00 00 | Self-propelled railway or tramway coaches, vans and trucks, other than those of heading 8604 |
 | ex | 8605 00 00 | Railway or tramway passenger coaches, not self-propelled; luggage vans, post office coaches and other special purpose railway or tramway coaches, not self-propelled (excluding those of heading 8604) |
-| ex | 8607 00 00 | Parts of railway or tramway locomotives or rolling stock |
 | ex | 8702 00 00 | Motor vehicles for the transport of ten or more persons, including the driver |
 | ex | 8706 00 00 | Chassis fitted with engines, for the motor vehicles of headings 8701 to 8705 |
 | ex | 8707 00 00 | Bodies (including cabs), for the motor vehicles of headings 8701 to 8705 |
@@ -4545,8 +4630,7 @@ The nomenclature codes are taken from the Combined Nomenclature as defined in Ar
 
 |  |  |  |
 | --- | --- | --- |
-| ex | 9004 90 90 | Night Vision Equipment, or Thermal Sight Equipment |
-| ex | 9013 80 90 | Red Dot Sights |
+| 'ex | 9004 90 90 | Night Vision Equipment, or Thermal Sight Equipment'; |
 
 ### Vedlegg XXVI
 
@@ -4571,6 +4655,14 @@ Design and Manufacturing Software used in the areas of architecture, engineering
 - computer-aided manufacturing (CAM),
 - engineer to order (ETO),
 - typical components of above-mentioned suites.
+
+Software with either of the following uses in the banking and financial sector:
+
+- online and mobile banking,
+- loan management,
+- automated teller machines (ATM) and point of sale (POS) integration,
+- regulatory reporting,
+- investment banking
 
 ### Vedlegg XXVII
 
@@ -4601,7 +4693,7 @@ Varer som gjør det mulig for Belarus å diversifisere sine inntektskilder som d
 | ex 2835 | Phosphinates (hypophosphites), phosphonates (phosphites) and phosphates; polyphosphates, whether or not chemically defined, except for CN code 28352600 |
 | 2836 | Carbonates; peroxocarbonates «percarbonates»; commercial ammonium carbonate containing ammonium carbamate |
 | 2845 40 | Helium-3 |
-| ex 2901 | Acyclic hydrocarbons, except for CN code 29011000 |
+| 2901 | Acyclic hydrocarbons |
 | 2902 | Cyclic hydrocarbons |
 | 2903 | halogenated derivatives of hydrocarbons |
 | 2905 | Acyclic alcohols and their halogenated, sulphonated, nitrated or nitrosated derivatives |
@@ -4681,6 +4773,7 @@ Varer som gjør det mulig for Belarus å diversifisere sine inntektskilder som d
 | 7112 | Waste and scrap of precious metal or of metal clad with precious metal; other waste and scrap containing precious metal or precious-metal compounds, of a kind used principally for the recovery of precious metal (excluding waste and scrap melted down into unworked blocks, ingots, or similar forms) |
 | 7115 | Articles of precious metal or of metal clad with precious metal, n.e.s. |
 | 7408 | Copper wire |
+| 7601 | Unwrought aluminium |
 | 7604 | Aluminium bars, rods and profiles |
 | 7605 | Aluminium wire |
 | 7606 | Aluminium plates, sheets and strip, of a thickness exceeding 0,2 mm |
@@ -4840,7 +4933,7 @@ Varer og teknologi som det er henvist til i artikkel 1rc
 
 ### Vedlegg XXX
 
-Felles høyt prioriterte varer og teknologi som det er henvist til i artikkel 8g
+Felles høyt prioriterte varer og teknologi som det er henvist til i artiklene 1e, 1f, 8g og 8ga
 
 | *CN Code* | *Description* |
 | --- | --- |
@@ -4894,3 +4987,26 @@ Felles høyt prioriterte varer og teknologi som det er henvist til i artikkel 8g
 | 9030 32 | Multimeters with recording device |
 | 9030 39 | Instruments and apparatus for measuring or checking voltage, current, resistance or electrical power, with recording device |
 | 9030 82 | Instruments and apparatus for measuring or checking semiconductor wafers or devices |
+
+### Vedlegg XXXI
+
+Varer som det er henvist til i artikkel 8ga
+
+| *CN code* | *Description* |
+| --- | --- |
+| 8502 20 | Generating sets with spark-ignition internal combustion piston engines |
+| 8536 50 | Other switches |
+
+### Vedlegg XXXII
+
+Programvare som det er henvist til i artikkel 1gd
+
+«Software» used in oil and gas exploration, namely:
+
+- «Software» for reservoir exploration and calculation
+- «Software» for calculation, processing and analysis of seismic data
+- «Software» for geological visual inspections as well as for respective characterisation/modelling/visualisation/calculation
+- Drilling «software», planning «software» for drilling processes, «software» for trajectory of drilling processes
+- «Software» for inertial navigation systems for drilling
+- Real-time well monitoring «software»
+- Observation and safeguarding «software» in oil and gas production.'
