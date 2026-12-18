@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2021-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "f04e2741b48aa5759f38da1cb6f5dabd05f9bbb03f070c79ad10a7de2b192272"
+xml_hash: "269cf7f5e0b3059881c80b3d9d7e9e5e77a22947f7dd7be4f99af1e18edd857c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -50,7 +50,7 @@ Omsetningsrådet forhåndsfastsetter intervall for kompensasjonssatsen, og Nortu
 
 Deltakelse i tiltaket forutsetter at det i tillegg til ukene med opphold som legges til grunn ved beregning av kompensasjonsbeløpet, skal være minimum åtte ukers opphold frem til avløsende innsett vil nå 20 ukers alder.
 
-> Endret ved forskrifter [12 nov 2020 nr. 3310](forskrift/2020-11-12-3310) (i kraft 1 jan 2021), [4 nov 2021 nr. 3423](forskrift/2021-11-04-3423) (i kraft 1 jan 2022), [20 april 2023 nr. 622](forskrift/2023-04-20-622), [20 april 2023 nr. 623](forskrift/2023-04-20-623), [7 nov 2024 nr. 3065](forskrift/2024-11-07-3065) (i kraft 1 jan 2025), [8 des 2025 nr. 2461](forskrift/2025-12-08-2461) (i kraft 1 jan 2026).
+> Endret ved forskrifter [12 nov 2020 nr. 3310](forskrift/2020-11-12-3310) (i kraft 1 jan 2021), [4 nov 2021 nr. 3423](forskrift/2021-11-04-3423) (i kraft 1 jan 2022), [20 april 2023 nr. 622](forskrift/2023-04-20-622), [20 april 2023 nr. 623](forskrift/2023-04-20-623), [7 nov 2024 nr. 3065](forskrift/2024-11-07-3065) (i kraft 1 jan 2025), [8 des 2025 nr. 2461](forskrift/2025-12-08-2461) (i kraft 1 jan 2026). **Endres** ved forskrift [9 nov 2026 nr. 2871](forskrift/2026-11-09-2871) (i kraft 1 jan 2027).
 
 ## § 5. Søknad, frister og dokumentasjon
 
@@ -70,7 +70,7 @@ Etter at redusert verpeperiode er utført skal eggpakkeriet også sende følgend
 - dokumentasjon på at leveransene er opphørt og
 - dokumentasjon på at hønene er avlivet skal inneholde faktura over kvantum levert til avliving.
 
-> Endret ved forskrift [20 april 2023 nr. 623](forskrift/2023-04-20-623).
+> Endret ved forskrift [20 april 2023 nr. 623](forskrift/2023-04-20-623). **Endres** ved forskrift [9 nov 2026 nr. 2871](forskrift/2026-11-09-2871) (i kraft 1 jan 2027).
 
 ## § 6. Administrasjon, dispensasjon og klage
 
