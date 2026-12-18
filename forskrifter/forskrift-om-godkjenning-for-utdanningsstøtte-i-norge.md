@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2020-04-15"
 last_change_in_force: "2025-04-15"
 last_updated: "2021-06-29"
-xml_hash: "101dcb390447cf98ba357094f6fa710803d87bf0173d048b4d5f436c23facc76"
+xml_hash: "d98f7dfd0a153a5e133d5a76bc2916d8add6faf5300c0c3ea343680028eb3b73"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,6 +34,8 @@ Det gjøres unntak fra kravet om varighet for grunnutdanning for yrkessjåfør o
 
 Hvis en utdanning ikke lenger oppfyller vilkårene for godkjenning, har søkeren rett til lån og stipend ut påbegynt semester. Et høstsemester varer normalt fra 16. august til 15. januar, og et vårsemester fra 16. januar til 15. juni.
 
+> **Endres** ved forskrift [16 des 2026 nr. 2915](forskrift/2026-12-16-2915) (i kraft 1 jan 2027).
+
 ## § 3. Krav om godkjenning etter en utdanningslov
 
 Videregående opplæring etter [opplæringslova](lov/2023-06-09-30) eller [privatskolelova](lov/2003-07-04-84) godkjennes for utdanningsstøtte.
@@ -46,7 +48,7 @@ Utdanning etter [universitets- og høyskoleloven](lov/2005-04-01-15) eller [fags
 
 Utdanning som tilsvarer universitets- og høyskoleutdanning ved offentlige utdanningsinstitusjoner eller som følger læreplaner for videregående opplæring ved nettskoler eller studieforbund som er godkjent etter voksenopplæringsloven, godkjennes for utdanningsstøtte. Utdanningen skal føre frem til eksamen.
 
-> Endret ved forskrifter [24 mars 2021 nr. 1027](forskrift/2021-03-24-1027), [4 mars 2024 nr. 377](forskrift/2024-03-04-377) (i kraft 15 april 2024, med virkning fra 16 aug 2024).
+> Endret ved forskrifter [24 mars 2021 nr. 1027](forskrift/2021-03-24-1027), [4 mars 2024 nr. 377](forskrift/2024-03-04-377) (i kraft 15 april 2024, med virkning fra 16 aug 2024). **Endres** ved forskrift [16 des 2026 nr. 2915](forskrift/2026-12-16-2915) (i kraft 1 jan 2027).
 
 ## § 4. Andre utdanninger som godkjennes
 
