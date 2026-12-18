@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-07-01"
 last_change_in_force: "2026-10-01"
 last_updated: "2026-07-02"
-xml_hash: "91d53118186920ec02b998b87c35f5d26145e45053fc448f3d459f9d96fa9c49"
+xml_hash: "fad939f85bf2f65babcab18a1a00c0940d3993b2a294dc254ee088599641d379"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1736,7 +1736,11 @@ Tabell: Bygningsdeler
 
 \* Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder.
 
-> Tilføyd ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).
+> Tilføyd ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2880](forskrift/2026-12-15-2880) (i kraft 1 jan 2027).
+
+### § 17-2. Grenseverdier for klimagassutslipp fra materialer
+
+> **Tilføyes** ved forskrift [15 des 2026 nr. 2880](forskrift/2026-12-15-2880) (i kraft 1 jan 2027).
 
 ## Kapittel 18. Ikrafttredelse og overgangsbestemmelser
 
