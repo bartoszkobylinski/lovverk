@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2020-01-01"
 last_change_in_force: "2025-02-17"
 last_updated: "2023-08-10"
-xml_hash: "382ee77cb82a09925efdc2d8b900df77adc72c6d324e942eabee4bc020fec5fe"
+xml_hash: "cff45ff5ba11b79bf56b5b0550e6ee421a6beaaaf11e30baf6c4558e12a915ba"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-18T10:22:58.970852+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -54,6 +54,8 @@ Husbanken kan gi lån til boligkvalitet til enkeltpersoner, foretak, kommuner og
 
 Ved oppføring av bolig for salg kan utbyggeren søke om tilsagn om lånefinansiering. Kjøperen av boligen kan søke Husbanken om å få overta lånetilsagnet.
 
+> **Endres** ved forskrift [15 des 2026 nr. 2878](forskrift/2026-12-15-2878) (i kraft 1 jan 2027).
+
 ### § 2-3. Lån til oppføring av miljøvennlige boliger
 
 Husbanken kan gi lån til oppføring av boliger med godt inneklima og miljøvennlige materialer og byggemetoder.
@@ -72,7 +74,7 @@ Minst tre av følgende forhold ved boligen og prosjektet må være oppfylt
 
 Husbanken kan også gi lån til bygg som ikke oppfyller vilkårene i annet ledd, men som har Svanemerke-sertifikat eller BREEAM-NOR-sertifikat «Very good», «Excellent» eller «Outstanding».
 
-> Endret ved [forskrift 1 des 2019 nr. 1639](forskrift/2019-12-01-1639).
+> Endret ved [forskrift 1 des 2019 nr. 1639](forskrift/2019-12-01-1639). **Endres** ved forskrift [15 des 2026 nr. 2878](forskrift/2026-12-15-2878) (i kraft 1 jan 2027).
 
 ### § 2-4. Lån til oppføring av livsløpsboliger
 
@@ -131,6 +133,12 @@ Husbanken kan også gi lån til omfattende og gode tiltak på ett av disse områ
 5. Enovas krav for oppgradering av bolig.
 
 Før Husbanken kan gi lån til oppgradering, skal det gjøres en helhetlig vurdering av oppgraderingsbehov. Tiltak skal ikke hindre gjennomføring av andre viktige oppgraderingstiltak i fremtiden.
+
+> **Endres** ved forskrift [15 des 2026 nr. 2878](forskrift/2026-12-15-2878) (i kraft 1 jan 2027).
+
+### § 2-6. Lån til transformasjon av bygg til boliger
+
+> **Tilføyes** ved forskrift [15 des 2026 nr. 2878](forskrift/2026-12-15-2878) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Lån til utleieboliger til vanskeligstilte
 
