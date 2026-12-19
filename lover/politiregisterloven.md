@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-07-01"
 last_change_in_force: "2026-10-01"
 last_updated: "2022-03-28"
-xml_hash: "0b748fb7edf41dde2c682decc888aef7bebde07b834daad1f1eaa6452c018fe6"
+xml_hash: "b16738fcb4471639b92d58a10aea48ec3d203b20b313935263f8683150d79a61"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-01T10:53:16.759325+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32016L0680"
@@ -73,7 +73,7 @@ For opplysninger om gjenstand gjelder [kapittel 4](lov/2010-05-28-16/kap4) og re
 
 Loven gjelder også for Svalbard, Jan Mayen og de norske bilandene, med de endringer som Kongen fastsetter av hensyn til de stedlige forhold.
 
-> Endret ved lover [11 juni 2021 nr. 72](lov/2021-06-11-72) (ikr. 17 sep 2021 iflg. [res. 17 sep 2021 nr. 2775](forskrift/2021-09-17-2775)), [18 feb 2022 nr. 6](lov/2022-02-18-6) (i kraft 7 mars 2023 iflg. [res. 10 feb 2023 nr. 173](forskrift/2023-02-10-173)), [28 april 2023 nr. 11](lov/2023-04-28-11) (i kraft 1 sep 2023 iflg. [res. 28 april 2023 nr. 614](forskrift/2023-04-28-614)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [11 juni 2021 nr. 72](lov/2021-06-11-72) (ikr. 17 sep 2021 iflg. [res. 17 sep 2021 nr. 2775](forskrift/2021-09-17-2775)), [18 feb 2022 nr. 6](lov/2022-02-18-6) (i kraft 7 mars 2023 iflg. [res. 10 feb 2023 nr. 173](forskrift/2023-02-10-173)), [28 april 2023 nr. 11](lov/2023-04-28-11) (i kraft 1 sep 2023 iflg. [res. 28 april 2023 nr. 614](forskrift/2023-04-28-614)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](forskrift/2026-12-18-3000)).
 
 ## Kapittel 2. Krav til behandlingen av opplysninger
 
@@ -469,7 +469,7 @@ Politiattest som er begrunnet i formål som nevnt i [§ 37](lov/2010-05-28-16/§
 8. Har en person flere dommer på ubetinget fengsel i 6 måneder eller mer, sikring, forvaring eller overføring til tvungent psykisk helsevern eller tvungen omsorg, tas alle dommene med i politiattesten, selv om bare en av dem skal oppgis etter tidsfristen i nr. 7.
 9. Kongen gir i forskrift nærmere regler om anmerkning av utenlandske reaksjoner og tiltak på politiattest.
 
-> Endret ved [lover 20 jan 2012 nr. 6](lov/2012-01-20-6) (ikr. 1 juli 2014 iflg. [res. 13 juni 2014 nr. 721](forskrift/2014-06-13-721)), [22 apr 2016 nr. 3](lov/2016-04-22-3) (ikr. 22 apr 2016 iflg. [res. 22 apr 2016 nr. 407](forskrift/2016-04-22-407)), [11 juni 2021 nr. 72](lov/2021-06-11-72) (ikr. 11 juni 2021 iflg. [res. 11 juni 2021 nr. 1873](forskrift/2021-06-11-1873)), [18 juni 2021 nr. 97](lov/2021-06-18-97) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](forskrift/2022-10-14-1739)), [20 des 2023 nr. 110](lov/2023-12-20-110) (i kraft 1 sep 2024 iflg. [res. 24 mai 2024 nr. 811](forskrift/2024-05-24-811)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft fra den tid Kongen bestemmer).
+> Endret ved [lover 20 jan 2012 nr. 6](lov/2012-01-20-6) (ikr. 1 juli 2014 iflg. [res. 13 juni 2014 nr. 721](forskrift/2014-06-13-721)), [22 apr 2016 nr. 3](lov/2016-04-22-3) (ikr. 22 apr 2016 iflg. [res. 22 apr 2016 nr. 407](forskrift/2016-04-22-407)), [11 juni 2021 nr. 72](lov/2021-06-11-72) (ikr. 11 juni 2021 iflg. [res. 11 juni 2021 nr. 1873](forskrift/2021-06-11-1873)), [18 juni 2021 nr. 97](lov/2021-06-18-97) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](forskrift/2022-10-14-1739)), [20 des 2023 nr. 110](lov/2023-12-20-110) (i kraft 1 sep 2024 iflg. [res. 24 mai 2024 nr. 811](forskrift/2024-05-24-811)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](forskrift/2026-12-18-3000)).
 
 ### § 41. Uttømmende og utvidet politiattest
 
@@ -721,7 +721,7 @@ Opplysningene skal slettes senest etter 5 år. Sjefen for Politiets sikkerhetstj
 
 Kongen gir i forskrift nærmere regler om behandling av opplysninger etter denne bestemmelsen, herunder om utlevering, utsatt sletting, tilgangsbegrensning og kontroll.
 
-> Tilføyd ved lov [28 april 2023 nr. 11](lov/2023-04-28-11) (i kraft 1 juli 2025 iflg. [res. 6 juni 2025 nr. 961](forskrift/2025-06-06-961)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [28 april 2023 nr. 11](lov/2023-04-28-11) (i kraft 1 juli 2025 iflg. [res. 6 juni 2025 nr. 961](forskrift/2025-06-06-961)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](forskrift/2026-12-18-3000)).
 
 ### § 66. Informasjonsplikt, innsyn og forholdet til offentleglova
 
@@ -791,7 +791,7 @@ Kongen kan i forskrift gi nærmere regler til gjennomføring av denne lov, herun
 
 Kongen kan videre i forskrift gi nærmere regler om behandling av opplysninger som følger av konvensjoner mv. som nevnt i [§ 22](lov/2010-05-28-16/§22) annet ledd.
 
-> Endret ved [lover 21 juni 2013 nr. 82](lov/2013-06-21-82) (ikr. 1 juli 2014 iflg. [res. 27 sep 2013 nr. 1132](forskrift/2013-09-27-1132) som endret ved [res. 13 des 2013 nr. 1449](forskrift/2013-12-13-1449)), [21 juni 2017 nr. 94](lov/2017-06-21-94) (ikr. 6 mai 2018 iflg. [res. 27 apr 2018 nr. 642](forskrift/2018-04-27-642)), [21 juni 2019 nr. 50](lov/2019-06-21-50) (ikr. 1 juli 2019 iflg. [res. 21 juni 2019 nr. 779](forskrift/2019-06-21-779)), [11 juni 2021 nr. 72](lov/2021-06-11-72) (ikr. 11 juni 2021 iflg. [res. 11 juni 2021 nr. 1873](forskrift/2021-06-11-1873)), [11 juni 2021 nr. 72](lov/2021-06-11-72) (ikr. 17 sep 2021 iflg. [res. 17 sep 2021 nr. 2775](forskrift/2021-09-17-2775)), [29 april 2022 nr. 26](lov/2022-04-29-26) (i kraft 1 mai 2022 iflg. [res. 29 april 2022 nr. 639](forskrift/2022-04-29-639)), [20 juni 2025 nr. 96](lov/2025-06-20-96) (i kraft 1 jan 2026 iflg. [res. 12 des 2025 nr. 2510](forskrift/2025-12-12-2510)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft fra den tid Kongen bestemmer).
+> Endret ved [lover 21 juni 2013 nr. 82](lov/2013-06-21-82) (ikr. 1 juli 2014 iflg. [res. 27 sep 2013 nr. 1132](forskrift/2013-09-27-1132) som endret ved [res. 13 des 2013 nr. 1449](forskrift/2013-12-13-1449)), [21 juni 2017 nr. 94](lov/2017-06-21-94) (ikr. 6 mai 2018 iflg. [res. 27 apr 2018 nr. 642](forskrift/2018-04-27-642)), [21 juni 2019 nr. 50](lov/2019-06-21-50) (ikr. 1 juli 2019 iflg. [res. 21 juni 2019 nr. 779](forskrift/2019-06-21-779)), [11 juni 2021 nr. 72](lov/2021-06-11-72) (ikr. 11 juni 2021 iflg. [res. 11 juni 2021 nr. 1873](forskrift/2021-06-11-1873)), [11 juni 2021 nr. 72](lov/2021-06-11-72) (ikr. 17 sep 2021 iflg. [res. 17 sep 2021 nr. 2775](forskrift/2021-09-17-2775)), [29 april 2022 nr. 26](lov/2022-04-29-26) (i kraft 1 mai 2022 iflg. [res. 29 april 2022 nr. 639](forskrift/2022-04-29-639)), [20 juni 2025 nr. 96](lov/2025-06-20-96) (i kraft 1 jan 2026 iflg. [res. 12 des 2025 nr. 2510](forskrift/2025-12-12-2510)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](forskrift/2026-12-18-3000)).
 
 ## Kapittel 13. Sluttbestemmelser
 
