@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "837f7b697d28df186769f3af732bcd70e8f3e8a8aca25fa673a83e5434ac0786"
+xml_hash: "6cdb0b000e00b06d2de09e8f84470ed0a66fcae7c6a6829e1161b799ec492a53"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -26,7 +26,7 @@ eu_basis: []
 
 I [forskrift 27. november 2026 nr. 2556 om justering av karbonpris ved import av varer til EØS (CBAM-forskriften)](forskrift/2026-11-27-2556) endres vedlegg 1:
 
-For å lese [vedlegg 1](forskrift/2026-11-27-2556/vedlegg1) se her: [pdf-fil](static/SF/sf-20261216-2913-01-01.pdf).
+For å lese [vedlegg 1](forskrift/2026-11-27-2556/vedlegg1) se her: [pdf-fil](static/SF/sf-20261127-2556-01-01.pdf).
 
 ## II
 
