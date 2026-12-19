@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2023-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "634cd612d67e67cc3d6bf48c84cdc27fa68023dc4a44e341213b0199dbc9f35c"
+xml_hash: "72be3cbfd582936ec15bd5b4612bc24fc23fc527cac089307a44d1f56977a29d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T06:25:16.446498+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32019R2088"
@@ -41,6 +41,8 @@ Offentliggjøringsforordningen skal også gjelde for forsikringsformidlere og ve
 
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført etter første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
+> **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+
 ## § 3. Taksonomiforordningen
 
 [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2020/852](eu/32020r0852) som etablerer rammeverket for et klassifiseringssystem for ulike bærekraftige aktiviteter (taksonomiforordningen), gjelder som lov med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
@@ -49,9 +51,13 @@ Når det i loven her vises til taksonomiforordningen, menes forordningen slik de
 
 Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført etter første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
+> **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+
 ## § 4. Tilsyn
 
 Finanstilsynet fører tilsyn med overholdelse av bestemmelsene i denne loven og i forskrift gitt med hjemmel i denne loven etter reglene i [finanstilsynsloven](lov/2024-06-21-41).
+
+> **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## § 5. Ikrafttredelse
 
