@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2012-01-01"
 last_change_in_force: "2025-07-01"
 last_updated: "2025-01-09"
-xml_hash: "203724ef2539d9a48f35810341ca6a1c6fd4cdf1b432ea075b5688b58bd2afbd"
+xml_hash: "e7c9499dc09a5143dd634cb278a87bcbd0f2fe6b70195608b98e84ff9c748578"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32009L0065"
@@ -97,7 +97,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
-> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265)).
+> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 1-8. Forordning om grensekryssende distribusjon av fond
 
@@ -391,6 +391,8 @@ Forordning [(EU) 2019/1156](eu/32019r1156) om grensekryssende distribusjon av fo
 (3) Dersom et verdipapirfond har andelsklasser, skal ikke andelseiere i én andelsklasse tilgodeses på bekostning av andelseiere i en annen andelsklasse. Kostnader som utelukkende kan henføres til én andelsklasse, skal ikke belastes andelseiere i en annen andelsklasse.
 
 (4) Dersom et verdipapirfond har andelsklasser, skal andelseiere i samme andelsklasse likebehandles. Andeler i samme andelsklasse gir lik rett i fondet
+
+> **Endres** ved lov [18 des 2026 nr. 80](lov/2026-12-18-80) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2977](forskrift/2026-12-18-2977)).
 
 ### § 4-6. Kostnader
 
@@ -1052,6 +1054,10 @@ Departementet kan i forskrift gi regler om bruk av teknikker for porteføljeforv
 
 (4) Departementet kan i forskrift gi nærmere regler om vilkårene for å gi nøkkelinformasjon på annet varig medium enn papir eller gjennom et nettsted som ikke er et varig medium.
 
+### § 8-4 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+> **Tilføyes** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+
 ### § 8-5. Språk
 
 (1) Opplysninger og informasjon som skal gis til investorer eller myndigheter etter bestemmelser i eller i medhold av denne lov, skal gis på norsk med mindre departementet i forskrift eller Finanstilsynet ved enkeltvedtak bestemmer noe annet.
@@ -1074,7 +1080,7 @@ Departementet kan i forskrift gi regler om bruk av teknikker for porteføljeforv
 
 (4) Departementet kan gi forskrift om retningslinjene for aktivt eierskap.
 
-> Tilføyd ved lov [6 des 2019 nr. 77](lov/2019-12-06-77) (i kraft 11 aug 2023 jfr. [res. 11 aug 2023 nr. 1319](forskrift/2023-08-11-1319)).
+> Tilføyd ved lov [6 des 2019 nr. 77](lov/2019-12-06-77) (i kraft 11 aug 2023 jfr. [res. 11 aug 2023 nr. 1319](forskrift/2023-08-11-1319)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## Kapittel 9. Salg og markedsføring av verdipapirfond
 
