@@ -2,6 +2,16 @@
   "doc_id": "nl-20140620-030",
   "events": [
     {
+      "commit": "4b02c2e",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(lov): lov-om-kredittvurderingsbyråer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "756f37d",
       "date": "2026-06-20",
       "from_path": null,

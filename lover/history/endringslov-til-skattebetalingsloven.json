@@ -1,23 +1,13 @@
 {
-  "doc_id": "nl-20250620-063",
+  "doc_id": "nl-20261218-084",
   "events": [
     {
-      "commit": "3dddeca",
-      "date": "2026-04-27",
-      "from_path": "lover/nl-20250620-063.md",
-      "lines_added": 2,
-      "lines_removed": 1,
-      "subject": "migration: rename 4522 documents to slug-based filenames",
-      "to_path": "lover/endringslov-til-skattebetalingsloven.md",
-      "type": "renamed"
-    },
-    {
-      "commit": "57c3052",
-      "date": "2026-04-26",
+      "commit": "864611b",
+      "date": "2026-12-19",
       "from_path": null,
-      "lines_added": 43,
+      "lines_added": 95,
       "lines_removed": 0,
-      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "subject": "add(lov): endringslov-til-skattebetalingsloven",
       "to_path": null,
       "type": "added"
     }

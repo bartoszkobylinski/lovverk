@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # regnskapsloven-rskl — Change history
 
-_4 events; doc_id `nl-19980717-056`._
+_5 events; doc_id `nl-19980717-056`._
+
+## 2026-12-19 — Content updated
+Lines: +35 -19.
+Subject: `update(lov): regnskapsloven-rskl`
+Commit: `acc132b`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

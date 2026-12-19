@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261218-084",
+  "events": [
+    {
+      "commit": "864611b",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 95,
+      "lines_removed": 0,
+      "path": "lover/endringslov-til-skattebetalingsloven.md",
+      "subject": "add(lov): endringslov-til-skattebetalingsloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

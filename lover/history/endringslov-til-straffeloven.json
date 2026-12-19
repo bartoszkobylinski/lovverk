@@ -2,6 +2,16 @@
   "doc_id": "nl-20260612-028",
   "events": [
     {
+      "commit": "a188eac",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 4,
+      "subject": "update(lov): endringslov-til-straffeloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "d779359",
       "date": "2026-10-13",
       "from_path": null,
@@ -30,16 +40,6 @@
       "subject": "add(lov): endringslov-til-straffeloven",
       "to_path": null,
       "type": "added"
-    },
-    {
-      "commit": "5511aa4",
-      "date": "2026-05-04",
-      "from_path": null,
-      "lines_added": 0,
-      "lines_removed": 32,
-      "subject": "sync: 2 new, 20 changed, 30 renamed, 373 removed",
-      "to_path": null,
-      "type": "updated"
     }
   ],
   "schema_version": 1,

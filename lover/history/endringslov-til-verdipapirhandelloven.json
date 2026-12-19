@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261218-082",
+  "events": [
+    {
+      "commit": "7bf0bef",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 62,
+      "lines_removed": 0,
+      "subject": "add(lov): endringslov-til-verdipapirhandelloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endringslov-til-verdipapirhandelloven"
+}

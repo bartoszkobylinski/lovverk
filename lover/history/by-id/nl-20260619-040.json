@@ -1,0 +1,83 @@
+{
+  "doc_id": "nl-20260619-040",
+  "events": [
+    {
+      "commit": "93f30c4",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 21,
+      "lines_removed": 2,
+      "path": "lover/endringslov-til-finansforetaksloven-mv-3.md",
+      "subject": "update(lov): endringslov-til-finansforetaksloven-mv-3",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "1d61c48",
+      "date": "2026-10-13",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 8,
+      "path": "lover/endringslov-til-finansforetaksloven-mv-3.md",
+      "subject": "update(lov): endringslov-til-finansforetaksloven-mv-3",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "7f613a5",
+      "date": "2026-07-03",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "lover/endringslov-til-finansforetaksloven-mv-3.md",
+      "subject": "update(lov): endringslov-til-finansforetaksloven-mv-3",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 44,
+      "path": "lover/endringslov-til-finansforetaksloven-mv-3.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "a19b2f5",
+      "date": "2026-06-26",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "lover/endringslov-til-finansforetaksloven-mv-3.md",
+      "subject": "update(lov): endringslov-til-finansforetaksloven-mv-3",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "033d780",
+      "date": "2026-06-23",
+      "from_path": null,
+      "lines_added": 12,
+      "lines_removed": 12,
+      "path": "lover/endringslov-til-finansforetaksloven-mv-3.md",
+      "subject": "update(lov): endringslov-til-finansforetaksloven-mv-3",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "c9c5e3e",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 536,
+      "lines_removed": 0,
+      "path": "lover/endringslov-til-finansforetaksloven-mv-3.md",
+      "subject": "add(lov): endringslov-til-finansforetaksloven-mv-3",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

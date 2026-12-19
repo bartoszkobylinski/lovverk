@@ -2,6 +2,17 @@
   "doc_id": "nl-20080515-035",
   "events": [
     {
+      "commit": "e9dddeb",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 78,
+      "lines_removed": 40,
+      "path": "lover/utlendingsloven-utlendl.md",
+      "subject": "update(lov): utlendingsloven-utlendl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "95546c8",
       "date": "2026-11-17",
       "from_path": null,

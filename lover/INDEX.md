@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Lover
 
-_754 current documents_
+_767 current documents_
 
 - [a-opplysningsloven](a-opplysningsloven.md) — Lov om arbeidsgivers innrapportering av ansettelses- og inntektsforhold m.m. (a-opplysningsloven)
 - [abortloven](abortloven.md) — Lov om abort (abortloven)
@@ -133,6 +133,7 @@ _754 current documents_
 - [endringslov-til-finansforetaksloven-mv-2](endringslov-til-finansforetaksloven-mv-2.md) — Lov om endringer i finansforetaksloven mv. (verdipapirisering og kreditorhierarki)
 - [endringslov-til-finansforetaksloven-mv-3](endringslov-til-finansforetaksloven-mv-3.md) — Lov om endringer i finansforetaksloven mv. (gjennomføring av endringer i kapitalkravsdirektivet, taushetsplikt, overtredelsesgebyr mv.)
 - [endringslov-til-finansmarkedslovgivningen](endringslov-til-finansmarkedslovgivningen.md) — Lov om endringer i finansmarkedslovgivningen (samleproposisjon)
+- [endringslov-til-finansmarkedslovgivningen-2026](endringslov-til-finansmarkedslovgivningen-2026.md) — Lov om endringer i finansmarkedslovgivningen (etablering av felles europeisk tilgangspunkt)
 - [endringslov-til-folketrygdloven](endringslov-til-folketrygdloven.md) — Lov om endringer i folketrygdloven (yrkessykdommer og elektronisk melding av yrkesskade)
 - [endringslov-til-folketrygdloven-2](endringslov-til-folketrygdloven-2.md) — Lov om endringer i folketrygdloven (utvidet arbeidsulykkesbegrep og tydeliggjøring av bevisbyrden)
 - [endringslov-til-folketrygdloven-mv](endringslov-til-folketrygdloven-mv.md) — Lov om endringer i folketrygdloven mv. (arbeidsavklaringspenger og tilleggsstønader til arbeidsrettede tiltak mv.)
@@ -158,6 +159,7 @@ _754 current documents_
 - [endringslov-til-lov-om-avgift-på-utslipp-av-co2](endringslov-til-lov-om-avgift-på-utslipp-av-co2.md) — Lov om oppheving av lov om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen
 - [endringslov-til-lov-om-interkommunale-selskaper](endringslov-til-lov-om-interkommunale-selskaper.md) — Lov om endringar i lov om interkommunale selskaper (møteoffentlegheit, økonomiforvaltning m.m.)
 - [endringslov-til-lov-om-statens-pensjonsfond](endringslov-til-lov-om-statens-pensjonsfond.md) — Lov om endringer i lov om Statens pensjonsfond
+- [endringslov-til-lov-om-statens-pensjonsfond-2026](endringslov-til-lov-om-statens-pensjonsfond-2026.md) — Lov om endringer i lov om Statens pensjonsfond
 - [endringslov-til-lov-om-statens-pensjonskasse-mfl](endringslov-til-lov-om-statens-pensjonskasse-mfl.md) — Lov om endringer i lov om Statens pensjonskasse og enkelte andre lover (ny uførepensjonsordning)
 - [endringslov-til-markedsføringsloven-mv](endringslov-til-markedsføringsloven-mv.md) — Lov om endringer i markedsføringsloven mv. (gjennomføring av direktivet om styrket forbrukervern i det grønne skiftet)
 - [endringslov-til-matloven](endringslov-til-matloven.md) — Lov om endringer i matloven (hjemmel for overtredelsesgebyr ved brudd på forskrift)
@@ -169,6 +171,7 @@ _754 current documents_
 - [endringslov-til-politiloven-og-tvangsfullbyrdelsesloven-m-m](endringslov-til-politiloven-og-tvangsfullbyrdelsesloven-m-m.md) — Lov om endringer i politiloven og tvangsfullbyrdelsesloven m.m. (kjønnsnøytrale betegnelser)
 - [endringslov-til-politiregisterloven-og-grenseloven-mv](endringslov-til-politiregisterloven-og-grenseloven-mv.md) — Lov om endringer i politiregisterloven og grenseloven mv. (testing og utvikling av informasjonssystemer)
 - [endringslov-til-regnskapsloven-mv](endringslov-til-regnskapsloven-mv.md) — Lov om endringer i regnskapsloven mv. (bærekraftsrapportering)
+- [endringslov-til-regnskapsloven-mv-2026](endringslov-til-regnskapsloven-mv-2026.md) — Lov om endringer i regnskapsloven mv. (forenkling)
 - [endringslov-til-reindriftsloven](endringslov-til-reindriftsloven.md) — Lov om endringer i reindriftsloven (tilgjengeliggjøring av reintall og obligatorisk individmerking)
 - [endringslov-til-rettshjelpsloven-mv](endringslov-til-rettshjelpsloven-mv.md) — Lov om endringer i rettshjelpsloven mv. (prioriterte sakstyper for rettshjelp mv.)
 - [endringslov-til-sentralbankloven-m-fl](endringslov-til-sentralbankloven-m-fl.md) — Lov om endringer i sentralbankloven og finansieringsvirksomhetsloven og om opphevelse av valutareguleringsloven og penge- og kredittreguleringsloven
@@ -177,8 +180,11 @@ _754 current documents_
 - [endringslov-til-sjøloven](endringslov-til-sjøloven.md) — Lov om endringer i sjøloven (erstatningsansvar ved transport av farlig gods m.m.)
 - [endringslov-til-skadeserstatningsloven](endringslov-til-skadeserstatningsloven.md) — Lov om endringer i skadeserstatningsloven (inntektstapserstatning til barn – kapitaliseringsrente)
 - [endringslov-til-skatte-og-avgiftslovgivningen-mv](endringslov-til-skatte-og-avgiftslovgivningen-mv.md) — Lov om endringer i skatte- og avgiftslovgivningen mv.
+- [endringslov-til-skattebetalingsloven](endringslov-til-skattebetalingsloven.md) — Lov om endringer i skattebetalingsloven
+- [endringslov-til-skatteforvaltningsloven](endringslov-til-skatteforvaltningsloven.md) — Lov om endringer i skatteforvaltningsloven
 - [endringslov-til-skatteloven](endringslov-til-skatteloven.md) — Lov om endringer i lov 26. mars 1999 nr. 14 om skatt av formue og inntekt
 - [endringslov-til-skatteloven-2](endringslov-til-skatteloven-2.md) — Lov om endringer i lov 26. mars 1999 nr. 14 om skatt av formue og inntekt (skatteloven)
+- [endringslov-til-skatteloven-2026](endringslov-til-skatteloven-2026.md) — Lov om endringer i skatteloven
 - [endringslov-til-skatteloven-3](endringslov-til-skatteloven-3.md) — Lov om endringer i skatteloven
 - [endringslov-til-skatteloven-4](endringslov-til-skatteloven-4.md) — Lov om endringer i skatteloven
 - [endringslov-til-spesialisthelsetjenesteloven-og-pasient-og-brukerrettighetsloven](endringslov-til-spesialisthelsetjenesteloven-og-pasient-og-brukerrettighetsloven.md) — Lov om endringer i spesialisthelsetjenesteloven og pasient- og brukerrettighetsloven (lovfesting av systemet for nye metoder m.m.)
@@ -188,6 +194,7 @@ _754 current documents_
 - [endringslov-til-straffeloven-mv](endringslov-til-straffeloven-mv.md) — Lov om endringer i straffeloven, straffeprosessloven, straffegjennomføringsloven, konfliktrådsloven m.fl. (barn og straff)
 - [endringslov-til-straffeloven-og-legemiddelloven-mv](endringslov-til-straffeloven-og-legemiddelloven-mv.md) — Lov om endringer i straffeloven og legemiddelloven mv. (befatning med mindre mengder narkotika til egen bruk)
 - [endringslov-til-straffeprosessloven](endringslov-til-straffeprosessloven.md) — Lov om endringer i straffeprosessloven
+- [endringslov-til-straffeprosessloven-mv-2026](endringslov-til-straffeprosessloven-mv-2026.md) — Lov om endringer i straffeprosessloven mv. (prosessuelle regler for selvstendig inndragning)
 - [endringslov-til-støtteprosessloven](endringslov-til-støtteprosessloven.md) — Lov om endringer i støtteprosessloven (gjennomføring av revidert prosedyreforordning)
 - [endringslov-til-tobakkskadeloven](endringslov-til-tobakkskadeloven.md) — Lov om endringer i tobakksskadeloven (ulovlig handel med tobakksvarer mv.)
 - [endringslov-til-tobakksskadeloven](endringslov-til-tobakksskadeloven.md) — Lov om endringer i tobakksskadeloven (gjennomføring av direktiv 2014/40/EU og standardiserte tobakkspakninger)
@@ -197,15 +204,21 @@ _754 current documents_
 - [endringslov-til-trygderettsloven-mv](endringslov-til-trygderettsloven-mv.md) — Lov om endringer i trygderettsloven mv. (ankeerklæring til Trygderetten, avgjørelse innen seks måneder mv.)
 - [endringslov-til-utlendingsloven](endringslov-til-utlendingsloven.md) — Lov om endringer i utlendingsloven (partsbegrepet mv. i utlendingssaker)
 - [endringslov-til-utlendingsloven-2](endringslov-til-utlendingsloven-2.md) — Lov om endringer i utlendingsloven (visitasjon og undersøkelse i forbindelse med registrering av søknad om beskyttelse mv.)
+- [endringslov-til-utlendingsloven-2026](endringslov-til-utlendingsloven-2026.md) — Lov om endringer i utlendingsloven (familiegjenforening med barn m.m.)
+- [endringslov-til-utlendingsloven-2026-2](endringslov-til-utlendingsloven-2026-2.md) — Lov om endringer i utlendingsloven (overføring av driften av utlendingsinternatet fra politiet til kriminalomsorgen, restriksjoner under oppholdet mv.)
 - [endringslov-til-utlendingsloven-3](endringslov-til-utlendingsloven-3.md) — Lov om endringer i utlendingsloven (saksbehandlingsregler for kollektiv beskyttelse)
 - [endringslov-til-utlendingsloven-mv](endringslov-til-utlendingsloven-mv.md) — Lov om endringer i utlendingsloven mv. (familieinnvandring m.m.)
 - [endringslov-til-utleveringsloven-m-m](endringslov-til-utleveringsloven-m-m.md) — Lov om endringer i utleveringsloven m.m
 - [endringslov-til-valgloven](endringslov-til-valgloven.md) — Lov om endringer i valgloven (endringer i valgdistriktene)
 - [endringslov-til-veglova-mv-overføring-av-fylkesveiadministrasjon](endringslov-til-veglova-mv-overføring-av-fylkesveiadministrasjon.md) — Lov om endringer i veglova mv. (overføring av fylkesveiadministrasjon)
 - [endringslov-til-vegtrafikkloven-opplæring](endringslov-til-vegtrafikkloven-opplæring.md) — Lov om endringer i vegtrafikkloven (opplæring)
+- [endringslov-til-verdipapirfondloven](endringslov-til-verdipapirfondloven.md) — Lov om endringer i verdipapirfondloven (adgang til å inngå inntektsdelingsavtaler)
+- [endringslov-til-verdipapirhandelloven](endringslov-til-verdipapirhandelloven.md) — Lov om endringer i verdipapirhandelloven (europeiske grønne obligasjoner)
 - [endringslov-til-verdipapirhandelloven-mv](endringslov-til-verdipapirhandelloven-mv.md) — Lov om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak)
+- [endringslov-til-verdipapirhandelloven-mv-2026](endringslov-til-verdipapirhandelloven-mv-2026.md) — Lov om endringer i verdipapirhandelloven mv. (lettelser i prospekt- og verdipapirregelverket)
 - [endringslov-til-verdipapirhandelloven-og-pakkereiseloven](endringslov-til-verdipapirhandelloven-og-pakkereiseloven.md) — Lov om endringer i verdipapirhandelloven (forskriftshjemmel om tilbudsprisen ved pliktig tilbud) og lov om endringer i pakkereiseloven (forskriftshjemmel om forlengelse av frist for tilbakebetaling)
 - [endringslov-til-yrkestransportloven-mv](endringslov-til-yrkestransportloven-mv.md) — Lov om endringer i yrkestransportloven mv. (drosjetilbud, internkontroll, kontrollutrustning og tilknytning til sentral)
+- [endringslov-til-åndsverkloven-mv](endringslov-til-åndsverkloven-mv.md) — Lov om endringer i åndsverkloven mv. (gjennomføring av nett- og videresendingsdirektivet og digitalmarkedsdirektivet)
 - [energiloven-enl](energiloven-enl.md) — Lov om produksjon, omforming, overføring, omsetning, fordeling og bruk av energi m.m. (energiloven)
 - [enhetsregisterloven](enhetsregisterloven.md) — Lov om Enhetsregisteret (enhetsregisterloven)
 - [eos-kontrolloven](eos-kontrolloven.md) — Lov om kontroll med etterretnings-, overvåkings- og sikkerhetstjeneste (EOS-kontrolloven)

@@ -2,6 +2,16 @@
   "doc_id": "nl-20211222-161",
   "events": [
     {
+      "commit": "77c9bf4",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 2,
+      "subject": "update(lov): lov-om-offentliggjøring-av-bærekraftsinformasjon-i-finanssektoren-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a99ab2c",
       "date": "2026-07-30",
       "from_path": null,

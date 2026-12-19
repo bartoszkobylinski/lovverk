@@ -9,6 +9,11 @@ source_license: "NLOD 2.0"
 
 _4 events; doc_id `nl-20260612-028`._
 
+## 2026-12-19 — Content updated
+Lines: +6 -4.
+Subject: `update(lov): endringslov-til-straffeloven`
+Commit: `a188eac`.
+
 ## 2026-10-13 — Content updated
 Lines: +5 -7.
 Subject: `update(lov): endringslov-til-straffeloven`
@@ -23,8 +28,3 @@ Commit: `9059bde`.
 Lines: +55 -0.
 Subject: `add(lov): endringslov-til-straffeloven`
 Commit: `f3f1814`.
-
-## 2026-05-04 — Content updated
-Lines: +0 -32.
-Subject: `sync: 2 new, 20 changed, 30 renamed, 373 removed`
-Commit: `5511aa4`.

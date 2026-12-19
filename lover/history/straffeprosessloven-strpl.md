@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # straffeprosessloven-strpl — Change history
 
-_11 events; doc_id `nl-19810522-025`._
+_12 events; doc_id `nl-19810522-025`._
+
+## 2026-12-19 — Content updated
+Lines: +23 -23.
+Subject: `update(lov): straffeprosessloven-strpl`
+Commit: `b05d507`.
 
 ## 2026-10-01 — Content updated
 Lines: +218 -201.

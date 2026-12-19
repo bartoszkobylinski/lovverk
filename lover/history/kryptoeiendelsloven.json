@@ -2,6 +2,16 @@
   "doc_id": "nl-20250527-020",
   "events": [
     {
+      "commit": "51ef447",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 2,
+      "subject": "update(lov): kryptoeiendelsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "10d8b62",
       "date": "2026-06-20",
       "from_path": null,

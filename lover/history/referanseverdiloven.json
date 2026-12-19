@@ -2,6 +2,16 @@
   "doc_id": "nl-20151204-095",
   "events": [
     {
+      "commit": "a41a487",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "subject": "update(lov): referanseverdiloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "34c8c3f",
       "date": "2026-06-20",
       "from_path": null,

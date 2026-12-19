@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-offentliggjøring-av-bærekraftsinformasjon-i-finanssektoren-mv — Change history
 
-_4 events; doc_id `nl-20211222-161`._
+_5 events; doc_id `nl-20211222-161`._
+
+## 2026-12-19 — Content updated
+Lines: +8 -2.
+Subject: `update(lov): lov-om-offentliggjøring-av-bærekraftsinformasjon-i-finanssektoren-mv`
+Commit: `77c9bf4`.
 
 ## 2026-07-30 — Content updated
 Lines: +3 -3.

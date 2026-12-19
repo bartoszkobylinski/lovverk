@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endr-i-cbam-forskriften — Change history
 
-_1 events; doc_id `sf-20261216-2913`._
+_2 events; doc_id `sf-20261216-2913`._
+
+## 2026-12-19 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): endr-i-cbam-forskriften`
+Commit: `5bb0fbf`.
 
 ## 2026-12-18 — Added to corpus
 Lines: +33 -0.

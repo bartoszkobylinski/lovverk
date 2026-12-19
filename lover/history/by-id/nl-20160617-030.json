@@ -2,6 +2,17 @@
   "doc_id": "nl-20160617-030",
   "events": [
     {
+      "commit": "d58ed6c",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 2,
+      "path": "lover/lov-om-eøs-finanstilsyn.md",
+      "subject": "update(lov): lov-om-eøs-finanstilsyn",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "de81860",
       "date": "2026-12-03",
       "from_path": null,

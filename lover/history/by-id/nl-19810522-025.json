@@ -1,0 +1,138 @@
+{
+  "doc_id": "nl-19810522-025",
+  "events": [
+    {
+      "commit": "b05d507",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 23,
+      "lines_removed": 23,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "update(lov): straffeprosessloven-strpl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "cb95e0d",
+      "date": "2026-10-01",
+      "from_path": null,
+      "lines_added": 218,
+      "lines_removed": 201,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "update(lov): straffeprosessloven-strpl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "42da7cc",
+      "date": "2026-09-19",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "update(lov): straffeprosessloven-strpl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "45f6ee5",
+      "date": "2026-09-15",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "update(lov): straffeprosessloven-strpl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 35,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "80483aa",
+      "date": "2026-06-24",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "update(lov): straffeprosessloven-strpl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "191eace",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 28,
+      "lines_removed": 22,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "update(lov): straffeprosessloven-strpl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "91085d0",
+      "date": "2026-06-13",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "update(lov): straffeprosessloven-strpl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "6bbde93",
+      "date": "2026-05-08",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "update(lov): straffeprosessloven-strpl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-19810522-025.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/straffeprosessloven-strpl.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/straffeprosessloven-strpl.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 5157,
+      "lines_removed": 0,
+      "path": "lover/nl-19810522-025.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -2,6 +2,16 @@
   "doc_id": "nl-19980717-056",
   "events": [
     {
+      "commit": "acc132b",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 19,
+      "subject": "update(lov): regnskapsloven-rskl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a5c2699",
       "date": "2026-09-09",
       "from_path": null,

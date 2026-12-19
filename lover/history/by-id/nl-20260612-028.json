@@ -1,0 +1,50 @@
+{
+  "doc_id": "nl-20260612-028",
+  "events": [
+    {
+      "commit": "a188eac",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 4,
+      "path": "lover/endringslov-til-straffeloven.md",
+      "subject": "update(lov): endringslov-til-straffeloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "d779359",
+      "date": "2026-10-13",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 7,
+      "path": "lover/endringslov-til-straffeloven.md",
+      "subject": "update(lov): endringslov-til-straffeloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "9059bde",
+      "date": "2026-06-16",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/endringslov-til-straffeloven.md",
+      "subject": "update(lov): endringslov-til-straffeloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "f3f1814",
+      "date": "2026-06-13",
+      "from_path": null,
+      "lines_added": 55,
+      "lines_removed": 0,
+      "path": "lover/endringslov-til-straffeloven.md",
+      "subject": "add(lov): endringslov-til-straffeloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

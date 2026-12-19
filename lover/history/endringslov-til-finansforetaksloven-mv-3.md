@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-finansforetaksloven-mv-3 — Change history
 
-_6 events; doc_id `nl-20260619-040`._
+_7 events; doc_id `nl-20260619-040`._
+
+## 2026-12-19 — Content updated
+Lines: +21 -2.
+Subject: `update(lov): endringslov-til-finansforetaksloven-mv-3`
+Commit: `93f30c4`.
 
 ## 2026-10-13 — Content updated
 Lines: +7 -8.

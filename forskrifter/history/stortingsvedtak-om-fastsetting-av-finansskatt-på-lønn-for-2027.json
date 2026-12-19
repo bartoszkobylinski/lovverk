@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2924",
+  "events": [
+    {
+      "commit": "6f8f0b5",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 11,
+      "lines_removed": 13,
+      "subject": "add(forskrift): stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2027"
+}

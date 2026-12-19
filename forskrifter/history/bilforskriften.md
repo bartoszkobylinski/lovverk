@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # bilforskriften — Change history
 
-_13 events; doc_id `sf-20220628-1233`._
+_14 events; doc_id `sf-20220628-1233`._
+
+## 2026-12-19 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): bilforskriften`
+Commit: `9a82fd0`.
 
 ## 2026-12-18 — Content updated
 Lines: +3 -3.

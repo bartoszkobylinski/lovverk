@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # referanseverdiloven — Change history
 
-_4 events; doc_id `nl-20151204-095`._
+_5 events; doc_id `nl-20151204-095`._
+
+## 2026-12-19 — Content updated
+Lines: +6 -6.
+Subject: `update(lov): referanseverdiloven`
+Commit: `a41a487`.
 
 ## 2026-06-20 — Content updated
 Lines: +4 -4.

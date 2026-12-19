@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261218-086",
+  "events": [
+    {
+      "commit": "ebfb023",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 41,
+      "lines_removed": 0,
+      "subject": "add(lov): endringslov-til-lov-om-statens-pensjonsfond-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endringslov-til-lov-om-statens-pensjonsfond-2026"
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-kollektiv-forvaltning-av-opphavsrett-mv — Change history
 
-_3 events; doc_id `nl-20210528-049`._
+_4 events; doc_id `nl-20210528-049`._
+
+## 2026-12-19 — Content updated
+Lines: +12 -2.
+Subject: `update(lov): lov-om-kollektiv-forvaltning-av-opphavsrett-mv`
+Commit: `f2035a3`.
 
 ## 2026-04-29 — Content updated
 Lines: +3 -1.

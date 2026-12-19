@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # foretaksregisterloven — Change history
 
-_6 events; doc_id `nl-20250620-106`._
+_7 events; doc_id `nl-20250620-106`._
+
+## 2026-12-19 — Content updated
+Lines: +6 -2.
+Subject: `update(lov): foretaksregisterloven`
+Commit: `fcdaece`.
 
 ## 2026-07-01 — Content updated
 Lines: +3 -3.

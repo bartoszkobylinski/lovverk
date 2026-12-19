@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2947",
+  "events": [
+    {
+      "commit": "0818745",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 42,
+      "lines_removed": 0,
+      "subject": "add(forskrift): stortingsvedtak-om-omregistreringsavgift-for-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "stortingsvedtak-om-omregistreringsavgift-for-2027"
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-politiregisterloven-og-grenseloven-mv — Change history
 
-_5 events; doc_id `nl-20260619-046`._
+_6 events; doc_id `nl-20260619-046`._
+
+## 2026-12-19 — Content updated
+Lines: +3 -2.
+Subject: `update(lov): endringslov-til-politiregisterloven-og-grenseloven-mv`
+Commit: `f618735`.
 
 ## 2026-10-13 — Content updated
 Lines: +11 -16.

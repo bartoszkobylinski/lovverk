@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261218-087",
+  "events": [
+    {
+      "commit": "8a38fd2",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 201,
+      "lines_removed": 0,
+      "subject": "add(lov): endringslov-til-skatteloven-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endringslov-til-skatteloven-2026"
+}

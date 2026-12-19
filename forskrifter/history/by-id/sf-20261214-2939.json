@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2939",
+  "events": [
+    {
+      "commit": "41fd66f",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 31,
+      "lines_removed": 0,
+      "path": "forskrifter/stortingsvedtak-om-flypassasjeravgift-for-2027.md",
+      "subject": "add(forskrift): stortingsvedtak-om-flypassasjeravgift-for-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

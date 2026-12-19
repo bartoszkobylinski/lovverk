@@ -2,6 +2,16 @@
   "doc_id": "nl-20260619-040",
   "events": [
     {
+      "commit": "93f30c4",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 21,
+      "lines_removed": 2,
+      "subject": "update(lov): endringslov-til-finansforetaksloven-mv-3",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "1d61c48",
       "date": "2026-10-13",
       "from_path": null,

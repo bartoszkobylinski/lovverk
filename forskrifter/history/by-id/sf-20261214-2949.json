@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2949",
+  "events": [
+    {
+      "commit": "d08d432",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 51,
+      "lines_removed": 0,
+      "path": "forskrifter/stortingsvedtak-om-avgift-på-trafikkforsikringer-for-2027.md",
+      "subject": "add(forskrift): stortingsvedtak-om-avgift-på-trafikkforsikringer-for-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,94 @@
+{
+  "doc_id": "nl-20050617-067",
+  "events": [
+    {
+      "commit": "9dbd8c8",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 23,
+      "lines_removed": 15,
+      "path": "lover/skattebetalingsloven-sktbl.md",
+      "subject": "update(lov): skattebetalingsloven-sktbl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "dc07098",
+      "date": "2026-10-31",
+      "from_path": null,
+      "lines_added": 19,
+      "lines_removed": 19,
+      "path": "lover/skattebetalingsloven-sktbl.md",
+      "subject": "update(lov): skattebetalingsloven-sktbl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "path": "lover/skattebetalingsloven-sktbl.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "e1aab4d",
+      "date": "2026-06-23",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 5,
+      "path": "lover/skattebetalingsloven-sktbl.md",
+      "subject": "update(lov): skattebetalingsloven-sktbl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "5509a71",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 27,
+      "lines_removed": 13,
+      "path": "lover/skattebetalingsloven-sktbl.md",
+      "subject": "update(lov): skattebetalingsloven-sktbl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/skattebetalingsloven-sktbl.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-20050617-067.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/skattebetalingsloven-sktbl.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/skattebetalingsloven-sktbl.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 1297,
+      "lines_removed": 0,
+      "path": "lover/nl-20050617-067.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

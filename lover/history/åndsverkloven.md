@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # åndsverkloven — Change history
 
-_3 events; doc_id `nl-20180615-040`._
+_4 events; doc_id `nl-20180615-040`._
+
+## 2026-12-19 — Content updated
+Lines: +98 -12.
+Subject: `update(lov): åndsverkloven`
+Commit: `6a09432`.
 
 ## 2026-04-29 — Content updated
 Lines: +14 -1.

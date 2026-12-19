@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # utlendingsloven-utlendl — Change history
 
-_14 events; doc_id `nl-20080515-035`._
+_15 events; doc_id `nl-20080515-035`._
+
+## 2026-12-19 — Content updated
+Lines: +78 -40.
+Subject: `update(lov): utlendingsloven-utlendl`
+Commit: `e9dddeb`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

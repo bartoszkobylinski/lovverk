@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # universitets-og-høyskoleloven — Change history
 
-_7 events; doc_id `nl-20240308-009`._
+_8 events; doc_id `nl-20240308-009`._
+
+## 2026-12-19 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): universitets-og-høyskoleloven`
+Commit: `90d056a`.
 
 ## 2026-08-01 — Content updated
 Lines: +20 -20.

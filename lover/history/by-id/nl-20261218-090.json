@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261218-090",
+  "events": [
+    {
+      "commit": "6a287e9",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 52,
+      "lines_removed": 0,
+      "path": "lover/endringslov-til-utlendingsloven-2026-2.md",
+      "subject": "add(lov): endringslov-til-utlendingsloven-2026-2",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

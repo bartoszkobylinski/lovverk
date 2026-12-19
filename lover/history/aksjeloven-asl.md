@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # aksjeloven-asl — Change history
 
-_6 events; doc_id `nl-19970613-044`._
+_7 events; doc_id `nl-19970613-044`._
+
+## 2026-12-19 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): aksjeloven-asl`
+Commit: `dc30419`.
 
 ## 2026-11-17 — Content updated
 Lines: +7 -7.

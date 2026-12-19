@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2925",
+  "events": [
+    {
+      "commit": "d0f6b4c",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "subject": "add(forskrift): stortingsvedtak-om-produktavgift-til-folketrygden-for-fiskeri-hval-og-selfangstnæringene-for-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "stortingsvedtak-om-produktavgift-til-folketrygden-for-fiskeri-hval-og-selfangstnæringene-for-2027"
+}

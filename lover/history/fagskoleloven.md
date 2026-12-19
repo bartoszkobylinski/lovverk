@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # fagskoleloven — Change history
 
-_3 events; doc_id `nl-20180608-028`._
+_4 events; doc_id `nl-20180608-028`._
+
+## 2026-12-19 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): fagskoleloven`
+Commit: `7fd82e3`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

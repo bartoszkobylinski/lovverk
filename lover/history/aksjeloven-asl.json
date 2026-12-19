@@ -2,6 +2,16 @@
   "doc_id": "nl-19970613-044",
   "events": [
     {
+      "commit": "dc30419",
+      "date": "2026-12-19",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(lov): aksjeloven-asl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "55cf88f",
       "date": "2026-11-17",
       "from_path": null,

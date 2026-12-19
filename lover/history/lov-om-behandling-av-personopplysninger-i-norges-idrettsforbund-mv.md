@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-behandling-av-personopplysninger-i-norges-idrettsforbund-mv — Change history
 
-_3 events; doc_id `nl-20250620-095`._
+_4 events; doc_id `nl-20250620-095`._
+
+## 2026-12-19 — Content updated
+Lines: +4 -2.
+Subject: `update(lov): lov-om-behandling-av-personopplysninger-i-norges-idrettsforbund-mv`
+Commit: `6ecc610`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

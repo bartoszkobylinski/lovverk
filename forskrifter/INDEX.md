@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Sentrale forskrifter
 
-_5276 current documents_
+_5307 current documents_
 
 - [12-pax-forskriften](12-pax-forskriften.md) — Forskrift om fartøy under 24 meter som fører 12 eller færre passasjerer
 - [a-kriminformasjonsforskriften](a-kriminformasjonsforskriften.md) — Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)
@@ -1282,7 +1282,6 @@ _5276 current documents_
 - [endr-i-anskaffelsesforskriften](endr-i-anskaffelsesforskriften.md) — Forskrift om endring i forskrift om offentlige anskaffelser
 - [endr-i-avfallsforskriften](endr-i-avfallsforskriften.md) — Forskrift om endring i avfallsforskriften kapittel 1, 4, 5, 6, 7, 7A, 7B og 14 (indeksregulering av gebyrsatser)
 - [endr-i-avfallsforskriften-2026](endr-i-avfallsforskriften-2026.md) — Forskrift om endring i forskrift om gjenvinning og behandling av avfall (avfallsforskriften)
-- [endr-i-bilforskriften-2026](endr-i-bilforskriften-2026.md) — Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil
 - [endr-i-bilforskriften-2026-12-16](endr-i-bilforskriften-2026-12-16.md) — Forskrift om endring i forskrift om godkjenning av bil og tilhenger til bil
 - [endr-i-blåreseptforskriften-2026-12-09](endr-i-blåreseptforskriften-2026-12-09.md) — Forskrift om endring i forskrift om stønad til dekning av utgifter til viktige legemidler mv. (blåreseptforskriften)
 - [endr-i-byggesaksforskriften-sak-10](endr-i-byggesaksforskriften-sak-10.md) — Forskrift om endring i forskrift om byggesak (byggesaksforskriften)
@@ -4988,7 +4987,6 @@ _5276 current documents_
 - [statutter-for-krigskorset](statutter-for-krigskorset.md) — Statutter for krigskorset
 - [stortingets-forretningsorden](stortingets-forretningsorden.md) — Stortingets forretningsorden
 - [stortingets-regler-om-dokumentinnsyn](stortingets-regler-om-dokumentinnsyn.md) — Stortingets regler om dokumentinnsyn
-- [stortingets-skattevedtak-2017](stortingets-skattevedtak-2017.md) — Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2017 (Stortingets skattevedtak)
 - [stortingets-skattevedtak-2018](stortingets-skattevedtak-2018.md) — Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2018 (Stortingets skattevedtak)
 - [stortingets-skattevedtak-2019](stortingets-skattevedtak-2019.md) — Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2019 (Stortingets skattevedtak)
 - [stortingets-skattevedtak-2020](stortingets-skattevedtak-2020.md) — Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2020 (Stortingets skattevedtak)
@@ -4998,49 +4996,82 @@ _5276 current documents_
 - [stortingets-skattevedtak-2024](stortingets-skattevedtak-2024.md) — Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2024 (Stortingets skattevedtak)
 - [stortingets-skattevedtak-2025](stortingets-skattevedtak-2025.md) — Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2025 (Stortingets skattevedtak)
 - [stortingets-skattevedtak-2026](stortingets-skattevedtak-2026.md) — Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2026 (Stortingets skattevedtak)
+- [stortingets-skattevedtak-2027](stortingets-skattevedtak-2027.md) — Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2027 (Stortingets skattevedtak)
 - [stortingsvedtak-om-avgift-av-kol-som-blir-utført-frå-svalbard-for-budsjetterminen-2026](stortingsvedtak-om-avgift-av-kol-som-blir-utført-frå-svalbard-for-budsjetterminen-2026.md) — Stortingsvedtak om avgift av kol som blir utført frå Svalbard, for budsjetterminen 2026
 - [stortingsvedtak-om-avgift-på-alkohol-for-2026](stortingsvedtak-om-avgift-på-alkohol-for-2026.md) — Stortingsvedtak om avgift på alkohol for 2026
+- [stortingsvedtak-om-avgift-på-alkohol-for-2027](stortingsvedtak-om-avgift-på-alkohol-for-2027.md) — Stortingsvedtak om avgift på alkohol for 2027
 - [stortingsvedtak-om-avgift-på-avfallsforbrenning-for-2026](stortingsvedtak-om-avgift-på-avfallsforbrenning-for-2026.md) — Stortingsvedtak om avgift på avfallsforbrenning for 2026
+- [stortingsvedtak-om-avgift-på-avfallsforbrenning-for-2027](stortingsvedtak-om-avgift-på-avfallsforbrenning-for-2027.md) — Stortingsvedtak om avgift på avfallsforbrenning for 2027
 - [stortingsvedtak-om-avgift-på-elektrisk-kraft-for-2026](stortingsvedtak-om-avgift-på-elektrisk-kraft-for-2026.md) — Stortingsvedtak om avgift på elektrisk kraft for 2026
+- [stortingsvedtak-om-avgift-på-elektrisk-kraft-for-2027](stortingsvedtak-om-avgift-på-elektrisk-kraft-for-2027.md) — Stortingsvedtak om avgift på elektrisk kraft for 2027
 - [stortingsvedtak-om-avgift-på-hfk-og-pfk-for-2026](stortingsvedtak-om-avgift-på-hfk-og-pfk-for-2026.md) — Stortingsvedtak om avgift på HFK og PFK for 2026
+- [stortingsvedtak-om-avgift-på-hfk-og-pfk-for-2027](stortingsvedtak-om-avgift-på-hfk-og-pfk-for-2027.md) — Stortingsvedtak om avgift på HFK og PFK for 2027
 - [stortingsvedtak-om-avgift-på-nox-for-2026](stortingsvedtak-om-avgift-på-nox-for-2026.md) — Stortingsvedtak om avgift på NOX for 2026
+- [stortingsvedtak-om-avgift-på-nox-for-2027](stortingsvedtak-om-avgift-på-nox-for-2027.md) — Stortingsvedtak om avgift på NOx for 2027
 - [stortingsvedtak-om-avgift-på-oppdrettsfisk-for-2026](stortingsvedtak-om-avgift-på-oppdrettsfisk-for-2026.md) — Stortingsvedtak om avgift på oppdrettsfisk for 2026
+- [stortingsvedtak-om-avgift-på-oppdrettsfisk-for-2027](stortingsvedtak-om-avgift-på-oppdrettsfisk-for-2027.md) — Stortingsvedtak om avgift på oppdrettsfisk for 2027
 - [stortingsvedtak-om-avgift-på-sf6-for-2026](stortingsvedtak-om-avgift-på-sf6-for-2026.md) — Stortingsvedtak om avgift på SF6 for 2026
+- [stortingsvedtak-om-avgift-på-sf6-for-2027](stortingsvedtak-om-avgift-på-sf6-for-2027.md) — Stortingsvedtak om avgift på SF6 for 2027
 - [stortingsvedtak-om-avgift-på-smøreolje-mv-for-2026](stortingsvedtak-om-avgift-på-smøreolje-mv-for-2026.md) — Stortingsvedtak om avgift på smøreolje mv. for 2026
+- [stortingsvedtak-om-avgift-på-smøreolje-mv-for-2027](stortingsvedtak-om-avgift-på-smøreolje-mv-for-2027.md) — Stortingsvedtak om avgift på smøreolje mv. for 2027
 - [stortingsvedtak-om-avgift-på-sukker-mv-for-2026](stortingsvedtak-om-avgift-på-sukker-mv-for-2026.md) — Stortingsvedtak om avgift på sukker mv. for 2026
+- [stortingsvedtak-om-avgift-på-sukker-mv-for-2027](stortingsvedtak-om-avgift-på-sukker-mv-for-2027.md) — Stortingsvedtak om avgift på sukker mv. for 2027
+- [stortingsvedtak-om-avgift-på-tobakk-mv-for-2027](stortingsvedtak-om-avgift-på-tobakk-mv-for-2027.md) — Stortingsvedtak om avgift på tobakk mv. for 2027
 - [stortingsvedtak-om-avgift-på-tobakksvarer-mv-for-2026](stortingsvedtak-om-avgift-på-tobakksvarer-mv-for-2026.md) — Stortingsvedtak om avgift på tobakksvarer mv. for 2026
 - [stortingsvedtak-om-avgift-på-trafikkforsikringer-for-2026](stortingsvedtak-om-avgift-på-trafikkforsikringer-for-2026.md) — Stortingsvedtak om avgift på trafikkforsikringer for 2026
+- [stortingsvedtak-om-avgift-på-trafikkforsikringer-for-2027](stortingsvedtak-om-avgift-på-trafikkforsikringer-for-2027.md) — Stortingsvedtak om avgift på trafikkforsikringer for 2027
+- [stortingsvedtak-om-avgift-på-tunge-kjøretøy-for-2027](stortingsvedtak-om-avgift-på-tunge-kjøretøy-for-2027.md) — Stortingsvedtak om avgift på tunge kjøretøy for 2027
 - [stortingsvedtak-om-avgift-på-undersjøisk-utnyttelse-mv-av-kalkstein-for-2026](stortingsvedtak-om-avgift-på-undersjøisk-utnyttelse-mv-av-kalkstein-for-2026.md) — Stortingsvedtak om avgift på undersjøisk utnyttelse mv. av kalkstein for 2026
+- [stortingsvedtak-om-avgift-på-undersjøisk-utnyttelse-mv-av-kalkstein-for-2027](stortingsvedtak-om-avgift-på-undersjøisk-utnyttelse-mv-av-kalkstein-for-2027.md) — Stortingsvedtak om avgift på undersjøisk utnyttelse mv. av kalkstein for 2027
 - [stortingsvedtak-om-avgift-på-viltlevende-marine-ressurser-for-2026](stortingsvedtak-om-avgift-på-viltlevende-marine-ressurser-for-2026.md) — Stortingsvedtak om avgift på viltlevende marine ressurser for 2026
+- [stortingsvedtak-om-avgift-på-viltlevende-marine-ressurser-for-2027](stortingsvedtak-om-avgift-på-viltlevende-marine-ressurser-for-2027.md) — Stortingsvedtak om avgift på viltlevende marine ressurser for 2027
 - [stortingsvedtak-om-avgift-på-vindkraft-for-2026](stortingsvedtak-om-avgift-på-vindkraft-for-2026.md) — Stortingsvedtak om avgift på vindkraft for 2026
+- [stortingsvedtak-om-avgift-på-vindkraft-for-2027](stortingsvedtak-om-avgift-på-vindkraft-for-2027.md) — Stortingsvedtak om avgift på vindkraft for 2027
 - [stortingsvedtak-om-avgifter-på-drikkevareemballasje-for-2026](stortingsvedtak-om-avgifter-på-drikkevareemballasje-for-2026.md) — Stortingsvedtak om avgifter på drikkevareemballasje for 2026
+- [stortingsvedtak-om-avgifter-på-drikkevareemballasje-for-2027](stortingsvedtak-om-avgifter-på-drikkevareemballasje-for-2027.md) — Stortingsvedtak om avgifter på drikkevareemballasje for 2027
+- [stortingsvedtak-om-co2-avgift-i-petroleumsvirksomheten-for-2027](stortingsvedtak-om-co2-avgift-i-petroleumsvirksomheten-for-2027.md) — Stortingsvedtak om CO2-avgift i petroleumsvirksomheten for 2027
 - [stortingsvedtak-om-co2-avgift-i-petroleumsvirksomheten-på-kontinentalsokkelen-for-2026](stortingsvedtak-om-co2-avgift-i-petroleumsvirksomheten-på-kontinentalsokkelen-for-2026.md) — Stortingsvedtak om CO2-avgift i petroleumsvirksomheten på kontinentalsokkelen for 2026
 - [stortingsvedtak-om-co2-avgift-på-mineralske-produkter-for-2026](stortingsvedtak-om-co2-avgift-på-mineralske-produkter-for-2026.md) — Stortingsvedtak om CO2-avgift på mineralske produkter for 2026
+- [stortingsvedtak-om-co2-avgift-på-mineralske-produkter-for-2027](stortingsvedtak-om-co2-avgift-på-mineralske-produkter-for-2027.md) — Stortingsvedtak om CO2-avgift på mineralske produkter for 2027
 - [stortingsvedtak-om-dokumentavgift-for-2026](stortingsvedtak-om-dokumentavgift-for-2026.md) — Stortingsvedtak om dokumentavgift for 2026
+- [stortingsvedtak-om-dokumentavgift-for-2027](stortingsvedtak-om-dokumentavgift-for-2027.md) — Stortingsvedtak om dokumentavgift for 2027
 - [stortingsvedtak-om-engangsavgift-på-motorvogner-mv-for-2026](stortingsvedtak-om-engangsavgift-på-motorvogner-mv-for-2026.md) — Stortingsvedtak om engangsavgift på motorvogner mv. for 2026
+- [stortingsvedtak-om-engangsavgift-på-motorvogner-mv-for-2027](stortingsvedtak-om-engangsavgift-på-motorvogner-mv-for-2027.md) — Stortingsvedtak om engangsavgift på motorvogner mv. for 2027
 - [stortingsvedtak-om-fastsetting-av-avgifter-mv-til-folketrygden-for-2026](stortingsvedtak-om-fastsetting-av-avgifter-mv-til-folketrygden-for-2026.md) — Stortingsvedtak om fastsetting av avgifter mv. til folketrygden for 2026
+- [stortingsvedtak-om-fastsetting-av-avgifter-mv-til-folketrygden-for-2027](stortingsvedtak-om-fastsetting-av-avgifter-mv-til-folketrygden-for-2027.md) — Stortingsvedtak om fastsetting av avgifter mv. til folketrygden for 2027
 - [stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2022](stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2022.md) — Stortingsvedtak om fastsetting av finansskatt på lønn for 2022
 - [stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2023](stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2023.md) — Stortingsvedtak om fastsetting av finansskatt på lønn for 2023
 - [stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2024](stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2024.md) — Stortingsvedtak om fastsetting av finansskatt på lønn for 2024
 - [stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2025](stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2025.md) — Stortingsvedtak om fastsetting av finansskatt på lønn for 2025
 - [stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2026](stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2026.md) — Stortingsvedtak om fastsetting av finansskatt på lønn for 2026
+- [stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2027](stortingsvedtak-om-fastsetting-av-finansskatt-på-lønn-for-2027.md) — Stortingsvedtak om fastsetting av finansskatt på lønn for 2027
 - [stortingsvedtak-om-flypassasjeravgift-for-2026](stortingsvedtak-om-flypassasjeravgift-for-2026.md) — Stortingsvedtak om flypassasjeravgift for 2026
+- [stortingsvedtak-om-flypassasjeravgift-for-2027](stortingsvedtak-om-flypassasjeravgift-for-2027.md) — Stortingsvedtak om flypassasjeravgift for 2027
 - [stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2022](stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2022.md) — Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2022
 - [stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2023](stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2023.md) — Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2023
 - [stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2024](stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2024.md) — Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2024
 - [stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2025](stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2025.md) — Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2025
 - [stortingsvedtak-om-frekvens-og-nummeravgift-for-2026](stortingsvedtak-om-frekvens-og-nummeravgift-for-2026.md) — Stortingsvedtak om frekvens- og nummeravgift for 2026
+- [stortingsvedtak-om-frekvens-og-nummeravgift-for-2027](stortingsvedtak-om-frekvens-og-nummeravgift-for-2027.md) — Stortingsvedtak om frekvens- og nummeravgift for 2027
 - [stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser](stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser.md) — Stortingsvedtak om inntekter ved tildeling av tillatelser
 - [stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser-for-2026](stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser-for-2026.md) — Stortingsvedtak om inntekter ved tildeling av tillatelser for 2026
 - [stortingsvedtak-om-merverdiavgift-for-2026](stortingsvedtak-om-merverdiavgift-for-2026.md) — Stortingsvedtak om merverdiavgift for 2026
+- [stortingsvedtak-om-merverdiavgift-for-2027](stortingsvedtak-om-merverdiavgift-for-2027.md) — Stortingsvedtak om merverdiavgift for 2027
 - [stortingsvedtak-om-miljøavgift-på-plantevernmidler-for-2026](stortingsvedtak-om-miljøavgift-på-plantevernmidler-for-2026.md) — Stortingsvedtak om miljøavgift på plantevernmidler for 2026
+- [stortingsvedtak-om-miljøavgift-på-plantevernmidler-for-2027](stortingsvedtak-om-miljøavgift-på-plantevernmidler-for-2027.md) — Stortingsvedtak om miljøavgift på plantevernmidler for 2027
 - [stortingsvedtak-om-omregistreringsavgift-for-2026](stortingsvedtak-om-omregistreringsavgift-for-2026.md) — Stortingsvedtak om omregistreringsavgift for 2026
+- [stortingsvedtak-om-omregistreringsavgift-for-2027](stortingsvedtak-om-omregistreringsavgift-for-2027.md) — Stortingsvedtak om omregistreringsavgift for 2027
 - [stortingsvedtak-om-produktavgift-til-folketrygden-for-fiskeri-hval-og-selfangstnæringene-for-2026](stortingsvedtak-om-produktavgift-til-folketrygden-for-fiskeri-hval-og-selfangstnæringene-for-2026.md) — Stortingsvedtak om produktavgift til folketrygden for fiskeri-, hval- og selfangstnæringene for 2026
+- [stortingsvedtak-om-produktavgift-til-folketrygden-for-fiskeri-hval-og-selfangstnæringene-for-2027](stortingsvedtak-om-produktavgift-til-folketrygden-for-fiskeri-hval-og-selfangstnæringene-for-2027.md) — Stortingsvedtak om produktavgift til folketrygden for fiskeri-, hval- og selfangstnæringene for 2027
 - [stortingsvedtak-om-svovelavgift-for-2026](stortingsvedtak-om-svovelavgift-for-2026.md) — Stortingsvedtak om svovelavgift for 2026
+- [stortingsvedtak-om-svovelavgift-for-2027](stortingsvedtak-om-svovelavgift-for-2027.md) — Stortingsvedtak om svovelavgift for 2027
 - [stortingsvedtak-om-tillegg-i-skatt-på-grunnrenteinntekt-i-kraftforetak-for-inntektsåret-2022](stortingsvedtak-om-tillegg-i-skatt-på-grunnrenteinntekt-i-kraftforetak-for-inntektsåret-2022.md) — Stortingsvedtak om tillegg i skatt på grunnrenteinntekt i kraftforetak for inntektsåret 2022
 - [stortingsvedtak-om-tollavgift-for-2024](stortingsvedtak-om-tollavgift-for-2024.md) — Stortingsvedtak om tollavgift for 2024
 - [stortingsvedtak-om-tollavgift-for-2026](stortingsvedtak-om-tollavgift-for-2026.md) — Stortingsvedtak om tollavgift for 2026
+- [stortingsvedtak-om-tollavgift-for-2027](stortingsvedtak-om-tollavgift-for-2027.md) — Stortingsvedtak om tollavgift for 2027
+- [stortingsvedtak-om-vederlag-knyttet-til-mineraler-for-2027](stortingsvedtak-om-vederlag-knyttet-til-mineraler-for-2027.md) — Stortingsvedtak om vederlag knyttet til mineraler for 2027
 - [stortingsvedtak-om-veibruksavgift-på-drivstoff-for-2026](stortingsvedtak-om-veibruksavgift-på-drivstoff-for-2026.md) — Stortingsvedtak om veibruksavgift på drivstoff for 2026
+- [stortingsvedtak-om-veibruksavgift-på-drivstoff-for-2027](stortingsvedtak-om-veibruksavgift-på-drivstoff-for-2027.md) — Stortingsvedtak om veibruksavgift på drivstoff for 2027
 - [stortingsvedtak-om-vektårsavgift-for-2026](stortingsvedtak-om-vektårsavgift-for-2026.md) — Stortingsvedtak om vektårsavgift for 2026
 - [stortingsvedtak-om-årsavgift-knyttet-til-mineraler-for-2026](stortingsvedtak-om-årsavgift-knyttet-til-mineraler-for-2026.md) — Stortingsvedtak om årsavgift knyttet til mineraler for 2026
 - [storulykkeforskriften](storulykkeforskriften.md) — Forskrift om tiltak for å forebygge og begrense konsekvensene av storulykker i virksomheter der farlige kjemikalier forekommer (storulykkeforskriften)
