@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "52773fa07b4e8e4092d0b9b3244de67bb707168d7e495d46cd669f516569c38d"
+xml_hash: "2bb4fda4f851a5f0a0ea40c8040e86aa6825af9880c9d61b3afe68780099813d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -208,6 +208,8 @@ Dersom det oppnevnes bostyrer for foretaket etter [konkursloven § 77](lov/1984-
 
 (2) Første ledd gjelder tilsvarende for egenkapitalbevis.
 
+> **Oppheves** ved lov [18 des 2026 nr. 81](lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).
+
 ## Kapittel 4. Meldinger til Foretaksregisteret
 
 ### § 4-1. Melding om nyregistrering
@@ -333,6 +335,8 @@ Departementet kan gi forskrift om
 (4) Dersom registerføreren finner at registrering av en meldt opplysning kan krenke en tredjeparts rett, skal registerføreren gi denne anledning til å uttale seg innen en bestemt frist.
 
 (5) Når grunnlaget for det som innkommer til registrering, er tegning av aksje eller egenkapitalbevis, skal registerføreren kontrollere at det er gitt opplysninger om at prospekt ikke er nødvendig, eller at nasjonalt prospekt eller erklæringen om godkjenning av EØS-prospekt er sendt til Foretaksregisteret, jf. [§ 3-9](lov/2025-06-20-106/§3-9).
+
+> **Endres** ved lov [18 des 2026 nr. 81](lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).
 
 ### § 5-2. Registrering av opplysninger i Foretaksregisteret
 
