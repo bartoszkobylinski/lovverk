@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2018-07-01"
 last_change_in_force: "2025-01-01"
 last_updated: "2025-11-28"
-xml_hash: "07e36db755f62bca9783155c6dcbd07feadfbc20601802200b6c9599dde87d23"
+xml_hash: "2b5747a3ed69fe0ae2d20df944185b978bb22d1ba24c1520840e57869627f749"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32009L0024"
@@ -202,7 +202,7 @@ Når ikke annet er avtalt, omfatter en avtale om innspilling på film av en utø
 
 Bestemmelsene i [§ 3](lov/2018-06-15-40/§3) første til tredje ledd, [§§ 4](lov/2018-06-15-40/§4), [5](lov/2018-06-15-40/§5), [8](lov/2018-06-15-40/§8) til [10](lov/2018-06-15-40/§10), [25](lov/2018-06-15-40/§25), [26](lov/2018-06-15-40/§26), [29](lov/2018-06-15-40/§29), [30](lov/2018-06-15-40/§30), [33](lov/2018-06-15-40/§33) til [36](lov/2018-06-15-40/§36), [40](lov/2018-06-15-40/§40), [43](lov/2018-06-15-40/§43) til [55](lov/2018-06-15-40/§55), [56 a](lov/2018-06-15-40/§56a), [57](lov/2018-06-15-40/§57), [58](lov/2018-06-15-40/§58), [62](lov/2018-06-15-40/§62) til [70](lov/2018-06-15-40/§70) og [75](lov/2018-06-15-40/§75) til [77](lov/2018-06-15-40/§77) gjelder tilsvarende.
 
-> Endret ved lover [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)), [4 juni 2021 nr. 58](lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](forskrift/2021-06-04-1779)).
+> Endret ved lover [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)), [4 juni 2021 nr. 58](lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9e (direktiv [2001/29/EF](eu/32001l0029) (opphavsrettsdirektivet) art. 2, 3 og 5), nr. 9f (direktiv [2006/116/EF](eu/32006l0116) (vernetidsdirektivet) art. 3 (1), endret ved direktiv [2011/77/EU](eu/32011l0077) art. 1 (2) a) og nr. 9g (direktiv [2006/115/EF](eu/32006l0115) (utleie- og utlånsdirektivet) art. 3 og 5 og kap. 2).
 
@@ -253,7 +253,7 @@ Når eksemplar av et lydopptak eller en film med produsentens samtykke er solgt 
 
 Bestemmelsene i [§ 3](lov/2018-06-15-40/§3) første til tredje ledd, [§§ 4](lov/2018-06-15-40/§4), [9](lov/2018-06-15-40/§9), [10](lov/2018-06-15-40/§10), [26](lov/2018-06-15-40/§26), [29](lov/2018-06-15-40/§29), [30](lov/2018-06-15-40/§30), [33](lov/2018-06-15-40/§33) til [36](lov/2018-06-15-40/§36), [40](lov/2018-06-15-40/§40), [43](lov/2018-06-15-40/§43) til [55](lov/2018-06-15-40/§55), [56 a](lov/2018-06-15-40/§56a), [57](lov/2018-06-15-40/§57), [58](lov/2018-06-15-40/§58) og [62](lov/2018-06-15-40/§62) til [66](lov/2018-06-15-40/§66) gjelder tilsvarende.
 
-> Endret ved lover [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)), [4 juni 2021 nr. 58](lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](forskrift/2021-06-04-1779)).
+> Endret ved lover [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)), [4 juni 2021 nr. 58](lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 1 Se [EØS-avtalens vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9e (direktiv [2001/29/EF](eu/32001l0029) (opphavsretsdirektivet) art. 2, 3 og 5), nr. 9f (direktiv [2006/116/EF](eu/32006l0116) (vernetidsdirektivet) art. 3 (2) og (3), endret ved direktiv [2011/77/EU](eu/32011l0077) art. 1 (2) b) og nr. 9g (direktiv [2006/115/EF](eu/32006l0115) (utleie- og utlånsdirektivet) kap. 2).
 
@@ -271,7 +271,7 @@ Det som er bestemt i denne paragrafen gjelder ikke for lydopptak som inngår i f
 
 Vederlagsplikt etter denne paragrafen gjelder i 70 år etter utløpet av det året opptaket første gang ble utgitt eller offentliggjort.
 
-> Endret ved lov [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)).
+> Endret ved lov [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9g (direktiv [2006/115/EF](eu/32006l0115) (utleie- og utlånsdirektivet) art. 8 (2)), nr. 9f (direktiv [2006/116/EF](eu/32006l0116) (vernetidsdirektivet) art. 3 (1) og (2), endret ved direktiv [2011/77/EU](eu/32011l0077) art. 1 (2) a og b, 8 og 10 med tilføyelsen av art. 10 (5) ved direktiv [2011/77/EU](eu/32011l0077) art. 1 (3)).
 
@@ -291,7 +291,7 @@ Uten hinder av denne bestemmelsen kan et fjernsynsselskap som er etablert innenf
 
 Bestemmelsene i [§§ 4](lov/2018-06-15-40/§4), [9](lov/2018-06-15-40/§9), [10](lov/2018-06-15-40/§10), [26](lov/2018-06-15-40/§26), [29](lov/2018-06-15-40/§29), [30](lov/2018-06-15-40/§30), [33](lov/2018-06-15-40/§33) til [36](lov/2018-06-15-40/§36), [§ 40](lov/2018-06-15-40/§40) første ledd bokstav a, [§§ 43](lov/2018-06-15-40/§43) til [45](lov/2018-06-15-40/§45), [48](lov/2018-06-15-40/§48), [49](lov/2018-06-15-40/§49), [54](lov/2018-06-15-40/§54), [55](lov/2018-06-15-40/§55), [56 a](lov/2018-06-15-40/§56a), [58](lov/2018-06-15-40/§58), [62](lov/2018-06-15-40/§62) og [§ 65](lov/2018-06-15-40/§65) første til tredje ledd gjelder tilsvarende.
 
-> Endret ved lov [4 juni 2021 nr. 58](lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](forskrift/2021-06-04-1779)).
+> Endret ved lov [4 juni 2021 nr. 58](lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9f (direktiv [2006/116/EF](eu/32006l0116) (vernetidsdirektivet) art. 3 (4)).
 
@@ -311,6 +311,8 @@ Bestemmelsene i [§§ 3](lov/2018-06-15-40/§3) første og andre ledd, 4, 5, 8 t
 
 Er et fotografi gjenstand for opphavsrett, kan også denne gjøres gjeldende.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 ### § 24. Eneretten til databaser
 
 Den som fremstiller en database, som for eksempel et formular, en katalog, en tabell, et program eller lignende arbeid, hvor innsamling, kontroll eller presentasjon av innholdet innebærer en vesentlig investering, har enerett til å råde over hele eller vesentlige deler av databasens innhold ved uttrekk fra eller gjenbruk av databasen.
@@ -328,6 +330,10 @@ Avtale som utvider fremstillerens rett etter første ledd til en offentliggjort 
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9a (direktiv [96/9/EF](eu/31996l0009) (databasedirektivet) art. 1 og kap. III).
 
 2 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9a (direktiv [96/9/EF](eu/31996l0009) (databasedirektivet) art. 1).
+
+### § 24 a. Eneretten til pressepublikasjoner
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](lov/2026-12-18-91/kapV) for overgangsregler).
 
 ## Kapittel 3 Avgrensning av opphavsretten og forvaltning av rettigheter ved avtalelisens mv.
 
@@ -374,6 +380,8 @@ Fremstilling av eksemplar på grunnlag av et verk som er gjengitt i strid med de
 Er et eksemplar av et verk solgt eller på annen måte overdratt med opphaverens samtykke, kan eksemplaret spres videre blant allmennheten. Bestemmelsene gjelder bare der eksemplaret er overdratt innenfor EØS-området. Er eksemplaret overdratt utenfor dette området, er bestemmelsen i andre punktum ikke til hinder for at eksemplaret erverves av en person til privat bruk eller spres videre ved utlån eller utleie.[^1]
 
 Bestemmelsen i første ledd gir, med unntak for byggverk og bruksgjenstander, ikke adgang til utleie.[^2] Bestemmelsen gir heller ikke adgang til utlån av maskinlesbart eksemplar av datamaskinprogram.[^3] Likestilt med leie er bytte som drives som organisert virksomhet.
+
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9e (direktiv [2001/29/EF](eu/32001l0029) (opphavsrettsdirektivet) art. 4 (2)) og nr. 5 (direktiv [2009/24/EF](eu/32009l0024) (dataprogramdirektivet) art. 4 (2)).
 
@@ -544,6 +552,8 @@ For bruk i egen undervisning kan lærere og elever gjøre opptak av sin egen fre
 
 Departementet kan i forskrift bestemme at skoler og andre undervisningsinstitusjoner vederlagsfritt kan gjøre opptak av kringkastingssending for tidsforskutt bruk.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9e (direktiv [2001/29/EF](eu/32001l0029) (opphavsrettsdirektivet) art. 5 (3) a og o, jf. art. 1 (2) a og e) og nr. 9a (direktiv [96/9/EF](eu/31996l0009) (databasedirektivet) art. 6 (2) b og art. 9 b).
 
 2 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9a (direktiv [96/9/EF](eu/31996l0009) (databasedirektivet) art. 5 (6) og 6 (2) b, jf. art. 3).
@@ -576,6 +586,8 @@ Eksemplar fremstilt med hjemmel i første og andre ledd kan bare benyttes innenf
 
 Departementet kan gi forskrifter om oppbevaring og bruk av opptak etter første og andre ledd.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 ### IV Bruk av verk i virksomheter, arkiv, bibliotek, museer mv.
 
 ### § 47. Avtalelisens for bruk av verk i institusjoner, ervervsvirksomheter mv.
@@ -583,6 +595,8 @@ Departementet kan gi forskrifter om oppbevaring og bruk av opptak etter første 
 Offentlige og private institusjoner, organisasjoner og ervervsvirksomheter kan til bruk innenfor sin virksomhet fremstille eksemplar av utgitt verk når de oppfyller betingelsene for avtalelisens etter [§ 63](lov/2018-06-15-40/§63) første ledd. På samme vilkår kan det gjøres opptak av kringkastingssending. Dette gjelder likevel ikke der kringkastingssendingen består av filmverk som må oppfattes som også bestemt til annen bruk enn fremføring og overføring gjennom fjernsyn, med mindre det i sendingen bare er benyttet mindre deler av verket.
 
 Eksemplar fremstilt med hjemmel i første ledd kan bare brukes innenfor den virksomhet som omfattes av avtalen etter [§ 63](lov/2018-06-15-40/§63).
+
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 ### § 48. Opptak for bruk i visse døgninstitusjoner
 
@@ -600,9 +614,39 @@ Departementet kan gi regler om at arkiv, bibliotek, museer og undervisningsinsti
 
 2 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9e (direktiv [2001/29/EF](eu/32001l0029) (opphavsrettsdirektivet) art. 5 (3) n, jf. art. 3).
 
+### § 49 a. Bruk av verk som inngår i kulturarvinstitusjoners samlinger, men som ikke finnes i handelen
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 ### § 50. Avtalelisens for bruk av verk i arkiv, bibliotek og museer
 
 Arkiv, bibliotek og museer kan fremstille eksemplar av utgitte verk i samlingene og gjøre slike verk tilgjengelig for allmennheten når betingelsene for avtalelisens etter [§ 63](lov/2018-06-15-40/§63) første ledd er oppfylt. Tilsvarende gjelder for offentliggjort kunstverk og offentliggjort fotografisk verk.
+
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
+### § 50 a. Avtalelisens for bruk av verk som inngår i kulturarvinstitusjoners samlinger, men som ikke finnes i handelen
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
+### § 50 b. Unntak fra avtalelisens for bruk av sett med verk som inngår i kulturarvinstitusjoners samlinger, men som ikke finnes i handelen
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
+### § 50 c. Registrering av opplysninger om bruk av verk som ikke lenger er i handelen mv.
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
+### § 50 d. Definisjon av tekst- og datautvinning
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
+### § 50 e. Eksemplarfremstilling til tekst- og datautvinningsformål
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
+### § 50 f. Tekst- og datautvinning til forskningsformål
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 ### V Bruk av hitteverk i kulturarvinstitusjoner mv.
 
@@ -706,6 +750,8 @@ Ved satellittkringkasting får bestemmelsen ikke anvendelse med mindre sendingen
 
 Bestemmelsen gjelder tilsvarende for radioproduksjoner.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](lov/2026-12-18-91/kapV) for overgangsregler).
+
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 8 (direktiv [93/83/EØF](eu/31993l0083) (satellitt- og kabeldirektivet) art. 9).
 
 2 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 8 (direktiv [93/83/EØF](eu/31993l0083) (satellitt- og kabeldirektivet) art. 10).
@@ -756,11 +802,15 @@ Selger, kjøper og formidler som nevnt i [§ 59](lov/2018-06-15-40/§59) skal in
 
 ### IX Felles bestemmelser om tvangslisens, avtalelisens, nemnd mv.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 ### § 62. Tvisteløsning for bruk av verk ved tvangslisens
 
 Tvist om vederlag etter [§§ 21](lov/2018-06-15-40/§21), [36](lov/2018-06-15-40/§36), [37](lov/2018-06-15-40/§37), [44](lov/2018-06-15-40/§44), [45](lov/2018-06-15-40/§45) og [56](lov/2018-06-15-40/§56) kan enhver av partene bringe inn for Vederlagsnemnda, som kan fastsette vederlaget på bindende måte.
 
 Vederlagsnemnda oppnevnes av sorenskriveren i Oslo tingrett. Departementet kan i forskrift gi nærmere regler om nemndas virksomhet, herunder om sammensetning, saksbehandling og domstolsprøving. Departementet kan i forskrift også gi regler om at vederlagspliktige som unnlater å betale vederlag, etter begjæring fra den berettigede part, med bindende virkning kan forbys fortsatt bruk.
+
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 ### § 63. Vilkår for bruk av verk ved avtalelisens
 
@@ -774,7 +824,7 @@ Klagenemnda for mediesaker (Medieklagenemnda) er klageinstans for enkeltvedtak f
 
 Departementet kan i forskrift gi nærmere bestemmelser om kontroll med organisasjoner og fond som mottar vederlag til videre fordeling.
 
-> Endret ved lov [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)).
+> Endret ved lov [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 8 ([direktiv 93/83/EØF](eu/31993l0083) (satellitt- og kabeldirektivet) art. 10).
 
@@ -786,15 +836,19 @@ Ved bruk av verk etter [§ 63](lov/2018-06-15-40/§63) er det som avtalen, Veder
 
 Uansett bestemmelsen i første ledd kan en utenforstående opphaver som sannsynliggjør at eget verk er brukt etter [§ 63](lov/2018-06-15-40/§63), kreve at vederlag for dette skal utbetales til seg. Kravet må fremsettes innen tre år etter utløpet av det året bruken fant sted, og kan bare rettes mot den organisasjonen som i medhold av [§ 63](lov/2018-06-15-40/§63) har innkrevd vederlag. Vederlagets størrelse kan hver av partene kreve fastsatt etter regler som departementet gir i forskrift.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 ### § 65. Tvisteløsning ved avtalelisens
 
-Kommer avtale etter §§ 46, 47, 50 og 57 ikke i stand, kan hver av partene kreve megling etter regler som departementet gir i forskrift. Er partene enige om det, kan tillatelse til og vilkår for bruken fastsettes av Vederlagsnemnda etter reglene som er gitt i medhold av [§ 62](lov/2018-06-15-40/§62). Fastsettelsen får samme virkning som avtale etter [§ 63](lov/2018-06-15-40/§63) første ledd.
+Kommer avtale etter [§§ 46](lov/2018-06-15-40/§46), [47](lov/2018-06-15-40/§47), [50](lov/2018-06-15-40/§50) og [57](lov/2018-06-15-40/§57) ikke i stand, kan hver av partene kreve megling etter regler som departementet gir i forskrift. Er partene enige om det, kan tillatelse til og vilkår for bruken fastsettes av Vederlagsnemnda etter reglene som er gitt i medhold av [§ 62](lov/2018-06-15-40/§62). Fastsettelsen får samme virkning som avtale etter [§ 63](lov/2018-06-15-40/§63) første ledd.
 
 Er partene i avtaler etter [§§ 46](lov/2018-06-15-40/§46), [47](lov/2018-06-15-40/§47), [50](lov/2018-06-15-40/§50) og [57](lov/2018-06-15-40/§57) enige om det, kan tvist om tolkningen av avtalen på bindende måte avgjøres av Vederlagsnemnda etter reglene som er gitt i medhold av [§ 62](lov/2018-06-15-40/§62).
 
 Kommer avtale med kringkastingsforetak om adgang til å gjøre opptak av foretakets sendinger for slik bruk som omfattes av [§§ 46](lov/2018-06-15-40/§46) eller [47](lov/2018-06-15-40/§47) ikke i stand, gjelder bestemmelsen i første ledd første og andre punktum tilsvarende. Ved tvist om tolkning av slik avtale får bestemmelsen i andre ledd tilsvarende anvendelse.
 
 Kommer avtale etter [§ 46](lov/2018-06-15-40/§46) ikke i stand etter at megling etter første ledd er gjennomført, kan hver av partene kreve at tillatelse til og vilkår for eksemplarfremstilling etter [§ 46](lov/2018-06-15-40/§46) på bindende måte avgjøres av Vederlagsnemnda etter reglene som er gitt i medhold av [§ 62](lov/2018-06-15-40/§62). Nemndsavgjørelsen får samme virkning som avtale etter [§ 63](lov/2018-06-15-40/§63) første ledd. Departementet kan i forskrift gi nærmere regler om nemndas virksomhet, herunder om saksbehandling og domstolsprøving.
+
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 ### § 66. Organisasjoners søksmålsrett
 
@@ -803,6 +857,8 @@ Organisasjon som kan inngå avtale etter [§ 63](lov/2018-06-15-40/§63) første
 Organisasjon som kan inngå avtale etter [§ 63](lov/2018-06-15-40/§63) første ledd kan, så lenge opphaveren ikke har motsatt seg det, også reise krav etter bestemmelsene i [§§ 81](lov/2018-06-15-40/§81) og [82](lov/2018-06-15-40/§82) overfor den som har foretatt ulovlig bruk som nevnt i første ledd. Har den som ulovlig har brukt et verk innfridd organisasjonens krav, kan opphaverens krav i anledning samme bruk bare rettes mot organisasjonen, som da plikter å betale hva opphaveren har krav på.
 
 Organisasjon som kan inngå avtale etter [§ 63](lov/2018-06-15-40/§63) første ledd kan, så lenge opphaveren ikke har motsatt seg det, anvende bestemmelsene i [kapittel 6](lov/2018-06-15-40/kap6) om særskilte tiltak ved inngrep i opphavsrett m.m. på Internett, ved ulovlig bruk av verk som nevnt i første ledd første punktum i paragrafen her.
+
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 ## Kapittel 4 Opphavsrettens overgang mv.
 
@@ -830,7 +886,13 @@ Om overdragelsen gjelder rett til å gjøre et verk tilgjengelig for allmennhete
 
 Bestemmelsene i denne paragrafen kan ikke fravikes til skade for opphaveren.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](lov/2026-12-18-91/kapV) for overgangsregler).
+
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9g (direktiv [2006/115/EF](eu/32006l0115) (utleiedirektivet) art. 5).
+
+### § 69 a. Opplysningsplikt om bruk av rettigheter
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](lov/2026-12-18-91/kapV) for overgangsregler).
 
 ### § 70. Avregning og kontroll
 
@@ -842,7 +904,7 @@ Bestemmelsene i denne paragrafen kan ikke fravikes til skade for opphaveren.
 
 Dersom rettighetene er lisensiert fra en kollektiv forvaltningsorganisasjon, gjelder også rapporteringsplikten etter [lov om kollektiv forvaltning av opphavsrett mv. § 31](lov/2021-05-28-49/§31).[^1]
 
-> Endret ved lov [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)).
+> Endret ved lov [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 1 [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 11 (direktiv [2014/26/EU](eu/32014l0026) (direktivet om kollektiv rettighetsforvaltning) art. 17).
 
@@ -872,9 +934,13 @@ Selv om eneretten er overdratt, kan opphaveren, om ikke annet er avtalt, selv fr
 
 Bestemmelsene i denne paragrafen gjelder ikke for filmverk.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 ### § 74. Forlagsavtaler
 
 Departementet kan i forskrift gi bestemmelser om forlagsavtaler, herunder bestemmelser om ufravikelige vilkår i slike avtaler.
+
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 ### § 75. Arv
 
@@ -912,11 +978,15 @@ Den som begår inngrep i en annens rett eller på annen måte overtrer [§§ 3](
 
 Den som unnlater å oppgi opplysninger som nevnt i [§ 61](lov/2018-06-15-40/§61) andre ledd eller unnlater å påføre opplysninger som nevnt i [§ 112](lov/2018-06-15-40/§112) på et verk vedkommende forestår trykkingen av, straffes med bøter.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 ### § 80. Straff for grovt inngrep
 
 Den som begår grovt inngrep i en annens rett etter [§§ 3](lov/2018-06-15-40/§3) første og andre ledd, [5](lov/2018-06-15-40/§5), [16](lov/2018-06-15-40/§16), [20](lov/2018-06-15-40/§20), [22](lov/2018-06-15-40/§22) til [24](lov/2018-06-15-40/§24), straffes med bøter eller fengsel inntil tre år.
 
 Ved vurderingen av om grovt inngrep foreligger, skal det særlig legges vekt på den skade som er påført rettighetshaveren og andre, herunder skade på rettighetshaverens anseelse og kommersielle omdømme, den vinning som inngriperen har oppnådd, og omfanget av inngrepet for øvrig.
+
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 ### § 81. Vederlag og erstatning
 
@@ -973,7 +1043,7 @@ Sivilt søksmål om inngrep i en annens rett eller andre overtredelser av denne 
 
 ### § 86. (Opphevet)
 
-> Opphevet ved lov [20 des 2018 nr. 120](lov/2018-12-20-120) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 807](forskrift/2019-06-21-807)).
+> Opphevet ved lov [20 des 2018 nr. 120](lov/2018-12-20-120) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 807](forskrift/2019-06-21-807)). **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 ### § 87. Tilgang til opplysninger som identifiserer innehaver av abonnement brukt ved opphavsrettsinngrep m.m.
 
@@ -992,6 +1062,8 @@ For behandling av personopplysninger som mottas i medhold av denne bestemmelsen,
 > Endret ved lov [13 des 2024 nr. 76](lov/2024-12-13-76) (i kraft 1 jan 2025 iflg. [res. 13 des 2024 nr. 3095](forskrift/2024-12-13-3095)).
 
 ### II Tiltak rettet mot nettsted[^1]
+
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9e (direktiv [2001/29/EF](eu/32001l0029) (opphavsrettsdirektivet) art. 8 (3)).
 
@@ -1079,6 +1151,8 @@ Krav om erstatning etter denne paragrafen kan gjøres gjeldende for Oslo tingret
 
 [Tvisteloven kapittel 1](lov/2005-06-17-90/kap1) til 3, [§§ 4-1](lov/2005-06-17-90/§4-1) og [4-7](lov/2005-06-17-90/§4-7), [§ 9-6](lov/2005-06-17-90/§9-6), kapittel [11](lov/2005-06-17-90/kap11) til [15](lov/2005-06-17-90/kap15), kapittel [16](lov/2005-06-17-90/kap16) unntatt [§§ 16-1](lov/2005-06-17-90/§16-1), [16-2](lov/2005-06-17-90/§16-2), [16-8](lov/2005-06-17-90/§16-8), [16-10](lov/2005-06-17-90/§16-10) og [§§ 16-15](lov/2005-06-17-90/§16-15) til 16–19, [kapittel 18](lov/2005-06-17-90/kap18), [kapittel 19](lov/2005-06-17-90/kap19) unntatt [§§ 19-11](lov/2005-06-17-90/§19-11), [19-12](lov/2005-06-17-90/§19-12) og [§ 19-13](lov/2005-06-17-90/§19-13) første og andre ledd og [kapittel 20](lov/2005-06-17-90/kap20) til 31 gjelder tilsvarende i saker om pålegg så langt de passer og ikke annet følger av [§§ 86](lov/2018-06-15-40/§86) til [98](lov/2018-06-15-40/§98) i denne loven.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 ## Kapittel 7 Bestemmelser til vern for tekniske beskyttelsessystemer og elektronisk rettighetsinformasjon
 
 ### § 99. Forbud mot omgåelse mv. av effektive tekniske beskyttelsessystemer
@@ -1115,7 +1189,7 @@ Bestemmelsene i denne paragrafen gjelder ikke der vernet verk på avtalte vilkå
 
 Bestemmelsene i denne paragrafen gjelder ikke for datamaskinprogram. Departementet kan ved enkeltvedtak eller i forskrift fastsette at enkelte arkiv, bibliotek og museer automatisk får avlevert nødvendig informasjon til at omgåelse av tekniske beskyttelsessystemer for lovlig eksemplarfremstilling, skal være mulig.
 
-> Endret ved lov [4 juni 2021 nr. 58](lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](forskrift/2021-06-04-1779)).
+> Endret ved lov [4 juni 2021 nr. 58](lov/2021-06-04-58) (ikr. 1 juli 2021 iflg. [res. 4 juni 2021 nr. 1779](forskrift/2021-06-04-1779)). **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9e (direktiv [2001/29/EF](eu/32001l0029) (opphavsrettsdirektivet) art. 6).
 
@@ -1237,7 +1311,7 @@ Bestemmelsene i [§§ 16](lov/2018-06-15-40/§16) og [22](lov/2018-06-15-40/§22
 
 Bestemmelsene i [§ 104](lov/2018-06-15-40/§104) gjelder avbildninger av person som er eller har vært bosatt her i riket.
 
-> Endret ved lover [20 des 2018 nr. 120](lov/2018-12-20-120) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 807](forskrift/2019-06-21-807)), [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)).
+> Endret ved lover [20 des 2018 nr. 120](lov/2018-12-20-120) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 807](forskrift/2019-06-21-807)), [28 mai 2021 nr. 49](lov/2021-05-28-49) (ikr. 1 juli 2021 iflg. [res. 28 mai 2021 nr. 1685](forskrift/2021-05-28-1685)). **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 9a (direktiv [96/9/EF](eu/31996l0009) (databasedirektivet) art. 11).
 
@@ -1246,6 +1320,18 @@ Bestemmelsene i [§ 104](lov/2018-06-15-40/§104) gjelder avbildninger av person
 Når verk eller prestasjoner kringkastes over satellitt fra et land utenfor EØS-området, kommer loven til anvendelse dersom satellitten mottar signalene fra Norge, eller kringkastingssendingen foretas etter oppdrag fra et kringkastingsforetak som har sitt hovedsete her i riket. Paragrafen her gjelder bare dersom senderlandets regler om retten til kringkasting av verk og prestasjoner ikke gir tilsvarende vern som etter denne lov.
 
 1 Se [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 8 (direktiv 93/83/EØF (satellitt- og kabeldirektivet) art. 2 (2), jf. art. 1).
+
+### § 115 a. Anvendelse av opprinnelseslandsprinsippet på tilknyttede nettbaserte tjenester
+
+> **Tilføyes** lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer, se endringsloven [del V](lov/2026-12-18-91/kapV) for overgangsregler).
+
+### § 115 b. Grensekryssende bruk av verk i undervisning
+
+> **Tilføyes** lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
+### § 115 c. Grensekryssende bruk av verk som ikke lenger er i handelen
+
+> **Tilføyes** lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 ### § 116. Forskriftshjemmel for å kunne gi loven anvendelse for andre åndsverk
 
