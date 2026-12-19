@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2021-07-01"
 last_change_in_force: null
 last_updated: "2022-11-10"
-xml_hash: "374e6abf92f84a69781c02c826bccb6217c80f0422af4bd70336151debd34911"
+xml_hash: "5849e791ec3dbcef24f63454adcbff740eb8c7317288f495a714f73708b76e57"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32014L0026"
@@ -305,6 +305,8 @@ Den kollektive forvaltningsorganisasjonen som mottar rettighetsvederlag etter an
 
 Kollektive forvaltningsorganisasjoner og brukere skal forhandle om lisensiering av rettigheter i god tro, og de skal gi hverandre opplysninger som er nødvendige for forhandlingene.
 
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 1 [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 11 (direktiv [2014/26/EU](eu/32014l0026) art. 16 nr. 1).
 
 ### § 27. Tilbud om lisens
@@ -337,6 +339,10 @@ Når rettigheter er lisensiert fra en kollektiv forvaltningsorganisasjon, plikte
 
 1 [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 11 (direktiv [2014/26/EU](eu/32014l0026) art. 17).
 
+### § 31 a. Tvisteløsning ved brukerens rapporteringsplikt
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
+
 ## Kapittel 8 Rapportering og innsyn
 
 ### § 32. Opplysninger til rettighetshavere om forvaltning av deres rettigheter
@@ -354,6 +360,10 @@ En kollektiv forvaltningsorganisasjon skal minst én gang i året gjøre følgen
 Dersom en medlemsorganisasjon har ansvar for å fordele og utbetale rettighetsvederlag til rettighetshaverne, skal den kollektive forvaltningsorganisasjonen sørge for at medlemsorganisasjonen har de nødvendige opplysningene til å oppfylle plikten.
 
 1 [EØS-avtalen vedlegg XVII](avtale/avt-1992-05-02-1-v17) nr. 11 (direktiv [2014/26/EU](eu/32014l0026) art. 18).
+
+### § 32 a. Opplysninger til rettighetshavere om bruk av avtalelisens
+
+> **Tilføyes** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft fra den tid Kongen bestemmer).
 
 ### § 33. Opplysninger til andre kollektive forvaltningsorganisasjoner
 
