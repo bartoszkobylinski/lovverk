@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-07-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "ff4e873d778e7b0eb737d9ec6eb71d9b5865b909349920d6afca631563017664"
+xml_hash: "754f4344db680cdefeacb4957fa082fb5c826110a30d5b5721e07582a388280f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -39,6 +39,8 @@ Med seksuelle overgrep mv. menes handlinger som omfattes av [straffeloven §§ 2
 Med trakassering mv. menes handlinger som omfattes av [likestillings- og diskrimineringsloven § 13 første](lov/2017-06-16-51/§13/ledd/1) til [femte ledd](lov/2017-06-16-51/§13/ledd/5), herunder seksuell trakassering, og [straffeloven §§ 185](lov/2005-05-20-28/§185), [267](lov/2005-05-20-28/§267), [267 a](lov/2005-05-20-28/§267a) og [267 b](lov/2005-05-20-28/§267b).
 
 Med vold mv. menes handlinger som omfattes av [straffeloven §§ 251](lov/2005-05-20-28/§251), [252](lov/2005-05-20-28/§252), [263](lov/2005-05-20-28/§263), [264](lov/2005-05-20-28/§264), [266](lov/2005-05-20-28/§266), [266 a](lov/2005-05-20-28/§266a), [271](lov/2005-05-20-28/§271), [272](lov/2005-05-20-28/§272), [273](lov/2005-05-20-28/§273), [274](lov/2005-05-20-28/§274), [275](lov/2005-05-20-28/§275), [280](lov/2005-05-20-28/§280), [281](lov/2005-05-20-28/§281), [282](lov/2005-05-20-28/§282) og [283](lov/2005-05-20-28/§283), og som bryter reglene for godkjente handlinger i en idrett.
+
+> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft 1 jan 2027 iflg. res. [18 des 2026 nr. 2989](forskrift/2026-12-18-2989)).
 
 ## § 4. Behandling av særlige kategorier av personopplysninger
 
