@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2018-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2026-09-09"
-xml_hash: "794b3f2d2b95d22787be7a83075e553bdf3b1bc7252b20a2b881fdb2da866a62"
+xml_hash: "de1f94d096cb71010c652e0281f669fc423efef5ab5e3fbf8768145adc61ca7f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-10T08:54:03.783383+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32006L0054"
@@ -45,7 +45,7 @@ Nemndas virksomhet omfatter også saker om gjengjeldelse etter [arbeidsmiljølov
 
 Nemndas håndheving, jf. [§ 7](lov/2017-06-16-50/§7), omfatter ikke virksomheten til Stortinget, Riksrevisjonen, Sivilombudet og andre organer for Stortinget. Den omfatter heller ikke virksomheten til domstolene, Domstoladministrasjonen, Innstillingsrådet for dommere og Tilsynsutvalget for dommere.
 
-> Endret ved lover [21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)), [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973), se endringsloven for overgangsregel), [20 des 2022 nr. 115](lov/2022-12-20-115), [16 juni 2023 nr. 64](lov/2023-06-16-64) (i kraft 1 jan 2024 iflg. [res. 1 sep 2023 nr. 1379](forskrift/2023-09-01-1379)).
+> Endret ved lover [21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)), [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973), se endringsloven for overgangsregel), [20 des 2022 nr. 115](lov/2022-12-20-115), [16 juni 2023 nr. 64](lov/2023-06-16-64) (i kraft 1 jan 2024 iflg. [res. 1 sep 2023 nr. 1379](forskrift/2023-09-01-1379)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 1 Inkurie: Regnskapsloven § 3-3 c om redegjørelse om samfunnsansvar ble opphevet 1. november 2024.
 
@@ -80,7 +80,7 @@ Nemnda kan gi følgende uttalelser:
 2. Uttalelse om at andre forvaltningsorganers vedtak innebærer brudd på bestemmelser nevnt i [§ 1](lov/2017-06-16-50/§1) annet og fjerde ledd, jf. [§ 14](lov/2017-06-16-50/§14)
 3. Uttalelse om hvorvidt en tariffavtale eller en bestemmelse i tariffavtale som er brakt inn for nemnda, er i strid med bestemmelsene nevnt i [§ 1](lov/2017-06-16-50/§1) annet og fjerde ledd, jf. [§ 15](lov/2017-06-16-50/§15).
 
-> Tilføyd ved lov [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)).
+> Tilføyd ved lov [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 3. Opplysningsplikt
 
@@ -88,7 +88,7 @@ Offentlige myndigheter plikter uten hinder av taushetsplikt å gi ombudet og nem
 
 Ombudet og nemnda kan kreve bevisopptak ved domstolene, jf. [domstolloven § 43](lov/1915-08-13-5/§43) annet ledd.
 
-> Endret ved lover [19 des 2017 nr. 114](lov/2017-12-19-114) (ikr. 1 jan 2018 iflg. [res. 19 des 2017 nr. 2155](forskrift/2017-12-19-2155)), [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)).
+> Endret ved lover [19 des 2017 nr. 114](lov/2017-12-19-114) (ikr. 1 jan 2018 iflg. [res. 19 des 2017 nr. 2155](forskrift/2017-12-19-2155)), [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 1 Inkurie: Skal være [tvisteloven § 24-8 fjerde ledd](lov/2005-06-17-90/§24-8/ledd/4).
 
@@ -114,7 +114,7 @@ Ombudet skal føre tilsyn med at norsk rett og forvaltningspraksis samsvarer med
 
 Ombudet skal følge opp aktivitets- og redegjørelsesplikten etter [likestillings- og diskrimineringsloven §§ 24](lov/2017-06-16-51/§24), [25](lov/2017-06-16-51/§25), [26](lov/2017-06-16-51/§26) og [26 a](lov/2017-06-16-51/§26a), samt rapporteringsplikten om likestilling og ikke-diskriminering etter [regnskapsloven § 3-3 c](lov/1998-07-17-56/§3-3c).[^1] Ombudets oppfølging kan blant annet innebære at ombudet og arbeidsgiver utarbeider en felles tilnærming til hvordan aktivitetsplikten følges opp i virksomheten. Ombudet kan videre gjennomgå likestillingsredegjørelsene, analysere funnene og komme med et forslag til forbedringstiltak og styrket innsats på likestillingsarbeidet i virksomheten. Ombudet kan også gjennomføre oppfølgingsbesøk i virksomhetene.
 
-> Endret ved lov [21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)).
+> Endret ved lov [21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 1 Inkurie: Regnskapsloven § 3-3 c om redegjørelse om samfunnsansvar ble opphevet 1. november 2024.
 
@@ -150,7 +150,7 @@ Nemnda skal håndheve bestemmelsene nevnt i [§ 1](lov/2017-06-16-50/§1) annet 
 
 Diskrimineringsnemnda skal ikke håndheve [likestillings- og diskrimineringslovens](lov/2017-06-16-51) forbud mot diskriminering, trakassering og seksuell trakassering i familieliv og andre rent personlige forhold.
 
-> Endret ved lover [19 des 2017 nr. 114](lov/2017-12-19-114) (ikr. 1 jan 2018 iflg. [res. 19 des 2017 nr. 2155](forskrift/2017-12-19-2155)), [21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)), [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)), [11 juni 2021 nr. 77](lov/2021-06-11-77) (ikr. 1 jan 2022 iflg. [res. 11 juni 2021 nr. 1910](forskrift/2021-06-11-1910)), [14 juni 2024 nr. 33](lov/2024-06-14-33) (i kraft 1 juli 2024 iflg. [res. 14 juni 2024 nr. 961](forskrift/2024-06-14-961)).
+> Endret ved lover [19 des 2017 nr. 114](lov/2017-12-19-114) (ikr. 1 jan 2018 iflg. [res. 19 des 2017 nr. 2155](forskrift/2017-12-19-2155)), [21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)), [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)), [11 juni 2021 nr. 77](lov/2021-06-11-77) (ikr. 1 jan 2022 iflg. [res. 11 juni 2021 nr. 1910](forskrift/2021-06-11-1910)), [14 juni 2024 nr. 33](lov/2024-06-14-33) (i kraft 1 juli 2024 iflg. [res. 14 juni 2024 nr. 961](forskrift/2024-06-14-961)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 8. Nemndas behandling av saken
 
@@ -179,7 +179,7 @@ Nemnda kan henlegge en sak dersom forholdet er av bagatellmessig art, forholdet 
 
 Vedtak og beslutning etter første, annet og tredje ledd kan fattes av nemndleder.
 
-> Endret ved lover [21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)), [21 mai 2021 nr. 42](lov/2021-05-21-42) (ikr. 1 jan 2022 iflg. [res. 21 mai 2021 nr. 1619](forskrift/2021-05-21-1619)), [16 juni 2023 nr. 64](lov/2023-06-16-64) (i kraft 1 jan 2024 iflg. [res. 1 sep 2023 nr. 1379](forskrift/2023-09-01-1379)).
+> Endret ved lover [21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)), [21 mai 2021 nr. 42](lov/2021-05-21-42) (ikr. 1 jan 2022 iflg. [res. 21 mai 2021 nr. 1619](forskrift/2021-05-21-1619)), [16 juni 2023 nr. 64](lov/2023-06-16-64) (i kraft 1 jan 2024 iflg. [res. 1 sep 2023 nr. 1379](forskrift/2023-09-01-1379)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 11. Vedtaksmyndighet. Pålegg om stansing, retting mv.
 
@@ -189,7 +189,7 @@ Nemnda kan med unntak av i saker som nevnt i [§ 1](lov/2017-06-16-50/§1) fjerd
 
 I saker der det antas å medføre ulempe eller skadevirkning å avvente nemndas behandling av saken, kan nemndleder treffe vedtak etter annet ledd.
 
-> Endret ved lover [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)), [22 juni 2022 nr. 83](lov/2022-06-22-83) (i kraft 22 juni 2022 iflg. [res. 22 juni 2022 nr. 1141](forskrift/2022-06-22-1141)).
+> Endret ved lover [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)), [22 juni 2022 nr. 83](lov/2022-06-22-83) (i kraft 22 juni 2022 iflg. [res. 22 juni 2022 nr. 1141](forskrift/2022-06-22-1141)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 12. Oppreisning og erstatning
 
@@ -197,7 +197,7 @@ Nemnda kan treffe vedtak om oppreisning i arbeidsforhold og ved arbeidsgivers va
 
 Nemnda kan enstemmig treffe vedtak om erstatning ved brudd på bestemmelsene nevnt i [§ 1](lov/2017-06-16-50/§1) annet og fjerde ledd, dersom innklagede ikke gjør gjeldende annet enn manglende betalingsevne eller andre åpenbart uholdbare innsigelser.
 
-> Endret ved lov [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)).
+> Endret ved lov [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 13. Tvangsmulkt
 
@@ -217,7 +217,7 @@ Nemnda kan ikke treffe vedtak om at andre forvaltningsorganers vedtak innebærer
 
 I tilfeller som nevnt i første ledd skal nemnda gi en uttalelse om hvorvidt det forholdet som er brakt inn for nemnda, innebærer brudd på bestemmelsene nevnt i [§ 1](lov/2017-06-16-50/§1) annet og fjerde ledd. Dette gjelder likevel ikke saker om utnevning av dommere i statsråd.
 
-> Endret ved lov [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)).
+> Endret ved lov [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 15. Nemndas forhold til Arbeidsretten
 
@@ -229,7 +229,7 @@ Sak for nemnda som bringes inn for Arbeidsretten etter første ledd eller annet 
 
 Nemnda kan ikke treffe avgjørelser som hører under Arbeidsretten etter [lov 27. januar 2012 nr. 9](lov/2012-01-27-9) om arbeidstvister og [lov 18. juli 1958 nr. 2](lov/1958-07-18-2) om offentlige tjenestetvister.
 
-> Endret ved lov [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)).
+> Endret ved lov [18 juni 2021 nr. 93](lov/2021-06-18-93) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1973](forskrift/2021-06-18-1973)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 16. Domstolsbehandling
 
