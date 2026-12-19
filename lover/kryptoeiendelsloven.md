@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-07-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "ed724ed428cbb322bddce1e029fc17097974fbb4c2e1f57aa7a778b96c4befbe"
+xml_hash: "088b1e183018ce6f6254fecf2c434865506f752e15fe73e62301085a576fbbdb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32023R1114"
@@ -33,9 +33,13 @@ eu_basis:
 
 (4) Departementet kan i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
+> **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+
 ## § 2. Tilsynsmyndigheten
 
 Finanstilsynet fører tilsyn med foretak som har tillatelse til å drive virksomhet i kryptoeiendelsmarkedet etter kryptoeiendelsforordningen del III, IV og V, samt med overholdelsen av reglene som er gitt i eller i medhold av loven her.
+
+> **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## § 3. Kontrollvirksomhet og opplysningsplikt
 
@@ -174,6 +178,8 @@ Ved tvangsfullbyrdelse etter kryptoeiendelsforordningen artikkel 133 nr. 3 føre
 (9) Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen er opphørt. Fristen avbrytes ved at Finanstilsynet gir forhåndsvarsel eller fatter vedtak om overtredelsesgebyr.
 
 (10) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+
+> **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## § 18. Straff
 
