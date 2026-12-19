@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2008-01-01"
 last_change_in_force: "2026-07-01"
 last_updated: "2025-09-24"
-xml_hash: "94825f252d7280eccb7662991f22ac7866dd1d749e737f16976881704e920d72"
+xml_hash: "6b7286b4e3f74691c87798b82f0cb728363a7f85945a26d73e807900fe6d8430"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -360,7 +360,7 @@ Partene skal undersøke om det er mulig å løse tvisten i minnelighet før sak 
 3. tvisten er blitt realitetsbehandlet i klage- eller reklamasjonsnemnd etter samtykke fra den annen part eller i en slik nemnd som er offentlig godkjent etter særskilt lovbestemmelse, eller
 4. det etter reglene i [§§ 15-1](lov/2005-06-17-90/§15-1) til [15-3](lov/2005-06-17-90/§15-3) bringes inn et nytt krav eller en ny part i saken.
 
-> Endret ved lover [26 jan 2007 nr. 3](lov/2007-01-26-3), [12 des 2008 nr. 85](lov/2008-12-12-85) (ikr. 1 jan 2009 iflg. [res. 12 des 2008 nr. 1354](forskrift/2008-12-12-1354)), [17 april 2020 nr. 26](lov/2020-04-17-26) (ikr. 1 juli 2020 iflg. [res. 17 april 2020 nr. 807](forskrift/2020-04-17-807), se denne for overgangsbestemmelser), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)), [11 mai 2023 nr. 13](lov/2023-05-11-13) (i kraft 1 jan 2024 iflg. [res. 11 mai 2023 nr. 683](forskrift/2023-05-11-683)).
+> Endret ved lover [26 jan 2007 nr. 3](lov/2007-01-26-3), [12 des 2008 nr. 85](lov/2008-12-12-85) (ikr. 1 jan 2009 iflg. [res. 12 des 2008 nr. 1354](forskrift/2008-12-12-1354)), [17 april 2020 nr. 26](lov/2020-04-17-26) (ikr. 1 juli 2020 iflg. [res. 17 april 2020 nr. 807](forskrift/2020-04-17-807), se denne for overgangsbestemmelser), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)), [11 mai 2023 nr. 13](lov/2023-05-11-13) (i kraft 1 jan 2024 iflg. [res. 11 mai 2023 nr. 683](forskrift/2023-05-11-683)). **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft 1 jan 2027 iflg. res. [18 des 2026 nr. 2989](forskrift/2026-12-18-2989)).
 
 ### § 6-3. Forliksklage
 
