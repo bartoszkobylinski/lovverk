@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1999-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2026-10-09"
-xml_hash: "6e743e251b694abbb5f279449d8b8ced2300f273c7f73c15c7fc5494313703d8"
+xml_hash: "774c6998aee351708ae2cac31f2d130932b6516bae9cf93ffcc3bd9d1511c455"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1386,7 +1386,7 @@ Etter at valg av styremedlem eller tilsetting av daglig leder er registrert i Fo
 
 (4) Møtet skal gjennomføres som et fysisk eller elektronisk møte. Revisor deltar i møtet på samme måte som styremedlemmene. Dersom møtet avholdes som et fysisk møte, kan revisor delta elektronisk om dette godkjennes av styremedlemmene.
 
-> Tilføyd ved lov [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)), endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)).
+> Tilføyd ved lov [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)), endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### II. Unntak fra revisjonsplikten
 
