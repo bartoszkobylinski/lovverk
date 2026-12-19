@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1995-10-01"
 last_change_in_force: "2026-10-01"
 last_updated: "2021-07-01"
-xml_hash: "55d840735963ee0b43438cfd0b46d0fe320a8463b2a4506e1b256a2878ab0aed"
+xml_hash: "559b5cf360ec6b050c3caae57783bada82e7529816e50e73f49c132bf8453e8b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -446,7 +446,7 @@ Taushetsplikten er ikke til hinder for at opplysningene brukes
 
 Alle skal bevare taushet overfor uvedkommende om opplysninger om noens private forhold som de blir kjent med i forbindelse med bruken av tvangsmidler.
 
-> Tilføyd ved lov [17 juni 2005 nr. 87](lov/2005-06-17-87) (ikr. 5 aug 2005 iflg. [res. 5 aug 2005 nr. 849](forskrift/2005-08-05-849)), endret ved lover [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [16 juni 2017 nr. 59](lov/2017-06-16-59) (ikr. 16 juni 2017 iflg. [res. 16 juni 2017 nr. 783](forskrift/2017-06-16-783)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [15 apr 2011 nr. 11](lov/2011-04-15-11) (ikr. fra den tid Kongen bestemmer).
+> Tilføyd ved lov [17 juni 2005 nr. 87](lov/2005-06-17-87) (ikr. 5 aug 2005 iflg. [res. 5 aug 2005 nr. 849](forskrift/2005-08-05-849)), endret ved lover [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [16 juni 2017 nr. 59](lov/2017-06-16-59) (ikr. 16 juni 2017 iflg. [res. 16 juni 2017 nr. 783](forskrift/2017-06-16-783)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](forskrift/2026-12-18-3000)). **Endres** ved lov [15 apr 2011 nr. 11](lov/2011-04-15-11) (ikr. fra den tid Kongen bestemmer).
 
 ### § 17 g. Beslutning om båndlegging
 
