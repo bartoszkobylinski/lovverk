@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2015-01-01"
 last_change_in_force: "2025-07-01"
 last_updated: "2021-09-09"
-xml_hash: "e864a956ac0d88fc895908ce6b1d6962b13fd6135a78ca6745b01f18937463bc"
+xml_hash: "416924d2ff77a16e81d754926c8a4405c93111ac7c714bf1ccc4f3ed1eb2cbf5"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32009R1060"
@@ -27,7 +27,7 @@ eu_basis:
 
 [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 31eb (forordning [(EF) nr. 1060/2009](eu/32009r1060)) om kredittvurderingsbyråer (kredittvurderingsbyråforordningen), som endret ved forordning [(EU) nr. 513/2011](eu/32011r0513), direktiv [2011/61/EU](eu/32011l0061), forordning [(EU) nr. 462/2013](eu/32013r0462) og forordning [(EU) 2022/2554](eu/32022r2554), jf. lov om digital operasjonell motstandsdyktighet i finanssektoren [§ 1](lov/2025-05-27-18/§1), gjelder som lov med de tilpasninger som følger av [vedlegg IX](avtale/avt-1992-05-02-1-v9), [protokoll 1](avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig.
 
-> Endret ved lover [17 juni 2016 nr. 30](lov/2016-06-17-30) (ikr. 3 okt 2016 iflg. [forskrift 3 okt 2016 nr. 1139](forskrift/2016-10-03-1139)), [16 des 2016 nr. 91](lov/2016-12-16-91) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1607](forskrift/2016-12-16-1607)), [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](forskrift/2025-06-20-1084)). **Endres** ved lov [23 april 2021 nr. 22](lov/2021-04-23-22) (ikr. fra den tid Kongen bestemmer).
+> Endret ved lover [17 juni 2016 nr. 30](lov/2016-06-17-30) (ikr. 3 okt 2016 iflg. [forskrift 3 okt 2016 nr. 1139](forskrift/2016-10-03-1139)), [16 des 2016 nr. 91](lov/2016-12-16-91) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1607](forskrift/2016-12-16-1607)), [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](forskrift/2025-06-20-1084)). **Endres** ved lov [23 april 2021 nr. 22](lov/2021-04-23-22) (ikr. fra den tid Kongen bestemmer). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## § 2. Nasjonal tilsynsmyndighet
 
