@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2018-07-01"
 last_change_in_force: "2025-08-01"
 last_updated: "2025-09-16"
-xml_hash: "d37ccbbeae3f5222488b74cedd4081c90bc0b672c958790f85368f29982b3dc0"
+xml_hash: "5fa658339094effa0cf2d6e44dd169450f62ad53ace519ed8713ab741a698b30"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -543,7 +543,7 @@ Regnskapene for private fagskoler skal revideres av statsautorisert eller regist
 
 Departementet kan gi forskrift om krav til regnskapet, dokumentasjon og revisjon.
 
-> Endret ved lover [21 juni 2019 nr. 61](lov/2019-06-21-61) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 777](forskrift/2019-06-21-777)), [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)).
+> Endret ved lover [21 juni 2019 nr. 61](lov/2019-06-21-61) (ikr. 1 aug 2019 iflg. [res. 21 juni 2019 nr. 777](forskrift/2019-06-21-777)), [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 34. Pålegg om retting
 
