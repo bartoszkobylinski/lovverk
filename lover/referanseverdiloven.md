@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2016-01-01"
 last_change_in_force: "2025-07-01"
 last_updated: null
-xml_hash: "9f92e14484bd06af56632927da277e5f721f8046bbf5ffb8c7a7bca40af8080d"
+xml_hash: "6e1171decfc27b17c80d1af920f77f3ddd5a191d7875b1cf2bcc1062d8fdbdbc"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32016R1011"
@@ -33,7 +33,7 @@ eu_basis:
 
 (4) Departementet kan i forskrift gi regler om referanseverdier, administratorer av referanseverdier, fastsettelse av referanseverdier, bidragsytere til referanseverdier og publisering av referanseverdier dersom dette er nødvendig av hensyn til finansiell stabilitet og sikre og velfungerende markeder.
 
-> Endret ved lover [6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)), [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](forskrift/2025-06-20-1084)).
+> Endret ved lover [6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)), [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](forskrift/2025-06-20-1084)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## § 2. Tillatelse til eller godkjenning av administratorer
 
@@ -116,7 +116,7 @@ Ved pålegg etter [§§ 7](lov/2015-12-04-95/§7) og [8](lov/2015-12-04-95/§8) 
 
 (2) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [18 des 2026 nr. 81](lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).
 
 ## § 11. Administrativ inndragning
 
@@ -160,7 +160,7 @@ Ved pålegg etter [§§ 7](lov/2015-12-04-95/§7) og [8](lov/2015-12-04-95/§8) 
 
 (7) Departementet kan i forskrift gi nærmere bestemmelser om kvalifisert skyldkrav for å ilegge overtredelsesgebyr. Departementet kan i forskrift gi nærmere regler om renter ved forsinket betaling av overtredelsesgebyr.
 
-> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## § 13. Momenter ved ileggelse av overtredelsesgebyr
 
@@ -182,6 +182,6 @@ Ved avgjørelsen av om overtredelsesgebyr skal ilegges og ved utmåling av gebyr
 
 (2) Departementet kan fastsette overgangsregler.
 
-> Endret ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913), tidligere § 7).
+> Endret ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913), tidligere § 7). **Endres** ved lov [18 des 2026 nr. 81](lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).
 
 1 Fra 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399).
