@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1986-01-01"
 last_change_in_force: "2026-10-01"
 last_updated: "2026-01-25"
-xml_hash: "a497fc5ffecaaacf8885e1487967f5e31a2598815ac697c240dbdc5b4c77a5f3"
+xml_hash: "326cd965e986ecc5405993e9da2981feb8dab834e89c96b1f3bde3a84c713a94"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-01T10:53:16.759325+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -50,8 +50,8 @@ I saker om krav som nevnt i denne paragraf gjelder lovens regler om skyldspørsm
 
 Rettskrav som fornærmede eller andre skadelidte har mot siktede, kan etter reglene i [kap 29](lov/1981-05-22-25/kap29) fremmes i forbindelse med sak som nevnt i [§ 1](lov/1981-05-22-25/§1) eller [§ 2](lov/1981-05-22-25/§2), såfremt rettskravet springer ut av samme handling som saken gjelder. På vilkår som nevnt kan også fremmes:
 
-1. krav mot siktedes foreldre etter § 1-2 i [lov 13 juni 1969 nr. 26](lov/1969-06-13-26/§1-2) om skadeserstatning,
-2. krav mot Norsk rikskringkasting eller annen institusjon som driver kringkasting, eller mot eier eller utgiver av trykt skrift etter § 3-6 i nevnte lov,
+1. krav mot siktedes foreldre etter [§ 1-2 i lov 13 juni 1969 nr. 26](lov/1969-06-13-26/§1-2) om skadeserstatning,
+2. krav mot Norsk rikskringkasting eller annen institusjon som driver kringkasting, eller mot eier eller utgiver av trykt skrift etter [§ 3-6](lov/1969-06-13-26/§3-6) i nevnte lov,
 3. krav mot forsikringsselskap etter kap II i [bilansvarslova 3 februar 1961](lov/1961-02-03) og krav ellers mot forsikringsselskap når siktede har tegnet ansvarsforsikring og skadelidte kan gjøre gjeldende krav direkte mot selskapet,
 4. regresskrav som forsikringsselskap eller annen som har betalt erstatning, trygd eller pensjon i anledning av skaden, har mot siktede,
 5. krav om tap av arverett etter [§ 72 i lov 14. juni 2019 nr. 21 om arv og dødsboskifte](lov/2019-06-14-21/§72) og krav om tap av retten til deling av felleseie etter [§ 78 a i lov 4. juli 1991 nr. 47 om ekteskap](lov/1991-07-04-47/§78a),
@@ -449,7 +449,7 @@ I høyesterettssaker trer stemmegivningen i stedet for domsgrunner.
 
 Dommen bør avsies umiddelbart etter at saken er tatt opp til doms. Kan dette ikke skje, og domsavsigelsen derfor besluttes utsatt til et senere rettsmøte, skal om mulig tid og sted for dette fastsettes før saken tas opp til doms.
 
-Dersom siktede er til stede eller deltar i rettsmøtet ved fjernmøteteknikk når saken tas opp til doms, skal retten opplyse hvordan dommen vil bli forkynt. Skal dommen forkynnes etter reglene i domstolloven § 159 a annet eller tredje ledd, skal retten gjøre siktede kjent med at han plikter å møte til forkynnelsen, og kan pågripes om han ikke møter. Retten skal også opplyse siktede om regelen i [§ 310](lov/1981-05-22-25/§310) annet ledd annet punktum. Det skal anmerkes i rettsboken at opplysningene er gitt.
+Dersom siktede er til stede eller deltar i rettsmøtet ved fjernmøteteknikk når saken tas opp til doms, skal retten opplyse hvordan dommen vil bli forkynt. Skal dommen forkynnes etter reglene i [domstolloven § 159 a](lov/1915-08-13-5/§159a) annet eller tredje ledd, skal retten gjøre siktede kjent med at han plikter å møte til forkynnelsen, og kan pågripes om han ikke møter. Retten skal også opplyse siktede om regelen i [§ 310](lov/1981-05-22-25/§310) annet ledd annet punktum. Det skal anmerkes i rettsboken at opplysningene er gitt.
 
 Er dom ikke avsagt innen tre dager etter at saken er tatt opp til doms, skal grunnen opplyses i rettsboka.
 
@@ -461,7 +461,7 @@ Dommen avsies i rettsmøte, som kan være et fjernmøte. Tar flere dommere del i
 
 Er siktede til stede i rettsmøtet, foregår domsavsigelsen ved at dommen blir lest opp. Det er likevel ikke nødvendig å lese opp gjengivelsen av siktelsen eller tiltalebeslutningen. For domsgrunnenes vedkommende kan en muntlig framstilling av det vesentlige innhold tre istedenfor opplesning. Er det adgang til å anke, skal retten gi ham opplysning om frist og fremgangsmåte. Han skal spørres om han vedtar dommen og om han ønsker avskrift av den.
 
-Er siktede ikke til stede, anses dommen avsagt når den er underskrevet. Retten skal sørge for at dommen snarest mulig forkynnes for siktede, jf. domstolloven § 159 a, med slik opplysning som nevnt i annet ledd. Han skal samtidig spørres om han vedtar dommen.
+Er siktede ikke til stede, anses dommen avsagt når den er underskrevet. Retten skal sørge for at dommen snarest mulig forkynnes for siktede, jf. [domstolloven § 159 a](lov/1915-08-13-5/§159a), med slik opplysning som nevnt i annet ledd. Han skal samtidig spørres om han vedtar dommen.
 
 Retten sørger for at dommen snarest mulig blir meddelt bistandsadvokaten og fornærmede som har fått avgjort krav etter [§ 3](lov/1981-05-22-25/§3).
 
@@ -969,7 +969,7 @@ Siktede plikter etter lovlig innkalling å møte til
 
 1. hovedforhandlingen,
 2. andre rettsmøter når retten finner hans fremmøte nødvendig etter sakens stilling, og
-3. domsforkynnelse eller fremmøteforkynnelse etter domstolloven § 159 a.
+3. domsforkynnelse eller fremmøteforkynnelse etter [domstolloven § 159 a](lov/1915-08-13-5/§159a).
 
 Er siktede pågrepet eller fengslet, skal han fremstilles til ethvert rettsmøte hvor han ville hatt plikt til å møte om han hadde vært på frifot.
 
@@ -995,7 +995,7 @@ Etter omstendighetene gjøres siktede også oppmerksom på adgangen til å samty
 
 ### § 88
 
-Dersom en siktet som er stevnet i samsvar med [§ 42](lov/1981-05-22-25/§42) annet ledd eller domstolloven § 159 b, jf. domstolloven § 159 a annet eller tredje ledd, eller [§ 86](lov/1915-08-13-5/§86) og [§ 87](lov/1915-08-13-5/§87) første eller tredje ledd, uteblir fra rettsmøtet eller fra fremmøteforkynnelsen uten at det er opplyst at han har gyldig fravær, kan retten beslutte at han skal pågripes for straks å fremstilles eller for å holdes fengslet inntil han kan bli fremstilt. Like med uteblivelse anses det at siktede møter beruset. Fengsling kan bare brukes når hans fremmøte er nødvendig etter loven eller antas nødvendig etter sakens stilling. Ved uteblivelse fra fremmøteforkynnelse kan beslutning etter leddet her også treffes av påtalemyndigheten.
+Dersom en siktet som er stevnet i samsvar med [§ 42](lov/1981-05-22-25/§42) annet ledd eller [domstolloven § 159 b](lov/1915-08-13-5/§159b), jf. [domstolloven § 159 a](lov/1915-08-13-5/§159a) annet eller tredje ledd, eller [§ 86](lov/1915-08-13-5/§86) og [§ 87](lov/1915-08-13-5/§87) første eller tredje ledd, uteblir fra rettsmøtet eller fra fremmøteforkynnelsen uten at det er opplyst at han har gyldig fravær, kan retten beslutte at han skal pågripes for straks å fremstilles eller for å holdes fengslet inntil han kan bli fremstilt. Like med uteblivelse anses det at siktede møter beruset. Fengsling kan bare brukes når hans fremmøte er nødvendig etter loven eller antas nødvendig etter sakens stilling. Ved uteblivelse fra fremmøteforkynnelse kan beslutning etter leddet her også treffes av påtalemyndigheten.
 
 Gir siktedes forhold grunn til å frykte for at han vil utebli fra en berammet hovedforhandling, kan retten straks treffe beslutning etter reglene i første ledd. Er det fare ved opphold, kan beslutningen treffes av påtalemyndigheten. Spørsmålet skal i så fall snarest mulig forelegges for den rett som behandler saken. Stiller siktede sikkerhet for sitt fremmøte etter reglene i [§ 188](lov/1981-05-22-25/§188), kan avhenting unnlates.
 
@@ -2451,7 +2451,7 @@ Kameraovervåkingen skal meldes til påtalemyndigheten for godkjennelse så snar
 
 Vedvarende eller regelmessig gjentatt skjult kameraovervåking kan rettes mot personer på offentlig sted eller privat sted som er synlig for allmennheten, når det foreligger skjellig grunn til mistanke om en eller flere straffbare handlinger som etter loven kan medføre høyere straff enn fengsel i 6 måneder, og slik overvåking vil være av vesentlig betydning for etterforskningen. Tillatelse gis av retten ved beslutning.
 
-Dersom det ved opphold er stor fare for at etterforskningen vil lide, kan ordre fra påtalemyndigheten tre istedenfor rettens avgjørelse etter første ledd. Reglene i § 216 d gjelder tilsvarende.
+Dersom det ved opphold er stor fare for at etterforskningen vil lide, kan ordre fra påtalemyndigheten tre istedenfor rettens avgjørelse etter første ledd. Reglene i [§ 216 d](lov/1981-05-22-25/§216d) gjelder tilsvarende.
 
 > Tilføyd ved lov [28 juni 2002 nr. 54](lov/2002-06-28-54), endret ved lov [28 juni 2002 nr. 54](lov/2002-06-28-54) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)). [17 juni 2016 nr. 54](lov/2016-06-17-54) (ikr. 17 juni 2016 iflg. [res. 17 juni 2016 nr. 668](forskrift/2016-06-17-668)), opphevet ved lov [21 juni 2019 nr. 50](lov/2019-06-21-50) (ikr. 1 juli 2019 iflg. [res. 21 juni 2019 nr. 779](forskrift/2019-06-21-779)), tilføyd ved lov [19 juni 2026 nr. 49](lov/2026-06-19-49) (i kraft 1 okt 2026 iflg. [res. 19 juni 2026 nr. 1135](forskrift/2026-06-19-1135)).
 
@@ -2788,7 +2788,7 @@ Alle skal bevare taushet om at det er begjært eller besluttet kommunikasjonskon
 
 Alle skal bevare taushet overfor uvedkommende om opplysninger om noens private forhold som de blir kjent med i forbindelse med kommunikasjonskontrollen.
 
-> Tilføyd ved lov [5 juni 1992 nr. 52](lov/1992-06-05-52), endret ved lover [13 mai 1994 nr. 11](lov/1994-05-13-11), [3 des 1999 nr. 82](lov/1999-12-03-82) (ikr. 15 okt 2000 iflg. [res. 22 sep 2000 nr. 958](forskrift/2000-09-22-958)), [21 juni 2013 nr. 86](lov/2013-06-21-86) (ikr. 13 sep 2013 iflg. [res. 13 sep 2013 nr. 1078](forskrift/2013-09-13-1078)), [17 juni 2016 nr. 54](lov/2016-06-17-54) (ikr. 17 juni 2016 iflg. [res. 17 juni 2016 nr. 668](forskrift/2016-06-17-668)), [16 juni 2017 nr. 59](lov/2017-06-16-59) (ikr. 16 juni 2017 iflg. [res. 16 juni 2017 nr. 783](forskrift/2017-06-16-783)), [24 april 2020 nr. 33](lov/2020-04-24-33) (ikr. 1 feb 2021 iflg. res. [11 des 2020 nr. 2702](forskrift/2020-12-11-2702)), [18 juni 2021 nr. 128](lov/2021-06-18-128) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1963](forskrift/2021-06-18-1963)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [5 juni 1992 nr. 52](lov/1992-06-05-52), endret ved lover [13 mai 1994 nr. 11](lov/1994-05-13-11), [3 des 1999 nr. 82](lov/1999-12-03-82) (ikr. 15 okt 2000 iflg. [res. 22 sep 2000 nr. 958](forskrift/2000-09-22-958)), [21 juni 2013 nr. 86](lov/2013-06-21-86) (ikr. 13 sep 2013 iflg. [res. 13 sep 2013 nr. 1078](forskrift/2013-09-13-1078)), [17 juni 2016 nr. 54](lov/2016-06-17-54) (ikr. 17 juni 2016 iflg. [res. 17 juni 2016 nr. 668](forskrift/2016-06-17-668)), [16 juni 2017 nr. 59](lov/2017-06-16-59) (ikr. 16 juni 2017 iflg. [res. 16 juni 2017 nr. 783](forskrift/2017-06-16-783)), [24 april 2020 nr. 33](lov/2020-04-24-33) (ikr. 1 feb 2021 iflg. res. [11 des 2020 nr. 2702](forskrift/2020-12-11-2702)), [18 juni 2021 nr. 128](lov/2021-06-18-128) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 1963](forskrift/2021-06-18-1963)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](forskrift/2026-12-18-3000)). **Endres** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 216 j
 
@@ -3108,7 +3108,7 @@ Har et barn som ikke er fylt 12 år, forøvet en ellers straffbar handling, kan 
 
 Ved brann og andre ulykker kan det foretas etterforsking om årsaken selv om det ikke er grunn til mistanke om straffbart forhold. Det samme gjelder når barn under 18 år dør plutselig og uventet.
 
-> Endret ved lover [17 juli 1992 nr. 100](lov/1992-07-17-100), [21 mars 2003 nr. 18](lov/2003-03-21-18) (ikr. 1 apr 2003 iflg. [res. 21 mars 2003 nr. 358](forskrift/2003-03-21-358)), [24 juni 2011 nr. 32](lov/2011-06-24-32) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 652](forskrift/2011-06-24-652)).
+> Endret ved lover [17 juli 1992 nr. 100](lov/1992-07-17-100), [21 mars 2003 nr. 18](lov/2003-03-21-18) (ikr. 1 apr 2003 iflg. [res. 21 mars 2003 nr. 358](forskrift/2003-03-21-358)), [24 juni 2011 nr. 32](lov/2011-06-24-32) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 652](forskrift/2011-06-24-652)). **Endres** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 225
 
@@ -3137,7 +3137,7 @@ Etterforskingen skal være objektiv. Er en bestemt person mistenkt, skal etterfo
 
 Etterforskingen skal gjennomføres så raskt som mulig og slik at ingen unødig utsettes for mistanke eller ulempe.
 
-> Endret ved lover [11 juni 1999 nr. 39](lov/1999-06-11-39) (ikr. 1 juli 1999), [21 mars 2003 nr. 18](lov/2003-03-21-18) (ikr. 1 apr 2003 iflg. [res. 21 mars 2003 nr. 358](forskrift/2003-03-21-358)), [17 juni 2005 nr. 87](lov/2005-06-17-87) (ikr. 5 aug 2005 iflg. [res. 5 aug 2005 nr. 849](forskrift/2005-08-05-849)), [20 juni 2014 nr. 49](lov/2014-06-20-49) (ikr. 1 juli 2014 iflg. [res. 20 juni 2014 nr. 795](forskrift/2014-06-20-795)), [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570)), [18 juni 2021 nr. 97](lov/2021-06-18-97) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](forskrift/2022-10-14-1739)).
+> Endret ved lover [11 juni 1999 nr. 39](lov/1999-06-11-39) (ikr. 1 juli 1999), [21 mars 2003 nr. 18](lov/2003-03-21-18) (ikr. 1 apr 2003 iflg. [res. 21 mars 2003 nr. 358](forskrift/2003-03-21-358)), [17 juni 2005 nr. 87](lov/2005-06-17-87) (ikr. 5 aug 2005 iflg. [res. 5 aug 2005 nr. 849](forskrift/2005-08-05-849)), [20 juni 2014 nr. 49](lov/2014-06-20-49) (ikr. 1 juli 2014 iflg. [res. 20 juni 2014 nr. 795](forskrift/2014-06-20-795)), [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570)), [18 juni 2021 nr. 97](lov/2021-06-18-97) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](forskrift/2022-10-14-1739)). **Endres** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 227
 
@@ -5014,41 +5014,41 @@ Overfor kjennelse som avviser en sak, eller som avviser en anke over dom, kommer
 
 > Overskriften endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570)).
 
-### Kap 28. (Opphevet)
+### Kap 28. Selvstendig inndragning
 
-> Kapitlet opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser).
+> Kapitlet opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 402. (Opphevet)
 
-> Endret ved lov [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser).
+> Endret ved lov [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 403. (Opphevet)
 
-> Endret ved lover [14 juni 1985 nr. 71](lov/1985-06-14-71), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [1 nov 2019 nr. 71](lov/2019-11-01-71) (ikr. 1 nov 2019 iflg. [res. 1 nov 2019 nr. 1449](forskrift/2019-11-01-1449)), opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser).
+> Endret ved lover [14 juni 1985 nr. 71](lov/1985-06-14-71), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [1 nov 2019 nr. 71](lov/2019-11-01-71) (ikr. 1 nov 2019 iflg. [res. 1 nov 2019 nr. 1449](forskrift/2019-11-01-1449)), opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 404. (Opphevet)
 
-> Endret ved lov [14 juni 1985 nr. 71](lov/1985-06-14-71), opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser).
+> Endret ved lov [14 juni 1985 nr. 71](lov/1985-06-14-71), opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 405. (Opphevet)
 
-> Opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser).
+> Opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 406. (Opphevet)
 
-> Endret ved lover [24 juni 1994 nr. 36](lov/1994-06-24-36) (ikr. 1 juli 1997 iflg. [res. 13 juni 1997 nr. 573](forskrift/1997-06-13-573)), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser).
+> Endret ved lover [24 juni 1994 nr. 36](lov/1994-06-24-36) (ikr. 1 juli 1997 iflg. [res. 13 juni 1997 nr. 573](forskrift/1997-06-13-573)), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 407. (Opphevet)
 
-> Endret ved lover [11 juni 1993 nr. 80](lov/1993-06-11-80) (ikr. 1 aug 1995), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), opphevet ved lov [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015).
+> Endret ved lover [11 juni 1993 nr. 80](lov/1993-06-11-80) (ikr. 1 aug 1995), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), opphevet ved lov [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015). **Tilføyes** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 408. (Opphevet)
 
-> Opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser).
+> Opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 409. (Opphevet)
 
-> Endret ved lover [11 juni 1993 nr. 80](lov/1993-06-11-80) (ikr. 1 aug 1995), [17 jan 1997 nr. 11](lov/1997-01-17-11) (ikr. 1 jan 2002 iflg. [lov 15 juni 2001 nr. 64](lov/2001-06-15-64)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endret ved lov [5 apr 2013 nr. 12](lov/2013-04-05-12)), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), endret ved lov [16 juni 2017 nr. 58](lov/2017-06-16-58) (ikr. 1 jan 2018 iflg. [res. 13 okt 2017 nr. 1613](forskrift/2017-10-13-1613)), [4 des 2020 nr. 135](lov/2020-12-04-135) (ikr. 4 des 2020 iflg. res. [4 des 2020 nr. 2592](forskrift/2020-12-04-2592)), opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser).
+> Endret ved lover [11 juni 1993 nr. 80](lov/1993-06-11-80) (ikr. 1 aug 1995), [17 jan 1997 nr. 11](lov/1997-01-17-11) (ikr. 1 jan 2002 iflg. [lov 15 juni 2001 nr. 64](lov/2001-06-15-64)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endret ved lov [5 apr 2013 nr. 12](lov/2013-04-05-12)), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), endret ved lov [16 juni 2017 nr. 58](lov/2017-06-16-58) (ikr. 1 jan 2018 iflg. [res. 13 okt 2017 nr. 1613](forskrift/2017-10-13-1613)), [4 des 2020 nr. 135](lov/2020-12-04-135) (ikr. 4 des 2020 iflg. res. [4 des 2020 nr. 2592](forskrift/2020-12-04-2592)), opphevet ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570), se ikrafttredelsesvedtak punkt 2 for overgangsbestemmelser). **Tilføyes** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 410. (Opphevet)
 
@@ -5491,7 +5491,7 @@ Kongen kan bestemme at krigstidsbestemmelsene i [militær straffelov](lov/1902-0
 
 ### § 464
 
-Militære etterforskere kan etterforske de straffesaker som fremgår av militærpolitiloven § 22.
+Militære etterforskere kan etterforske de straffesaker som fremgår av [militærpolitiloven § 22](lov/2023-11-24-85/§22).
 
 Militære etterforskere likestilles med polititjenestepersoner ved etterforskning og bruk av tvangsmidler.
 
