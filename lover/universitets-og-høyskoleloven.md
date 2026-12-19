@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2024-08-01"
 last_change_in_force: "2026-08-01"
 last_updated: "2025-08-20"
-xml_hash: "73047b790a821c5411f9ba30ff532ebc320a64548875a7ec00dd8ab19f73aac6"
+xml_hash: "e513524327cd94260c0e94fa87134a7e929908fbdf146d31e2844e9520ab3c76"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-08-01T06:26:11.637345+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -451,7 +451,7 @@ Private universiteter og høyskoler skal ha et økonomisk skille mellom de akkre
 
 Departementet kan gi forskrift om krav til regnskap, dokumentasjon og revisjon.
 
-> Endret ved lov [10 april 2025 nr. 11](lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](forskrift/2025-06-24-1203)).
+> Endret ved lov [10 april 2025 nr. 11](lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](forskrift/2025-06-24-1203)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 6-7. Pålegg om retting
 
