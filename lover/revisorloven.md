@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2021-01-01"
 last_change_in_force: "2025-04-01"
 last_updated: "2024-12-02"
-xml_hash: "41ceb3a3bc8ac0e7f7aa32cd543e90573df5b033ec37ada3729679221a577f89"
+xml_hash: "5228997c919cea3eeae8ed712addb28e81c2440d048b7ab44a71d255a60135c7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32006L0043"
@@ -308,6 +308,10 @@ Revisor- og attestantregisteret skal inneholde følgende opplysninger om revisjo
 
 > Endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)).
 
+### § 6-5. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+> **Tilføyes** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+
 ## Kapittel 7 Organisasjon og kvalitetsstyring
 
 ### § 7-1. Organisering av virksomheten og kvalitetsstyring
@@ -455,7 +459,7 @@ Revisor kan ikke avtale betinget honorar. Honoraret kan heller ikke være helt e
 
 (2) Før et revisjonsforetak påtar seg eller fortsetter en lovfestet revisjon av et foretak som er et mellomstort eller stort foretak etter [regnskapsloven § 1-5](lov/1998-07-17-56/§1-5) eller påtar seg eller fortsetter attestasjon av pliktig bærekraftsrapportering etter [regnskapsloven § 2-3](lov/1998-07-17-56/§2-3), skal det vurderes om revisjonsforetaket har nødvendig tilgang på kompetente personer, tid og ressurser til å utføre oppdraget og om den oppdragsansvarlige revisoren har nødvendig godkjenning. Ved lovfestet revisjon av foretak av allmenn interesse skal revisor i tillegg vurdere de forholdene som er angitt i revisjonsforordningen artikkel 6.
 
-> Endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)).
+> Endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 9-3. Oppdragsansvarlig revisor
 
@@ -561,7 +565,7 @@ Revisor har plikt til å trekke seg fra et oppdrag om lovfestet revisjon eller a
 
 (5) Der attestasjonen er utført av mer enn én revisor, skal revisorene bli enige om resultatet av attestasjonen av bærekraftsrapporteringen og avgi en felles attestasjonsuttalelse. Hvis revisorene ikke blir enige, skal revisorene gi uttrykk for en mening om bærekraftsrapporteringen i hvert sitt avsnitt i attestasjonsuttalelsen og angi årsaken til uenigheten.
 
-> Tilføyd ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)).
+> Tilføyd ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 9-8. Særlige krav ved revisjon av konsernregnskaper og attestasjon av pliktig konsolidert bærekraftsrapportering mv.
 
@@ -664,7 +668,7 @@ Revisor har plikt til å trekke seg fra et oppdrag om lovfestet revisjon eller a
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
-> **Endres** ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 12-2. Nasjonal tilsynsmyndighet
 
@@ -719,7 +723,7 @@ Ved revisjon av foretak av allmenn interesse er perioden etter [§ 8-8](lov/2020
 
 (7) Departementet kan fastsette forskrift om registrering og tilsyn med registrerte revisjonsforetak.
 
-> Endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)).
+> Endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ## Kapittel 13 Kvalitetskontroll mv.
 
