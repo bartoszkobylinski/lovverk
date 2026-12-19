@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2018-01-01"
 last_change_in_force: "2024-07-01"
 last_updated: "2025-03-12"
-xml_hash: "d06081f859c2d68fb7c993aa17bbef81f5fc9c22038dbfc4b1a5105d116eed5e"
+xml_hash: "e2574a9d5933085728bd04c86ebf375c2553ebb61eace034d8fdfb34b57cb96e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-01T10:53:16.759325+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "31992L0085"
@@ -311,13 +311,13 @@ Virksomhetens ansatte og deres representanter, Diskrimineringsnemnda, Likestilli
 
 Opplysningene kan bare gis i den utstrekning de er nødvendige for å undersøke om arbeidsgiver har overholdt sin aktivitets- og dokumentasjonsplikt etter [likestillings- og diskrimineringsloven § 26](lov/2017-06-16-51/§26).
 
-> Tilføyd ved [lov 21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776), endring endret ved [lov 20 des 2019 nr. 110](lov/2019-12-20-110)).
+> Tilføyd ved [lov 21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776), endring endret ved [lov 20 des 2019 nr. 110](lov/2019-12-20-110)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 26 c. Forankring i selskapers styre
 
 Styret i aksjeselskaper og allmennaksjeselskaper skal sørge for at plikten til aktivt likestillingsarbeid og plikten til å redegjøre for dette oppfylles i samsvar med [likestillings- og diskrimineringsloven §§ 26](lov/2017-06-16-51/§26) og [26 a](lov/2017-06-16-51/§26a) og [regnskapsloven § 3-3 c](lov/1998-07-17-56/§3-3c).[^1]
 
-> Tilføyd ved [lov 21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)).
+> Tilføyd ved [lov 21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 1 Inkurie: Regnskapsloven § 3-3 c om redegjørelse om samfunnsansvar ble opphevet 1. november 2024.
 
