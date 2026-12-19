@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-04-01"
 last_change_in_force: "2026-08-01"
 last_updated: null
-xml_hash: "26e7da3f47c6c45431091b9b862d5dc67cf8f0cc8deb329d2f956c7505c0cb0e"
+xml_hash: "c7906ca1d955b0b7e560c77589d680dbddc830cdb52bfa3e38a8a29d4e093282"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-08-01T06:26:11.637345+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32009L0138"
@@ -326,7 +326,7 @@ Departementet kan i forskrift gi regler om Finanstilsynets behandling av saker s
 
 ### § 6-5. Offentliggjøring av vedtak om administrative sanksjoner mv.
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## Kapittel 7 Ikrafttreden og overgangsbestemmelser. Endringer i andre lover
 
