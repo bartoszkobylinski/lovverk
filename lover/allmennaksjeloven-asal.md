@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1999-01-01"
 last_change_in_force: "2025-06-20"
 last_updated: "2026-10-09"
-xml_hash: "1ba351d57d0bb2c6982192a5c88833b4071a8ad041c1eddd1c81afc43742773c"
+xml_hash: "5c41dd0a8eec464af414d6b4ce3d3bc57808902278dff87392968890346e29eb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -558,6 +558,10 @@ Meldingen skal dateres og signeres av samtlige styremedlemmer i morselskapet, me
 (7) Fjerde og femte ledd gjelder ikke for avtale som nevnt i [§ 3-16](lov/1997-06-13-45/§3-16) som datterselskapet inngår.
 
 > Tilføyd ved lov [6 des 2019 nr. 77](lov/2019-12-06-77) (ikr. 1 jan 2020 iflg. [res. 6 des 2019 nr. 1648](forskrift/2019-12-06-1648), unntatt annet ledd annet og tredje punktum), endret ved lover [6 des 2019 nr. 77](lov/2019-12-06-77) (ikr. 1 jan 2021 iflg. [res. 30 okt 2020 nr. 2185](forskrift/2020-10-30-2185), gjelder annet ledd annet og tredje punktum), [18 juni 2021 nr. 137](lov/2021-06-18-137) (ikr. 18 juni 2021 iflg. [res. 18 juni 2021 nr. 1986](forskrift/2021-06-18-1986)).
+
+### § 3-20. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+> **Tilføyes** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## Kapittel 4. Aksjeeierne, overgang av aksjer mv
 
@@ -1369,7 +1373,7 @@ Godtgjørelse til styremedlemmer, varamedlemmer og observatører fastsettes av g
 
 (7) Departementet kan i forskrift gi nærmere regler om innholdet i retningslinjene.
 
-> Tilføyd ved lov [15 des 2006 nr. 88](lov/2006-12-15-88) (ikr. 1 jan 2007 iflg. [res. 15 des 2006 nr. 1432](forskrift/2006-12-15-1432)), endret ved lover [6 des 2019 nr. 77](lov/2019-12-06-77) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2712](forskrift/2020-12-11-2712)), [12 april 2024 nr. 17](lov/2024-04-12-17) (i kraft 1 juli 2024 iflg. [res. 12 april 2024 nr. 602](forskrift/2024-04-12-602)).
+> Tilføyd ved lov [15 des 2006 nr. 88](lov/2006-12-15-88) (ikr. 1 jan 2007 iflg. [res. 15 des 2006 nr. 1432](forskrift/2006-12-15-1432)), endret ved lover [6 des 2019 nr. 77](lov/2019-12-06-77) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2712](forskrift/2020-12-11-2712)), [12 april 2024 nr. 17](lov/2024-04-12-17) (i kraft 1 juli 2024 iflg. [res. 12 april 2024 nr. 602](forskrift/2024-04-12-602)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 6-16 b. Rapport om lønn og annen godtgjørelse til ledende personer i noterte selskaper
 
@@ -1709,7 +1713,7 @@ For selskaper som er foretak av allmenn interesse etter [revisorloven § 1-2](lo
 
 (4) Møtet skal gjennomføres som et fysisk eller elektronisk møte. Revisor deltar i møtet på samme måte som styremedlemmene. Dersom møtet avholdes som et fysisk møte, kan revisor delta elektronisk om dette godkjennes av styremedlemmene.
 
-> Tilføyd ved lov [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)), endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)).
+> Tilføyd ved lov [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)), endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### II. Bærekraftsrapportering
 
