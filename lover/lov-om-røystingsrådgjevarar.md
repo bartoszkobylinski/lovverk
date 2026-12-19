@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2021-07-01"
 last_change_in_force: "2025-04-01"
 last_updated: "2022-03-10"
-xml_hash: "b9c9d8aee13c0af27ebd9b9e78922bdf2ded21f63c0e2f90a8404edf1bb2893a"
+xml_hash: "3fdcc846d6fa05ccea208c99e497ce1bf24efcc6e1dda5ee12123e85a24f9ae0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32017L0828"
@@ -65,6 +65,10 @@ eu_basis:
 7. retningslinene for førebygging og handtering av potensielle interessekonfliktar.
 
 (2) Opplysningane som er nemnde i bokstav a til g skal vere offentleg og kostnadsfritt tilgjengelege på nettstaden til røystingsrådgjevaren i minst tre år etter datoen for offentleggjeringa. Dette gjeld ikkje opplysningar som allereie er offentleggjorde etter § 3. § 3 fjerde leddet gjeld på tilsvarande måte.
+
+## § 4 a. Tilgjengeleggjering gjennom European Single Access Point (ESAP)
+
+> **Tilføyes** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## § 5. Plikt til å opplyse om interessekonfliktar
 
