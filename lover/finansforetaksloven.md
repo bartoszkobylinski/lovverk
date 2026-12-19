@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2016-01-01"
 last_change_in_force: "2026-08-01"
 last_updated: "2025-01-09"
-xml_hash: "d28851bde125b396a01b3d220bdc7788a19eda6958f5e4c6caeed1790c9518e8"
+xml_hash: "c4f1f126a663825ab1d9b8cfe14f20a5250931a647a8dd71dc963f13a0926e3b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32009L0138"
@@ -1612,6 +1612,10 @@ Kredittforetaket kan inngå rente- og valutakontrakter for å oppfylle dette kra
 
 > Endret ved lov [23 mai 2022 nr. 31](lov/2022-05-23-31) (i kraft 8 juli 2022 iflg. res. [23 mai 2022 nr. 893](forskrift/2022-05-23-893)).
 
+### § 11-13 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+> **Tilføyes** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+
 ### § 11-14. Overvåking av sikkerhetsmassen
 
 (1) Før et kredittforetak utsteder obligasjoner med fortrinnsrett skal foretaket oppnevne en overvåker av sikkerhetsmassen. Kredittforetaket skal gi melding til Finanstilsynet om hvem som er overvåker.
@@ -2266,6 +2270,10 @@ Finansforetak skal rapportere til Finanstilsynet om ansvarlig kapital, kapitalkr
 
 > Tilføyd ved lov [6 des 2019 nr. 77](lov/2019-12-06-77) (i kraft 11 aug 2023 jfr. [res. 11 aug 2023 nr. 1319](forskrift/2023-08-11-1319)).
 
+### § 13-24. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+> **Tilføyes** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+
 ## Kapittel 14. Kapital- og soliditetskrav
 
 ### I. Kapitalkrav for banker, kredittforetak og finansieringsforetak
@@ -2416,6 +2424,10 @@ Beste estimat skal beregnes brutto uten fradrag for de beløp som kan innkreves 
 (1) Et forsikringsforetak skal minst én gang i året offentliggjøre en rapport om sin solvens og finansielle stilling. Ved endringer som vesentlig påvirker informasjonen som er offentliggjort, skal foretaket offentliggjøre oppdatert informasjon.
 
 (2) Departementet kan gi forskrift om foretakets offentliggjøring av informasjon og krav til dokumentasjon, herunder bestemmelser som gjør unntak fra personopplysningsloven.
+
+### § 14-12 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+> **Tilføyes** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 14-13. Tilsynsmessig oppfølging, retting og pålegg
 
@@ -3279,6 +3291,10 @@ Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i foretak som
 
 > Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), endret ved lov [3 mai 2019 nr. 14](lov/2019-05-03-14) (ikr. 3 mai 2019 iflg. [res. 3 mai 2019 nr. 561](forskrift/2019-05-03-561)).
 
+### § 20-4 a. Tilgjengeliggjøring gjennom European Single Access Point (ESAP)
+
+> **Tilføyes** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+
 ### II. Beredskap
 
 ### § 20-5. Gjenopprettingsplan
@@ -3391,7 +3407,7 @@ Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i foretak som
 
 (8) Departementet kan i forskrift gi utfyllende regler om konsernintern finansiell støtte.
 
-> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)).
+> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 20-9. Minstekrav til konvertibel gjeld
 
@@ -3484,7 +3500,7 @@ Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i foretak som
 
 (5) Bestemmelsene i første til fjerde ledd gjelder også for morselskap i norsk finanskonsern og i tilfelle foretak som inngår i konsernet. Før det det treffes vedtak etter første til tredje ledd, skal Finanstilsynet underrette konsernets tilsynsutvalg eller kriseutvalg. Tilsvarende gjelder dersom pålegg skal gis til norsk foretak som inngår i konsern med morselskap i annen EØS-stat.
 
-> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)).
+> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 20-13. Melding om kriserammet foretak
 
@@ -3583,7 +3599,7 @@ Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i foretak som
 
 (5) Finanstilsynet kan, istedenfor å oppnevne et administrasjonsstyre, oppnevne et nytt ordinært styre og ny ledelse i foretaket. Finanstilsynet kan helt eller delvis beholde hele eller deler av styret og ledelse dersom det er nødvendig for å oppnå formålene som nevnt i [§ 20-15](lov/2015-04-10-17/§20-15) tredje ledd.
 
-> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)).
+> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 20-18. Virkninger av vedtak om krisehåndtering
 
@@ -3841,7 +3857,7 @@ Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i foretak som
 
 (4) [§§ 20-16](lov/2015-04-10-17/§20-16) og [20-17](lov/2015-04-10-17/§20-17) gjelder tilsvarende ved vedtak om avvikling under offentlig administrasjon.
 
-> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)).
+> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 20-30. Virkninger av vedtak om avvikling under offentlig administrasjon
 
@@ -3948,7 +3964,7 @@ Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i foretak som
 
 (7) Departementet kan i forskrift gi nærmere regler om suspensjon av fordringer og sikkerhetsretter etter paragrafen her.
 
-> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)).
+> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 20-36. Suspensjon av hevingsrett mv.
 
@@ -3970,7 +3986,7 @@ Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i foretak som
 
 (7) Departementet kan i forskrift gi nærmere regler om suspensjon av hevingsrett mv. etter paragrafen her.
 
-> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)).
+> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### VIII. Vern for eiere, kreditorer og motparter
 
