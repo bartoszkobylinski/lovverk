@@ -8,14 +8,14 @@ short_title: "Endringslov til straffeloven"
 language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
-date_in_force: null
+date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "d85273ebc5b613a813db1b3bed992d833933d16dd1fd62546ec0243abf6bff72"
+xml_hash: "4a1fa4a9f9d0ca212d7d8d1816a2fdc5423e4167be568e560abc2c9b2c077a73"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-13T11:40:11.848780+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -64,4 +64,6 @@ Ilagt inndragning av utbytte kan fullbyrdes etter den ansvarliges død, dersom d
 
 ## II
 
-Loven gjelder fra den tiden Kongen bestemmer. De ulike bestemmelsene kan settes i kraft til forskjellig tid.
+Loven gjelder fra den tiden[^1] Kongen bestemmer. De ulike bestemmelsene kan settes i kraft til forskjellig tid.
+
+1 Fra 1. januar 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980).
