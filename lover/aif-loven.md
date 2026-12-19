@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-07-01"
 last_change_in_force: "2026-04-01"
 last_updated: "2022-03-24"
-xml_hash: "424939b24a16ddfe4646e7c13c72da5e8284c43a3c280cc14f01790995593da7"
+xml_hash: "78505980b29d09decc5f6ce4452b9b2f27167346ff05fdaa7fd77ab433848b60"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32011L0061"
@@ -108,7 +108,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 ## Kapittel 1a. Gjennomføring av internasjonale forpliktelser
 
-> Kapitlet tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)).
+> Kapitlet tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 1a-1. Gjennomføring av EuVECA-forordningen
 
@@ -118,7 +118,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
-> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)).
+> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 1a-2. Gjennomføring av EuSEF-forordningen
 
@@ -128,7 +128,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
-> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)).
+> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 1a-3. Gjennomføring av ELTIF-forordningen
 
@@ -140,13 +140,13 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (4) Departementet kan i forskrift gi nærmere regler om ikke-samarbeidsvillige jurisdiksjoner for skattemessige formål som nevnt i forordning [(EU) 2015/760](eu/32015r0760) artikkel 11.
 
-> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265)), endret ved lov [6 feb 2026 nr. 4](lov/2026-02-06-4) (i kraft 1 april 2026 iflg. [res. 6 feb 2026 nr. 148](forskrift/2026-02-06-148)).
+> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265)), endret ved lov [6 feb 2026 nr. 4](lov/2026-02-06-4) (i kraft 1 april 2026 iflg. [res. 6 feb 2026 nr. 148](forskrift/2026-02-06-148)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 1a-4. Pengemarkedsfondsforordningen
 
 [Pengemarkedsfondsforordningen](eu/32017r1131) gjelder på tilsvarende måte for fond som faller inn under pengemarkedsfondsforordningens anvendelsesområde og denne lovens anvendelsesområde, jf. [verdipapirfondloven § 1-7](lov/2011-11-25-44/§1-7).
 
-> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265)).
+> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ### § 1a-5. Gjennomføring av forordning om grensekryssende distribusjon av fond
 
@@ -156,7 +156,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her og i forskrift gjøre endringer i, herunder fastsette unntak fra, bestemmelsene gjennomført i første ledd til gjennomføring av Norges forpliktelser etter [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
-> Tilføyd ved lov [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](forskrift/2024-08-09-1913)).
+> Tilføyd ved lov [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](forskrift/2024-08-09-1913)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## Kapittel 2. Forvaltere
 
@@ -485,7 +485,7 @@ Dersom et alternativt investeringsfonds andel av stemmene i et selskap som angit
 
 (4) Departementet kan gi forskrift om retningslinjer for aktivt eierskap.
 
-> Tilføyd ved [lov 6 des 2019 nr. 77](lov/2019-12-06-77) (i kraft 11 aug 2023 jfr. [res. 11 aug 2023 nr. 1319](forskrift/2023-08-11-1319)).
+> Tilføyd ved [lov 6 des 2019 nr. 77](lov/2019-12-06-77) (i kraft 11 aug 2023 jfr. [res. 11 aug 2023 nr. 1319](forskrift/2023-08-11-1319)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## Kapittel 5. Depotmottaker
 
