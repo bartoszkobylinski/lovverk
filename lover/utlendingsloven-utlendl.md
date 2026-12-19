@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2010-01-01"
 last_change_in_force: "2026-10-01"
 last_updated: "2026-08-13"
-xml_hash: "5319b3d8149b8a9258351f1e0cc52786eef5bced87b905c4e7b34197e6719584"
+xml_hash: "33840b05bd3ee0e601b4e26d6d3777b68958e47b890f982db90170ce60ecce4f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32004L0038"
@@ -240,6 +240,8 @@ Utlendinger som har fått oppholdstillatelse før innreise, skal senest innen é
 Utlendinger som skifter bopel mens behandlingen av sak om oppholdstillatelse pågår, skal gi melding om dette til politiet. Når en utlending har fått avslag på en søknad om oppholdstillatelse, gjelder det samme fram til utlendingen har forlatt riket.
 
 Kongen kan i forskrift gi regler om at en utlending som ikke trenger oppholdstillatelse eller som har permanent oppholdstillatelse, skal gi melding til politiet om sin bopel i riket og melding til vedkommende myndighet om sitt arbeid eller erverv.
+
+> **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).
 
 ### § 20. Plikt i andre tilfeller til å gi melding til myndighetene
 
@@ -663,7 +665,7 @@ Første ledd første og annet punktum gjelder tilsvarende for søsken under 18 �
 
 Dersom oppholdstillatelse vil føre til en situasjon der flere enn to personer lever i et samliv som gifte, samboere eller en kombinasjon av dette, kan oppholdstillatelse til en søker som gjenforenes med en annen ektefelle, nektes. Oppholdstillatelse kan også nektes dersom tillatelsen vil lede til at søkeren blir gjenforent med en tidligere ektefelle, og det er sannsynlig at søkeren har til hensikt å gjenoppta samlivet med denne.
 
-> Endret ved lov [20 juni 2025 nr. 84](lov/2025-06-20-84) (i kraft 1 aug 2025 iflg. [res. 20 juni 2025 nr. 1125](forskrift/2025-06-20-1125)).
+> Endret ved lov [20 juni 2025 nr. 84](lov/2025-06-20-84) (i kraft 1 aug 2025 iflg. [res. 20 juni 2025 nr. 1125](forskrift/2025-06-20-1125)). **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).
 
 ### § 44. Familiegjenforening mellom norsk barn og barnets mor eller far
 
@@ -745,7 +747,7 @@ Oppholdstillatelse etter bestemmelsene i kapittelet her kan nektes dersom famili
 
 Kongen kan fastsette nærmere regler i forskrift, herunder unntak fra tredje ledd.
 
-> Endret ved lov [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 juli 2017 iflg. [res. 2 juni 2017 nr. 680](forskrift/2017-06-02-680)).
+> Endret ved lov [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 juli 2017 iflg. [res. 2 juni 2017 nr. 680](forskrift/2017-06-02-680)). **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).
 
 ### § 52. Fortsatt oppholdstillatelse på grunnlag av samværsordning med barn
 
@@ -907,7 +909,7 @@ Kongen kan gi forskrift om
 2. innholdet i vilkårene etter første ledd bokstav d, e og f og fjerde ledd og unntak fra disse vilkårene
 3. bortfall av permanent oppholdstillatelse og hvor langvarig et mellomliggende opphold i Norge skal være for at et opphold i utlandet ikke regnes som sammenhengende etter åttende ledd.
 
-> Endret ved lover [19 juni 2009 nr. 41](lov/2009-06-19-41) (ikr. 1 jan 2010 iflg. [res. 30 okt 2009 nr. 1324](forskrift/2009-10-30-1324)), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 okt 2016 iflg. [res. 30 sep 2016 nr. 1136](forskrift/2016-09-30-1136) for endr i annet til syvende ledd), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1588](forskrift/2016-12-16-1588) for endr i første ledd bokstav d og e og gjelder for søknader som fremmes 17 des 2016 eller senere), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 sep 2017 iflg. [res. 21 juni 2017 nr. 835](forskrift/2017-06-21-835) for endr i første ledd bokstav f og gjelder bare for søknader som fremmes 1 sep 2017 eller senere), [15 des 2017 nr. 108](lov/2017-12-15-108) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2045](forskrift/2017-12-15-2045)), [18 des 2020 nr. 150](lov/2020-12-18-150) (ikr. 18 des 2020 iflg. [res. 18 des 2020 nr. 2834](forskrift/2020-12-18-2834), endringen gjelder fra 1 des 2020, se loven del III nr. 2), [7 mai 2021 nr. 32](lov/2021-05-07-32) (ikr. 10 sep 2021 iflg. [res. 3 sep 2021 nr. 2659](forskrift/2021-09-03-2659)), [25 mars 2022 nr. 16](lov/2022-03-25-16) (i kraft 1 mai 2022 iflg. [res. 8 april 2022 nr. 549](forskrift/2022-04-08-549)), [20 juni 2025 nr. 84](lov/2025-06-20-84) (i kraft 1 sep 2025 iflg. [res. 20 juni 2025 nr. 1125](forskrift/2025-06-20-1125), se endringsloven del III nr. 3 for overgangsregel).
+> Endret ved lover [19 juni 2009 nr. 41](lov/2009-06-19-41) (ikr. 1 jan 2010 iflg. [res. 30 okt 2009 nr. 1324](forskrift/2009-10-30-1324)), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 okt 2016 iflg. [res. 30 sep 2016 nr. 1136](forskrift/2016-09-30-1136) for endr i annet til syvende ledd), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1588](forskrift/2016-12-16-1588) for endr i første ledd bokstav d og e og gjelder for søknader som fremmes 17 des 2016 eller senere), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 sep 2017 iflg. [res. 21 juni 2017 nr. 835](forskrift/2017-06-21-835) for endr i første ledd bokstav f og gjelder bare for søknader som fremmes 1 sep 2017 eller senere), [15 des 2017 nr. 108](lov/2017-12-15-108) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2045](forskrift/2017-12-15-2045)), [18 des 2020 nr. 150](lov/2020-12-18-150) (ikr. 18 des 2020 iflg. [res. 18 des 2020 nr. 2834](forskrift/2020-12-18-2834), endringen gjelder fra 1 des 2020, se loven del III nr. 2), [7 mai 2021 nr. 32](lov/2021-05-07-32) (ikr. 10 sep 2021 iflg. [res. 3 sep 2021 nr. 2659](forskrift/2021-09-03-2659)), [25 mars 2022 nr. 16](lov/2022-03-25-16) (i kraft 1 mai 2022 iflg. [res. 8 april 2022 nr. 549](forskrift/2022-04-08-549)), [20 juni 2025 nr. 84](lov/2025-06-20-84) (i kraft 1 sep 2025 iflg. [res. 20 juni 2025 nr. 1125](forskrift/2025-06-20-1125), se endringsloven del III nr. 3 for overgangsregel). **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).
 
 ### § 63. Tilbakekall av oppholdstillatelse
 
@@ -987,22 +989,22 @@ En utlending som har midlertidig oppholdstillatelse kan utvises:
 
 1. når utlendingen for mindre enn fem år siden i utlandet har sonet eller er ilagt straff for et forhold som etter norsk lov kan føre til fengselsstraff i mer enn ett år. Tilsvarende gjelder ved en ilagt særreaksjon som følge av et straffbart forhold som nevnt,
 2. når utlendingen for mindre enn ett år siden her i riket har sonet eller er ilagt straff eller særreaksjon for et forhold som kan føre til fengselsstraff i mer enn ett år,
-3. når utlendingen for mindre enn ett år siden her i riket har sonet eller er ilagt straff eller særreaksjon for overtredelse av et av følgende straffebud i straffeloven:
+3. når utlendingen for mindre enn ett år siden her i riket har sonet eller er ilagt straff eller særreaksjon for overtredelse av et av følgende straffebud i [straffeloven](lov/2005-05-20-28):
 
-   - § 168 (brudd på oppholds- og kontaktforbud)
-   - § 182 første ledd (opptøyer)
-   - § 189 (ulovlig bevæpning på offentlig sted)
-   - § 231 annet ledd (uaktsom narkotikaovertredelse)
-   - § 237 fjerde ledd (grovt uaktsom smitteoverføring)
-   - § 262 første ledd (brudd på ekteskapsloven)
-   - § 263 (trusler)
-   - § 271 første ledd (kroppskrenkelse)
-   - § 297 (seksuell handling uten samtykke)
-   - § 298 (seksuelt krenkende atferd offentlig eller uten samtykke)
-   - § 305 (seksuelt krenkende atferd mv. overfor barn under 16 år)
-   - § 306 (avtale om møte for å begå seksuelt overgrep)
-   - § 374 første punktum (grovt uaktsomt bedrageri)
-   - § 380 (grovt uaktsomt skattesvik)
+   - [§ 168](lov/2005-05-20-28/§168) (brudd på oppholds- og kontaktforbud)
+   - [§ 182 første ledd](lov/2005-05-20-28/§182/ledd/1) (opptøyer)
+   - [§ 189](lov/2005-05-20-28/§189) (ulovlig bevæpning på offentlig sted)
+   - [§ 231 annet ledd](lov/2005-05-20-28/§231/ledd/2) (uaktsom narkotikaovertredelse)
+   - [§ 237 fjerde ledd](lov/2005-05-20-28/§237/ledd/4) (grovt uaktsom smitteoverføring)
+   - [§ 262 første ledd](lov/2005-05-20-28/§262/ledd/1) (brudd på [ekteskapsloven](lov/1991-07-04-47))
+   - [§ 263](lov/2005-05-20-28/§263) (trusler)
+   - [§ 271 første ledd](lov/2005-05-20-28/§271/ledd/1) (kroppskrenkelse)
+   - [§ 297](lov/2005-05-20-28/§297) (seksuell handling uten samtykke)
+   - [§ 298](lov/2005-05-20-28/§298) (seksuelt krenkende atferd offentlig eller uten samtykke)
+   - [§ 305](lov/2005-05-20-28/§305) (seksuelt krenkende atferd mv. overfor barn under 16 år)
+   - [§ 306](lov/2005-05-20-28/§306) (avtale om møte for å begå seksuelt overgrep)
+   - [§ 374 første punktum](lov/2005-05-20-28/§374/setning/1) (grovt uaktsomt bedrageri)
+   - [§ 380](lov/2005-05-20-28/§380) (grovt uaktsomt skattesvik)
 4. når utlendingen har overtrådt [straffeloven kapittel 18](lov/2005-05-20-28/kap18), eller har gitt trygt tilholdssted til noen som utlendingen kjenner til at har begått et slikt lovbrudd,
 5. når utlendingen er utelukket fra rett til anerkjennelse som flyktning etter [§ 31](lov/2008-05-15-35/§31) første ledd bokstav a til c, annet eller tredje ledd, eller ville blitt det ved en vurdering etter disse bestemmelsene, eller
 6. når utlendingen for mindre enn ett år siden her i riket har sonet eller er ilagt straff for alvorlig overtredelse av én eller flere bestemmelser i vegtrafikkloven, og utlendingen ble dømt til ubetinget fengselsstraff, den straffbare handlingen skapte særlig stor fare for andre trafikanter eller for allmennheten, eller utlendingen er straffet for flere lovovertredelser som kan føre til tap av retten til å føre motorvogn, eller for flere tilfeller av kjøring uten førerrett.
@@ -1016,19 +1018,19 @@ Dersom en straffbar handling ble begått før utlendingen fikk midlertidig oppho
 En utlending som har permanent oppholdstillatelse kan utvises:
 
 1. når utlendingen for mindre enn fem år siden i utlandet har sonet eller er ilagt straff for et forhold som etter norsk lov kan føre til fengselsstraff i to år eller mer. Tilsvarende gjelder ved en ilagt særreaksjon som følge av et straffbart forhold som nevnt,
-2. når utlendingen for mindre enn ett år siden her i riket har sonet eller er ilagt straff eller særreaksjon for et forhold som kan føre til fengselsstraff i to år eller mer, eller for overtredelse av et av følgende straffebud i straffeloven:
+2. når utlendingen for mindre enn ett år siden her i riket har sonet eller er ilagt straff eller særreaksjon for et forhold som kan føre til fengselsstraff i to år eller mer, eller for overtredelse av et av følgende straffebud i [straffeloven](lov/2005-05-20-28):
 
-   - § 182 første ledd (opptøyer)
-   - § 189 (ulovlig bevæpning på offentlig sted)
-   - § 231 annet ledd (uaktsom narkotikaovertredelse)
-   - § 237 fjerde ledd (grovt uaktsom smitteoverføring)
-   - § 262 første ledd (brudd på ekteskapsloven)
-   - § 263 (trusler)
-   - § 297 (seksuell handling uten samtykke)
-   - § 298 (seksuelt krenkende atferd offentlig eller uten samtykke)
-   - § 305 (seksuelt krenkende atferd mv. overfor barn under 16 år)
-   - § 306 (avtale om møte for å begå seksuelt overgrep)
-   - § 374 første punktum (grovt uaktsomt bedrageri)
+   - [§ 182 første ledd](lov/2005-05-20-28/§182/ledd/1) (opptøyer)
+   - [§ 189](lov/2005-05-20-28/§189) (ulovlig bevæpning på offentlig sted)
+   - [§ 231 annet ledd](lov/2005-05-20-28/§231/ledd/2) (uaktsom narkotikaovertredelse)
+   - [§ 237 fjerde ledd](lov/2005-05-20-28/§237/ledd/4) (grovt uaktsom smitteoverføring)
+   - [§ 262 første ledd](lov/2005-05-20-28/§262/ledd/1) (brudd på [ekteskapsloven](lov/1991-07-04-47))
+   - [§ 263](lov/2005-05-20-28/§263) (trusler)
+   - [§ 297](lov/2005-05-20-28/§297) (seksuell handling uten samtykke)
+   - [§ 298](lov/2005-05-20-28/§298) (seksuelt krenkende atferd offentlig eller uten samtykke)
+   - [§ 305](lov/2005-05-20-28/§305) (seksuelt krenkende atferd mv. overfor barn under 16 år)
+   - [§ 306](lov/2005-05-20-28/§306) (avtale om møte for å begå seksuelt overgrep)
+   - [§ 374 første punktum](lov/2005-05-20-28/§374/setning/1) (grovt uaktsomt bedrageri)
 3. når utlendingen har overtrådt [straffeloven kapittel 18](lov/2005-05-20-28/kap18), eller har gitt trygt tilholdssted til noen som utlendingen kjenner til at har begått et slikt lovbrudd, eller
 4. når utlendingen er utelukket fra rett til anerkjennelse som flyktning etter [§ 31](lov/2008-05-15-35/§31) første ledd bokstav a til c, annet eller tredje ledd, eller ville blitt det ved en vurdering etter disse bestemmelsene.
 
@@ -1291,7 +1293,7 @@ Dersom det organet som behandler en sak etter loven her, anser det som nødvendi
 
 Kongen skal i forskrift gi nærmere regler om hvilke organer som kan be om opplysninger etter første ledd, i hvilke sakstyper det kan innhentes opplysninger, hvem det kan innhentes opplysninger om og hvilke opplysninger som kan innhentes.
 
-> Endret ved lover [18 des 2009 nr. 132](lov/2009-12-18-132) (ikr. 8 jan 2010 iflg. [res. 8 jan 2010 nr. 3](forskrift/2010-01-08-3)), [24 juni 2011 nr. 30](lov/2011-06-24-30) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1252](forskrift/2011-12-16-1252)), [22 juni 2012 nr. 51](lov/2012-06-22-51) (ikr. 23 juni 2012 iflg. [res. 22 juni 2012 nr. 577](forskrift/2012-06-22-577)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [9 des 2016 nr. 88](lov/2016-12-09-88) (ikr. 1 okt 2017 iflg. [res. 9 juni 2017 nr. 718](forskrift/2017-06-09-718)), [20 des 2018 nr. 117](lov/2018-12-20-117) (ikr. 1 jan 2019 iflg. [res. 20 des 2018 nr. 2065](forskrift/2018-12-20-2065)), [25 mars 2022 nr. 16](lov/2022-03-25-16) (i kraft 1 juni 2022 iflg. [res. 20 mai 2022 nr. 886](forskrift/2022-05-20-886)).
+> Endret ved lover [18 des 2009 nr. 132](lov/2009-12-18-132) (ikr. 8 jan 2010 iflg. [res. 8 jan 2010 nr. 3](forskrift/2010-01-08-3)), [24 juni 2011 nr. 30](lov/2011-06-24-30) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1252](forskrift/2011-12-16-1252)), [22 juni 2012 nr. 51](lov/2012-06-22-51) (ikr. 23 juni 2012 iflg. [res. 22 juni 2012 nr. 577](forskrift/2012-06-22-577)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [9 des 2016 nr. 88](lov/2016-12-09-88) (ikr. 1 okt 2017 iflg. [res. 9 juni 2017 nr. 718](forskrift/2017-06-09-718)), [20 des 2018 nr. 117](lov/2018-12-20-117) (ikr. 1 jan 2019 iflg. [res. 20 des 2018 nr. 2065](forskrift/2018-12-20-2065)), [25 mars 2022 nr. 16](lov/2022-03-25-16) (i kraft 1 juni 2022 iflg. [res. 20 mai 2022 nr. 886](forskrift/2022-05-20-886)). **Endres** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
 
 ### § 84 a. Utlevering av opplysninger til politiet
 
@@ -1337,6 +1339,10 @@ Politiet skal uten hinder av taushetsplikt og etter skriftlig anmodning til mott
 Kongen kan gi forskrift om hvilke opplysninger som skal gis etter første ledd, om fremgangsmåten for innhenting av opplysninger etter første og tredje ledd, og den videre behandling av de innhentede opplysninger.
 
 > Tilføyd ved lov [9 jan 2015 nr. 2](lov/2015-01-09-2) (ikr. 1 juni 2015 iflg. [res. 22 mai 2015 nr. 527](forskrift/2015-05-22-527)), endret ved lover [20 apr 2018 nr. 11](lov/2018-04-20-11) (ikr. 20 apr 2018 iflg. [res. 20 apr 2018 nr. 592](forskrift/2018-04-20-592)), [18 juni 2021 nr. 97](lov/2021-06-18-97) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](forskrift/2022-10-14-1739)), [4 april 2025 nr. 7](lov/2025-04-04-7) (i kraft 2 juni 2025 iflg. [res. 4 april 2025 nr. 602](forskrift/2025-04-04-602)).
+
+### § 84 c. Opplysningsplikt og unntak fra taushetsplikt for opplysninger om utlendinger i utlendingsinternat
+
+> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
 
 ### § 85. Vandelsopplysninger i sak om familieinnvandring, jf. § 40 femte og sjette ledd og § 48
 
@@ -2105,7 +2111,7 @@ For å sikre formålet med oppholdet i internatet og utlendingenes rettigheter k
 
 Kongen kan gi utfyllende bestemmelser i forskrift.
 
-> Endret ved lover [20 nov 2015 nr. 94](lov/2015-11-20-94), [20 nov 2015 nr. 94](lov/2015-11-20-94) (endring endret ved lov [15 des 2017 nr. 108](lov/2017-12-15-108)), [20 apr 2018 nr. 9](lov/2018-04-20-9) (ikr. 15 mai 2018 iflg. [res. 20 apr 2018 nr. 590](forskrift/2018-04-20-590)), [11 juni 2021 nr. 72](lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](forskrift/2022-12-16-2254)), [4 april 2025 nr. 7](lov/2025-04-04-7) (i kraft 2 juni 2025 iflg. [res. 4 april 2025 nr. 602](forskrift/2025-04-04-602)).
+> Endret ved lover [20 nov 2015 nr. 94](lov/2015-11-20-94), [20 nov 2015 nr. 94](lov/2015-11-20-94) (endring endret ved lov [15 des 2017 nr. 108](lov/2017-12-15-108)), [20 apr 2018 nr. 9](lov/2018-04-20-9) (ikr. 15 mai 2018 iflg. [res. 20 apr 2018 nr. 590](forskrift/2018-04-20-590)), [11 juni 2021 nr. 72](lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](forskrift/2022-12-16-2254)), [4 april 2025 nr. 7](lov/2025-04-04-7) (i kraft 2 juni 2025 iflg. [res. 4 april 2025 nr. 602](forskrift/2025-04-04-602)). **Endres** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
 
 ### § 107 a. Tilsynsrådet for tvangsreturer og utlendingsinternatet
 
@@ -2115,7 +2121,39 @@ Enhver som utfører tjeneste eller arbeid for tilsynsrådet, har taushetsplikt e
 
 Kongen kan gi utfyllende bestemmelser i forskrift.
 
-> Tilføyd ved lov [11 juni 2021 nr. 72](lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](forskrift/2022-12-16-2254)), endret ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1283](forskrift/2026-06-19-1283)).
+> Tilføyd ved lov [11 juni 2021 nr. 72](lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](forskrift/2022-12-16-2254)), endret ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1283](forskrift/2026-06-19-1283)). **Endres** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft fra den tid Kongen bestemmer, blir § 107 j).
+
+### § 107 b. Midlertidig fratakelse av gjenstander
+
+> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 c. Andre kontrolltiltak fra kriminalomsorgen
+
+> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 d. Fellesskap og utelukkelse fra fellesskap
+
+> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 e. Generelle vilkår for kriminalomsorgens bruk av makt og maktmidler
+
+> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 f. Kriminalomsorgens adgang til å bruke maktmidler
+
+> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 g. Overføring til sikkerhetscelle
+
+> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 h. Saksbehandlingsregler for kriminalomsorgen. Taushetsplikt
+
+> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 i. Kontrolltiltak fra politiet
+
+> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
 
 ### § 108. Straff
 
@@ -2423,7 +2461,7 @@ Kongen kan gi nærmere bestemmelser i forskrift, herunder om at bortvisning ette
 
 ### § 122. Utvisning av hensyn til offentlig orden eller sikkerhet.
 
-EØS-borgere og deres familiemedlemmer, og utlendinger som nevnt i [lovens § 110](lov/2008-05-15-35/§110) fjerde ledd med oppholdsrett etter § 111 annet ledd eller § 114 annet ledd, kan utvises når hensynet til offentlig orden eller sikkerhet tilsier det. Det er et vilkår for utvisning at det hos utlendingen foreligger, eller må antas å foreligge, personlige forhold som innebærer en virkelig, umiddelbar og tilstrekkelig alvorlig trussel mot grunnleggende samfunnshensyn. Kongen kan i forskrift fastsette nærmere bestemmelser om hva som er omfattet av offentlig orden og sikkerhet.
+EØS-borgere og deres familiemedlemmer, og utlendinger som nevnt i [lovens § 110](lov/2008-05-15-35/§110) fjerde ledd med oppholdsrett etter [§ 111](lov/2008-05-15-35/§111) annet ledd eller [§ 114](lov/2008-05-15-35/§114) annet ledd, kan utvises når hensynet til offentlig orden eller sikkerhet tilsier det. Det er et vilkår for utvisning at det hos utlendingen foreligger, eller må antas å foreligge, personlige forhold som innebærer en virkelig, umiddelbar og tilstrekkelig alvorlig trussel mot grunnleggende samfunnshensyn. Kongen kan i forskrift fastsette nærmere bestemmelser om hva som er omfattet av offentlig orden og sikkerhet.
 
 En utlending som kan utvises etter første ledd, kan likevel ikke utvises når utlendingen
 
@@ -2529,7 +2567,7 @@ Kongen kan i forskrift fastsette unntak fra første, tredje og fjerde ledd, og k
 
 ### § 128. Instruksjonsmyndighet mv.
 
-Departementet kan, uavhengig av de begrensningene som følger av [§ 76](lov/2008-05-15-35/§76) annet ledd, instruere om saksbehandlingen og om alle prosessuelle beslutninger i enkeltsaker som kan berøre grunnleggende nasjonale interesser eller utenrikspolitiske hensyn. Departementet kan i enkeltsaker ikke instruere om bruk av tvangsmidler som besluttes i medhold av [lovens kapittel 12](lov/2008-05-15-35/kap12), jf. § 130.
+Departementet kan, uavhengig av de begrensningene som følger av [§ 76](lov/2008-05-15-35/§76) annet ledd, instruere om saksbehandlingen og om alle prosessuelle beslutninger i enkeltsaker som kan berøre grunnleggende nasjonale interesser eller utenrikspolitiske hensyn. Departementet kan i enkeltsaker ikke instruere om bruk av tvangsmidler som besluttes i medhold av [lovens kapittel 12](lov/2008-05-15-35/kap12), jf. [§ 130](lov/2008-05-15-35/§130).
 
 Departementet kan alltid instruere underliggende organer om å innvilge oppholdstillatelse i Norge eller om å treffe et annet vedtak eller beslutning til utlendingens fordel dersom saken berører grunnleggende nasjonale interesser eller utenrikspolitiske hensyn.
 
@@ -2621,7 +2659,7 @@ Kongen fastsetter nærmere regler i forskrift om hvem som kan oppnevnes som sær
 
 ### § 134. Den særskilte advokatens rolle
 
-Dersom det er oppnevnt særskilt advokat for utlendingen, skal vedkommende gjøres kjent med de opplysninger og bevis som føres etter samtykke i henhold til [tvisteloven § 22-1](lov/2005-06-17-90/§22-1) annet ledd, jf. § 133 første ledd, og ivareta utlendingens interesser i forbindelse med rettens behandling av disse. Retten bestemmer hvordan den særskilte advokaten skal få tilgang til de graderte opplysningene.
+Dersom det er oppnevnt særskilt advokat for utlendingen, skal vedkommende gjøres kjent med de opplysninger og bevis som føres etter samtykke i henhold til [tvisteloven § 22-1](lov/2005-06-17-90/§22-1) annet ledd, jf. [§ 133](lov/2008-05-15-35/§133) første ledd, og ivareta utlendingens interesser i forbindelse med rettens behandling av disse. Retten bestemmer hvordan den særskilte advokaten skal få tilgang til de graderte opplysningene.
 
 Den særskilte advokaten skal varsles om alle rettsmøter som avholdes i saken, og har rett til å være til stede under hele rettsmøtet.
 
