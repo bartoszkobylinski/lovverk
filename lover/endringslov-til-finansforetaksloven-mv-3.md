@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-07-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "453a175ad9b7575497fb8253a6fc30a1168a78a8ba410ac518d45edfb8410dae"
+xml_hash: "e0494d39fcd655e693dbfc3c946fb2f60a3db044b53f8f1aa46d791baec0bd8c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-13T11:40:11.848780+00:00"
+retrieved_at: "2026-12-19T09:56:10.304198+00:00"
 status: "current"
 eu_basis:
   - "32024L1619"
@@ -458,3 +458,22 @@ I [lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkr
 2. Departementet kan gi overgangsregler.
 
 1 Fra 1. juli 2026 for [endringsloven del I](lov/2026-06-19-40/kapI) [(finansforetaksloven) § 2-1 tredje ledd](lov/2015-04-10-17/§2-1/ledd/3), [§ 5-1 annet ledd](lov/2015-04-10-17/§5-1/ledd/2), [§ 5-2 første ledd bokstav d](lov/2015-04-10-17/§5-2/ledd/1/bokstav/d) og [e](lov/2015-04-10-17/§5-2/ledd/1/bokstav/e), [§ 5-9](lov/2015-04-10-17/§5-9), [§ 7-5](lov/2015-04-10-17/§7-5), [§ 8-5 fjerde ledd](lov/2015-04-10-17/§8-5/ledd/4), [§ 16-2](lov/2015-04-10-17/§16-2), [§ 19-11 sjette ledd](lov/2015-04-10-17/§19-11/ledd/6), og [§ 20-51 sjette ledd](lov/2015-04-10-17/§20-51/ledd/6) og [endringsloven del VIII](lov/2026-06-19-40/kapVIII) ([lov om Bankenes sikringsfond](lov/2018-03-23-3)) iflg. [res. 19 juni 2026 nr. 1151](forskrift/2026-06-19-1151).
+Fra 1. januar 2027 for
+• [Endringsloven del I](lov/2026-06-19-40/kapI) (finansforetaksloven) endringen i § 1-5, endringen i § 1-7, opphevelsen av § 1-8, endringen i § 2-1 første ledd, ny § 2-8 a, endringen i § 2-10 a, endringen i § 3-1, endringen i § 3-2, endringen i § 3-5, endringen i § 3-7, endringene i §§ 5-3 til 5-7, endringen i § 6-2, endringen i § 6-4, endringen i § 8-4, ny § 8-4 a, endringen i § 8-5 første ledd, endringen i § 8-9, endring av avsnittsoverskrift III i kapittel 8, endringen i § 8-10, endringen i § 8-14, ny § 8-14 a, endringen i § 8-15, endring av avsnittsoverskrift V i kapittel 8, endringen i § 8-16, endringen i § 10-6, endringen i § 12-1, nye §§ 12-1 a og 12-1 b, endringen i § 12-3, opphevelsen av §§ 12-5 til 12-7, endringen i § 12-9, endring av avsnittsoverskrift VI i kapittel 12, endringen i § 12-27, endringen i § 12-29, endringen i § 13-5, endringen i § 13-6, endringen i § 13-9, nye §§ 13-11 a til 13-11 c, endring av avsnittsoverskrift I i kapittel 14, endringene i §§ 14-1 til 14-3, endringene i §§ 14-5 til 14-6, flytting av avsnittsoverskrift IV i kapittel 14, endringen i § 14-18, endringen i § 15-1, endringen i § 17-3 a, endringen i § 18-1, endringen i § 20-1, endringen i § 20-24, endringen i § 20-27, endringen i overskrift til kapittel 22, endringen i § 22-2, ny § 22-2 a og nye §§ 22-5 til 22-9.
+• [Endringsloven del II](lov/2026-06-19-40/kapII) (forsikringsvirksomhetsloven).
+• [Endringsloven del III](lov/2026-06-19-40/kapIII) (verdipapirhandelloven).
+• [Endringsloven del IV](lov/2026-06-19-40/kapIV) (verdipapirfondloven).
+• [Endringsloven del V](lov/2026-06-19-40/kapV) (lov om forvaltning av alternative investeringsfond).
+• [Endringsloven del VI](lov/2026-06-19-40/kapVI) (lov om kredittvurderingsbyråer).
+• [Endringsloven del VII](lov/2026-06-19-40/kapVII) (referanseverdiloven).
+• [Endringsloven del IX](lov/2026-06-19-40/kapIX) (hvitvaskingsloven).
+• [Endringsloven del X](lov/2026-06-19-40/kapX) (verdipapirsentralloven).
+• [Endringsloven del XI](lov/2026-06-19-40/kapXI) (revisorloven).
+• [Endringsloven del XII](lov/2026-06-19-40/kapXII) (forsikringsformidlingsloven).
+• [Endringsloven del XIII](lov/2026-06-19-40/kapXIII) (låneformidlingsloven).
+• [Endringsloven del XIV](lov/2026-06-19-40/kapXIV) (PRIIPs-loven).
+• [Endringsloven del XV](lov/2026-06-19-40/kapXV) (Finanstilsynsloven).
+• [Endringsloven del XVI](lov/2026-06-19-40/kapXVI) (kryptoeiendelsloven).
+• [Endringsloven del XVII](lov/2026-06-19-40/kapXVII) (folkefinansieringsloven).
+• [Endringsloven del XVIII](lov/2026-06-19-40/kapXVIII) (lov 6. februar 2026 nr. 3 om endringer i verdipapirhandelloven mv. (kapitalkrav for verdipapirforetak)).
+• [Endringsloven del XIX](lov/2026-06-19-40/kapXIX) nr. 2.
