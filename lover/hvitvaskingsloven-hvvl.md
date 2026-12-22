@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2018-10-15"
 last_change_in_force: "2026-08-01"
 last_updated: "2023-06-15"
-xml_hash: "80b780e8e538d729c20aaddb2eca8b9b21fe16b62f4aa5eecf41de96e5ecbadf"
+xml_hash: "88b645ccb951d5b79ecf6a67f92446ea3b0e1abd24a1aa29c0671780dd9c6a09"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-08-01T06:26:11.637345+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32015L0849"
@@ -686,7 +686,7 @@ Dersom tilsynsmyndigheten får mistanke om at det foreligger forhold med tilknyt
 
 (3) Opplysninger om ilagte forbud kan utveksles mellom tilsynsmyndighetene.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 49. Overtredelsesgebyr
 
@@ -704,7 +704,7 @@ Dersom tilsynsmyndigheten får mistanke om at det foreligger forhold med tilknyt
 
 (7) Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen har opphørt. Foreldelsesfristen avbrytes ved at tilsynsmyndigheten sender forhåndsvarsel eller fatter vedtak om overtredelsesgebyr.
 
-> Endret ved lover [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 22 juni 2022 iflg. [res. 22 juni 2022 nr. 1108](forskrift/2022-06-22-1108)), [27 mai 2025 nr. 19](lov/2025-05-27-19) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 869](forskrift/2025-05-27-869)), [20 juni 2025 nr. 47](lov/2025-06-20-47) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1110](forskrift/2025-06-20-1110)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 22 juni 2022 iflg. [res. 22 juni 2022 nr. 1108](forskrift/2022-06-22-1108)), [27 mai 2025 nr. 19](lov/2025-05-27-19) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 869](forskrift/2025-05-27-869)), [20 juni 2025 nr. 47](lov/2025-06-20-47) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1110](forskrift/2025-06-20-1110)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 50. Vurderingsmomenter for forbud mot å ha ledelsesfunksjon og vedtak om overtredelsesgebyr
 
