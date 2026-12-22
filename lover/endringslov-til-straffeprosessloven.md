@@ -8,14 +8,14 @@ short_title: "Endringslov til straffeprosessloven"
 language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
-date_in_force: null
+date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "11814be9a23d61b764040ce5719cde975bfe3a8b4bdb53fcd3e31c5fdb6e36a7"
+xml_hash: "e120d59a7d8e33df522f19a69c7280b5769a1a18ec2f668c8b66824fc3ab34d9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -36,4 +36,6 @@ Et krav om erstatning eller oppreisning etter straffeforfølgning skal settes fr
 
 ## II
 
-Loven gjelder fra det tidspunktet Kongen bestemmer. Kongen kan gi nærmere overgangsregler.
+Loven gjelder fra det tidspunktet[^1] Kongen bestemmer. Kongen kan gi nærmere overgangsregler.
+
+1 Fra 1. januar 2027 iflg. [res. 18 des 2026 nr. 3077](forskrift/2026-12-18-3077).
