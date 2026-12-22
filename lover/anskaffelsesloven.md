@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2026-12-21"
 last_updated: "2023-06-15"
-xml_hash: "38cf27aa5723d654d1ebd9cc39d6957b82b5360b38a2c92c7cde6f3fae5aebb8"
+xml_hash: "3a84619bfb7cce9fc4ec9d003e0e7eaeae15b6e15cc1cbe1e5f996409953bc27"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32014L0024"
@@ -184,11 +184,11 @@ Leverandører og underleverandører skal på forespørsel utlevere nødvendig do
 
 ## § 5j. Tilsyn med krav til lønns- og arbeidsvilkår
 
-Arbeidstilsynet fører innenfor sitt myndighetsområde tilsyn med at pliktene etter §§ 5e, 5f og 5i overholdes. Tilsynet gir pålegg og treffer enkeltvedtak som er nødvendige for gjennomføring av bestemmelsen. [Arbeidsmiljøloven §§ 18-4](lov/2005-06-17-62/§18-4), [18-5](lov/2005-06-17-62/§18-5), [18-6](lov/2005-06-17-62/§18-6) første, andre, sjette, sjuende og åttende ledd samt [§§ 18-7](lov/2005-06-17-62/§18-7), [18-8](lov/2005-06-17-62/§18-8), [18-10](lov/2005-06-17-62/§18-10), [18-10 a](lov/2005-06-17-62/§18-10a), [18-12](lov/2005-06-17-62/§18-12) og [18-13](lov/2005-06-17-62/§18-13) får tilsvarende anvendelse.
+Arbeidstilsynet fører innenfor sitt myndighetsområde tilsyn med at pliktene etter [§§ 5e](lov/2016-06-17-73/§5e), [5f](lov/2016-06-17-73/§5f), [5i](lov/2016-06-17-73/§5i) og [5p](lov/2016-06-17-73/§5p) overholdes. Tilsynet gir pålegg og treffer enkeltvedtak som er nødvendige for gjennomføring av bestemmelsen. [Arbeidsmiljøloven §§ 18-4](lov/2005-06-17-62/§18-4), [18-5](lov/2005-06-17-62/§18-5), [18-6](lov/2005-06-17-62/§18-6) første, andre, sjette, sjuende og åttende ledd samt [§§ 18-7](lov/2005-06-17-62/§18-7), [18-8](lov/2005-06-17-62/§18-8), [18-10](lov/2005-06-17-62/§18-10), [18-10 a](lov/2005-06-17-62/§18-10a), [18-12](lov/2005-06-17-62/§18-12) og [18-13](lov/2005-06-17-62/§18-13) får tilsvarende anvendelse.
 
 Havindustritilsynet har innenfor sitt myndighetsområde tilsvarende tilsynsansvar og myndighet.
 
-> Tilføyd ved lov [6 mars 2026 nr. 8](lov/2026-03-06-8) (i kraft 1 juli 2026 iflg. [res. 6 mars 2026 nr. 358](forskrift/2026-03-06-358)).
+> Tilføyd ved lov [6 mars 2026 nr. 8](lov/2026-03-06-8) (i kraft 1 juli 2026 iflg. [res. 6 mars 2026 nr. 358](forskrift/2026-03-06-358)), endret ved lov [21 des 2026 nr. 108](lov/2026-12-21-108).
 
 ## § 5k. Kontraktsvilkår om begrensning i antall ledd i leverandørkjeden
 
