@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2015-09-01"
 last_change_in_force: "2026-07-01"
 last_updated: "2021-07-01"
-xml_hash: "4373933dae7df8e837d17d3bea4a36a58095473d7f5342a2a15a38a2784be547"
+xml_hash: "78cde0ccb43c98264bd7f100f6a233988e1337caeea5633969701c97d3b6e232"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -92,7 +92,7 @@ Ved sending og mottak av meldinger som denne bestemmelsen omfatter, skal virksom
 
 Er det i enkelttilfeller ikke mulig å sende melding som angitt i første ledd, skal opplysningene sendes på annen forsvarlig måte.
 
-> Endret ved [forskrifter 4 sep 2017 nr. 1345](forskrift/2017-09-04-1345) (i kraft 1 okt 2017), [18 juni 2021 nr. 2023](forskrift/2021-06-18-2023) (i kraft 1 juli 2021), [18 juni 2021 nr. 2023](forskrift/2021-06-18-2023) (i kraft 1 juli 2022), [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2024), [21 des 2023 nr. 2281](forskrift/2023-12-21-2281) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [15 juni 2026 nr. 1084](forskrift/2026-06-15-1084) (i kraft 1 juli 2026).
+> Endret ved [forskrifter 4 sep 2017 nr. 1345](forskrift/2017-09-04-1345) (i kraft 1 okt 2017), [18 juni 2021 nr. 2023](forskrift/2021-06-18-2023) (i kraft 1 juli 2021), [18 juni 2021 nr. 2023](forskrift/2021-06-18-2023) (i kraft 1 juli 2022), [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2024), [21 des 2023 nr. 2281](forskrift/2023-12-21-2281) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [15 juni 2026 nr. 1084](forskrift/2026-06-15-1084) (i kraft 1 juli 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 juli 2027).
 
 ### § 7. Katalog over standarder
 
@@ -166,7 +166,7 @@ Kommunene har ansvar for at kommunale fastlegekontorer, jf. [forskrift om fastle
 2. e-kontakt fra 1. juli 2026.
 3. reseptfornyelse fra 1. juli 2026.
 
-> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrift [2 des 2025 nr. 2405](forskrift/2025-12-02-2405) (i kraft 1 jan 2026, endring endret ved forskrift [22 des 2025 nr. 2858](forskrift/2025-12-22-2858)).
+> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrift [2 des 2025 nr. 2405](forskrift/2025-12-02-2405) (i kraft 1 jan 2026, endring endret ved forskrift [22 des 2025 nr. 2858](forskrift/2025-12-22-2858)). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
 
 ### § 13. Betaling for forvaltning og drift av helsenettet
 
@@ -190,7 +190,7 @@ Nye medlemmer i helsenettet faktureres fra og med måneden etter at de har signe
 
 Beløpene som nevnt i andre til fjerde ledd er uten merverdiavgift.
 
-> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023, endringen endret ved forskrift [22 des 2022 nr. 2496](forskrift/2022-12-22-2496)), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023, endringen endret ved forskrift [22 des 2022 nr. 2496](forskrift/2022-12-22-2496)), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
 
 ### § 14. Betaling for forvaltning og drift av Nasjonal kjernejournal
 
@@ -200,7 +200,7 @@ Kommunene skal samlet betale Norsk helsenett SF 56,4 mill. kroner årlig til for
 
 Beløpene som nevnt i første og andre ledd er uten merverdiavgift.
 
-> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
 
 ### § 15. Betaling for forvaltning og drift av e-resept
 
@@ -212,7 +212,7 @@ Apotek og bandasjister skal samlet betale Norsk helsenett SF 11,8 mill. kroner �
 
 Beløpene som nevnt i første til tredje ledd er uten merverdiavgift.
 
-> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
 
 ### § 16. Betaling for forvaltning og drift av nasjonal innbyggerportal (helsenorge.no)
 
@@ -222,7 +222,7 @@ Kommunene skal samlet betale Norsk helsenett SF 202,1 mill. kroner årlig til fo
 
 Beløpene som nevnt i første og andre ledd er uten merverdiavgift.
 
-> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
 
 ### § 17. Konsumprisindeks og fakturering
 
