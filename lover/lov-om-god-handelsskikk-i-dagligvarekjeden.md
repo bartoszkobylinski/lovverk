@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2021-01-01"
 last_change_in_force: "2026-04-30"
 last_updated: null
-xml_hash: "56864a3b21ac219d308da64e2e6ef1ec1cb74e08b702862f212475435a4839e9"
+xml_hash: "184c1d6f0988939cd7eb7608e49a26ef699aa002dc2c7a7bf46507e2cb7a0d48"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -39,6 +39,8 @@ Loven gjelder ikke salg til forbrukere. Loven gjelder heller ikke forhandlinger 
 
 Loven gjelder for forhandlinger og avtaler som foretas, har virkning eller er egnet til å ha virkning her i riket.
 
+> **Endres** ved lov [21 des 2026 nr. 108](lov/2026-12-21-108) (i kraft 1 mai 2027 iflg. [res. 21 des 2026 nr. 3018](forskrift/2026-12-21-3018)).
+
 ## Kapittel 2 God handelsskikk
 
 ### § 3. God handelsskikk
@@ -57,6 +59,14 @@ Dersom den ene parten i god tro har foretatt investeringer eller andre tiltak i 
 
 Avtaler skal inngås skriftlig og klart beskrive hvilke ytelser partene er forpliktet til å levere. En part kan ikke ensidig endre avtalen.
 
+### § 6 a. Rimelig forhold mellom betalinger og tjenesteleveranser
+
+> **Tilføyes** ved lov [21 des 2026 nr. 108](lov/2026-12-21-108) (i kraft 1 mai 2027 iflg. [res. 21 des 2026 nr. 3018](forskrift/2026-12-21-3018)).
+
+### § 6 b. Vilkår for å gjennomføre visse betalinger
+
+> **Tilføyes** ved lov [21 des 2026 nr. 108](lov/2026-12-21-108) (i kraft 1 mai 2027 iflg. [res. 21 des 2026 nr. 3018](forskrift/2026-12-21-3018)).
+
 ### § 7. Ansvar for svinn og kundereklamasjoner
 
 Avtalen skal regulere ansvar for svinn og kundereklamasjoner.
@@ -68,6 +78,8 @@ Avtalen skal inneholde frister for varsling av delisting av produkter og for opp
 ### § 9. Vern mot etterligninger
 
 Næringsdrivende i dagligvarebransjen må ikke anvende etterlignende kjennetegn, produkter, kataloger, reklamemidler eller andre frambringelser på slik måte og under slike omstendigheter at det må anses som en urimelig utnyttelse av en annens innsats eller resultater og fører med seg fare for forveksling.
+
+> **Endres** ved lov [21 des 2026 nr. 108](lov/2026-12-21-108) (i kraft 1 mai 2027 iflg. [res. 21 des 2026 nr. 3018](forskrift/2026-12-21-3018)).
 
 ### § 10. Trusler
 
@@ -121,7 +133,7 @@ Dersom tiltak etter [§ 14](lov/2020-04-17-29/§14) annet ledd ikke er tilstrekk
 
 Konkurransetilsynet kan også treffe vedtak som stadfester at det har skjedd en overtredelse av en eller flere av bestemmelsene i [§§ 3](lov/2020-04-17-29/§3) til [10](lov/2020-04-17-29/§10).
 
-> Endret ved lov [22 des 2025 nr. 129](lov/2025-12-22-129) (i kraft 30 april 2026 iflg. [res. 17 april 2026 nr. 601](forskrift/2026-04-17-601)).
+> Endret ved lov [22 des 2025 nr. 129](lov/2025-12-22-129) (i kraft 30 april 2026 iflg. [res. 17 april 2026 nr. 601](forskrift/2026-04-17-601)). **Endres** ved lov [21 des 2026 nr. 108](lov/2026-12-21-108) (i kraft 1 mai 2027 iflg. [res. 21 des 2026 nr. 3018](forskrift/2026-12-21-3018)).
 
 ### § 16. Tvangsmulkt
 
@@ -139,7 +151,7 @@ Ved avgjørelsen av om det skal ilegges overtredelsesgebyr og ved utmålingen av
 
 Endelig vedtak om overtredelsesgebyr er tvangsgrunnlag for utlegg.
 
-> Endret ved lover [4 mars 2022 nr. 7](lov/2022-03-04-7) (i kraft 22 juni 2022 iflg. [res. 22 juni 2022 nr. 1143](forskrift/2022-06-22-1143)), [22 des 2025 nr. 129](lov/2025-12-22-129) (i kraft 30 april 2026 iflg. [res. 17 april 2026 nr. 601](forskrift/2026-04-17-601)).
+> Endret ved lover [4 mars 2022 nr. 7](lov/2022-03-04-7) (i kraft 22 juni 2022 iflg. [res. 22 juni 2022 nr. 1143](forskrift/2022-06-22-1143)), [22 des 2025 nr. 129](lov/2025-12-22-129) (i kraft 30 april 2026 iflg. [res. 17 april 2026 nr. 601](forskrift/2026-04-17-601)). **Endres** ved lov [21 des 2026 nr. 108](lov/2026-12-21-108) (i kraft 1 mai 2027 iflg. [res. 21 des 2026 nr. 3018](forskrift/2026-12-21-3018)).
 
 ### § 18. Konkurranseklagenemndas kompetanse etter loven
 
@@ -168,6 +180,8 @@ Kongen kan gi forskrifter om
 5. nærmere regler om ileggelse av tvangsmulkt,
 6. utmåling av overtredelsesgebyr, og
 7. innføring av EØS-regelverk om forretningspraksis for dagligvarebransjen.
+
+> **Endres** ved lov [21 des 2026 nr. 108](lov/2026-12-21-108) (i kraft 1 mai 2027 iflg. [res. 21 des 2026 nr. 3018](forskrift/2026-12-21-3018)).
 
 ### § 21. Ikrafttredelse og overgangsregler
 
