@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Klima- og miljødepartementet"
 date_in_force: "2027-01-01"
-last_change_in_force: null
+last_change_in_force: "2026-12-15"
 last_updated: null
-xml_hash: "38adf5375adef6d8f79ae66111b3de544d2b2dd7803a02dff8f750b1ef06dc68"
+xml_hash: "e5d7381ed479441c2c3fb9275f4ee873e15382d741ce9aa97d4e15e439b5a5e7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -46,11 +46,13 @@ I forskriften menes med:
 
 ## § 4. Måling og rapportering av energibruk
 
-Oppdragsgiver som skal inngå bygge- og anleggskontrakt skal stille egnede krav i kontrakten for å sikre måling og rapportering av energibruk innenfor anleggsområdet som er nødvendig for å oppfylle kravene i [§ 5](forskrift/2026-11-02-2222/§5). Rapporteringen skal gjøre oppdragsgiver i stand til å rapportere videre på oppnådd energibruk etter [§ 9](forskrift/2026-11-02-2222/§9).
+Oppdragsgiver som skal inngå bygge- og anleggskontrakt skal stille egnede krav i kontrakten for å sikre måling og rapportering av energibruk innenfor anleggsområdet som er nødvendig for å oppfylle kravene i [§ 5](forskrift/2026-11-02-2222/§5). Rapporteringen skal gjøre oppdragsgiver i stand til å rapportere videre på oppnådd energibruk etter [§ 8](forskrift/2026-11-02-2222/§8).
 
 Energibruk som skal inngå i måling og rapportering er energi brukt i ikke-veigående maskiner med effekt over 19 kW og lastebiler som benyttes til massetransport innenfor anleggsområdet. Stasjonært utstyr skal også inngå i måling og rapportering.
 
 Energibruk skal måles og rapporteres per ikke-veigående maskin, lastebil og stasjonært utstyr. Rapporten skal inneholde unik identifikator for maskin eller kjøretøy, energibærer, energimengde og antall timer, i henhold til SN/TS 3770.
+
+> Endret ved forskrift [15 des 2026 nr. 2968](forskrift/2026-12-15-2968).
 
 ## § 5. Krav om bruk av nullutslippsløsninger og biogass
 
@@ -67,7 +69,7 @@ Oppdragsgiver skal kartlegge tilgjengelig energi og effekt og opplyse om det i k
 Oppdragsgiver er unntatt plikten til å stille krav om bruk av nullutslippsløsninger og biogass etter [§ 5](forskrift/2026-11-02-2222/§5) dersom:
 
 1. Bygge- og anleggskontrakten gjennomføres uten forutgående planlegging som følge av forhold som krever umiddelbar innsats.
-2. Bygge- og anleggskontrakten gjennomføres i områder uten eksisterende energiforsyning og infrastruktur, og ny energiforsyning.
+2. Bygge- og anleggskontrakten gjennomføres i områder uten eksisterende energiforsyning og infrastruktur, og ny energiforsyning ikke vil stå ferdig i tide til å oppfylle [§ 5](forskrift/2026-11-02-2222/§5).
 3. Nullutslippsteknologien som er nødvendig for å utføre bygge- og anleggskontrakten ikke er utviklet.
 4. Det skal gjennomføres mobile anleggsarbeider der det ikke etableres inngjerding eller tilsvarende sikring, for eksempel asfaltarbeid, utbygging av nettinfrastruktur, grøfterens og lignende.
 
@@ -77,15 +79,21 @@ Begrunnelsen for unntak etter bestemmelsens første og andre ledd skal fremgå a
 
 Biodrivstoff kan benyttes til å oppfylle kravene i [§ 5 første](forskrift/2026-11-02-2222/§5/ledd/1) og [andre ledd](forskrift/2026-11-02-2222/§5/ledd/2). Biodrivstoff skal ilegges en faktor på 0,5 ved beregning av oppfyllelsen av kravene. Biodrivstoffet som benyttes skal oppfylle bærekrafts- og utslippsreduksjonskriteriene i forskrift om bærekrafts- og utslippsreduksjonskriterier §§ 2-1 til 5-1 og være laget av råstoff oppført i vedlegg V i forskrift om bærekrafts- og utslippsreduksjonskriterier. Oppfyllelse av kriteriene og klassifisering av råstoff skal dokumenteres etter forskrift om bærekrafts- og utslippsreduksjonskriterier § 9-1.
 
+> Endret ved forskrift [15 des 2026 nr. 2968](forskrift/2026-12-15-2968).
+
 ## § 7. Rapporteringsplikt når det gjøres unntak fra krav etter § 6
 
-Oppdragsgiver som fraviker krav i [§ 5](forskrift/2026-11-02-2222/§5) skal rapportere til Direktoratet for forvaltning og økonomistyring innen en måned etter at kontrakt er inngått. Oppdragsgiver skal angi hvilket av unntakene i [§ 6 første](forskrift/2026-11-02-2222/§6/ledd/1) og [andre ledd](forskrift/2026-11-02-2222/§6/ledd/2) som er benyttet og hvorfor det ikke var mulig å stille egnede krav og kriterier om nullutslipp eller biogass i tilstrekkelig grad. Rapporteringen skal gjøres elektronisk på fastsatt skjema.
+Oppdragsgiver som fraviker krav i [§ 5](forskrift/2026-11-02-2222/§5) skal rapportere til Direktoratet for forvaltning og økonomistyring innen en måned etter at kontrakt er inngått. Oppdragsgiver skal angi hvilket av unntakene i [§ 6 første](forskrift/2026-11-02-2222/§6/ledd/1) og [andre ledd](forskrift/2026-11-02-2222/§6/ledd/2) som er benyttet og hvorfor det ikke var mulig å stille egnede krav og kriterier om nullutslipp eller biogass i tilstrekkelig grad. Rapporteringen skal gjøres elektronisk på fastsatt [skjema](https://www.anskaffelser.no/kategorispesifikk-veiledning/bygg-anlegg-og-eiendom-bae/veiledning-om-unntak-fra-minimumskrav-til-bygge-og-anleggskontrakter).
+
+> Endret ved forskrift [15 des 2026 nr. 2968](forskrift/2026-12-15-2968).
 
 ## § 8. Rapporteringsplikt for energibærer og energibruk
 
-Oppdragsgiver skal rapportere om hvilken energibærer som er brukt for å oppfylle kravene i [§ 5](forskrift/2026-11-02-2222/§5), og oppnådd samlet energibruk til Direktoratet for forvaltning og økonomistyring. Rapporteringen skal skje senest tre måneder etter sluttoppgjør eller endelig kontraktavslutning og gjøres elektronisk på fastsatt skjema.
+Oppdragsgiver skal rapportere om hvilken energibærer som er brukt for å oppfylle kravene i [§ 5](forskrift/2026-11-02-2222/§5), og oppnådd samlet energibruk til Direktoratet for forvaltning og økonomistyring. Rapporteringen skal skje senest tre måneder etter sluttoppgjør eller endelig kontraktavslutning og gjøres elektronisk på fastsatt [skjema](https://www.anskaffelser.no/kategorispesifikk-veiledning/bygg-anlegg-og-eiendom-bae/veiledning-om-energirapportering-bygge-og-anleggskontrakter).
 
 For oppdragsgivere som inngår 2 eller flere bygge- og anleggskontrakter som omfattes av denne forskriften i løpet av 1 år, kan rapporteringsplikten i første ledd erstattes med en årlig rapportering. Rapporten må vise resultatet for hver enkelt kontrakt.
+
+> Endret ved forskrift [15 des 2026 nr. 2968](forskrift/2026-12-15-2968).
 
 ## § 9. Ikrafttredelse
 
