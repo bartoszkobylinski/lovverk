@@ -1,0 +1,39 @@
+{
+  "doc_id": "nl-20260619-035",
+  "events": [
+    {
+      "commit": "b143b01",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 3,
+      "path": "lover/endringslov-til-barnevernsloven.md",
+      "subject": "update(lov): endringslov-til-barnevernsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3a607cb",
+      "date": "2026-06-23",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/endringslov-til-barnevernsloven.md",
+      "subject": "update(lov): endringslov-til-barnevernsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "98b1430",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 82,
+      "lines_removed": 0,
+      "path": "lover/endringslov-til-barnevernsloven.md",
+      "subject": "add(lov): endringslov-til-barnevernsloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

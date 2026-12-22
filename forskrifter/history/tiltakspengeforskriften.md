@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # tiltakspengeforskriften — Change history
 
-_3 events; doc_id `sf-20131104-1286`._
+_4 events; doc_id `sf-20131104-1286`._
+
+## 2026-12-22 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): tiltakspengeforskriften`
+Commit: `46006e2`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

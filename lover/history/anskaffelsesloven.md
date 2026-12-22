@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # anskaffelsesloven — Change history
 
-_5 events; doc_id `nl-20160617-073`._
+_6 events; doc_id `nl-20160617-073`._
+
+## 2026-12-22 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): anskaffelsesloven`
+Commit: `6655976`.
 
 ## 2026-07-03 — Content updated
 Lines: +9 -9.

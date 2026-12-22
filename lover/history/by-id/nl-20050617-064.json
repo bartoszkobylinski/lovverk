@@ -1,0 +1,127 @@
+{
+  "doc_id": "nl-20050617-064",
+  "events": [
+    {
+      "commit": "c6ff9fd",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 10,
+      "path": "lover/barnehageloven-bhl.md",
+      "subject": "update(lov): barnehageloven-bhl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "6b43d50",
+      "date": "2026-08-01",
+      "from_path": null,
+      "lines_added": 145,
+      "lines_removed": 85,
+      "path": "lover/barnehageloven-bhl.md",
+      "subject": "update(lov): barnehageloven-bhl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "c6c693c",
+      "date": "2026-07-30",
+      "from_path": null,
+      "lines_added": 20,
+      "lines_removed": 20,
+      "path": "lover/barnehageloven-bhl.md",
+      "subject": "update(lov): barnehageloven-bhl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 13,
+      "lines_removed": 11,
+      "path": "lover/barnehageloven-bhl.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "08c6a92",
+      "date": "2026-06-23",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "path": "lover/barnehageloven-bhl.md",
+      "subject": "update(lov): barnehageloven-bhl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "fe45c96",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 10,
+      "path": "lover/barnehageloven-bhl.md",
+      "subject": "update(lov): barnehageloven-bhl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "5f7d8ce",
+      "date": "2026-06-16",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/barnehageloven-bhl.md",
+      "subject": "update(lov): barnehageloven-bhl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "eeef6d3",
+      "date": "2026-06-13",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/barnehageloven-bhl.md",
+      "subject": "update(lov): barnehageloven-bhl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/barnehageloven-bhl.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-20050617-064.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/barnehageloven-bhl.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/barnehageloven-bhl.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 747,
+      "lines_removed": 0,
+      "path": "lover/nl-20050617-064.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

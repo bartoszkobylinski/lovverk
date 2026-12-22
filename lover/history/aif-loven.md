@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # aif-loven — Change history
 
-_7 events; doc_id `nl-20140620-028`._
+_8 events; doc_id `nl-20140620-028`._
+
+## 2026-12-22 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): aif-loven`
+Commit: `f776e3b`.
 
 ## 2026-12-19 — Content updated
 Lines: +9 -9.

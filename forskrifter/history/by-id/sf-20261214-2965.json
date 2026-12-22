@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-2965",
+  "events": [
+    {
+      "commit": "d6971af",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 2574,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-bærekrafts-og-utslippsreduksjonskriterier.md",
+      "subject": "add(forskrift): forskrift-om-bærekrafts-og-utslippsreduksjonskriterier",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

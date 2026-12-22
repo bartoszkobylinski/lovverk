@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # innkrevingsloven — Change history
 
-_7 events; doc_id `nl-20250425-012`._
+_8 events; doc_id `nl-20250425-012`._
+
+## 2026-12-22 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): innkrevingsloven`
+Commit: `bb133f8`.
 
 ## 2026-09-19 — Content updated
 Lines: +5 -5.

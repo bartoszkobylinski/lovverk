@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # rettsgebyrloven — Change history
 
-_8 events; doc_id `nl-19821217-086`._
+_9 events; doc_id `nl-19821217-086`._
+
+## 2026-12-22 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): rettsgebyrloven`
+Commit: `9bf4092`.
 
 ## 2026-11-17 — Content updated
 Lines: +4 -4.

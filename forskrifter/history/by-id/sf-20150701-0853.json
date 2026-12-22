@@ -1,0 +1,72 @@
+{
+  "doc_id": "sf-20150701-0853",
+  "events": [
+    {
+      "commit": "f9f3de8",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 8,
+      "path": "forskrifter/forskrift-om-standarder-og-nasjonale-e-helseløsninger.md",
+      "subject": "update(forskrift): forskrift-om-standarder-og-nasjonale-e-helseløsninger",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-om-standarder-og-nasjonale-e-helseløsninger.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "060be48",
+      "date": "2026-06-17",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/forskrift-om-standarder-og-nasjonale-e-helseløsninger.md",
+      "subject": "update(forskrift): forskrift-om-standarder-og-nasjonale-e-helseløsninger",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-standarder-og-nasjonale-e-helseløsninger.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20150701-0853.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-standarder-og-nasjonale-e-helseløsninger.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/forskrift-om-standarder-og-nasjonale-e-helseløsninger.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 215,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20150701-0853.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # straffeloven-strl — Change history
 
-_10 events; doc_id `nl-20050520-028`._
+_11 events; doc_id `nl-20050520-028`._
+
+## 2026-12-22 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): straffeloven-strl`
+Commit: `527bc1e`.
 
 ## 2026-12-19 — Content updated
 Lines: +9 -9.

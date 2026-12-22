@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskr-om-ansatterepresentasjon-i-vinmonopolet — Change history
 
-_3 events; doc_id `sf-20020301-0213`._
+_4 events; doc_id `sf-20020301-0213`._
+
+## 2026-12-22 — Content updated
+Lines: +5 -3.
+Subject: `update(forskrift): forskr-om-ansatterepresentasjon-i-vinmonopolet`
+Commit: `75d3de9`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

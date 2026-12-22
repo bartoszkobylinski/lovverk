@@ -2,6 +2,17 @@
   "doc_id": "nl-20150410-017",
   "events": [
     {
+      "commit": "9ddb61c",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 79,
+      "lines_removed": 79,
+      "path": "lover/finansforetaksloven.md",
+      "subject": "update(lov): finansforetaksloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "ffa1af2",
       "date": "2026-12-19",
       "from_path": null,

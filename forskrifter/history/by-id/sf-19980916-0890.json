@@ -1,0 +1,72 @@
+{
+  "doc_id": "sf-19980916-0890",
+  "events": [
+    {
+      "commit": "ea2b987",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/dagpengeforskriften.md",
+      "subject": "update(forskrift): dagpengeforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "abd11e3",
+      "date": "2026-09-26",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 9,
+      "path": "forskrifter/dagpengeforskriften.md",
+      "subject": "update(forskrift): dagpengeforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "71119fa",
+      "date": "2026-08-04",
+      "from_path": null,
+      "lines_added": 19,
+      "lines_removed": 25,
+      "path": "forskrifter/dagpengeforskriften.md",
+      "subject": "update(forskrift): dagpengeforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/dagpengeforskriften.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-19980916-0890.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/dagpengeforskriften.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/dagpengeforskriften.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 487,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-19980916-0890.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

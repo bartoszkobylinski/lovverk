@@ -2,6 +2,16 @@
   "doc_id": "sf-20260625-1341",
   "events": [
     {
+      "commit": "5dd6965",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 3,
+      "subject": "update(forskrift): forskrift-om-ikrafttredelse-og-overgangsregler-til-lov-7-mai-2026-nr-16-om-endringer-i-foretakspensjonsloven-og-forsikringsvirksomhetsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "f530b71",
       "date": "2026-06-27",
       "from_path": null,

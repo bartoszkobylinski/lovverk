@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-afp-for-medlemmer-av-statens-pensjonskasse — Change history
 
-_3 events; doc_id `nl-20100625-028`._
+_4 events; doc_id `nl-20100625-028`._
+
+## 2026-12-22 — Content updated
+Lines: +11 -11.
+Subject: `update(lov): lov-om-afp-for-medlemmer-av-statens-pensjonskasse`
+Commit: `76ab71a`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

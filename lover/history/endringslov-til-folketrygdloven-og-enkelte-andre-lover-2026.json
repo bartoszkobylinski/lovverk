@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261221-093",
+  "events": [
+    {
+      "commit": "7a58a5e",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 62,
+      "lines_removed": 0,
+      "subject": "add(lov): endringslov-til-folketrygdloven-og-enkelte-andre-lover-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endringslov-til-folketrygdloven-og-enkelte-andre-lover-2026"
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # særavgiftsloven-2 — Change history
 
-_5 events; doc_id `nl-20260619-041`._
+_6 events; doc_id `nl-20260619-041`._
+
+## 2026-12-22 — Content updated
+Lines: +18 -2.
+Subject: `update(lov): særavgiftsloven-2`
+Commit: `fdf38a9`.
 
 ## 2026-12-17 — Content updated
 Lines: +2 -2.

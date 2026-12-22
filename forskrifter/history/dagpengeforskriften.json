@@ -2,6 +2,16 @@
   "doc_id": "sf-19980916-0890",
   "events": [
     {
+      "commit": "ea2b987",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): dagpengeforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "abd11e3",
       "date": "2026-09-26",
       "from_path": null,

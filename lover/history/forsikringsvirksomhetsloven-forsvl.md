@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forsikringsvirksomhetsloven-forsvl — Change history
 
-_8 events; doc_id `nl-20050610-044`._
+_9 events; doc_id `nl-20050610-044`._
+
+## 2026-12-22 — Content updated
+Lines: +4 -4.
+Subject: `update(lov): forsikringsvirksomhetsloven-forsvl`
+Commit: `363777b`.
 
 ## 2026-07-01 — Content updated
 Lines: +31 -25.

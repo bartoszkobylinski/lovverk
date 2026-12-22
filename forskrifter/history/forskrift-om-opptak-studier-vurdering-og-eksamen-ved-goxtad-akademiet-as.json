@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261217-2995",
+  "events": [
+    {
+      "commit": "8b685df",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 227,
+      "lines_removed": 0,
+      "subject": "add(forskrift): forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-opptak-studier-vurdering-og-eksamen-ved-goxtad-akademiet-as"
+}

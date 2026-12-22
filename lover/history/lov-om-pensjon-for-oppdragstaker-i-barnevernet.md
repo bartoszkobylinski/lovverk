@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-pensjon-for-oppdragstaker-i-barnevernet — Change history
 
-_3 events; doc_id `nl-20100212-004`._
+_4 events; doc_id `nl-20100212-004`._
+
+## 2026-12-22 — Content updated
+Lines: +6 -6.
+Subject: `update(lov): lov-om-pensjon-for-oppdragstaker-i-barnevernet`
+Commit: `3259e88`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

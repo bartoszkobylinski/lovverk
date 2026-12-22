@@ -2,6 +2,17 @@
   "doc_id": "nl-20260619-041",
   "events": [
     {
+      "commit": "fdf38a9",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 18,
+      "lines_removed": 2,
+      "path": "lover/særavgiftsloven-2.md",
+      "subject": "update(lov): særavgiftsloven-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "8e068c7",
       "date": "2026-12-17",
       "from_path": null,

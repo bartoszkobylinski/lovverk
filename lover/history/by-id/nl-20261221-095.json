@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261221-095",
+  "events": [
+    {
+      "commit": "98dd5d6",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 138,
+      "lines_removed": 0,
+      "path": "lover/endringslov-til-skatteloven-2026-12-21.md",
+      "subject": "add(lov): endringslov-til-skatteloven-2026-12-21",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # folkefinansieringsloven — Change history
 
-_7 events; doc_id `nl-20260206-002`._
+_8 events; doc_id `nl-20260206-002`._
+
+## 2026-12-22 — Content updated
+Lines: +4 -4.
+Subject: `update(lov): folkefinansieringsloven`
+Commit: `edc9098`.
 
 ## 2026-08-01 — Content updated
 Lines: +3 -70.

@@ -2,6 +2,16 @@
   "doc_id": "nl-19761217-100",
   "events": [
     {
+      "commit": "639d611",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "subject": "update(lov): forsinkelsesrenteloven-rentel",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "54aa3c6",
       "date": "2026-11-25",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forsikringsformidlingsloven — Change history
 
-_6 events; doc_id `nl-20211222-163`._
+_7 events; doc_id `nl-20211222-163`._
+
+## 2026-12-22 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): forsikringsformidlingsloven`
+Commit: `2c79f62`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

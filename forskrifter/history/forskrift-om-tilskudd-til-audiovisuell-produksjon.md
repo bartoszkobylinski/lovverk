@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tilskudd-til-audiovisuell-produksjon — Change history
 
-_4 events; doc_id `sf-20161031-1264`._
+_5 events; doc_id `sf-20161031-1264`._
+
+## 2026-12-22 — Content updated
+Lines: +27 -13.
+Subject: `update(forskrift): forskrift-om-tilskudd-til-audiovisuell-produksjon`
+Commit: `2a7ffb1`.
 
 ## 2026-10-02 — Content updated
 Lines: +35 -17.

@@ -1,0 +1,94 @@
+{
+  "doc_id": "nl-20210618-097",
+  "events": [
+    {
+      "commit": "6f4ff90",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 15,
+      "lines_removed": 15,
+      "path": "lover/barnevernsloven-bvl.md",
+      "subject": "update(lov): barnevernsloven-bvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 10,
+      "path": "lover/barnevernsloven-bvl.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "00ce377",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 34,
+      "lines_removed": 22,
+      "path": "lover/barnevernsloven-bvl.md",
+      "subject": "update(lov): barnevernsloven-bvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "16e79ca",
+      "date": "2026-06-16",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 8,
+      "path": "lover/barnevernsloven-bvl.md",
+      "subject": "update(lov): barnevernsloven-bvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "6692431",
+      "date": "2026-06-13",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 8,
+      "path": "lover/barnevernsloven-bvl.md",
+      "subject": "update(lov): barnevernsloven-bvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/barnevernsloven-bvl.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-20210618-097.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/barnevernsloven-bvl.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/barnevernsloven-bvl.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 1678,
+      "lines_removed": 0,
+      "path": "lover/nl-20210618-097.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

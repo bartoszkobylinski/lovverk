@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # klimakvoteforskriften — Change history
 
-_6 events; doc_id `sf-20041223-1851`._
+_7 events; doc_id `sf-20041223-1851`._
+
+## 2026-12-22 — Content updated
+Lines: +7 -9.
+Subject: `update(forskrift): klimakvoteforskriften`
+Commit: `3307bcd`.
 
 ## 2026-11-12 — Content updated
 Lines: +34 -12.

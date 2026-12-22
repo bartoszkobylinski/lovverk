@@ -2,6 +2,17 @@
   "doc_id": "nl-20240621-040",
   "events": [
     {
+      "commit": "4bf691f",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "path": "lover/priips-loven.md",
+      "subject": "update(lov): priips-loven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "aa11a0c",
       "date": "2026-12-19",
       "from_path": null,

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-2981",
+  "events": [
+    {
+      "commit": "d234c8a",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 185,
+      "lines_removed": 0,
+      "path": "forskrifter/ø-kriminformasjonsforskriften.md",
+      "subject": "add(forskrift): ø-kriminformasjonsforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

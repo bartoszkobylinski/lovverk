@@ -2,6 +2,16 @@
   "doc_id": "sf-20220617-1045",
   "events": [
     {
+      "commit": "33652af",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 2,
+      "subject": "update(forskrift): a-kriminformasjonsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

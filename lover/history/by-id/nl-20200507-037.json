@@ -1,0 +1,83 @@
+{
+  "doc_id": "nl-20200507-037",
+  "events": [
+    {
+      "commit": "fce20ed",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/lov-om-medisinsk-utstyr.md",
+      "subject": "update(lov): lov-om-medisinsk-utstyr",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 7,
+      "path": "lover/lov-om-medisinsk-utstyr.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "21af852",
+      "date": "2026-06-24",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/lov-om-medisinsk-utstyr.md",
+      "subject": "update(lov): lov-om-medisinsk-utstyr",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "fb61bea",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 3,
+      "path": "lover/lov-om-medisinsk-utstyr.md",
+      "subject": "update(lov): lov-om-medisinsk-utstyr",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 1,
+      "path": "lover/lov-om-medisinsk-utstyr.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-20200507-037.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/lov-om-medisinsk-utstyr.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/lov-om-medisinsk-utstyr.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 139,
+      "lines_removed": 0,
+      "path": "lover/nl-20200507-037.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -2,6 +2,16 @@
   "doc_id": "nl-20200417-029",
   "events": [
     {
+      "commit": "35791cf",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 18,
+      "lines_removed": 4,
+      "subject": "update(lov): lov-om-god-handelsskikk-i-dagligvarekjeden",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d95a1f",
       "date": "2026-04-30",
       "from_path": null,

@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261221-105",
+  "events": [
+    {
+      "commit": "c8dc710",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 38,
+      "lines_removed": 0,
+      "path": "lover/forsvarsforsyningsloven.md",
+      "subject": "add(lov): forsvarsforsyningsloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

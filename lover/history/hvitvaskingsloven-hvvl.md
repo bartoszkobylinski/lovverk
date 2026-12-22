@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # hvitvaskingsloven-hvvl — Change history
 
-_7 events; doc_id `nl-20180601-023`._
+_8 events; doc_id `nl-20180601-023`._
+
+## 2026-12-22 — Content updated
+Lines: +4 -4.
+Subject: `update(lov): hvitvaskingsloven-hvvl`
+Commit: `6d54e4a`.
 
 ## 2026-08-01 — Content updated
 Lines: +5 -4.

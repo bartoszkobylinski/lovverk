@@ -2,6 +2,17 @@
   "doc_id": "nl-20190315-006",
   "events": [
     {
+      "commit": "817acf2",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/verdipapirsentralloven.md",
+      "subject": "update(lov): verdipapirsentralloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "4b51bd2",
       "date": "2026-11-17",
       "from_path": null,

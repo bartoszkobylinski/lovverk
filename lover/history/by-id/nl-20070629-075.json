@@ -2,6 +2,17 @@
   "doc_id": "nl-20070629-075",
   "events": [
     {
+      "commit": "e79d4f5",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/verdipapirhandelloven-vphl.md",
+      "subject": "update(lov): verdipapirhandelloven-vphl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "d0864b9",
       "date": "2026-12-19",
       "from_path": null,

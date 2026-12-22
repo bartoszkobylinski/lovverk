@@ -1,0 +1,94 @@
+{
+  "doc_id": "nl-20250425-012",
+  "events": [
+    {
+      "commit": "bb133f8",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "lover/innkrevingsloven.md",
+      "subject": "update(lov): innkrevingsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "149962b",
+      "date": "2026-09-19",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "lover/innkrevingsloven.md",
+      "subject": "update(lov): innkrevingsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "lover/innkrevingsloven.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "5619dd3",
+      "date": "2026-06-24",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "lover/innkrevingsloven.md",
+      "subject": "update(lov): innkrevingsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "9630b90",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 2,
+      "path": "lover/innkrevingsloven.md",
+      "subject": "update(lov): innkrevingsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/innkrevingsloven.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-20250425-012.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/innkrevingsloven.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/innkrevingsloven.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 397,
+      "lines_removed": 0,
+      "path": "lover/nl-20250425-012.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

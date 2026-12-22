@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-2997",
+  "events": [
+    {
+      "commit": "4e9be9c",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-lån-til-små-og-mellomstore-bedrifter.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-lån-til-små-og-mellomstore-bedrifter",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

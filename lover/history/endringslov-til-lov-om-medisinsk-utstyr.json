@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261221-106",
+  "events": [
+    {
+      "commit": "99d1043",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 52,
+      "lines_removed": 0,
+      "subject": "add(lov): endringslov-til-lov-om-medisinsk-utstyr",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endringslov-til-lov-om-medisinsk-utstyr"
+}

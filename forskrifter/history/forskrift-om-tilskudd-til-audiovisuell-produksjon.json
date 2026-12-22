@@ -2,6 +2,16 @@
   "doc_id": "sf-20161031-1264",
   "events": [
     {
+      "commit": "2a7ffb1",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 27,
+      "lines_removed": 13,
+      "subject": "update(forskrift): forskrift-om-tilskudd-til-audiovisuell-produksjon",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a8e5234",
       "date": "2026-10-02",
       "from_path": null,

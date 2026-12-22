@@ -2,6 +2,16 @@
   "doc_id": "sf-20181127-1907",
   "events": [
     {
+      "commit": "a061dd4",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 13,
+      "lines_removed": 13,
+      "subject": "update(forskrift): forskrift-om-opptak-til-universitetet-i-bergen",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

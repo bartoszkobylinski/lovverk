@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-utlendingsloven-2026 — Change history
 
-_1 events; doc_id `nl-20261218-088`._
+_2 events; doc_id `nl-20261218-088`._
+
+## 2026-12-22 — Content updated
+Lines: +6 -4.
+Subject: `update(lov): endringslov-til-utlendingsloven-2026`
+Commit: `37db72b`.
 
 ## 2026-12-19 — Added to corpus
 Lines: +57 -0.

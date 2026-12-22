@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261221-096",
+  "events": [
+    {
+      "commit": "4d4a340",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 37,
+      "lines_removed": 0,
+      "subject": "add(lov): endringslov-til-merverdiavgiftskompensasjonsloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endringslov-til-merverdiavgiftskompensasjonsloven"
+}

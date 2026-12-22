@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # finansforetaksloven — Change history
 
-_10 events; doc_id `nl-20150410-017`._
+_11 events; doc_id `nl-20150410-017`._
+
+## 2026-12-22 — Content updated
+Lines: +79 -79.
+Subject: `update(lov): finansforetaksloven`
+Commit: `9ddb61c`.
 
 ## 2026-12-19 — Content updated
 Lines: +24 -8.

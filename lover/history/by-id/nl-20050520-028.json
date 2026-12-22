@@ -2,6 +2,17 @@
   "doc_id": "nl-20050520-028",
   "events": [
     {
+      "commit": "527bc1e",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "lover/straffeloven-strl.md",
+      "subject": "update(lov): straffeloven-strl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "87fed5b",
       "date": "2026-12-19",
       "from_path": null,

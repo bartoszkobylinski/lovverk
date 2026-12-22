@@ -2,6 +2,17 @@
   "doc_id": "nl-20090619-058",
   "events": [
     {
+      "commit": "da83b11",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 3,
+      "path": "lover/merverdiavgiftsloven-mval.md",
+      "subject": "update(lov): merverdiavgiftsloven-mval",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a33c94b",
       "date": "2026-11-17",
       "from_path": null,

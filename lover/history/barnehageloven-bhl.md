@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # barnehageloven-bhl — Change history
 
-_10 events; doc_id `nl-20050617-064`._
+_11 events; doc_id `nl-20050617-064`._
+
+## 2026-12-22 — Content updated
+Lines: +8 -10.
+Subject: `update(lov): barnehageloven-bhl`
+Commit: `c6ff9fd`.
 
 ## 2026-08-01 — Content updated
 Lines: +145 -85.

@@ -1,53 +1,13 @@
 {
-  "doc_id": "sf-20260624-1260",
+  "doc_id": "sf-20261217-2973",
   "events": [
     {
-      "commit": "82c26ed",
-      "date": "2026-06-26",
+      "commit": "3e65d2a",
+      "date": "2026-12-22",
       "from_path": null,
-      "lines_added": 31,
+      "lines_added": 44,
       "lines_removed": 0,
       "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-omsetningsavgift-på-jordbruksvarer-og-om-overproduksjonsavgift-på-mjølk",
-      "to_path": null,
-      "type": "added"
-    },
-    {
-      "commit": "5511aa4",
-      "date": "2026-05-04",
-      "from_path": null,
-      "lines_added": 0,
-      "lines_removed": 31,
-      "subject": "sync: 2 new, 20 changed, 30 renamed, 373 removed",
-      "to_path": null,
-      "type": "updated"
-    },
-    {
-      "commit": "3d499af",
-      "date": "2026-04-29",
-      "from_path": null,
-      "lines_added": 2,
-      "lines_removed": 1,
-      "subject": "migration: backfill eu_basis for 4523 documents",
-      "to_path": null,
-      "type": "renamed"
-    },
-    {
-      "commit": "3dddeca",
-      "date": "2026-04-27",
-      "from_path": "forskrifter/sf-20251218-2659.md",
-      "lines_added": 2,
-      "lines_removed": 1,
-      "subject": "migration: rename 4522 documents to slug-based filenames",
-      "to_path": "\"forskrifter/forskrift-om-endring-i-forskrift-om-omsetningsavgift-p\\303\\245-jordbruksvarer-og-om-overproduksjonsavgift-p\\303\\245-mj\\303\\270lk.md\"",
-      "type": "renamed"
-    },
-    {
-      "commit": "57c3052",
-      "date": "2026-04-26",
-      "from_path": null,
-      "lines_added": 29,
-      "lines_removed": 0,
-      "subject": "sync: 4522 new, 0 changed, 0 removed",
       "to_path": null,
       "type": "added"
     }

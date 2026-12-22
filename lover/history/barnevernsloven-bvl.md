@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # barnevernsloven-bvl — Change history
 
-_7 events; doc_id `nl-20210618-097`._
+_8 events; doc_id `nl-20210618-097`._
+
+## 2026-12-22 — Content updated
+Lines: +15 -15.
+Subject: `update(lov): barnevernsloven-bvl`
+Commit: `6f4ff90`.
 
 ## 2026-07-01 — Content updated
 Lines: +10 -10.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-barnevernsloven — Change history
 
-_2 events; doc_id `nl-20260619-035`._
+_3 events; doc_id `nl-20260619-035`._
+
+## 2026-12-22 — Content updated
+Lines: +5 -3.
+Subject: `update(lov): endringslov-til-barnevernsloven`
+Commit: `b143b01`.
 
 ## 2026-06-23 — Content updated
 Lines: +3 -3.

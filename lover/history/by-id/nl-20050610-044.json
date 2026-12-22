@@ -1,0 +1,105 @@
+{
+  "doc_id": "nl-20050610-044",
+  "events": [
+    {
+      "commit": "363777b",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/forsikringsvirksomhetsloven-forsvl.md",
+      "subject": "update(lov): forsikringsvirksomhetsloven-forsvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 31,
+      "lines_removed": 25,
+      "path": "lover/forsikringsvirksomhetsloven-forsvl.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "8e7a450",
+      "date": "2026-06-27",
+      "from_path": null,
+      "lines_added": 11,
+      "lines_removed": 11,
+      "path": "lover/forsikringsvirksomhetsloven-forsvl.md",
+      "subject": "update(lov): forsikringsvirksomhetsloven-forsvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "54ed971",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/forsikringsvirksomhetsloven-forsvl.md",
+      "subject": "update(lov): forsikringsvirksomhetsloven-forsvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2b97372",
+      "date": "2026-05-09",
+      "from_path": null,
+      "lines_added": 11,
+      "lines_removed": 11,
+      "path": "lover/forsikringsvirksomhetsloven-forsvl.md",
+      "subject": "update(lov): forsikringsvirksomhetsloven-forsvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "682dc4c",
+      "date": "2026-05-08",
+      "from_path": null,
+      "lines_added": 14,
+      "lines_removed": 10,
+      "path": "lover/forsikringsvirksomhetsloven-forsvl.md",
+      "subject": "update(lov): forsikringsvirksomhetsloven-forsvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 1,
+      "path": "lover/forsikringsvirksomhetsloven-forsvl.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-20050610-044.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/forsikringsvirksomhetsloven-forsvl.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/forsikringsvirksomhetsloven-forsvl.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 1043,
+      "lines_removed": 0,
+      "path": "lover/nl-20050610-044.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

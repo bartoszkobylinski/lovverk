@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-2992",
+  "events": [
+    {
+      "commit": "de3bf7a",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-1-mars-2002-nr-213-om-ansattes-rett-til-representasjon-i-as-vinmonopolets-styre-og-bedriftsforsamling.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-1-mars-2002-nr-213-om-ansattes-rett-til-representasjon-i-as-vinmonopolets-styre-og-bedriftsforsamling",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

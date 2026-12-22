@@ -1,43 +1,13 @@
 {
-  "doc_id": "nl-20251222-121",
+  "doc_id": "nl-20261221-099",
   "events": [
     {
-      "commit": "f5f8dda",
-      "date": "2026-06-24",
+      "commit": "54748f8",
+      "date": "2026-12-22",
       "from_path": null,
-      "lines_added": 4,
-      "lines_removed": 2,
-      "subject": "update(lov): endringslov-til-merverdiavgiftsloven",
-      "to_path": null,
-      "type": "updated"
-    },
-    {
-      "commit": "3d499af",
-      "date": "2026-04-29",
-      "from_path": null,
-      "lines_added": 2,
-      "lines_removed": 1,
-      "subject": "migration: backfill eu_basis for 4523 documents",
-      "to_path": null,
-      "type": "renamed"
-    },
-    {
-      "commit": "3dddeca",
-      "date": "2026-04-27",
-      "from_path": "lover/nl-20251222-121.md",
-      "lines_added": 2,
-      "lines_removed": 1,
-      "subject": "migration: rename 4522 documents to slug-based filenames",
-      "to_path": "lover/endringslov-til-merverdiavgiftsloven.md",
-      "type": "renamed"
-    },
-    {
-      "commit": "57c3052",
-      "date": "2026-04-26",
-      "from_path": null,
-      "lines_added": 51,
+      "lines_added": 49,
       "lines_removed": 0,
-      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "subject": "add(lov): endringslov-til-merverdiavgiftsloven",
       "to_path": null,
       "type": "added"
     }

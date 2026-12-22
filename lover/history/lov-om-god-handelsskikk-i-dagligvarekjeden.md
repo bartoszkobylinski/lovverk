@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-god-handelsskikk-i-dagligvarekjeden — Change history
 
-_4 events; doc_id `nl-20200417-029`._
+_5 events; doc_id `nl-20200417-029`._
+
+## 2026-12-22 — Content updated
+Lines: +18 -4.
+Subject: `update(lov): lov-om-god-handelsskikk-i-dagligvarekjeden`
+Commit: `35791cf`.
 
 ## 2026-04-30 — Content updated
 Lines: +30 -32.

@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261221-104",
+  "events": [
+    {
+      "commit": "0c0f087",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 39,
+      "lines_removed": 0,
+      "path": "lover/endringslov-til-særavgiftsloven.md",
+      "subject": "add(lov): endringslov-til-særavgiftsloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

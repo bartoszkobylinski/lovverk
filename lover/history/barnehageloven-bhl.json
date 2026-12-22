@@ -2,6 +2,16 @@
   "doc_id": "nl-20050617-064",
   "events": [
     {
+      "commit": "c6ff9fd",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 10,
+      "subject": "update(lov): barnehageloven-bhl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "6b43d50",
       "date": "2026-08-01",
       "from_path": null,

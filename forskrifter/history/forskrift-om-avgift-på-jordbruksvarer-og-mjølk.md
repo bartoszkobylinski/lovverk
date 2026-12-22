@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-avgift-på-jordbruksvarer-og-mjølk — Change history
 
-_5 events; doc_id `sf-19990629-0763`._
+_6 events; doc_id `sf-19990629-0763`._
+
+## 2026-12-22 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-avgift-på-jordbruksvarer-og-mjølk`
+Commit: `fc77243`.
 
 ## 2026-07-01 — Content updated
 Lines: +5 -5.

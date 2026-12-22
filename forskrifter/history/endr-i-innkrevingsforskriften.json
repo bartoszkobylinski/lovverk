@@ -2,6 +2,16 @@
   "doc_id": "sf-20261201-2595",
   "events": [
     {
+      "commit": "aaa9f47",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): endr-i-innkrevingsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a579c79",
       "date": "2026-12-03",
       "from_path": null,

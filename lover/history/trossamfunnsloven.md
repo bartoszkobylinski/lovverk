@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # trossamfunnsloven — Change history
 
-_5 events; doc_id `nl-20200424-031`._
+_6 events; doc_id `nl-20200424-031`._
+
+## 2026-12-22 — Content updated
+Lines: +6 -2.
+Subject: `update(lov): trossamfunnsloven`
+Commit: `9e687ad`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

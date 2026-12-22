@@ -1,0 +1,28 @@
+{
+  "doc_id": "nl-20260623-073",
+  "events": [
+    {
+      "commit": "570e22e",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 4,
+      "path": "lover/endringslov-til-straffeprosessloven.md",
+      "subject": "update(lov): endringslov-til-straffeprosessloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "fee0a4e",
+      "date": "2026-06-24",
+      "from_path": null,
+      "lines_added": 33,
+      "lines_removed": 0,
+      "path": "lover/endringslov-til-straffeprosessloven.md",
+      "subject": "add(lov): endringslov-til-straffeprosessloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

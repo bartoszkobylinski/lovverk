@@ -2,6 +2,16 @@
   "doc_id": "sf-20261127-2556",
   "events": [
     {
+      "commit": "6a3d6ef",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 18,
+      "lines_removed": 2,
+      "subject": "update(forskrift): cbam-forskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "87f4e24",
       "date": "2026-12-18",
       "from_path": null,

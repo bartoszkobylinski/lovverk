@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-infrastruktur-for-alternativt-drivstoff — Change history
 
-_4 events; doc_id `nl-20200619-095`._
+_5 events; doc_id `nl-20200619-095`._
+
+## 2026-12-22 — Content updated
+Lines: +2 -2.
+Subject: `update(lov): lov-om-infrastruktur-for-alternativt-drivstoff`
+Commit: `5b36f81`.
 
 ## 2026-06-20 — Content updated
 Lines: +2 -2.

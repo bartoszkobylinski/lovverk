@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # dagpengeforskriften — Change history
 
-_5 events; doc_id `sf-19980916-0890`._
+_6 events; doc_id `sf-19980916-0890`._
+
+## 2026-12-22 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): dagpengeforskriften`
+Commit: `ea2b987`.
 
 ## 2026-09-26 — Content updated
 Lines: +5 -9.

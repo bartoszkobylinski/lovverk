@@ -2,6 +2,16 @@
   "doc_id": "sf-20261102-2222",
   "events": [
     {
+      "commit": "294d69b",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 15,
+      "lines_removed": 7,
+      "subject": "update(forskrift): forskrift-om-minimumskrav-til-nullutslippsløsninger-biogass-og-biodrivstoff-ved-offentlige-anskaffelser-av-bygge-og-anleggskontrakter",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "9e155ae",
       "date": "2026-11-05",
       "from_path": null,

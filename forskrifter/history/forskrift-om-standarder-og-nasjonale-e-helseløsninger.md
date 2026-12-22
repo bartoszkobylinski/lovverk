@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-standarder-og-nasjonale-e-helseløsninger — Change history
 
-_5 events; doc_id `sf-20150701-0853`._
+_6 events; doc_id `sf-20150701-0853`._
+
+## 2026-12-22 — Content updated
+Lines: +8 -8.
+Subject: `update(forskrift): forskrift-om-standarder-og-nasjonale-e-helseløsninger`
+Commit: `f9f3de8`.
 
 ## 2026-07-01 — Content updated
 Lines: +5 -5.

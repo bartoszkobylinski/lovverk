@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-2982",
+  "events": [
+    {
+      "commit": "9549a56",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 81,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-besøksbidrag-for-longyearbyen.md",
+      "subject": "add(forskrift): forskrift-om-besøksbidrag-for-longyearbyen",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

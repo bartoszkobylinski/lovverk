@@ -1,0 +1,28 @@
+{
+  "doc_id": "sf-20260624-1260",
+  "events": [
+    {
+      "commit": "dd49c96",
+      "date": "2026-07-13",
+      "from_path": null,
+      "lines_added": 0,
+      "lines_removed": 31,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-omsetningsavgift-på-jordbruksvarer-og-om-overproduksjonsavgift-på-mjølk.md",
+      "subject": "chore(corpus): remove 48 orphaned documents and their embedding sidecars",
+      "to_path": null,
+      "type": "added"
+    },
+    {
+      "commit": "82c26ed",
+      "date": "2026-06-26",
+      "from_path": null,
+      "lines_added": 31,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-omsetningsavgift-på-jordbruksvarer-og-om-overproduksjonsavgift-på-mjølk.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-omsetningsavgift-på-jordbruksvarer-og-om-overproduksjonsavgift-på-mjølk",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-medisinsk-utstyr — Change history
 
-_6 events; doc_id `nl-20200507-037`._
+_7 events; doc_id `nl-20200507-037`._
+
+## 2026-12-22 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): lov-om-medisinsk-utstyr`
+Commit: `fce20ed`.
 
 ## 2026-07-01 — Content updated
 Lines: +9 -7.

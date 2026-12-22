@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # revisorloven — Change history
 
-_5 events; doc_id `nl-20201120-128`._
+_6 events; doc_id `nl-20201120-128`._
+
+## 2026-12-22 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): revisorloven`
+Commit: `c440739`.
 
 ## 2026-12-19 — Content updated
 Lines: +10 -6.

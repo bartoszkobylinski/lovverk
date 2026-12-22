@@ -1,0 +1,28 @@
+{
+  "doc_id": "sf-20260625-1372",
+  "events": [
+    {
+      "commit": "ac84154",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-forsinkelsesrente-og-kompensasjon-for-inndrivelseskostnader.md",
+      "subject": "update(forskrift): forskrift-om-forsinkelsesrente-og-kompensasjon-for-inndrivelseskostnader",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 8,
+      "path": "forskrifter/forskrift-om-forsinkelsesrente-og-kompensasjon-for-inndrivelseskostnader.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    }
+  ],
+  "schema_version": 1
+}

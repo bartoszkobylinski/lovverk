@@ -2,6 +2,17 @@
   "doc_id": "nl-20260206-003",
   "events": [
     {
+      "commit": "a618456",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/endringslov-til-verdipapirhandelloven-mv.md",
+      "subject": "update(lov): endringslov-til-verdipapirhandelloven-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "5ea330a",
       "date": "2026-12-03",
       "from_path": null,

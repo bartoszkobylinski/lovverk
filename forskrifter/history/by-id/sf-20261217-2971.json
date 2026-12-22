@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261217-2971",
+  "events": [
+    {
+      "commit": "89b41ff",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 36,
+      "lines_removed": 38,
+      "path": "forskrifter/forskrift-om-regulering-av-fisket-med-fartøy-som-fører-russisk-flagg-i-norges-økonomiske-sone-og-fiskerisonen-ved-jan-mayen-i-2027.md",
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-med-fartøy-som-fører-russisk-flagg-i-norges-økonomiske-sone-og-fiskerisonen-ved-jan-mayen-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

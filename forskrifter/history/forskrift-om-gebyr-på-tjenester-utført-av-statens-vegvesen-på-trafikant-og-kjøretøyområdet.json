@@ -2,6 +2,16 @@
   "doc_id": "sf-20231010-1650",
   "events": [
     {
+      "commit": "3752cc5",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 24,
+      "lines_removed": 24,
+      "subject": "update(forskrift): forskrift-om-gebyr-på-tjenester-utført-av-statens-vegvesen-på-trafikant-og-kjøretøyområdet",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "2032c09",
       "date": "2026-07-01",
       "from_path": null,

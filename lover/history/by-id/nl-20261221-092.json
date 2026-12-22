@@ -1,0 +1,17 @@
+{
+  "doc_id": "nl-20261221-092",
+  "events": [
+    {
+      "commit": "ccbe268",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 37,
+      "lines_removed": 0,
+      "path": "lover/lov-om-lønnsnemndbehandling-fagforbundet-lo-og-nho-geneo-nho.md",
+      "subject": "add(lov): lov-om-lønnsnemndbehandling-fagforbundet-lo-og-nho-geneo-nho",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

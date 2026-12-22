@@ -2,6 +2,17 @@
   "doc_id": "nl-19990326-014",
   "events": [
     {
+      "commit": "147c1ca",
+      "date": "2026-12-22",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 35,
+      "path": "lover/skatteloven-sktl.md",
+      "subject": "update(lov): skatteloven-sktl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "e97c019",
       "date": "2026-12-19",
       "from_path": null,

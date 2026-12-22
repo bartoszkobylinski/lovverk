@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # priips-loven — Change history
 
-_7 events; doc_id `nl-20240621-040`._
+_8 events; doc_id `nl-20240621-040`._
+
+## 2026-12-22 — Content updated
+Lines: +6 -6.
+Subject: `update(lov): priips-loven`
+Commit: `4bf691f`.
 
 ## 2026-12-19 — Content updated
 Lines: +8 -2.
