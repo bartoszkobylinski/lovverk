@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2006-01-01"
-last_change_in_force: "2026-08-01"
+last_change_in_force: "2026-12-21"
 last_updated: "2022-03-28"
-xml_hash: "3a87814292062852191eabfb91b3fa41bbe022452102df0912795ec74f9897da"
+xml_hash: "ffccb87895b369dad2f82bcb73cb6fbe14b26a92d56aa6dc188b431360dd6354"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-08-01T06:26:11.637345+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -147,13 +147,11 @@ Kommunale og private barnehager skal være registrert med eget organisasjonsnumm
 Første ledd gjelder ikke for åpne barnehager og ikke for eiere som alene, sammen med nærstående eller selskap i samme konsern eier
 
 1. ordinære barnehager med til sammen færre enn tretti barn, eller
-2. familiebarnehager med til sammen færre enn ti barn.[^1]
+2. familiebarnehager med til sammen inntil ti barn
 
 Departementet kan gi forskrift om unntak fra kravet i første ledd i særlige tilfeller.
 
-> Tilføyd ved lov [10 juni 2022 nr. 40](lov/2022-06-10-40) (i kraft 1 jan 2023 iflg. [res. 10 juni 2022 nr. 998](forskrift/2022-06-10-998)), endret ved lover [14 juni 2024 nr. 35](lov/2024-06-14-35) (i kraft 14 juni 2024 iflg. [res. 14 juni 2024 nr. 958](forskrift/2024-06-14-958)), [19 juni 2026 nr. 59](lov/2026-06-19-59) (i kraft 19 juni 2026 iflg. [res. 19 juni 2026 nr. 1137](forskrift/2026-06-19-1137)), [20 juni 2025 nr. 100](lov/2025-06-20-100) (i kraft 1 aug 2026 iflg. [res. 20 juni 2025 nr. 1100](forskrift/2025-06-20-1100)).
-
-1 Inkurie: Endring i tredje ledd bokstav b ved [lov 19. juni 2026 nr. 59](lov/2026-06-19-59) ble ved en inkurie overskrevet av [lov 20. juni 2025 nr. 100](lov/2025-06-20-100) fra 1. august 2026. Bokstav b hadde følgende ordlyd: "familiebarnehager med til sammen inntil ti barn".
+> Tilføyd ved lov [10 juni 2022 nr. 40](lov/2022-06-10-40) (i kraft 1 jan 2023 iflg. [res. 10 juni 2022 nr. 998](forskrift/2022-06-10-998)), endret ved lover [14 juni 2024 nr. 35](lov/2024-06-14-35) (i kraft 14 juni 2024 iflg. [res. 14 juni 2024 nr. 958](forskrift/2024-06-14-958)), [19 juni 2026 nr. 59](lov/2026-06-19-59) (i kraft 19 juni 2026 iflg. [res. 19 juni 2026 nr. 1137](forskrift/2026-06-19-1137)), [20 juni 2025 nr. 100](lov/2025-06-20-100) (i kraft 1 aug 2026 iflg. [res. 20 juni 2025 nr. 1100](forskrift/2025-06-20-1100)), [21 des 2026 nr. 97](lov/2026-12-21-97).
 
 ### § 7 b. Krav til samlet barnehageanlegg
 
@@ -466,11 +464,11 @@ Pedagogiske ledere må ha utdanning som barnehagelærer. Likeverdig med barnehag
 
 Departementet kan gi forskrift om pedagogisk bemanning og dispensasjon, forskrift om godkjenning av yrkeskvalifikasjoner fra utlandet og forskrift om unntak fra utdanningskravet for personale som arbeider i barnehagen på nattid.
 
-Klager på enkeltvedtak om godkjenning av yrkeskvalifikasjoner fra utlandet kan behandles av klagenemnd etter reglene i [§ 24 fjerde ledd](lov/2005-06-17-64/§24/ledd/4).[^1]
+Kommunen kan gi forskrift om pedagogisk bemanning og annen relevant kompetanse utover det departementet har fastsatt i forskrift etter andre ledd.
 
-> Tilføyd ved lov [8 juni 2018 nr. 29](lov/2018-06-08-29) (ikr. 1 aug 2018 iflg. [res. 8 juni 2018 nr. 827](forskrift/2018-06-08-827)), endret ved lover [19 juni 2020 nr. 91](lov/2020-06-19-91) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2710](forskrift/2020-12-11-2710), tidligere § 17a), [20 juni 2025 nr. 100](lov/2025-06-20-100) (i kraft 1 aug 2026 iflg. [res. 20 juni 2025 nr. 1100](forskrift/2025-06-20-1100)), [19 juni 2026 nr. 59](lov/2026-06-19-59) (i kraft 1 aug 2026 iflg. [res. 19 juni 2026 nr. 1137](forskrift/2026-06-19-1137)).
+Klager på enkeltvedtak om godkjenning av yrkeskvalifikasjoner fra utlandet kan behandles av klagenemnd etter reglene i [§ 24 fjerde ledd](lov/2005-06-17-64/§24/ledd/4).
 
-1 Inkurie: Tredje ledd tilføyd ved [lov 20. juni 2025 nr. 100](lov/2025-06-20-100) ble ved en inkurie overskrevet av nytt tredje ledd ved [lov 19. juni 2026 nr. 59](lov/2026-06-19-59), begge i kraft 1. august 2026. Det overskrevne tredje ledd hadde følgende ordlyd: "Kommunen kan gi forskrift om pedagogisk bemanning og annen relevant kompetanse utover det departementet har fastsatt i forskrift etter andre ledd".
+> Tilføyd ved lov [8 juni 2018 nr. 29](lov/2018-06-08-29) (ikr. 1 aug 2018 iflg. [res. 8 juni 2018 nr. 827](forskrift/2018-06-08-827)), endret ved lover [19 juni 2020 nr. 91](lov/2020-06-19-91) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2710](forskrift/2020-12-11-2710), tidligere § 17a), [20 juni 2025 nr. 100](lov/2025-06-20-100) (i kraft 1 aug 2026 iflg. [res. 20 juni 2025 nr. 1100](forskrift/2025-06-20-1100)), [19 juni 2026 nr. 59](lov/2026-06-19-59) (i kraft 1 aug 2026 iflg. [res. 19 juni 2026 nr. 1137](forskrift/2026-06-19-1137)), [21 des 2026 nr. 97](lov/2026-12-21-97).
 
 ### § 26. Grunnbemanning
 
