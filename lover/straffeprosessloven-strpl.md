@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1986-01-01"
 last_change_in_force: "2026-10-01"
 last_updated: "2026-01-25"
-xml_hash: "326cd965e986ecc5405993e9da2981feb8dab834e89c96b1f3bde3a84c713a94"
+xml_hash: "b36f71f686e46599adcd52aebe1bde0ca72b80f4c533297b9ccb56fe5b9c6557"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1516,7 +1516,7 @@ Forbudet faller bort når forklaringen trengs for å forebygge at noen uskyldig 
 
 Dersom ikke den som har krav på hemmelighold samtykker i at avhøringen foregår offentlig, skal forklaringen bare meddeles retten og partene i møte for stengte dører og under pålegg om taushetsplikt.
 
-> Endret ved lover [14 juni 1985 nr. 71](lov/1985-06-14-71), [15 juni 2018 nr. 37](lov/2018-06-15-37) (ikr. 1 juli 2018 iflg. [res. 15 juni 2018 nr. 887](forskrift/2018-06-15-887)), [18 juni 2021 nr. 126](lov/2021-06-18-126) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 2027](forskrift/2021-06-18-2027)).
+> Endret ved lover [14 juni 1985 nr. 71](lov/1985-06-14-71), [15 juni 2018 nr. 37](lov/2018-06-15-37) (ikr. 1 juli 2018 iflg. [res. 15 juni 2018 nr. 887](forskrift/2018-06-15-887)), [18 juni 2021 nr. 126](lov/2021-06-18-126) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 2027](forskrift/2021-06-18-2027)). **Endres** ved lov [21 des 2026 nr. 94](lov/2026-12-21-94) (i kraft 1 jan 2028 iflg. [res. 21 des 2026 nr. 3019](forskrift/2026-12-21-3019)).
 
 ### § 120
 
@@ -5347,7 +5347,7 @@ En dommer som har deltatt ved avgjørelsen av straffesaken mot siktede, skal ikk
 
 Innsyn i opplysninger som hører til straffesaken, kan nektes på de vilkår som er fastsatt i [§ 242 a første ledd](lov/1981-05-22-25/§242a/ledd/1). Reglene i [§ 242 a andre](lov/1981-05-22-25/§242a/ledd/2) og [tredje ledd](lov/1981-05-22-25/§242a/ledd/3) og [§ 292 a](lov/1981-05-22-25/§292a) gjelder tilsvarende så langt de passer.
 
-> Endret ved lover [9 mai 2003 nr. 30](lov/2003-05-09-30), [10 jan 2003 nr. 3](lov/2003-01-10-3) (ikr. 1 jan 2004 iflg. [res. 12 des 2003 nr. 1471](forskrift/2003-12-12-1471)), [9 mai 2003 nr. 30](lov/2003-05-09-30) (ikr. 1 jan 2004 iflg. [res. 12 des 2003 nr. 1471](forskrift/2003-12-12-1471)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570)), [28 mars 2025 nr. 5](lov/2025-03-28-5) (i kraft 1 april 2025 iflg. [res. 28 mars 2025 nr. 544](forskrift/2025-03-28-544)). **Endres** ved lov [23 juni 2026 nr. 73](lov/2026-06-23-73) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [9 mai 2003 nr. 30](lov/2003-05-09-30), [10 jan 2003 nr. 3](lov/2003-01-10-3) (ikr. 1 jan 2004 iflg. [res. 12 des 2003 nr. 1471](forskrift/2003-12-12-1471)), [9 mai 2003 nr. 30](lov/2003-05-09-30) (ikr. 1 jan 2004 iflg. [res. 12 des 2003 nr. 1471](forskrift/2003-12-12-1471)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570)), [28 mars 2025 nr. 5](lov/2025-03-28-5) (i kraft 1 april 2025 iflg. [res. 28 mars 2025 nr. 544](forskrift/2025-03-28-544)). **Endres** ved lov [23 juni 2026 nr. 73](lov/2026-06-23-73) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3077](forskrift/2026-12-18-3077)).
 
 ### § 450
 
