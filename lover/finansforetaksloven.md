@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2016-01-01"
 last_change_in_force: "2026-08-01"
 last_updated: "2025-01-09"
-xml_hash: "c4f1f126a663825ab1d9b8cfe14f20a5250931a647a8dd71dc963f13a0926e3b"
+xml_hash: "5645684d54a940a62fe36ba4ecb9a9835a919d398c586fb5cebfae56037e979c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32009L0138"
@@ -86,7 +86,7 @@ Formålet med loven er å bidra til finansiell stabilitet, herunder at finansfor
 
 (11) Departementet kan i forskrift gi nærmere regler om hvilke foretak som skal anses som mindre og ikke-komplekse foretak etter loven her.
 
-> Endret ved lover [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 1-6. Unntak fra loven
 
@@ -102,13 +102,13 @@ Departementet kan gi forskrift om gjennomføring, utfylling og avgrensning av lo
 
 Kongen i statsråd kan gi Norges Bank i oppgave å fastsette krav i medhold av denne lov til finansforetak ut fra hensynet til å fremme finansiell stabilitet. I vedtaket kan det fastsettes at [sentralbankloven § 1-4](lov/2019-06-21-31/§1-4) annet ledd skal gjelde tilsvarende, og at enkeltvedtak ikke skal kunne påklages.
 
-> Endret ved lov [21 juni 2019 nr. 31](lov/2019-06-21-31) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 804](forskrift/2019-06-21-804)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [21 juni 2019 nr. 31](lov/2019-06-21-31) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 804](forskrift/2019-06-21-804)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 1-8. Forskrift om tilsyns- og kapitalkrav for kredittinstitusjoner og verdipapirforetak
 
 Departementet kan i forskrift fastsette nærmere regler som gjennomfører EØS-regler om tilsyns- og kapitalkrav for kredittinstitusjoner og verdipapirforetak.
 
-> Tilføyd ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Oppheves** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Oppheves** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ## Kapittel 2. Krav om tillatelse til å etablere og drive virksomhet som finansforetak
 
@@ -137,7 +137,7 @@ Departementet kan i forskrift fastsette nærmere regler som gjennomfører EØS-r
 
 (5) Departementet kan gi forskrifter som gjør unntak fra, avgrenser eller utfyller bestemmelsene i paragrafen her, herunder fastsette plikter for og regler om tilsyn med foretak som er unntatt fra forbudet i første ledd.
 
-> Endret ved lover [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)), [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)), [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)), [16 des 2022 nr. 91](lov/2022-12-16-91) (i kraft 1 juli 2023 iflg. [res. 16 des 2022 nr. 2266](forskrift/2022-12-16-2266)), [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1151](forskrift/2026-06-19-1151)), [6 feb 2026 nr. 2](lov/2026-02-06-2) (i kraft 1 aug 2026 iflg. [res. 19 juni 2026 nr. 1152](forskrift/2026-06-19-1152)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)), [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)), [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)), [16 des 2022 nr. 91](lov/2022-12-16-91) (i kraft 1 juli 2023 iflg. [res. 16 des 2022 nr. 2266](forskrift/2022-12-16-2266)), [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1151](forskrift/2026-06-19-1151)), [6 feb 2026 nr. 2](lov/2026-02-06-2) (i kraft 1 aug 2026 iflg. [res. 19 juni 2026 nr. 1152](forskrift/2026-06-19-1152)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 1 Inkurie: Tidligere bokstav f ble ved en inkurie overskrevet av endring ved [lov 6. februar 2026 nr. 2](lov/2026-02-06-2) fra 1. august 2026, som ikke tok høyde for omnummerering av punktene gjennomført ved [lov 19. juni 2026 nr. 40](lov/2026-06-19-40) fra 1. juli 2026. Bokstav f hadde følgende ordlyd: "virksomhet som finansagent eller finansrådgiver".
 
@@ -220,7 +220,7 @@ Tillatelse til å drive virksomhet som kredittforetak gir adgang til å motta an
 
 ### § 2-8 a. Konsesjon som kredittinstitusjon for verdipapirforetak
 
-> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 2-9. Konsesjon som finansieringsforetak
 
@@ -268,7 +268,7 @@ Tillatelse til å drive virksomhet som kredittforetak gir adgang til å motta an
 
 (5) Departementet kan ved forskrift fastsette nærmere regler om kravene til opplysningsfullmektigers virksomhet, vilkår for tillatelse og tilbakekall av tillatelse, utenrettslig tvisteløsningsordning, tilsyn, ansvarsforsikring og tilsvarende garanti, herunder om beregning av minimumsbeløpet.
 
-> Tilføyd ved lov [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 2-11. Konsesjon som e-pengeforetak
 
@@ -403,7 +403,7 @@ Forsikringsforetak skal i tillegg gi opplysninger om hvilke forsikringer foretak
 
 (5) Departementet kan gi nærmere regler om kravene til søknader fra betalingsforetak og e-pengeforetak i forskrift.
 
-> Endret ved lov [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 3-2. Tildeling, vilkår mv.
 
@@ -421,7 +421,7 @@ Forsikringsforetak skal i tillegg gi opplysninger om hvilke forsikringer foretak
 
 (4) Avgjørelse av en søknad skal meddeles søkeren innen seks måneder etter at søknaden er mottatt. For søknad om tillatelse som betalingsforetak eller e-pengeforetak er fristen tre måneder. Dersom søknaden ikke inneholder de opplysninger som er nødvendige for å avgjøre om tillatelse skal gis, regnes fristen fra det tidspunkt slike opplysninger ble mottatt, likevel slik at søknaden i alle tilfelle skal være avgjort innen tolv måneder etter at den er mottatt.
 
-> Endret ved lov [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 juli 2024 iflg. res. [25. juni 2024 nr. 1214](forskrift/2024-06-25-1214)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 juli 2024 iflg. res. [25. juni 2024 nr. 1214](forskrift/2024-06-25-1214)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 3-3. Eierforhold
 
@@ -465,7 +465,7 @@ Forsikringsforetak skal i tillegg gi opplysninger om hvilke forsikringer foretak
 
 (3) Første ledd gjelder tilsvarende for andre personer med nøkkelfunksjoner i foretaket.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 3-6. Igangsetting av virksomhet
 
@@ -490,7 +490,7 @@ Forsikringsforetak skal i tillegg gi opplysninger om hvilke forsikringer foretak
 
 (3) Tilbakekalles tillatelsen til et finansforetak med hovedsete her i riket som også driver virksomhet i fremmed stat, skal Finanstilsynet underrette tilsynsmyndighetene i vertsstaten.
 
-> Endret ved lov [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 3-8. Endring av konsesjonsvilkår
 
@@ -542,7 +542,7 @@ I tillegg skal foretaket gi Finanstilsynet en virksomhetsplan med opplysninger o
 
 (1) Et norsk finansforetak kan ikke etablere eller erverve finansforetak som datterforetak i stat som ikke omfattes av EØS-avtalen, uten tillatelse etter [§ 17-1](lov/2015-04-10-17/§17-1). Saksbehandlingsreglene i [§ 17-5](lov/2015-04-10-17/§17-5) og [kapittel 3](lov/2015-04-10-17/kap3), unntatt [§ 3-2](lov/2015-04-10-17/§3-2) annet ledd, [§ 3-3](lov/2015-04-10-17/§3-3) og [§ 3-4](lov/2015-04-10-17/§3-4), gjelder tilsvarende. For konsernforholdet mellom datterforetaket og finansforetaket og det finanskonsern finansforetaket inngår i, gjelder [§§ 17-7](lov/2015-04-10-17/§17-7) til [17-9](lov/2015-04-10-17/§17-9) og [kapittel 18](lov/2015-04-10-17/kap18) tilsvarende.
 
-(2) Et finansforetak kan ikke uten tillatelse gitt av departementet etablere filial i en stat som ikke omfattes av EØS-avtalen. Reglene i [kapittel 3](lov/1992-11-27-109/kap3), unntatt §§ 3-3 og 3-4, gjelder tilsvarende.
+(2) Et finansforetak kan ikke uten tillatelse gitt av departementet etablere filial i en stat som ikke omfattes av EØS-avtalen. Reglene i [kapittel 3](lov/2015-04-10-17/kap3), unntatt [§§ 3-3](lov/2015-04-10-17/§3-3) og [3-4](lov/2015-04-10-17/§3-4), gjelder tilsvarende.
 
 (3) Et finansforetak kan ikke uten tillatelse gitt av departementet erverve en eierandel på ti prosent eller mer i et finansforetak i en stat som ikke omfattes av EØS-avtalen. Bestemmelsene i [§ 6-1](lov/2015-04-10-17/§6-1) fjerde og femte ledd og [§ 6-5](lov/2015-04-10-17/§6-5) gjelder tilsvarende ved beregning av eierandelene. Bestemmelsene i [§ 17-9](lov/2015-04-10-17/§17-9) annet og tredje ledd gjelder tilsvarende ved erverv eller avhendelse av slik eierandel.
 
@@ -596,7 +596,7 @@ Departementet kan ved forskrift fastsette nærmere regler om virksomhet som nors
 
 (2) Tilsynsmyndigheten i hjemstaten skal bekrefte at vilkårene etter første ledd er oppfylt. For øvrig gjelder bestemmelsene i [§ 5-2](lov/2015-04-10-17/§5-2) tilsvarende.
 
-> Endret ved lov [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 5-4. Virksomhet i filial av finansforetak med hovedsete i en annen EØS-stat
 
@@ -608,7 +608,7 @@ Departementet kan ved forskrift fastsette nærmere regler om virksomhet som nors
 
 (4) Departementet kan i forskrift fastsette nærmere regler for virksomhet i filial av finansforetak med hovedsete i en annen EØS-stat. Departementet kan ved forskrift og enkeltvedtak gjøre unntak fra denne paragrafen når virksomheten er underlagt regler i hjemstaten som regulerer samme forhold.
 
-> Endret ved lover [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)), [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)), [8 april 2022 nr. 20](lov/2022-04-08-20) (i kraft 1 jan 2023 iflg. [res. 22 juni 2022 nr. 1107](forskrift/2022-06-22-1107)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)), [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)), [8 april 2022 nr. 20](lov/2022-04-08-20) (i kraft 1 jan 2023 iflg. [res. 22 juni 2022 nr. 1107](forskrift/2022-06-22-1107)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 5-5. Grensekryssende virksomhet fra en annen EØS-stat
 
@@ -622,7 +622,7 @@ Departementet kan ved forskrift fastsette nærmere regler om virksomhet som nors
 
 (5) Departementet kan fastsette nærmere regler for virksomhet som omfattes av første og annet ledd, herunder om hva slags virksomhet som er omfattet av retten til å drive grensekryssende virksomhet. Departementet kan ved forskrift fastsette krav til kvalifikasjoner for ansatte som utformer, tilbyr, bevilger eller gir råd om lån til forbrukere her i riket. Departementet kan ved forskrift og enkeltvedtak gjøre unntak fra bestemmelsene i tredje og fjerde ledd når virksomheten er underlagt regler i hjemstaten som regulerer samme forhold. Departementet kan gi forskrift som utfyller eller gjør unntak fra reglene i paragrafen her for ulike typer finansforetak.
 
-> Endret ved lover [22 des 2021 nr. 163](lov/2021-12-22-163) (i kraft 1 jan 2022 iflg. [res. 22 des 2021 nr. 3808](forskrift/2021-12-22-3808)), [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 1 jan 2023 iflg. [res. 22 juni 2022 nr. 1108](forskrift/2022-06-22-1108)), [16 des 2022 nr. 91](lov/2022-12-16-91) (i kraft 1 juli 2023 iflg. [res. 16 des 2022 nr. 2266](forskrift/2022-12-16-2266)). **Endres** ved lov [22 des 2025 nr. 125](lov/2025-12-22-125) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [22 des 2021 nr. 163](lov/2021-12-22-163) (i kraft 1 jan 2022 iflg. [res. 22 des 2021 nr. 3808](forskrift/2021-12-22-3808)), [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 1 jan 2023 iflg. [res. 22 juni 2022 nr. 1108](forskrift/2022-06-22-1108)), [16 des 2022 nr. 91](lov/2022-12-16-91) (i kraft 1 juli 2023 iflg. [res. 16 des 2022 nr. 2266](forskrift/2022-12-16-2266)). **Endres** ved lov [22 des 2025 nr. 125](lov/2025-12-22-125) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 5-6. Filial av utenlandske finansforetak som ikke er omfattet av §§ 5-2 og 5-3
 
@@ -636,7 +636,7 @@ Departementet kan ved forskrift fastsette nærmere regler om virksomhet som nors
 
 (5) Foretaket skal registrere filialen i Foretaksregisteret før filialen begynner sin virksomhet. Personen som forestår ledelsen av filialen, skal ha fullmakt til å handle på vegne av foretaket og til å reise og motta søksmål som gjelder filialens virksomhet her i riket.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 5-7. Virksomhet i filial av utenlandske finansforetak som ikke er omfattet av §§ 5-2 og 5-3
 
@@ -648,7 +648,7 @@ Departementet kan ved forskrift fastsette nærmere regler om virksomhet som nors
 
 (4) Departementet kan ved forskrift fastsette nærmere regler for virksomhet i filial av utenlandsk finansforetak. Departementet kan ved forskrift og enkeltvedtak gjøre unntak fra denne paragrafen når det etter lovgivningen i hjemstaten gjelder tilsvarende regler for virksomheten.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 5-8. Representasjonskontor for utenlandsk finansforetak
 
@@ -670,7 +670,7 @@ Departementet kan i forskrift gi nærmere regler om nasjonalt kontaktpunkt for a
 
 ### § 6-1. Erverv av eierandeler i finansforetak mv.
 
-(1) Den som vil gjennomføre erverv som vil medføre at vedkommende blir eier av en kvalifisert eierandel i et finansforetak, må på forhånd sende melding om dette til Finanstilsynet. Det samme gjelder erverv som vil medføre at en kvalifisert eierandel økes slik at den vil utgjøre eller overstige henholdsvis 20, 30 eller 50 prosent av kapitalen eller stemmene i finansforetaket, eller slik at eierandelen gir bestemmende innflytelse som nevnt i allmennaksjeloven § 1-3 i finansforetaket. Som kvalifisert eierandel regnes en eierandel som representerer 10 prosent eller mer av kapitalen eller stemmene i finansforetaket, eller som for øvrig gir adgang til å utøve en vesentlig innflytelse i ledelsen av foretaket og dets virksomhet. Ved beregning av kvalifisert eierandel i foretak som har utstedt egenkapitalbevis, regnes eierandel som andel av summen av grunnfondskapitalen og eierandelskapitalen eller av stemmene i generalforsamlingen. Erverv som foretas av to eller flere erververe etter samråd, regnes som ett erverv.
+(1) Den som vil gjennomføre erverv som vil medføre at vedkommende blir eier av en kvalifisert eierandel i et finansforetak, må på forhånd sende melding om dette til Finanstilsynet. Det samme gjelder erverv som vil medføre at en kvalifisert eierandel økes slik at den vil utgjøre eller overstige henholdsvis 20, 30 eller 50 prosent av kapitalen eller stemmene i finansforetaket, eller slik at eierandelen gir bestemmende innflytelse som nevnt i [allmennaksjeloven § 1-3](lov/1997-06-13-45/§1-3) i finansforetaket. Som kvalifisert eierandel regnes en eierandel som representerer 10 prosent eller mer av kapitalen eller stemmene i finansforetaket, eller som for øvrig gir adgang til å utøve en vesentlig innflytelse i ledelsen av foretaket og dets virksomhet. Ved beregning av kvalifisert eierandel i foretak som har utstedt egenkapitalbevis, regnes eierandel som andel av summen av grunnfondskapitalen og eierandelskapitalen eller av stemmene i generalforsamlingen. Erverv som foretas av to eller flere erververe etter samråd, regnes som ett erverv.
 
 (2) Erverv som omfattes av første ledd, kan bare gjennomføres etter tillatelse gitt av departementet.
 
@@ -702,7 +702,7 @@ Departementet kan i forskrift gi nærmere regler om nasjonalt kontaktpunkt for a
 
 (4) Har to eller flere erververe gitt melding etter [§ 6-1](lov/2015-04-10-17/§6-1) første ledd om erverv av eierandeler i samme finansforetak, skal det ikke skje ugrunnet forskjellsbehandling.
 
-> Endret ved lover [13 des 2019 nr. 79](lov/2019-12-13-79) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1778](forskrift/2019-12-13-1778)), [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)), [10 april 2025 nr. 11](lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](forskrift/2025-06-24-1203)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [13 des 2019 nr. 79](lov/2019-12-13-79) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1778](forskrift/2019-12-13-1778)), [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)), [10 april 2025 nr. 11](lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](forskrift/2025-06-24-1203)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 6-3. Egnethetsvurdering mv.
 
@@ -728,7 +728,7 @@ Ved avgjørelsen av om tillatelse skal gis etter [§ 6-1 annet ledd](lov/2015-04
 
 (5) Departementet kan tilbakekalle en tillatelse dersom det er grunn til å anta at innehaveren utviser slik handlemåte at forutsetningene for tillatelsen ikke lenger er til stede.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 6-5. Konsolidering av eierandeler
 
@@ -907,11 +907,11 @@ Et finansforetak kan stiftes av én eller flere stiftere. Stifterne skal opprett
 
 (6) Departementet kan i forskrift eller ved enkeltvedtak gjøre unntak fra minstekravet til antall styremedlemmer.
 
-> Endret ved lov [20 des 2023 nr. 114](lov/2023-12-20-114) (i kraft 1 jan 2024). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [20 des 2023 nr. 114](lov/2023-12-20-114) (i kraft 1 jan 2024). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 8-4 a. Ansattes rett til å velge styremedlemmer
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 8-5. Styret i finansforetak som er datterforetak i finanskonsern
 
@@ -923,7 +923,7 @@ Et finansforetak kan stiftes av én eller flere stiftere. Stifterne skal opprett
 
 (4) Departementet kan pålegge datterforetak i finanskonsern å ha flere styremedlemmer enn minstekravet til antall styremedlemmer, kreve at færre enn tre firedeler av styrets medlemmer kan være ansatt i foretak i konsernet eller medlem av styret i annet foretak i konsernet, samt kreve at styreleder i datterforetak ikke kan være ansatt i morselskapet.
 
-> Endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1151](forskrift/2026-06-19-1151)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1151](forskrift/2026-06-19-1151)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 8-6. Styrets oppgaver og tilsynsansvar
 
@@ -964,11 +964,11 @@ Et finansforetak kan stiftes av én eller flere stiftere. Stifterne skal opprett
 
 (3) Finanstilsynet kan gi pålegg om endringer dersom det foreligger forhold som nevnt i [§ 3-5](lov/2015-04-10-17/§3-5), eller fastsette vilkår etter [§ 3-2](lov/2015-04-10-17/§3-2) første ledd for å sikre at de krav som følger av [§ 3-5](lov/2015-04-10-17/§3-5), er oppfylt.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### III. Daglig leder
 
-> Overskrift **endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Overskrift **endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 8-10. Daglig ledelse
 
@@ -980,7 +980,7 @@ Et finansforetak kan stiftes av én eller flere stiftere. Stifterne skal opprett
 
 (4) Uten Finanstilsynets samtykke kan daglig leder i morselskapet i et finanskonsern ikke også være daglig leder i et datterforetak i konsernet.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 8-11. Daglig leders oppgaver
 
@@ -1018,11 +1018,11 @@ Et finansforetak kan stiftes av én eller flere stiftere. Stifterne skal opprett
 
 (2) Departementet kan i forskrift fastsette nærmere regler om slik melding.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 8-14 a. Vurdering av egnetheten til personer i den faktiske ledelsen og personer med nøkkelfunksjon
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### IV. Foretaksforsamling
 
@@ -1040,11 +1040,11 @@ Et finansforetak kan stiftes av én eller flere stiftere. Stifterne skal opprett
 
 (6) Tilhører et foretak et konsern eller en annen gruppe foretak som er knyttet sammen gjennom eierinteresser eller felles ledelse, kan de ansatte i konsernet ved anvendelse av paragrafen her regnes som ansatt i foretaket. Morselskapet og foretak i konsernet kan ha identisk foretaksforsamling. For øvrig gjelder [allmennaksjeloven § 6-40](lov/1997-06-13-45/§6-40) tilsvarende.
 
-> Endret ved lov [13 des 2019 nr. 79](lov/2019-12-13-79) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1778](forskrift/2019-12-13-1778)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [13 des 2019 nr. 79](lov/2019-12-13-79) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1778](forskrift/2019-12-13-1778)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### V. Kontrollorganer
 
-> Overskrift **endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Overskrift **endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 8-16. Internrevisjon
 
@@ -1054,7 +1054,7 @@ Et finansforetak kan stiftes av én eller flere stiftere. Stifterne skal opprett
 
 (3) Finanstilsynet kan fastsette nærmere regler om organisering og gjennomføring av internrevisjon i finansforetak, samt gjøre unntak fra første ledd for bestemte grupper av finansforetak.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 8-17. Revisor
 
@@ -1294,7 +1294,7 @@ For finansforetak som er foretak av allmenn interesse etter [revisorloven § 1-2
 
 (4) Finanstilsynet kan, når hensynet til finansforetakets soliditet tilsier det, gi foretaket pålegg om ikke å dele ut utbytte eller om å dele ut mindre enn det som er foreslått av styret eller vedtatt av generalforsamlingen.
 
-> Endret ved lov [22 mars 2024 nr. 13](lov/2024-03-22-13) (i kraft 1 juli 2024 iflg. [res. 22 mars 2024 nr. 489](forskrift/2024-03-22-489)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [22 mars 2024 nr. 13](lov/2024-03-22-13) (i kraft 1 juli 2024 iflg. [res. 22 mars 2024 nr. 489](forskrift/2024-03-22-489)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 10-7. Disponering av overskudd i finansforetak som ikke har utstedt aksjer eller egenkapitalbevis
 
@@ -1375,7 +1375,7 @@ Egenkapitalen i et finansforetak kan ikke uten samtykke fra Finanstilsynet redus
 
 (2) I vedtektene kan retten til å overdra eller erverve egenkapitalbevis eller tegningsrett bare innskrenkes ved bestemmelse som nevnt i [allmennaksjeloven § 4-15](lov/1997-06-13-45/§4-15) annet ledd. Reglene i [allmennaksjeloven § 4-15](lov/1997-06-13-45/§4-15) tredje ledd og [§§ 4-16](lov/1997-06-13-45/§4-16) til [4-18](lov/1997-06-13-45/§4-18) gjelder tilsvarende.
 
-(3) Egenkapitalbevis kan pantsettes når annet ikke er fastsatt i vedtektene. Allmennaksjeloven § 4-15 a gjelder tilsvarende.
+(3) Egenkapitalbevis kan pantsettes når annet ikke er fastsatt i vedtektene. [Allmennaksjeloven § 4-15 a](lov/1997-06-13-45/§4-15a) gjelder tilsvarende.
 
 ### § 10-16. Tegning og erverv av egne egenkapitalbevis
 
@@ -1632,7 +1632,7 @@ Kredittforetaket kan inngå rente- og valutakontrakter for å oppfylle dette kra
 
 (1) I tilfelle krisehåndtering eller avvikling under offentlig administrasjon av kredittforetaket har eiere av obligasjoner med fortrinnsrett og motparter i derivatavtaler som nevnt i [§ 11-8](lov/2015-04-10-17/§11-8) fjerde ledd en eksklusiv, lik og forholdsmessig fortrinnsrett til dekning i den sikkerhetsmassen som er avsatt for dem. Denne fortrinnsretten i sikkerhetsmassen går foran fortrinnsrett som nevnt i [dekningsloven §§ 9-2](lov/1984-06-08-59/§9-2) til [9-4](lov/1984-06-08-59/§9-4). Bestemmelsen i [panteloven § 6-4](lov/1980-02-08-2/§6-4) om lovbestemt pant for boet gjelder tilsvarende for boets rett til dekning i sikkerhetsmassen. Boets lovbestemte pant utgjør da maksimalt 700 ganger rettsgebyret i hver enkel sikkerhetsmasse. Departementet kan i forskrift gi særregler og gjøre unntak fra regelen i dette ledd for fordringer som nevnt i [§ 11-8](lov/2015-04-10-17/§11-8) fjerde ledd. Slike forskrifter kan fravike reglene i [§§ 11-5](lov/2015-04-10-17/§11-5) til [11-15](lov/2015-04-10-17/§11-15).
 
-(2) Fortrinnsretten omfatter også midler som senere betales inn i henhold til gjeldende avtalevilkår for fordringer som inngår i sikkerhetsmassen. Slike midler skal fortløpende registreres etter reglene i § 11-13.
+(2) Fortrinnsretten omfatter også midler som senere betales inn i henhold til gjeldende avtalevilkår for fordringer som inngår i sikkerhetsmassen. Slike midler skal fortløpende registreres etter reglene i [§ 11-13](lov/2015-04-10-17/§11-13).
 
 (3) Ved krisehåndtering eller avvikling under offentlig administrasjon av kredittforetaket har eiere av obligasjoner med fortrinnsrett og motparter i derivatavtaler som nevnt i [§ 11-8](lov/2015-04-10-17/§11-8) første ledd bokstav e krav på rettidig betaling med midler som omfattes av fortrinnsretten, så lenge bobehandlingen pågår, så fremt sikkerhetsmassen i all hovedsak oppfyller lovens krav. Dersom det ikke er mulig å forestå kontraktsmessige betalinger med midler fra sikkerhetsmassen, og det ikke er sannsynlig at det vil skje en snarlig endring av likviditetssituasjonen, skal bostyret fastsette en dato for betalingsstans. Bostyret skal så snart som mulig informere eiere av krav med fortrinnsrett om betalingsstansen.
 
@@ -1741,15 +1741,15 @@ Departementet kan i forskrift fastsette en liste over ikke-samarbeidsvillige jur
 
 (5) Departementet kan i forskrift fastsette nærmere regler om sammenslåing og deling av finansforetak.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 12-1 a. Vurderingskriterier
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 12-1 b. Kundeinformasjon og rett til oppsigelse
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 12-2. Ulike selskapsformer
 
@@ -1771,7 +1771,7 @@ Departementet kan i forskrift fastsette en liste over ikke-samarbeidsvillige jur
 
 (6) Ved sammenslåing eller deling av finansforetak som tar imot innskudd, skal foretaket gi informasjon som nevnt i femte ledd minst én måned før transaksjonen gjennomføres. Innskytere kan innen tre måneder kreve kvalifiserte innskudd som ikke er garantert etter [§ 19-4](lov/2015-04-10-17/§19-4), utbetalt eller overført til annet medlemsforetak.
 
-> Endret ved lover [15 des 2017 nr. 105](lov/2017-12-15-105) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2041](forskrift/2017-12-15-2041), med virkning for regnskapsår avsluttet 31 des 2017 eller senere), [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [15 des 2017 nr. 105](lov/2017-12-15-105) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2041](forskrift/2017-12-15-2041), med virkning for regnskapsår avsluttet 31 des 2017 eller senere), [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 12-4. Opprettelse av finansstiftelse. Disponering av utbyttemidler mv.
 
@@ -1789,7 +1789,7 @@ Departementet kan i forskrift fastsette en liste over ikke-samarbeidsvillige jur
 
 (2) Bestemmelsene om melding, følgene av fristoversittelse, kunngjøring og kreditorvarsel i [allmennaksjeloven §§ 13-14](lov/1997-06-13-45/§13-14) til [13-16](lov/1997-06-13-45/§13-16) og [14-7](lov/1997-06-13-45/§14-7) gjelder tilsvarende.
 
-> **Oppheves** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Oppheves** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 12-6. Melding om ikrafttreden. Gjennomføring
 
@@ -1797,13 +1797,13 @@ Departementet kan i forskrift fastsette en liste over ikke-samarbeidsvillige jur
 
 (2) Når sammenslåingen eller delingen er registrert i Foretaksregisteret, trer sammenslåingen eller delingen i kraft og kan gjennomføres. [Allmennaksjeloven §§ 13-17](lov/1997-06-13-45/§13-17) til [13-19](lov/1997-06-13-45/§13-19), [14-8](lov/1997-06-13-45/§14-8) og [14-9](lov/1997-06-13-45/§14-9) gjelder tilsvarende.
 
-> **Oppheves** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Oppheves** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 12-7. Søksmål om ugyldig sammenslåing eller deling
 
 Bestemmelsene i [allmennaksjeloven §§ 13-20](lov/1997-06-13-45/§13-20) til [13-23](lov/1997-06-13-45/§13-23) og [14-10](lov/1997-06-13-45/§14-10) om søksmålsfrist, virkningene av ugyldighet mv. gjelder tilsvarende.
 
-> **Oppheves** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Oppheves** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### II. Avvikling av finansforetak
 
@@ -1827,7 +1827,7 @@ Bestemmelsene i [allmennaksjeloven §§ 13-20](lov/1997-06-13-45/§13-20) til [1
 
 (3) [§ 12-3](lov/2015-04-10-17/§12-3) femte ledd om informasjon til kundene gjelder tilsvarende.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 12-10. Avviklingsstyre mv.
 
@@ -1999,7 +1999,7 @@ I vedtektene for en sparebankstiftelse skal det fastsettes at stiftelsen skal vi
 
 ### VI. Porteføljeoverdragelse
 
-> Overskrift **endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Overskrift **endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 12-27. Overdragelse av forsikrings- og låneporteføljer mv.
 
@@ -2014,7 +2014,7 @@ I vedtektene for en sparebankstiftelse skal det fastsettes at stiftelsen skal vi
 
 (3) Departementet kan gi forskrift om overdragelse av forsikringsportefølje som er tegnet etter reglene om etableringsadgang eller adgang til å yte tjenester som følger av EØS-avtalen. Departementet kan også gi forskrift om overdragelse av forsikringsportefølje fra filial her i riket av forsikringsforetak med hovedsete i stat utenfor EØS til forsikringsforetak etablert i Norge eller annen EØS-stat. Forskrift gitt i medhold av første og annet punktum kan også inneholde regler om forhold som nevnt i annet ledd.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 12-28. Overdragelse av pensjonsordninger
 
@@ -2024,7 +2024,7 @@ Departementet kan i forskrift gi regler om overdragelse av pensjonsordninger og 
 
 ### § 12-29. Overdragelse av porteføljer mv. for kredittinstitusjoner m.fl.
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ## Kapittel 13. Krav til virksomheten i finansforetak
 
@@ -2078,7 +2078,7 @@ Departementet kan i forskrift gi regler om overdragelse av pensjonsordninger og 
 
 (6) Departementet kan gi forskrift som utfyller reglene i første til tredje ledd og gi nærmere regler om varsling.
 
-> Endret ved lover [8 april 2022 nr. 20](lov/2022-04-08-20) (i kraft 1 jan 2023 iflg. [res. 22 juni 2022 nr. 1107](forskrift/2022-06-22-1107)), [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](forskrift/2025-06-20-1084)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [8 april 2022 nr. 20](lov/2022-04-08-20) (i kraft 1 jan 2023 iflg. [res. 22 juni 2022 nr. 1107](forskrift/2022-06-22-1107)), [27 mai 2025 nr. 18](lov/2025-05-27-18) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1084](forskrift/2025-06-20-1084)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 13-6. Vurdering av risiko og samlet kapitalbehov
 
@@ -2096,7 +2096,7 @@ Departementet kan i forskrift gi regler om overdragelse av pensjonsordninger og 
 
 (7) Departementet kan i forskrift fastsette bestemmelser om overvåking, vurdering, styring og kontroll av risiko og kapitalbehov, herunder regler om fremgangsmåten for fastsettelse av høyere kapitalkrav eller virksomhetsbegrensninger for å sikre at ansvarlig kapital er i samsvar med foretakets risikoeksponering. Finanstilsynet kan i enkeltvedtak fastsette høyere kapitalkrav eller virksomhetsbegrensninger for å sikre at ansvarlig kapital er i samsvar med foretakets risikoeksponering. Departementet kan i forskrift gjøre unntak fra reglene i denne paragrafen for pensjonsforetak og foretak som omfattes av [§ 14-15](lov/2015-04-10-17/§14-15).
 
-> Endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 13-7. Likviditetsstyring, likviditetsreserve og stabil finansiering
 
@@ -2120,7 +2120,7 @@ Finansforetak skal rapportere til Finanstilsynet om ansvarlig kapital, kapitalkr
 
 (2) Departementet kan gi utfyllende regler i forskrift om eierandeler i foretak som driver annen virksomhet. Departementet kan i særlige tilfelle ved enkeltvedtak gjøre unntak fra bestemmelsene i paragrafen her og sette vilkår for unntaket.
 
-> Endret ved lov [14 des 2018 nr. 92](lov/2018-12-14-92) (ikr. 1 jan 2019 iflg. [res. 14 des 2018 nr. 1924](forskrift/2018-12-14-1924)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [14 des 2018 nr. 92](lov/2018-12-14-92) (ikr. 1 jan 2019 iflg. [res. 14 des 2018 nr. 1924](forskrift/2018-12-14-1924)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 13-10. Kapitalforvaltning
 
@@ -2142,15 +2142,15 @@ Finansforetak skal rapportere til Finanstilsynet om ansvarlig kapital, kapitalkr
 
 ### § 13-11 a. Erverv som utgjør en vesentlig kapitalandel
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 13-11 b. Meldingens innhold og behandlingen av denne
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 13-11 c. Vurdering av ervervet
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 13-12. Høyeste engasjement med en enkelt motpart
 
@@ -2278,7 +2278,7 @@ Finansforetak skal rapportere til Finanstilsynet om ansvarlig kapital, kapitalkr
 
 ### I. Kapitalkrav for banker, kredittforetak og finansieringsforetak
 
-> Overskrift **endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Overskrift **endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 14-1. Minstekrav til ansvarlig kapital
 
@@ -2286,7 +2286,7 @@ Finansforetak skal rapportere til Finanstilsynet om ansvarlig kapital, kapitalkr
 
 (2) Den ansvarlige kapitalen består av kjernekapital og tilleggskapital. Kjernekapitalen består av egenkapital og annen godkjent kjernekapital. Departementet kan i forskrift fastsette bestemmelser om hva som skal anses som ren kjernekapital, kjernekapital og tilleggskapital, samt sammensetningen av ansvarlig kapital.
 
-> Endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 14-2. Beregningsgrunnlag
 
@@ -2306,7 +2306,7 @@ Finansforetak skal rapportere til Finanstilsynet om ansvarlig kapital, kapitalkr
 2. bruk av interne målemetoder for kredittrisiko, markedsrisiko og operasjonell risiko,
 3. hvilke sikkerheter det kan tas hensyn til ved beregningen av minstekrav til ansvarlig kapital.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 14-3. Bufferkrav
 
@@ -2324,7 +2324,7 @@ Finansforetak skal rapportere til Finanstilsynet om ansvarlig kapital, kapitalkr
 
 (7) Departementet kan gi forskrift med nærmere regler om bufferkravene etter paragrafen her, herunder om beregningen av bufferkravene og konsekvenser dersom bufferkravene ikke er oppfylt.
 
-> Endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 14-4. (Opphevet)
 
@@ -2336,7 +2336,7 @@ Finansforetak skal rapportere til Finanstilsynet om ansvarlig kapital, kapitalkr
 
 (2) Departementet kan gi forskrift om foretakets offentliggjøring av informasjon og krav til dokumentasjon, herunder bestemmelser som gjør unntak fra personopplysningsloven.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 14-6. Tilsynsmessig oppfølging, retting og pålegg
 
@@ -2356,7 +2356,7 @@ Finansforetak skal rapportere til Finanstilsynet om ansvarlig kapital, kapitalkr
 
 (4) Finanstilsynet kan i særlige tilfeller og for en tidsbegrenset periode samtykke i at foretak som nevnt i første ledd kan ha lavere ansvarlig kapital enn minstekravene og bufferkravene.
 
-> Endret ved lover [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)), [10 april 2025 nr. 11](lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](forskrift/2025-06-24-1203)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)), [10 april 2025 nr. 11](lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](forskrift/2025-06-24-1203)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### II. Kapitalkrav for forsikringsforetak
 
@@ -2460,7 +2460,7 @@ Departementet kan i forskrift fastsette nærmere regler om kapitalkravstillegg.
 
 ### § 14-15. Små forsikringsforetak
 
-Departementet kan i forskrift gjøre helt eller delvis unntak fra bestemmelsene i §§ 14-7 til 14-14 for små forsikringsforetak som oppfyller nærmere vilkår fastsatt i forskriften.
+Departementet kan i forskrift gjøre helt eller delvis unntak fra bestemmelsene i [§§ 14-7](lov/2015-04-10-17/§11-7) til [14-14](lov/2015-04-10-17/§11-14) for små forsikringsforetak som oppfyller nærmere vilkår fastsatt i forskriften.
 
 ### III. Kapitalkrav for pensjonsforetak
 
@@ -2490,7 +2490,7 @@ Departementet kan i forskrift gjøre helt eller delvis unntak fra bestemmelsene 
 
 Departementet kan gi forskrift om minstekrav til ansvarlig kapital for betalingsforetak og e-pengeforetak.
 
-> Endret ved lov [8 april 2022 nr. 20](lov/2022-04-08-20) (i kraft 1 jan 2023 iflg. [res. 22 juni 2022 nr. 1107](forskrift/2022-06-22-1107), tidligere § 14-17). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [8 april 2022 nr. 20](lov/2022-04-08-20) (i kraft 1 jan 2023 iflg. [res. 22 juni 2022 nr. 1107](forskrift/2022-06-22-1107), tidligere § 14-17). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ## Kapittel 15. Godtgjørelsesordninger i finansforetak
 
@@ -2500,7 +2500,7 @@ Departementet kan gi forskrift om minstekrav til ansvarlig kapital for betalings
 
 (2) Forskriften kan inneholde forskjellige regler om gjennomføring av kravene til godtgjørelsesordninger avhengig av det enkelte foretaks størrelse, organisasjon og virksomhetsområde.
 
-> Endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 15-2. Krav til godtgjørelsesordninger
 
@@ -2570,7 +2570,7 @@ I forskrift gitt med hjemmel i [§ 15-1](lov/2015-04-10-17/§15-1) kan det fasts
 
 (1) Et finansforetak plikter å hindre at uvedkommende får adgang eller kjennskap til opplysninger om kunders og andres forretningsmessige eller personlige forhold som foretaket mottar under utøvelsen av virksomheten, med mindre foretaket etter lov eller forskrifter gitt med hjemmel i lov har plikt til å gi opplysninger eller er gitt adgang til å gi ellers taushetspliktbelagte opplysninger. Når særlige hensyn tilsier det, kan Finanstilsynet helt eller delvis oppheve taushetsplikten.
 
-(2) Taushetsplikten etter første ledd er ikke til hinder for at en person som har taushetsplikt etter § 9-6, gis de opplysninger om kunders og andres forhold som den ansatte eller tillitsvalgte har behov for ved utøvelsen av sine arbeidsoppgaver for finansforetaket. Taushetsplikten er heller ikke til hinder for at opplysninger utleveres etter skriftlig samtykke fra den som har krav på taushet.
+(2) Taushetsplikten etter første ledd er ikke til hinder for at en person som har taushetsplikt etter [§ 9-6](lov/2015-04-10-17/§9-6), gis de opplysninger om kunders og andres forhold som den ansatte eller tillitsvalgte har behov for ved utøvelsen av sine arbeidsoppgaver for finansforetaket. Taushetsplikten er heller ikke til hinder for at opplysninger utleveres etter skriftlig samtykke fra den som har krav på taushet.
 
 (3) Taushetsplikten etter første ledd er ikke til hinder for at et finansforetak i særlige tilfeller gir et annet finansforetak opplysninger som foretaket har mottatt under utøvelsen av virksomheten, dersom
 
@@ -2655,7 +2655,7 @@ Departementet kan gi forskrift om plikt for finansforetak om å lenke til prisop
 
 ### § 16-11. Forsikringsdistribusjon
 
-(1) Bestemmelsene gitt i og i medhold av [§§ 16-11](lov/2015-04-10-17/§16-11) til [16-15](lov/2015-04-10-17/§16-15) gjelder for forsikringsforetak som utøver forsikringsdistribusjon som definert i forsikringsformidlingsloven § 1-3 annet og tredje ledd. Bestemmelsene gjelder for distribusjon av alle typer forsikringsavtaler, herunder gjenforsikringsavtaler, med mindre annet er bestemt i eller i medhold av loven her.
+(1) Bestemmelsene gitt i og i medhold av [§§ 16-11](lov/2015-04-10-17/§16-11) til [16-15](lov/2015-04-10-17/§16-15) gjelder for forsikringsforetak som utøver forsikringsdistribusjon som definert i [forsikringsformidlingsloven § 1-3](lov/2021-12-22-163/§1-3) annet og tredje ledd. Bestemmelsene gjelder for distribusjon av alle typer forsikringsavtaler, herunder gjenforsikringsavtaler, med mindre annet er bestemt i eller i medhold av loven her.
 
 (2) Dersom et forsikringsforetak opptrer som formidler av forsikringsavtaler for et annet forsikringsforetak, gjelder i tillegg bestemmelsene gitt i og i medhold av [§ 16-16](lov/2015-04-10-17/§16-16).
 
@@ -2763,7 +2763,7 @@ Finanstilsynet kan etter søknad gjøre unntak fra kravet til tillatelse etter [
 4. foretaket tar ikke del i ledelsesmessige, operasjonelle eller finansielle beslutninger som berører konsernet eller de regulerte datterforetakene, og
 5. det er ikke noe som hindrer et effektivt tilsyn med konsernet på konsolidert nivå.
 
-> Tilføyd ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [18 juni 2021 nr. 100](lov/2021-06-18-100) (i kraft 1 juni 2022 iflg. [res. 6 mai 2022 nr. 807](forskrift/2022-05-06-807)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 17-4. Konserngruppe etablert av gjensidige forsikringsforetak og sparebanker
 
@@ -2915,17 +2915,17 @@ Finanstilsynet kan etter søknad gjøre unntak fra kravet til tillatelse etter [
 
 (3) Internrevisjonen i morselskapet skal se til at internrevisjon som omfatter den samlede virksomhet i finanskonsernet, er organisert og blir gjennomført på en forsvarlig måte. Styret i morselskapet fastsetter nærmere retningslinjer for fordelingen av arbeidsoppgavene mellom internrevisjonen i morselskapet og internrevisjonen i de enkelte konsernforetakene.
 
-(4) Styret i morselskapet skal sørge for at det avgis en felles revisjonsberetning for morselskapet og finanskonsernet. Reglene i § 8-17 gjelder tilsvarende for morselskapet.
+(4) Styret i morselskapet skal sørge for at det avgis en felles revisjonsberetning for morselskapet og finanskonsernet. Reglene i [§ 8-17](lov/2015-04-10-17/§8-17) gjelder tilsvarende for morselskapet.
 
-(5) Bestemmelsene om revisjonsutvalg i §§ 8-18 til 8-20 gjelder tilsvarende for holdingforetak med konsesjon til å drive virksomhet som morselskap i finanskonsern som omfatter finansforetak som er foretak av allmenn interesse etter [revisorloven § 1-2](lov/2020-11-20-128/§1-2) sjette ledd.
+(5) Bestemmelsene om revisjonsutvalg i [§§ 8-18](lov/2015-04-10-17/§8-18) til [8-20](lov/2015-04-10-17/§8-20) gjelder tilsvarende for holdingforetak med konsesjon til å drive virksomhet som morselskap i finanskonsern som omfatter finansforetak som er foretak av allmenn interesse etter [revisorloven § 1-2](lov/2020-11-20-128/§1-2) sjette ledd.
 
 (6) Morselskapet skal sørge for gjennomføring av bestemmelser om godtgjørelsesutvalg for finanskonsernet.
 
 (7) Bestemmelsene i første til sjette ledd innebærer ikke at styret, daglig ledelse eller andre styrende organer i morselskapet i finanskonsernet har adgang til å treffe beslutninger med bindende virkning for datterforetak i finanskonsernet.
 
-(8) Bestemmelsene i paragrafen her gjelder ikke eierforetak som nevnt i § 17-6 annet ledd bokstav c, med mindre annet fastsettes av departementet i forskrift eller ved enkeltvedtak.
+(8) Bestemmelsene i paragrafen her gjelder ikke eierforetak som nevnt i [§ 17-6](lov/2015-04-10-17/§17-6) annet ledd bokstav c, med mindre annet fastsettes av departementet i forskrift eller ved enkeltvedtak.
 
-> Endret ved lover [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)), [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)), [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 18-2. Konsolideringsregler mv.
 
@@ -3260,7 +3260,7 @@ Departementet kan i forskrift fastsette nærmere krav til virksomheten i finansk
 
 (3) Med norsk finanskonsern menes i kapitlet her bare finanskonsern som har morselskap med hovedsete og forretningskontor her i riket. Med norsk foretak menes foretak som nevnt i første ledd bokstav a og som har hovedsete og forretningskontor her i riket.
 
-> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), endret ved lov [13 des 2019 nr. 79](lov/2019-12-13-79) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1778](forskrift/2019-12-13-1778)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)), endret ved lov [13 des 2019 nr. 79](lov/2019-12-13-79) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1778](forskrift/2019-12-13-1778)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft fra den tid Kongen bestemmer, endring oppheves ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 20-2. Konkursforbud
 
@@ -3734,7 +3734,7 @@ Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i foretak som
 
 (3) Intern oppkapitalisering etter første og annet ledd skal også omfatte gjeld som er undergitt loven i annen EØS-stat, eller som eies av kreditor i annen EØS-stat. Departementet kan i forskrift gi nærmere regler om intern oppkapitalisering etter [§§ 20-24](lov/2015-04-10-17/§20-24) til [20-26](lov/2015-04-10-17/§20-26), herunder særlige regler for gjeld som er undergitt loven i stat utenfor EØS.
 
-> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 20-25. Konvertibel gjeld
 
@@ -3816,7 +3816,7 @@ Gjeldsforhandling eller konkurs etter konkursloven kan ikke åpnes i foretak som
 
 (6) Departementet kan i forskrift gi nærmere regler om omorganiseringsplaner, herunder om anvendelsen av reglene i paragrafen her i konsernforhold, og om samarbeid mellom norske og utenlandske myndigheter.
 
-> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [23 mars 2018 nr. 2](lov/2018-03-23-2) (ikr. 1 jan 2019 iflg. [res. 23 mars 2018 nr. 453](forskrift/2018-03-23-453)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### V. Statlige tiltak
 
@@ -4560,7 +4560,7 @@ Bestemmelsene i [§§ 21-17](lov/2015-04-10-17/§21-17) til [21-20](lov/2015-04-
 
 ## Kapittel 22. Straff. Sanksjoner
 
-> Overskrift **endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Overskrift **endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 22-1. Straff
 
@@ -4576,11 +4576,11 @@ Den som forsettlig eller uaktsomt overtrer denne loven eller bestemmelse eller p
 
 (3) Eierandel ervervet i strid med regler om eierkontroll skal umiddelbart tvangsselges. Det samme gjelder dersom en tillatelse er tilbakekalt etter [§ 6-4](lov/2015-04-10-17/§6-4) femte ledd. [Tvangsfullbyrdelsesloven § 10-6](lov/1992-06-26-86/§10-6) jf. [§ 8-16](lov/1992-06-26-86/§8-16), kommer ikke til anvendelse. Det kan ikke utøves stemmerett for slike eierandeler. Dersom departementet har grunn til å anta at en eier av en kvalifisert eierandel i et finansforetak utviser eller vil utvise handlemåte som vil være i strid med forsvarlig og betryggende forvaltning av finansforetaket, kan departementet treffe vedtak om pålegg eller forbud etter reglene i første og annet ledd, herunder at det ikke kan utøves stemmerett for eierandelene.
 
-> Endret ved lov [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 22-2 a. Forvaltningstiltak overfor holdingforetak i finanskonsern
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 22-3. Opplysningsplikt
 
@@ -4590,7 +4590,7 @@ Enhver som har eierandel i et finansforetak eller morselskap i finanskonsern pli
 
 (1) Finanstilsynet kan ilegge et finansforetak overtredelsesgebyr ved brudd på følgende bestemmelser:
 
-1. §§ 8-18 og 8-19 og bestemmelsene i revisjonsforordningen, jf. [revisorloven § 12-1](lov/2020-11-20-128/§12-1), om revisjonsutvalgets oppgaver
+1. [§§ 8-18](lov/2015-04-10-17/§8-18) og [8-19](lov/2015-04-10-17/§8-19) og bestemmelsene i revisjonsforordningen, jf. [revisorloven § 12-1](lov/2020-11-20-128/§12-1), om revisjonsutvalgets oppgaver
 2. revisjonsforordningen, jf. [revisorloven § 12-1](lov/2020-11-20-128/§12-1), artikkel 16 om valg av revisor
 3. revisjonsforordningen, jf. [revisorloven § 12-1](lov/2020-11-20-128/§12-1), artikkel 17 om revisjonsoppdragets varighet.
 
@@ -4611,7 +4611,7 @@ Ved avgjørelsen av om overtredelsesgebyr skal ilegges og ved utmåling av overt
 5. i hvilken grad overtrederen har samarbeidet med Finanstilsynet
 6. tidligere overtredelser.
 
-> Tilføyd ved lov [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer, blir § 22-6).
+> Tilføyd ved lov [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 22-6).
 
 ### § 22-6. Foreldelse mv.
 
@@ -4619,7 +4619,7 @@ Ved avgjørelsen av om overtredelsesgebyr skal ilegges og ved utmåling av overt
 
 (2) Departementet kan fastsette forskrifter om renter ved forsinket betaling av overtredelsesgebyr og nærmere bestemmelser om foreldelse.
 
-> Tilføyd ved lov [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer, blir § 22-7).
+> Tilføyd ved lov [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 22-7).
 
 ### § 22-7. Finanstilsynets taushetsplikt mv.
 
@@ -4629,11 +4629,11 @@ Ved avgjørelsen av om overtredelsesgebyr skal ilegges og ved utmåling av overt
 
 (3) Departementet kan i forskrift gi regler som utfyller bestemmelsene i paragrafen her.
 
-> Tilføyd ved lov [22 des 2021 nr. 163](lov/2021-12-22-163) (i kraft 1 jan 2022 iflg. [res. 22 des 2021 nr. 3808](forskrift/2021-12-22-3808)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer, blir § 22-8).
+> Tilføyd ved lov [22 des 2021 nr. 163](lov/2021-12-22-163) (i kraft 1 jan 2022 iflg. [res. 22 des 2021 nr. 3808](forskrift/2021-12-22-3808)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 22-8).
 
 ### § 22-9. Forbud mot å ha ledelsesfunksjon
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ## Kapittel 23. Ikrafttreden, overgangsbestemmelser, oppheving og endring av andre lover
 
