@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1998-10-01"
 last_change_in_force: "2026-09-24"
 last_updated: "2022-03-09"
-xml_hash: "8970a0b0a693f0db1df528faf92d782689ca1fdad946100573a10177c61b8e4f"
+xml_hash: "d7dc7f95f014cfe1d9bc76650d34dd350cbd539e62d309681b7752c8548b5d86"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-26T09:17:45.512481+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -348,7 +348,7 @@ For medlemmer som deltar i arbeidsmarkedstiltaket varig lønnstilskudd etter for
 
 Barnetillegg ytes med 38 kroner per dag for hvert barn, for fem dager i uka.
 
-> Endret ved forskrifter [21 des 2022 nr. 2446](forskrift/2022-12-21-2446) (i kraft 1 feb 2023), [21 des 2023 nr. 2261](forskrift/2023-12-21-2261) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026).
+> Endret ved forskrifter [21 des 2022 nr. 2446](forskrift/2022-12-21-2446) (i kraft 1 feb 2023), [21 des 2023 nr. 2261](forskrift/2023-12-21-2261) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
 
 ### § 7-2. (unntak fra bostedskravet)
 
