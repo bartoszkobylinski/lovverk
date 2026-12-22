@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Klima- og miljødepartementet"
 date_in_force: "2005-01-01"
-last_change_in_force: "2026-11-05"
+last_change_in_force: "2026-12-17"
 last_updated: "2023-08-07"
-xml_hash: "e23be226450a47f97c24d705fa907c0b6231ad309ecd8b8996f6da8b0887abaa"
+xml_hash: "4242a230e9db6555060feeea18fc44419e8fb28612a9d8c18818bce3ea6690a2"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-12T12:09:59.962449+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -242,7 +242,7 @@ Forordning [(EU) 2023/2297](eu/32023r2297) om nærliggende containeromlastningsh
 
 ### § 1-6. (tilgjengeliggjøring av brensel. Aktiviteter og klimagasser omfattet av EUs klimakvotesystem)
 
-[Klimakvoteloven](lov/2004-12-17-99) gjelder for tilgjengeliggjøring av brensel som brukes til forbrenning i bygningssektoren, veitransportsektoren og andre sektorer. [Klimakvoteloven § 4](lov/2004-12-17-99/§4) om kvoteplikt gjelder likevel ikke før 1. januar 2027.
+[Klimakvoteloven](lov/2004-12-17-99) gjelder for tilgjengeliggjøring av brensel som brukes til forbrenning i bygningssektoren, veitransportsektoren og andre sektorer. [Klimakvoteloven § 4](lov/2004-12-17-99/§4) om kvoteplikt gjelder likevel ikke før 1. januar 2028.
 
 Følgende aktivitet er likevel ikke omfattet av [klimakvotelovens](lov/2004-12-17-99) regler om EUs klimakvotesystem:
 
@@ -250,7 +250,7 @@ Følgende aktivitet er likevel ikke omfattet av [klimakvotelovens](lov/2004-12-1
 2. tilgjengeliggjøring av brensel til forbrenning i aktiviteter som nevnt i [§§ 1-4](forskrift/2004-12-23-1851/§1-4) og [1-5](forskrift/2004-12-23-1851/§1-5),
 3. tilgjengeliggjøring av brensel til eget forbruk som endelig forbruker.
 
-> Tilføyd ved forskrift [25 juni 2024 nr. 1375](forskrift/2024-06-25-1375) (i kraft 1 juli 2024), endret ved forskrift [29 sep 2025 nr. 1968](forskrift/2025-09-29-1968).
+> Tilføyd ved forskrift [25 juni 2024 nr. 1375](forskrift/2024-06-25-1375) (i kraft 1 juli 2024), endret ved forskrifter [29 sep 2025 nr. 1968](forskrift/2025-09-29-1968), [17 des 2026 nr. 2975](forskrift/2026-12-17-2975).
 
 ### § 1-6a. (tilgjengeliggjøring av brensel for forbruk. Valg av brenselsoperatør)
 
@@ -264,11 +264,9 @@ Klimakvotemyndigheten kan i enkeltvedtak gjøre unntak fra rekkefølgen av i til
 
 > Tilføyd ved forskrift [29 sep 2025 nr. 1968](forskrift/2025-09-29-1968).
 
-### § 1-6b. (unntak fra kvoteplikt)
+### § 1-6b. (opphevet)
 
-Departementet kan i forskrift gi unntak fra kvoteplikten i [klimakvoteloven § 4](lov/2004-12-17-99/§4) for rapporteringsårene 2027–2030, innenfor rammene av Norges EØS-rettslige forpliktelser.
-
-> Tilføyd ved forskrift [29 sep 2025 nr. 1968](forskrift/2025-09-29-1968).
+> Tilføyd ved forskrift [29 sep 2025 nr. 1968](forskrift/2025-09-29-1968), opphevet ved forskrift [17 des 2026 nr. 2975](forskrift/2026-12-17-2975).
 
 ### § 1-7. (unntak fra kvoteplikt for utslipp som er fanget og for utslipp fra fornybare og resirkulerte kilder)
 
