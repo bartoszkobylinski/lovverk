@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2016-01-01"
 last_change_in_force: "2025-07-01"
 last_updated: null
-xml_hash: "6e1171decfc27b17c80d1af920f77f3ddd5a191d7875b1cf2bcc1062d8fdbdbc"
+xml_hash: "9236d2f29fbd5cf68de146f8282d52ffa6963feba83f2033e075178445a56769"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32016R1011"
@@ -116,7 +116,7 @@ Ved pålegg etter [§§ 7](lov/2015-12-04-95/§7) og [8](lov/2015-12-04-95/§8) 
 
 (2) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [18 des 2026 nr. 81](lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 81](lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).
 
 ## § 11. Administrativ inndragning
 
@@ -160,7 +160,7 @@ Ved pålegg etter [§§ 7](lov/2015-12-04-95/§7) og [8](lov/2015-12-04-95/§8) 
 
 (7) Departementet kan i forskrift gi nærmere bestemmelser om kvalifisert skyldkrav for å ilegge overtredelsesgebyr. Departementet kan i forskrift gi nærmere regler om renter ved forsinket betaling av overtredelsesgebyr.
 
-> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## § 13. Momenter ved ileggelse av overtredelsesgebyr
 
