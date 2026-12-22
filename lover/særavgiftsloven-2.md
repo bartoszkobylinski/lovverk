@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "36cc44e8eb40db9c109c7b04e95737659657b9691a2a1bf6ca85b70321f19c2f"
+xml_hash: "000cbd4fa540eb983f9b5f1c843d80f510765f9dbc6e659c0eecd4b3b8937ff0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -410,7 +410,23 @@ Andel hydrogen i naturgass og LPG er fritatt for avgift.
 
 Naturgass og LPG som er avgiftspliktig etter § 13-1, er fritatt for avgift.
 
+### § 12-10. Avgiftsfritak for fiske og fangst
+
+> **Tilføyes** ved lov [21 des 2026 nr. 104](lov/2026-12-21-104) (i kraft 1 jan 2027).
+
 ## Kapittel 13 CO2-avgift i petroleumsvirksomheten
+
+### § 13-1. Avgiftsplikt
+
+> **Tilføyes** ved lov [21 des 2026 nr. 104](lov/2026-12-21-104) (i kraft 1 jan 2027).
+
+### § 13-2. Registrering i Særavgiftsregisteret
+
+> **Tilføyes** ved lov [21 des 2026 nr. 104](lov/2026-12-21-104) (i kraft 1 jan 2027).
+
+### § 13-3. Avgiftspliktig
+
+> **Tilføyes** ved lov [21 des 2026 nr. 104](lov/2026-12-21-104) (i kraft 1 jan 2027).
 
 ## Kapittel 14 Avgift på avfallsforbrenning
 
