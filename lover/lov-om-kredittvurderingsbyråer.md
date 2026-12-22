@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2015-01-01"
 last_change_in_force: "2025-07-01"
 last_updated: "2021-09-09"
-xml_hash: "416924d2ff77a16e81d754926c8a4405c93111ac7c714bf1ccc4f3ed1eb2cbf5"
+xml_hash: "ae9ce48ca52ff0760c440ac5d831778f6da508637c74cdd5c2ef99951c23f9ae"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32009R1060"
@@ -67,7 +67,7 @@ Departementet kan gi forskrift om hvilke forhold som kan vektlegges ved avgjøre
 
 Enhver som utfører tjeneste eller arbeid for Finanstilsynet, har taushetsplikt overfor uvedkommende om opplysninger som omhandler tiltak og sanksjoner for overtredelse av kredittvurderingsbyråforordningen artikkel 4 nr. 1 som gjennomført i [§ 1](lov/2014-06-20-30/§1), dersom offentliggjøring av opplysningene kan skape alvorlig uro på finansmarkedene eller påføre de berørte parter uforholdsmessig stor skade.
 
-> Tilføyd ved lov [16 des 2016 nr. 91](lov/2016-12-16-91) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1607](forskrift/2016-12-16-1607)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [16 des 2016 nr. 91](lov/2016-12-16-91) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1607](forskrift/2016-12-16-1607)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ## § 7. Forskrifter
 
