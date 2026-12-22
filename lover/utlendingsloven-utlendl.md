@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2010-01-01"
 last_change_in_force: "2026-10-01"
 last_updated: "2026-08-13"
-xml_hash: "33840b05bd3ee0e601b4e26d6d3777b68958e47b890f982db90170ce60ecce4f"
+xml_hash: "3a0a7849c8258bae909f4779bc5dfa9d202f6fda4e4db9bb67d43986d39d44e7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32004L0038"
@@ -241,7 +241,7 @@ Utlendinger som skifter bopel mens behandlingen av sak om oppholdstillatelse på
 
 Kongen kan i forskrift gi regler om at en utlending som ikke trenger oppholdstillatelse eller som har permanent oppholdstillatelse, skal gi melding til politiet om sin bopel i riket og melding til vedkommende myndighet om sitt arbeid eller erverv.
 
-> **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft 1 feb 2027 iflg. [res. 18 des 2026 nr. 3009](forskrift/2026-12-18-3009)).
 
 ### § 20. Plikt i andre tilfeller til å gi melding til myndighetene
 
@@ -665,7 +665,7 @@ Første ledd første og annet punktum gjelder tilsvarende for søsken under 18 �
 
 Dersom oppholdstillatelse vil føre til en situasjon der flere enn to personer lever i et samliv som gifte, samboere eller en kombinasjon av dette, kan oppholdstillatelse til en søker som gjenforenes med en annen ektefelle, nektes. Oppholdstillatelse kan også nektes dersom tillatelsen vil lede til at søkeren blir gjenforent med en tidligere ektefelle, og det er sannsynlig at søkeren har til hensikt å gjenoppta samlivet med denne.
 
-> Endret ved lov [20 juni 2025 nr. 84](lov/2025-06-20-84) (i kraft 1 aug 2025 iflg. [res. 20 juni 2025 nr. 1125](forskrift/2025-06-20-1125)). **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [20 juni 2025 nr. 84](lov/2025-06-20-84) (i kraft 1 aug 2025 iflg. [res. 20 juni 2025 nr. 1125](forskrift/2025-06-20-1125)). **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft 1 feb 2027 iflg. [res. 18 des 2026 nr. 3009](forskrift/2026-12-18-3009)).
 
 ### § 44. Familiegjenforening mellom norsk barn og barnets mor eller far
 
@@ -747,7 +747,7 @@ Oppholdstillatelse etter bestemmelsene i kapittelet her kan nektes dersom famili
 
 Kongen kan fastsette nærmere regler i forskrift, herunder unntak fra tredje ledd.
 
-> Endret ved lov [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 juli 2017 iflg. [res. 2 juni 2017 nr. 680](forskrift/2017-06-02-680)). **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 juli 2017 iflg. [res. 2 juni 2017 nr. 680](forskrift/2017-06-02-680)). **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft 1 feb 2027 iflg. [res. 18 des 2026 nr. 3009](forskrift/2026-12-18-3009)).
 
 ### § 52. Fortsatt oppholdstillatelse på grunnlag av samværsordning med barn
 
@@ -909,7 +909,7 @@ Kongen kan gi forskrift om
 2. innholdet i vilkårene etter første ledd bokstav d, e og f og fjerde ledd og unntak fra disse vilkårene
 3. bortfall av permanent oppholdstillatelse og hvor langvarig et mellomliggende opphold i Norge skal være for at et opphold i utlandet ikke regnes som sammenhengende etter åttende ledd.
 
-> Endret ved lover [19 juni 2009 nr. 41](lov/2009-06-19-41) (ikr. 1 jan 2010 iflg. [res. 30 okt 2009 nr. 1324](forskrift/2009-10-30-1324)), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 okt 2016 iflg. [res. 30 sep 2016 nr. 1136](forskrift/2016-09-30-1136) for endr i annet til syvende ledd), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1588](forskrift/2016-12-16-1588) for endr i første ledd bokstav d og e og gjelder for søknader som fremmes 17 des 2016 eller senere), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 sep 2017 iflg. [res. 21 juni 2017 nr. 835](forskrift/2017-06-21-835) for endr i første ledd bokstav f og gjelder bare for søknader som fremmes 1 sep 2017 eller senere), [15 des 2017 nr. 108](lov/2017-12-15-108) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2045](forskrift/2017-12-15-2045)), [18 des 2020 nr. 150](lov/2020-12-18-150) (ikr. 18 des 2020 iflg. [res. 18 des 2020 nr. 2834](forskrift/2020-12-18-2834), endringen gjelder fra 1 des 2020, se loven del III nr. 2), [7 mai 2021 nr. 32](lov/2021-05-07-32) (ikr. 10 sep 2021 iflg. [res. 3 sep 2021 nr. 2659](forskrift/2021-09-03-2659)), [25 mars 2022 nr. 16](lov/2022-03-25-16) (i kraft 1 mai 2022 iflg. [res. 8 april 2022 nr. 549](forskrift/2022-04-08-549)), [20 juni 2025 nr. 84](lov/2025-06-20-84) (i kraft 1 sep 2025 iflg. [res. 20 juni 2025 nr. 1125](forskrift/2025-06-20-1125), se endringsloven del III nr. 3 for overgangsregel). **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lover [19 juni 2009 nr. 41](lov/2009-06-19-41) (ikr. 1 jan 2010 iflg. [res. 30 okt 2009 nr. 1324](forskrift/2009-10-30-1324)), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 okt 2016 iflg. [res. 30 sep 2016 nr. 1136](forskrift/2016-09-30-1136) for endr i annet til syvende ledd), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 jan 2017 iflg. [res. 16 des 2016 nr. 1588](forskrift/2016-12-16-1588) for endr i første ledd bokstav d og e og gjelder for søknader som fremmes 17 des 2016 eller senere), [17 juni 2016 nr. 58](lov/2016-06-17-58) (ikr. 1 sep 2017 iflg. [res. 21 juni 2017 nr. 835](forskrift/2017-06-21-835) for endr i første ledd bokstav f og gjelder bare for søknader som fremmes 1 sep 2017 eller senere), [15 des 2017 nr. 108](lov/2017-12-15-108) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2045](forskrift/2017-12-15-2045)), [18 des 2020 nr. 150](lov/2020-12-18-150) (ikr. 18 des 2020 iflg. [res. 18 des 2020 nr. 2834](forskrift/2020-12-18-2834), endringen gjelder fra 1 des 2020, se loven del III nr. 2), [7 mai 2021 nr. 32](lov/2021-05-07-32) (ikr. 10 sep 2021 iflg. [res. 3 sep 2021 nr. 2659](forskrift/2021-09-03-2659)), [25 mars 2022 nr. 16](lov/2022-03-25-16) (i kraft 1 mai 2022 iflg. [res. 8 april 2022 nr. 549](forskrift/2022-04-08-549)), [20 juni 2025 nr. 84](lov/2025-06-20-84) (i kraft 1 sep 2025 iflg. [res. 20 juni 2025 nr. 1125](forskrift/2025-06-20-1125), se endringsloven del III nr. 3 for overgangsregel). **Endres** ved lov [18 des 2026 nr. 88](lov/2026-12-18-88) (i kraft 1 feb 2027 iflg. [res. 18 des 2026 nr. 3009](forskrift/2026-12-18-3009)).
 
 ### § 63. Tilbakekall av oppholdstillatelse
 
@@ -1253,7 +1253,7 @@ Bestemmelsene i tredje til femte ledd gjelder tilsvarende for mindreårige som o
 
 ### § 82. Veiledningsplikt
 
-I saker om bortvisning, utvisning, tilbakekall av gitt tillatelse eller tilbakekall av oppholdsdokumenter, jf. [§ 120](lov/2008-05-15-35/§120), og når en utlending påberoper seg å være flyktning, skal politiet gi veiledning om at utlendingen har rett til fullmektig, jf. [forvaltningsloven § 12](lov/1967-02-10/§12), og rettshjelp, jf. § 92, samt rett til å sette seg i kontakt med sitt lands representasjon, en representant for FNs høykommissær for flyktninger og en norsk flyktningorganisasjon.
+I saker om bortvisning, utvisning, tilbakekall av gitt tillatelse eller tilbakekall av oppholdsdokumenter, jf. [§ 120](lov/2008-05-15-35/§120), og når en utlending påberoper seg å være flyktning, skal politiet gi veiledning om at utlendingen har rett til fullmektig, jf. [forvaltningsloven § 12](lov/1967-02-10/§12), og rettshjelp, jf. [§ 92](lov/2008-05-15-35/§92), samt rett til å sette seg i kontakt med sitt lands representasjon, en representant for FNs høykommissær for flyktninger og en norsk flyktningorganisasjon.
 
 > Endret ved lov [18 des 2009 nr. 132](lov/2009-12-18-132) (ikr. 8 jan 2010 iflg. [res. 8 jan 2010 nr. 3](forskrift/2010-01-08-3)).
 
@@ -1488,7 +1488,7 @@ Kongen kan gi forskrift om uttransportering av utlendinger som er pålagt en utr
 
 ### § 90 f. Registrering i SIS
 
-Melding om retur, jf. returforordningen artikkel 3, skal registreres i SIS etter reglene i returforordningen, jf. [SIS-loven § 1 nr. 3](lov/1999-07-16-66/§1/nummer/3), dersom det treffes et vedtak som pålegger en utreiseplikt fra Schengen- og EU-området, jf. § 90.
+Melding om retur, jf. returforordningen artikkel 3, skal registreres i SIS etter reglene i returforordningen, jf. [SIS-loven § 1 nr. 3](lov/1999-07-16-66/§1/nummer/3), dersom det treffes et vedtak som pålegger en utreiseplikt fra Schengen- og EU-området, jf. [§ 90](lov/2008-05-15-35/§90).
 
 Melding om nektet innreise og opphold, jf. grensekontrollforordningen artikkel 24, skal registreres i SIS etter reglene i grensekontrollforordningen, jf. [SIS-loven § 1 nr. 2](lov/1999-07-16-66/§1/nummer/2), dersom
 
