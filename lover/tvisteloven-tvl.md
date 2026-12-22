@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2008-01-01"
 last_change_in_force: "2026-07-01"
 last_updated: "2025-09-24"
-xml_hash: "6b7286b4e3f74691c87798b82f0cb728363a7f85945a26d73e807900fe6d8430"
+xml_hash: "33dbc86b632908d2ec85bc7ba41e4dcdf1d38a7a51074b69897ccf15034c0517"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -2033,7 +2033,7 @@ I den utstrekning personen med verge ikke er i stand til å forstå hva et samty
 
 (3) Den som har krav på hemmelighold etter denne paragraf, kan samtykke i at beviset føres.
 
-> Endret ved lover [26 jan 2007 nr. 3](lov/2007-01-26-3), [15 juni 2018 nr. 37](lov/2018-06-15-37) (ikr. 1 juli 2018 iflg. [res. 15 juni 2018 nr. 887](forskrift/2018-06-15-887)), [18 juni 2021 nr. 126](lov/2021-06-18-126) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 2027](forskrift/2021-06-18-2027)), [12 mai 2022 nr. 28](lov/2022-05-12-28) (i kraft 1 jan 2025 iflg. [res. 11 okt 2024 nr. 2461](forskrift/2024-10-11-2461), endring endret ved lov [21 juni 2024 nr. 46](lov/2024-06-21-46)).
+> Endret ved lover [26 jan 2007 nr. 3](lov/2007-01-26-3), [15 juni 2018 nr. 37](lov/2018-06-15-37) (ikr. 1 juli 2018 iflg. [res. 15 juni 2018 nr. 887](forskrift/2018-06-15-887)), [18 juni 2021 nr. 126](lov/2021-06-18-126) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 2027](forskrift/2021-06-18-2027)), [12 mai 2022 nr. 28](lov/2022-05-12-28) (i kraft 1 jan 2025 iflg. [res. 11 okt 2024 nr. 2461](forskrift/2024-10-11-2461), endring endret ved lov [21 juni 2024 nr. 46](lov/2024-06-21-46)). **Endres** ved lov [21 des 2026 nr. 94](lov/2026-12-21-94) (i kraft 1 jan 2028 iflg. [res. 21 des 2026 nr. 3019](forskrift/2026-12-21-3019)).
 
 ### § 22-6. Bevisforbud om vandel og troverdighet
 
