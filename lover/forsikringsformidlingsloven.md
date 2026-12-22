@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2022-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2023-06-01"
-xml_hash: "7242a386f1bc20a01a1b4ee7647b587e60b791adcbee832551de5e86defb59da"
+xml_hash: "0807e905edb379086373adb509ec9596d4d8f5502fcd656f53da555dca0d3053"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32016L0097"
@@ -498,15 +498,15 @@ Departementet kan i forskrift gi regler som utfyller bestemmelsene i paragrafen 
 
 ### § 10-6. Forbud mot å ha ledelsesfunksjon
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 10-7. Overtredelsesgebyr
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 10-8. Momenter ved ileggelse og utmåling av overtredelsesgebyr
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ## Kapittel 11. Ikrafttredelsesregler og overgangsregler. Endringer i andre lover
 
