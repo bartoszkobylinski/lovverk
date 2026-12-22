@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2011-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2026-12-21"
 last_updated: "2021-09-09"
-xml_hash: "5c4227804e8eecc1830b1fa9d3041c2c6086667cefe9823d5d92c24ab4e9030f"
+xml_hash: "254a861215621b6a43a7c1c5e96f232ae7495a7415a9613d17f4508205f7c62d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,18 +34,18 @@ Kapittelet gjelder avtalefestet pensjon (AFP) til arbeidstakere i stilling som g
 
 ### § 2. Vilkår for rett til avtalefestet pensjon
 
-En arbeidstaker som fratrer sin stilling etter fylte 62 år, har rett til avtalefestet pensjon når dette er bestemt i tariffavtale hvor staten er part, eller i tariffavtale godkjent av departementet, og arbeidstakeren
+En arbeidstaker som fratrer sin stilling etter fylte 62 år, har rett til avtalefestet pensjon når dette er bestemt i tariffavtale hvor staten er part, eller i avtale med Statens pensjonskasse om tilsvarende avtalefestet pensjon, og arbeidstakeren
 
 1. er i lønnet arbeid på uttakstidspunktet,
 2. har en pensjonsgivende inntekt på uttakstidspunktet som omregnet til årsinntekt overstiger gjeldende grunnbeløp i folketrygden, og hadde en pensjonsgivende inntekt over gjennomsnittlig grunnbeløp i året før uttaksåret,
 3. er godskrevet pensjonspoeng i folketrygden for minst 10 år i perioden fra og med det år vedkommende fylte 50 år til og med året før uttaksåret, eller har minst 10 års medlemskap i Statens pensjonskasse etter fylte 50 år. Det kan bestemmes i tariffavtale at medlemskap i annen offentlig tjenestepensjonsordning er likestilt med medlemskap i Statens pensjonskasse, og
 4. har hatt en gjennomsnittlig pensjonsgivende inntekt på minst to ganger grunnbeløpet i folketrygden i de 10 beste inntektsårene etter 1966. Det gjennomsnittlige grunnbeløpet i det enkelte inntektsår legges til grunn.
 
-> Endret ved lov [12 april 2024 nr. 14](lov/2024-04-12-14) (i kraft 1 okt 2024 iflg. [res. 20 sep 2024 nr. 2209](forskrift/2024-09-20-2209)).
+> Endret ved lover [12 april 2024 nr. 14](lov/2024-04-12-14) (i kraft 1 okt 2024 iflg. [res. 20 sep 2024 nr. 2209](forskrift/2024-09-20-2209)), [21 des 2026 nr. 93](lov/2026-12-21-93).
 
 ### § 3. Utforming av avtalefestet pensjon
 
-Pensjonen beregnes i samsvar med tariffavtale hvor staten er part eller tariffavtale godkjent av departementet. For øvrig gjelder følgende:
+Pensjonen beregnes i samsvar med tariffavtale hvor staten er part. For øvrig gjelder følgende:
 
 1. Pensjonen består av grunnpensjon, tilleggspensjon og/eller særtillegg.
 2. Full pensjon tilsvarer ugradert uførepensjon som pensjonisten ville fått beregnet etter reglene i [folketrygdloven kapittel 3](lov/1997-02-28-19/kap3), slik de lød før [lov 16. desember 2011 nr. 59 om endringer i folketrygdloven](lov/2011-12-16-59) trådte i kraft, likevel slik at grunnpensjon fastsettes etter reglene i [folketrygdloven § 3-2](lov/1997-02-28-19/§3-2) og særtillegg fastsettes etter reglene i [folketrygdloven § 3-3](lov/1997-02-28-19/§3-3). Det gis ikke poengtillegg etter § 7-3 nr. 3 i tidligere [lov 17. juni 1966 nr. 12](lov/1966-06-17-12) om folketrygd. Det skal heller ikke tas hensyn til en avdød ektefelles poengopptjening eller trygdetid. Det gis et særskilt AFP-tillegg dersom dette følger av tariffavtale.
@@ -54,13 +54,13 @@ Pensjonen beregnes i samsvar med tariffavtale hvor staten er part eller tariffav
 5. Det ytes ikke avtalefestet pensjon for tidsrom hvor det ytes arbeidsavklaringspenger, uføretrygd eller pensjon, overgangsstønad eller omstillingsstønad til gjenlevende ektefelle fra folketrygden. Det kan heller ikke tas ut avtalefestet pensjon samtidig med alderspensjon fra folketrygden. Er det tatt ut alderspensjon fra folketrygden, må den stanses før det gis avtalefestet pensjon. Det kan heller ikke ytes avtalefestet pensjon etter kapittelet her til en person som mottar tilsvarende avtalefestet pensjon fra annen pensjonsordning eller som mottar eller har mottatt avtalefestet pensjon som det gis statstilskott til etter [AFP-tilskottsloven](lov/2010-02-19-5).
 6. Avtalefestet pensjon utbetales i utlandet etter reglene i [folketrygdloven § 19-3](lov/1997-02-28-19/§19-3).
 
-> Endret ved [lover 16 des 2011 nr. 58](lov/2011-12-16-58) (ikr. 1 jan 2012), [20 juni 2014 nr. 24](lov/2014-06-20-24) (ikr. 1 jan 2015 iflg. [res. 20 juni 2014 nr. 799](forskrift/2014-06-20-799)), [17 juni 2016 nr. 25](lov/2016-06-17-25) (ikr. 1 sep 2016), [18 des 2020 nr. 138](lov/2020-12-18-138) (ikr. 1 jan 2021 iflg. res. [18 des 2020 nr. 2865](forskrift/2020-12-18-2865)), [16 juni 2023 nr. 35](lov/2023-06-16-35) (i kraft 1 jan 2024 iflg. [res. 16 juni 2023 nr. 904](forskrift/2023-06-16-904)), [12 april 2024 nr. 14](lov/2024-04-12-14) (i kraft 1 okt 2024 iflg. [res. 20 sep 2024 nr. 2209](forskrift/2024-09-20-2209)), [20 des 2024 nr. 81](lov/2024-12-20-81) (i kraft 1 jan 2025).
+> Endret ved lover [16 des 2011 nr. 58](lov/2011-12-16-58) (ikr. 1 jan 2012), [20 juni 2014 nr. 24](lov/2014-06-20-24) (ikr. 1 jan 2015 iflg. [res. 20 juni 2014 nr. 799](forskrift/2014-06-20-799)), [17 juni 2016 nr. 25](lov/2016-06-17-25) (ikr. 1 sep 2016), [18 des 2020 nr. 138](lov/2020-12-18-138) (ikr. 1 jan 2021 iflg. res. [18 des 2020 nr. 2865](forskrift/2020-12-18-2865)), [16 juni 2023 nr. 35](lov/2023-06-16-35) (i kraft 1 jan 2024 iflg. [res. 16 juni 2023 nr. 904](forskrift/2023-06-16-904)), [12 april 2024 nr. 14](lov/2024-04-12-14) (i kraft 1 okt 2024 iflg. [res. 20 sep 2024 nr. 2209](forskrift/2024-09-20-2209)), [20 des 2024 nr. 81](lov/2024-12-20-81) (i kraft 1 jan 2025), [21 des 2026 nr. 93](lov/2026-12-21-93).
 
 ### § 4. Regulering av pensjonen
 
-Pensjonen reguleres i samsvar med tariffavtale hvor staten er part eller tariffavtale godkjent av departementet. Reguleringen skjer årlig med virkning fra 1. mai. Pensjonen, unntatt AFP-tillegg, reguleres i samsvar med et gjennomsnitt av lønns- og prisvekst. Reguleringsfaktoren etter [folketrygdloven § 19-14](lov/1997-02-28-19/§19-14) andre ledd legges til grunn. Ved første reguleringstidspunkt etter pensjonsuttak i månedene juni til april reguleres pensjonen, unntatt AFP-tillegg, med en faktor som består av lønnsvekst og av gjennomsnittlig lønns- og prisvekst, vektet ut fra når i denne perioden pensjonen ble tatt ut.
+Pensjonen reguleres i samsvar med tariffavtale hvor staten er part. Reguleringen skjer årlig med virkning fra 1. mai. Pensjonen, unntatt AFP-tillegg, reguleres i samsvar med et gjennomsnitt av lønns- og prisvekst. Reguleringsfaktoren etter [folketrygdloven § 19-14](lov/1997-02-28-19/§19-14) andre ledd legges til grunn. Ved første reguleringstidspunkt etter pensjonsuttak i månedene juni til april reguleres pensjonen, unntatt AFP-tillegg, med en faktor som består av lønnsvekst og av gjennomsnittlig lønns- og prisvekst, vektet ut fra når i denne perioden pensjonen ble tatt ut.
 
-> Endret ved lover [1 april 2022 nr. 17](lov/2022-04-01-17) (ikr. 1 april 2022 iflg. [res. 1 april 2022 nr. 496](forskrift/2022-04-01-496), se endringslovens del XII for overgangsregler), [20 des 2022 nr. 100](lov/2022-12-20-100) (med virkning fra 1 april 2022), [20 des 2024 nr. 81](lov/2024-12-20-81) (i kraft 1 jan 2025).
+> Endret ved lover [1 april 2022 nr. 17](lov/2022-04-01-17) (ikr. 1 april 2022 iflg. [res. 1 april 2022 nr. 496](forskrift/2022-04-01-496), se endringslovens del XII for overgangsregler), [20 des 2022 nr. 100](lov/2022-12-20-100) (med virkning fra 1 april 2022), [20 des 2024 nr. 81](lov/2024-12-20-81) (i kraft 1 jan 2025), [21 des 2026 nr. 93](lov/2026-12-21-93).
 
 ### § 5. Administrasjon og avgjørelsesmyndighet
 
@@ -86,11 +86,11 @@ Departementet kan gi forskrifter om utfylling av vilkårene i [§§ 1](lov/2010-
 
 ### § 7. Omfang
 
-Kapittelet gjelder avtalefestet pensjon til arbeidstakere i stilling som gir rett til medlemskap i Statens pensjonskasse, når dette er bestemt i tariffavtale hvor staten er part eller i tariffavtale godkjent av departementet. Bestemmelsene gjelder for arbeidstakere som er født i 1963 eller senere. Andre ledd i paragrafen her gjelder også arbeidstakere født i 1963 eller senere som har vært omfattet av andre avtaler enn den statlige som gir rett til offentlig avtalefestet pensjon.
+Kapittelet gjelder avtalefestet pensjon til arbeidstakere i stilling som gir rett til medlemskap i Statens pensjonskasse, når dette er bestemt i tariffavtale hvor staten er part, eller i avtale med Statens pensjonskasse om tilsvarende avtalefestet pensjon. Bestemmelsene gjelder for arbeidstakere som er født i 1963 eller senere. Andre ledd i paragrafen her gjelder også arbeidstakere født i 1963 eller senere som har vært omfattet av andre avtaler enn den statlige som gir rett til offentlig avtalefestet pensjon.
 
 En arbeidstaker som er født i perioden 1963 til og med 1965, og som er tilknyttet en virksomhet med avtalefestet pensjon som det ytes statstilskott til etter [AFP-tilskottsloven](lov/2010-02-19-5), har rett til avtalefestet pensjon etter kapittelet her dersom vilkårene for privat AFP ikke er oppfylt, og arbeidstakeren har vært tilknyttet ordningen etter [AFP-tilskottsloven](lov/2010-02-19-5) de siste tre årene før uttakstidspunktet og for øvrig oppfyller vilkårene etter kapittelet her. Vilkåret om tilknytning til ordningen etter [AFP-tilskottsloven](lov/2010-02-19-5) i de siste tre årene før uttakstidspunktet gjelder ikke dersom arbeidstakeren i den aktuelle perioden er ansatt i en stilling som blir virksomhetsoverdratt fra offentlig til privat sektor, jf. [arbeidsmiljøloven kapittel 16](lov/2005-06-17-62/kap16).
 
-> Tilføyd ved lov [12 april 2024 nr. 14](lov/2024-04-12-14) (i kraft 1 okt 2024 iflg. [res. 20 sep 2024 nr. 2209](forskrift/2024-09-20-2209)), endret ved lover [20 des 2024 nr. 81](lov/2024-12-20-81) (med virkning fra 1 okt 2024), [6 juni 2025 nr. 23](lov/2025-06-06-23) (i kraft 6 juni 2025 iflg. [res. 6 juni 2025 nr. 943](forskrift/2025-06-06-943)).
+> Tilføyd ved lov [12 april 2024 nr. 14](lov/2024-04-12-14) (i kraft 1 okt 2024 iflg. [res. 20 sep 2024 nr. 2209](forskrift/2024-09-20-2209)), endret ved lover [20 des 2024 nr. 81](lov/2024-12-20-81) (med virkning fra 1 okt 2024), [6 juni 2025 nr. 23](lov/2025-06-06-23) (i kraft 6 juni 2025 iflg. [res. 6 juni 2025 nr. 943](forskrift/2025-06-06-943)), [21 des 2026 nr. 93](lov/2026-12-21-93).
 
 ### § 8. Vilkår som må være oppfylt ved fylte 62 år for rett til avtalefestet pensjon
 
