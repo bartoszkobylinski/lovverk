@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2004-01-01"
 last_change_in_force: "2022-06-15"
 last_updated: "2021-08-26"
-xml_hash: "7257b13b5e7d1c98442babc07b55257ceb118bdea40554d7c04af439e09ae3f9"
+xml_hash: "f6996b4dab17b4bac8f63e9cf19b026b16fa2609bfac44693ad1721b9aeefa90"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -92,7 +92,7 @@ Krav om kompensasjon medtas i oppgaven for den periode beløpet er registrert i 
 
 Dersom skattemeldingen mottas etter utløpet av leveringsfristen skal kravet avvises. Med de begrensninger som følger av [§ 10](lov/2003-12-12-108/§10) kan kravet tas med i skattemeldingen for en senere periode.
 
-> Endret ved [lover 10 des 2004 nr. 77](lov/2004-12-10-77) (ikr. 1 jan 2005), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)).
+> Endret ved [lover 10 des 2004 nr. 77](lov/2004-12-10-77) (ikr. 1 jan 2005), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)). **Oppheves** ved lov [21 des 2026 nr. 96](lov/2026-12-21-96) (i kraft 1 jan 2027).
 
 ## § 10. Foreldelse
 
@@ -106,7 +106,7 @@ Foreldelse avbrytes kun ved innsendelse av skattemelding for merverdiavgiftskomp
 
 Departementet kan i forskrift gi regler om avvikende foreldelsesfrist for enkelte situasjoner.
 
-> Endret ved [lover 25 juni 2004 nr. 42](lov/2004-06-25-42), [10 des 2004 nr. 77](lov/2004-12-10-77) (ikr. 1 jan 2005), [14 des 2007 nr. 108](lov/2007-12-14-108) (ikr. 1 jan 2008), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [23 juni 2020 nr. 104](lov/2020-06-23-104).
+> Endret ved [lover 25 juni 2004 nr. 42](lov/2004-06-25-42), [10 des 2004 nr. 77](lov/2004-12-10-77) (ikr. 1 jan 2005), [14 des 2007 nr. 108](lov/2007-12-14-108) (ikr. 1 jan 2008), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [23 juni 2020 nr. 104](lov/2020-06-23-104). **Oppheves** ved lov [21 des 2026 nr. 96](lov/2026-12-21-96) (i kraft 1 jan 2027).
 
 ## § 11. (Opphevet)
 
