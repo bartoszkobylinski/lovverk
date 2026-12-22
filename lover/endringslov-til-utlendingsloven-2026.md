@@ -8,14 +8,14 @@ short_title: "Endringslov til utlendingsloven"
 language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
-date_in_force: null
+date_in_force: "2027-02-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "25ac8ddd2d9ccbe13da1a93fbe5bb6539334653a92af147de4389df83540de79"
+xml_hash: "124da1bc98d7f1fc07b47bf37ef25b7141dc3fc8933816eaef3e7f9e5dceaaae"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -54,4 +54,6 @@ Kongen kan gi forskrift om
 
 ## II
 
-Loven gjelder fra den tid Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.
+Loven gjelder fra den tid[^1] Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelsene til forskjellig tid.
+
+1 Fra 1. februar 2027 iflg. [res. 18 des 2026 nr. 3009](forskrift/2026-12-18-3009).
