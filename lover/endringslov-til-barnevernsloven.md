@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-06-19"
 last_change_in_force: null
 last_updated: null
-xml_hash: "e72f946360e71bf7f3b57f26460913b4a2c65b39fed126dfc1b3eee1a1591c7b"
+xml_hash: "5afd07b211e0048be651d0178a882aaf44f94c3a169aefd6a70afa2dcfc4a195"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -100,7 +100,9 @@ Ny [§ 14-26](lov/2021-06-18-97/§14-26) skal lyde:
 
 ## II
 
-1. Loven gjelder fra den tiden Kongen bestemmer. De enkelte bestemmelsene kan settes i kraft til ulik tid.
+1. Loven gjelder fra den tiden[^1] Kongen bestemmer. De enkelte bestemmelsene kan settes i kraft til ulik tid.
 2. Endringene i [barnevernsloven § 1-2](lov/2021-06-18-97/§1-2), [§ 5-1 første ledd bokstav e](lov/2021-06-18-97/§5-1/ledd/1/bokstav/e), [§ 12-3](lov/2021-06-18-97/§12-3), [§ 13-4](lov/2021-06-18-97/§13-4), [§ 14-16](lov/2021-06-18-97/§14-16) og [§ 14-23](lov/2021-06-18-97/§14-23) trer i kraft straks.
 3. Departementet kan gi overgangsbestemmelser.
 4. Ny [§ 14-26](lov/2021-06-18-97/§14-26) gjelder kontroll av vedtak som treffes etter ikrafttredelsestidspunktet.
+
+1 Fra 1. januar 2027 for del I (resterende endringer), iflg. [res. 21 des 2026 nr. 3079](forskrift/2026-12-21-3079).
