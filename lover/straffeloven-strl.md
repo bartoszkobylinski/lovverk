@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2015-10-01"
 last_change_in_force: "2026-07-01"
 last_updated: "2023-01-12"
-xml_hash: "47c748143490e8a306a228fda860affbf9df07215e99efb30b6630d4015f10dd"
+xml_hash: "1a4b67f84d6f90646646318bc4bc16f32c81f2d5c22c23f4e9e4617c287472a8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -187,7 +187,7 @@ Med gjenstand menes også elektrisk energi eller annen energi.
 
 ### § 14. Krav om lovhjemmel
 
-Strafferettslige reaksjoner, jf. §§ 29 og 30, kan bare ilegges med hjemmel i lov.
+Strafferettslige reaksjoner, jf. [§§ 29](lov/2005-05-20-28/§29) og [30](lov/2005-05-20-28/§30), kan bare ilegges med hjemmel i lov.
 
 ### § 15. Medvirkning
 
@@ -2360,7 +2360,7 @@ Ved avgjørelsen av om taushetsbruddet er grovt skal det særlig legges vekt på
 
 Med bot eller fengsel inntil 1 år straffes prester i Den norske kirke, prester eller forstandere i registrerte trossamfunn, forsvarere i straffesaker, meklingsmenn i ekteskapssaker, og disses hjelpere, som uberettiget røper eller unnlater å hindre at andre får adgang eller kjennskap til hemmeligheter som er betrodd dem eller deres foresatte i anledning av stillingen eller oppdraget.
 
-> Tilføyd ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74), endret ved lover [15 juni 2018 nr. 37](lov/2018-06-15-37) (ikr. 1 juli 2018 iflg. [res. 15 juni 2018 nr. 887](forskrift/2018-06-15-887)), [19 juni 2020 nr. 81](lov/2020-06-19-81) (ikr. 1 juli 2020 iflg. [res. 19 juni 2020 nr. 1252](forskrift/2020-06-19-1252)), [12 mai 2022 nr. 28](lov/2022-05-12-28) (i kraft 1 jan 2025 iflg. [res. 11 okt 2024 nr. 2461](forskrift/2024-10-11-2461), endring endret ved lov [21 juni 2024 nr. 46](lov/2024-06-21-46)).
+> Tilføyd ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74), endret ved lover [15 juni 2018 nr. 37](lov/2018-06-15-37) (ikr. 1 juli 2018 iflg. [res. 15 juni 2018 nr. 887](forskrift/2018-06-15-887)), [19 juni 2020 nr. 81](lov/2020-06-19-81) (ikr. 1 juli 2020 iflg. [res. 19 juni 2020 nr. 1252](forskrift/2020-06-19-1252)), [12 mai 2022 nr. 28](lov/2022-05-12-28) (i kraft 1 jan 2025 iflg. [res. 11 okt 2024 nr. 2461](forskrift/2024-10-11-2461), endring endret ved lov [21 juni 2024 nr. 46](lov/2024-06-21-46)). **Endres** ved lov [21 des 2026 nr. 94](lov/2026-12-21-94) (i kraft 1 jan 2028 iflg. [res. 21 des 2026 nr. 3019](forskrift/2026-12-21-3019), se endringsloven [del V](lov/2026-12-21-94/kapV) for overgangsregel).
 
 ### Kapittel 22. Uriktig forklaring og anklage
 
@@ -2785,7 +2785,7 @@ Grov kroppskrenkelse straffes med fengsel inntil 6 år. Ved avgjørelsen av om k
 5. er motivert av fornærmedes hudfarge, nasjonale eller etniske opprinnelse, religion, livssyn, seksuelle orientering, kjønnsidentitet eller kjønnsuttrykk eller nedsatte funksjonsevne, eller
 6. er forøvd ved bruk av kniv eller annet særlig farlig redskap.
 
-§ 271 annet ledd gjelder på tilsvarende måte.
+[§ 271](lov/2005-05-20-28/§271) annet ledd gjelder på tilsvarende måte.
 
 > Tilføyd ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74), endret ved lover [25 juni 2010 nr. 46](lov/2010-06-25-46), [4 des 2020 nr. 135](lov/2020-12-04-135) (ikr. 1 jan 2021 iflg. res. [4 des 2020 nr. 2592](forskrift/2020-12-04-2592)).
 
