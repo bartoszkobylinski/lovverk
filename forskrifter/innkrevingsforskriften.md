@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-01-01"
 last_change_in_force: "2026-12-15"
 last_updated: null
-xml_hash: "ac0dfa905f16a7cbdad3f32d7bd07faf3436d94e7115a55395b6b2ed1c2be9aa"
+xml_hash: "dbe55d889df77b9b8a2f6b0923b1eae02131726cfcd3b3ded37334bd43440be6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -220,7 +220,7 @@ Innkrevingsmyndigheten krever inn
 - forsinkelsesgebyr ilagt med hjemmel i [aksjeloven av 1976](lov/1976-06-04-59)
 - gebyr for etterkontroll av deaktiverte våpen og gebyr for våpentillatelser med hjemmel i [våpenlova § 37](lov/2018-04-20-7/§37), jf. [våpenforskrifta § 12-2](forskrift/2021-05-07-1452/§12-2).
 
-> Endret ved forskrifter [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [15 des 2026 nr. 2811](forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](forskrift/2026-12-01-2595) (i kraft 1 jan 2027).
+> Endret ved forskrifter [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [15 des 2026 nr. 2811](forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](forskrift/2026-12-01-2595) (i kraft 1 jan 2027, endring endret ved forskrift [17 des 2026 nr. 2993](forskrift/2026-12-17-2993)).
 
 ### § 2-8. Øvrige krav
 
@@ -459,7 +459,7 @@ Det skal ikke løpe rente etter [innkrevingsloven § 15 første ledd](lov/2025-0
 - tvangsmulkt med hjemmel i [vegtrafikkloven](lov/1965-06-18-4)
 - underholdsbidrag som påhviler noen etter [barnelova](lov/1981-04-08-7), [ekteskapsloven](lov/1991-07-04-47) eller [barnevernsloven](lov/2021-06-18-97).
 
-> Endret ved forskrifter [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](forskrift/2026-02-24-274), [15 des 2026 nr. 2811](forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](forskrift/2026-12-01-2595) (i kraft 1 jan 2027).
+> Endret ved forskrifter [11 des 2025 nr. 2494](forskrift/2025-12-11-2494) (i kraft 1 jan 2026), [24 feb 2026 nr. 274](forskrift/2026-02-24-274), [15 des 2026 nr. 2811](forskrift/2026-12-15-2811). **Endres** ved forskrift [1 des 2026 nr. 2595](forskrift/2026-12-01-2595) (i kraft 1 jan 2027, endring endret ved forskrift [17 des 2026 nr. 2993](forskrift/2026-12-17-2993)).
 
 ### § 15-2. Gebyr ved mislighold av underholdsbidrag
 
