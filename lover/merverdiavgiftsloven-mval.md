@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2010-01-01"
 last_change_in_force: "2026-07-01"
 last_updated: "2021-07-01"
-xml_hash: "8508328da0d1c36922e0a21e85dd4281e6afe9f7cc0e805b4b8706ba065a2aea"
+xml_hash: "33c48911f33fb766afa374b2751459abd7bc1ded9b11c3c55647afe3c2bb76dd"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -710,7 +710,7 @@ Det skal beregnes merverdiavgift med redusert sats ved omsetning, uttak og formi
 
 (3) Departementet kan gi forskrift om hvilke kjøretøy som omfattes av første og andre ledd.
 
-> Opphevet ved [lov 7 des 2012 nr. 78](lov/2012-12-07-78) (ikr. 1 jan 2013), tilføyd ved lov [20 des 2022 nr. 108](lov/2022-12-20-108) (i kraft 1 jan 2023, se endringsloven [del II](lov/2022-12-20-108/kapII) for overgangsregler), endret ved lover [20 des 2023 nr. 100](lov/2023-12-20-100) (i kraft 1 jan 2024, se endringsloven for overgangsregel), [22 des 2025 nr. 121](lov/2025-12-22-121) (i kraft 1 jan 2026, se endringsloven [del III](lov/2025-12-22-121/kapiii) for overgangsregel).
+> Opphevet ved [lov 7 des 2012 nr. 78](lov/2012-12-07-78) (ikr. 1 jan 2013), tilføyd ved lov [20 des 2022 nr. 108](lov/2022-12-20-108) (i kraft 1 jan 2023, se endringsloven [del II](lov/2022-12-20-108/kapII) for overgangsregler), endret ved lover [20 des 2023 nr. 100](lov/2023-12-20-100) (i kraft 1 jan 2024, se endringsloven for overgangsregel), [22 des 2025 nr. 121](lov/2025-12-22-121) (i kraft 1 jan 2026, se endringsloven [del III](lov/2025-12-22-121/kapiii) for overgangsregel). **Endres** ved lov [21 des 2026 nr. 99](lov/2026-12-21-99) (i kraft 1 jan 2027, se [endringslovens del II](lov/2026-12-21-99/k2) for overgangsregel).
 
 ### § 6-9. Fartøy mv.
 
@@ -876,6 +876,8 @@ Omsetning av varer til et registrert avgiftssubjekt, er fritatt for merverdiavgi
 (6) Fritaket gjelder ikke for Posten Norge AS' transport av brev fra merverdiavgiftsområdet, med mindre det gjelder masseforsendelser av slike brev.
 
 (7) Departementet kan gi forskrift om vilkår for fritak.
+
+> **Endres** ved lov [21 des 2026 nr. 99](lov/2026-12-21-99) (i kraft 1 jan 2027).
 
 ### § 6-29. Formidlingstjenester
 
