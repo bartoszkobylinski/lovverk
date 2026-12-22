@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2009-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2026-12-21"
 last_updated: "2021-07-01"
-xml_hash: "ecac9cb9e8243148ec5bacd98b44093556180bdc1a970cb22f5361e10daf1dc5"
+xml_hash: "a9246056df7c0dfe720352fcdcc96149f6b723b434767e8bfcbff69d9e4de108"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -423,10 +423,10 @@ Skattekontoret kan pålegge arbeidsgivere og andre som etter loven har plikt til
 
 ### § 5-13b. Pålegg om revisjon
 
-(1) Når årsregnskapet til en arbeidsgiver som har plikt til å foreta forskuddstrekk, skattetrekk etter [§ 5-4 første ledd](lov/2005-06-17-67/§5-4/ledd/1) (kildeskatteordning) eller utleggstrekk etter [innkrevingsloven](lov/2025-04-25-12) eller [tvangsfullbyrdelsesloven](lov/1992-06-26-86), er fastsatt i strid med bestemmelser i eller i medhold av [regnskapsloven](lov/1998-07-17-56) eller [bokføringsloven](lov/2004-11-19-73) eller god regnskapsskikk eller bokføringsskikk, kan skattekontoret pålegge at ett eller flere årsregnskap revideres av en registrert eller statsautorisert revisor i samsvar med [revisorloven § 2-2](lov/2020-11-20-128/§2-2) for følgende selskap:
+(1) Når årsregnskapet til en arbeidsgiver som har plikt til å foreta forskuddstrekk, skattetrekk etter [§ 5-4 første ledd](lov/2005-06-17-67/§5-4/ledd/1) (kildeskatteordning) eller utleggstrekk etter [innkrevingsloven](lov/2025-04-25-12) eller [tvangsfullbyrdelsesloven](lov/1992-06-26-86), er fastsatt i strid med bestemmelser i eller i medhold av [regnskapsloven](lov/1998-07-17-56) eller [bokføringsloven](lov/2004-11-19-73) eller god regnskapsskikk eller bokføringsskikk, kan skattekontoret pålegge at ett eller flere årsregnskap revideres av en statsautorisert revisor i samsvar med bestemmelsene i [revisorloven](lov/2020-11-20-128) for følgende selskap:
 
 1. aksjeselskap der det er truffet beslutning i medhold av fullmakt etter [aksjeloven § 7-6](lov/1997-06-13-44/§7-6),
-2. selskap som nevnt i [regnskapsloven § 1-2 første ledd nr. 13](lov/1998-07-17-56/§1-2/ledd/1/nummer/13) som er organisert etter en utenlandsk selskapsform som i det vesentligste tilsvarer definisjonen av aksjeselskap i [aksjeloven § 1-1 annet ledd](lov/1997-06-13-44/§1-1/ledd/2), og som ikke har revisjonsplikt etter [revisorloven § 2-1](lov/2020-11-20-128/§2-1).
+2. selskap som nevnt i [regnskapsloven § 1-2 første ledd](lov/1998-07-17-56/§1-2/ledd/1) nr. 13 som er organisert etter en utenlandsk selskapsform som i det vesentligste tilsvarer definisjonen av aksjeselskap i [aksjeloven § 1-1 annet ledd](lov/1997-06-13-44/§1-1/ledd/2), og som ikke har revisjonsplikt etter [revisorloven § 2-1](lov/2020-11-20-128/§2-1).
 
 (2) Pålegg om revisjon kan gis på grunnlag av forhold som nevnt i første ledd knyttet til årsregnskapet for siste regnskapsår samt de tre foregående årene.
 
@@ -438,7 +438,7 @@ Skattekontoret kan pålegge arbeidsgivere og andre som etter loven har plikt til
 
 (6) Departementet kan i forskrift fastsette nærmere regler om pålegg om revisjon.
 
-> Tilføyd ved [lov 15 apr 2011 nr. 10](lov/2011-04-15-10) (ikr. 1 mai 2011 iflg. [res. 15 apr 2011 nr. 400](forskrift/2011-04-15-400)), endret ved lover [22 juni 2018 nr. 65](lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [20 juni 2025 nr. 63](lov/2025-06-20-63), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967)).
+> Tilføyd ved [lov 15 apr 2011 nr. 10](lov/2011-04-15-10) (ikr. 1 mai 2011 iflg. [res. 15 apr 2011 nr. 400](forskrift/2011-04-15-400)), endret ved lover [22 juni 2018 nr. 65](lov/2018-06-22-65) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [20 juni 2025 nr. 63](lov/2025-06-20-63), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967)), [21 des 2026 nr. 98](lov/2026-12-21-98).
 
 ### § 5-13c. Pålegg om oppbevaring av regnskapsmateriale
 
@@ -768,9 +768,9 @@ Departementet kan i forskrift gi regler til utfylling og gjennomføring av beste
 
 ### § 10-11. Lønnstrekk til Svalbard
 
-For betaling av lønnstrekk av inntekt på Svalbard gjelder [§ 10-10](lov/2005-06-17-67/§10-10) tilsvarende.
+For betaling av lønnstrekk av inntekt på Svalbard gjelder [§ 10-10 første](lov/2005-06-17-67/§10-10/ledd/1) og [tredje ledd](lov/2005-06-17-67/§10-10/ledd/3) tilsvarende.
 
-> Endret ved [lover 19 des 2014 nr. 82](lov/2014-12-19-82) (ikr. 1 jan 2015), [17 juni 2016 nr. 42](lov/2016-06-17-42) (ikr. 1 jan 2017 med virkning for terminer som starter denne dagen og senere), [21 juni 2017 nr. 81](lov/2017-06-21-81).
+> Endret ved lover [19 des 2014 nr. 82](lov/2014-12-19-82) (ikr. 1 jan 2015), [17 juni 2016 nr. 42](lov/2016-06-17-42) (ikr. 1 jan 2017 med virkning for terminer som starter denne dagen og senere), [21 juni 2017 nr. 81](lov/2017-06-21-81), [21 des 2026 nr. 98](lov/2026-12-21-98).
 
 ### § 10-12. Artistskatt
 
@@ -952,9 +952,9 @@ Ansvarskrav etter [kapittel 16](lov/2005-06-17-67/kap16), ansvarskrav etter [§ 
 
 (3) Treffes det vedtak som innebærer tilbakebetaling av kompensasjon for merverdiavgift, skal beløpet betales tilbake senest tre uker etter at melding om vedtaket er sendt.
 
-(4) Treffes det vedtak om å nekte bruk av Safe Harbour-regler gitt i medhold av [suppleringsskatteloven § 5-7](lov/2024-01-12-1/§5-7), skal suppleringsskatt og renter etter [§ 11-2](lov/2005-06-17-67/§11-2) betales senest tre uker etter at endret skattemelding for suppleringsskatt er levert.
+(4) Treffes det vedtak om å nekte bruk av Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8, skal suppleringsskatt og renter etter [§ 11-2](lov/2005-06-17-67/§11-2) betales senest tre uker etter at endret skattemelding for suppleringsskatt er levert.
 
-> Endret ved [lover 22 juni 2012 nr. 43](lov/2012-06-22-43) (ikr. 1 jan 2015 iflg. [res. 26 sep 2014 nr. 1220](forskrift/2014-09-26-1220)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531), endring endret ved [lov 20 des 2016 nr. 120](lov/2016-12-20-120)), [12 jan 2024 nr. 5](lov/2024-01-12-5) (i kraft 1 jan 2024).
+> Endret ved [lover 22 juni 2012 nr. 43](lov/2012-06-22-43) (ikr. 1 jan 2015 iflg. [res. 26 sep 2014 nr. 1220](forskrift/2014-09-26-1220)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531), endring endret ved [lov 20 des 2016 nr. 120](lov/2016-12-20-120)), [12 jan 2024 nr. 5](lov/2024-01-12-5) (i kraft 1 jan 2024), [21 des 2026 nr. 98](lov/2026-12-21-98). **Endres** ved lov [21 des 2026 nr. 98](lov/2026-12-21-98) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).
 
 ### Tilgodebeløp
 
@@ -970,7 +970,7 @@ Ansvarskrav etter [kapittel 16](lov/2005-06-17-67/kap16), ansvarskrav etter [§ 
 
 (5) For krav på utbetaling av kompensasjon for merverdiavgift skal fristen regnes fra utløpet av fristen for å sende inn skattemelding etter bestemmelser gitt i medhold av [skatteforvaltningsloven § 8-16](lov/2016-05-27-14/§8-16), jf. [§ 8-7](lov/2016-05-27-14/§8-7).
 
-> Endret ved [lover 15 des 2006 nr. 85](lov/2006-12-15-85), [14 des 2007 nr. 110](lov/2007-12-14-110), [19 juni 2009 nr. 58](lov/2009-06-19-58) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](forskrift/2009-11-06-1347)), [25 juni 2010 nr. 40](lov/2010-06-25-40), [10 des 2010 nr. 69](lov/2010-12-10-69) (ikr. 1 jan 2011), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [20 des 2016 nr. 114](lov/2016-12-20-114) (ikr. 1 jan 2017), [12 jan 2024 nr. 5](lov/2024-01-12-5) (i kraft 1 jan 2024).
+> Endret ved [lover 15 des 2006 nr. 85](lov/2006-12-15-85), [14 des 2007 nr. 110](lov/2007-12-14-110), [19 juni 2009 nr. 58](lov/2009-06-19-58) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](forskrift/2009-11-06-1347)), [25 juni 2010 nr. 40](lov/2010-06-25-40), [10 des 2010 nr. 69](lov/2010-12-10-69) (ikr. 1 jan 2011), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [20 des 2016 nr. 114](lov/2016-12-20-114) (ikr. 1 jan 2017), [12 jan 2024 nr. 5](lov/2024-01-12-5) (i kraft 1 jan 2024). **Endres** ved lov [21 des 2026 nr. 98](lov/2026-12-21-98) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).
 
 ### Kapittel 11. Renter
 
@@ -1002,7 +1002,7 @@ Ansvarskrav etter [kapittel 16](lov/2005-06-17-67/kap16), ansvarskrav etter [§ 
 
 (8) Er det foretatt innbetalinger til dekning av skatte- og avgiftskravet før det er truffet vedtak om endring mv. eller før melding om egenretting av tidligere levert melding er kommet fram til skatte- og avgiftsmyndighetene, beregnes renten fram til betalingstidspunktet.
 
-> Endret ved [lover 15 des 2006 nr. 85](lov/2006-12-15-85), [14 des 2007 nr. 110](lov/2007-12-14-110), [19 juni 2009 nr. 58](lov/2009-06-19-58) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](forskrift/2009-11-06-1347)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [20 des 2016 nr. 114](lov/2016-12-20-114) (ikr. 1 jan 2017), [21 juni 2017 nr. 81](lov/2017-06-21-81). **Endres** ved lov [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 84](lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](forskrift/2026-12-18-2985)).
+> Endret ved [lover 15 des 2006 nr. 85](lov/2006-12-15-85), [14 des 2007 nr. 110](lov/2007-12-14-110), [19 juni 2009 nr. 58](lov/2009-06-19-58) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](forskrift/2009-11-06-1347)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [20 des 2016 nr. 114](lov/2016-12-20-114) (ikr. 1 jan 2017), [21 juni 2017 nr. 81](lov/2017-06-21-81). **Endres** ved lov [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)). **Endres** ved lov [18 des 2026 nr. 84](lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](forskrift/2026-12-18-2985)). **Endres** ved lov [21 des 2026 nr. 98](lov/2026-12-21-98) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).
 
 ### § 11-3. Rentegodtgjørelse ved forsinket utbetaling
 
@@ -1026,7 +1026,7 @@ Ansvarskrav etter [kapittel 16](lov/2005-06-17-67/kap16), ansvarskrav etter [§ 
 
 (6) Ved refusjon av for mye betalt kildeskatt på utbytte til utenlandsk aksjonær, jf. [skatteforvaltningsloven § 9-6](lov/2016-05-27-14/§9-6), skal det beregnes renter fra 1. juli i inntektsåret og frem til forfallstidspunktet i [§ 10-60](lov/2005-06-17-67/§10-60).
 
-> Endret ved [lover 14 des 2007 nr. 110](lov/2007-12-14-110), [19 juni 2009 nr. 55](lov/2009-06-19-55), [25 juni 2010 nr. 40](lov/2010-06-25-40), [10 des 2010 nr. 69](lov/2010-12-10-69) (ikr. 1 jan 2011), [20 des 2016 nr. 114](lov/2016-12-20-114) (ikr. 1 jan 2017), [21 juni 2017 nr. 81](lov/2017-06-21-81), [21 juni 2019 nr. 36](lov/2019-06-21-36) (ikr. 1 juli 2019 med virkning for vedtak om refusjon som blir fattet fra og med denne dato). **Endres** ved lov [18 des 2026 nr. 84](lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](forskrift/2026-12-18-2985)).
+> Endret ved [lover 14 des 2007 nr. 110](lov/2007-12-14-110), [19 juni 2009 nr. 55](lov/2009-06-19-55), [25 juni 2010 nr. 40](lov/2010-06-25-40), [10 des 2010 nr. 69](lov/2010-12-10-69) (ikr. 1 jan 2011), [20 des 2016 nr. 114](lov/2016-12-20-114) (ikr. 1 jan 2017), [21 juni 2017 nr. 81](lov/2017-06-21-81), [21 juni 2019 nr. 36](lov/2019-06-21-36) (ikr. 1 juli 2019 med virkning for vedtak om refusjon som blir fattet fra og med denne dato). **Endres** ved lov [18 des 2026 nr. 84](lov/2026-12-18-84) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2985](forskrift/2026-12-18-2985)). **Endres** ved lov [21 des 2026 nr. 98](lov/2026-12-21-98) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra dette tidspunktet).
 
 ### § 11-5. Rentetillegg og rentegodtgjørelse ved skatteavregningen
 
@@ -1068,7 +1068,7 @@ Ansvarskrav etter [kapittel 16](lov/2005-06-17-67/kap16), ansvarskrav etter [§ 
 
 ### § 12-1. Foreldelse
 
-(1) [Foreldelsesloven](lov/1979-05-18-18) gjelder med de unntak som følger av annet til femte ledd.
+(1) [Foreldelsesloven](lov/1979-05-18-18) gjelder med de unntak som følger av annet til fjerde ledd.
 
 (2) For skatte- og avgiftskrav løper foreldelsesfristen fra utgangen av det kalenderåret da kravene, eller i tilfelle siste termin av kravene, forfaller til betaling.
 
@@ -1076,7 +1076,7 @@ Ansvarskrav etter [kapittel 16](lov/2005-06-17-67/kap16), ansvarskrav etter [§ 
 
 (4) For arveavgift er foreldelsesfristens lengde ti år.
 
-> Endret ved [lover 9 des 2005 nr. 115](lov/2005-12-09-115), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967)).
+> Endret ved lover [9 des 2005 nr. 115](lov/2005-12-09-115), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967)), [21 des 2026 nr. 98](lov/2026-12-21-98).
 
 ## Del IV. Særlige oppgjørsbestemmelser
 
