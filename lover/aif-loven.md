@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-07-01"
 last_change_in_force: "2026-04-01"
 last_updated: "2022-03-24"
-xml_hash: "78505980b29d09decc5f6ce4452b9b2f27167346ff05fdaa7fd77ab433848b60"
+xml_hash: "8d86832337bac2fb7ec8262500706bc74fea7f2b844134f5f7871a7ca3734d9f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32011L0061"
@@ -882,7 +882,7 @@ Finanstilsynet fører tilsyn med overholdelse av denne lovs bestemmelser etter r
 
 (10) Departementet kan fastsette forskrift om renter ved forsinket betaling av overtredelsesgebyr.
 
-> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)), endret ved lover [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), gjelder første ledd bokstav d), [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), gjelder første ledd bokstav e), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](forskrift/2024-06-25-1214), gjelder første ledd ny bokstav g), [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](forskrift/2024-08-09-1913)), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 april 2025 iflg. [res. 21 mars 2025 nr. 481](forskrift/2025-03-21-481), gjelder første ledd bokstav f). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)), endret ved lover [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), gjelder første ledd bokstav d), [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), gjelder første ledd bokstav e), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](forskrift/2024-06-25-1214), gjelder første ledd ny bokstav g), [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](forskrift/2024-08-09-1913)), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 april 2025 iflg. [res. 21 mars 2025 nr. 481](forskrift/2025-03-21-481), gjelder første ledd bokstav f). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 9-7. Momenter ved ileggelse av overtredelsesgebyr
 
