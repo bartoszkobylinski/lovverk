@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-08-01"
 last_change_in_force: "2026-07-01"
 last_updated: null
-xml_hash: "5353cda63c98c55fe913fb9cbb9d514d451d05ef98643a77616ddeb102034207"
+xml_hash: "12ab99a81a4bec4b139103e3afa36eab4c637d4ce4c7c031181445701fc399eb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-08-01T06:26:11.637345+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32020R1503"
@@ -123,7 +123,7 @@ Dersom det er rimelig grunn til å anta at bestemmelser gitt i eller i medhold a
 
 (2) Departementet kan i forskrift gi nærmere regler om forbud mot å ha ledelsesfunksjon.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 2-9. Tvangsmulkt
 
@@ -163,7 +163,7 @@ Dersom det er rimelig grunn til å anta at bestemmelser gitt i eller i medhold a
 
 (3) Departementet kan i forskrift gi regler om kvalifisert skyldkrav som vilkår for å ilegge overtredelsesgebyr.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 3-3. Foreldelse mv.
 
