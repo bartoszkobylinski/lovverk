@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2026-12-01"
-last_change_in_force: null
+last_change_in_force: "2026-12-17"
 last_updated: null
-xml_hash: "b786d382d270945aeab22a6fe2099bdd18955eca64d47a4f3ae7ecbbe86bd01e"
+xml_hash: "7376cc0bff2f2b31970d018012f9881b8efa895aa3d69e88cbbe8d8209689b38"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
