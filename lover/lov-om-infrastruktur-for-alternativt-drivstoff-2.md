@@ -8,14 +8,14 @@ short_title: "Lov om infrastruktur for alternativt drivstoff"
 language: "nb"
 ministry:
   - "Samferdselsdepartementet"
-date_in_force: null
+date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "2fae7eb29703e695264b7b7e673cfd10a59e5fd69851ef90fc53e12014caa923"
+xml_hash: "d7a9d5e5a647870edd4c69a98aded244ce0e5488f56754230f0a2e7a9952187a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-21T12:12:40.062177+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32023R1804"
@@ -65,4 +65,6 @@ Departementet kan gi forskrift om fastsettelse og beregning av overtredelsesgeby
 
 ## § 7. Ikrafttredelse
 
-Loven gjelder fra den tid Kongen bestemmer. Fra samme tid oppheves [lov 19. juni 2020 nr. 95 om infrastruktur for alternativt drivstoff](lov/2020-06-19-95).
+Loven gjelder fra den tid[^1] Kongen bestemmer. Fra samme tid oppheves [lov 19. juni 2020 nr. 95 om infrastruktur for alternativt drivstoff](lov/2020-06-19-95).
+
+1 Fra 1. januar 2027 iflg. [res. 18 des 2026 nr. 3073](forskrift/2026-12-18-3073).
