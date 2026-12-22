@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2022-06-20"
 last_change_in_force: null
 last_updated: "2025-01-17"
-xml_hash: "011f913157b7f7926de59039e23d70820ac448892a206c89a3443fa861c93d35"
+xml_hash: "8779ee27e3c43f40a1f26b36af1bf40c465fb451489594ed9a5df1c367aa9dca"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -55,6 +55,8 @@ Ved vurderingen av hva som er nødvendig etter første ledd, skal det foretas en
 
 Opplysningene skal deles skriftlig eller gjennom registrering i det felles IKT-systemet, med mindre tidsmessige eller praktiske grunner gjør det nødvendig å dele muntlig. Dersom opplysningene deles utenfor det felles IKT-systemet, skal det nedtegnes hvilke opplysninger som deles, og hvem som mottar opplysningene. Deles opplysninger som ikke er verifiserte, skal dette opplyses til mottakeren og nedtegnes.
 
+> **Endres** ved forskrift [18 des 2026 nr. 2981](forskrift/2026-12-18-2981) ( kraft 1 jan 2027).
+
 ## § 4. Bruk og tilgang til et felles IKT-system
 
 Organene nevnt i [§ 3](forskrift/2022-06-17-1045/§3) første ledd kan behandle personopplysninger og opplysninger som omfattes av [forvaltningsloven § 13](lov/1967-02-10/§13) første ledd nr. 2, i et felles IKT-system når det er nødvendig for å løse oppgaver som nevnt i [§ 3](forskrift/2022-06-17-1045/§3) første ledd.
@@ -70,6 +72,8 @@ Organene nevnt i [§ 3](forskrift/2022-06-17-1045/§3) første ledd kan sammenst
 3. utarbeide evalueringer og beslutningsgrunnlag for styring, prioriteringer, valg av kontrollobjekter og bruk av virkemidler.
 
 Sammenstillingen kan skje gjennom bruk av et felles IKT-system og ved bruk av helautomatiserte analyseverktøy.
+
+> **Endres** ved forskrift [18 des 2026 nr. 2981](forskrift/2026-12-18-2981) ( kraft 1 jan 2027).
 
 ## § 6. Opplysninger som kan behandles
 
@@ -98,6 +102,8 @@ Når det er nødvendig for å løse oppgaver som nevnt i [§ 3](forskrift/2022-0
 21. stønader, ytelser, trygder, pensjon, arbeidsmarkedstiltak, ytelser etter [forsikringsavtaleloven](lov/1989-06-16-69) og andre subsidie- tilskudds- og støtteordninger, lønns- og trekkoppgaver, refusjoner, og opplysninger om forhold som ligger til grunn for disse
 22. konkurs- og bobehandling
 23. tidligere kontroller og ilagte administrative sanksjoner.
+
+> **Endres** ved forskrift [18 des 2026 nr. 2981](forskrift/2026-12-18-2981) ( kraft 1 jan 2027).
 
 ## § 7. Behandling av særlige kategorier av personopplysninger og opplysninger om straffedommer og lovovertredelser
 
