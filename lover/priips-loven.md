@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2024-10-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "32f57351c59568962f8c592de77a93763d16867908159e3c30d655ea5d82749a"
+xml_hash: "7749c00a5e3b230ffd9bfb3cf0757fa9dedcf99d39a147325b01480486661f16"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32014R1286"
@@ -83,7 +83,7 @@ Departementet fastsetter de øvre grensene for overtredelsesgebyr for fysiske og
 
 Med bøter eller fengsel inntil ett år straffes den som forsettlig eller uaktsomt overtrer bestemmelser som angitt i [§ 7 første ledd](lov/2024-06-21-40/§7/ledd/1).
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer, blir § 9).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 9).
 
 ## § 9. Taushetsplikt
 
@@ -93,13 +93,13 @@ Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet
 
 Departementet kan i forskrift gi regler som utfyller reglene i første og annet ledd.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer, blir § 10).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 10).
 
 ## § 10. Ikrafttredelse og overgangsregler
 
 Loven gjelder fra den tid[^1] Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid. Departementet kan gi overgangsregler.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer, blir § 11).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 11).
 
 1 Fra 1. oktober 2024 iflg. [res. 9 aug 2024 nr. 1912](forskrift/2024-08-09-1912).
 
@@ -107,4 +107,4 @@ Loven gjelder fra den tid[^1] Kongen bestemmer. Kongen kan sette i kraft de enke
 
 Fra den tid Kongen bestemmer gjøres følgende endringer i andre lover: – – –
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer, blir § 12).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 12).
