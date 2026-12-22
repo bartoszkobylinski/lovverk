@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2020-01-01"
 last_change_in_force: "2026-07-01"
 last_updated: null
-xml_hash: "9315d44421d5cd549509724a37b00eb5239ba59cf27d1693e7f8f9ff933b42ff"
+xml_hash: "c1239d672cc3c1384d1fc1dc8bdf2f182993cf80c47f5bf85027e959797fd681"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32014R0909"
@@ -489,7 +489,7 @@ Departementet kan i forskrift gi nærmere regler om tvangssalg av finansielle in
 
 Dersom et styremedlem, en daglig leder eller en faktisk leder i en verdipapirsentral eller i en kredittinstitusjon som er utpekt etter verdipapirsentralforordningen artikkel 54, har overtrådt en bestemmelse som nevnt i verdipapirsentralforordningen artikkel 63 nr. 1 og overtredelsen medfører at vedkommende anses uskikket til å ha ledelsesfunksjon i foretaket, kan Finanstilsynet forby vedkommende å ha slike ledelsesfunksjoner. Tilsvarende gjelder overfor andre fysiske personer som kan holdes ansvarlig for overtredelsen.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 11-9. Overtredelsesgebyr
 
@@ -507,7 +507,7 @@ Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelse
 
 Departementet kan i forskrift gi nærmere regler om utmåling av overtredelsesgebyr.
 
-> Endret ved lov [11 juni 2021 nr. 84](lov/2021-06-11-84) (i kraft 1 juli 2023 iflg. [res. 2 sep 2022 nr. 1527](forskrift/2022-09-02-1527)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endret ved lov [11 juni 2021 nr. 84](lov/2021-06-11-84) (i kraft 1 juli 2023 iflg. [res. 2 sep 2022 nr. 1527](forskrift/2022-09-02-1527)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 11-10. Vurderingsmomenter for forbud mot å ha ledelsesfunksjon og vedtak om overtredelsesgebyr
 
