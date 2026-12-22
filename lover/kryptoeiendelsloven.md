@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-07-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "088b1e183018ce6f6254fecf2c434865506f752e15fe73e62301085a576fbbdb"
+xml_hash: "ab7539545fecf1156e9ded2a98a1bb12c0c7c9fa29794341413d01c9f4ff2cc6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32023R1114"
@@ -111,7 +111,7 @@ Finanstilsynet fører tilsyn med foretak som har tillatelse til å drive virksom
 
 (2) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ## § 11. Administrativ inndragning
 
