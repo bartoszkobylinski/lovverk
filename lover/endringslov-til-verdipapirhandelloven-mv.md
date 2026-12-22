@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "fefd4e706420dd55f3a8b01446d9b93487ef5adbb9d2eae76a111c674c625820"
+xml_hash: "d989fbd2f697d3021f37f24a4f0c0e6428754454085b9d6bc2f6f28f16124e63"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32019R2033"
@@ -114,7 +114,7 @@ I [lov 20. juni 2014 nr. 28 om forvaltning av alternative investeringsfond](lov/
 
 ## III
 
-> Endringene i del III **oppheves** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft fra den tid Kongen bestemmer).
+> Endringene i del III **oppheves** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 I [lov 10. april 2015 nr. 17 om finansforetak og finanskonsern](lov/2015-04-10-17) gjøres følgende endringer:
 
