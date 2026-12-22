@@ -4,18 +4,18 @@ slug: "forskrift-om-opptak-til-universitetet-i-bergen"
 type: "forskrift"
 ref_id: "forskrift/2018-11-27-1907"
 title: "Forskrift om opptak til Universitetet i Bergen"
-short_title: "Forskrift om opptak til Universitetet i Bergen"
+short_title: null
 language: "no"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2019-01-01"
-last_change_in_force: "2024-05-02"
+last_change_in_force: "2026-12-18"
 last_updated: null
-xml_hash: "6d5691839f16dac83b6180aabf8d4d51063797da1d80f2d596954e80e098e562"
+xml_hash: "0df064f292fe21f0b606683ec26bb59b5d473eda1741cd6210822e7816420da4"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -33,9 +33,9 @@ eu_basis: []
 - Kvalifiseringsprogrammet for tannlegar
 - Fellesgradar.
 
-(2) [Lov 1. april 2005 nr. 15 om universiteter og høyskoler (universitets- og høyskoleloven)](lov/2005-04-01-15), [forskrift 6. januar 2017 nr. 13](forskrift/2017-01-06-13) om opptak til høgre utdanning (forskrift om opptak til høgre utdanning), [forskrift 21. desember 2015 nr. 1771 om rammeplan for praktisk-pedagogisk utdanning](forskrift/2015-12-21-1771), [forskrift 1. desember 2005 nr. 1392 om krav til mastergrad](forskrift/2005-12-01-1392) (mastergradsforskrifta), [lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven)](lov/1967-02-10), og dessutan andre nasjonale avgjersler, er overordna denne forskrifta og gjeld føre forskrifta ved eventuell motstrid.
+(2) [Lov 8. mars 2024 nr. 9 om universiteter og høyskoler (universitets- og høyskoleloven)](lov/2024-03-08-9), [forskrift 6. januar 2017 nr. 13 om opptak til høgare utdanning](forskrift/2017-01-06-13) (forskrift om opptak til høgare utdanning), [forskrift 4. juli 2025 nr. 1449 om rammeplan for praktisk-pedagogisk utdanning](forskrift/2025-07-04-1449), [forskrift 28. juni 2024 nr. 1392 til universitets- og høyskoleloven (universitets- og høgskuleforskrifta)](forskrift/2024-06-28-1392), [lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven)](lov/1967-02-10), og dessutan andre nasjonale avgjersler, er overordna denne forskrifta og gjeld føre forskrifta ved eventuell motstrid.
 
-> Endra ved forskrifter [28 nov 2019 nr. 1867](forskrift/2019-11-28-1867) (i kraft 1 jan 2020), [16 juni 2022 nr. 1469](forskrift/2022-06-16-1469).
+> Endra ved forskrifter [28 nov 2019 nr. 1867](forskrift/2019-11-28-1867) (i kraft 1 jan 2020), [16 juni 2022 nr. 1469](forskrift/2022-06-16-1469), [29 okt 2026 nr. 2964](forskrift/2026-10-29-2964) (i kraft 18 des 2026).
 
 ### § 1-2. (Oppheva)
 
@@ -55,7 +55,7 @@ eu_basis: []
 
 1. Engelsk frå Vg1 i norsk vidaregåande skule (140 årstimar), eller utdanning av minst same omfang frå ein stat som er part til Lisboakonvensjonen. Vurderinga av same omfang tar utgangspunkt i at engelsk frå Vg1 i norsk vidaregåande skule bygger på 10 år med engelsk frå grunnskulen.
 2. International English Language Testing Service (IELTS) med minimum score 6.5 på alle delprøver.
-3. Test of English as a Foreign Language (TOEFL), minst 90 poeng for Internet-based test (IBT).
+3. Test of English as a Foreign Language (TOEFL), minst 90 poeng, eller minst 4,5 poeng for testar avlagt etter 21. januar 2026
 4. PTE Academic Pearson Test of English (PTE), med minst 62 poeng.
 5. Annan dokumentasjon kan godkjennast etter individuell vurdering.
 6. Enkeltstudium kan fastsetje strengare krav til engelskkunnskapar i den aktuelle studieplanen.
@@ -68,15 +68,15 @@ eu_basis: []
 
 (8) Dersom ein student er avskore frå vurdering i eit obligatorisk emne i studieprogrammet skal han nektast opptak. Fakultetet kan vedta at det ikkje er høve til å bli tatt opp til same studieprogram fleire gonger.
 
-> Endra ved forskrifter [28 nov 2019 nr. 1867](forskrift/2019-11-28-1867) (i kraft 1 jan 2020), [16 juni 2022 nr. 1469](forskrift/2022-06-16-1469), [2 mai 2024 nr. 1446](forskrift/2024-05-02-1446).
+> Endra ved forskrifter [28 nov 2019 nr. 1867](forskrift/2019-11-28-1867) (i kraft 1 jan 2020), [16 juni 2022 nr. 1469](forskrift/2022-06-16-1469), [2 mai 2024 nr. 1446](forskrift/2024-05-02-1446), [29 okt 2026 nr. 2964](forskrift/2026-10-29-2964) (i kraft 18 des 2026).
 
 ### § 2-2. Opptaksgrunnlag masterutdanning
 
-(1) For opptak til masterprogram gjeld [mastergradsforskrifta § 3](forskrift/2005-12-01-1392/§3), [§ 4](forskrift/2005-12-01-1392/§4), og [§ 5](forskrift/2005-12-01-1392/§5) og eventuelle rammeplanar.
+(1) For opptak til masterprogram gjeld [universitets- og høgskuleforskrifta §§ 2-6](forskrift/2024-06-28-1392/§2-6) og [2-7](forskrift/2024-06-28-1392/§2-7) og eventuelle rammeplanar.
 
-(2) Nærare krav til fagleg grunnlag og faglege minstekrav for den enkelte utdanninga blir fastsett i studieplanen, jf. [§ 2](forskrift/2005-12-01-1392/§2) i mastergradforskrifta.
+(2) Nærare krav til fagleg grunnlag og faglege minstekrav for den enkelte utdanninga blir fastsett i studieplanen, jf. [universitets- og høgskuleforskrifta §§ 2-6](forskrift/2024-06-28-1392/§2-6) og [2-7](forskrift/2024-06-28-1392/§2-7).
 
-(3) For opptak til 2-årig masterprogram etter [§ 3](forskrift/2005-12-01-1392/§3) i mastergradforskrifta gjeld følgjande:
+(3) For opptak til 2-årig masterprogram etter [universitets- og høgskuleforskrifta § 2-6](forskrift/2024-06-28-1392/§2-6) gjeld følgjande:
 
 1. Opptaksgrunnlaget er ein fullført bachelorgrad eller tilsvarande utdanning. Universitetet kan krevje inntil fire semester høgre utdanning i tillegg til bachelorgrada, i tråd med GSU-lista.
 2. Søkjarar må dokumentere ei fagleg fordjuping på minimum 80 studiepoeng relevant for studiet dei søkjer opptak til.
@@ -86,11 +86,11 @@ eu_basis: []
 
 (4) Fakultetet kan i studieplanen fastsetje eit høgare kvalifiseringskrav, i samråd med fagmiljøa.
 
-(5) For opptak til erfaringsbasert masterprogram etter [§ 5](forskrift/2005-12-01-1392/§5) i [mastergradsforskrifta](forskrift/2005-12-01-1392) skal krav til eventuell fagleg fordjuping og karaktergjennomsnitt fastsetjast i studieplanen. Det er krav om minst to års relevant praksis for opptak til erfaringsbaserte masterprogram. Det kan krevjast relevant praksis utover dette.
+(5) For opptak til erfaringsbasert masterprogram etter [universitets- og høgskuleforskrifta § 2-6](forskrift/2024-06-28-1392/§2-6) skal krav til eventuell fagleg fordjuping og karaktergjennomsnitt fastsetjast i studieplanen. Det er krav om minst to års relevant praksis for opptak til erfaringsbaserte masterprogram. Det kan krevjast relevant praksis utover dette.
 
 (6) Søkjarar til internasjonale gradsstudium som kjem frå land/statar/område utanfor EU/EØS og Sveits må dokumentere tilfredsstillande finansiering, jf. krava i [utlendingslova § 58](lov/2008-05-15-35/§58).
 
-> Endra ved forskrifter [28 nov 2019 nr. 1867](forskrift/2019-11-28-1867) (i kraft 1 jan 2020), [20 feb 2020 nr. 180](forskrift/2020-02-20-180) (i kraft 1 mars 2020), [16 juni 2022 nr. 1469](forskrift/2022-06-16-1469), [2 mai 2024 nr. 1446](forskrift/2024-05-02-1446).
+> Endra ved forskrifter [28 nov 2019 nr. 1867](forskrift/2019-11-28-1867) (i kraft 1 jan 2020), [20 feb 2020 nr. 180](forskrift/2020-02-20-180) (i kraft 1 mars 2020), [16 juni 2022 nr. 1469](forskrift/2022-06-16-1469), [2 mai 2024 nr. 1446](forskrift/2024-05-02-1446), [29 okt 2026 nr. 2964](forskrift/2026-10-29-2964) (i kraft 18 des 2026).
 
 ### § 2-3. Opptaksgrunnlag enkeltemne
 
