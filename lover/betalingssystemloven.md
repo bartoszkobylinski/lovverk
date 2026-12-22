@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2000-04-14"
 last_change_in_force: "2023-01-01"
 last_updated: "2021-08-24"
-xml_hash: "2ade0309e78d89cca67063cf6e4c96500727ac9a89b64fa7d101935be002df37"
+xml_hash: "f435306a9fe9962ca6efd1f7b81bdf49bb1459cb2248a2bf9f1fe8ae0c052178"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "31998L0026"
@@ -329,4 +329,4 @@ Departementet[^1] kan fastsette nærmere overgangsregler.
 
 Fra den tid loven trer i kraft gjøres følgende endringer i andre lover: – – –
 
-1 Inkurie: Ved [endringslov 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. res. 4 juni 2010 nr. 771) endret kapittel 6 kapittelnummer til 7, og § 6-1 endret paragrafnummer til § 7-1. § 6-2 ble ikke nevnt.
+1 Inkurie: Ved [endringslov 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771)) endret kapittel 6 kapittelnummer til 7, og § 6-1 endret paragrafnummer til § 7-1. § 6-2 ble ikke nevnt.
