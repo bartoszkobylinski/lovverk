@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2020-03-27"
 last_change_in_force: "2021-12-17"
 last_updated: "2024-09-27"
-xml_hash: "f78264ee6cc7b4b82c02d506a2dfd6a6b31dee3badd8e6b4572e58e3b8d9e451"
+xml_hash: "2917b7bf9f4deaaa0d1a306a0d69b2d13450193f3b92624a14fcfb2a7e9d69c0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -122,7 +122,7 @@ Dekningen av 90 prosent av finansforetakets tap pro rata på hvert lån som nevn
 
 Garantien dekker ikke forfalte, ikke betalte renter utover 90 dager eller renter som påløper etter at det er åpnet gjeldsforhandlinger, rekonstruksjon eller konkurs hos låntaker.
 
-> Endret ved [forskrift 27 okt 2020 nr. 2143](forskrift/2020-10-27-2143).
+> Endret ved [forskrift 27 okt 2020 nr. 2143](forskrift/2020-10-27-2143). **Endres** ved forskrift [18 des 2026 nr. 2997](forskrift/2026-12-18-2997) (i kraft 1 jan 2027).
 
 ### § 9. Forholdet til andre støtteordninger. Kumulering av støtte
 
