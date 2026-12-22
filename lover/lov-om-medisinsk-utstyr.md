@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2020-05-07"
 last_change_in_force: "2026-07-01"
 last_updated: "2023-02-16"
-xml_hash: "0fa404e7a048f2f4b49eff55f4777b976c43a2f1b7d42d825caa63d4374cb808"
+xml_hash: "4c469be870727f130ef6950519687a49ef151a849e972a225ad85d6b2db672bf"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis:
   - "32017R0745"
@@ -43,7 +43,7 @@ Forordning [(EU) 2017/746](eu/32017r0746) om in vitro-diagnostisk medisinsk utst
 
 Departementet kan gi forskrift om gjennomføring og utfylling av forordningene gjennomført i første og andre ledd. Departementet kan også gi forskrift om endringer av forordningene i samsvar med rettsakter som vedtas av EU-kommisjonen og innlemmes i [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
-> Endret ved lover [20 des 2024 nr. 97](lov/2024-12-20-97), [20 juni 2025 nr. 76](lov/2025-06-20-76) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1121](forskrift/2025-06-20-1121)), [19 juni 2026 nr. 44](lov/2026-06-19-44) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1235](forskrift/2026-06-19-1235)).
+> Endret ved lover [20 des 2024 nr. 97](lov/2024-12-20-97), [20 juni 2025 nr. 76](lov/2025-06-20-76) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1121](forskrift/2025-06-20-1121)), [19 juni 2026 nr. 44](lov/2026-06-19-44) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1235](forskrift/2026-06-19-1235)). **Endres** ved lov [21 des 2026 nr. 106](lov/2026-12-21-106) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3078](forskrift/2026-12-21-3078)).
 
 ## § 2. Saklig virkeområde
 
