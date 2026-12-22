@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2013-09-13"
 last_change_in_force: "2025-10-17"
 last_updated: "2021-09-06"
-xml_hash: "2d89b82399c891bedbb699a6114e1d2ab79223a88649cd0b7c4cccc4ea2c4de9"
+xml_hash: "8f6119051bfa80f90c678e234b8efedbe610eb7a5775df4df2ed07d8adb66fd0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-01T12:17:33.824154+00:00"
+retrieved_at: "2026-12-22T11:04:33.673064+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -59,6 +59,10 @@ I tillegg til virkeområdet som angitt i [politiregisterloven § 3](lov/2010-05-
 [Politiregisterloven](lov/2010-05-28-16) og forskriften skal anvendes i samsvar med internasjonale regler som Norge er bundet av.
 
 > Tilføyd ved [forskrift 4 des 2015 nr. 1398](forskrift/2015-12-04-1398) (i kraft 1 jan 2016).
+
+### § 1-5. Testing og utvikling av informasjonssystemer
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 2999](forskrift/2026-12-18-2999) (i kraft 1 jan 2027).
 
 ### Kapittel 2. Behandlingsansvar
 
@@ -236,7 +240,7 @@ Tilgang til opplysninger kan gis til formål som omfattes av [politiregisterlove
 
 I tillegg skal det gis tilgang til overordnet organ i forbindelse med organets klagebehandling, kontroll- og tilsynsvirksomhet uavhengig av eventuelle tilgangsbegrensninger som er fastsatt i denne forskriften. Det samme gjelder for andre tilsynsorganer når det er fastsatt i lov eller i forskrift gitt i medhold av lov. Bestemmelsen i [§ 8-4](forskrift/2013-09-20-1097/§8-4) tredje ledd om bemyndigelse gjelder ikke for tilgang i kontroll- og tilsynsøyemed.
 
-> Endret ved forskrifter [15 nov 2024 nr. 2786](forskrift/2024-11-15-2786), [6 juni 2025 nr. 962](forskrift/2025-06-06-962) (i kraft 1 juli 2025).
+> Endret ved forskrifter [15 nov 2024 nr. 2786](forskrift/2024-11-15-2786), [6 juni 2025 nr. 962](forskrift/2025-06-06-962) (i kraft 1 juli 2025). **Endres** ved forskrift [18 des 2026 nr. 2999](forskrift/2026-12-18-2999) (i kraft 1 jan 2027).
 
 ### § 8-3. Vilkår for tilgang
 
@@ -1049,7 +1053,7 @@ Beslutning om utsatt sletting etter [politiregisterloven § 65a tredje ledd](lov
 
 Opplysninger som ikke er registrert etter tredje ledd skal slettes i samsvar med [§ 16-2 annet ledd nr. 2](forskrift/2013-09-20-1097/§16-2/ledd/2/nummer/2).
 
-> Tilføyd ved forskrift [6 juni 2025 nr. 962](forskrift/2025-06-06-962) (i kraft 1 juli 2025).
+> Tilføyd ved forskrift [6 juni 2025 nr. 962](forskrift/2025-06-06-962) (i kraft 1 juli 2025). **Endres** ved forskrift [18 des 2026 nr. 2999](forskrift/2026-12-18-2999) (i kraft 1 jan 2027).
 
 ### Kapittel 22. Informasjonsplikt, innsyn, retting, sperring og sletting
 
@@ -1842,7 +1846,7 @@ Plikten etter første ledd gjelder for behandling av personopplysninger i regist
 
 Den behandlingsansvarlige plikter å fremlegge vurderingen av personvernkonsekvenser etter [§ 41-1](forskrift/2013-09-20-1097/§41-1) eller etter anmodning annen informasjon for Datatilsynet, slik at tilsynsmyndigheten kan vurdere risikoen for vernet av den registrertes personopplysninger og tilknyttede garantier samt om behandlingen er i samsvar med gjeldende regelverk.
 
-> Endret ved [forskrift 27 april 2018 nr. 643](forskrift/2018-04-27-643) (i kraft 6 mai 2018).
+> Endret ved [forskrift 27 april 2018 nr. 643](forskrift/2018-04-27-643) (i kraft 6 mai 2018). **Endres** ved forskrift [18 des 2026 nr. 2999](forskrift/2026-12-18-2999) (i kraft 1 jan 2027).
 
 ### § 41-3. Datatilsynets saksbehandling i forbindelse med forhåndsdrøftinger
 
@@ -1850,7 +1854,7 @@ Dersom Datatilsynet mener at den planlagte behandlingen som nevnt i [§ 41-2](fo
 
 Fristen som nevnt i første ledd kan forlenges med en måned dersom blant annet behandlingens kompleksitet tilsier det. I så fall skal Datatilsynet senest en måned etter at anmodningen om drøftinger er mottatt underrette den behandlingsansvarlige om fristutsettelsen og hva som er årsaken til det.
 
-> Endret ved [forskrift 27 april 2018 nr. 643](forskrift/2018-04-27-643) (i kraft 6 mai 2018).
+> Endret ved [forskrift 27 april 2018 nr. 643](forskrift/2018-04-27-643) (i kraft 6 mai 2018). **Endres** ved forskrift [18 des 2026 nr. 2999](forskrift/2026-12-18-2999) (i kraft 1 jan 2027).
 
 ### Kapittel 42. Datatilsynets tilsyn- og kontrollvirksomhet
 
@@ -1976,7 +1980,7 @@ I tillegg skal det registreres opplysninger om
 3. fullbyrdelse av reaksjoner, herunder opplysninger om utsettelse, innsetting, overføringer, permisjoner og andre endringer, også om endring i beregning av reaksjonens varighet samt om løslating, og
 4. andre reaksjoner som er blitt registrert der i henhold til tidligere ordninger.
 
-> Endret ved forskrift [20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014), [15 nov 2024 nr. 2786](forskrift/2024-11-15-2786).
+> Endret ved forskrift [20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014), [15 nov 2024 nr. 2786](forskrift/2024-11-15-2786). **Endres** ved forskrift [18 des 2026 nr. 2999](forskrift/2026-12-18-2999) (i kraft 1 jan 2027).
 
 ### § 44-5. Utenlandske reaksjoner og tiltak som kan registreres
 
@@ -3942,7 +3946,7 @@ Bestemmelsene om klage i [politiregisterloven § 55](lov/2010-05-28-16/§55) og 
 Formålet med behandling av opplysninger i passasjerlisteregisteret (PNR-registeret) er å bidra til å forebygge, avdekke, etterforske og rettsforfølge terrorhandlinger og alvorlig kriminalitet som nevnt i § 60-4 nr. 3 ved at PNR-enheten:
 
 1. behandler PNR-opplysninger som er overført fra luftfartsselskaper
-2. utleverer opplysningene eller resultatet av behandlingene av disse i samsvar med [§ 60-9](forskrift/2022-04-29-646/§60-9).
+2. utleverer opplysningene eller resultatet av behandlingene av disse i samsvar med [§ 60-9](forskrift/2013-09-20-1097/§60-9).
 
 > Tilføyd ved forskrift [29 april 2022 nr. 646](forskrift/2022-04-29-646) (i kraft 1 mai 2022).
 
