@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-3017",
+  "events": [
+    {
+      "commit": "ee51e55",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 26,
+      "lines_removed": 0,
+      "path": "forskrifter/overføring-av-myndighet-etter-forurensningsloven-begrenset-til-gjennomføring-og-håndheving-av-forskrift-om-fjerning-av-vrak-etter-reglene-i-nairobi-konvensjonen-fra-klima-og-miljødepartementet.md",
+      "subject": "add(forskrift): overføring-av-myndighet-etter-forurensningsloven-begrenset-til-gjennomføring-og-håndheving-av-forskrift-om-fjerning-av-vrak-etter-reglene-i-nairobi-konvensjonen-fra-klima-og-miljødepartementet",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

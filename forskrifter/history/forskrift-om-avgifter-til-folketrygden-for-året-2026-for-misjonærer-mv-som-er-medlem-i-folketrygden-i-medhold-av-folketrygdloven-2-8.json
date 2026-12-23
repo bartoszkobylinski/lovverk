@@ -2,6 +2,16 @@
   "doc_id": "sf-20251219-2785",
   "events": [
     {
+      "commit": "65c35ec",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "subject": "update(forskrift): forskrift-om-avgifter-til-folketrygden-for-året-2026-for-misjonærer-mv-som-er-medlem-i-folketrygden-i-medhold-av-folketrygdloven-2-8",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

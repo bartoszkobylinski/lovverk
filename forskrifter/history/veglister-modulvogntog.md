@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # veglister-modulvogntog — Change history
 
-_11 events; doc_id `sf-20231024-1696`._
+_12 events; doc_id `sf-20231024-1696`._
+
+## 2026-12-23 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): veglister-modulvogntog`
+Commit: `01546f1`.
 
 ## 2026-12-01 — Content updated
 Lines: +6 -6.

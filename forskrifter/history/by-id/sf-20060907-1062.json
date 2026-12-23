@@ -2,6 +2,17 @@
   "doc_id": "sf-20060907-1062",
   "events": [
     {
+      "commit": "c725dca",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/forskrift-til-regnskapsloven.md",
+      "subject": "update(forskrift): forskrift-til-regnskapsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "be30df9",
       "date": "2026-12-09",
       "from_path": null,

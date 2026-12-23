@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # styringsforskriften — Change history
 
-_3 events; doc_id `sf-20100429-0611`._
+_4 events; doc_id `sf-20100429-0611`._
+
+## 2026-12-23 — Content updated
+Lines: +9 -5.
+Subject: `update(forskrift): styringsforskriften`
+Commit: `8778f07`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

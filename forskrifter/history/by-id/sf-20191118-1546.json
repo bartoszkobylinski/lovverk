@@ -2,6 +2,17 @@
   "doc_id": "sf-20191118-1546",
   "events": [
     {
+      "commit": "cf7a3bd",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 50,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-lån-fra-husbanken.md",
+      "subject": "update(forskrift): forskrift-om-lån-fra-husbanken",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "523df1c",
       "date": "2026-12-18",
       "from_path": null,

@@ -2,6 +2,16 @@
   "doc_id": "sf-20100429-0612",
   "events": [
     {
+      "commit": "7dec8a8",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 3,
+      "subject": "update(forskrift): teknisk-og-operasjonell-forskrift",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

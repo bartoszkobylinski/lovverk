@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # innretningsforskriften — Change history
 
-_4 events; doc_id `sf-20100429-0634`._
+_5 events; doc_id `sf-20100429-0634`._
+
+## 2026-12-23 — Content updated
+Lines: +8 -4.
+Subject: `update(forskrift): innretningsforskriften`
+Commit: `4a838a8`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

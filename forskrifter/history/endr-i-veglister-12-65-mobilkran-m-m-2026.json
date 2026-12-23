@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261216-3006",
+  "events": [
+    {
+      "commit": "aacbf52",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "subject": "add(forskrift): endr-i-veglister-12-65-mobilkran-m-m-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-veglister-12-65-mobilkran-m-m-2026"
+}

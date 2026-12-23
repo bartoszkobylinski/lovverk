@@ -2,6 +2,16 @@
   "doc_id": "sf-20160318-0260",
   "events": [
     {
+      "commit": "a09ef8c",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): parkeringsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "46f6980",
       "date": "2026-09-10",
       "from_path": null,

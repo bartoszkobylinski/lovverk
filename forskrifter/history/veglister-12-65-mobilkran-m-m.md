@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # veglister-12-65-mobilkran-m-m — Change history
 
-_12 events; doc_id `sf-20231024-1699`._
+_13 events; doc_id `sf-20231024-1699`._
+
+## 2026-12-23 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): veglister-12-65-mobilkran-m-m`
+Commit: `fb51a98`.
 
 ## 2026-12-03 — Content updated
 Lines: +10 -10.

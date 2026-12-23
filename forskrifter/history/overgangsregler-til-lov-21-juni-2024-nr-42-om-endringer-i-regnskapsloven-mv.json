@@ -2,6 +2,16 @@
   "doc_id": "sf-20241011-2477",
   "events": [
     {
+      "commit": "6800afb",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): overgangsregler-til-lov-21-juni-2024-nr-42-om-endringer-i-regnskapsloven-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

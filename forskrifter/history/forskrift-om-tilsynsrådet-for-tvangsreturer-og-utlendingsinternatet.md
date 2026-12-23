@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tilsynsrådet-for-tvangsreturer-og-utlendingsinternatet — Change history
 
-_4 events; doc_id `sf-20220613-1005`._
+_5 events; doc_id `sf-20220613-1005`._
+
+## 2026-12-23 — Content updated
+Lines: +6 -2.
+Subject: `update(forskrift): forskrift-om-tilsynsrådet-for-tvangsreturer-og-utlendingsinternatet`
+Commit: `2a614af`.
 
 ## 2026-07-01 — Content updated
 Lines: +6 -4.

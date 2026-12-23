@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Sentrale forskrifter
 
-_5325 current documents_
+_5347 current documents_
 
 - [12-pax-forskriften](12-pax-forskriften.md) — Forskrift om fartøy under 24 meter som fører 12 eller færre passasjerer
 - [a-kriminformasjonsforskriften](a-kriminformasjonsforskriften.md) — Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)
@@ -1320,9 +1320,11 @@ _5325 current documents_
 - [endr-i-fsfin-forskrift-til-skatteloven](endr-i-fsfin-forskrift-til-skatteloven.md) — Forskrift om endring i forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14
 - [endr-i-fsfin-forskrift-til-skatteloven-2026](endr-i-fsfin-forskrift-til-skatteloven-2026.md) — Forskrift om endring i forskrift til skatteloven
 - [endr-i-førerkortforskriften](endr-i-førerkortforskriften.md) — Forskrift om endring i forskrift om førerkort m.m. (førerkortforskriften)
+- [endr-i-førerkortforskriften-2026](endr-i-førerkortforskriften-2026.md) — Forskrift om endring i forskrift om førerkort (førerkortforskriften)
 - [endr-i-høstingsforskriften](endr-i-høstingsforskriften.md) — Forskrift om endring i forskrift om gjennomføring av fiske, fangst og høsting av viltlevende marine ressurser
 - [endr-i-ikrafttredelse-av-lov-2012-5](endr-i-ikrafttredelse-av-lov-2012-5.md) — Vedtak om endring i vedtak 20. januar 2012 nr. 37 om ikrafttredelse av lov 20. januar 2012 nr. 5 om endringer i utlendingsloven m.m. (høring av barn mv.)
 - [endr-i-innkrevingsforskriften](endr-i-innkrevingsforskriften.md) — Forskrift om endring i innkrevingsforskriften
+- [endr-i-innretningsforskriften](endr-i-innretningsforskriften.md) — Forskrift om endring i forskrift om utforming og utrustning av innretninger med mer i petroleumsvirksomheten (innretningsforskriften)
 - [endr-i-integreringsforskriften](endr-i-integreringsforskriften.md) — Forskrift om endring i integreringsforskriften
 - [endr-i-internkontrollforskriften](endr-i-internkontrollforskriften.md) — Forskrift om endring i forskrift 6. desember 1996 nr. 1127 om systematisk helse-, miljø- og sikkerhetsarbeid i virksomheter (internkontrollforskriften)
 - [endr-i-klareringsforskriften](endr-i-klareringsforskriften.md) — Forskrift om endring i forskrift om sikkerhetsklarering og annen klarering (klareringsforskriften)
@@ -1337,6 +1339,7 @@ _5325 current documents_
 - [endr-i-naturgassforskriften](endr-i-naturgassforskriften.md) — Forskrift om endring i forskrift til lov om felles regler for det indre marked for naturgass (naturgassforskriften)
 - [endr-i-nettinntektsforskriften](endr-i-nettinntektsforskriften.md) — Forskrift om endring i forskrift om strømnettselskapenes inntekter (nettinntektsforskriften)
 - [endr-i-opptaksforskrifta](endr-i-opptaksforskrifta.md) — Forskrift om endring i forskrift om opptak til høgare utdanning
+- [endr-i-parkeringsforskriften](endr-i-parkeringsforskriften.md) — Forskrift om endring i forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)
 - [endr-i-pasientreiseforskriften](endr-i-pasientreiseforskriften.md) — Forskrift om endring i forskrift om pasienters, ledsageres og pårørendes rett til dekning av utgifter ved reise til helsetjenester (pasientreiseforskriften)
 - [endr-i-pasientreiseforskriften-2026](endr-i-pasientreiseforskriften-2026.md) — Forskrift om endring i forskrift om pasienters, ledsageres og pårørendes rett til dekning av utgifter ved reise til helsetjenester (pasientreiseforskriften)
 - [endr-i-personopplysningsforskriften](endr-i-personopplysningsforskriften.md) — Forskrift om endringer i personopplysningsforskriften
@@ -1355,6 +1358,8 @@ _5325 current documents_
 - [endr-i-skattebetalingsforskriften](endr-i-skattebetalingsforskriften.md) — Forskrift om endring i skattebetalingsforskriften
 - [endr-i-strålevernforskriften](endr-i-strålevernforskriften.md) — Forskrift om endring i forskrift om strålevern og bruk av stråling (strålevernforskriften)
 - [endr-i-strålevernforskriften-2026](endr-i-strålevernforskriften-2026.md) — Forskrift om endring i forskrift om strålevern og bruk av stråling
+- [endr-i-styringsforskriften](endr-i-styringsforskriften.md) — Forskrift om endring i forskrift om styring og opplysningsplikt i petroleumsvirksomheten og på enkelte landanlegg (styringsforskriften)
+- [endr-i-teknisk-og-operasjonell-forskrift](endr-i-teknisk-og-operasjonell-forskrift.md) — Forskrift om endring i forskrift om tekniske og operasjonelle forhold på landanlegg i petroleumsvirksomheten med mer
 - [endr-i-tollavgiftsforskriften-2026](endr-i-tollavgiftsforskriften-2026.md) — Forskrift om endring i forskrift om tollavgift (tollavgiftsforskriften)
 - [endr-i-tollavgiftsforskriften-2026-12-15](endr-i-tollavgiftsforskriften-2026-12-15.md) — Forskrift om endring av forskrift om tollavgift (tollavgiftsforskriften)
 - [endr-i-trafikkopplæringsforskriften](endr-i-trafikkopplæringsforskriften.md) — Forskrift om endring i forskrift om trafikkopplæring og førerprøve m.m. (trafikkopplæringsforskriften)
@@ -1369,6 +1374,12 @@ _5325 current documents_
 - [endr-i-vareførselsforskriften-2](endr-i-vareførselsforskriften-2.md) — Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)
 - [endr-i-vareførselsforskriften-2026-12-15](endr-i-vareførselsforskriften-2026-12-15.md) — Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)
 - [endr-i-vareførselsforskriften-3](endr-i-vareførselsforskriften-3.md) — Forskrift om endring i forskrift om inn- og utførsel av varer (vareførselsforskriften)
+- [endr-i-veglister-12-100-spesialtransport-2026](endr-i-veglister-12-100-spesialtransport-2026.md) — Forskrift om endring i forskrift om 12/100 for spesialtransport på riks-, fylkes- og kommunale veger
+- [endr-i-veglister-12-65-mobilkran-m-m-2026](endr-i-veglister-12-65-mobilkran-m-m-2026.md) — Forskrift om endring i forskrift om 12/65 for mobilkran, betongpumpebil og liftbil på riks-, fylkes- og kommunale veger
+- [endr-i-veglister-modulvogntog-2026](endr-i-veglister-modulvogntog-2026.md) — Forskrift om endring i forskrift om modulvogntog på riks-, fylkes- og kommunale veger
+- [endr-i-veglister-normaltransport-2026](endr-i-veglister-normaltransport-2026.md) — Forskrift om endring i forskrift om normaltransport på riks-, fylkes- og kommunale veger
+- [endr-i-veglister-spesialtransport-2026](endr-i-veglister-spesialtransport-2026.md) — Forskrift om endring i forskrift om spesialtransport på riks-, fylkes- og kommunale veger
+- [endr-i-veglister-tømmertransport-2026](endr-i-veglister-tømmertransport-2026.md) — Forskrift om endring i forskrift om tømmertransport på riks-, fylkes- og kommunale veger
 - [endr-i-vekt-og-dimensjonsforskriften](endr-i-vekt-og-dimensjonsforskriften.md) — Forskrift om endring i forskrift om vekter og dimensjoner ved kjøring på offentlig veg
 - [endr-i-verdipapirforskriften-og-finansforetaksforskriften](endr-i-verdipapirforskriften-og-finansforetaksforskriften.md) — Forskrift om endring i verdipapirforskriften og finansforetaksforskriften
 - [endr-i-yrkessjåførforskriften](endr-i-yrkessjåførforskriften.md) — Forskrift om endring i forskrift om grunnutdanning og etterutdanning for yrkessjåfører (yrkessjåførforskriften)
@@ -1615,7 +1626,6 @@ _5325 current documents_
 - [forskrift-om-alkoholsterke-drikker-mv](forskrift-om-alkoholsterke-drikker-mv.md) — Forskrift om alkoholsterke og aromatiserte drikker mv.
 - [forskrift-om-alkolås-alkolåsverksteder-mv](forskrift-om-alkolås-alkolåsverksteder-mv.md) — Forskrift om alkolås, alkolåsverksteder mv.
 - [forskrift-om-allmennfarlige-smittsomme-sykdommer](forskrift-om-allmennfarlige-smittsomme-sykdommer.md) — Forskrift om allmennfarlige smittsomme sykdommer
-- [forskrift-om-allmenngjøring-av-tariffavtale-for-jordbruks-og-gartnerinæringene](forskrift-om-allmenngjøring-av-tariffavtale-for-jordbruks-og-gartnerinæringene.md) — Forskrift om allmenngjøring av tariffavtale for jordbruks- og gartnerinæringene
 - [forskrift-om-allment-tilgjengelege-dokument](forskrift-om-allment-tilgjengelege-dokument.md) — Forskrift om avleveringsplikt for allment tilgjengelege dokument
 - [forskrift-om-alm-utførselsregulering](forskrift-om-alm-utførselsregulering.md) — Forskrift til gjennomføring av den alminnelige utførselsregulering.
 - [forskrift-om-amatørbygde-kjøretøy](forskrift-om-amatørbygde-kjøretøy.md) — Forskrift om godkjenning og registrering av amatørbygde kjøretøy
@@ -2000,6 +2010,7 @@ _5325 current documents_
 - [forskrift-om-endring-i-forskrift-om-gebyr-på-tjenester-utført-på-statens-vegvesen-på-trafikant-og-kjøretøyområdet](forskrift-om-endring-i-forskrift-om-gebyr-på-tjenester-utført-på-statens-vegvesen-på-trafikant-og-kjøretøyområdet.md) — Forskrift om endring i forskrift om gebyr på tjenester utført på Statens vegvesen på trafikant- og kjøretøyområdet
 - [forskrift-om-endring-i-forskrift-om-gebyr-på-uforsikret-motorvogn-mv](forskrift-om-endring-i-forskrift-om-gebyr-på-uforsikret-motorvogn-mv.md) — Forskrift om endring i forskrift om gebyr på uforsikret motorvogn mv.
 - [forskrift-om-endring-i-forskrift-om-godkjenning-for-utdanningsstøtte-i-norge](forskrift-om-endring-i-forskrift-om-godkjenning-for-utdanningsstøtte-i-norge.md) — Forskrift om endring i forskrift om godkjenning for utdanningsstøtte i Norge
+- [forskrift-om-endring-i-forskrift-om-grossistvirksomhet-med-legemidler](forskrift-om-endring-i-forskrift-om-grossistvirksomhet-med-legemidler.md) — Forskrift om endring i forskrift om grossistvirksomhet med legemidler (grossistforskriften)
 - [forskrift-om-endring-i-forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil](forskrift-om-endring-i-forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil.md) — Forskrift om endring i forskrift om HMS-kort i virksomheter som transporterer andres varer med bil
 - [forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen](forskrift-om-endring-i-forskrift-om-håndtering-av-brannfarlig-reaksjonsfarlig-og-trykksatt-stoff-samt-utstyr-og-anlegg-som-benyttes-ved-håndteringen.md) — Forskrift om endring i forskrift om håndtering av brannfarlig, reaksjonsfarlig og trykksatt stoff samt utstyr og anlegg som benyttes ved håndteringen (forskrift om håndtering av farlig stoff)
 - [forskrift-om-endring-i-forskrift-om-høyere-yrkesfaglig-utdanning](forskrift-om-endring-i-forskrift-om-høyere-yrkesfaglig-utdanning.md) — Forskrift om endring i forskrift om høyere yrkesfaglig utdanning
@@ -2014,6 +2025,7 @@ _5325 current documents_
 - [forskrift-om-endring-i-forskrift-om-luftromsorganisering](forskrift-om-endring-i-forskrift-om-luftromsorganisering.md) — Forskrift om endring i forskrift om luftromsorganisering
 - [forskrift-om-endring-i-forskrift-om-lufttrafikkregler-og-operative-prosedyrer](forskrift-om-endring-i-forskrift-om-lufttrafikkregler-og-operative-prosedyrer.md) — Forskrift om endring i forskrift om lufttrafikkregler og operative prosedyrer
 - [forskrift-om-endring-i-forskrift-om-lån-fra-husbanken](forskrift-om-endring-i-forskrift-om-lån-fra-husbanken.md) — Forskrift om endring i forskrift om lån fra Husbanken
+- [forskrift-om-endring-i-forskrift-om-lån-fra-husbanken-2026](forskrift-om-endring-i-forskrift-om-lån-fra-husbanken-2026.md) — Forskrift om endring i forskrift om lån fra Husbanken
 - [forskrift-om-endring-i-forskrift-om-nasjonal-løsning-for-tilgjengeliggjøring-av-helsedata](forskrift-om-endring-i-forskrift-om-nasjonal-løsning-for-tilgjengeliggjøring-av-helsedata.md) — Forskrift om endring i forskrift om nasjonal løsning for tilgjengeliggjøring av helsedata
 - [forskrift-om-endring-i-forskrift-om-nedsettelse-av-pensjonsgivende-inntekt-pensjonsopptjening-og-avgift-når-fastsatt-skatt-og-avgift-helt-eller-delvis-ikke-er-betalt](forskrift-om-endring-i-forskrift-om-nedsettelse-av-pensjonsgivende-inntekt-pensjonsopptjening-og-avgift-når-fastsatt-skatt-og-avgift-helt-eller-delvis-ikke-er-betalt.md) — Forskrift om endring i forskrift om nedsettelse av pensjonsgivende inntekt, pensjonsopptjening og avgift når fastsatt skatt og avgift helt eller delvis ikke er betalt
 - [forskrift-om-endring-i-forskrift-om-norgespris](forskrift-om-endring-i-forskrift-om-norgespris.md) — Forskrift om endring i forskrift om Norgespris
@@ -2035,6 +2047,7 @@ _5325 current documents_
 - [forskrift-om-endring-i-forskrift-om-studier-ved-dronning-mauds-minne-høgskole-for-barnehagelærerutdanning](forskrift-om-endring-i-forskrift-om-studier-ved-dronning-mauds-minne-høgskole-for-barnehagelærerutdanning.md) — Forskrift om endring i forskrift om studier ved Dronning Mauds Minne Høgskole for barnehagelærerutdanning
 - [forskrift-om-endring-i-forskrift-om-studium-og-eksamen-ved-høgskulen-på-vestlandet](forskrift-om-endring-i-forskrift-om-studium-og-eksamen-ved-høgskulen-på-vestlandet.md) — Forskrift om endring i forskrift om studium og eksamen ved Høgskulen på Vestlandet
 - [forskrift-om-endring-i-forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-hos-lege](forskrift-om-endring-i-forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-hos-lege.md) — Forskrift om endring i forskrift om stønad til dekning av utgifter til undersøkelse og behandling hos lege
+- [forskrift-om-endring-i-forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-hos-lege-2026](forskrift-om-endring-i-forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-hos-lege-2026.md) — Forskrift om endring i forskrift om stønad til dekning av utgifter til undersøkelse og behandling hos lege
 - [forskrift-om-endring-i-forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-i-private-medisinske-laboratorie-og-røntgenvirksomheter](forskrift-om-endring-i-forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-i-private-medisinske-laboratorie-og-røntgenvirksomheter.md) — Forskrift om endring i forskrift om stønad til dekning av utgifter til undersøkelse og behandling i private medisinske laboratorie og røntgenvirksomheter
 - [forskrift-om-endring-i-forskrift-om-stønad-til-høreapparat-og-tinnitusmaskerer](forskrift-om-endring-i-forskrift-om-stønad-til-høreapparat-og-tinnitusmaskerer.md) — Forskrift om endring i forskrift om stønad til høreapparat og tinnitusmaskerer
 - [forskrift-om-endring-i-forskrift-om-terskelverdier-for-beslutning-om-å-unnlate-revisjon-etter-aksjeloven-7-6](forskrift-om-endring-i-forskrift-om-terskelverdier-for-beslutning-om-å-unnlate-revisjon-etter-aksjeloven-7-6.md) — Forskrift om endring i forskrift om terskelverdier for beslutning om å unnlate revisjon etter aksjeloven § 7-6
@@ -2042,9 +2055,13 @@ _5325 current documents_
 - [forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon](forskrift-om-endring-i-forskrift-om-tilskudd-til-audiovisuell-produksjon.md) — Forskrift om endring i forskrift om tilskudd til audiovisuell produksjon
 - [forskrift-om-endring-i-forskrift-om-tilskudd-til-inkludering-av-barn-og-unge](forskrift-om-endring-i-forskrift-om-tilskudd-til-inkludering-av-barn-og-unge.md) — Forskrift om endring i forskrift om tilskudd til inkludering av barn og unge
 - [forskrift-om-endring-i-forskrift-om-tilskudd-til-veterinærreiser](forskrift-om-endring-i-forskrift-om-tilskudd-til-veterinærreiser.md) — Forskrift om endring i forskrift om tilskudd til veterinærreiser
+- [forskrift-om-endring-i-forskrift-om-tilsynsrådet-for-tvangsreturer-og-utlendingsinternatet](forskrift-om-endring-i-forskrift-om-tilsynsrådet-for-tvangsreturer-og-utlendingsinternatet.md) — Forskrift om endring i forskrift om tilsynsrådet for tvangsreturer og utlendingsinternatet
 - [forskrift-om-endring-i-forskrift-om-trafikktrygd-m-v](forskrift-om-endring-i-forskrift-om-trafikktrygd-m-v.md) — Forskrift om endring i forskrift om trafikktrygd m.v.
 - [forskrift-om-endring-i-forskrift-om-uføretrygd-fra-folketrygden](forskrift-om-endring-i-forskrift-om-uføretrygd-fra-folketrygden.md) — Forskrift om endring i forskrift om uføretrygd fra folketrygden
+- [forskrift-om-endring-i-forskrift-til-bokføringsloven](forskrift-om-endring-i-forskrift-til-bokføringsloven.md) — Forskrift om endring i forskrift til bokføringsloven
 - [forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-lån-til-små-og-mellomstore-bedrifter](forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-lån-til-små-og-mellomstore-bedrifter.md) — Forskrift om endring i forskrift til lov om statlig garantiordning for lån til små og mellomstore bedrifter
+- [forskrift-om-endring-i-forskrift-til-skatteforvaltningsloven](forskrift-om-endring-i-forskrift-til-skatteforvaltningsloven.md) — Forskrift om endring i forskrift til skatteforvaltningsloven
+- [forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomføring-mv-av-regnskapsloven-av-17-juli-1998-nr-56](forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomføring-mv-av-regnskapsloven-av-17-juli-1998-nr-56.md) — Forskrift om endring i forskrift til utfylling og gjennomføring mv. av regnskapsloven av 17. juli 1998 nr. 56
 - [forskrift-om-endring-i-forskrifter-på-finansmarkedsområdet](forskrift-om-endring-i-forskrifter-på-finansmarkedsområdet.md) — Forskrift om endring i forskrifter på finansmarkedsområdet
 - [forskrift-om-endring-i-midlertidig-forskrift-om-støtte-som-følge-av-ekstraordinære-utgifter-til-elektrisk-kraft-for-jordbruksforetak-veksthus-og-vanningslag](forskrift-om-endring-i-midlertidig-forskrift-om-støtte-som-følge-av-ekstraordinære-utgifter-til-elektrisk-kraft-for-jordbruksforetak-veksthus-og-vanningslag.md) — Forskrift om endring i midlertidig forskrift om støtte som følge av ekstraordinære utgifter til elektrisk kraft for jordbruksforetak, veksthus og vanningslag
 - [forskrift-om-endring-i-spesialistforskriften](forskrift-om-endring-i-spesialistforskriften.md) — Forskrift om endring i spesialistforskriften
@@ -2122,6 +2139,7 @@ _5325 current documents_
 - [forskrift-om-fastsetjing-av-fostringstilskot](forskrift-om-fastsetjing-av-fostringstilskot.md) — Forskrift om fastsetjing og endring av fostringstilskot
 - [forskrift-om-fastsetjing-av-medmorskap](forskrift-om-fastsetjing-av-medmorskap.md) — Forskrift om fastsetjing av medmorskap
 - [forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medlemmer-for-året-2026](forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medlemmer-for-året-2026.md) — Forskrift om fastsettelse av avgiftsgrunnlag og avgiftssatser i folketrygden for visse grupper medlemmer for året 2026
+- [forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medlemmer-for-året-2027](forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medlemmer-for-året-2027.md) — Forskrift om fastsettelse av avgiftsgrunnlag og avgiftssatser i folketrygden for visse grupper medlemmer for året 2027
 - [forskrift-om-fastsettelse-av-inntekt](forskrift-om-fastsettelse-av-inntekt.md) — Forskrift om Arbeids- og velferdsetatens kompetanse til å fastsette pensjonsgivende inntekt
 - [forskrift-om-fastsettelse-av-pensjonsgivende-inntekt](forskrift-om-fastsettelse-av-pensjonsgivende-inntekt.md) — Forskrift om fastsettelse av pensjonsgivende inntekt mv. for medlemmer med inntekt som ikke blir skattlagt av norske myndigheter
 - [forskrift-om-fastsettelse-av-tariffer-mv](forskrift-om-fastsettelse-av-tariffer-mv.md) — Forskrift om fastsettelse av tariffer mv. for bestemte innretninger
@@ -3228,6 +3246,7 @@ _5325 current documents_
 - [forskrift-om-overgangsregler-til-endr-i-offanskl-m-m](forskrift-om-overgangsregler-til-endr-i-offanskl-m-m.md) — Forskrift om overgangsregler for lov 11. mai 2012 nr. 25 om endringer i lov om offentlige anskaffelser og i kommuneloven (gjennomføring av EUs håndhevelsesdirektiv i norsk rett)
 - [forskrift-om-overgangsregler-til-endringer-i-lov-8-mars-2002-nr-4-om-barnetrygd-4-femte-ledd-og-11](forskrift-om-overgangsregler-til-endringer-i-lov-8-mars-2002-nr-4-om-barnetrygd-4-femte-ledd-og-11.md) — Forskrift om overgangsregler til endringer i lov 8. mars 2002 nr. 4 om barnetrygd (barnetrygdloven) § 4 femte ledd og § 11
 - [forskrift-om-overgangsregler-til-kryptoeiendelsloven](forskrift-om-overgangsregler-til-kryptoeiendelsloven.md) — Forskrift om overgangsregler til kryptoeiendelsloven
+- [forskrift-om-overgangsregler-til-lov-18-desember-2026-nr-79-om-endringer-i-regnskapsloven-mv](forskrift-om-overgangsregler-til-lov-18-desember-2026-nr-79-om-endringer-i-regnskapsloven-mv.md) — Forskrift om overgangsregler til lov 18. desember 2026 nr. 79 om endringer i regnskapsloven mv. (forenkling)
 - [forskrift-om-overgangsregler-til-lov-18-juni-2021-nr-97-om-barnevern](forskrift-om-overgangsregler-til-lov-18-juni-2021-nr-97-om-barnevern.md) — Forskrift om overgangsregler til lov 18. juni 2021 nr. 97 om barnevern (barnevernsloven)
 - [forskrift-om-overgangsregler-til-lov-20-juni-2025-nr-105-om-enhetsregisteret-og-lov-20-juni-2025-nr-106-om-foretaksregisteret](forskrift-om-overgangsregler-til-lov-20-juni-2025-nr-105-om-enhetsregisteret-og-lov-20-juni-2025-nr-106-om-foretaksregisteret.md) — Forskrift om overgangsregler til lov 20. juni 2025 nr. 105 om Enhetsregisteret og lov 20. juni 2025 nr. 106 om Foretaksregisteret
 - [forskrift-om-overgangsregler-til-lov-2005-74](forskrift-om-overgangsregler-til-lov-2005-74.md) — Forskrift om overgangsregler ved avviklingen av de særlige reglene om nettoligning av visse sameier i skatteloven § 10-40 annet ledd.
@@ -3696,6 +3715,7 @@ _5325 current documents_
 - [forskrift-om-statens-helsepersonellnemnd](forskrift-om-statens-helsepersonellnemnd.md) — Forskrift om Statens helsepersonellnemnd – organisering og saksbehandling.
 - [forskrift-om-statens-kunsterstipend-m-m](forskrift-om-statens-kunsterstipend-m-m.md) — Forskrift om statens stipend og garantiinntekter for kunstnere
 - [forskrift-om-statens-kunstnarstipend](forskrift-om-statens-kunstnarstipend.md) — Forskrift om Statens kunstnarstipend
+- [forskrift-om-statens-utlendingsinternat](forskrift-om-statens-utlendingsinternat.md) — Forskrift om statens utlendingsinternat
 - [forskrift-om-statistikk-over-sykefravær](forskrift-om-statistikk-over-sykefravær.md) — Forskrift om føring av statistikk over sykefravær og fravær ved barns sykdom.
 - [forskrift-om-statlige-fartsgrenser-på-sjøen](forskrift-om-statlige-fartsgrenser-på-sjøen.md) — Forskrift om statlige fartsgrenser på sjøen
 - [forskrift-om-statsbidrag-til-skytebaner](forskrift-om-statsbidrag-til-skytebaner.md) — Forskrifter for ytelse av statsbidrag til skytebaner.
@@ -4754,6 +4774,7 @@ _5325 current documents_
 - [overføring-av-myndighet-etter-bilansvarslova-17a](overføring-av-myndighet-etter-bilansvarslova-17a.md) — Overføring av myndighet etter bilansvarslova § 17a
 - [overføring-av-myndighet-etter-bygningsloven](overføring-av-myndighet-etter-bygningsloven.md) — Overføring av myndighet til Energidepartementet etter plan- og bygningsloven § 18 – statlig arealplan for rørledning m.v.
 - [overføring-av-myndighet-etter-forurensningsloven-85-fra-miljødirektoratet-til-landbruksdirektoratet-for-så-vidt-gjelder-behandling-av-klager-på-statsforvalterens-vedtak-etter-forskrift-om-lagring](overføring-av-myndighet-etter-forurensningsloven-85-fra-miljødirektoratet-til-landbruksdirektoratet-for-så-vidt-gjelder-behandling-av-klager-på-statsforvalterens-vedtak-etter-forskrift-om-lagring.md) — Overføring av myndighet etter forurensningsloven § 85 fra Miljødirektoratet til Landbruksdirektoratet for så vidt gjelder behandling av klager på statsforvalterens vedtak etter forskrift om lagring og bruk av gjødsel mv.
+- [overføring-av-myndighet-etter-forurensningsloven-begrenset-til-gjennomføring-og-håndheving-av-forskrift-om-fjerning-av-vrak-etter-reglene-i-nairobi-konvensjonen-fra-klima-og-miljødepartementet](overføring-av-myndighet-etter-forurensningsloven-begrenset-til-gjennomføring-og-håndheving-av-forskrift-om-fjerning-av-vrak-etter-reglene-i-nairobi-konvensjonen-fra-klima-og-miljødepartementet.md) — Overføring av myndighet etter forurensningsloven begrenset til gjennomføring og håndheving av forskrift om fjerning av vrak etter reglene i Nairobi-konvensjonen fra Klima- og miljødepartementet til Nærings- og fiskeridepartementet
 - [overføring-av-myndighet-etter-sjømannsloven](overføring-av-myndighet-etter-sjømannsloven.md) — Overføring av myndighet etter sjømannsloven og visse andre lover til Nærings- og handelsdepartementet. Overføring av myndighet etter en del forskrifter til Sjøfartsdirektoratet.
 - [overføring-av-myndighet-fra-aad-og-bfd-til-jd](overføring-av-myndighet-fra-aad-og-bfd-til-jd.md) — Overføring av myndighet fra Arbeids- og administrasjonsdepartementet og Barne- og familiedepartementet til Justis- og politidepartementet i forbindelse med etableringen av Direktoratet for samfunnssikkerhet og beredskap.
 - [overføring-av-myndighet-fra-nhd-til-bfd](overføring-av-myndighet-fra-nhd-til-bfd.md) — Overføring av myndighet fra Nærings- og handelsdepartementet til Barne- og familiedepartementet etter pakkereiseloven kapittel 11.
@@ -5015,6 +5036,7 @@ _5325 current documents_
 - [stortingets-skattevedtak-2026](stortingets-skattevedtak-2026.md) — Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2026 (Stortingets skattevedtak)
 - [stortingets-skattevedtak-2027](stortingets-skattevedtak-2027.md) — Stortingsvedtak om skatt av inntekt og formue mv. for inntektsåret 2027 (Stortingets skattevedtak)
 - [stortingsvedtak-om-avgift-av-kol-som-blir-utført-frå-svalbard-for-budsjetterminen-2026](stortingsvedtak-om-avgift-av-kol-som-blir-utført-frå-svalbard-for-budsjetterminen-2026.md) — Stortingsvedtak om avgift av kol som blir utført frå Svalbard, for budsjetterminen 2026
+- [stortingsvedtak-om-avgift-av-kol-som-blir-utført-frå-svalbard-for-budsjetterminen-2027](stortingsvedtak-om-avgift-av-kol-som-blir-utført-frå-svalbard-for-budsjetterminen-2027.md) — Stortingsvedtak om avgift av kol som blir utført frå Svalbard, for budsjetterminen 2027
 - [stortingsvedtak-om-avgift-på-alkohol-for-2026](stortingsvedtak-om-avgift-på-alkohol-for-2026.md) — Stortingsvedtak om avgift på alkohol for 2026
 - [stortingsvedtak-om-avgift-på-alkohol-for-2027](stortingsvedtak-om-avgift-på-alkohol-for-2027.md) — Stortingsvedtak om avgift på alkohol for 2027
 - [stortingsvedtak-om-avgift-på-avfallsforbrenning-for-2026](stortingsvedtak-om-avgift-på-avfallsforbrenning-for-2026.md) — Stortingsvedtak om avgift på avfallsforbrenning for 2026
@@ -5068,6 +5090,7 @@ _5325 current documents_
 - [stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2023](stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2023.md) — Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2023
 - [stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2024](stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2024.md) — Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2024
 - [stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2025](stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2025.md) — Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2025
+- [stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2027](stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2027.md) — Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2027
 - [stortingsvedtak-om-frekvens-og-nummeravgift-for-2026](stortingsvedtak-om-frekvens-og-nummeravgift-for-2026.md) — Stortingsvedtak om frekvens- og nummeravgift for 2026
 - [stortingsvedtak-om-frekvens-og-nummeravgift-for-2027](stortingsvedtak-om-frekvens-og-nummeravgift-for-2027.md) — Stortingsvedtak om frekvens- og nummeravgift for 2027
 - [stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser](stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser.md) — Stortingsvedtak om inntekter ved tildeling av tillatelser
@@ -5219,7 +5242,6 @@ _5325 current documents_
 - [vedtak-om-finansskatt-på-lønn-2019](vedtak-om-finansskatt-på-lønn-2019.md) — Stortingsvedtak om fastsettelse av finansskatt på lønn for 2019
 - [vedtak-om-finansskatt-på-lønn-2020](vedtak-om-finansskatt-på-lønn-2020.md) — Stortingsvedtak om fastsetting av finansskatt på lønn for 2020
 - [vedtak-om-finansskatt-på-lønn-2021](vedtak-om-finansskatt-på-lønn-2021.md) — Stortingsvedtak om fastsetting av finansskatt på lønn for 2021
-- [vedtak-om-formues-og-inntektsskatt-til-svalbard-2017](vedtak-om-formues-og-inntektsskatt-til-svalbard-2017.md) — Vedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2017
 - [vedtak-om-formues-og-inntektsskatt-til-svalbard-2020](vedtak-om-formues-og-inntektsskatt-til-svalbard-2020.md) — Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2020
 - [vedtak-om-formues-og-inntektsskatt-til-svalbard-2021](vedtak-om-formues-og-inntektsskatt-til-svalbard-2021.md) — Stortingsvedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2021
 - [vedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2018](vedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2018.md) — Vedtak om formues- og inntektsskatt til Svalbard for inntektsåret 2018

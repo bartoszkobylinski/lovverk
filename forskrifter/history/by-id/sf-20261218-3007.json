@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-3007",
+  "events": [
+    {
+      "commit": "df37213",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 10,
+      "path": "forskrifter/stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2027.md",
+      "subject": "add(forskrift): stortingsvedtak-om-formues-og-inntektsskatt-til-svalbard-for-inntektsåret-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

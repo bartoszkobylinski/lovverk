@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # parkeringsforskriften — Change history
 
-_4 events; doc_id `sf-20160318-0260`._
+_5 events; doc_id `sf-20160318-0260`._
+
+## 2026-12-23 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): parkeringsforskriften`
+Commit: `a09ef8c`.
 
 ## 2026-09-10 — Content updated
 Lines: +5 -5.

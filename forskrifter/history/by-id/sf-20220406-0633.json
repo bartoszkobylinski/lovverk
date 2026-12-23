@@ -2,6 +2,17 @@
   "doc_id": "sf-20220406-0633",
   "events": [
     {
+      "commit": "99b7288",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 15,
+      "lines_removed": 7,
+      "path": "forskrifter/dyreimportforskriften.md",
+      "subject": "update(forskrift): dyreimportforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "587a756",
       "date": "2026-12-17",
       "from_path": null,

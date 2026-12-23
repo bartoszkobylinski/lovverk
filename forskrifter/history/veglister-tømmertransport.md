@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # veglister-tømmertransport — Change history
 
-_11 events; doc_id `sf-20231024-1695`._
+_12 events; doc_id `sf-20231024-1695`._
+
+## 2026-12-23 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): veglister-tømmertransport`
+Commit: `391d6bf`.
 
 ## 2026-12-01 — Content updated
 Lines: +19 -19.

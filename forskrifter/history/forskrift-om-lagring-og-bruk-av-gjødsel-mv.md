@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-lagring-og-bruk-av-gjødsel-mv — Change history
 
-_8 events; doc_id `sf-20250129-0115`._
+_9 events; doc_id `sf-20250129-0115`._
+
+## 2026-12-23 — Content updated
+Lines: +68 -36.
+Subject: `update(forskrift): forskrift-om-lagring-og-bruk-av-gjødsel-mv`
+Commit: `b576feb`.
 
 ## 2026-11-25 — Content updated
 Lines: +2 -2.

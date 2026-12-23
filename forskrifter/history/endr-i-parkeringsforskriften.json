@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261216-3064",
+  "events": [
+    {
+      "commit": "076586c",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 39,
+      "lines_removed": 0,
+      "subject": "add(forskrift): endr-i-parkeringsforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-parkeringsforskriften"
+}

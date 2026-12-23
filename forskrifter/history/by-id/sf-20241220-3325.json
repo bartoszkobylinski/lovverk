@@ -1,0 +1,50 @@
+{
+  "doc_id": "sf-20241220-3325",
+  "events": [
+    {
+      "commit": "9b5d2f5",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-standarder-for-bærekraftsrapportering.md",
+      "subject": "update(forskrift): forskrift-om-standarder-for-bærekraftsrapportering",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-standarder-for-bærekraftsrapportering.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20241220-3325.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-standarder-for-bærekraftsrapportering.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/forskrift-om-standarder-for-bærekraftsrapportering.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20241220-3325.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

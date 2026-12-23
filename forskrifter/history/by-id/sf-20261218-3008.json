@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-3008",
+  "events": [
+    {
+      "commit": "fa5e425",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 8,
+      "path": "forskrifter/stortingsvedtak-om-avgift-av-kol-som-blir-utført-frå-svalbard-for-budsjetterminen-2027.md",
+      "subject": "add(forskrift): stortingsvedtak-om-avgift-av-kol-som-blir-utført-frå-svalbard-for-budsjetterminen-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

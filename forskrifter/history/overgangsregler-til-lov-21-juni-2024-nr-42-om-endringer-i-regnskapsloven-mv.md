@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # overgangsregler-til-lov-21-juni-2024-nr-42-om-endringer-i-regnskapsloven-mv — Change history
 
-_3 events; doc_id `sf-20241011-2477`._
+_4 events; doc_id `sf-20241011-2477`._
+
+## 2026-12-23 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): overgangsregler-til-lov-21-juni-2024-nr-42-om-endringer-i-regnskapsloven-mv`
+Commit: `6800afb`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

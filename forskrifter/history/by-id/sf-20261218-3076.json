@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-3076",
+  "events": [
+    {
+      "commit": "0fcb08e",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 71,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-til-skatteforvaltningsloven.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-til-skatteforvaltningsloven",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

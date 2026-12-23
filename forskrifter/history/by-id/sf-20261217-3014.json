@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261217-3014",
+  "events": [
+    {
+      "commit": "33883be",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 123,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medlemmer-for-året-2027.md",
+      "subject": "add(forskrift): forskrift-om-fastsettelse-av-avgiftsgrunnlag-og-avgiftssatser-i-folketrygden-for-visse-grupper-medlemmer-for-året-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

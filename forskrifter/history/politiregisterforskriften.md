@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # politiregisterforskriften — Change history
 
-_6 events; doc_id `sf-20130920-1097`._
+_7 events; doc_id `sf-20130920-1097`._
+
+## 2026-12-23 — Content updated
+Lines: +10 -10.
+Subject: `update(forskrift): politiregisterforskriften`
+Commit: `09f7d17`.
 
 ## 2026-12-22 — Content updated
 Lines: +12 -8.

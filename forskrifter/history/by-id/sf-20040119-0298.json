@@ -1,0 +1,105 @@
+{
+  "doc_id": "sf-20040119-0298",
+  "events": [
+    {
+      "commit": "a89da90",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/førerkortforskriften.md",
+      "subject": "update(forskrift): førerkortforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "7a72521",
+      "date": "2026-09-22",
+      "from_path": null,
+      "lines_added": 25,
+      "lines_removed": 19,
+      "path": "forskrifter/førerkortforskriften.md",
+      "subject": "update(forskrift): førerkortforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "8169985",
+      "date": "2026-07-21",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/førerkortforskriften.md",
+      "subject": "update(forskrift): førerkortforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "7279c7c",
+      "date": "2026-07-07",
+      "from_path": null,
+      "lines_added": 311,
+      "lines_removed": 84,
+      "path": "forskrifter/førerkortforskriften.md",
+      "subject": "update(forskrift): førerkortforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "00522ed",
+      "date": "2026-06-02",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 2,
+      "path": "forskrifter/førerkortforskriften.md",
+      "subject": "update(forskrift): førerkortforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "cc805ae",
+      "date": "2026-06-01",
+      "from_path": null,
+      "lines_added": 37,
+      "lines_removed": 11,
+      "path": "forskrifter/førerkortforskriften.md",
+      "subject": "update(forskrift): førerkortforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/førerkortforskriften.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20040119-0298.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/førerkortforskriften.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/førerkortforskriften.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 1663,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20040119-0298.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

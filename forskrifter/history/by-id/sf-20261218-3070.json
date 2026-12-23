@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-3070",
+  "events": [
+    {
+      "commit": "0866035",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 33,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-overgangsregler-til-lov-18-desember-2026-nr-79-om-endringer-i-regnskapsloven-mv.md",
+      "subject": "add(forskrift): forskrift-om-overgangsregler-til-lov-18-desember-2026-nr-79-om-endringer-i-regnskapsloven-mv",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-avgift-på-utslipp-av-co2 — Change history
 
-_3 events; doc_id `nl-19901221-072`._
+_4 events; doc_id `nl-19901221-072`._
+
+## 2026-12-23 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): lov-om-avgift-på-utslipp-av-co2`
+Commit: `4c46da7`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

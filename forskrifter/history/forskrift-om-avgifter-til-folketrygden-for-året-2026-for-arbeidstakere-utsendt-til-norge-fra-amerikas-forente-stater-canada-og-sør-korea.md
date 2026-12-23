@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-avgifter-til-folketrygden-for-året-2026-for-arbeidstakere-utsendt-til-norge-fra-amerikas-forente-stater-canada-og-sør-korea — Change history
 
-_3 events; doc_id `sf-20251219-2786`._
+_4 events; doc_id `sf-20251219-2786`._
+
+## 2026-12-23 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-avgifter-til-folketrygden-for-året-2026-for-arbeidstakere-utsendt-til-norge-fra-amerikas-forente-stater-canada-og-sør-korea`
+Commit: `cbc24fe`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

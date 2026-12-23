@@ -2,6 +2,16 @@
   "doc_id": "nl-20260619-046",
   "events": [
     {
+      "commit": "478091e",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(lov): endringslov-til-politiregisterloven-og-grenseloven-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "f618735",
       "date": "2026-12-19",
       "from_path": null,

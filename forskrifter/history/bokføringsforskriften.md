@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # bokføringsforskriften — Change history
 
-_4 events; doc_id `sf-20041201-1558`._
+_5 events; doc_id `sf-20041201-1558`._
+
+## 2026-12-23 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): bokføringsforskriften`
+Commit: `c9c67be`.
 
 ## 2026-10-01 — Content updated
 Lines: +17 -13.

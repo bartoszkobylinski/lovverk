@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # førerkortforskriften — Change history
 
-_8 events; doc_id `sf-20040119-0298`._
+_9 events; doc_id `sf-20040119-0298`._
+
+## 2026-12-23 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): førerkortforskriften`
+Commit: `a89da90`.
 
 ## 2026-09-22 — Content updated
 Lines: +25 -19.

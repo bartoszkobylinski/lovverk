@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # dyreimportforskriften — Change history
 
-_36 events; doc_id `sf-20220406-0633`._
+_37 events; doc_id `sf-20220406-0633`._
+
+## 2026-12-23 — Content updated
+Lines: +15 -7.
+Subject: `update(forskrift): dyreimportforskriften`
+Commit: `99b7288`.
 
 ## 2026-12-17 — Content updated
 Lines: +274 -135.

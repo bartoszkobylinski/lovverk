@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-lov-om-statens-pensjonsfond — Change history
 
-_4 events; doc_id `nl-20231220-104`._
+_5 events; doc_id `nl-20231220-104`._
+
+## 2026-12-23 — Content updated
+Lines: +6 -4.
+Subject: `update(lov): endringslov-til-lov-om-statens-pensjonsfond`
+Commit: `fa720dc`.
 
 ## 2026-10-13 — Content updated
 Lines: +3 -3.

@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261216-3002",
+  "events": [
+    {
+      "commit": "cb49bde",
+      "date": "2026-12-23",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "path": "forskrifter/endr-i-veglister-tømmertransport-2026.md",
+      "subject": "add(forskrift): endr-i-veglister-tømmertransport-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}
