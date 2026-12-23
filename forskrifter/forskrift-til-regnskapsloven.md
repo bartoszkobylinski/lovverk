@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2007-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "472cb3d4e2b9e7563eab59a041f10dcc22586376fdd820dcced23458d0d42b87"
+xml_hash: "f42b8d3580a331206bafabfee0c306998da552e30746a1c302f6d4c0f06d3b11"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-09T17:42:05.674472+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -275,7 +275,7 @@ Bestemmelsene i [§ 10-1-2](forskrift/2006-09-07-1062/§10-1-2) og [§ 10-1-3](f
 
 Bestemmelsene i [§ 10-1-2](forskrift/2006-09-07-1062/§10-1-2) og [§ 10-1-3](forskrift/2006-09-07-1062/§10-1-3) gjelder uavhengig av om virksomhet som nevnt i første ledd er unntatt fra skatteplikt til Norge i henhold til skatteavtale med annen stat.
 
-> Endret ved [forskrift 21 des 2007 nr. 1768](forskrift/2007-12-21-1768) (i kraft 1 jan 2008).
+> Endret ved [forskrift 21 des 2007 nr. 1768](forskrift/2007-12-21-1768) (i kraft 1 jan 2008). **Endres** ved forskrift [18 des 2026 nr. 3075](forskrift/2026-12-18-3075) (i kraft 1 jan 2027).
 
 ### § 10-1-2. Regnskapsplikt mv. for regnskapspliktige nevnt i § 10-1-1
 
