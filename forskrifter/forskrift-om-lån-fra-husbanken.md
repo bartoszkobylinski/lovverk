@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2020-01-01"
 last_change_in_force: "2025-02-17"
 last_updated: "2023-08-10"
-xml_hash: "cff45ff5ba11b79bf56b5b0550e6ee421a6beaaaf11e30baf6c4558e12a915ba"
+xml_hash: "b86f86a9aa1444ee6d5ba99f5e0cce7f1b8e79662881b4919ba1b38ed5930070"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -211,6 +211,8 @@ Lån kan gis til
 
 Startlån skal bidra til at personer med langvarige boligfinansieringsproblemer kan skaffe seg en egnet bolig og beholde den.
 
+> **Endres** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
 ### § 5-2. Hvem kan få startlån
 
 Husbanken gir lån til kommuner for videre utlån av startlån til enkeltpersoner.
@@ -218,6 +220,8 @@ Husbanken gir lån til kommuner for videre utlån av startlån til enkeltpersone
 Kommunen kan gi startlån til personer som ikke får lån eller tilstrekkelig lånebeløp i ordinære kredittinstitusjoner. Bestemmelsene i [kapittel 7](forskrift/2019-11-18-1546/kap7) og [8](forskrift/2019-11-18-1546/kap8) gjelder tilsvarende for kommunen med mindre annet er fastsatt.
 
 Søkeren må ha evne til å betjene lånet over tid og fortsatt ha nødvendige midler igjen til livsopphold.
+
+> **Endres** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
 
 ### § 5-3. Hva det kan gis lån til
 
@@ -231,6 +235,8 @@ Kommunen kan gi lån til
 Boligen skal være egnet for husstanden, nøktern og rimelig sammenliknet med prisnivået på stedet.
 
 Kommunen kan bruke startlånet til å fullfinansiere boligen eller som topplån der private eller Husbanken gir grunnfinansiering. Kommunen skal vurdere om samfinansiering kan oppnås.
+
+> **Endres** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
 
 ### § 5-4. Tildeling av startlån
 
@@ -247,6 +253,48 @@ Selv om vilkårene i første ledd ikke er oppfylt kan kommunen gi startlån i al
 4. lånet bidrar til bedre utnyttelse av kommunalt disponerte boliger.
 
 Departementet kan gi ytterligere føringer for tildeling av startlånet.
+
+> **Endres** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
+### § 5-5. Nedbetalingsvilkår
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
+### § 5-6. Virkemidler ved betalingsproblemer
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
+### § 5-7. Sikkerhet for lånet og dekning av tap
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
+### § 5-8. Beregning av renter og gebyrer
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
+### § 5-9. Over- og underkurs
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
+### § 5-10. Søknadsløsning og dokumentasjon
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
+### § 5-11. Forsøk
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
+### § 5-12. Klageadgang
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
+### § 5-13. Oppfølging, kontroll og rapportering
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
+
+### § 5-14. Veileder
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3016](forskrift/2026-12-18-3016) (i kraft 1 jan 2027).
 
 ## Kapittel 6. Lån til barnehager
 
