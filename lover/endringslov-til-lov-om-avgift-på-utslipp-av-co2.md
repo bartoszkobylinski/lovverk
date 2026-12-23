@@ -8,14 +8,14 @@ short_title: "Endringslov til lov om avgift på utslipp av CO2"
 language: "nb"
 ministry:
   - "Finansdepartementet"
-date_in_force: null
+date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "c6fa81fd2a54fce48916260c4b73ee820a8e2eddffdecaad9f3ff95c9ba558f5"
+xml_hash: "d98f9eedba2c7590ef09c51ca852ad93d60317fb0696994d8adb3f468b6ee16d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -28,6 +28,8 @@ eu_basis: []
 
 ## II
 
-Loven trer i kraft fra den tid Kongen bestemmer.
+Loven trer i kraft fra den tid[^1] Kongen bestemmer.
 
 > **Endres** ved lov [21 des 2026 nr. 101](lov/2026-12-21-101) (i kraft 1 jan 2027).
+
+1 Fra 1. januar 2027 iflg. [res. 21 des 2026 nr. 3083](forskrift/2026-12-21-3083).
