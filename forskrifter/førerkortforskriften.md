@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2004-03-01"
 last_change_in_force: "2026-07-17"
 last_updated: "2024-01-09"
-xml_hash: "d67e3a81114b5ae8e8b0b9b9e5831abd765145fdc7386aa3fdf7e3cf26550ebc"
+xml_hash: "057a88c908a0eddb821b0f0de46a1b0a337598c7c6a8fae190143048bbc7e101"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-22T09:14:53.774912+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1296,7 +1296,7 @@ Dersom optisk korreksjon (ved bruk av briller, kontaktlinser e.l.) er nødvendig
 
 I helt spesielle tilfeller, og etter uttalelse fra øyelege, kan det gis førerett i førerkortgruppe 1 selv om kravene til synsstyrke eller synsfelt ikke er oppfylt. Synsfunksjonen må ikke være ytterligere svekket på grunn av andre forhold. Kjørevurdering må være gjennomført etter anmodning fra statsforvalteren, og førerett må være anbefalt av Statens vegvesen.
 
-> Tilføyd ved [forskrift 13 juni 2016 nr. 655](forskrift/2016-06-13-655) (i kraft 1 okt 2016), endret ved [forskrifter 19 des 2019 nr. 2054](forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [4 juni 2021 nr. 1777](forskrift/2021-06-04-1777).
+> Tilføyd ved [forskrift 13 juni 2016 nr. 655](forskrift/2016-06-13-655) (i kraft 1 okt 2016), endret ved [forskrifter 19 des 2019 nr. 2054](forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [4 juni 2021 nr. 1777](forskrift/2021-06-04-1777). **Endres** ved forskrift [17 des 2026 nr. 3012](forskrift/2026-12-17-3012) (i kraft 15 jan 2027).
 
 ### § 12. Vurdering ved progressiv øyesykdom
 
