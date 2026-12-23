@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2011-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2022-01-01"
-xml_hash: "b6df3bbad2be6aa8ef8cbde8dd811bf576b5d062877194d800e94b015e3514f1"
+xml_hash: "c3446e50b7ee3dac2fe156a6f2bc7fe56d482bd310735d20c651c21f9460efa1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -160,6 +160,10 @@ Utstyr og sikkerhetssystemer i klassifiserte områder skal oppfylle krav til bru
 Utstyr og sikkerhetssystemer som skal være i drift under unormale situasjoner, der eksplosjonsfarlig atmosfære kan forekomme utenfor klassifiserte områder, skal oppfylle krav til minimum EPL Gc (sone 2) eller være plassert i beskyttede rom. Øvrig ikke-kritisk utstyr som utgjør en tennkilde, skal kobles ut automatisk ved gassdeteksjon, og med mulighet for manuell utkobling fra sentralt sted, i henhold til den anleggsspesifikke strategien for brann- og eksplosjonssikring.
 
 > Tilføyd ved [forskrift 16 des 2014 nr. 1753](forskrift/2014-12-16-1753) (i kraft 1 jan 2015), endret ved forskrift [17 des 2025 nr. 2638](forskrift/2025-12-17-2638) (i kraft 1 jan 2026).
+
+### § 10b. Industrielle IKT-systemer
+
+> **Tilføyes** ved forskrift [17 des 2026 nr. 3066](forskrift/2026-12-17-3066) (i kraft 1 jan 2027).
 
 ## Kapittel III. Utforming av områder, anlegg, systemer og utstyr
 
@@ -351,6 +355,8 @@ Landanlegg skal ha et nødavstengningssystem som kan hindre utvikling av fare- o
 Nødavstengningssystemet skal utformes slik at det går til eller forblir i en sikker tilstand dersom det oppstår en feil som kan hindre systemet i å virke. Nødavstengningssystemet skal ha en enkel og entydig kommandostruktur. Systemet skal kunne utløses manuelt fra utløsningsstasjoner som er plassert på strategiske steder på landanlegget. Fra det sentrale kontrollrommet skal det være mulig å manuelt aktivisere funksjoner som bringer landanlegget til en sikker tilstand ved svikt i de programmerbare delene av systemet.
 
 Det skal installeres nødavstengningsventiler som kan stanse hydrokarbon- og kjemikaliestrømmer til og fra landanlegget, og som isolerer brannområdene på landanlegget.
+
+> **Endres** ved forskrift [17 des 2026 nr. 3066](forskrift/2026-12-17-3066) (i kraft 1 jan 2027).
 
 ### § 33a. Kontroll- og overvåkingssystem
 
@@ -583,7 +589,7 @@ Det skal utarbeides en samlet plan for utføring av vedlikeholdsprogram og korri
 
 Det skal foreligge kriterier for setting av prioritet med tilhørende tidsfrister for utføring av de enkelte vedlikeholdsaktivitetene. Kriteriene skal ta hensyn til klassifiseringen som nevnt i [§ 59](forskrift/2010-04-29-612/§59).
 
-> Tilføyd ved forskrift [16 des 2020 nr. 2946](forskrift/2020-12-16-2946) (i kraft 1 jan 2021).
+> Tilføyd ved forskrift [16 des 2020 nr. 2946](forskrift/2020-12-16-2946) (i kraft 1 jan 2021). **Endres** ved forskrift [17 des 2026 nr. 3066](forskrift/2026-12-17-3066) (i kraft 1 jan 2027).
 
 ### § 59c. Vedlikeholdseffektivitet
 
