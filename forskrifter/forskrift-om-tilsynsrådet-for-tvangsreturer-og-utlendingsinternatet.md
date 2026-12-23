@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2023-01-01"
 last_change_in_force: "2026-06-26"
 last_updated: null
-xml_hash: "47c67a109b6651ba070283880d80d257dad3120431cd5372cec64f3e52127753"
+xml_hash: "853128e8e202fa0ac6b89f0d749137caeb785627840d3a6d624c905a49db13bc"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -31,6 +31,8 @@ Tilsynsrådet skal føre tilsyn med
 1. driften av Politiets utlendingsinternat og særskilt tilrettelagte innkvarteringssteder
 2. at behandlingen av utlendinger som oppholder seg på steder som nevnt i bokstav a er i samsvar med [utlendingsloven § 107](lov/2008-05-15-35/§107) og [utlendingsinternatforskriften](forskrift/2009-12-23-1890)
 3. tvangsreturer, jf. Europaparlaments- og rådsdirektiv [2008/115/EF artikkel 8](eu/32008l0115/a8) nummer 6, med unntak av retur av personer som nevnt i direktivet artikkel 2 nr. 2.
+
+> **Endres** ved forskrift [18 des 2026 nr. 3068](forskrift/2026-12-18-3068) (i kraft 1 jan 2027).
 
 ### § 2. Definisjoner og avgrensning
 
@@ -75,6 +77,8 @@ Politiet har ansvar for den praktiske tilretteleggingen for tilsynsrådets tilst
 Ved utgangen av hvert år sender tilsynsrådet årsmelding for tilsynet med tvangsreturer, Politiets utlendingsinternat og særskilt tilrettelagte innkvarteringssteder til Politiets utlendingsenhet. Tilsynsrådet kan også ta opp særskilte tema i egne meldinger. Meldingene videresendes Politidirektoratet sammen med uttalelse fra sjefen for Politiets utlendingsenhet. Tilsynsrådets årsmelding skal offentliggjøres.
 
 Tilsynsrådet skal i tillegg rapportere løpende fra tilsyn med tvangsreturer. Rapportene sendes Politiets utlendingsenhet.
+
+> **Endres** ved forskrift [18 des 2026 nr. 3068](forskrift/2026-12-18-3068) (i kraft 1 jan 2027).
 
 ## Kapittel 4. Gjennomføring av tilsyn
 
