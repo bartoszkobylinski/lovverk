@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2024-12-20"
 last_change_in_force: "2025-11-13"
 last_updated: null
-xml_hash: "51549b0d0b9291a3fcd28c3b41bbb301b0a7484404b6641f38575a87353eeea0"
+xml_hash: "9e6f13ab3cb811897d104768b05238da16e04ba102c36a060314c00b169a9c8b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -25,6 +25,8 @@ eu_basis: []
 ## § 1. Standarder for bærekraftsrapportering for store foretak og morforetak i store konsern
 
 Regnskapspliktige som er store foretak eller morforetak i store konsern, og som etter [regnskapsloven § 2-3](lov/1998-07-17-56/§2-3) skal innta bærekraftsrapportering i årsberetningen, skal utarbeide bærekraftsrapporteringen etter [regnskapsloven § 2-4](lov/1998-07-17-56/§2-4) og [§ 2-5](lov/1998-07-17-56/§2-5) i samsvar med vedlegg I og II til denne forskriften.
+
+> **Endres** ved forskrift [18 des 2026 nr. 3071](forskrift/2026-12-18-3071) (i kraft 1 jan 2027).
 
 ## § 2. Ikrafttredelse
 
