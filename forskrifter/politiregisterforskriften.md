@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2013-09-13"
 last_change_in_force: "2025-10-17"
 last_updated: "2021-09-06"
-xml_hash: "8f6119051bfa80f90c678e234b8efedbe610eb7a5775df4df2ed07d8adb66fd0"
+xml_hash: "2219c92fe458f6bc087e9d6e64002f1248cc00dff671e1f2b65bb29d477e50c0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -319,7 +319,7 @@ Før opplysninger utleveres i henhold til første ledd skal det foretas en nødv
 
 Vilkåret om å hindre at virksomhet blir utøvd på uforsvarlig måte vil særlig være oppfylt dersom samfunns- og sikkerhetsmessige hensyn tilsier det.
 
-> Endret ved forskrift [15 nov 2024 nr. 2786](forskrift/2024-11-15-2786). **Endres** ved forskrift [27 nov 2026 nr. 2508](forskrift/2026-11-27-2508) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 nov 2024 nr. 2786](forskrift/2024-11-15-2786). **Endres** ved forskrifter [27 nov 2026 nr. 2508](forskrift/2026-11-27-2508) (i kraft 1 jan 2027), [18 des 2026 nr. 2978](forskrift/2026-12-18-2978) (i kraft 1 jan 2027).
 
 ### § 9-7. Utlevering av opplysninger til private i deres interesse
 
@@ -3229,7 +3229,7 @@ Saksbehandlingsreglene i forskriften kapittel 11 kommer til anvendelse.
 
 Opplysninger om personer i registeret er alltid underlagt taushetsplikt etter [politiregisterloven § 23](lov/2010-05-28-16/§23) første ledd.
 
-> Endret ved [forskrift 4 des 2015 nr. 1398](forskrift/2015-12-04-1398) (i kraft 1 jan 2016), [29 april 2022 nr. 646](forskrift/2022-04-29-646) (i kraft 1 mai 2022).
+> Endret ved [forskrift 4 des 2015 nr. 1398](forskrift/2015-12-04-1398) (i kraft 1 jan 2016), [29 april 2022 nr. 646](forskrift/2022-04-29-646) (i kraft 1 mai 2022). **Endres** ved forskrift [18 des 2026 nr. 2978](forskrift/2026-12-18-2978) (i kraft 1 jan 2027).
 
 ### Informasjonsplikt og innsyn
 
@@ -3476,13 +3476,13 @@ Formålet med politiets utlendingsregister er å
 3. bidra til en hensiktsmessig og forsvarlig oppgaveløsning ved politiets utlendingsinternat, og
 4. sikre notoritet om forhold i nr. 2 og 3.
 
-> Endret ved [forskrift 20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014).
+> Endret ved [forskrift 20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014). **Endres** ved forskrift [18 des 2026 nr. 2978](forskrift/2026-12-18-2978) (i kraft 1 jan 2027).
 
 ### § 56-2. Hjemmelsgrunnlaget
 
 Det rettslige grunnlaget for politiets utlendingsregister er [politiregisterloven § 4](lov/2010-05-28-16/§4), jf. forskriften [§ 1-3](forskrift/2013-09-20-1097/§1-3) nr. 3, [utlendingsloven § 107](lov/2008-05-15-35/§107) syvende ledd og [utlendingsinternatforskriften § 14](forskrift/2009-12-23-1890/§14).
 
-> Endret ved [forskrift 20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014).
+> Endret ved [forskrift 20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014). **Endres** ved forskrift [18 des 2026 nr. 2978](forskrift/2026-12-18-2978) (i kraft 1 jan 2027).
 
 ### § 56-3. Behandlingsansvar
 
@@ -3516,7 +3516,7 @@ I tillegg til formål som nevnt i [§ 8-2](forskrift/2013-09-20-1097/§8-2) kan 
 
 Utover dette gjelder bestemmelsene i [politiregisterloven § 21](lov/2010-05-28-16/§21) første ledd og forskriften kapittel 8.
 
-> Endret ved [forskrift 20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014).
+> Endret ved [forskrift 20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014). **Endres** ved forskrift [18 des 2026 nr. 2978](forskrift/2026-12-18-2978) (i kraft 1 jan 2027).
 
 ### § 56-6. Utlevering
 
@@ -3524,7 +3524,7 @@ Utlevering av opplysninger fra politiets utlendingsregister kan i tillegg til sl
 
 Når politiet i egenskap av utlendingsmyndighet formidler opplysninger til utlendingsmyndighetene er dette ikke å anse som utlevering som nevnt i [politiregisterloven § 30](lov/2010-05-28-16/§30). Slik formidling kan skje ved elektronisk overføring.
 
-> Endret ved [forskrift 20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014).
+> Endret ved [forskrift 20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014). **Endres** ved forskrift [18 des 2026 nr. 2978](forskrift/2026-12-18-2978) (i kraft 1 jan 2027).
 
 ### Informasjonsplikt og innsyn
 
@@ -3566,7 +3566,7 @@ Sletting av opplysninger skal gjøres i samsvar med [§ 16-2](forskrift/2013-09-
 
 Saksbehandlingsreglene i [politiregisterloven § 54](lov/2010-05-28-16/§54) og forskriften [kapittel 17](forskrift/2013-09-20-1097/kap17) kommer til anvendelse.
 
-> Endret ved forskrifter [20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014), [18 juni 2021 nr. 1982](forskrift/2021-06-18-1982).
+> Endret ved forskrifter [20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014), [18 juni 2021 nr. 1982](forskrift/2021-06-18-1982). **Endres** ved forskrift [18 des 2026 nr. 2978](forskrift/2026-12-18-2978) (i kraft 1 jan 2027).
 
 ### Klageadgang
 
@@ -4952,7 +4952,7 @@ Følgende frister for sletting av opplysninger løper fra 1. juli 2014:
 3. Fristen i [§ 56-11](forskrift/2013-09-20-1097/§56-11) første ledd annen setning for sletting av opplysninger i politiets utlendingsregister
 4. Fristen i [§ 58-11](forskrift/2013-09-20-1097/§58-11) første og annet ledd for sletting av opplysninger som er registrert i forbindelse med gjennomføring av bekymringssamtaler.
 
-> Tilføyd ved [forskrift 27 sep 2013 nr. 1133](forskrift/2013-09-27-1133), endret ved forskrifter [13 des 2013 nr. 1450](forskrift/2013-12-13-1450), [20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014, tidligere § 75-5).
+> Tilføyd ved [forskrift 27 sep 2013 nr. 1133](forskrift/2013-09-27-1133), endret ved forskrifter [13 des 2013 nr. 1450](forskrift/2013-12-13-1450), [20 juni 2014 nr. 790](forskrift/2014-06-20-790) (i kraft 1 juli 2014, tidligere § 75-5). **Endres** ved forskrift [18 des 2026 nr. 2978](forskrift/2026-12-18-2978) (i kraft 1 jan 2027).
 
 ### § 86-6. (Opphevet)
 
