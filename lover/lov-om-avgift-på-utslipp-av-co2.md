@@ -11,18 +11,18 @@ ministry:
 date_in_force: "1990-12-21"
 last_change_in_force: "2024-04-01"
 last_updated: "2021-07-07"
-xml_hash: "b149021b9aaf93f87d3a6fc79d7507b4ffdcd43afba691967172716bca5a83ad"
+xml_hash: "91044b6575868cde5c4973e358ce0872488a724322b4a8c8ec0d9dc83be208d3"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
 
 # Lov om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen
 
-**Oppheves** ved lov [20 des 2023 nr. 96](lov/2023-12-20-96) (i kraft fra den tid Kongen bestemmer).
+**Oppheves** ved lov [20 des 2023 nr. 96](lov/2023-12-20-96) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3083](forskrift/2026-12-21-3083)).
 
 ## § 1.
 
