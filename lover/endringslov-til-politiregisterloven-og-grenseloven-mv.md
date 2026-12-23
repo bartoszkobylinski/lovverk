@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-07-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "8d0f04de9136c4eef5d3fb6438bd5ff7c79a99eb1fdb596ac75e6982171d0d13"
+xml_hash: "db60d8982048f0415ad2c42f05aeb7a8f1b717d40a8a07c204eb737becc12a16"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -87,4 +87,4 @@ I [lov 20. april 2018 nr. 8 om grensetilsyn og grensekontroll av personer](lov/2
 2. Kongen kan gi nærmere overgangsregler.
 
 1 Fra 1. juli 2026 for del II § 24b, del III, del IV § 18 og del V iflg. [res. 19 juni 2026 nr. 1283](forskrift/2026-06-19-1283).
-Fra 1. januar 2027 for del I, del II ([politiloven § 17 f](lov/1995-08-04-53/§17f)) og del IV ([politiregisterloven §§ 3](lov/2010-05-28-16/§3), [40](lov/2010-05-28-16/§40), [65a](lov/2010-05-28-16/§65a) og [69](lov/2010-05-28-16/§69)).
+Fra 1. januar 2027 for del I, del II ([politiloven § 17 f](lov/1995-08-04-53/§17f)) og del IV ([politiregisterloven §§ 3](lov/2010-05-28-16/§3), [40](lov/2010-05-28-16/§40), [65a](lov/2010-05-28-16/§65a) og [69](lov/2010-05-28-16/§69)) iflg. [res. 18 des 2026 nr. 3000](forskrift/2026-12-18-3000).
