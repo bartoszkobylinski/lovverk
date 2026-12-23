@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-01-01"
 last_change_in_force: "2026-10-08"
 last_updated: "2021-01-01"
-xml_hash: "855bdf297ffc9874dfb85850e74a869296187c551fd6d38e2f7398d4feb677b4"
+xml_hash: "c7abab49be55521da60e6527ca7db7f6870ba6e3f7dca5ed2ce578b6261fc4a1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-13T11:40:11.848780+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -260,6 +260,8 @@ Nemnda treffer avgjørelse skriftlig eller i fulltallig møte.
 
 (3) For øvrige skattearter avgir skattekontoret og Skattedirektoratet bindende forhåndsuttalelser. Skattedirektoratet kan gi utfyllende bestemmelser om hvilke anmodninger om bindende forhåndsuttalelse som skal behandles av skattekontorene, om saksbehandlingen og om organiseringen av ordningen mv. Skattedirektoratet skal normalt behandle anmodninger som gjelder kompliserte spørsmål og spørsmål av allmenn interesse eller prinsipiell betydning.
 
+> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+
 ### § 6-1-2. Hvem som kan fremsette anmodning om bindende forhåndsuttalelse
 
 (1) Enhver skattepliktig og bruker som har rett til fritak fra særavgift kan fremsette anmodning om bindende forhåndsuttalelse. Anmodningen kan være felles for flere saksforhold og flere skattepliktige (fellesanmodning).
@@ -271,6 +273,8 @@ Nemnda treffer avgjørelse skriftlig eller i fulltallig møte.
 (1) Anmodning om bindende forhåndsuttalelse om skatt på inntekt fra utvinning, behandling og rørledningstransport av petroleum i område som nevnt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1) skal sendes Oljeskattekontoret.
 
 (2) Andre anmodninger skal sendes skattekontoret. Fellesanmodninger, jf. [§ 6-1-2 første ledd](forskrift/2016-11-23-1360/§6-1-2/ledd/1), som omfatter skattepliktige som hører til forskjellige skattekontor, skal sendes Skattedirektoratet.
+
+> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 6-1-4. Anmodningens innhold mv.
 
@@ -336,6 +340,8 @@ Den myndighet som har avgitt en bindende forhåndsuttalelse kan rette rene skriv
 
 (4) Ved publisering skal forhåndsuttalelsene anonymiseres slik at taushetsplikten ikke brytes.
 
+> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+
 ### § 6-1-9. Virkningen av en bindende forhåndsuttalelse
 
 (1) Forhåndsuttalelsen er bare bindende dersom fastsetting i tråd med uttalelsen skjer i den skattemeldingen som omfatter den aktuelle disposisjon. Det må sannsynliggjøres at disposisjonen er identisk med den disposisjon forhåndsuttalelsen gjelder. Forhåndsuttalelsens bindende virkning inntrer bare dersom slik identitet kan konstateres. Beløpsmessige eller andre kvantitative forskjeller uten betydning for det avgjorte rettsspørsmål, ses det bort fra.
@@ -349,6 +355,8 @@ Den myndighet som har avgitt en bindende forhåndsuttalelse kan rette rene skriv
 ### § 6-1-10. Hvem som kan fremsette anmodning om bindende forhåndsuttalelse
 
 Skattepliktige som driver utvinning, behandling og rørledningstransport av petroleum i område som nevnt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1), kan fremsette anmodning om bindende forhåndsuttalelse om hva som skal medregnes som skattepliktig inntekt etter [petroleumsskatteloven § 5 første ledd](lov/1975-06-13-35/§5/ledd/1) ved realisasjon av naturgass.
+
+> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 6-1-11. Hvor anmodningen skal sendes
 
@@ -531,6 +539,8 @@ For utbetalinger mv. til personer som fast eller midlertidig oppholder seg i utl
    4. Lønn eller annen godtgjørelse for arbeid om bord på utenlandsk registrert skip befraktet av norsk rederi på bareboat basis, når mottakeren er bosatt i et annet nordisk land.
    5. Lønn eller annen godtgjørelse for arbeid om bord på skip registrert i Norsk Internasjonalt Skipsregister (NIS), når mottakeren er norsk statsborger, bosatt i et annet nordisk land eller statsborger i en EØS-stat.
 4. Det er likevel ikke opplysningsplikt for lønnsutbetalinger til personer bosatt utenfor Norden som er ansatt i hotell- og restaurantvirksomhet om bord på turistskip registrert i Norsk Internasjonalt Skipsregister (NIS).
+
+> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 7-2-8. Fritak fra og utvidelse av opplysningsplikten
 
@@ -2456,13 +2466,15 @@ Opplysninger om grunnlaget for fastsetting av skatt skal spesifiseres slik dette
 
 (3) Skattepliktige som er registrert i medhold av [særavgiftsloven](lov/1933-05-19-11) skal levere skattemelding for særavgifter elektronisk.
 
-> Endret ved forskrifter [22 aug 2017 nr. 1272](forskrift/2017-08-22-1272) (i kraft 1 okt 2017), [27 mai 2021 nr. 1664](forskrift/2021-05-27-1664) (i kraft 10 juni 2021), [15 jan 2024 nr. 66](forskrift/2024-01-15-66) (i kraft 1 jan 2024).
+> Endret ved forskrifter [22 aug 2017 nr. 1272](forskrift/2017-08-22-1272) (i kraft 1 okt 2017), [27 mai 2021 nr. 1664](forskrift/2021-05-27-1664) (i kraft 10 juni 2021), [15 jan 2024 nr. 66](forskrift/2024-01-15-66) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 8-1-3. Leveringssted for skattemeldinger mv. på papir
 
 Skattemeldinger mv. på papir skal leveres til den mottaksadresse som Skattedirektoratet bestemmer.
 
 ### § 8-2. Skattemelding for formues- og inntektsskatt, svalbardskatt og petroleumsskatt
+
+> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 8-2-1. Fritak fra å levere næringsspesifikasjon
 
@@ -2508,6 +2520,8 @@ Skattemeldinger mv. på papir skal leveres til den mottaksadresse som Skattedire
 
 (3) Deltaker i selskap som skal levere selskapsmelding mv. etter [skatteforvaltningsloven § 8-9](lov/2016-05-27-14/§8-9) har samme frist som selskapet.
 
+> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+
 ### § 8-2-4. Levering av skattemelding i skattleggingsperioden
 
 (1) Før et midlertidig opphold i landet opphører for skattepliktige etter [skatteloven § 2-3 første ledd bokstav d](lov/1999-03-26-14/§2-3/ledd/1/bokstav/d) og [annet ledd](lov/1999-03-26-14/§2-3/ledd/2), kan det leveres skattemelding med opplysninger om inntekt for inneværende skattleggingsperiode.
@@ -2524,6 +2538,8 @@ Skattemeldinger mv. på papir skal leveres til den mottaksadresse som Skattedire
 2. til regnskapsfører eller revisor som bistår næringsdrivende med utfylling av skattemeldingen, for en mindre andel av søkerens klienter. Søknaden må gjelde navngitte skattepliktige. Det kan ikke gis utsettelse lenger enn til 30. juni i skattefastsettingsåret.
 
 (2) Skattedirektoratet kan forlenge fristen etter [§ 8-2-3 første ledd](forskrift/2016-11-23-1360/§8-2-3/ledd/1), med inntil en måned for grupper av skattepliktige. Dette gjelder likevel ikke for skattepliktige som nevnt i [petroleumsskatteloven § 5 første ledd første punktum](lov/1975-06-13-35/§5/ledd/1/setning/1).
+
+> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 8-2-6. Søknad om fritak fra plikt til å levere skattemelding
 
@@ -2966,7 +2982,7 @@ Dokumentasjon i samsvar med [§ 8-11-4](forskrift/2016-11-23-1360/§8-11-4) til 
 
 (2) Uttrykket «andre foretak i Norge» i [skatteforvaltningsloven § 8-12 annet ledd](lov/2016-05-27-14/§8-12/ledd/2) omfatter også utenlandsk foretak som er skattepliktig til Norge etter [skatteloven § 2-3 første ledd](lov/1999-03-26-14/§2-3/ledd/1) eller [petroleumsskatteloven § 1](lov/1975-06-13-35/§1), jf. [§ 2](lov/1975-06-13-35/§2). Dersom det foreligger skatteavtale, skal skatteavtalens bestemmelse om etablering av fast driftssted være avgjørende.
 
-> Endret ved [forskrift 21 des 2016 nr. 1797](forskrift/2016-12-21-1797) (i kraft 1 jan 2017).
+> Endret ved [forskrift 21 des 2016 nr. 1797](forskrift/2016-12-21-1797) (i kraft 1 jan 2017). **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 8-12-2. Meldingens innhold
 
