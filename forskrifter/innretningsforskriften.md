@@ -13,11 +13,11 @@ ministry:
 date_in_force: "2011-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2020-12-23"
-xml_hash: "0676900ed39599a200d82564e4310a2b583b61f7e9411fe5aed59e525c64e60c"
+xml_hash: "db42481f53b5111a7af4409c8fbcd10e6187d938a8217e146b0d5741d41f78a0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -116,7 +116,7 @@ I denne forskriften menes med:
 23. funksjonslaster, laster som har sin årsak i fysisk eksistens, bruk og behandling av innretningen,
 24. naturlaster, laster som forårsakes av naturforhold.
 
-> Endret ved [forskrifter 16 des 2014 nr. 1754](forskrift/2014-12-16-1754) (i kraft 1 jan 2015), [26 april 2019 nr. 544](forskrift/2019-04-26-544) (i kraft 1 mai 2019), [19 des 2022 nr. 2442](forskrift/2022-12-19-2442) (i kraft 1 jan 2023), [17 des 2025 nr. 2643](forskrift/2025-12-17-2643) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 16 des 2014 nr. 1754](forskrift/2014-12-16-1754) (i kraft 1 jan 2015), [26 april 2019 nr. 544](forskrift/2019-04-26-544) (i kraft 1 mai 2019), [19 des 2022 nr. 2442](forskrift/2022-12-19-2442) (i kraft 1 jan 2023), [17 des 2025 nr. 2643](forskrift/2025-12-17-2643) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 3065](forskrift/2026-12-17-3065) (i kraft 1 jan 2027).
 
 ## Kap. II. Generelle bestemmelser
 
@@ -165,7 +165,7 @@ Området for oppbevaring av brannfarlig og eksplosiv vare skal utformes slik at 
 
 Innretninger med overflatekompletterte brønner uten borevæskeanlegg skal ha installert eller lagt til rette for pumpe- og væskekapasitet, som skal kunne kontrollere brønntrykket.
 
-> Endret ved [forskrifter 23 des 2013 nr. 1694](forskrift/2013-12-23-1694) (i kraft 1 jan 2014), [16 des 2014 nr. 1754](forskrift/2014-12-16-1754) (i kraft 1 jan 2015).
+> Endret ved [forskrifter 23 des 2013 nr. 1694](forskrift/2013-12-23-1694) (i kraft 1 jan 2014), [16 des 2014 nr. 1754](forskrift/2014-12-16-1754) (i kraft 1 jan 2015). **Endres** ved forskrift [17 des 2026 nr. 3065](forskrift/2026-12-17-3065) (i kraft 1 jan 2027).
 
 ### § 6. Utforming av enklere innretninger
 
@@ -238,6 +238,10 @@ Utstyr og sikkerhetssystemer i klassifiserte områder skal oppfylle krav til bru
 Utstyr og sikkerhetssystemer som skal være i drift under unormale situasjoner der eksplosjonsfarlig atmosfære kan forekomme utenfor klassifiserte områder, skal oppfylle krav til minimum EPL Gc (sone 2) eller være plassert i beskyttede rom. Øvrig ikke-kritisk utstyr som utgjør en tennkilde, skal kobles ut automatisk ved gassdeteksjon og med mulighet for manuell utkobling fra sentralt sted, i henhold til den innretningspesifikke strategien for brann- og eksplosjonssikring.
 
 > Tilføyd ved forskrift [16 des 2014 nr. 1754](forskrift/2014-12-16-1754) (i kraft 1 jan 2015), endret ved forskrifter [16 des 2020 nr. 2915](forskrift/2020-12-16-2915) (i kraft 1 jan 2021), [17 des 2025 nr. 2643](forskrift/2025-12-17-2643) (i kraft 1 jan 2026).
+
+### § 10b. Industrielle IKT-systemer
+
+> **Tilføyes** ved forskrift [17 des 2026 nr. 3065](forskrift/2026-12-17-3065) (i kraft 1 jan 2027).
 
 ### § 11. Laster, lastvirkninger og motstand
 
