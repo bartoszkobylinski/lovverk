@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2024-11-01"
 last_change_in_force: "2025-11-13"
 last_updated: null
-xml_hash: "17f12230bf282f6ccf2639badb9db0d4d316cb393a20c1b7da31ae21cd704ba8"
+xml_hash: "9977777e837ab45eb90ac91efa48fdb0092cf5df7c98dfc98ba34149870fb7c4"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -64,4 +64,4 @@ eu_basis: []
       2. store foretak som er mindre og ikke-komplekse finansforetak (jf. [finansforetaksloven § 1-5 ellevte ledd](lov/2015-04-10-17/§1-5/ledd/11)), egenforsikringsforetak eller egenforsikringsforetak for gjenforsikring.
 9. Overgangsreglene trer i kraft 1. november 2024.
 
-> Endret ved forskrifter [3 juli 2025 nr. 1420](forskrift/2025-07-03-1420), [13 nov 2025 nr. 2371](forskrift/2025-11-13-2371).
+> Endret ved forskrifter [3 juli 2025 nr. 1420](forskrift/2025-07-03-1420), [13 nov 2025 nr. 2371](forskrift/2025-11-13-2371). **Endres** ved forskrift [18 des 2026 nr. 3071](forskrift/2026-12-18-3071) (i kraft 1 jan 2027).
