@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-01-01"
 last_change_in_force: "2026-09-07"
 last_updated: "2021-12-09"
-xml_hash: "13f79e2924cd345d14d5637c36eb9e3d56eb391054766e82e40e947e956494e7"
+xml_hash: "87851aa4f47e8525df15ecabbf6fbd521e630c11031d4ba00b8a2a247956d6f6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-10T08:54:03.783383+00:00"
+retrieved_at: "2026-12-23T11:14:52.657581+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -400,7 +400,7 @@ Satsene reguleres hvert femte år i takt med endringer i konsumprisindeksen.
 
 Ved overtredelse av vilkårene for avgiftsparkering i over tre døgn skal kontrollsanksjonen settes til prisen for den parkeringstid som er benyttet i tillegg til det beløp som fremkommer i første til tredje ledd.
 
-> Endret ved forskrifter [8 des 2021 nr. 3424](forskrift/2021-12-08-3424) (i kraft 1 jan 2022), [24 nov 2023 nr. 1950](forskrift/2023-11-24-1950) (i kraft 4 des 2023).
+> Endret ved forskrifter [8 des 2021 nr. 3424](forskrift/2021-12-08-3424) (i kraft 1 jan 2022), [24 nov 2023 nr. 1950](forskrift/2023-11-24-1950) (i kraft 4 des 2023). **Endres** ved forskrift [16 des 2026 nr. 3064](forskrift/2026-12-16-3064) (i kraft 1 jan 2027).
 
 ### § 37. Betalingsansvar og kontrollsanksjonens lovlighet
 
