@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2002-01-01"
 last_change_in_force: "2026-01-14"
 last_updated: null
-xml_hash: "2bd58ecbb34aac6cd6fcc5ce3172003d33af3a13e669d6e62cb34dc605fb293e"
+xml_hash: "e7013b0fa2eeee8efaee8be04d9945b4c7253f2fdccaa3c36fcae15911691900"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-04-29T11:20:30.048320+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,7 +34,7 @@ Ved behandling av søknader om tillatelse til fiskepark etter [forskrift 7. nove
 
 Dersom kostnadene ved å behandle en søknad som nevnt i første ledd, i vesentlig grad overstiger gebyret for søknadsbehandlingen, kan Fiskeridirektoratet fastsette at søker skal betale gebyr som tilsvarer kostnadene ved å behandle søknaden, herunder kostnader ved innhenting av ekstern vurdering. Før det påløper kostnader som vil overstige det ordinære saksbehandlingsgebyret må Fiskeridirektoratet orientere søker om dette og søker må akseptere å betale kostnadene ved å få behandlet søknaden.
 
-> Endret ved [forskrifter 18 des 2009 nr. 1704](forskrift/2009-12-18-1704) (i kraft 1 jan 2010), [15 des 2014 nr. 1831](forskrift/2014-12-15-1831) (i kraft 1 jan 2015), [19 nov 2015 nr. 1350](forskrift/2015-11-19-1350), [29 des 2020 nr. 3177](forskrift/2020-12-29-3177) (i kraft 1 jan 2021), [31 jan 2023 nr. 116](forskrift/2023-01-31-116), [8 jan 2024 nr. 47](forskrift/2024-01-08-47), [6 jan 2026 nr. 11](forskrift/2026-01-06-11), [14 jan 2026 nr. 45](forskrift/2026-01-14-45).
+> Endret ved [forskrifter 18 des 2009 nr. 1704](forskrift/2009-12-18-1704) (i kraft 1 jan 2010), [15 des 2014 nr. 1831](forskrift/2014-12-15-1831) (i kraft 1 jan 2015), [19 nov 2015 nr. 1350](forskrift/2015-11-19-1350), [29 des 2020 nr. 3177](forskrift/2020-12-29-3177) (i kraft 1 jan 2021), [31 jan 2023 nr. 116](forskrift/2023-01-31-116), [8 jan 2024 nr. 47](forskrift/2024-01-08-47), [6 jan 2026 nr. 11](forskrift/2026-01-06-11), [14 jan 2026 nr. 45](forskrift/2026-01-14-45). **Endres** ved forskrift [14 des 2026 nr. 3085](forskrift/2026-12-14-3085) (i kraft 1 jan 2027).
 
 ## § 2a. (Opphevet)
 
