@@ -8,14 +8,14 @@ short_title: null
 language: "nb"
 ministry:
   - "Digitaliserings- og forvaltningsdepartementet"
-date_in_force: null
-last_change_in_force: null
+date_in_force: "2026-12-16"
+last_change_in_force: "2026-12-16"
 last_updated: null
-xml_hash: "5ec3256b24e3c461dd21e3d9d198cd58fadc03a86998ef15597c6684cd1d592e"
+xml_hash: "5373059b577318f39f71466c7140b82d4f0abe52154b1ef5139bcc6444c4f6f6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -171,4 +171,6 @@ Nasjonal kommunikasjonsmyndighet skal rapportere årlig til Digitaliserings- og 
 
 ### § 19. Ikrafttredelse
 
-Forskriften gjelder fra den tid departementet bestemmer.
+Forskriften gjelder fra den tid departementet bestemmer.[^1]
+
+1 Fra 16. desember 2026 jf. vedtak [16 des 2026 nr. 3082](forskrift/2026-12-16-3082).
