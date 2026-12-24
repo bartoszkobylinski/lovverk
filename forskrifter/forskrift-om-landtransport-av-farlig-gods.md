@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2009-07-01"
 last_change_in_force: "2025-06-27"
 last_updated: "2021-02-01"
-xml_hash: "1002f60737cd96d5a15a365c889913c1729ecfad031478c67039a63d0188d10c"
+xml_hash: "0e3f287d5c86ce815981d1ae3bac84e149016993884e559a35a57e9c5aeb21be"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -42,7 +42,7 @@ ADR og RID gjelder likevel ikke for:
 4. politiets transport av farlig gods ved kontroll og annen myndighetsutøvelse
 5. tollvesenets transport av farlig gods ved kontroll og annen myndighetsutøvelse.
 
-> Endret ved [forskrifter 14 nov 2016 nr. 1311](forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](forskrift/2018-11-22-1733) (i kraft 1 jan 2019).
+> Endret ved [forskrifter 14 nov 2016 nr. 1311](forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](forskrift/2018-11-22-1733) (i kraft 1 jan 2019). **Endres** ved forskrift [21 des 2026 nr. 3147](forskrift/2026-12-21-3147) (i kraft 1 jan 2027).
 
 ### § 3. Definisjoner
 
@@ -75,7 +75,7 @@ klasser:
 
 *Tom, ikke rengjort tank* – tank, inklusiv stasjonær tank, som inneholder mindre væske eller gass i væskefase enn 15 prosent av tankens volum, og maksimalt 1500 kg.
 
-> Endret ved [forskrifter 13 jan 2014 nr. 26](forskrift/2014-01-13-26), [14 nov 2016 nr. 1311](forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](forskrift/2018-11-22-1733) (i kraft 1 jan 2019).
+> Endret ved [forskrifter 13 jan 2014 nr. 26](forskrift/2014-01-13-26), [14 nov 2016 nr. 1311](forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](forskrift/2018-11-22-1733) (i kraft 1 jan 2019). **Endres** ved forskrift [21 des 2026 nr. 3147](forskrift/2026-12-21-3147) (i kraft 1 jan 2027).
 
 ## Kapittel 2 – Alminnelige bestemmelser
 
