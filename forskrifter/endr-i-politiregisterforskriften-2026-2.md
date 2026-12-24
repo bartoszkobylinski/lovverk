@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "7b2fa2f4d1183563597135229ff680035d7108c533417e6f64a35bb56ee7dc40"
+xml_hash: "108466acb8bb2d81b0afecbd09ca57500c13eba2cf297294f582bd4b189511b8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -26,7 +26,7 @@ eu_basis: []
 
 I [forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten](forskrift/2013-09-20-1097) gjøres følgende endringer:
 
-Ny § 1-5 skal lyde:
+Ny [§ 1-5](forskrift/2013-09-20-1097/§1-5) skal lyde:
 
 [§ 8-2 første ledd nr. 4](forskrift/2013-09-20-1097/§8-2/ledd/1/nummer/4) skal lyde:
 
