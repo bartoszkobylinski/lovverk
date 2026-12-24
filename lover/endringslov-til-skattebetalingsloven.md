@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "95efbe173d6db686e2fafe1c5f0b410d978cbb4cec477e5bec7ef6d88721ab2b"
+xml_hash: "9c756d829f1f4ab20aca52c0dfbd2f0a08f954bb9dc910c97a1f025fb476c779"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -38,11 +38,11 @@ I [lov 17. juni 2005 nr. 67 om betaling og innkreving av skatte- og avgiftskrav]
 
 [§ 4-2](lov/2005-06-17-67/§4-2) nytt femte ledd skal lyde:
 
-(5) Terminskatt på inntekt som nevnt i [skatteloven § 20-3](lov/1999-03-26-14/§20-3) utskrives etter bestemmelsene i kapittel 6a.
+(5) Terminskatt på inntekt som nevnt i [skatteloven § 20-3](lov/1999-03-26-14/§20-3) utskrives etter bestemmelsene i [kapittel 6a](lov/2005-06-17-67/kap6a).
 
 [§ 4-3 første punktum](lov/2005-06-17-67/§4-3/setning/1) skal lyde:
 
-[Forvaltningslovens](lov/1967-02-10) regler gjelder ikke for utskriving av forskuddstrekk og forskuddsskatt etter [kapitlene 4](lov/2005-06-17-67/kap4) til [6](lov/2005-06-17-67/kap6) og terminskatt etter kapittel 6a.
+[Forvaltningslovens](lov/1967-02-10) regler gjelder ikke for utskriving av forskuddstrekk og forskuddsskatt etter [kapitlene 4](lov/2005-06-17-67/kap4) til [6](lov/2005-06-17-67/kap6) og terminskatt etter [kapittel 6a](lov/2005-06-17-67/kap6a).
 
 [§ 4-4 første ledd](lov/2005-06-17-67/§4-4/ledd/1) skal lyde:
 
@@ -60,9 +60,9 @@ Arbeidsgiver som utbetaler lønn mv. til skattyter etter reglene i [skatteloven 
 
 [§ 5-17](lov/2005-06-17-67/§5-17) skal lyde:
 
-Overskrift til nytt kapittel 6a skal lyde:
+Overskrift til nytt [kapittel 6a](lov/2005-06-17-67/kap6a) skal lyde:
 
-Ny § 6a-1 skal lyde:
+Ny [§ 6a-1](lov/2005-06-17-67/§6a-1) skal lyde:
 
 [§ 7-1 første ledd](lov/2005-06-17-67/§7-1/ledd/1) skal lyde:
 
@@ -86,7 +86,7 @@ Annet ledd gjelder ikke utbetalinger etter skatteloven § 20-32.
 
 [§ 11-7 tredje ledd](lov/2005-06-17-67/§11-7/ledd/3) skal lyde:
 
-(3) Departementet kan i forskrift fastsette regler om renter når det på grunn av endringer i utskrevet terminskatt eller tilleggsinnbetalinger etter § 6a-1, er forskjell på innbetalingene av de fem første og de fem siste terminene.
+(3) Departementet kan i forskrift fastsette regler om renter når det på grunn av endringer i utskrevet terminskatt eller tilleggsinnbetalinger etter [§ 6a-1](lov/2005-06-17-67/§6a-1), er forskjell på innbetalingene av de fem første og de fem siste terminene.
 
 ## II
 
