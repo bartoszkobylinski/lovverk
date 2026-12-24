@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "6ba210a1a869eb6b549386920b720fc33872c59eb67fc7fd897c215c51118583"
+xml_hash: "19c203149bdaf66d576ddc60015599d5de1d6db04bd6bce56de70810a81bbe14"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-04T05:01:39.078044+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1249,9 +1249,9 @@ Ikke-registrerte som bruker SF6 i produksjon av SF6-holdige produkter, kan søke
 
 ### § 12-9-1. Avgiftsfritak for gass som omfattes av CO2-avgiften i petroleumsvirksomheten
 
-(1) Den som er registrert kan levere naturgass og LPG uten avgift. Det er et vilkår at bruker har gitt erklæring om at gassen er avgiftspliktig etter særavgiftsloven § 13-1. Erklæringen må inneholde opplysninger om hvilket anlegg gassen er levert til, samt mengde. Erklæringen kan gjelde i inntil ett år. Den som gir erklæringen, er ansvarlig for at opplysningene er riktige og fullstendige.
+(1) Den som er registrert kan levere naturgass og LPG uten avgift. Det er et vilkår at bruker har gitt erklæring om at gassen er avgiftspliktig etter [særavgiftsloven § 13-1](lov/2026-06-19-41/§13-1). Erklæringen må inneholde opplysninger om hvilket anlegg gassen er levert til, samt mengde. Erklæringen kan gjelde i inntil ett år. Den som gir erklæringen, er ansvarlig for at opplysningene er riktige og fullstendige.
 
-(2) For gass levert fra ikke-registrerte kan bruker søke skattemyndighetene om refusjon av avgift. Det er et vilkår for refusjon at gassen er avgiftspliktig etter særavgiftsloven § 13-1.
+(2) For gass levert fra ikke-registrerte kan bruker søke skattemyndighetene om refusjon av avgift. Det er et vilkår for refusjon at gassen er avgiftspliktig etter [særavgiftsloven § 13-1](lov/2026-06-19-41/§13-1).
 
 ### § 12-10-1. Avgiftsfritak ved folkerettslig avtale – diplomater mv.
 
