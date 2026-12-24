@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "1997-05-01"
-last_change_in_force: "2020-04-07"
+last_change_in_force: "2026-12-21"
 last_updated: null
-xml_hash: "83434245565e7a3ad20906aaba0e69163053df60bab8d93bdd0fc4c64204ef8b"
+xml_hash: "2d8ed7d3fa78cf7a23e1f9adf60648a0fe40d1d340c0b1fa2b5dafbeff0ba8f3"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -24,7 +24,7 @@ eu_basis: []
 
 ## § 1. Yrkessykdommer som skal likestilles med yrkesskade
 
-1. Sykdommer som skyldes forgiftning eller annen kjemisk påvirkning.
+1. Sykdommer som skyldes forgiftning eller annen kjemisk påvirkning, se også [§ 2](forskrift/1997-03-11-220/§2).
 2. Allergiske og idiosynkratiske hud- og lungesykdommer.
 3. Sykdommer som skyldes strålingsenergi.
 4. Nedsatt hørsel som skyldes larm fra maskiner, verktøy, prosesser og annet.
@@ -51,9 +51,15 @@ eu_basis: []
    3. under arbeid med dyr eller planter som lider av en infeksjon framkalt av vedkommende smittestoff, eller under arbeid med dyre- eller planteprodukter som er infisert av smittestoffet.
 9. Sykdommer etter vaksinasjon som har samband med yrket.
 
-> Endret ved [forskrifter 28 juli 1997 nr. 902](forskrift/1997-07-28-902), [7 april 2020 nr. 726](forskrift/2020-04-07-726) (med virkning fra 1 mars 2020).
+> Endret ved [forskrifter 28 juli 1997 nr. 902](forskrift/1997-07-28-902), [7 april 2020 nr. 726](forskrift/2020-04-07-726) (med virkning fra 1 mars 2020), [21 des 2026 nr. 3144](forskrift/2026-12-21-3144) (med virkning fra 1 jan 2027).
 
-## § 2. Klimasykdommer og epidemiske sykdommer som skal likestilles med yrkesskade
+## § 2. Visse kreftsykdommer som skal likestilles med yrkesskade i henhold til Stortingets vedtak 2. juni 2025 nr. 820
+
+Melanom hudkreft, mesoteliom i lungehinne, bukhinne eller annen lokasjon, non-Hodgkin lymfom, prostatakreft, testikkelkreft, tykktarmskreft og urinblærekreft i brann- og feieryrket.
+
+> Tilføyd ved forskrift [21 des 2026 nr. 3144](forskrift/2026-12-21-3144) (med virkning fra 1 jan 2027).
+
+## § 3. Klimasykdommer og epidemiske sykdommer som skal likestilles med yrkesskade
 
 1. Følger av kulde og lav temperatur under arbeid i ishavsstrøk.
 2. Følger av sterk varme og sol under arbeid i tropiske eller subtropiske strøk.
@@ -65,6 +71,10 @@ eu_basis: []
    - variola (kopper).
 4. Malaria.
 
-## § 3. Ikrafttredelse
+> Endret ved forskrift [21 des 2026 nr. 3144](forskrift/2026-12-21-3144) (med virkning fra 1 jan 2027, tidligere § 2).
+
+## § 4. Ikrafttredelse
 
 Forskriften trer i kraft den 1. mai 1997.
+
+> Endret ved forskrift [21 des 2026 nr. 3144](forskrift/2026-12-21-3144) (med virkning fra 1 jan 2027, tidligere § 3).
