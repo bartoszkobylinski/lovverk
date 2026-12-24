@@ -2,6 +2,16 @@
   "doc_id": "sf-20091015-1286",
   "events": [
     {
+      "commit": "0449ca1",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 8,
+      "subject": "update(forskrift): utlendingsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "fe9a949",
       "date": "2026-12-18",
       "from_path": null,

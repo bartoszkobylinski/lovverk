@@ -2,6 +2,17 @@
   "doc_id": "sf-20261218-2999",
   "events": [
     {
+      "commit": "aa67c4c",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/endr-i-politiregisterforskriften-2026-2.md",
+      "subject": "update(forskrift): endr-i-politiregisterforskriften-2026-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "b0ede86",
       "date": "2026-12-22",
       "from_path": null,

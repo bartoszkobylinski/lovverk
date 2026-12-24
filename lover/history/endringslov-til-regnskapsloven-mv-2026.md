@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-regnskapsloven-mv-2026 — Change history
 
-_1 events; doc_id `nl-20261218-079`._
+_2 events; doc_id `nl-20261218-079`._
+
+## 2026-12-24 — Content updated
+Lines: +12 -12.
+Subject: `update(lov): endringslov-til-regnskapsloven-mv-2026`
+Commit: `4464126`.
 
 ## 2026-12-19 — Added to corpus
 Lines: +283 -0.

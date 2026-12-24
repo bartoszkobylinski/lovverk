@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-risikostyring-og-internkontroll — Change history
 
-_3 events; doc_id `sf-20080922-1080`._
+_4 events; doc_id `sf-20080922-1080`._
+
+## 2026-12-24 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-risikostyring-og-internkontroll`
+Commit: `4bd5474`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

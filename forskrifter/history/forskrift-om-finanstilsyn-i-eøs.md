@@ -7,10 +7,20 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-finanstilsyn-i-eøs — Change history
 
-_2 events; doc_id `sf-19931228-1257`._
+_4 events; doc_id `sf-19931228-1257`._
+
+## 2026-12-24 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): forskrift-om-finanstilsyn-i-eøs`
+Commit: `9b1ebc7`.
+
+## 2026-04-29 — Content updated
+Lines: +2 -1.
+Subject: `migration: backfill eu_basis for 4523 documents`
+Commit: `3d499af`.
 
 ## 2026-04-27 — Filename renamed
-Renamed: `forskrifter/sf-19931228-1257.md` → `"forskrifter/forskrift-om-finanstilsyn-i-e\303\270s.md"`.
+Renamed: `forskrifter/sf-19931228-1257.md` → `forskrifter/forskrift-om-finanstilsyn-i-eøs.md`.
 Lines: +2 -1.
 Subject: `migration: rename 4522 documents to slug-based filenames`
 Commit: `3dddeca`.

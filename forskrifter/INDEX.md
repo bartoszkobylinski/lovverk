@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Sentrale forskrifter
 
-_5347 current documents_
+_5368 current documents_
 
 - [12-pax-forskriften](12-pax-forskriften.md) — Forskrift om fartøy under 24 meter som fører 12 eller færre passasjerer
 - [a-kriminformasjonsforskriften](a-kriminformasjonsforskriften.md) — Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)
@@ -1228,6 +1228,7 @@ _5347 current documents_
 - [delegeringsinstruks-mlfm](delegeringsinstruks-mlfm.md) — Delegering av militær luftfartsmyndighet fra forsvarssjefen til sjef Luftforsvaret
 - [delt-ikrafts-av-lov-2019-48-endr-i-straffeloven-og-straffeprosessloven-mv-skyldevne-samfunnsvern-og-sakkyndighet-overgangsbestemmelser](delt-ikrafts-av-lov-2019-48-endr-i-straffeloven-og-straffeprosessloven-mv-skyldevne-samfunnsvern-og-sakkyndighet-overgangsbestemmelser.md) — Delt ikraftsetting av lov 21. juni 2019 nr. 48 om endringer i straffeloven og straffeprosessloven mv. (skyldevne, samfunnsvern og sakkyndighet). Overgangsbestemmelser
 - [deltakerforskriften](deltakerforskriften.md) — Forskrift om adgang til å delta i kystfartøygruppens fiske og enkelte andre fiskerier i 2026
+- [deltakerforskriften-2027](deltakerforskriften-2027.md) — Forskrift om adgang til å delta i kystfartøygruppens fiske og enkelte andre fiskerier i 2027 (deltakerforskriften)
 - [delv-ikrafttr-av-endr-i-rettergangslovene](delv-ikrafttr-av-endr-i-rettergangslovene.md) — Delvis ikrafttredelse av lov 11. juni 1993 nr. 83 om endringer i rettergangslovgivningen m m med nærmere overgangsregler.
 - [delv-ikrafttr-av-lov-1996-61-sjøl](delv-ikrafttr-av-lov-1996-61-sjøl.md) — Delvis ikrafttredelse av lov 2. august 1996 nr. 61 om endringer i sjøloven mm (berging og særregler for innenriks stykkgodstransport).
 - [delv-ikrafttr-industrielt-rettsvern](delv-ikrafttr-industrielt-rettsvern.md) — Delvis ikrafttredelse av lov 22. desember 1995 nr. 82 om endringer i lovgivningen om industrielt rettsvern.
@@ -1290,6 +1291,7 @@ _5347 current documents_
 - [endr-i-crr-crd-forskriften](endr-i-crr-crd-forskriften.md) — Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (IRB-gulv for risikovekting av eiendomslån)
 - [endr-i-crr-crd-forskriften-2026](endr-i-crr-crd-forskriften-2026.md) — Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket
 - [endr-i-crr-crd-forskriften-2026-12-16](endr-i-crr-crd-forskriften-2026-12-16.md) — Forskrift om endring i forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket (CRR/CRD-forskriften)
+- [endr-i-deklareringsforskriften](endr-i-deklareringsforskriften.md) — Forskrift om endring i deklareringsforskriften (indeksregulering av gebyrsatser)
 - [endr-i-delvis-ikrafts-av-lov-2005-101](endr-i-delvis-ikrafts-av-lov-2005-101.md) — Vedtak om endring i delvis ikraftsetting av lov 17. juni 2005 nr. 101 om eigedomsregistrering (matrikkellova)
 - [endr-i-departementsstruktur-og-ansvarsfordeling](endr-i-departementsstruktur-og-ansvarsfordeling.md) — Endring i departementsstrukturen og i ansvarsfordelingen mellom departementene
 - [endr-i-departementsstrukturen-og-ansvarsfordeling](endr-i-departementsstrukturen-og-ansvarsfordeling.md) — Endringer i departementsstrukturen og i ansvarsfordelingen mellom departementer
@@ -1322,6 +1324,7 @@ _5347 current documents_
 - [endr-i-førerkortforskriften](endr-i-førerkortforskriften.md) — Forskrift om endring i forskrift om førerkort m.m. (førerkortforskriften)
 - [endr-i-førerkortforskriften-2026](endr-i-førerkortforskriften-2026.md) — Forskrift om endring i forskrift om førerkort (førerkortforskriften)
 - [endr-i-høstingsforskriften](endr-i-høstingsforskriften.md) — Forskrift om endring i forskrift om gjennomføring av fiske, fangst og høsting av viltlevende marine ressurser
+- [endr-i-høstingsforskriften-2026](endr-i-høstingsforskriften-2026.md) — Forskrift om endring i forskrift om gjennomføring av fiske, fangst og høsting av viltlevende marine ressurser
 - [endr-i-ikrafttredelse-av-lov-2012-5](endr-i-ikrafttredelse-av-lov-2012-5.md) — Vedtak om endring i vedtak 20. januar 2012 nr. 37 om ikrafttredelse av lov 20. januar 2012 nr. 5 om endringer i utlendingsloven m.m. (høring av barn mv.)
 - [endr-i-innkrevingsforskriften](endr-i-innkrevingsforskriften.md) — Forskrift om endring i innkrevingsforskriften
 - [endr-i-innretningsforskriften](endr-i-innretningsforskriften.md) — Forskrift om endring i forskrift om utforming og utrustning av innretninger med mer i petroleumsvirksomheten (innretningsforskriften)
@@ -1336,12 +1339,14 @@ _5347 current documents_
 - [endr-i-merverdiavgiftsforskriften](endr-i-merverdiavgiftsforskriften.md) — Forskrift om endring i merverdiavgiftsforskriften
 - [endr-i-merverdiavgiftsforskriften-2026](endr-i-merverdiavgiftsforskriften-2026.md) — Forskrift om endring i merverdiavgiftsforskriften
 - [endr-i-merverdiavgiftsforskriften-2026-12-15](endr-i-merverdiavgiftsforskriften-2026-12-15.md) — Forskrift om endring i merverdiavgiftsforskriften
+- [endr-i-midlertidigforskriften](endr-i-midlertidigforskriften.md) — Forskrift om endring i forskrift om midlertidig bruk av utenlandsregistrert motorvogn (midlertidigforskriften)
 - [endr-i-naturgassforskriften](endr-i-naturgassforskriften.md) — Forskrift om endring i forskrift til lov om felles regler for det indre marked for naturgass (naturgassforskriften)
 - [endr-i-nettinntektsforskriften](endr-i-nettinntektsforskriften.md) — Forskrift om endring i forskrift om strømnettselskapenes inntekter (nettinntektsforskriften)
 - [endr-i-opptaksforskrifta](endr-i-opptaksforskrifta.md) — Forskrift om endring i forskrift om opptak til høgare utdanning
 - [endr-i-parkeringsforskriften](endr-i-parkeringsforskriften.md) — Forskrift om endring i forskrift om vilkårsparkering for allmennheten og håndheving av private parkeringsreguleringer (parkeringsforskriften)
 - [endr-i-pasientreiseforskriften](endr-i-pasientreiseforskriften.md) — Forskrift om endring i forskrift om pasienters, ledsageres og pårørendes rett til dekning av utgifter ved reise til helsetjenester (pasientreiseforskriften)
 - [endr-i-pasientreiseforskriften-2026](endr-i-pasientreiseforskriften-2026.md) — Forskrift om endring i forskrift om pasienters, ledsageres og pårørendes rett til dekning av utgifter ved reise til helsetjenester (pasientreiseforskriften)
+- [endr-i-pass-og-id-kortforskriften](endr-i-pass-og-id-kortforskriften.md) — Forskrift om endring i forskrift om pass og nasjonalt ID-kort (pass- og ID-kortforskriften)
 - [endr-i-personopplysningsforskriften](endr-i-personopplysningsforskriften.md) — Forskrift om endringer i personopplysningsforskriften
 - [endr-i-poliklinikkforskriften-2026](endr-i-poliklinikkforskriften-2026.md) — Forskrift om endring i forskrift om godtgjørelse for å yte poliklinisk helsehjelp i spesialisthelsetjenesten (poliklinikkforskriften)
 - [endr-i-politiregisterforskriften](endr-i-politiregisterforskriften.md) — Forskrift om endring i forskrift 20. september 2013 nr. 1097 om behandling av opplysninger i politiet og påtalemyndigheten
@@ -1567,6 +1572,7 @@ _5347 current documents_
 - [forskrift-for-graden-doctor-philosophiae-ved-norges-miljø-og-biovitenskapelige-universitet](forskrift-for-graden-doctor-philosophiae-ved-norges-miljø-og-biovitenskapelige-universitet.md) — Forskrift for graden doctor philosophiae (dr.philos.) ved Norges miljø- og biovitenskapelige universitet
 - [forskrift-for-graden-doctor-philosophiae-ved-norges-teknisk-naturvitenskapelige-universitet](forskrift-for-graden-doctor-philosophiae-ved-norges-teknisk-naturvitenskapelige-universitet.md) — Forskrift for graden doctor philosophiae (dr.philos.) ved Norges teknisk-naturvitenskapelige universitet (NTNU)
 - [forskrift-for-graden-doctor-philosophiae-ved-universitetet-i-bergen](forskrift-for-graden-doctor-philosophiae-ved-universitetet-i-bergen.md) — Forskrift for graden doctor philosophiae (dr.philos.) ved Universitetet i Bergen
+- [forskrift-for-graden-doctor-philosophiae-ved-universitetet-i-oslo](forskrift-for-graden-doctor-philosophiae-ved-universitetet-i-oslo.md) — Forskrift for graden doctor philosophiae (dr.philos.) ved Universitetet i Oslo
 - [forskrift-for-graden-doctor-philosophiae-ved-vid-vitenskapelige-høgskole](forskrift-for-graden-doctor-philosophiae-ved-vid-vitenskapelige-høgskole.md) — Forskrift for graden doctor philosophiae (dr.philos.) ved VID vitenskapelige høgskole
 - [forskrift-for-graden-dr-philos-ved-mf-vitenskapelig-høyskole](forskrift-for-graden-dr-philos-ved-mf-vitenskapelig-høyskole.md) — Forskrift for graden dr.philos. ved MF vitenskapelig høyskole
 - [forskrift-for-graden-dr-philos-ved-universitetet-i-stavanger](forskrift-for-graden-dr-philos-ved-universitetet-i-stavanger.md) — Forskrift for graden dr.philos. ved Universitetet i Stavanger
@@ -1585,6 +1591,7 @@ _5347 current documents_
 - [forskrift-for-graden-philosophiae-doctor-ved-norges-handelshøyskole](forskrift-for-graden-philosophiae-doctor-ved-norges-handelshøyskole.md) — Forskrift for graden philosophiae doctor (ph.d.) ved Norges Handelshøyskole
 - [forskrift-for-graden-philosophiae-doctor-ved-norges-miljø-og-biovitenskapelige-universitet](forskrift-for-graden-philosophiae-doctor-ved-norges-miljø-og-biovitenskapelige-universitet.md) — Forskrift for graden philosophiae doctor (ph.d.) ved Norges miljø- og biovitenskapelige universitet
 - [forskrift-for-graden-philosophiae-doctor-ved-universitetet-i-bergen](forskrift-for-graden-philosophiae-doctor-ved-universitetet-i-bergen.md) — Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Bergen
+- [forskrift-for-graden-philosophiae-doctor-ved-universitetet-i-oslo](forskrift-for-graden-philosophiae-doctor-ved-universitetet-i-oslo.md) — Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Oslo
 - [forskrift-for-graden-philosophiae-doctor-ved-universitetet-i-stavanger](forskrift-for-graden-philosophiae-doctor-ved-universitetet-i-stavanger.md) — Forskrift for graden philosophiae doctor (ph.d.) ved Universitetet i Stavanger
 - [forskrift-for-gradene-philosophiae-doctor-og-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ved-norges-teknisk-naturvitenskapelige-universitet](forskrift-for-gradene-philosophiae-doctor-og-philosophiae-doctor-i-kunstnerisk-utviklingsarbeid-ved-norges-teknisk-naturvitenskapelige-universitet.md) — Forskrift for gradene philosophiae doctor (ph.d.) og philosophiae doctor i kunstnerisk utviklingsarbeid (ph.d. i kunstnerisk utviklingsarbeid) ved Norges teknisk-naturvitenskapelige universitet (NTNU)
 - [forskrift-for-implementering-av-rådsforordning-2020-699-av-25-mai-2020-om-midlertidige-tiltak-med-hensyn-til-generalforsamlinger-i-europeiske-allmennaksjeselskaper-og-europeiske-samvirkeforetak](forskrift-for-implementering-av-rådsforordning-2020-699-av-25-mai-2020-om-midlertidige-tiltak-med-hensyn-til-generalforsamlinger-i-europeiske-allmennaksjeselskaper-og-europeiske-samvirkeforetak.md) — Forskrift for implementering av rådsforordning (EU) 2020/699 av 25. mai 2020 om midlertidige tiltak med hensyn til generalforsamlinger i europeiske allmennaksjeselskaper (SE-selskaper) og europeiske samvirkeforetak (SCE-foretak)
@@ -2004,9 +2011,11 @@ _5347 current documents_
 - [forskrift-om-endring-i-forskrift-om-elsertifikater](forskrift-om-endring-i-forskrift-om-elsertifikater.md) — Forskrift om endring i forskrift om elsertifikater
 - [forskrift-om-endring-i-forskrift-om-fartsskriververksteder](forskrift-om-endring-i-forskrift-om-fartsskriververksteder.md) — Forskrift om endring i forskrift om fartsskriververksteder
 - [forskrift-om-endring-i-forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbeløp](forskrift-om-endring-i-forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbeløp.md) — Forskrift om endring i forskrift om fastsettelse av utleggstrekk og fordeling av trekkbeløp
+- [forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav-og-gjennomføring-av-crr-crd-regelverket-mv](forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav-og-gjennomføring-av-crr-crd-regelverket-mv.md) — Forskrift om endring i forskrift om finansforetak og finanskonsern og forskrift om kapitalkrav og gjennomføring av CRR/CRD-regelverket mv.
 - [forskrift-om-endring-i-forskrift-om-fiske-etter-anadrome-laksefisk-i-sjøen](forskrift-om-endring-i-forskrift-om-fiske-etter-anadrome-laksefisk-i-sjøen.md) — Forskrift om endring i forskrift om fiske etter anadrome laksefisk i sjøen
 - [forskrift-om-endring-i-forskrift-om-fosterhjem](forskrift-om-endring-i-forskrift-om-fosterhjem.md) — Forskrift om endring i forskrift om fosterhjem
 - [forskrift-om-endring-i-forskrift-om-fulltidsstudiene-ved-norges-handelshøyskole-nhh-2026](forskrift-om-endring-i-forskrift-om-fulltidsstudiene-ved-norges-handelshøyskole-nhh-2026.md) — Forskrift om endring i forskrift om fulltidsstudiene ved Norges Handelshøyskole, NHH
+- [forskrift-om-endring-i-forskrift-om-gebyr-og-avgift-i-forbindelse-med-akvakulturvirksomhet](forskrift-om-endring-i-forskrift-om-gebyr-og-avgift-i-forbindelse-med-akvakulturvirksomhet.md) — Forskrift om endring i forskrift om gebyr og avgift i forbindelse med akvakulturvirksomhet
 - [forskrift-om-endring-i-forskrift-om-gebyr-på-tjenester-utført-på-statens-vegvesen-på-trafikant-og-kjøretøyområdet](forskrift-om-endring-i-forskrift-om-gebyr-på-tjenester-utført-på-statens-vegvesen-på-trafikant-og-kjøretøyområdet.md) — Forskrift om endring i forskrift om gebyr på tjenester utført på Statens vegvesen på trafikant- og kjøretøyområdet
 - [forskrift-om-endring-i-forskrift-om-gebyr-på-uforsikret-motorvogn-mv](forskrift-om-endring-i-forskrift-om-gebyr-på-uforsikret-motorvogn-mv.md) — Forskrift om endring i forskrift om gebyr på uforsikret motorvogn mv.
 - [forskrift-om-endring-i-forskrift-om-godkjenning-for-utdanningsstøtte-i-norge](forskrift-om-endring-i-forskrift-om-godkjenning-for-utdanningsstøtte-i-norge.md) — Forskrift om endring i forskrift om godkjenning for utdanningsstøtte i Norge
@@ -2021,7 +2030,9 @@ _5347 current documents_
 - [forskrift-om-endring-i-forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode](forskrift-om-endring-i-forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode.md) — Forskrift om endring i forskrift om kompensasjon for frivillig redusert verpeperiode
 - [forskrift-om-endring-i-forskrift-om-konkursregisteret-og-om-kunngjøringer-etter-konkursloven](forskrift-om-endring-i-forskrift-om-konkursregisteret-og-om-kunngjøringer-etter-konkursloven.md) — Forskrift om endring i forskrift om konkursregisteret og om kunngjøringer etter konkursloven
 - [forskrift-om-endring-i-forskrift-om-kontroll-av-kjøretøy-langs-veg](forskrift-om-endring-i-forskrift-om-kontroll-av-kjøretøy-langs-veg.md) — Forskrift om endring i forskrift om kontroll av kjøretøy langs veg
+- [forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmålere](forskrift-om-endring-i-forskrift-om-krav-til-elektrisitetsmålere.md) — Forskrift om endring i forskrift om krav til elektrisitetsmålere
 - [forskrift-om-endring-i-forskrift-om-kvoteordningen-for-melk](forskrift-om-endring-i-forskrift-om-kvoteordningen-for-melk.md) — Forskrift om endring i forskrift om kvoteordningen for melk
+- [forskrift-om-endring-i-forskrift-om-landtransport-av-farlig-gods](forskrift-om-endring-i-forskrift-om-landtransport-av-farlig-gods.md) — Forskrift om endring i forskrift om landtransport av farlig gods
 - [forskrift-om-endring-i-forskrift-om-luftromsorganisering](forskrift-om-endring-i-forskrift-om-luftromsorganisering.md) — Forskrift om endring i forskrift om luftromsorganisering
 - [forskrift-om-endring-i-forskrift-om-lufttrafikkregler-og-operative-prosedyrer](forskrift-om-endring-i-forskrift-om-lufttrafikkregler-og-operative-prosedyrer.md) — Forskrift om endring i forskrift om lufttrafikkregler og operative prosedyrer
 - [forskrift-om-endring-i-forskrift-om-lån-fra-husbanken](forskrift-om-endring-i-forskrift-om-lån-fra-husbanken.md) — Forskrift om endring i forskrift om lån fra Husbanken
@@ -2032,12 +2043,14 @@ _5347 current documents_
 - [forskrift-om-endring-i-forskrift-om-norgespris-og-strømstønad-til-husholdninger-som-bruker-fjernvarme](forskrift-om-endring-i-forskrift-om-norgespris-og-strømstønad-til-husholdninger-som-bruker-fjernvarme.md) — Forskrift om endring i forskrift om Norgespris og strømstønad til husholdninger som bruker fjernvarme
 - [forskrift-om-endring-i-forskrift-om-offentlige-kontrollprogrammer-for-rester-av-plantevernmidler-i-næringsmidler-og-f-rvarer-og-forskrift-om-rester-av-plantevernmidler-i-næringsmidler-og-f-rvarer](forskrift-om-endring-i-forskrift-om-offentlige-kontrollprogrammer-for-rester-av-plantevernmidler-i-næringsmidler-og-f-rvarer-og-forskrift-om-rester-av-plantevernmidler-i-næringsmidler-og-f-rvarer.md) — Forskrift om endring i forskrift om offentlige kontrollprogrammer for rester av plantevernmidler i næringsmidler og fôrvarer og forskrift om rester av plantevernmidler i næringsmidler og fôrvarer
 - [forskrift-om-endring-i-forskrift-om-omsetningsavgift-på-jordbruksvarer-og-om-overproduksjonsavgift-på-mjølk](forskrift-om-endring-i-forskrift-om-omsetningsavgift-på-jordbruksvarer-og-om-overproduksjonsavgift-på-mjølk.md) — Forskrift om endring i forskrift om omsetningsavgift på jordbruksvarer, og om overproduksjonsavgift på mjølk
+- [forskrift-om-endring-i-forskrift-om-opptak-til-høgare-utdanning](forskrift-om-endring-i-forskrift-om-opptak-til-høgare-utdanning.md) — Forskrift om endring i forskrift om opptak til høgare utdanning
 - [forskrift-om-endring-i-forskrift-om-overføring-av-myndighet-til-kommunen-statsforvalteren-landbruksdirektoratet-og-direktoratet-for-mineralforvaltning-etter-konsesjonsloven-jordlova-og-odelsloven](forskrift-om-endring-i-forskrift-om-overføring-av-myndighet-til-kommunen-statsforvalteren-landbruksdirektoratet-og-direktoratet-for-mineralforvaltning-etter-konsesjonsloven-jordlova-og-odelsloven.md) — Forskrift om endring i forskrift om overføring av myndighet til kommunen, statsforvalteren, Landbruksdirektoratet og Direktoratet for mineralforvaltning etter konsesjonsloven, jordlova og odelsloven
 - [forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fiske-og-fangstfartøy](forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fiske-og-fangstfartøy.md) — Forskrift om endring i forskrift om posisjonsrapportering og elektronisk rapportering for norske fiske- og fangstfartøy
 - [forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fiske-og-fangstfartøy-mv](forskrift-om-endring-i-forskrift-om-posisjonsrapportering-og-elektronisk-rapportering-for-norske-fiske-og-fangstfartøy-mv.md) — Forskrift om endring i forskrift om posisjonsrapportering og elektronisk rapportering for norske fiske- og fangstfartøy mv.
 - [forskrift-om-endring-i-forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder](forskrift-om-endring-i-forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder.md) — Forskrift om endring i forskrift om prisnedskriving ved salg til spesialmarkeder
 - [forskrift-om-endring-i-forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder-2026](forskrift-om-endring-i-forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder-2026.md) — Forskrift om endring i forskrift om prisnedskriving ved salg til spesialmarkeder
 - [forskrift-om-endring-i-forskrift-om-registrerings-og-bevillingsordning-for-tobakksvarer-mv](forskrift-om-endring-i-forskrift-om-registrerings-og-bevillingsordning-for-tobakksvarer-mv.md) — Forskrift om endring i forskrift om registrerings- og bevillingsordning for tobakksvarer mv.
+- [forskrift-om-endring-i-forskrift-om-ressursforvaltning-i-petroleumsvirksomheten](forskrift-om-endring-i-forskrift-om-ressursforvaltning-i-petroleumsvirksomheten.md) — Forskrift om endring i forskrift om ressursforvaltning i petroleumsvirksomheten
 - [forskrift-om-endring-i-forskrift-om-sanksjoner-i-lys-av-situasjonen-i-somalia](forskrift-om-endring-i-forskrift-om-sanksjoner-i-lys-av-situasjonen-i-somalia.md) — Forskrift om endring i forskrift om sanksjoner i lys av situasjonen i Somalia
 - [forskrift-om-endring-i-forskrift-om-satelittbasert-overvåking-av-utenlandske-fiskefartøys-aktivitet-i-norges-indre-farvann-sjøterritorium-og-økonomiske-sone-fiskerisonen-ved-jan-mayen-og](forskrift-om-endring-i-forskrift-om-satelittbasert-overvåking-av-utenlandske-fiskefartøys-aktivitet-i-norges-indre-farvann-sjøterritorium-og-økonomiske-sone-fiskerisonen-ved-jan-mayen-og.md) — Forskrift om endring i forskrift om satelittbasert overvåking av utenlandske fiskefartøys aktivitet i Norges indre farvann, sjøterritorium og økonomiske sone, fiskerisonen ved Jan Mayen og fiskevernsonen ved Svalbard
 - [forskrift-om-endring-i-forskrift-om-sikring-av-havneanlegg](forskrift-om-endring-i-forskrift-om-sikring-av-havneanlegg.md) — Forskrift om endring i forskrift om sikring av havneanlegg
@@ -2148,6 +2161,7 @@ _5347 current documents_
 - [forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbeløp](forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbeløp.md) — Forskrift om fastsettelse av utleggstrekk og fordeling av trekkbeløp
 - [forskrift-om-fastsetting-av-myndighet-mv-etter-kulturminneloven](forskrift-om-fastsetting-av-myndighet-mv-etter-kulturminneloven.md) — Forskrift om fastsetting av myndighet mv. etter kulturminneloven
 - [forskrift-om-fastsetting-av-normpriser](forskrift-om-fastsetting-av-normpriser.md) — Forskrift om fastsetting av normpriser
+- [forskrift-om-fastsetting-av-normpriser-2026](forskrift-om-fastsetting-av-normpriser-2026.md) — Forskrift om fastsetting av normpriser
 - [forskrift-om-fastsetting-av-pensjonsgivende-inntekt-for-året-før-det-året-da-et-medlem-får-rett-til-en-trygdeytelse](forskrift-om-fastsetting-av-pensjonsgivende-inntekt-for-året-før-det-året-da-et-medlem-får-rett-til-en-trygdeytelse.md) — Forskrift om fastsetting av pensjonsgivende inntekt for året før det året da et medlem får rett til en trygdeytelse
 - [forskrift-om-fastsetting-og-innkreving-av-sektoravgifter-til-det-statlige-viltfondet](forskrift-om-fastsetting-og-innkreving-av-sektoravgifter-til-det-statlige-viltfondet.md) — Forskrift om fastsetting og innkreving av sektoravgifter til det statlige viltfondet (innkreving av jegeravgift og fellingsavgift ved jakt på villrein)
 - [forskrift-om-felles-faste-dommerstillinger](forskrift-om-felles-faste-dommerstillinger.md) — Forskrift om felles faste dommerstillinger
@@ -2778,6 +2792,7 @@ _5347 current documents_
 - [forskrift-om-kvalitet-på-melk](forskrift-om-kvalitet-på-melk.md) — Forskrift om kvalitet på melk og melkeprodukter
 - [forskrift-om-kvoteordningen-for-melk](forskrift-om-kvoteordningen-for-melk.md) — Forskrift om kvoteordningen for melk
 - [forskrift-om-kvoter-i-jakt-på-kystsel-i-2026](forskrift-om-kvoter-i-jakt-på-kystsel-i-2026.md) — Forskrift om kvoter i jakt på kystsel i 2026
+- [forskrift-om-kvoter-i-jakt-på-kystsel-i-2027](forskrift-om-kvoter-i-jakt-på-kystsel-i-2027.md) — Forskrift om kvoter i jakt på kystsel i 2027
 - [forskrift-om-laboratorie-røntgenvirksomhet](forskrift-om-laboratorie-røntgenvirksomhet.md) — Forskrift om medisinsk laboratorie- og røntgenvirksomhet
 - [forskrift-om-lagring-og-bruk-av-gjødsel-mv](forskrift-om-lagring-og-bruk-av-gjødsel-mv.md) — Forskrift om lagring og bruk av gjødsel mv.
 - [forskrift-om-lagring-og-transport-av-co2-på-sokkelen](forskrift-om-lagring-og-transport-av-co2-på-sokkelen.md) — Forskrift om utnyttelse av undersjøiske reservoarer på kontinentalsokkelen til lagring av CO2 og om transport av CO2 på kontinentalsokkelen
@@ -2813,7 +2828,7 @@ _5347 current documents_
 - [forskrift-om-loddefisket-i-fiskevernsonen-svalbard](forskrift-om-loddefisket-i-fiskevernsonen-svalbard.md) — Forskrift om forbud mot å fiske lodde i fiskevernsonen ved Svalbard
 - [forskrift-om-loddefisket-ved-svalbard](forskrift-om-loddefisket-ved-svalbard.md) — Forskrift om forbud mot å fiske lodde i Svalbards territorialfarvann
 - [forskrift-om-lofotlam-som-geografisk-betegnelse](forskrift-om-lofotlam-som-geografisk-betegnelse.md) — Forskrift om beskyttelse av Lofotlam som geografisk betegnelse
-- [forskrift-om-lokale-opptak-til-uio](forskrift-om-lokale-opptak-til-uio.md) — Forskrift om lokale opptak til Universitetet i Oslo
+- [forskrift-om-lokale-opptak-til-universitetet-i-oslo](forskrift-om-lokale-opptak-til-universitetet-i-oslo.md) — Forskrift om lokale opptak til Universitetet i Oslo
 - [forskrift-om-lokalstyrevalg-i-longyearbyen](forskrift-om-lokalstyrevalg-i-longyearbyen.md) — Forskrift om lokalstyrevalg i Longyearbyen
 - [forskrift-om-losavgifter](forskrift-om-losavgifter.md) — Forskrift om losberedskapsavgift, losings- og farledsbevisavgift (losavgifter)
 - [forskrift-om-losers-tjenestefrihet](forskrift-om-losers-tjenestefrihet.md) — Forskrift om losers tjenestefrihet av sikkerhetshensyn
@@ -3196,6 +3211,7 @@ _5347 current documents_
 - [forskrift-om-opptak-ved-ldh](forskrift-om-opptak-ved-ldh.md) — Forskrift om opptak ved Lovisenberg diakonale høgskole
 - [forskrift-om-opptak-ved-statens-kunstakademi](forskrift-om-opptak-ved-statens-kunstakademi.md) — Forskrift om midlertidige opptaksregler ved Statens kunstakademi.
 - [forskrift-om-opptak-ved-universitetet-i-sørøst-norge](forskrift-om-opptak-ved-universitetet-i-sørøst-norge.md) — Forskrift om opptak ved Universitetet i Sørøst-Norge
+- [forskrift-om-opptak-ved-universitetet-i-sørøst-norge-2026](forskrift-om-opptak-ved-universitetet-i-sørøst-norge-2026.md) — Forskrift om opptak ved Universitetet i Sørøst-Norge
 - [forskrift-om-ordningen-for-kollektiv-oppreisning-til-romanifolket-taterne](forskrift-om-ordningen-for-kollektiv-oppreisning-til-romanifolket-taterne.md) — Forskrift om ordningen for kollektiv oppreisning til romanifolket/taterne
 - [forskrift-om-organisasjon-oppgaver-og-saksbehandling-for-diskrimineringsnemnda](forskrift-om-organisasjon-oppgaver-og-saksbehandling-for-diskrimineringsnemnda.md) — Forskrift om organisasjon, oppgaver og saksbehandling for Diskrimineringsnemnda
 - [forskrift-om-organisering-av-helseforskning](forskrift-om-organisering-av-helseforskning.md) — Forskrift om organisering av medisinsk og helsefaglig forskning
@@ -3443,6 +3459,7 @@ _5347 current documents_
 - [forskrift-om-regulering-av-fisket-etter-leppefisk-i-2027](forskrift-om-regulering-av-fisket-etter-leppefisk-i-2027.md) — Forskrift om regulering av fisket etter leppefisk i 2027
 - [forskrift-om-regulering-av-fisket-etter-lodde-ved-island-grønland-og-jan-mayen-i-2026](forskrift-om-regulering-av-fisket-etter-lodde-ved-island-grønland-og-jan-mayen-i-2026.md) — Forskrift om regulering av fisket etter lodde ved Island, Grønland og Jan Mayen i 2026
 - [forskrift-om-regulering-av-fisket-etter-makrell-i-2026](forskrift-om-regulering-av-fisket-etter-makrell-i-2026.md) — Forskrift om regulering av fisket etter makrell i 2026
+- [forskrift-om-regulering-av-fisket-etter-makrell-i-2027](forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md) — Forskrift om regulering av fisket etter makrell i 2027
 - [forskrift-om-regulering-av-fisket-etter-makrellstørje-i-2026](forskrift-om-regulering-av-fisket-etter-makrellstørje-i-2026.md) — Forskrift om regulering av fisket etter makrellstørje (Thunnus thynnus) i 2026
 - [forskrift-om-regulering-av-fisket-etter-norsk-vårgytende-sild-i-2026](forskrift-om-regulering-av-fisket-etter-norsk-vårgytende-sild-i-2026.md) — Forskrift om regulering av fisket etter norsk vårgytende sild (nvg) i 2026
 - [forskrift-om-regulering-av-fisket-etter-reker-i-nordsjøen-og-skagerrak-i-2026-2027](forskrift-om-regulering-av-fisket-etter-reker-i-nordsjøen-og-skagerrak-i-2026-2027.md) — Forskrift om regulering av fisket etter reker i Nordsjøen og Skagerrak i 2026–2027
@@ -3451,6 +3468,7 @@ _5347 current documents_
 - [forskrift-om-regulering-av-fisket-etter-rødspette-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-rødspette-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter rødspette i Nordsjøen og Skagerrak i 2026
 - [forskrift-om-regulering-av-fisket-etter-rødspette-i-nordsjøen-og-skagerrak-i-2027](forskrift-om-regulering-av-fisket-etter-rødspette-i-nordsjøen-og-skagerrak-i-2027.md) — Forskrift om regulering av fisket etter rødspette i Nordsjøen og Skagerrak i 2027
 - [forskrift-om-regulering-av-fisket-etter-sei-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-sei-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter sei i Nordsjøen og Skagerrak i 2026
+- [forskrift-om-regulering-av-fisket-etter-sei-i-nordsjøen-og-skagerrak-i-2027](forskrift-om-regulering-av-fisket-etter-sei-i-nordsjøen-og-skagerrak-i-2027.md) — Forskrift om regulering av fisket etter sei i Nordsjøen og Skagerrak i 2027
 - [forskrift-om-regulering-av-fisket-etter-sild-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-sild-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter sild i Nordsjøen og Skagerrak i 2026
 - [forskrift-om-regulering-av-fisket-etter-snabeluer-nord-for-62-n-i-2026](forskrift-om-regulering-av-fisket-etter-snabeluer-nord-for-62-n-i-2026.md) — Forskrift om regulering av fisket etter snabeluer (S. mentella) nord for 62° N i 2026
 - [forskrift-om-regulering-av-fisket-etter-snabeluer-nord-for-62-n-i-2027](forskrift-om-regulering-av-fisket-etter-snabeluer-nord-for-62-n-i-2027.md) — Forskrift om regulering av fisket etter snabeluer (S. mentella) nord for 62° N i 2027
@@ -3480,6 +3498,7 @@ _5347 current documents_
 - [forskrift-om-regulering-av-fisket-med-torsketrål-og-snurrevad-stenging-av-områder-i-fiskevernsonen-ved-svalbard](forskrift-om-regulering-av-fisket-med-torsketrål-og-snurrevad-stenging-av-områder-i-fiskevernsonen-ved-svalbard.md) — Forskrift om regulering av fisket med torsketrål og snurrevad – stenging av områder i fiskevernsonen ved Svalbard
 - [forskrift-om-regulering-av-høsting-av-rødåte](forskrift-om-regulering-av-høsting-av-rødåte.md) — Forskrift om regulering av høsting av rødåte
 - [forskrift-om-regulering-av-norske-fartøys-fiske-i-britisk-sone-i-2026](forskrift-om-regulering-av-norske-fartøys-fiske-i-britisk-sone-i-2026.md) — Forskrift om regulering av norske fartøys fiske i britisk sone i 2026
+- [forskrift-om-regulering-av-norske-fartøys-fiske-i-britisk-sone-i-2027](forskrift-om-regulering-av-norske-fartøys-fiske-i-britisk-sone-i-2027.md) — Forskrift om regulering av norske fartøys fiske i britisk sone i 2027
 - [forskrift-om-regulering-av-sel-på-norskekysten](forskrift-om-regulering-av-sel-på-norskekysten.md) — Forskrift om regulering av sel på norskekysten
 - [forskrift-om-regulering-av-utførsel-av-vågehval](forskrift-om-regulering-av-utførsel-av-vågehval.md) — Forskrift om regulering av utførsel av vågehval.
 - [forskrift-om-regulering-av-yrkesskadetrygd](forskrift-om-regulering-av-yrkesskadetrygd.md) — Forskrifter om gjennomføringen av bestemmelsene i yrkesskadetrygdlovens § 57 om automatisk regulering av ytelsene etter loven.
@@ -3751,6 +3770,7 @@ _5347 current documents_
 - [forskrift-om-studier-og-eksamen-ved-universitetet-i-sørøst-norge](forskrift-om-studier-og-eksamen-ved-universitetet-i-sørøst-norge.md) — Forskrift om studier og eksamen ved Universitetet i Sørøst-Norge (USN)
 - [forskrift-om-studier-og-eksamener-ved-uio](forskrift-om-studier-og-eksamener-ved-uio.md) — Forskrift om studier og eksamener ved Universitetet i Oslo
 - [forskrift-om-studier-og-eksamener-ved-uit](forskrift-om-studier-og-eksamener-ved-uit.md) — Forskrift om studier og eksamener ved Universitetet i Tromsø – Norges arktiske universitet
+- [forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo](forskrift-om-studier-og-eksamener-ved-universitetet-i-oslo.md) — Forskrift om studier og eksamener ved Universitetet i Oslo
 - [forskrift-om-studier-ved-dronning-mauds-minne-høgskole-for-barnehagelærerutdanning](forskrift-om-studier-ved-dronning-mauds-minne-høgskole-for-barnehagelærerutdanning.md) — Forskrift om studier ved Dronning Mauds Minne Høgskole for barnehagelærerutdanning
 - [forskrift-om-studier-ved-nla-høgskolen](forskrift-om-studier-ved-nla-høgskolen.md) — Forskrift om studier ved NLA Høgskolen
 - [forskrift-om-studier-ved-nmbu](forskrift-om-studier-ved-nmbu.md) — Forskrift om studier ved Norges miljø- og biovitenskapelige universitet
@@ -5151,6 +5171,7 @@ _5347 current documents_
 - [tolkeforskriften](tolkeforskriften.md) — Forskrift til tolkeloven (tolkeforskriften)
 - [tollavgiftsforskriften](tollavgiftsforskriften.md) — Forskrift om tollavgift (tollavgiftsforskriften)
 - [tolltariffen-2026](tolltariffen-2026.md) — Forskrift om klassifisering av varer (tolltariffen)
+- [tolltariffen-2027](tolltariffen-2027.md) — Forskrift om klassifisering av varer (tolltariffen)
 - [trafikklastforskrift-for-bruer-m-m](trafikklastforskrift-for-bruer-m-m.md) — Forskrift for trafikklast på bruer, ferjekaier og andre bærende konstruksjoner i det offentlige vegnettet (trafikklastforskrift for bruer m.m.)
 - [trafikklærerforskriften](trafikklærerforskriften.md) — Forskrift om krav til utdanning, etterutdanning og godkjenning av trafikklærere (trafikklærerforskriften)
 - [trafikkopplæringsforskriften](trafikkopplæringsforskriften.md) — Forskrift om trafikkopplæring og førerprøve m.m. (trafikkopplæringsforskriften)

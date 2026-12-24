@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # opptaksforskrifta — Change history
 
-_6 events; doc_id `sf-20250911-1850`._
+_7 events; doc_id `sf-20250911-1850`._
+
+## 2026-12-24 — Content updated
+Lines: +7 -3.
+Subject: `update(forskrift): opptaksforskrifta`
+Commit: `0db8722`.
 
 ## 2026-12-17 — Content updated
 Lines: +19 -3.

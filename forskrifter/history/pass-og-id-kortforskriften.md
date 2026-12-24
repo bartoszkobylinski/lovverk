@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # pass-og-id-kortforskriften — Change history
 
-_3 events; doc_id `sf-20201009-2012`._
+_4 events; doc_id `sf-20201009-2012`._
+
+## 2026-12-24 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): pass-og-id-kortforskriften`
+Commit: `646f368`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

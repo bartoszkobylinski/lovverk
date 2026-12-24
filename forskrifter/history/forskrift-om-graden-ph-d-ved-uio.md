@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-graden-ph-d-ved-uio — Change history
 
-_3 events; doc_id `sf-20100622-4998`._
+_4 events; doc_id `sf-20100622-4998`._
+
+## 2026-12-24 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-graden-ph-d-ved-uio`
+Commit: `70f6784`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

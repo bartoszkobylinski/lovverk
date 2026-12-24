@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-særavgiftsloven — Change history
 
-_1 events; doc_id `nl-20261221-104`._
+_2 events; doc_id `nl-20261221-104`._
+
+## 2026-12-24 — Content updated
+Lines: +4 -4.
+Subject: `update(lov): endringslov-til-særavgiftsloven`
+Commit: `13d1cbd`.
 
 ## 2026-12-22 — Added to corpus
 Lines: +39 -0.

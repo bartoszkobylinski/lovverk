@@ -2,6 +2,17 @@
   "doc_id": "sf-20150825-0999",
   "events": [
     {
+      "commit": "a5aae6e",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 2,
+      "path": "forskrifter/solvens-ii-forskriften.md",
+      "subject": "update(forskrift): solvens-ii-forskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "8d20235",
       "date": "2026-12-03",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-opptak-ved-universitetet-i-sørøst-norge — Change history
 
-_3 events; doc_id `sf-20231213-2111`._
+_4 events; doc_id `sf-20231213-2111`._
+
+## 2026-12-24 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-opptak-ved-universitetet-i-sørøst-norge`
+Commit: `0f6ce52`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

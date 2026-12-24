@@ -2,6 +2,17 @@
   "doc_id": "nl-20261218-090",
   "events": [
     {
+      "commit": "faf488d",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/endringslov-til-utlendingsloven-2026-2.md",
+      "subject": "update(lov): endringslov-til-utlendingsloven-2026-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "6a287e9",
       "date": "2026-12-19",
       "from_path": null,

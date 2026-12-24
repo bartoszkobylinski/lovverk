@@ -2,6 +2,16 @@
   "doc_id": "nl-20261218-084",
   "events": [
     {
+      "commit": "6600133",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 7,
+      "subject": "update(lov): endringslov-til-skattebetalingsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "864611b",
       "date": "2026-12-19",
       "from_path": null,

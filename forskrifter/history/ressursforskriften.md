@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # ressursforskriften — Change history
 
-_3 events; doc_id `sf-20171213-2004`._
+_4 events; doc_id `sf-20171213-2004`._
+
+## 2026-12-24 — Content updated
+Lines: +17 -17.
+Subject: `update(forskrift): ressursforskriften`
+Commit: `fd42859`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

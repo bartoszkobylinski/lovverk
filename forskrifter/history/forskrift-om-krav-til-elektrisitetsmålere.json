@@ -2,6 +2,16 @@
   "doc_id": "sf-20071228-1753",
   "events": [
     {
+      "commit": "3a030e9",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 30,
+      "lines_removed": 26,
+      "subject": "update(forskrift): forskrift-om-krav-til-elektrisitetsmålere",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "443053a",
       "date": "2026-11-05",
       "from_path": null,

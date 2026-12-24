@@ -2,6 +2,16 @@
   "doc_id": "sf-20261215-2878",
   "events": [
     {
+      "commit": "f7b16d3",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): forskrift-om-endring-i-forskrift-om-lån-fra-husbanken",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "aa5b75c",
       "date": "2026-12-18",
       "from_path": null,

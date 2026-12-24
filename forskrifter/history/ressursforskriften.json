@@ -2,6 +2,16 @@
   "doc_id": "sf-20171213-2004",
   "events": [
     {
+      "commit": "fd42859",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 17,
+      "lines_removed": 17,
+      "subject": "update(forskrift): ressursforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

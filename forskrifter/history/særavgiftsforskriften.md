@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # særavgiftsforskriften — Change history
 
-_1 events; doc_id `sf-20261130-2613`._
+_2 events; doc_id `sf-20261130-2613`._
+
+## 2026-12-24 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): særavgiftsforskriften`
+Commit: `e96676f`.
 
 ## 2026-12-04 — Added to corpus
 Lines: +2514 -0.

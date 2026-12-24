@@ -2,6 +2,17 @@
   "doc_id": "nl-20050617-067",
   "events": [
     {
+      "commit": "676372b",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/skattebetalingsloven-sktbl.md",
+      "subject": "update(lov): skattebetalingsloven-sktbl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "4c8f14c",
       "date": "2026-12-22",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-krav-til-elektrisitetsmålere — Change history
 
-_6 events; doc_id `sf-20071228-1753`._
+_7 events; doc_id `sf-20071228-1753`._
+
+## 2026-12-24 — Content updated
+Lines: +30 -26.
+Subject: `update(forskrift): forskrift-om-krav-til-elektrisitetsmålere`
+Commit: `3a030e9`.
 
 ## 2026-11-05 — Content updated
 Lines: +2 -2.

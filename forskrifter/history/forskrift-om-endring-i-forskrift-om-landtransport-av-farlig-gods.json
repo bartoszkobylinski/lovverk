@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261221-3147",
+  "events": [
+    {
+      "commit": "8ecc125",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 43,
+      "lines_removed": 0,
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-landtransport-av-farlig-gods",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-endring-i-forskrift-om-landtransport-av-farlig-gods"
+}

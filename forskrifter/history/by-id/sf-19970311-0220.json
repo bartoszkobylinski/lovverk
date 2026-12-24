@@ -1,0 +1,61 @@
+{
+  "doc_id": "sf-19970311-0220",
+  "events": [
+    {
+      "commit": "6d7d129",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 17,
+      "lines_removed": 7,
+      "path": "forskrifter/yrkessykdomsforskriften.md",
+      "subject": "update(forskrift): yrkessykdomsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "f4f9dea",
+      "date": "2026-09-09",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/yrkessykdomsforskriften.md",
+      "subject": "update(forskrift): yrkessykdomsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/yrkessykdomsforskriften.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-19970311-0220.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/yrkessykdomsforskriften.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/yrkessykdomsforskriften.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 46,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-19970311-0220.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

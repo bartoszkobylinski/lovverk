@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # skattebetalingsloven-sktbl — Change history
 
-_9 events; doc_id `nl-20050617-067`._
+_10 events; doc_id `nl-20050617-067`._
+
+## 2026-12-24 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): skattebetalingsloven-sktbl`
+Commit: `676372b`.
 
 ## 2026-12-22 — Content updated
 Lines: +15 -15.

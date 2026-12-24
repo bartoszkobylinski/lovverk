@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # skatteforvaltningsloven-sktfvl — Change history
 
-_8 events; doc_id `nl-20160527-014`._
+_9 events; doc_id `nl-20160527-014`._
+
+## 2026-12-24 — Content updated
+Lines: +4 -4.
+Subject: `update(lov): skatteforvaltningsloven-sktfvl`
+Commit: `eb86a5e`.
 
 ## 2026-12-22 — Content updated
 Lines: +11 -11.

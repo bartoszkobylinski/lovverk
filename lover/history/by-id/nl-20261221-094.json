@@ -2,6 +2,17 @@
   "doc_id": "nl-20261221-094",
   "events": [
     {
+      "commit": "e58dd58",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "lover/endringslov-til-trossamfunnsloven-mv.md",
+      "subject": "update(lov): endringslov-til-trossamfunnsloven-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "ab17796",
       "date": "2026-12-22",
       "from_path": null,

@@ -2,6 +2,16 @@
   "doc_id": "sf-20071204-1353",
   "events": [
     {
+      "commit": "dafb48e",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 4,
+      "subject": "update(forskrift): forskrift-om-flyselskaper-med-driftsforbud",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "dbc83c3",
       "date": "2026-07-21",
       "from_path": null,

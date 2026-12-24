@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # suppleringsskatteloven — Change history
 
-_4 events; doc_id `nl-20240112-001`._
+_5 events; doc_id `nl-20240112-001`._
+
+## 2026-12-24 — Content updated
+Lines: +7 -7.
+Subject: `update(lov): suppleringsskatteloven`
+Commit: `e0937dd`.
 
 ## 2026-12-22 — Content updated
 Lines: +83 -13.

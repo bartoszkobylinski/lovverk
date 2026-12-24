@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # yrkessykdomsforskriften — Change history
 
-_4 events; doc_id `sf-19970311-0220`._
+_5 events; doc_id `sf-19970311-0220`._
+
+## 2026-12-24 — Content updated
+Lines: +17 -7.
+Subject: `update(forskrift): yrkessykdomsforskriften`
+Commit: `6d7d129`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

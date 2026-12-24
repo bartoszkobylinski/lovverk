@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-3091",
+  "events": [
+    {
+      "commit": "4931d4e",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 31,
+      "lines_removed": 70,
+      "subject": "add(forskrift): forskrift-om-fastsetting-av-normpriser-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-fastsetting-av-normpriser-2026"
+}

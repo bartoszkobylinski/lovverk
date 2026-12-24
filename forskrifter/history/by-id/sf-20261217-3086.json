@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261217-3086",
+  "events": [
+    {
+      "commit": "8dffce5",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 175,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-opptak-til-høgare-utdanning.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-opptak-til-høgare-utdanning",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

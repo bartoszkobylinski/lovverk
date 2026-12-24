@@ -2,6 +2,16 @@
   "doc_id": "sf-20201009-2012",
   "events": [
     {
+      "commit": "646f368",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "subject": "update(forskrift): pass-og-id-kortforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

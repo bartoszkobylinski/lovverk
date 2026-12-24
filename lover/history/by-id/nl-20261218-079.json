@@ -2,6 +2,17 @@
   "doc_id": "nl-20261218-079",
   "events": [
     {
+      "commit": "4464126",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 12,
+      "lines_removed": 12,
+      "path": "lover/endringslov-til-regnskapsloven-mv-2026.md",
+      "subject": "update(lov): endringslov-til-regnskapsloven-mv-2026",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "1e19b6f",
       "date": "2026-12-19",
       "from_path": null,

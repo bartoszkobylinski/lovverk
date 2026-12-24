@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261221-3148",
+  "events": [
+    {
+      "commit": "884e2cd",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 61,
+      "lines_removed": 69,
+      "subject": "add(forskrift): deltakerforskriften-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "deltakerforskriften-2027"
+}

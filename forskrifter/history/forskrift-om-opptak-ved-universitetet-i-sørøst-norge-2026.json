@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261217-3106",
+  "events": [
+    {
+      "commit": "6c28ceb",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 22,
+      "lines_removed": 60,
+      "subject": "add(forskrift): forskrift-om-opptak-ved-universitetet-i-sørøst-norge-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-opptak-ved-universitetet-i-sørøst-norge-2026"
+}

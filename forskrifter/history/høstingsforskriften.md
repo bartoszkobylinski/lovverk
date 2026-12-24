@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # høstingsforskriften — Change history
 
-_7 events; doc_id `sf-20211223-3910`._
+_8 events; doc_id `sf-20211223-3910`._
+
+## 2026-12-24 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): høstingsforskriften`
+Commit: `bc9e029`.
 
 ## 2026-10-10 — Content updated
 Lines: +7 -7.

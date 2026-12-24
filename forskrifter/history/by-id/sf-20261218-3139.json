@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-3139",
+  "events": [
+    {
+      "commit": "4d12b7d",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 95,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-ressursforvaltning-i-petroleumsvirksomheten.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-ressursforvaltning-i-petroleumsvirksomheten",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

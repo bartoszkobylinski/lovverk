@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-pensjonsforetak — Change history
 
-_3 events; doc_id `sf-20161209-1503`._
+_4 events; doc_id `sf-20161209-1503`._
+
+## 2026-12-24 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-pensjonsforetak`
+Commit: `4fe30d8`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

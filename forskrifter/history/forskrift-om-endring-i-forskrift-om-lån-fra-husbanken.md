@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-endring-i-forskrift-om-lån-fra-husbanken — Change history
 
-_1 events; doc_id `sf-20261215-2878`._
+_2 events; doc_id `sf-20261215-2878`._
+
+## 2026-12-24 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-endring-i-forskrift-om-lån-fra-husbanken`
+Commit: `f7b16d3`.
 
 ## 2026-12-18 — Added to corpus
 Lines: +41 -0.

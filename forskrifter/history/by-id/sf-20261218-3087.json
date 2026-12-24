@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-3087",
+  "events": [
+    {
+      "commit": "27d5373",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 325,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav-og-gjennomføring-av-crr-crd-regelverket-mv.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav-og-gjennomføring-av-crr-crd-regelverket-mv",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

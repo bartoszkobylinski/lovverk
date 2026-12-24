@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # deklareringsforskriften — Change history
 
-_3 events; doc_id `sf-20150519-0541`._
+_4 events; doc_id `sf-20150519-0541`._
+
+## 2026-12-24 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): deklareringsforskriften`
+Commit: `bcb21ac`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

@@ -2,6 +2,16 @@
   "doc_id": "nl-20261218-087",
   "events": [
     {
+      "commit": "f81a3ca",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(lov): endringslov-til-skatteloven-2026",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "8a38fd2",
       "date": "2026-12-19",
       "from_path": null,

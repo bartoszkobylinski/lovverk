@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-studier-og-eksamener-ved-uio — Change history
 
-_5 events; doc_id `sf-20051220-1798`._
+_6 events; doc_id `sf-20051220-1798`._
+
+## 2026-12-24 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-studier-og-eksamener-ved-uio`
+Commit: `b62c659`.
 
 ## 2026-07-07 — Content updated
 Lines: +52 -13.

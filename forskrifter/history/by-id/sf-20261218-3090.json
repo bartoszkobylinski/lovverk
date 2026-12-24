@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-3090",
+  "events": [
+    {
+      "commit": "5882f48",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 32,
+      "lines_removed": 58,
+      "path": "forskrifter/forskrift-for-graden-doctor-philosophiae-ved-universitetet-i-oslo.md",
+      "subject": "add(forskrift): forskrift-for-graden-doctor-philosophiae-ved-universitetet-i-oslo",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

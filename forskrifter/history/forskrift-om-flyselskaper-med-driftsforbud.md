@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-flyselskaper-med-driftsforbud — Change history
 
-_4 events; doc_id `sf-20071204-1353`._
+_5 events; doc_id `sf-20071204-1353`._
+
+## 2026-12-24 — Content updated
+Lines: +5 -4.
+Subject: `update(forskrift): forskrift-om-flyselskaper-med-driftsforbud`
+Commit: `dafb48e`.
 
 ## 2026-07-21 — Content updated
 Lines: +5 -5.

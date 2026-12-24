@@ -2,6 +2,17 @@
   "doc_id": "sf-20261217-3065",
   "events": [
     {
+      "commit": "5cd85e2",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/endr-i-innretningsforskriften.md",
+      "subject": "update(forskrift): endr-i-innretningsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "b6fb697",
       "date": "2026-12-23",
       "from_path": null,

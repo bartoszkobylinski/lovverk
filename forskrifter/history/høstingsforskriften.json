@@ -2,6 +2,16 @@
   "doc_id": "sf-20211223-3910",
   "events": [
     {
+      "commit": "bc9e029",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): høstingsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a9e8e28",
       "date": "2026-10-10",
       "from_path": null,

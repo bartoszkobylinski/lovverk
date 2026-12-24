@@ -2,6 +2,17 @@
   "doc_id": "sf-20261130-2560",
   "events": [
     {
+      "commit": "b495150",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 2,
+      "path": "forskrifter/midlertidigforskriften.md",
+      "subject": "update(forskrift): midlertidigforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "7dcb2fc",
       "date": "2026-12-03",
       "from_path": null,

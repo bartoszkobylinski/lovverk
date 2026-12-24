@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-graden-dr-philos-ved-uio — Change history
 
-_3 events; doc_id `sf-20110105-0841`._
+_4 events; doc_id `sf-20110105-0841`._
+
+## 2026-12-24 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-graden-dr-philos-ved-uio`
+Commit: `9a57ed9`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

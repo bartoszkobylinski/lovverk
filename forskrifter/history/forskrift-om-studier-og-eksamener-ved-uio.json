@@ -2,6 +2,16 @@
   "doc_id": "sf-20051220-1798",
   "events": [
     {
+      "commit": "b62c659",
+      "date": "2026-12-24",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "subject": "update(forskrift): forskrift-om-studier-og-eksamener-ved-uio",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "6f32bf5",
       "date": "2026-07-07",
       "from_path": null,
