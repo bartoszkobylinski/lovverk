@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2014-09-30"
 last_change_in_force: "2026-12-02"
 last_updated: "2020-09-02"
-xml_hash: "4a55768045abdc641ce05ecf07115286743df61e7e107cb2c3484226c0bd526c"
+xml_hash: "9df31eb2c2099531bdd3ff2e3d24cb155bf7c0bb389504158983146b696710a3"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -30,7 +30,7 @@ Denne forskrift gjelder for banker, kredittforetak, finansieringsforetak og hold
 
 Finanstilsynet kan bestemme at regler i denne forskrift også skal gjelde annet eierforetak som nevnt i [finansforetaksloven § 17-6](lov/2015-04-10-17/§17-6) annet ledd bokstav c.
 
-> Endret ved forskrifter [25 nov 2015 nr. 1357](forskrift/2015-11-25-1357) (i kraft 31 des 2015), [11 des 2015 nr. 1464](forskrift/2015-12-11-1464) (i kraft 31 des 2015), [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), [13 des 2024 nr. 3124](forskrift/2024-12-13-3124) (i kraft 1 jan 2025).
+> Endret ved forskrifter [25 nov 2015 nr. 1357](forskrift/2015-11-25-1357) (i kraft 31 des 2015), [11 des 2015 nr. 1464](forskrift/2015-12-11-1464) (i kraft 31 des 2015), [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), [13 des 2024 nr. 3124](forskrift/2024-12-13-3124) (i kraft 1 jan 2025). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 2. Inkorporasjonsbestemmelse og andre nasjonale tilpasninger
 
@@ -234,7 +234,7 @@ Forordning om krav til likviditetsreserve gjelder ikke finansieringsforetak, ver
 
 Finanstilsynet kan unnta finansieringsforetak, verdipapirforetak, forvaltningsselskaper og AIF-forvaltere fra andre bestemmelser i forordningene dersom disse blir uforholdsmessig krevende i lys av aktiviteten som drives.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), endret ved forskrifter [31 mars 2020 nr. 528](forskrift/2020-03-31-528), [4 mai 2020 nr. 941](forskrift/2020-05-04-941), [9 feb 2021 nr. 373](forskrift/2021-02-09-373), [16 feb 2021 nr. 459](forskrift/2021-02-16-459), [19 mars 2021 nr. 858](forskrift/2021-03-19-858), [28 april 2021 nr. 1339](forskrift/2021-04-28-1339), [2 juni 2021 nr. 1775](forskrift/2021-06-02-1775), [16 aug 2021 nr. 2505](forskrift/2021-08-16-2505), [11 jan 2022 nr. 51](forskrift/2022-01-11-51), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), [7 juli 2022 nr. 1328](forskrift/2022-07-07-1328), [22 juni 2022 nr. 1174](forskrift/2022-06-22-1174) (i kraft 8 juli 2022), [1 juli 2022 nr. 1284](forskrift/2022-07-01-1284) (i kraft 8 juli 2022), [14 juli 2022 nr. 1353](forskrift/2022-07-14-1353), [14 juli 2022 nr. 1354](forskrift/2022-07-14-1354), [15 juli 2022 nr. 1355](forskrift/2022-07-15-1355), [18 juli 2022 nr. 1359](forskrift/2022-07-18-1359), [26 juli 2022 nr. 1383](forskrift/2022-07-26-1383), [28 juli 2022 nr. 1387](forskrift/2022-07-28-1387), [13 okt 2022 nr. 1737](forskrift/2022-10-13-1737), [28 okt 2022 nr. 1918](forskrift/2022-10-28-1918) (i kraft 29 okt 2022), [3 april 2023 nr. 496](forskrift/2023-04-03-496), [2 mai 2023 nr. 670](forskrift/2023-05-02-670), [27 juni 2023 nr. 1133](forskrift/2023-06-27-1133), [23 mars 2023 nr. 398](forskrift/2023-03-23-398) (i kraft 18 juli 2023), [24 juli 2023 nr. 1280](forskrift/2023-07-24-1280), [22 sep 2023 nr. 1614](forskrift/2023-09-22-1614), [25 okt 2023 nr. 1700](forskrift/2023-10-25-1700), [6 nov 2023 nr. 1783](forskrift/2023-11-06-1783), [13 nov 2023 nr. 1827](forskrift/2023-11-13-1827), [15 des 2023 nr. 2045](forskrift/2023-12-15-2045), [8 jan 2024 nr. 46](forskrift/2024-01-08-46), [13 feb 2024 nr. 250](forskrift/2024-02-13-250), [29 mai 2024 nr. 860](forskrift/2024-05-29-860), [27 aug 2024 nr. 2040](forskrift/2024-08-27-2040), [7 okt 2024 nr. 2422](forskrift/2024-10-07-2422), [25 okt 2024 nr. 2555](forskrift/2024-10-25-2555), [29 okt 2024 nr. 2587](forskrift/2024-10-29-2587), [25 okt 2024 nr. 2597](forskrift/2024-10-25-2597), [11 nov 2024 nr. 2714](forskrift/2024-11-11-2714), [7 des 2024 nr. 3132](forskrift/2024-12-07-3132), [6 des 2024 nr. 2952](forskrift/2024-12-06-2952) (i kraft 1 april 2025, endring endret ved forskrift [2 mars 2025 nr. 333](forskrift/2025-03-02-333)), [3 juni 2025 nr. 924](forskrift/2025-06-03-924), [30 juni 2025 nr. 1373](forskrift/2025-06-30-1373), [1 juli 2025 nr. 1394](forskrift/2025-07-01-1394) (i kraft 1 aug 2025), [24 juli 2025 nr. 1555](forskrift/2025-07-24-1555) (i kraft 1 aug 2025), [20 jan 2026 nr. 59](forskrift/2026-01-20-59), [20 jan 2026 nr. 61](forskrift/2026-01-20-61), [13 mars 2026 nr. 410](forskrift/2026-03-13-410), [27 mars 2026 nr. 496](forskrift/2026-03-27-496), [8 mai 2026 nr. 770](forskrift/2026-05-08-770), [26 juni 2026 nr. 1393](forskrift/2026-06-26-1393), [11 nov 2026 nr. 2339](forskrift/2026-11-11-2339), [19 nov 2026 nr. 2432](forskrift/2026-11-19-2432), [27 nov 2026 nr. 2557](forskrift/2026-11-27-2557), [30 nov 2026 nr. 2588](forskrift/2026-11-30-2588) (i kraft 1 des 2026), [1 des 2026 nr. 2592](forskrift/2026-12-01-2592), [2 des 2026 nr. 2621](forskrift/2026-12-02-2621). **Endres** ved forskrifter [8 des 2026 nr. 2690](forskrift/2026-12-08-2690) (i kraft 1 jan 2027), [16 des 2026 nr. 2870](forskrift/2026-12-16-2870) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), endret ved forskrifter [31 mars 2020 nr. 528](forskrift/2020-03-31-528), [4 mai 2020 nr. 941](forskrift/2020-05-04-941), [9 feb 2021 nr. 373](forskrift/2021-02-09-373), [16 feb 2021 nr. 459](forskrift/2021-02-16-459), [19 mars 2021 nr. 858](forskrift/2021-03-19-858), [28 april 2021 nr. 1339](forskrift/2021-04-28-1339), [2 juni 2021 nr. 1775](forskrift/2021-06-02-1775), [16 aug 2021 nr. 2505](forskrift/2021-08-16-2505), [11 jan 2022 nr. 51](forskrift/2022-01-11-51), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), [7 juli 2022 nr. 1328](forskrift/2022-07-07-1328), [22 juni 2022 nr. 1174](forskrift/2022-06-22-1174) (i kraft 8 juli 2022), [1 juli 2022 nr. 1284](forskrift/2022-07-01-1284) (i kraft 8 juli 2022), [14 juli 2022 nr. 1353](forskrift/2022-07-14-1353), [14 juli 2022 nr. 1354](forskrift/2022-07-14-1354), [15 juli 2022 nr. 1355](forskrift/2022-07-15-1355), [18 juli 2022 nr. 1359](forskrift/2022-07-18-1359), [26 juli 2022 nr. 1383](forskrift/2022-07-26-1383), [28 juli 2022 nr. 1387](forskrift/2022-07-28-1387), [13 okt 2022 nr. 1737](forskrift/2022-10-13-1737), [28 okt 2022 nr. 1918](forskrift/2022-10-28-1918) (i kraft 29 okt 2022), [3 april 2023 nr. 496](forskrift/2023-04-03-496), [2 mai 2023 nr. 670](forskrift/2023-05-02-670), [27 juni 2023 nr. 1133](forskrift/2023-06-27-1133), [23 mars 2023 nr. 398](forskrift/2023-03-23-398) (i kraft 18 juli 2023), [24 juli 2023 nr. 1280](forskrift/2023-07-24-1280), [22 sep 2023 nr. 1614](forskrift/2023-09-22-1614), [25 okt 2023 nr. 1700](forskrift/2023-10-25-1700), [6 nov 2023 nr. 1783](forskrift/2023-11-06-1783), [13 nov 2023 nr. 1827](forskrift/2023-11-13-1827), [15 des 2023 nr. 2045](forskrift/2023-12-15-2045), [8 jan 2024 nr. 46](forskrift/2024-01-08-46), [13 feb 2024 nr. 250](forskrift/2024-02-13-250), [29 mai 2024 nr. 860](forskrift/2024-05-29-860), [27 aug 2024 nr. 2040](forskrift/2024-08-27-2040), [7 okt 2024 nr. 2422](forskrift/2024-10-07-2422), [25 okt 2024 nr. 2555](forskrift/2024-10-25-2555), [29 okt 2024 nr. 2587](forskrift/2024-10-29-2587), [25 okt 2024 nr. 2597](forskrift/2024-10-25-2597), [11 nov 2024 nr. 2714](forskrift/2024-11-11-2714), [7 des 2024 nr. 3132](forskrift/2024-12-07-3132), [6 des 2024 nr. 2952](forskrift/2024-12-06-2952) (i kraft 1 april 2025, endring endret ved forskrift [2 mars 2025 nr. 333](forskrift/2025-03-02-333)), [3 juni 2025 nr. 924](forskrift/2025-06-03-924), [30 juni 2025 nr. 1373](forskrift/2025-06-30-1373), [1 juli 2025 nr. 1394](forskrift/2025-07-01-1394) (i kraft 1 aug 2025), [24 juli 2025 nr. 1555](forskrift/2025-07-24-1555) (i kraft 1 aug 2025), [20 jan 2026 nr. 59](forskrift/2026-01-20-59), [20 jan 2026 nr. 61](forskrift/2026-01-20-61), [13 mars 2026 nr. 410](forskrift/2026-03-13-410), [27 mars 2026 nr. 496](forskrift/2026-03-27-496), [8 mai 2026 nr. 770](forskrift/2026-05-08-770), [26 juni 2026 nr. 1393](forskrift/2026-06-26-1393), [11 nov 2026 nr. 2339](forskrift/2026-11-11-2339), [19 nov 2026 nr. 2432](forskrift/2026-11-19-2432), [27 nov 2026 nr. 2557](forskrift/2026-11-27-2557), [30 nov 2026 nr. 2588](forskrift/2026-11-30-2588) (i kraft 1 des 2026), [1 des 2026 nr. 2592](forskrift/2026-12-01-2592), [2 des 2026 nr. 2621](forskrift/2026-12-02-2621). **Endres** ved forskrifter [8 des 2026 nr. 2690](forskrift/2026-12-08-2690) (i kraft 1 jan 2027), [16 des 2026 nr. 2870](forskrift/2026-12-16-2870) (i kraft 1 jan 2027), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 2a. Definisjoner
 
@@ -242,7 +242,7 @@ Med store foretak etter [finansforetaksloven § 1-5](lov/2015-04-10-17/§1-5) ti
 
 Med mindre og ikke-komplekse foretak etter [finansforetaksloven § 1-5](lov/2015-04-10-17/§1-5) ellevte ledd menes foretak som nevnt i [§ 1](forskrift/2014-08-22-1097/§1) første ledd som oppfyller vilkårene i CRR artikkel 4 nr. 1 punkt 145.
 
-> Tilføyd ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022).
+> Tilføyd ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Del II. Utfyllende nasjonale regler til beregningen av kapitalkrav
 
@@ -258,7 +258,7 @@ For engasjementer i stat som ikke omfattes av [EØS-avtalen](lov/1992-11-27-109/
 
 Finanstilsynet kan fastsette nærmere regler om beregningen av foretaksspesifikke krav til systemrisikobuffer og motsyklisk kapitalbuffer.
 
-> Endret ved forskrifter [28 sep 2016 nr. 1149](forskrift/2016-09-28-1149) (i kraft 1 okt 2016), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [8 des 2020 nr. 2645](forskrift/2020-12-08-2645) (i kraft 31 des 2020), [7 sep 2021 nr. 2690](forskrift/2021-09-07-2690) (i kraft 10 sep 2021).
+> Endret ved forskrifter [28 sep 2016 nr. 1149](forskrift/2016-09-28-1149) (i kraft 1 okt 2016), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [8 des 2020 nr. 2645](forskrift/2020-12-08-2645) (i kraft 31 des 2020), [7 sep 2021 nr. 2690](forskrift/2021-09-07-2690) (i kraft 10 sep 2021). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 4. Minstekrav for gjennomsnittlig risikovekt
 
@@ -357,11 +357,11 @@ Disposisjoner som nevnt i annet ledd kan ikke foretas før foretaket har gitt Fi
 3. maksimalt disponeringsbeløp beregnet etter fjerde ledd, og
 4. planlagt disponering av overskudd fordelt mellom disponeringene beskrevet i andre ledd.
 
-> Endret ved forskrifter [13 nov 2014 nr. 1433](forskrift/2014-11-13-1433), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 6), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 7), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022).
+> Endret ved forskrifter [13 nov 2014 nr. 1433](forskrift/2014-11-13-1433), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 6), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 7), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Del V. Styring av likviditetsrisiko
 
-> Tilføyd ved forskrift [25 nov 2015 nr. 1357](forskrift/2015-11-25-1357) (i kraft 31 des 2015), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere del IV), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [25 nov 2015 nr. 1357](forskrift/2015-11-25-1357) (i kraft 31 des 2015), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere del IV), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Oppheves** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 11. (Opphevet)
 
@@ -375,19 +375,19 @@ Strategien skal omfatte retningslinjer og rammer for likviditetsrisiko og risiko
 
 Styret skal minst en gang i året vurdere strategien og etterlevelsen av denne. Styrets vurdering og konklusjon skal framgå av styreprotokollen.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 13. Rammer for likviditetsrisiko og risikotoleranse
 
 Rammene for likviditetsrisiko og risikotoleranse skal fastsettes for ulike tidsrom, herunder intradag. Foretaket skal ha tilfredsstillende regler og prosedyrer for å kontrollere og begrense likviditetsrisiko. Foretakets rammer skal også sikre at foretaket har tilstrekkelig likvide eiendeler sett i forhold til kortsiktig gjeld. Det skal tas hensyn til mulige forsinkelser i innbetalinger og utbetalinger.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 14. Beredskapsplaner
 
 Foretaket skal ha en beredskapsplan med prosedyrer for å håndtere bortfall av likviditet for foretaket og likviditetssvikt i markedet. Styret skal jevnlig oppdatere beredskapsplanen på bakgrunn av stresstester.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 15. Risikomåling og prognoser for likviditets- og finansieringsbehov
 
@@ -397,7 +397,7 @@ Foretaket skal utarbeide prognoser for fremtidig likviditetsbehov.
 
 Styret og ledelsen skal minst hvert kvartal behandle en helhetlig og oppdatert rapport om foretakets likviditetssituasjon og likviditetsstyring.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 16. Stresstester
 
@@ -405,13 +405,13 @@ Foretaket skal regelmessig gjennomføre stresstester for å vurdere likviditetss
 
 Erfaringene fra stresstestene skal hensyntas i likviditetsstrategi, retningslinjer og rammer for likviditetsrisiko, samt beredskapsplan.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 17. Krav om årlig gjennomgang
 
 Foretaket skal minst årlig vurdere alternative scenarier for likviditetsposisjoner og risikoredusering, samt de forutsetninger som ligger til grunn for finansieringsposisjonen.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Del VI. Utfyllende nasjonale krav til konsolidering
 
@@ -434,7 +434,7 @@ Holdingforetak som har unntak etter annet eller tredje ledd har også unntak fra
 
 For foretak som nevnt i [§ 18](forskrift/2014-08-22-1097/§18) og som skal konsolideres etter CRR artikkel 11 til 24, kommer ikke [finansforetaksloven § 18-2](lov/2015-04-10-17/§18-2) første ledd bokstav a, annet og tredje ledd til anvendelse.
 
-> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 13), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 14), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022).
+> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 13), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 14), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 19. Definisjoner
 
@@ -444,7 +444,7 @@ Som deltakende foretak regnes et foretak som er morselskap til, har deltakerinte
 
 Som gruppe regnes i denne forskriften den gruppe av foretak som skal konsolideres etter [§ 20](forskrift/2014-08-22-1097/§20).
 
-> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 14), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 15).
+> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 14), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 15). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 20. Konsolideringsplikt
 
@@ -454,7 +454,7 @@ Foretaket skal foreta full konsolidering dersom det har felles ledelse med annen
 
 Plikten til å foreta konsolidering gjelder også deltakende foretak i delkonsern og finansforetak som deltar i samarbeidende gruppe, jf. [finansforetaksloven § 17-13](lov/2015-04-10-17/§17-13) annet ledd. Finanstilsynet kan gjøre unntak fra plikten til konsolidering for delkonsern.
 
-> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 15), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 16), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022).
+> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 15), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 16), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Oppheves** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 21. Oppfyllelse av soliditets- og sikkerhetskrav på konsolidert basis
 
@@ -464,7 +464,7 @@ Det konsoliderte kapitalkravet kan ikke være lavere enn summen av startkapitalk
 
 Ved konsolidering skal kapital- og bufferkrav for foretaket som foretar konsolidering gjelde på konsolidert basis, unntatt for morselskap som nevnt i [verdipapirhandelloven § 9-46](lov/2007-06-29-75/§9-46) første ledd nr. 3 der kravene for det største datterforetaket skal gjelde. Beregningsmetodene som gjelder for de ulike virksomhetsområdene på foretaksnivå, skal gjelde på konsolidert basis. Finanstilsynet kan beslutte ved enkeltvedtak at andre kapitalkrav og beregningsmetoder skal gjelde på konsolidert basis.
 
-> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 16), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 17), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022).
+> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 16), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 17), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Oppheves** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 22. Konsolideringsregler
 
@@ -472,7 +472,7 @@ Konsolidert ansvarlig kapital og beregningsgrunnlag skal beregnes etter samme pr
 
 Dersom et engasjement er sikret ved garanti fra et annet konsernforetak, skal det på konsolidert basis bare beregnes kapitalkrav for risikoen på tredjepart.
 
-> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 17), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 18).
+> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 17), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 18). **Oppheves** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 23. Krav om vurdering av risiko og samlet kapitalbehov
 
@@ -482,7 +482,7 @@ Dokumentasjonen av vurderingene etter [finansforetaksloven § 13-6](lov/2015-04-
 
 Plikten til å foreta konsolidering etter første ledd gjelder også foretak som har deltakerinteresser i et foretak som er etablert utenfor EØS.
 
-> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 19), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 20).
+> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 19), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 20). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 24. Behandling av beholdninger av ansvarlig kapital i forsikringsforetak mv.
 
@@ -494,7 +494,7 @@ Morselskap i konsern som ikke driver annen virksomhet enn å forvalte sine eieri
 
 I grupper der morselskapet er et eierforetak som definert i [finansforetaksloven § 17-6](lov/2015-04-10-17/§17-6) annet ledd bokstav c og i grupper med verdipapirforetak der morselskapet er et eierforetak som ikke omfattes av [verdipapirhandelloven § 9-47](lov/2007-06-29-75/§9-47) første ledd nr. 3, skal alle betydelige transaksjoner mellom foretakene i gruppen og eierforetaket rapporteres til Finanstilsynet.
 
-> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 21), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 22).
+> Tilføyd ved forskrift [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 21), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 22). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Del VII. Systemrisikobuffer
 
@@ -504,7 +504,7 @@ I grupper der morselskapet er et eierforetak som definert i [finansforetaksloven
 
 Denne delen fastsetter satsen for systemrisikobuffer for engasjementer i Norge, og angir fremgangsmåten for myndighetenes arbeid med å vurdere og fastsette satsen. Formålet med systemrisikobufferen er å gjøre foretakene mer solide og robuste overfor utlånstap og andre forstyrrelser som kan oppstå som følge av strukturelle sårbarheter i økonomien og annen systemrisiko av varig karakter.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 27. Systemrisikobuffersats for engasjementer i Norge
 
@@ -517,6 +517,10 @@ For engasjementer i Norge er satsen for systemrisikobufferen 4,5 prosent.
 Finansdepartementet skal annethvert år treffe beslutning om nivået på systemrisikobuffersatsen for engasjementer i Norge. Beslutninger om å øke satsen skal normalt tidligst tre i kraft 12 måneder etter at beslutningen er fattet. I særlige tilfeller kan tidligere ikrafttredelse besluttes. Satsen skal endres i trinn på én eller flere ganger 0,5 prosentpoeng.
 
 > Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), endret ved forskrift [8 des 2020 nr. 2645](forskrift/2020-12-08-2645) (i kraft 31 des 2020).
+
+### § 28a. Vurdering av systemrisikobuffer for foretak som blir bundet av kapitalkravsgulvet i CRR
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Del VIII. Buffer for systemviktige foretak
 
@@ -546,29 +550,33 @@ Kriteriene skal bygge på foretakenes konsernregnskap og Fastlands-Norges BNP fo
 
 Finansdepartementet kan i særlige tilfelle bestemme at foretak som oppfyller kriteriene i annet eller tredje ledd, ikke skal anses som systemviktige. Finansdepartementet kan også fastsette at andre foretak enn de som oppfyller minst ett av kriteriene i annet eller tredje ledd, likevel skal anses som systemviktige. Ved denne vurderingen skal Finansdepartementet legge vekt på kriteriene som er angitt i [§ 31](forskrift/2014-08-22-1097/§31) og råd fra Finanstilsynet.
 
-> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 23), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 24), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022).
+> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 23), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 24), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 30a. Systemviktige foretak som blir bundet av kapitalkravsgulvet i CRR
+
+> **Tilføyes** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 31. Råd fra Finanstilsynet
 
 Finanstilsynet skal hvert år innen utgangen av første kvartal gi et begrunnet råd til Finansdepartementet om hvilke foretak som bør anses som systemviktige i Norge, og oppfylle et særskilt bufferkrav på 1 eller 2 prosent. Råd etter første punktum skal baseres på en vurdering av blant annet foretakets størrelse, foretakets omfang av virksomhet i Norge og i andre land, foretakets kompleksitet, foretakets rolle i den finansielle infrastrukturen og i hvilken grad foretaket er sammenvevet med resten av det finansielle systemet, jf. også [§ 30](forskrift/2014-08-22-1097/§30) annet og tredje ledd.
 
-> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 24), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 25), [8 des 2020 nr. 2645](forskrift/2020-12-08-2645) (i kraft 31 des 2020).
+> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 24), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 25), [8 des 2020 nr. 2645](forskrift/2020-12-08-2645) (i kraft 31 des 2020). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Del IX. Motsyklisk kapitalbuffer
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 32. Innhold og formål
 
 Denne delen fastsetter satsen for motsyklisk kapitalbuffer for engasjementer i Norge. Formålet med den motsykliske kapitalbufferen er å gjøre foretakene mer solide og robuste overfor utlånstap i en framtidig lavkonjunktur og dempe faren for at foretakene skal bidra til å forsterke en eventuell nedgangskonjunktur ved å redusere sin kredittgivning.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 33. Motsyklisk kapitalbuffersats
 
 For engasjementer i Norge er satsen for motsyklisk kapitalbuffer 2,5 prosent.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), endret ved forskrifter [13 mars 2020 nr. 279](forskrift/2020-03-13-279), [7 sep 2021 nr. 2690](forskrift/2021-09-07-2690) (i kraft 10 sep 2021), [17 juni 2021 nr. 2020](forskrift/2021-06-17-2020) (i kraft 30 juni 2022), [23 mars 2022 nr. 2675](forskrift/2022-03-23-2675) (i kraft 31 mars 2023).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), endret ved forskrifter [13 mars 2020 nr. 279](forskrift/2020-03-13-279), [7 sep 2021 nr. 2690](forskrift/2021-09-07-2690) (i kraft 10 sep 2021), [17 juni 2021 nr. 2020](forskrift/2021-06-17-2020) (i kraft 30 juni 2022), [23 mars 2022 nr. 2675](forskrift/2022-03-23-2675) (i kraft 31 mars 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 34. Endring av den motsykliske kapitalbuffersatsen
 
@@ -580,7 +588,7 @@ Den motsykliske kapitalbuffersatsen skal som hovedregel være mellom 0 og 2,5 pr
 
 ## Del X. Systemet for risikostyring og internkontroll
 
-> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrift [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere del VII), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere del VIII).
+> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrift [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere del VII), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere del VIII). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 35. Styrets rolle
 
@@ -595,7 +603,7 @@ Styret skal sikre at foretakets kontrollfunksjoner kan ivareta sine arbeidsoppga
 
 Styret skal evaluere sitt arbeid og sin kompetanse knyttet til foretakets risikostyring og internkontroll minimum årlig.
 
-> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 25), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 26).
+> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 25), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 26). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 36. Risikostyring og internkontroll
 
@@ -627,7 +635,7 @@ Retningslinjene for risikostyring skal omfatte en rutine for å identifisere og 
 
 Utkontrakteringsavtalen skal sikre at Finanstilsynet gis tilgang til opplysninger fra og tilsyn med virksomheten der Finanstilsynet finner det nødvendig. Foretaket skal sørge for at organisasjonen besitter tilstrekkelig kompetanse til å håndtere utkontrakteringsavtalen.
 
-> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 26), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 27).
+> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 26), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 27). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 36a. Renterisiko som følge av virksomhet utenfor handelsporteføljen
 
@@ -637,7 +645,7 @@ Foretaket kan benytte standardmetoder som fastsatt i forskrift for å oppfylle k
 
 Finanstilsynet kan pålegge foretak å benytte standardmetoden hvis foretakets eget system for styring og kontroll med risiko som nevnt i første ledd ikke er tilfredsstillende eller hvis tilsynets vurdering er at bruk av forenklet standardmetode ikke beregner foretakets renterisiko på tilfredsstillende måte.
 
-> Tilføyd ved forskrift [28 juni 2024 nr. 1389](forskrift/2024-06-28-1389) (i kraft 1 juli 2024).
+> Tilføyd ved forskrift [28 juni 2024 nr. 1389](forskrift/2024-06-28-1389) (i kraft 1 juli 2024). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 37. Gjennomføring av internkontrollen
 
@@ -651,7 +659,7 @@ Daglig leder skal, minimum én gang årlig, utarbeide en samlet vurdering etter 
 
 Dokumentasjonen skal oppbevares i minst tre år, og være tilgjengelig for Finanstilsynet
 
-> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 27), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 28).
+> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 27), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 28). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 38. Risikokontroll
 
@@ -663,7 +671,7 @@ Foretaket skal ha en uavhengig risikokontrollfunksjon med tilstrekkelig kompetan
 
 Risikokontrollfunksjonen skal kunne rapportere direkte til styret i tilfeller der styret ikke får nødvendig informasjon om vesentlige risikoer via den alminnelige rapporteringen samt varsle styret i tilfeller der identifiserte risikoer påvirker eller kan påvirke foretaket.
 
-> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 28), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 29).
+> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 28), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 29). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 39. Kontroll av etterlevelse (compliance)
 
@@ -677,7 +685,7 @@ Foretaket skal ha en uavhengig kontrollfunksjon med tilstrekkelig kompetanse og 
 
 Kontrollfunksjonen skal ha en leder som skal rapportere til daglig leder. Leder av kontrollfunksjonen skal ikke kunne avsettes uten samtykke fra styret. I mindre foretak med mindre kompleks struktur, kan en leder med andre ansvarsområder i tillegg ha ansvaret for kontrollfunksjonen dersom interessekonflikter unngås.
 
-> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrift [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 29), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 30).
+> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrift [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 29), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 30). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 40. Internrevisjon
 
@@ -687,13 +695,13 @@ Internrevisjonen skal ha rett til å møte i styremøtene.
 
 Internrevisjonen skal gjennomføres i henhold til anerkjente standarder.
 
-> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrift [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 30), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 31).
+> Tilføyd ved forskrift [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), endret ved forskrift [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 30), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 31). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 41. Krav til separate kontrollfunksjoner
 
 Store foretak og foretak som har tillatelse til å benytte IRB-metode, må ha egne kontrollfunksjoner for henholdsvis risikokontroll og etterlevelse som rapporterer til daglig leder.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, se endringsforskriften del VIII for overgangsregler), endret ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, se endringsforskriften del VIII for overgangsregler), endret ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Del XI. Offentliggjøring
 
@@ -707,7 +715,7 @@ Finanstilsynet kan kreve at morforetak årlig publiserer en beskrivelse av jurid
 
 Oppfyllelse av likviditetsreservekravet samlet og for hver signifikante valuta skal offentliggjøres kvartalsvis sammen med foretakets regnskapsrapportering.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 43. Land for land-rapportering
 
@@ -724,7 +732,7 @@ Opplysningene skal revideres i henhold til [lov 15. januar 1999 nr. 2](lov/1999-
 
 Første og annet ledd gjelder ikke for foretak som er omfattet av [forskrift 23. august 1999 nr. 957](forskrift/1999-08-23-957) om årsregnskap for verdipapirforetak m.m. dersom årsregnskapet ikke utarbeides i samsvar med [regnskapsloven § 3-9](lov/1998-07-17-56/§3-9) om anvendelse av internasjonale regnskapsstandarder.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Del XII. Utfyllende regler om store engasjementer
 
@@ -739,21 +747,21 @@ Ved anvendelse av CRR artikkel 395(1) kan følgende engasjementer unntas helt el
 3. 100 prosent av engasjementsbeløpet for datterselskaper og 85 prosent for øvrige finansforetak i samme konsern, forutsatt at foretakene er undergitt tilsyn på konsolidert grunnlag.
 4. 100 prosent av engasjementsbeløpet dersom engasjementet er med et finansforetak som gjøres opp innen påfølgende virkedag, forutsatt at engasjementet er notert i NOK, DKK eller SEK, og ikke inngår i motpartens ansvarlige kapital.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), endret ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), endret ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Del XIII. Interne modeller for kapitalkravsberegning
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 45. Tilsyn med foretakenes bruk av interne modeller
 
 Finanstilsynet skal minst hvert tredje år ettergå foretakenes bruk av internmodeller for kapitalkravsberegning. Dersom kravene i denne forskriften ikke anses oppfylt, kan Finanstilsynet pålegge tiltak eller trekke tillatelsen tilbake.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Del XIV. Foretaksspesifikke kapitalkrav og kapitalkravsmargin (pilar 2)
 
-> Kapittel tilføyd ved forskrift [20 des 2023 nr. 2209](forskrift/2023-12-20-2209) (i kraft 31 des 2023).
+> Kapittel tilføyd ved forskrift [20 des 2023 nr. 2209](forskrift/2023-12-20-2209) (i kraft 31 des 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 46. Foretaksspesifikke krav til kapital (pilar 2-krav)
 
@@ -778,7 +786,7 @@ Kapital som benyttes til å oppfylle foretaksspesifikt kapitalkrav etter denne p
 
 Foretaksspesifikke kapitalkrav fastsatt av Finanstilsynet i enkeltvedtak (vedtak om pilar 2-krav) som er datert før 1. juni 2022, kan med virkning fra 31. desember 2023 oppfylles i tråd med kravene til kapitalsammensetning som følger av femte ledd.
 
-> Tilføyd ved forskrift [20 des 2023 nr. 2209](forskrift/2023-12-20-2209) (i kraft 31 des 2023), endret ved forskrift [28 juni 2024 nr. 1389](forskrift/2024-06-28-1389) (i kraft 1 juli 2024).
+> Tilføyd ved forskrift [20 des 2023 nr. 2209](forskrift/2023-12-20-2209) (i kraft 31 des 2023), endret ved forskrift [28 juni 2024 nr. 1389](forskrift/2024-06-28-1389) (i kraft 1 juli 2024). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 47. Kapitalkravsmargin
 
@@ -803,19 +811,19 @@ Dersom et foretak ikke følger forventningen som er meddelt foretaket etter anne
 
 ## Del XV. Ikrafttredelse og overgangsregler
 
-> Endret ved forskrifter [25 nov 2015 nr. 1357](forskrift/2015-11-25-1357) (i kraft 31 des 2015, tidligere del IV), [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016, tidligere del V), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017, tidligere del VI), [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere del VIII), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere del IX), [20 des 2023 nr. 2209](forskrift/2023-12-20-2209) (i kraft 31 des 2023, tidligere del XIV).
+> Endret ved forskrifter [25 nov 2015 nr. 1357](forskrift/2015-11-25-1357) (i kraft 31 des 2015, tidligere del IV), [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016, tidligere del V), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017, tidligere del VI), [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere del VIII), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere del IX), [20 des 2023 nr. 2209](forskrift/2023-12-20-2209) (i kraft 31 des 2023, tidligere del XIV). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 48. Ikrafttredelse
 
 Forskriften trer i kraft 30. september 2014.
 
-> Endret ved forskrifter [25 nov 2015 nr. 1357](forskrift/2015-11-25-1357) (i kraft 31 des 2015, tidligere § 7), [11 des 2015 nr. 1464](forskrift/2015-12-11-1464) (i kraft 31 des 2015), [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016, tidligere § 13), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017, tidligere § 22), [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 31), [26 juni 2017 nr. 943](forskrift/2017-06-26-943) (i kraft 30 sep 2017), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 32), [20 des 2023 nr. 2209](forskrift/2023-12-20-2209) (i kraft 31 des 2023, tidligere § 46), [28 juni 2024 nr. 1389](forskrift/2024-06-28-1389) (i kraft 1 juli 2024, tidligere § 47).
+> Endret ved forskrifter [25 nov 2015 nr. 1357](forskrift/2015-11-25-1357) (i kraft 31 des 2015, tidligere § 7), [11 des 2015 nr. 1464](forskrift/2015-12-11-1464) (i kraft 31 des 2015), [18 des 2015 nr. 1762](forskrift/2015-12-18-1762) (i kraft 31 jan 2016, tidligere § 13), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017, tidligere § 22), [20 des 2016 nr. 1824](forskrift/2016-12-20-1824) (i kraft 1 jan 2017, tidligere § 31), [26 juni 2017 nr. 943](forskrift/2017-06-26-943) (i kraft 30 sep 2017), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019, tidligere § 32), [20 des 2023 nr. 2209](forskrift/2023-12-20-2209) (i kraft 31 des 2023, tidligere § 46), [28 juni 2024 nr. 1389](forskrift/2024-06-28-1389) (i kraft 1 juli 2024, tidligere § 47). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 49. Overgangsbestemmelser
 
 CRR artikkel 138 bokstav g skal gjelde fra og med 1. juli 2026.
 
-> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), endret ved forskrifter [8 des 2020 nr. 2645](forskrift/2020-12-08-2645) (i kraft 31 des 2020), [16 des 2022 nr. 2244](forskrift/2022-12-16-2244) (i kraft 31 des 2022), [20 des 2023 nr. 2209](forskrift/2023-12-20-2209) (i kraft 31 des 2023, tidligere § 47), [28 juni 2024 nr. 1389](forskrift/2024-06-28-1389) (i kraft 1 juli 2024, tidligere § 48), [6 des 2024 nr. 2952](forskrift/2024-12-06-2952) (i kraft 1 april 2025, endring endret ved forskrift [2 mars 2025 nr. 333](forskrift/2025-03-02-333)).
+> Tilføyd ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), endret ved forskrifter [8 des 2020 nr. 2645](forskrift/2020-12-08-2645) (i kraft 31 des 2020), [16 des 2022 nr. 2244](forskrift/2022-12-16-2244) (i kraft 31 des 2022), [20 des 2023 nr. 2209](forskrift/2023-12-20-2209) (i kraft 31 des 2023, tidligere § 47), [28 juni 2024 nr. 1389](forskrift/2024-06-28-1389) (i kraft 1 juli 2024, tidligere § 48), [6 des 2024 nr. 2952](forskrift/2024-12-06-2952) (i kraft 1 april 2025, endring endret ved forskrift [2 mars 2025 nr. 333](forskrift/2025-03-02-333)). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Vedlegg I. Forordning (EU) 2015/62
 
