@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2009-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: null
-xml_hash: "84390cf39b66683b319d46b5efec1acd3a842f5b725b05e3b5f8d2f77c5db5a8"
+xml_hash: "bc6804a217a34508af3148bdc75586f4988374285d83f1e403ca9edf2e6447a6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -125,7 +125,7 @@ Leder av internrevisjonen skal tilsettes og avskjediges av styret, ha rett til �
 
 Internrevisjonen skal gjennomføres i henhold til anerkjente standarder og løpende følge foretakets virksomhet.
 
-> Endret ved [forskrifter 9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023).
+> Endret ved [forskrifter 9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 10. Uavhengig bekreftelse
 
