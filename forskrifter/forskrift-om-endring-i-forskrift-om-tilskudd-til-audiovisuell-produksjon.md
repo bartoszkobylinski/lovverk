@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "52cd3c3c3ba0464e25094af7b4a24f9e642715f1c91b55f88981cb520b644578"
+xml_hash: "99724b838c01eb1315da2e10ff69a670bdc4daec23ec3bb5bd2844b7f0f50012"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -54,7 +54,7 @@ Ny overskrift til [Kapittel 2](forskrift/2016-10-31-1264/kap2) skal lyde:
 
 [§ 3-3](forskrift/2016-10-31-1264/§3-3) skal lyde:
 
-Ny § 3-3a skal lyde:
+Ny [§ 3-3a](forskrift/2016-10-31-1264/§3-3a) skal lyde:
 
 [§ 3-5 første ledd bokstav c](forskrift/2016-10-31-1264/§3-5/ledd/1/bokstav/c) skal lyde:
 
