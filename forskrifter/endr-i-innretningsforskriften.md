@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "e637f54fc73616fd2c3a923f288ccbb8857780703710efc6bf269339d795896a"
+xml_hash: "4b39808f3073601b44d3a64d916660526a5e44e20737dc74cd0b6b42e3a373cd"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -36,7 +36,7 @@ Hovedområder skal avskilles med brann- og eksplosjonsskiller for å forhindre e
 
 Fjerde ledd nåværende tredje punktum slettes. Fjerde ledd nåværende fjerde punktum blir tredje punktum.
 
-Ny § 10b skal lyde:
+Ny [§ 10b](forskrift/2010-04-29-634/§10b) skal lyde:
 
 ## II
 
