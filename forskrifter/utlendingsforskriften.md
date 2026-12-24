@@ -10,13 +10,13 @@ ministry:
   - "Arbeids- og inkluderingsdepartementet"
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2010-01-01"
-last_change_in_force: "2026-11-16"
+last_change_in_force: "2026-12-18"
 last_updated: "2026-11-10"
-xml_hash: "63eba5cf83684ac4f39c156404fece4e2808b3cbf47069e3419fdf157749709c"
+xml_hash: "1e4441e888210f8eed93ea857fdc072731a87a9f5ca4c95d0039823a80063ea2"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -5191,7 +5191,6 @@ Norske utenriksstasjoner med myndighet til å avgjøre søknader om besøksvisum
 
 Ambassaden i:
 
-- Afghanistan, Kabul[^\*]
 - Algerie, Alger[^\*]
 - Cuba, Havanna
 - Danmark, København
@@ -5212,7 +5211,6 @@ Ambassaden i:
 - Spania, Madrid
 - Storbritannia, London
 - Sverige, Stockholm
-- Sudan, Karthoum[^\*] [^2]
 - Sør-Afrika, Pretoria
 - Sør-Sudan, Juba[^\*]
 - Thailand, Bangkok
@@ -5232,9 +5230,7 @@ Sysselmester:
 
 1 Utstedelsesadgang gjelder bare myndighet til å utstede visum til delegasjoner og personer som er invitert av Norge.
 
-2 Stasjonen kun har utstedelsesadgang for innreisevisum i henhold til [utlendingsloven § 12](lov/2008-05-15-35/§12).
-
-> Endret ved [forskrifter 25 jan 2010 nr. 53](forskrift/2010-01-25-53), [25 nov 2011 nr. 1340](forskrift/2011-11-25-1340), [22 feb 2012 nr. 184](forskrift/2012-02-22-184), [7 nov 2012 nr. 1042](forskrift/2012-11-07-1042), [12 nov 2012 nr. 1049](forskrift/2012-11-12-1049), [15 mai 2013 nr. 500](forskrift/2013-05-15-500), [30 okt 2014 nr. 1374](forskrift/2014-10-30-1374) (i kraft 1 nov 2014), [19 juli 2017 nr. 1208](forskrift/2017-07-19-1208), [19 juli 2017 nr. 1315](forskrift/2017-07-19-1315), [7 feb 2019 nr. 358](forskrift/2019-02-07-358) (i kraft 1 april 2019), [28 sep 2020 nr. 1915](forskrift/2020-09-28-1915), [28 sep 2020 nr. 1947](forskrift/2020-09-28-1947), [16 feb 2021 nr. 460](forskrift/2021-02-16-460), [11 juni 2021 nr. 1926](forskrift/2021-06-11-1926) (i kraft 1 juli 2021), [1 juni 2023 nr. 787](forskrift/2023-06-01-787) (med virkning fra 1 april 2023), [15 juni 2023 nr. 1277](forskrift/2023-06-15-1277), [15 april 2024 nr. 639](forskrift/2024-04-15-639), [15 april 2024 nr. 648](forskrift/2024-04-15-648), [7 aug 2025 nr. 1599](forskrift/2025-08-07-1599) (i kraft 1 sep 2025), [22 sep 2026 nr. 1861](forskrift/2026-09-22-1861) (i kraft 16 okt 2025).
+> Endret ved [forskrifter 25 jan 2010 nr. 53](forskrift/2010-01-25-53), [25 nov 2011 nr. 1340](forskrift/2011-11-25-1340), [22 feb 2012 nr. 184](forskrift/2012-02-22-184), [7 nov 2012 nr. 1042](forskrift/2012-11-07-1042), [12 nov 2012 nr. 1049](forskrift/2012-11-12-1049), [15 mai 2013 nr. 500](forskrift/2013-05-15-500), [30 okt 2014 nr. 1374](forskrift/2014-10-30-1374) (i kraft 1 nov 2014), [19 juli 2017 nr. 1208](forskrift/2017-07-19-1208), [19 juli 2017 nr. 1315](forskrift/2017-07-19-1315), [7 feb 2019 nr. 358](forskrift/2019-02-07-358) (i kraft 1 april 2019), [28 sep 2020 nr. 1915](forskrift/2020-09-28-1915), [28 sep 2020 nr. 1947](forskrift/2020-09-28-1947), [16 feb 2021 nr. 460](forskrift/2021-02-16-460), [11 juni 2021 nr. 1926](forskrift/2021-06-11-1926) (i kraft 1 juli 2021), [1 juni 2023 nr. 787](forskrift/2023-06-01-787) (med virkning fra 1 april 2023), [15 juni 2023 nr. 1277](forskrift/2023-06-15-1277), [15 april 2024 nr. 639](forskrift/2024-04-15-639), [15 april 2024 nr. 648](forskrift/2024-04-15-648), [7 aug 2025 nr. 1599](forskrift/2025-08-07-1599) (i kraft 1 sep 2025), [22 sep 2026 nr. 1861](forskrift/2026-09-22-1861) (i kraft 16 okt 2025), [18 des 2026 nr. 3108](forskrift/2026-12-18-3108).
 
 ## Vedlegg 15. Andre Schengenlands utenriksstasjoner med viseringsmyndighet
 
