@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "b212d0ed82dc88a231d53bc9d668b5c42889985605c414d5c8ffcb8b99c03ad3"
+xml_hash: "3efae080d548f6c10239da823553bf2290a2d3941d0c212d9557d2bb6a7532db"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -161,7 +161,7 @@ Tilsvarende gjelder for person som har begrenset skatteplikt for arbeid utført 
 1. inntekt med kilde i fremmed stat, eller
 2. formue i fremmed stat,
 
-kan kreve fradrag i norsk skatt for endelig fastsatt inntektsskatt eller formuesskatt eller tilsvarende skatt som godtgjøres å være ilagt skattyteren og betalt i vedkommende fremmede stat hvor inntekten har kilde eller formuen er. I norsk skatt ilagt virksomhet som er skattepliktig etter § 20-3, kan det bare kreves fradrag for skatt ilagt og betalt i fremmed stat av inntekt som er skattepliktig i Norge etter den nevnte bestemmelsen. Det gis ikke fradrag for skatt betalt i fremmed stat av inntekt som er skattepliktig etter [§ 2-38 sjette ledd](lov/1999-03-26-14/§2-38/ledd/6). Skattyter som etter skatteavtale skal anses som skattemessig bosatt eller hjemmehørende i fremmed stat, kan ikke kreve fradrag i norsk skatt etter bestemmelsene i denne paragraf.
+kan kreve fradrag i norsk skatt for endelig fastsatt inntektsskatt eller formuesskatt eller tilsvarende skatt som godtgjøres å være ilagt skattyteren og betalt i vedkommende fremmede stat hvor inntekten har kilde eller formuen er. I norsk skatt ilagt virksomhet som er skattepliktig etter [§ 20-3](lov/1999-03-26-14/§20-3), kan det bare kreves fradrag for skatt ilagt og betalt i fremmed stat av inntekt som er skattepliktig i Norge etter den nevnte bestemmelsen. Det gis ikke fradrag for skatt betalt i fremmed stat av inntekt som er skattepliktig etter [§ 2-38 sjette ledd](lov/1999-03-26-14/§2-38/ledd/6). Skattyter som etter skatteavtale skal anses som skattemessig bosatt eller hjemmehørende i fremmed stat, kan ikke kreve fradrag i norsk skatt etter bestemmelsene i denne paragraf.
 
 [§ 16-23 annet ledd](lov/1999-03-26-14/§16-23/ledd/2) skal lyde:
 
