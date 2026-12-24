@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "7d24bbd0fec5ff3a029234bc266e74f58bf6ffccaead4ab53dea6afcd6702b83"
+xml_hash: "a0ff0aae055ec0dc83aca943f017b5ce5850303cf5b4669ac8ba5b5767fba16e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -30,9 +30,9 @@ Endringer i følgende lov:
 
 I [lov 19. juni 2026 nr. 41 om særavgifter](lov/2026-06-19-41) gjøres følgende endringer:
 
-Ny § 12-10 skal lyde:
+Ny [§ 12-10](lov/2026-06-19-41/§12-10) skal lyde:
 
-Nye §§ 13-1 til 13-3 skal lyde:
+Nye [§§ 13-1](lov/2026-06-19-41/§13-1) til [13-3](lov/2026-06-19-41/§13-3) skal lyde:
 
 ## II
 
