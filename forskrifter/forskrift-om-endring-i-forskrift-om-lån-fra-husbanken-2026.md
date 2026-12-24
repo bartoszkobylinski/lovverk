@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "552aba96eca2885e8a46e602f0650f06cac20958a3d9ada7b7f049540dc09d74"
+xml_hash: "26f6a1ef6e98f843ba5dfaf66a5491a987f64c924e7524d365c4d1f96301102f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,25 +34,25 @@ I [forskrift 18. november 2019 nr. 1546 om lån fra Husbanken](forskrift/2019-11
 
 [§ 5-4](forskrift/2019-11-18-1546/§5-4) skal lyde:
 
-Ny § 5-5 skal lyde:
+Ny [§ 5-5](forskrift/2019-11-18-1546/§5-5) skal lyde:
 
-Ny § 5-6 skal lyde:
+Ny [§ 5-6](forskrift/2019-11-18-1546/§5-6) skal lyde:
 
-Ny § 5-7 skal lyde:
+Ny [§ 5-7](forskrift/2019-11-18-1546/§5-7) skal lyde:
 
-Ny § 5-8 skal lyde:
+Ny [§ 5-8](forskrift/2019-11-18-1546/§5-8) skal lyde:
 
-Ny § 5-9 skal lyde:
+Ny [§ 5-9](forskrift/2019-11-18-1546/§5-9) skal lyde:
 
-Ny § 5-10 skal lyde:
+Ny [§ 5-10](forskrift/2019-11-18-1546/§5-10) skal lyde:
 
-Ny § 5-11 skal lyde:
+Ny [§ 5-11](forskrift/2019-11-18-1546/§5-11) skal lyde:
 
-Ny § 5-12 skal lyde:
+Ny [§ 5-12](forskrift/2019-11-18-1546/§5-12) skal lyde:
 
-Ny § 5-13 skal lyde:
+Ny [§ 5-13](forskrift/2019-11-18-1546/§5-13) skal lyde:
 
-Ny § 5-14 skal lyde:
+Ny [§ 5-14](forskrift/2019-11-18-1546/§5-14) skal lyde:
 
 ## II
 
