@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2022-01-01"
 last_change_in_force: "2026-10-02"
 last_updated: "2024-01-16"
-xml_hash: "0672dec77085b016e58d751df93856f0a9818e5ee350d364d37f1d4f6397c340"
+xml_hash: "d8e72accb57c0de84a91d976e8beac2ab7f9bc59894d54b66efbd564bd265248"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-10T10:32:55.643126+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -745,7 +745,7 @@ Det er forbudt å fiske fisk mindre enn:
 |  |  | a. | Gulål |  | 40 cm |
 |  |  | b. | Blankål |  | 37 cm |
 
-> Endret ved forskrifter [1 mars 2022 nr. 321](forskrift/2022-03-01-321), [24 mai 2023 nr. 726](forskrift/2023-05-24-726) (i kraft 1 juni 2023), [21 des 2023 nr. 2288](forskrift/2023-12-21-2288) (i kraft 1 jan 2024), [12 juni 2025 nr. 1040](forskrift/2025-06-12-1040).
+> Endret ved forskrifter [1 mars 2022 nr. 321](forskrift/2022-03-01-321), [24 mai 2023 nr. 726](forskrift/2023-05-24-726) (i kraft 1 juni 2023), [21 des 2023 nr. 2288](forskrift/2023-12-21-2288) (i kraft 1 jan 2024), [12 juni 2025 nr. 1040](forskrift/2025-06-12-1040). **Endres** ved forskrift [21 des 2026 nr. 3142](forskrift/2026-12-21-3142) (i kraft 1 jan 2027).
 
 ### § 48. Unntak fra minstemålbestemmelsene
 
