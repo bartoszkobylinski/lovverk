@@ -11,11 +11,11 @@ ministry:
 date_in_force: null
 last_change_in_force: null
 last_updated: null
-xml_hash: "041fc3641cd23b7e09f103ad5e1efcc67ff83908ba5117442b5a3921da5dfc2f"
+xml_hash: "52c04a7ba15cd9baee74783a027d0e8d11ddf8774a8d6f12b8d32efae582fc8f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis:
   - "32023R2859"
@@ -47,15 +47,15 @@ Endringer i følgende lover:
 
 I [lov 13. juni 1997 nr. 45 om allmennaksjeselskaper](lov/1997-06-13-45) gjøres følgende endringer:
 
-Ny § 3-20 skal lyde:
+Ny [§ 3-20](lov/1997-06-13-45/§3-20) skal lyde:
 
 [§ 6-16 a sjette ledd første punktum](lov/1997-06-13-45/§6-16a/ledd/6/setning/1) skal lyde:
 
-Retningslinjer som er godkjent av generalforsamlingen og resultatet av avstemningen samt dato, skal uten opphold tilgjengeliggjøres på selskapets nettside og sendes inn og tilgjengeliggjøres som angitt i § 3-20.
+Retningslinjer som er godkjent av generalforsamlingen og resultatet av avstemningen samt dato, skal uten opphold tilgjengeliggjøres på selskapets nettside og sendes inn og tilgjengeliggjøres som angitt i [§ 3-20](lov/1997-06-13-45/§3-20).
 
 ## II
 
-I [lov 17. juli 1998 nr. 56 om årsregnskap m.v.](lov/1998-07-17-56) skal ny § 8-2 a lyde:
+I [lov 17. juli 1998 nr. 56 om årsregnskap m.v.](lov/1998-07-17-56) skal ny [§ 8-2 a](lov/1998-07-17-56/§8-2a) lyde:
 
 ## III
 
@@ -84,7 +84,7 @@ Innsamlingsorgan for opplysninger etter markedsmisbruksforordningen artikkel 17 
 
 (2) Finanstilsynet eller den Finanstilsynet utpeker, skal offentliggjøre og tilgjengeliggjøre gjennom European Single Access Point (ESAP) meldinger etter [§§ 4-2](lov/2007-06-29-75/§4-2) til [4-7](lov/2007-06-29-75/§4-7) etter reglene i [§ 5-12](lov/2007-06-29-75/§5-12) og utfyllende forskrifter.
 
-Ny § 6-24 skal lyde:
+Ny [§ 6-24](lov/2007-06-29-75/§6-24) skal lyde:
 
 [§ 7-1 første ledd](lov/2007-06-29-75/§7-1/ledd/1) skal lyde:
 
@@ -177,7 +177,7 @@ I [lov 25. november 2011 nr. 44 om verdipapirfond](lov/2011-11-25-44) gjøres f�
 
 (1) Forordning [(EU) 2017/1131](eu/32017r1131) om pengemarkedsfond (pengemarkedsfondsforordningen), som inntatt i [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 31m, gjelder som lov. Forordningen gjelder med tilpasningene som følger av [vedlegg IX](avtale/avt-1992-05-02-1-v9), [protokoll 1](avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2023/2869](eu/32023r2869).
 
-Ny § 8-4 a skal lyde:
+Ny [§ 8-4 a](lov/2011-11-25-44/§8-4a) skal lyde:
 
 [§ 8-8](lov/2011-11-25-44/§8-8) fjerde og nytt femte ledd skal lyde:
 
@@ -240,37 +240,37 @@ Forordning [(EF) nr. 1060/2009](eu/32009r1060) om kredittvurderingsbyråer (kred
 
 I [lov 10. april 2015 nr. 17 om lov om finansforetak og finanskonsern](lov/2015-04-10-17) gjøres følgende endringer:
 
-Ny § 11-13 a skal lyde:
+Ny [§ 11-13 a](lov/2015-04-10-17/§11-13a) skal lyde:
 
-Ny § 13-24 skal lyde:
+Ny [§ 13-24](lov/2015-04-10-17/§13-24) skal lyde:
 
-Ny § 14-12 a skal lyde:
+Ny [§ 14-12 a](lov/2015-04-10-17/§14-12a) skal lyde:
 
-Ny § 20-4 a skal lyde:
+Ny [§ 20-4 a](lov/2015-04-10-17/§20-4a) skal lyde:
 
 [§ 20-8 syvende ledd](lov/2015-04-10-17/§20-8/ledd/7) skal lyde:
 
-(7) Et konsernforetak skal offentliggjøre opplysninger om det er eller ikke er part i avtale om konsernintern finansiell støtte, etter regler fastsatt i eller i medhold av [§ 14-5](lov/2015-04-10-17/§14-5). Opplysningene skal sendes Finanstilsynet i samsvar med § 20-4 a for tilgjengeliggjøring gjennom ESAP.
+(7) Et konsernforetak skal offentliggjøre opplysninger om det er eller ikke er part i avtale om konsernintern finansiell støtte, etter regler fastsatt i eller i medhold av [§ 14-5](lov/2015-04-10-17/§14-5). Opplysningene skal sendes Finanstilsynet i samsvar med [§ 20-4 a](lov/2015-04-10-17/§20-4a) for tilgjengeliggjøring gjennom ESAP.
 
 [§ 20-12 tredje ledd](lov/2015-04-10-17/§20-12/ledd/3) skal lyde:
 
-(3) Administratorens oppgaver og myndighet, herunder myndighet som ellers tilligger styret, fastsettes av Finanstilsynet i det enkelte tilfellet. Det kan fastsettes at vedtak i bestemte saker ikke kan treffes uten samtykke fra administratoren eller godkjennelse fra Finanstilsynet, herunder i saker som gjelder utbetaling av midler eller overtakelse av nye engasjementer. Hvis administrator skal overta styrets oppgaver og myndighet, skal dette meldes til og kunngjøres av Foretaksregisteret og tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med § 20-4 a.
+(3) Administratorens oppgaver og myndighet, herunder myndighet som ellers tilligger styret, fastsettes av Finanstilsynet i det enkelte tilfellet. Det kan fastsettes at vedtak i bestemte saker ikke kan treffes uten samtykke fra administratoren eller godkjennelse fra Finanstilsynet, herunder i saker som gjelder utbetaling av midler eller overtakelse av nye engasjementer. Hvis administrator skal overta styrets oppgaver og myndighet, skal dette meldes til og kunngjøres av Foretaksregisteret og tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med [§ 20-4 a](lov/2015-04-10-17/§20-4a).
 
 [§ 20-17 første ledd](lov/2015-04-10-17/§20-17/ledd/1) skal lyde:
 
-(1) Etter at departementet har truffet vedtak etter [§ 20-15](lov/2015-04-10-17/§20-15) om å krisehåndtere foretaket eller vedtak etter [§ 20-29](lov/2015-04-10-17/§20-29) om å avvikle foretaket, skal Finanstilsynet oppnevne et administrasjonsstyre. Administrasjonsstyret skal ha minst tre medlemmer med personlige varamedlemmer, og skal fungere som styre for foretaket i en periode på inntil ett år. Revisor oppnevnes av Finanstilsynet. Vedtaket skal meldes til Foretaksregisteret og tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med § 20-4 a. Bestemmelsene i [§ 20-29 annet ledd](lov/2015-04-10-17/§20-29/ledd/2) gjelder tilsvarende.
+(1) Etter at departementet har truffet vedtak etter [§ 20-15](lov/2015-04-10-17/§20-15) om å krisehåndtere foretaket eller vedtak etter [§ 20-29](lov/2015-04-10-17/§20-29) om å avvikle foretaket, skal Finanstilsynet oppnevne et administrasjonsstyre. Administrasjonsstyret skal ha minst tre medlemmer med personlige varamedlemmer, og skal fungere som styre for foretaket i en periode på inntil ett år. Revisor oppnevnes av Finanstilsynet. Vedtaket skal meldes til Foretaksregisteret og tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med [§ 20-4 a](lov/2015-04-10-17/§20-4a). Bestemmelsene i [§ 20-29 annet ledd](lov/2015-04-10-17/§20-29/ledd/2) gjelder tilsvarende.
 
 [§ 20-29 annet ledd](lov/2015-04-10-17/§20-29/ledd/2) skal lyde:
 
-(2) Vedtak om avvikling under offentlig administrasjon skal meddeles Finanstilsynet, Norges Bank og Bankenes sikringsfond. Vedtaket skal meldes til Foretaksregisteret og snarest mulig kunngjøres i Brønnøysundregistrenes elektroniske kunngjøringspublikasjon. Vedtaket skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med § 20-4 a. Vedtaket skal også registreres i et verdipapirregister og tinglyses hos registerføreren for tinglysning i fast eiendom.
+(2) Vedtak om avvikling under offentlig administrasjon skal meddeles Finanstilsynet, Norges Bank og Bankenes sikringsfond. Vedtaket skal meldes til Foretaksregisteret og snarest mulig kunngjøres i Brønnøysundregistrenes elektroniske kunngjøringspublikasjon. Vedtaket skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med [§ 20-4 a](lov/2015-04-10-17/§20-4a). Vedtaket skal også registreres i et verdipapirregister og tinglyses hos registerføreren for tinglysning i fast eiendom.
 
 [§ 20-35 annet ledd](lov/2015-04-10-17/§20-35/ledd/2) skal lyde:
 
-(2) Finanstilsynet kan gi foretak under krisehåndtering pålegg om ikke å foreta betaling eller levering i henhold til foretakets kontrakter i tidsrommet fra offentliggjøring av pålegget til midnatt ved utløpet av første virkedag etter offentliggjøringen. Pålegget skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med § 20-4 a. Dersom pålegget omfatter kvalifiserte innskudd, kan Finanstilsynet beslutte at innskyterne skal få et passende daglig beløp.
+(2) Finanstilsynet kan gi foretak under krisehåndtering pålegg om ikke å foreta betaling eller levering i henhold til foretakets kontrakter i tidsrommet fra offentliggjøring av pålegget til midnatt ved utløpet av første virkedag etter offentliggjøringen. Pålegget skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med [§ 20-4 a](lov/2015-04-10-17/§20-4a). Dersom pålegget omfatter kvalifiserte innskudd, kan Finanstilsynet beslutte at innskyterne skal få et passende daglig beløp.
 
 [§ 20-36 første ledd](lov/2015-04-10-17/§20-36/ledd/1) skal lyde:
 
-(1) Finanstilsynet kan, når det det gis pålegg om suspensjon etter [§ 20-35 første ledd](lov/2015-04-10-17/§20-35/ledd/1), også gi pålegg til parter i kontrakter med foretaket om ikke å heve eller avslutte kontrakten i tilfeller der det vurderes krisehåndtering av foretaket. Pålegget gjelder fra offentliggjøring av pålegget, og kan ikke gjelde lenger enn til midnatt ved utløpet av første virkedag etter offentliggjøringen. Pålegget skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med § 20-4 a.
+(1) Finanstilsynet kan, når det det gis pålegg om suspensjon etter [§ 20-35 første ledd](lov/2015-04-10-17/§20-35/ledd/1), også gi pålegg til parter i kontrakter med foretaket om ikke å heve eller avslutte kontrakten i tilfeller der det vurderes krisehåndtering av foretaket. Pålegget gjelder fra offentliggjøring av pålegget, og kan ikke gjelde lenger enn til midnatt ved utløpet av første virkedag etter offentliggjøringen. Pålegget skal tilgjengeliggjøres av Finanstilsynet gjennom ESAP i samsvar med [§ 20-4 a](lov/2015-04-10-17/§20-4a).
 
 ## VIII
 
@@ -290,13 +290,13 @@ Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av bestemmelser so
 
 ## IX
 
-I [lov 17. juni 2016 nr. 30 om EØS-finanstilsyn](lov/2016-06-17-30) skal ny § 3 a lyde:
+I [lov 17. juni 2016 nr. 30 om EØS-finanstilsyn](lov/2016-06-17-30) skal ny [§ 3 a](lov/2016-06-17-30/§3a) lyde:
 
 ## X
 
 I [lov 20. november 2020 nr. 128 om revisjon og revisorer](lov/2020-11-20-128) gjøres følgende endringer:
 
-Ny § 6-5 skal lyde:
+Ny [§ 6-5](lov/2020-11-20-128/§6-5) skal lyde:
 
 [§ 12-1 første ledd](lov/2020-11-20-128/§12-1/ledd/1) skal lyde:
 
@@ -310,7 +310,7 @@ Nåværende tredje ledd blir nytt fjerde ledd
 
 ## XI
 
-I [lov 18. juni 2021 nr. 136 om røystingsrådgjevarar](lov/2021-06-18-136) skal ny § 4 a lyde:
+I [lov 18. juni 2021 nr. 136 om røystingsrådgjevarar](lov/2021-06-18-136) skal ny [§ 4 a](lov/2021-06-18-136/§4a) lyde:
 
 ## XII
 
