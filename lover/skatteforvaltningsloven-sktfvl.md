@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-01-01"
 last_change_in_force: "2026-12-21"
 last_updated: "2022-03-23"
-xml_hash: "fb8f8ff697801aa65ae3ebd9b15203cea73285153c244dad237a0f8869acdeeb"
+xml_hash: "51d2c37c9841500935e34faf49fd29423b726662b21ba194474ee3fc07c7ad1f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -315,7 +315,7 @@ Når en tjenestemann er inhabil, skal det om nødvendig oppnevnes eller velges e
 
 ### § 5-6. Forhåndsvarsling
 
-(1) Før enkeltvedtak treffes, skal den vedtaket retter seg mot varsles med en passende frist for å uttale seg om saken. Den som har klagerett etter [§ 13-2](lov/2016-05-27-14/§13-2), skal varsles om vedtak som nevnt i denne bestemmelsen. Fristen for å uttale seg er seks måneder i saker om Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8.
+(1) Før enkeltvedtak treffes, skal den vedtaket retter seg mot varsles med en passende frist for å uttale seg om saken. Den som har klagerett etter [§ 13-2](lov/2016-05-27-14/§13-2), skal varsles om vedtak som nevnt i denne bestemmelsen. Fristen for å uttale seg er seks måneder i saker om Safe Harbour-regler gitt i medhold av [suppleringsskatteloven kapittel 8](lov/2024-01-12-1/kap8).
 
 (2) Forhåndsvarselet skal gjøre rede for hva saken gjelder og ellers inneholde det som anses påkrevd for at den vedtaket retter seg mot, på forsvarlig måte kan ivareta sine interesser.
 
@@ -1141,7 +1141,7 @@ For skattepliktig som har skattleggingsperiode på seks måneder eller kortere, 
 
 ### § 12-6. Frister for endring av skattefastsetting mv.
 
-(1) Fristen for å ta opp saker til endring etter [§§ 12-1](lov/2016-05-27-14/§12-1), [12-3](lov/2016-05-27-14/§12-3) og [12-4](lov/2016-05-27-14/§12-4) er fem år etter utgangen av skattleggingsperioden. For skatter som ikke fastsettes for en bestemt tidsperiode, gjelder fristen fra utgangen av det kalenderåret da den ordinære fristen for å gjennomføre fastsetting etter [kapittel 9](lov/2016-05-27-14/kap9), løp ut. Fastsetting av merverdiavgiftskompensasjon kan ikke tas opp til endring til gunst for den skattepliktige etter utløpet av fristene som nevnt i [merverdiavgiftskompensasjonsloven § 10](lov/2003-12-12-108/§10). For endring av fastsetting av suppleringsskatt er fristen fem år etter levering av skattemeldingen. Fristen for å bestride bruk av Safe Harbour-regler gitt i medhold av suppleringsskatteloven kapittel 8 er likevel tre år etter at melding for suppleringsskatt er mottatt. Når det ikke er fastsatt skatt etter [skatteloven § 10-70 første ledd](lov/1999-03-26-14/§10-70/ledd/1), er fristen for å ta opp saken til endring 15 år etter utgangen av skattleggingsperioden.
+(1) Fristen for å ta opp saker til endring etter [§§ 12-1](lov/2016-05-27-14/§12-1), [12-3](lov/2016-05-27-14/§12-3) og [12-4](lov/2016-05-27-14/§12-4) er fem år etter utgangen av skattleggingsperioden. For skatter som ikke fastsettes for en bestemt tidsperiode, gjelder fristen fra utgangen av det kalenderåret da den ordinære fristen for å gjennomføre fastsetting etter [kapittel 9](lov/2016-05-27-14/kap9), løp ut. Fastsetting av merverdiavgiftskompensasjon kan ikke tas opp til endring til gunst for den skattepliktige etter utløpet av fristene som nevnt i [merverdiavgiftskompensasjonsloven § 10](lov/2003-12-12-108/§10). For endring av fastsetting av suppleringsskatt er fristen fem år etter levering av skattemeldingen. Fristen for å bestride bruk av Safe Harbour-regler gitt i medhold av [suppleringsskatteloven kapittel 8](lov/2024-01-12-1/kap8) er likevel tre år etter at melding for suppleringsskatt er mottatt. Når det ikke er fastsatt skatt etter [skatteloven § 10-70 første ledd](lov/1999-03-26-14/§10-70/ledd/1), er fristen for å ta opp saken til endring 15 år etter utgangen av skattleggingsperioden.
 
 (2) Fristen er ti år dersom den skattepliktige ilegges skjerpet tilleggsskatt eller anmeldes for brudd på straffebestemmelsene i [straffeloven §§ 378](lov/2005-05-20-28/§378) til [380](lov/2005-05-20-28/§380). Vedtak om endring som er truffet i medhold av tiårsfristen, bortfaller dersom vedtaket om skjerpet tilleggsskatt oppheves eller anmeldelsen ikke leder til straffereaksjon for brudd på de nevnte bestemmelsene. Fristen er ti år også i saker hvor det ikke ilegges tilleggsskatt fordi vilkårene i [§ 14-4](lov/2016-05-27-14/§14-4) bokstav d er oppfylt.
 
