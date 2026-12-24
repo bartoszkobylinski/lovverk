@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1994-01-01"
 last_change_in_force: "2023-11-03"
 last_updated: null
-xml_hash: "251b1f761e3fa6ae783180a734396dde8d8e483c04df97769cb38c78f350939d"
+xml_hash: "dc57e6a47ce0c87524aab341db25d040c9643226ae0209332fd9c86a3e1df300"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-04-29T11:20:30.048320+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -26,7 +26,7 @@ eu_basis: []
 
 Finanstilsynet fører tilsyn med livsforsikringsforetak, skadeforsikringsforetak, gjenforsikringsforetak, pensjonsforetak, kredittinstitusjoner, forvaltningsselskap, e-pengeforetak, betalingsforetak og opplysningsfullmektiger som har hovedsete i annen EØS-stat og driver virksomhet i Norge. Tilsynet føres i overensstemmelse med de direktiver som omfattes av EØS-avtalen vedlegg IX, direktiv (EU) [2015/2366](eu/32015l2366*) og lovgivningen for øvrig.
 
-> Endret ved [forskrifter 19 des 1996 nr. 1321](forskrift/1996-12-19-1321), [30 juni 2006 nr. 864](forskrift/2006-06-30-864), [3 mai 2007 nr. 467](forskrift/2007-05-03-467), [27 juni 2008 nr. 768](forskrift/2008-06-27-768), [18 des 2009 nr. 1726](forskrift/2009-12-18-1726) (i kraft 21 des 2009), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019).
+> Endret ved [forskrifter 19 des 1996 nr. 1321](forskrift/1996-12-19-1321), [30 juni 2006 nr. 864](forskrift/2006-06-30-864), [3 mai 2007 nr. 467](forskrift/2007-05-03-467), [27 juni 2008 nr. 768](forskrift/2008-06-27-768), [18 des 2009 nr. 1726](forskrift/2009-12-18-1726) (i kraft 21 des 2009), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## § 2. Tilsyn fra vedkommende myndigheter i hjemlandet
 
@@ -68,4 +68,4 @@ Finanstilsynet kan etter anmodning fra tilsynsmyndigheten i foretakets hjemland 
 
 Denne forskriften trer i kraft samtidig med at Avtalen om Det europeiske økonomiske samarbeidsområde trer i kraft.
 
-> Endret ved [forskrifter 19 des 1996 nr. 1321](forskrift/1996-12-19-1321) (tidligere [§ 4](forskrift/1996-12-19-1321/§4)), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017, tidligere § 5), [5 juli 2023 nr. 1244](forskrift/2023-07-05-1244) (tidligere § 7), [3 nov 2023 nr. 1776](forskrift/2023-11-03-1776) (tidligere § 8).
+> Endret ved [forskrifter 19 des 1996 nr. 1321](forskrift/1996-12-19-1321) (tidligere § 4), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017, tidligere § 5), [5 juli 2023 nr. 1244](forskrift/2023-07-05-1244) (tidligere § 7), [3 nov 2023 nr. 1776](forskrift/2023-11-03-1776) (tidligere § 8). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
