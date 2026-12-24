@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-12-21"
 last_change_in_force: null
 last_updated: null
-xml_hash: "1a384943cb04005794065a7d70b7c67ada3d59fe2f35957a98c2778c4e36a835"
+xml_hash: "c721d638f2a10c95f17775aaec5ed8a5c3f98b0d7988573a02eec1fd74d82744"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -39,9 +39,9 @@ Lovens tittel skal lyde:
 
 1. for salg til storhusholdning, kiosk, bensinstasjoner og servicehandel.
 
-Ny § 6 a skal lyde:
+Ny [§ 6 a](lov/2020-04-17-29/§6a) skal lyde:
 
-Ny § 6 b skal lyde:
+Ny [§ 6 b](lov/2020-04-17-29/§6b) skal lyde:
 
 [§ 9](lov/2020-04-17-29/§9) skal lyde:
 
