@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: "2026-12-01"
 last_updated: null
-xml_hash: "21caa7a0e48de04724cbbcffb8cff0c58a71fcdb5b1eb98246c673a2d340ddb9"
+xml_hash: "a4eed5c5d082137603a9bf0c40697bf13bfc628efd681d49988e300395d839f2"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -263,9 +263,13 @@ For å kunne bli teken opp i regional kvote, må søkaren legge fram dokumentasj
 2. vitnemål frå grunnskuleopplæring i regionen
 3. budd i regionen minst 10 år totalt.
 
+> **Vert endra** ved forskrift [17 des 2026 nr. 3086](forskrift/2026-12-17-3086) (i kraft 1 jan 2027).
+
 ### § 5-12. Kvotar for sikre eit visst antal studentar av begge kjønn
 
 Når særskilde omstende gjer det ønskeleg, og vilkåra i [likestillings- og diskrimineringsloven](lov/2017-06-16-51) om positiv særbehandling er oppfylt, kan departementet fastsette kvotar på einskilde studium for å jamne ut skilnader, oppnå meir likestilling mellom kjønna og sikre at eit visst antal studentar av begge kjønn er representert på studiet og i yrket studiet fører til.
+
+> **Vert endra** ved forskrift [17 des 2026 nr. 3086](forskrift/2026-12-17-3086) (i kraft 1 jan 2027).
 
 ### § 5-13. Andre spesielle kvotar
 
@@ -902,7 +906,7 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 
 ## Vedlegg III: Spesielle opptakskrav
 
-> Vedlegg endra ved forskrifter [24 nov 2026 nr. 2473](forskrift/2026-11-24-2473), [1 des 2026 nr. 2594](forskrift/2026-12-01-2594). **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+> Vedlegg endra ved forskrifter [24 nov 2026 nr. 2473](forskrift/2026-11-24-2473), [1 des 2026 nr. 2594](forskrift/2026-12-01-2594). **Vert endra** ved forskrifter [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027), [17 des 2026 nr. 3086](forskrift/2026-12-17-3086) (i kraft 1 jan 2027).
 
 *Tabell A: Spesielle opptakskrav for opptak til helse- og veterinærfag*
 
