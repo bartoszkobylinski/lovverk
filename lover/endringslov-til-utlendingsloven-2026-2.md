@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "b694d0b72a16aa916cb7808519d7f98033f63e03a7ea63a53dca2e2d7341c76c"
+xml_hash: "ef4b9c18d338e291f3a14c880017bd8f90bf0f407d8c821e556c3b0730295dfd"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,13 +34,13 @@ I [lov 15. mai 2008 nr. 35 om utlendingers adgang til riket og deres opphold her
 
 1. kriminalomsorgen
 
-Ny § 84 c skal lyde:
+Ny [§ 84 c](lov/2008-05-15-35/§84c) skal lyde:
 
 [§ 107](lov/2008-05-15-35/§107) skal lyde:
 
 [§ 107 a](lov/2008-05-15-35/§107a) skal lyde:
 
-Nye §§ 107 b til 107 i skal lyde:
+Nye [§§ 107 b](lov/2008-05-15-35/§107b) til [107 i](lov/2008-05-15-35/§107i) skal lyde:
 
 Gjeldende [§ 107 a](lov/2008-05-15-35/§107a) blir ny § 107 j.
 
