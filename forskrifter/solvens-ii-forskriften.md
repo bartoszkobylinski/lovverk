@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2016-01-01"
 last_change_in_force: "2026-11-30"
 last_updated: "2026-10-01"
-xml_hash: "e2719b0fb28dd5ed31b804bee19cf18d7194a90fdce2e649fd2ff94a863ee079"
+xml_hash: "3ff43deaa87c91928f4e20caa47e1ebcfeee09598c7576569194dbfc40084ddb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -271,6 +271,8 @@ Minstekapitalkravet skal ikke være mindre enn kravet til startkapital i [finans
 ### § 29. Melding om brudd på kravene til egnethet
 
 (1) Forsikringsforetak skal gi særskilt melding til Finanstilsynet i tilfeller der personer som nevnt i [finansforetaksloven § 3-1](lov/2015-04-10-17/§3-1) fjerde ledd er skiftet ut fordi de ikke lenger oppfyller kravene til egnethet i loven [§ 3-5](lov/2015-04-10-17/§3-5).
+
+> **Oppheves** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Kapittel 7. Kapitalkravstillegg
 
