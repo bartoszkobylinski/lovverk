@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2017-01-01"
 last_change_in_force: "2024-01-01"
 last_updated: "2022-01-01"
-xml_hash: "47e34bed24b6f96ba431e03cac574a27d083d1575769fd4df1307121da8150de"
+xml_hash: "2dd0cd67d2edb56d69788d308cfa382e916004ada3e4582b45eb71611f27a7eb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -380,7 +380,7 @@ Aktuarfunksjonen skal også påse at tilordning av avkastning og overskudd ved f
 
 Finanstilsynet kan ved enkeltvedtak unnta pensjonsforetak som forvalter pensjonsordninger med færre enn 100 medlemmer fra kravet om uavhengig kontrollfunksjon for internrevisjon i [finansforetaksloven § 8-16](lov/2015-04-10-17/§8-16) og [§ 13-5](lov/2015-04-10-17/§13-5) annet ledd og forskrifter om internrevisjonsfunksjon gitt i medhold av bestemmelsene.
 
-> Tilføyd ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023).
+> Tilføyd ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 28. Egenvurdering av risiko
 
