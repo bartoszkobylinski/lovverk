@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "112e442aac000758a6d9bff42576f9641005745fc7f8625bbfea9a1ffa029a70"
+xml_hash: "b41e0ee4229bacfd1d79f94616777323b40d42829056773425f35b5252a0f5de"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -39,7 +39,7 @@ Tredje ledd ny bokstav e skal lyde:
 
 1. før gjennomføring av metningsdykkeoperasjoner på landanlegg.
 
-Ny § 29a skal lyde:
+Ny [§ 29a](forskrift/2010-04-29-611/§29a) skal lyde:
 
 [§ 34](forskrift/2010-04-29-611/§34) Opplysninger om overvåking, utslipp og risiko for forurensning første ledd bokstav a andre punktum skal lyde:
 
