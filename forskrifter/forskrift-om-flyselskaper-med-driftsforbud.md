@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2007-12-14"
-last_change_in_force: "2026-07-16"
+last_change_in_force: "2026-12-18"
 last_updated: "2019-06-14"
-xml_hash: "43ac39ddf9173f408e8c68d0e894d6f0f1fdcc4e7252115ec2649464cf418b44"
+xml_hash: "28a34350b9c57bcad9b3e5b6c12a0ebcf53d550fcf66857a770807e708717c7b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-24T11:14:16.944431+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -78,10 +78,11 @@ eu_basis: []
 46. gjennomføringsforordning [(EU) 2025/1144](eu/32025r1144) av 3. juni 2025
 47. gjennomføringsforordning [(EU) 2025/2476](eu/32025r2476) av 8. desember 2025
 48. gjennomføringsforordning [(EU) 2026/1317](eu/32026r1317) av 8. juni 2026
+49. gjennomføringsforordning [(EU) 2026/2791](eu/32026r2791) av 10. desember 2026
 
 gjelder som forskrift med de tilpasninger som følger av vedlegg XIII, protokoll 1 til avtalen og avtalen for øvrig. Under henvisning til EØS-avtalen vedlegg XIII nr. 66za annet avsnitt bokstav (a) gjelder endringsforordningene nevnt ovenfor som norsk rett selv om de ennå ikke er tatt inn i EØS-avtalen.
 
-> Endret ved [forskrifter 15 april 2008 nr. 358](forskrift/2008-04-15-358), [28 juli 2008 nr. 834](forskrift/2008-07-28-834), [17 nov 2008 nr. 1218](forskrift/2008-11-17-1218), [15 april 2009 nr. 418](forskrift/2009-04-15-418), [16 juli 2009 nr. 1009](forskrift/2009-07-16-1009), [27 nov 2009 nr. 1412](forskrift/2009-11-27-1412) (i kraft 28 nov 2009), [6 april 2010 nr. 494](forskrift/2010-04-06-494), [9 juli 2010 nr. 1086](forskrift/2010-07-09-1086), [15 sep 2010 nr. 1272](forskrift/2010-09-15-1272), [25 nov 2010 nr. 1478](forskrift/2010-11-25-1478), [29 april 2011 nr. 432](forskrift/2011-04-29-432), [25 nov 2011 nr. 1137](forskrift/2011-11-25-1137), [16 april 2012 nr. 312](forskrift/2012-04-16-312), [12 des 2012 nr. 1239](forskrift/2012-12-12-1239), [11 juli 2013 nr. 898](forskrift/2013-07-11-898), [6 des 2013 nr. 1711](forskrift/2013-12-06-1711), [22 april 2014 nr. 556](forskrift/2014-04-22-556), [16 des 2014 nr. 1709](forskrift/2014-12-16-1709), [2 juli 2015 nr. 875](forskrift/2015-07-02-875), [16 des 2015 nr. 1699](forskrift/2015-12-16-1699), [20 juni 2016 nr. 737](forskrift/2016-06-20-737), [16 des 2016 nr. 1663](forskrift/2016-12-16-1663), [18 mai 2017 nr. 613](forskrift/2017-05-18-613), [4 des 2017 nr. 1915](forskrift/2017-12-04-1915), [27 juni 2018 nr. 1053](forskrift/2018-06-27-1053), [13 des 2018 nr. 2003](forskrift/2018-12-13-2003), [15 april 2019 nr. 719](forskrift/2019-04-15-719), [19 des 2019 nr. 2079](forskrift/2019-12-19-2079), [18 juni 2020 nr. 1263](forskrift/2020-06-18-1263), [22 des 2020 nr. 3158](forskrift/2020-12-22-3158), [3 juni 2021 nr. 1790](forskrift/2021-06-03-1790), [8 des 2021 nr. 3587](forskrift/2021-12-08-3587), [10 juni 2022 nr. 1025](forskrift/2022-06-10-1025), [13 des 2022 nr. 2318](forskrift/2022-12-13-2318), [21 sep 2023 nr. 1798](forskrift/2023-09-21-1798), [17 jan 2024 nr. 103](forskrift/2024-01-17-103), [27 juni 2024 nr. 1381](forskrift/2024-06-27-1381) (i kraft 1 juli 2024), [18 juli 2024 nr 1823](forskrift/2024-07-18-1823), [12 sep 2024 nr. 2146](forskrift/2024-09-12-2146), [9 feb 2025 nr. 263](forskrift/2025-02-09-263), [7 juli 2025 nr. 1488](forskrift/2025-07-07-1488), [12 feb 2026 nr. 315](forskrift/2026-02-12-315), [16 juli 2026 nr. 1568](forskrift/2026-07-16-1568).
+> Endret ved [forskrifter 15 april 2008 nr. 358](forskrift/2008-04-15-358), [28 juli 2008 nr. 834](forskrift/2008-07-28-834), [17 nov 2008 nr. 1218](forskrift/2008-11-17-1218), [15 april 2009 nr. 418](forskrift/2009-04-15-418), [16 juli 2009 nr. 1009](forskrift/2009-07-16-1009), [27 nov 2009 nr. 1412](forskrift/2009-11-27-1412) (i kraft 28 nov 2009), [6 april 2010 nr. 494](forskrift/2010-04-06-494), [9 juli 2010 nr. 1086](forskrift/2010-07-09-1086), [15 sep 2010 nr. 1272](forskrift/2010-09-15-1272), [25 nov 2010 nr. 1478](forskrift/2010-11-25-1478), [29 april 2011 nr. 432](forskrift/2011-04-29-432), [25 nov 2011 nr. 1137](forskrift/2011-11-25-1137), [16 april 2012 nr. 312](forskrift/2012-04-16-312), [12 des 2012 nr. 1239](forskrift/2012-12-12-1239), [11 juli 2013 nr. 898](forskrift/2013-07-11-898), [6 des 2013 nr. 1711](forskrift/2013-12-06-1711), [22 april 2014 nr. 556](forskrift/2014-04-22-556), [16 des 2014 nr. 1709](forskrift/2014-12-16-1709), [2 juli 2015 nr. 875](forskrift/2015-07-02-875), [16 des 2015 nr. 1699](forskrift/2015-12-16-1699), [20 juni 2016 nr. 737](forskrift/2016-06-20-737), [16 des 2016 nr. 1663](forskrift/2016-12-16-1663), [18 mai 2017 nr. 613](forskrift/2017-05-18-613), [4 des 2017 nr. 1915](forskrift/2017-12-04-1915), [27 juni 2018 nr. 1053](forskrift/2018-06-27-1053), [13 des 2018 nr. 2003](forskrift/2018-12-13-2003), [15 april 2019 nr. 719](forskrift/2019-04-15-719), [19 des 2019 nr. 2079](forskrift/2019-12-19-2079), [18 juni 2020 nr. 1263](forskrift/2020-06-18-1263), [22 des 2020 nr. 3158](forskrift/2020-12-22-3158), [3 juni 2021 nr. 1790](forskrift/2021-06-03-1790), [8 des 2021 nr. 3587](forskrift/2021-12-08-3587), [10 juni 2022 nr. 1025](forskrift/2022-06-10-1025), [13 des 2022 nr. 2318](forskrift/2022-12-13-2318), [21 sep 2023 nr. 1798](forskrift/2023-09-21-1798), [17 jan 2024 nr. 103](forskrift/2024-01-17-103), [27 juni 2024 nr. 1381](forskrift/2024-06-27-1381) (i kraft 1 juli 2024), [18 juli 2024 nr 1823](forskrift/2024-07-18-1823), [12 sep 2024 nr. 2146](forskrift/2024-09-12-2146), [9 feb 2025 nr. 263](forskrift/2025-02-09-263), [7 juli 2025 nr. 1488](forskrift/2025-07-07-1488), [12 feb 2026 nr. 315](forskrift/2026-02-12-315), [16 juli 2026 nr. 1568](forskrift/2026-07-16-1568), [18 des 2026 nr. 3095](forskrift/2026-12-18-3095).
 
 ## § 2. Svalbard
 
