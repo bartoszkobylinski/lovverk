@@ -11,13 +11,13 @@ ministry:
   - "Landbruks- og matdepartementet"
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2005-04-12"
-last_change_in_force: "2026-12-16"
+last_change_in_force: "2026-12-18"
 last_updated: "2017-06-01"
-xml_hash: "7547b4d7fce68354759d7e90b12bcbcad9409f9d0c8c965dc9a840cd9532b595"
+xml_hash: "c4eae9e390c6f6fe88b402ccdec5e88051f2f89bb98d2efb3fb93da42c9effc8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2026-12-27T10:59:41.645716+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -87,7 +87,6 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EF) nr. 1288/2004](eu/32004r1288) (endret ved forordning [(EF) nr. 1812/2005](eu/32005r1812), forordning [(EU) nr. 1018/2012](eu/32012r1018), forordning [(EU) nr. 1061/2013](eu/32013r1061), forordning [(EU) nr. 1109/2014](eu/32014r1109), forordning [(EU) 2017/1145](eu/32017r1145) og forordning [(EU) 2020/147](eu/32020r0147)),
 - forordning [(EF) nr. 1333/2004](eu/32004r1333),
 - forordning [(EF) nr. 1356/2004](eu/32004r1356) (endret ved forordning [(EF) nr. 108/2007](eu/32007r0108) og forordning [(EF) nr. 1096/2008](eu/32008r1096)),
-- forordning [(EF) nr. 1464/2004](eu/32004r1464) (endret ved forordning [(EF) nr. 545/2006](eu/32006r0545), forordning [(EU) nr. 884/2010](eu/32010r0884) og forordning [(EU) 2019/138](eu/32019r0138)),
 - forordning [(EF) nr. 255/2005](eu/32005r0255) (endret ved forordning [(EU) nr. 171/2011](eu/32011r0171), forordning [(EU) 2015/1053](eu/32015r1053), forordning [(EU) 2015/1399](eu/32015r1399), forordning [(EU) 2017/1145](eu/32017r1145) og forordning [(EU) 2017/1896](eu/32017r1896)),
 - forordning [(EF) nr. 358/2005](eu/32005r0358) (endret ved forordning [(EU) 2017/429](eu/32017r0429), forordning [(EU) 2017/1145](eu/32017r1145)), forordning [(EU) 2017/963](eu/32017r0963), forordning [(EU) 2021/758](eu/32021r0758) og forordning [(EU) 2025/2575](eu/32025r2575)),
 - forordning [(EF) nr. 521/2005](eu/32005r0521) (endret ved forordning [(EF) nr. 1812/2005](eu/32005r1812), forordning [(EU) 221/2011](eu/32011r0221) og forordning [(EU) 2017/1145](eu/32017r1145)),
@@ -182,23 +181,17 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2015/489](eu/32015r0489),
 - forordning [(EU) 2015/661](eu/32015r0661),
 - forordning [(EU) 2015/662](eu/32015r0662),
-- forordning [(EU) 2015/722](eu/32015r0722),
 - forordning [(EU) 2015/724](eu/32015r0724*),
 - forordning [(EU) 2015/1060](eu/32015r1060),
 - forordning [(EU) 2015/1061](eu/32015r1061),
-- forordning [(EU) 2015/1152](eu/32015r1152),
 - forordning [(EU) 2015/1417](eu/32015r1417),
-- forordning [(EU) 2015/1426](eu/32015r1426),
 - forordning [(EU) 2015/1486](eu/32015r1486),
 - forordning [(EU) 2015/1489](eu/32015r1489),
-- forordning [(EU) 2015/1490](eu/32015r1490),
 - forordning [(EU) 2015/1408](eu/32015r1408),
 - forordning [(EU) 2015/1415](eu/32015r1415),
 - forordning [(EU) 2015/1416](eu/32015r1416),
 - forordning [(EU) 2015/2304](eu/32015r2304),
 - forordning [(EU) 2015/2305](eu/32015r2305) (endret ved forordning [(EU) 2024/262](eu/32024r0262)),
-- forordning [(EU) 2015/2306](eu/32015r2306),
-- forordning [(EU) 2015/2307](eu/32015r2307),
 - forordning [(EU) 2015/2382](eu/32015r2382),
 - forordning [(EU) 2016/104](eu/32016r0104),
 - forordning [(EU) 2016/329](eu/32016r0329) (endret ved forordning [(EU) 2017/2231](eu/32017r2231)),
@@ -206,7 +199,6 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2016/897](eu/32016r0897) (endret ved forordning [(EU) 2020/146](eu/32020r0146) og forordning [(EU) 2022/703](eu/32022r0703)),
 - forordning [(EU) 2016/898](eu/32016r0898) (endret ved forordning [(EU) 2022/268](eu/32022r0268)),
 - forordning [(EU) 2016/899](eu/32016r0899) (endret ved forordning [(EU) 2019/221](eu/32019r0221) og forordning [2024/2183](eu/32024r2183)),
-- forordning [(EU) 2016/900](eu/32016r0900*),
 - forordning [(EU) 2016/972](eu/32016r0972),
 - forordning [(EU) 2016/973](eu/32016r0973*),
 - forordning [(EU) 2016/1095](eu/32016r1095) (endret ved forordning [(EU) 2022/1458](eu/32022r1458)),
@@ -234,7 +226,6 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2017/187](eu/32017r0187),
 - forordning [(EU) 2017/194](eu/32017r0194),
 - forordning [(EU) 2017/210](eu/32017r0210),
-- forordning [(EU) 2017/211](eu/32017r0211),
 - forordning [(EU) 2017/219](eu/32017r0219),
 - forordning [(EU) 2017/307](eu/32017r0307),
 - forordning [(EU) 2017/420](eu/32017r0420),
@@ -296,9 +287,7 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2015/104](eu/32015r0104*),
 - forordning [(EU) nr. 159/2013](eu/32013r0159),
 - forordning [(EU) 2018/982](eu/32018r0982) (endret ved forordning [(EU) 2022/268](eu/32022r0268) og forordning [(EU) 2023/1171](eu/32023r1171)),
-- forordning [(EU) 2018/983](eu/32018r0983),
 - forordning [(EU) 2018/1039](eu/32018r1039) (endret ved forordning [(EU) 2022/1445](eu/32022r1445)),
-- forordning [(EU) 2018/1550](eu/32018r1550),
 - forordning [(EU) 2018/1568](eu/32018r1568),
 - forordning [(EU) 2018/1566](eu/32018r1566*),
 - forordning [(EU) 2019/8](eu/32019r0008),
@@ -337,7 +326,7 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2019/894](eu/32019r0894),
 - forordning [(EU) 2019/1313](eu/32019r1313),
 - forordning [(EU) 2019/1315](eu/32019r1315),
-- forordning [(EU) 2019/1324](eu/32019r1324),
+- forordning [(EU) 2019/1324](eu/32019r1324) (endret ved forordning [(EU) 2026/1802](eu/32026r1802)),
 - forordning [(EU) 2020/106](eu/32020r0106),
 - forordning [(EU) 2020/107](eu/32020r0107),
 - forordning [(EU) 2019/1947](eu/32019r1947),
@@ -357,7 +346,6 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2020/996](eu/32020r0996) (endret ved forordning [(EU) 2023/1168](eu/32023r1168)),
 - forordning [(EU) 2020/997](eu/32020r0997) (endret ved forordning [(EU) 2025/1395](eu/32025r1395)),
 - forordning [(EU) 2020/998](eu/32020r0998),
-- forordning [(EU) 2020/1031](eu/32020r1031),
 - forordning [(EU) 2020/1032](eu/32020r1032),
 - forordning [(EU) 2020/149](eu/32020r0149) (endret ved forordning [(EU) 2025/1426](eu/32025r1426)),
 - forordning [(EU) 2020/150](eu/32020r0150),
@@ -382,7 +370,7 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2020/1094](eu/32020r1094),
 - forordning [(EU) 2020/1095](eu/32020r1095),
 - forordning [(EU) 2020/1096](eu/32020r1096),
-- forordning [(EU) 2020/1097](eu/32020r1097) (endret ved forordning [(EU) 2021/420](eu/32021r0420)),
+- forordning [(EU) 2020/1097](eu/32020r1097) (endret ved forordning [(EU) 2021/420](eu/32021r0420) og forordning [(EU) 2026/1712](eu/32026r1712)),
 - forordning [(EU) 2020/1098](eu/32020r1098),
 - forordning [(EU) 2020/1175](eu/32020r1175),
 - forordning [(EU) 2020/1363](eu/32020r1363),
@@ -392,7 +380,6 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2020/1374](eu/32020r1374),
 - forordning [(EU) 2020/1375](eu/32020r1375),
 - forordning [(EU) 2020/1376](eu/32020r1376),
-- forordning [(EU) 2020/1377](eu/32020r1377),
 - forordning [(EU) 2020/1378](eu/32020r1378),
 - forordning [(EU) 2020/1395](eu/32020r1395) (endret ved forordning [(EU) 2021/733](eu/32021r0733) og forordning [(EU) 2026/1036](eu/32026r1036)),
 - forordning [(EU) 2020/1396](eu/32020r1396),
@@ -450,7 +437,6 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2021/1410](eu/32021r1410) (endret ved forordning [(EU) 2022/270](eu/32022r0270)),
 - forordning [(EU) 2021/1411](eu/32021r1411),
 - forordning [(EU) 2021/1412](eu/32021r1412),
-- forordning [(EU) 2021/1413](eu/32021r1413),
 - forordning [(EU) 2021/1414](eu/32021r1414),
 - forordning [(EU) 2021/1424](eu/32021r1424),
 - forordning [(EU) 2021/1425](eu/32021r1425),
@@ -496,7 +482,7 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2022/1419](eu/32022r1419),
 - forordning [(EU) 2022/1420](eu/32022r1420),
 - forordning [(EU) 2022/1421](eu/32022r1421) (endret ved forordning [(EU) 2024/239](eu/32024r0239)),
-- forordning [(EU) 2022/1452](eu/32022r1452) (endret ved forordning [(EU) 2023/585](eu/32023r0585) og forordning [(EU) 2024/2179](eu/32024r2179)),
+- forordning [(EU) 2022/1452](eu/32022r1452) (endret ved forordning [(EU) 2023/585](eu/32023r0585) og forordning [(EU) 2024/2179](eu/32024r2179) og forordning [(EU) 2026/1811](eu/32026r1811)),
 - forordning [(EU) 2022/1453](eu/32022r1453),
 - forordning [(EU) 2022/1490](eu/32022r1490) (endret ved forordning [(EU) 2024/239](eu/32024r0239)),
 - forordning [(EU) 2022/1493](eu/32022r1493) (endret ved forordning [(EU) 2023/584](eu/32023r0584)),
@@ -521,7 +507,7 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2023/669](eu/32023r0669),
 - forordning [(EU) 2023/255](eu/32023r0255),
 - forordning [(EU) 2023/256](eu/32023r0256),
-- forordning [(EU) 2023/263](eu/32023r0263) (endret ved forordning [(EU) 2026/154](eu/32026r0154)),
+- forordning [(EU) 2023/263](eu/32023r0263) (endret ved forordning [(EU) 2026/154](eu/32026r0154) og forordning [(EU) 2026/1751](eu/32026r1751)),
 - forordning [(EU) 2023/907](eu/32023r0907),
 - forordning [(EU) 2023/1163](eu/32023r1163),
 - forordning [(EU) 2023/1167](eu/32023r1167) (endret ved forordning [(EU) 2024/2183](eu/32024r2183))
@@ -691,7 +677,7 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2025/1523](eu/32025r1523),
 - forordning [(EU) 2025/1527](eu/32025r1527),
 - forordning [(EU) 2025/1915](eu/32025r1915),
-- forordning [(EU) 2025/1928](eu/32025r1928),
+- forordning [(EU) 2025/1928](eu/32025r1928) (endret ved forordning [(EU) 2026/1712](eu/32026r1712)),
 - forordning [(EU) 2025/1254](eu/32025r1254),
 - forordning [(EU) 2025/1776](eu/32025r1776),
 - forordning [(EU) 2025/1782](eu/32025r1782),
@@ -724,9 +710,9 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2026/96](eu/32026r0096),
 - forordning [(EU) 2026/103](eu/32026r0103) (endret ved forordning [(EU) 2026/1471](eu/32026r1471)),
 - forordning [(EU) 2026/108](eu/32026r0108),
-- forordning [(EU) 2026/154](eu/32026r0154),
+- forordning [(EU) 2026/154](eu/32026r0154) (rettet ved forordning [(EU) 2026/1751](eu/32026r1751)),
 - forordning [(EU) 2026/155](eu/32026r0155),
-- forordning [(EU) 2026/164](eu/32026r0164),
+- forordning [(EU) 2026/164](eu/32026r0164) (endret ved forordning [(EU) 2026/2070](eu/32026r2070)),
 - forordning [(EU) 2026/167](eu/32026r0167),
 - forordning [(EU) 2026/168](eu/32026r0168),
 - forordning [(EU) 2026/171](eu/32026r0171),
@@ -734,7 +720,6 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2026/348](eu/32026r0348),
 - forordning [(EU) 2026/352](eu/32026r0352),
 - forordning [(EU) 2026/353](eu/32026r0353),
-- forordning [(EU) 2026/356](eu/32026r0356).
 - forordning [(EU) 2026/402](eu/32026r0402),
 - forordning [(EU) 2026/404](eu/32026r0404),
 - forordning [(EU) 2026/460](eu/32026r0460),
@@ -760,12 +745,38 @@ EØS-avtalen vedlegg I, [kapittel II](lov/1992-11-27-109/kap2), med følgende fo
 - forordning [(EU) 2026/1146](eu/32026r1146),
 - forordning [(EU) 2026/1148](eu/32026r1148),
 - forordning [(EU) 2026/1150](eu/32026r1150),
-- forordning [(EU) 2026/1151](eu/32026r1151) og
-- forordning [(EU) 2026/1234](eu/32026r1234)
+- forordning [(EU) 2026/1151](eu/32026r1151),
+- forordning [(EU) 2026/1234](eu/32026r1234),
+- forordning [(EU) 2026/1756](eu/32026r1756),
+- forordning [(EU) 2026/1772](eu/32026r1772),
+- forordning [(EU) 2026/1777](eu/32026r1777),
+- forordning [(EU) 2026/1786](eu/32026r1786),
+- forordning [(EU) 2026/1811](eu/32026r1811),
+- forordning [(EU) 2026/1822](eu/32026r1822),
+- forordning [(EU) 2026/1832](eu/32026r1832),
+- forordning [(EU) 2026/1859](eu/32026r1859),
+- forordning [(EU) 2026/1860](eu/32026r1860),
+- forordning [(EU) 2026/1865](eu/32026r1865),
+- forordning [(EU) 2026/2027](eu/32026r2027),
+- forordning [(EU) 2026/2072](eu/32026r2072),
+- forordning [(EU) 2026/2076](eu/32026r2076),
+- forordning [(EU) 2026/2077](eu/32026r2077),
+- forordning [(EU) 2026/2084](eu/32026r2084)
+- forordning [(EU) 2026/2087](eu/32026r2087),
+- forordning [(EU) 2026/2090](eu/32026r2090),
+- forordning [(EU) 2026/2091](eu/32026r2091),
+- forordning [(EU) 2026/2110](eu/32026r2110),
+- forordning [(EU) 2026/2113](eu/32026r2113),
+- forordning [(EU) 2026/2115](eu/32026r2115),
+- forordning [(EU) 2026/2120](eu/32026r2120),
+- forordning [(EU) 2026/2128](eu/32026r2128),
+- forordning [(EU) 2026/2129](eu/32026r2129),
+- forordning [(EU) 2026/2130](eu/32026r2130) og
+- forordning [(EU) 2026/2158](eu/32026r2158)
 
 gjelder som forskrift med de tilpasninger som følger av [EØS-avtalen vedlegg I](avtale/avt-1992-05-02-1-v1), protokoll 1 til avtalen og avtalen for øvrig.
 
-Godkjente fôrtilsetningsstoffer etter direktiv [70/524/EØF](eu/31970l0524), som er gitt uten tidsbegrensning og er i påvente av ny godkjenning etter forordning [(EF) nr. 1831/2003](eu/32003r1831), gjelder inntil videre med de endringer som følger av forordning [(EU) 2021/758](eu/32021r0758), forordning [(EU) 2021/2090](eu/32021r2090), forordning [(EU) 2023/1173](eu/32023r1173) og forordning [(EU) 2024/1727](eu/32024r1727), forordning [(EU) 2024/2039](eu/32024r2039), forordning [(EU) 2025/2575](eu/32025r2575), forordning [(EU) 2026/95](eu/32026r0095) og forordning [(EU) 2026/96](eu/32026r0096). Forordningene gjelder som forskrift med de tilpasninger som følger av vedlegg I, kapittel II, protokoll 1 til avtalen og [EØS-avtalen](lov/1992-11-27-109/eøsl) for øvrig.
+Godkjente fôrtilsetningsstoffer etter direktiv [70/524/EØF](eu/31970l0524), som er gitt uten tidsbegrensning og er i påvente av ny godkjenning etter forordning [(EF) nr. 1831/2003](eu/32003r1831), gjelder inntil videre med de endringer som følger av forordning [(EU) 2021/758](eu/32021r0758), forordning [(EU) 2021/2090](eu/32021r2090), forordning [(EU) 2023/1173](eu/32023r1173) og forordning [(EU) 2024/1727](eu/32024r1727), forordning [(EU) 2024/2039](eu/32024r2039), forordning [(EU) 2025/2575](eu/32025r2575), forordning [(EU) 2026/95](eu/32026r0095), forordning [(EU) 2026/96](eu/32026r0096) og forordning [(EU) 2026/2120](eu/32026r2120). Forordningene gjelder som forskrift med de tilpasninger som følger av [vedlegg I kapittel II](avtale/avt-1992-05-02-1-v1/kapII), protokoll 1 til avtalen og [EØS-avtalen](lov/1992-11-27-109/eøsl) for øvrig.
 
 Stjerneanisterpener som fôrtilsetningsstoff tilbaketrekkes fra markedet, jf. forordning [(EU) 2024/1201](eu/32024r1201).
 
@@ -773,7 +784,7 @@ Fôrtilsetningsstoffer, tillatt brukt i fôrvare, er tatt inn i EU's register ov
 
 1 EU-register over godkjente tilsetningsstoffer i fôr: https://ec.europa.eu/food/sites/food/files/safety/docs/animal-feed-eu-reg-comm_register_feed_additives_1831-03.pdf
 
-> Endret ved [forskrifter 15 juni 2005 nr. 678](forskrift/2005-06-15-678), [25 okt 2005 nr. 1252](forskrift/2005-10-25-1252), [22 mars 2006 nr. 365](forskrift/2006-03-22-365), [13 nov 2006 nr. 1318](forskrift/2006-11-13-1318), [14 mars 2007 nr. 268](forskrift/2007-03-14-268), [15 juni 2007 nr. 665](forskrift/2007-06-15-665), [28 juni 2007 nr. 813](forskrift/2007-06-28-813), [31 juli 2007 nr. 940](forskrift/2007-07-31-940), [24 okt 2007 nr. 1174](forskrift/2007-10-24-1174), [14 des 2007 nr. 1533](forskrift/2007-12-14-1533), [4 april 2008 nr. 322](forskrift/2008-04-04-322), [28 april 2008 nr. 402](forskrift/2008-04-28-402), [6 juni 2008 nr. 927](forskrift/2008-06-06-927), [9 feb 2009 nr. 152](forskrift/2009-02-09-152), [18 mars 2009 nr. 343](forskrift/2009-03-18-343), [4 mai 2009 nr. 472](forskrift/2009-05-04-472), [3 juni 2009 nr. 584](forskrift/2009-06-03-584), [1 feb 2010 nr. 95](forskrift/2010-02-01-95), [22 mars 2010 nr. 440](forskrift/2010-03-22-440), [24 mars 2010 nr. 453](forskrift/2010-03-24-453), [30 april 2010 nr. 638](forskrift/2010-04-30-638), [7 mai 2010 nr. 678](forskrift/2010-05-07-678), [20 sep 2010 nr. 1278](forskrift/2010-09-20-1278), [3 mai 2011 nr. 453](forskrift/2011-05-03-453), [1 nov 2011 nr. 1074](forskrift/2011-11-01-1074), [5 des 2011 nr. 1321](forskrift/2011-12-05-1321), [26 april 2012 nr. 394](forskrift/2012-04-26-394) (i kraft 1 mai 2012), [27 april 2012 nr. 395](forskrift/2012-04-27-395) (i kraft 1 mai 2012), [3 mai 2012 nr. 398](forskrift/2012-05-03-398), [14 des 2012 nr. 1322](forskrift/2012-12-14-1322), [4 feb 2013 nr. 137](forskrift/2013-02-04-137), [21 mars 2013 nr. 324](forskrift/2013-03-21-324), [5 april 2013 nr. 390](forskrift/2013-04-05-390), [6 mai 2013 nr. 433](forskrift/2013-05-06-433), [17 juni 2013 nr. 654](forskrift/2013-06-17-654), [1 juli 2013 nr. 814](forskrift/2013-07-01-814), [7 okt 2013 nr. 1210](forskrift/2013-10-07-1210), [21 okt 2013 nr. 1242](forskrift/2013-10-21-1242), [12 nov 2013 nr. 1315](forskrift/2013-11-12-1315), [17 des 2013 nr. 1563](forskrift/2013-12-17-1563), [20 jan 2014 nr. 50](forskrift/2014-01-20-50), [19 feb 2014 nr. 198](forskrift/2014-02-19-198), [30 april 2014 nr. 605](forskrift/2014-04-30-605), [21 mai 2014 nr. 692](forskrift/2014-05-21-692), [11 juli 2014 nr. 994](forskrift/2014-07-11-994), [26 sep 2014 nr. 1280](forskrift/2014-09-26-1280), [29 okt 2014 nr. 1365](forskrift/2014-10-29-1365), [17 mars 2015 nr. 227](forskrift/2015-03-17-227), [25 mars 2015 nr. 307](forskrift/2015-03-25-307), [22 april 2015 nr. 423](forskrift/2015-04-22-423), [18 mai 2015 nr. 521](forskrift/2015-05-18-521), [15 juli 2015 nr. 905](forskrift/2015-07-15-905), [5 okt 2015 nr. 1160](forskrift/2015-10-05-1160), [8 okt 2015 nr. 1172](forskrift/2015-10-08-1172), [24 nov 2015 nr. 1353](forskrift/2015-11-24-1353), [22 feb 2016 nr. 214](forskrift/2016-02-22-214), [8 april 2016 nr. 358](forskrift/2016-04-08-358), [26 mai 2016 nr. 525](forskrift/2016-05-26-525), [15 juli 2016 nr. 935](forskrift/2016-07-15-935), [19 des 2016 nr. 1823](forskrift/2016-12-19-1823), [9 feb 2017 nr. 152](forskrift/2017-02-09-152), [27 mars 2017 nr. 409](forskrift/2017-03-27-409), [26 mai 2017 nr. 658](forskrift/2017-05-26-658), [2 juni 2017 nr. 715](forskrift/2017-06-02-715), [30 juli 2017 nr. 1224](forskrift/2017-07-30-1224), [6 des 2017 nr. 1938](forskrift/2017-12-06-1938), [19 jan 2018 nr. 57](forskrift/2018-01-19-57), [19 feb 2018 nr. 243](forskrift/2018-02-19-243), [27 mars 2018 nr. 515](forskrift/2018-03-27-515), [11 mai 2018 nr. 732](forskrift/2018-05-11-732), [26 juli 2018 nr. 1209](forskrift/2018-07-26-1209), [18 des 2018 nr. 2159](forskrift/2018-12-18-2159), [12 feb 2019 nr. 94](forskrift/2019-02-12-94), [24 april 2019 nr. 532](forskrift/2019-04-24-532), [10 mai 2019 nr. 591](forskrift/2019-05-10-591), [24 juni 2019 nr. 917](forskrift/2019-06-24-917), [27 juni 2019 nr. 949](forskrift/2019-06-27-949), [15 okt 2019 nr. 1371](forskrift/2019-10-15-1371), [6 nov 2019 nr. 1470](forskrift/2019-11-06-1470), [7 nov 2019 nr. 1483](forskrift/2019-11-07-1483), [18 des 2019 nr. 1999](forskrift/2019-12-18-1999), [5 mai 2020 nr. 937](forskrift/2020-05-05-937), [29 juni 2020 nr. 1429](forskrift/2020-06-29-1429) (i kraft 1 juli 2020), [8 okt 2020 nr. 1988](forskrift/2020-10-08-1988), [6 nov 2020 nr. 2268](forskrift/2020-11-06-2268), [23 des 2020 nr. 3167](forskrift/2020-12-23-3167), [19 feb 2021 nr. 498](forskrift/2021-02-19-498), [25 mars 2021 nr. 1031](forskrift/2021-03-25-1031), [15 juli 2021 nr. 2427](forskrift/2021-07-15-2427), [21 des 2021 nr. 3823](forskrift/2021-12-21-3823), [5 mai 2022 nr. 837](forskrift/2022-05-05-837), [16 juni 2022 nr. 1089](forskrift/2022-06-16-1089), [21 juni 2022 nr. 1136](forskrift/2022-06-21-1136), [12 juli 2022 nr. 1343](forskrift/2022-07-12-1343), [4 okt 2022 nr. 1720](forskrift/2022-10-04-1720), [19 des 2022 nr. 2286](forskrift/2022-12-19-2286), [8 feb 2023 nr. 164](forskrift/2023-02-08-164), [27 mars 2023 nr. 429](forskrift/2023-03-27-429), [3 nov 2023 nr. 1782](forskrift/2023-11-03-1782), [16 nov 2023 nr. 1852](forskrift/2023-11-16-1852), [11 des 2023 nr. 2002](forskrift/2023-12-11-2002), [12 feb 2024 nr. 249](forskrift/2024-02-12-249), [9 april 2024 nr. 583](forskrift/2024-04-09-583), [3 mai 2024 nr. 735](forskrift/2024-05-03-735), [21 juni 2024 nr. 1192](forskrift/2024-06-21-1192), [12 juli 2024 nr. 1723](forskrift/2024-07-12-1723), [1 okt 2024 nr. 2390](forskrift/2024-10-01-2390), [2 des 2024 nr. 2917](forskrift/2024-12-02-2917), [13 jan 2025 nr. 39](forskrift/2025-01-13-39), [10 mars 2025 nr. 412](forskrift/2025-03-10-412), [24 juni 2025 nr. 1198](forskrift/2025-06-24-1198), [17 juli 2025 nr. 1540](forskrift/2025-07-17-1540), [26 sep 2025 nr. 1958](forskrift/2025-09-26-1958), [19 des 2025 nr. 2800](forskrift/2025-12-19-2800), [10 feb 2026 nr. 182](forskrift/2026-02-10-182), [30 mars 2026 nr. 588](forskrift/2026-03-30-588), [7 mai 2026 nr. 764](forskrift/2026-05-07-764), [15 juni 2026 nr. 1093](forskrift/2026-06-15-1093), [14 juli 2026 nr. 1562](forskrift/2026-07-14-1562), [1 okt 2026 nr. 1997](forskrift/2026-10-01-1997), [26 okt 2026 nr. 2151](forskrift/2026-10-26-2151).
+> Endret ved [forskrifter 15 juni 2005 nr. 678](forskrift/2005-06-15-678), [25 okt 2005 nr. 1252](forskrift/2005-10-25-1252), [22 mars 2006 nr. 365](forskrift/2006-03-22-365), [13 nov 2006 nr. 1318](forskrift/2006-11-13-1318), [14 mars 2007 nr. 268](forskrift/2007-03-14-268), [15 juni 2007 nr. 665](forskrift/2007-06-15-665), [28 juni 2007 nr. 813](forskrift/2007-06-28-813), [31 juli 2007 nr. 940](forskrift/2007-07-31-940), [24 okt 2007 nr. 1174](forskrift/2007-10-24-1174), [14 des 2007 nr. 1533](forskrift/2007-12-14-1533), [4 april 2008 nr. 322](forskrift/2008-04-04-322), [28 april 2008 nr. 402](forskrift/2008-04-28-402), [6 juni 2008 nr. 927](forskrift/2008-06-06-927), [9 feb 2009 nr. 152](forskrift/2009-02-09-152), [18 mars 2009 nr. 343](forskrift/2009-03-18-343), [4 mai 2009 nr. 472](forskrift/2009-05-04-472), [3 juni 2009 nr. 584](forskrift/2009-06-03-584), [1 feb 2010 nr. 95](forskrift/2010-02-01-95), [22 mars 2010 nr. 440](forskrift/2010-03-22-440), [24 mars 2010 nr. 453](forskrift/2010-03-24-453), [30 april 2010 nr. 638](forskrift/2010-04-30-638), [7 mai 2010 nr. 678](forskrift/2010-05-07-678), [20 sep 2010 nr. 1278](forskrift/2010-09-20-1278), [3 mai 2011 nr. 453](forskrift/2011-05-03-453), [1 nov 2011 nr. 1074](forskrift/2011-11-01-1074), [5 des 2011 nr. 1321](forskrift/2011-12-05-1321), [26 april 2012 nr. 394](forskrift/2012-04-26-394) (i kraft 1 mai 2012), [27 april 2012 nr. 395](forskrift/2012-04-27-395) (i kraft 1 mai 2012), [3 mai 2012 nr. 398](forskrift/2012-05-03-398), [14 des 2012 nr. 1322](forskrift/2012-12-14-1322), [4 feb 2013 nr. 137](forskrift/2013-02-04-137), [21 mars 2013 nr. 324](forskrift/2013-03-21-324), [5 april 2013 nr. 390](forskrift/2013-04-05-390), [6 mai 2013 nr. 433](forskrift/2013-05-06-433), [17 juni 2013 nr. 654](forskrift/2013-06-17-654), [1 juli 2013 nr. 814](forskrift/2013-07-01-814), [7 okt 2013 nr. 1210](forskrift/2013-10-07-1210), [21 okt 2013 nr. 1242](forskrift/2013-10-21-1242), [12 nov 2013 nr. 1315](forskrift/2013-11-12-1315), [17 des 2013 nr. 1563](forskrift/2013-12-17-1563), [20 jan 2014 nr. 50](forskrift/2014-01-20-50), [19 feb 2014 nr. 198](forskrift/2014-02-19-198), [30 april 2014 nr. 605](forskrift/2014-04-30-605), [21 mai 2014 nr. 692](forskrift/2014-05-21-692), [11 juli 2014 nr. 994](forskrift/2014-07-11-994), [26 sep 2014 nr. 1280](forskrift/2014-09-26-1280), [29 okt 2014 nr. 1365](forskrift/2014-10-29-1365), [17 mars 2015 nr. 227](forskrift/2015-03-17-227), [25 mars 2015 nr. 307](forskrift/2015-03-25-307), [22 april 2015 nr. 423](forskrift/2015-04-22-423), [18 mai 2015 nr. 521](forskrift/2015-05-18-521), [15 juli 2015 nr. 905](forskrift/2015-07-15-905), [5 okt 2015 nr. 1160](forskrift/2015-10-05-1160), [8 okt 2015 nr. 1172](forskrift/2015-10-08-1172), [24 nov 2015 nr. 1353](forskrift/2015-11-24-1353), [22 feb 2016 nr. 214](forskrift/2016-02-22-214), [8 april 2016 nr. 358](forskrift/2016-04-08-358), [26 mai 2016 nr. 525](forskrift/2016-05-26-525), [15 juli 2016 nr. 935](forskrift/2016-07-15-935), [19 des 2016 nr. 1823](forskrift/2016-12-19-1823), [9 feb 2017 nr. 152](forskrift/2017-02-09-152), [27 mars 2017 nr. 409](forskrift/2017-03-27-409), [26 mai 2017 nr. 658](forskrift/2017-05-26-658), [2 juni 2017 nr. 715](forskrift/2017-06-02-715), [30 juli 2017 nr. 1224](forskrift/2017-07-30-1224), [6 des 2017 nr. 1938](forskrift/2017-12-06-1938), [19 jan 2018 nr. 57](forskrift/2018-01-19-57), [19 feb 2018 nr. 243](forskrift/2018-02-19-243), [27 mars 2018 nr. 515](forskrift/2018-03-27-515), [11 mai 2018 nr. 732](forskrift/2018-05-11-732), [26 juli 2018 nr. 1209](forskrift/2018-07-26-1209), [18 des 2018 nr. 2159](forskrift/2018-12-18-2159), [12 feb 2019 nr. 94](forskrift/2019-02-12-94), [24 april 2019 nr. 532](forskrift/2019-04-24-532), [10 mai 2019 nr. 591](forskrift/2019-05-10-591), [24 juni 2019 nr. 917](forskrift/2019-06-24-917), [27 juni 2019 nr. 949](forskrift/2019-06-27-949), [15 okt 2019 nr. 1371](forskrift/2019-10-15-1371), [6 nov 2019 nr. 1470](forskrift/2019-11-06-1470), [7 nov 2019 nr. 1483](forskrift/2019-11-07-1483), [18 des 2019 nr. 1999](forskrift/2019-12-18-1999), [5 mai 2020 nr. 937](forskrift/2020-05-05-937), [29 juni 2020 nr. 1429](forskrift/2020-06-29-1429) (i kraft 1 juli 2020), [8 okt 2020 nr. 1988](forskrift/2020-10-08-1988), [6 nov 2020 nr. 2268](forskrift/2020-11-06-2268), [23 des 2020 nr. 3167](forskrift/2020-12-23-3167), [19 feb 2021 nr. 498](forskrift/2021-02-19-498), [25 mars 2021 nr. 1031](forskrift/2021-03-25-1031), [15 juli 2021 nr. 2427](forskrift/2021-07-15-2427), [21 des 2021 nr. 3823](forskrift/2021-12-21-3823), [5 mai 2022 nr. 837](forskrift/2022-05-05-837), [16 juni 2022 nr. 1089](forskrift/2022-06-16-1089), [21 juni 2022 nr. 1136](forskrift/2022-06-21-1136), [12 juli 2022 nr. 1343](forskrift/2022-07-12-1343), [4 okt 2022 nr. 1720](forskrift/2022-10-04-1720), [19 des 2022 nr. 2286](forskrift/2022-12-19-2286), [8 feb 2023 nr. 164](forskrift/2023-02-08-164), [27 mars 2023 nr. 429](forskrift/2023-03-27-429), [3 nov 2023 nr. 1782](forskrift/2023-11-03-1782), [16 nov 2023 nr. 1852](forskrift/2023-11-16-1852), [11 des 2023 nr. 2002](forskrift/2023-12-11-2002), [12 feb 2024 nr. 249](forskrift/2024-02-12-249), [9 april 2024 nr. 583](forskrift/2024-04-09-583), [3 mai 2024 nr. 735](forskrift/2024-05-03-735), [21 juni 2024 nr. 1192](forskrift/2024-06-21-1192), [12 juli 2024 nr. 1723](forskrift/2024-07-12-1723), [1 okt 2024 nr. 2390](forskrift/2024-10-01-2390), [2 des 2024 nr. 2917](forskrift/2024-12-02-2917), [13 jan 2025 nr. 39](forskrift/2025-01-13-39), [10 mars 2025 nr. 412](forskrift/2025-03-10-412), [24 juni 2025 nr. 1198](forskrift/2025-06-24-1198), [17 juli 2025 nr. 1540](forskrift/2025-07-17-1540), [26 sep 2025 nr. 1958](forskrift/2025-09-26-1958), [19 des 2025 nr. 2800](forskrift/2025-12-19-2800), [10 feb 2026 nr. 182](forskrift/2026-02-10-182), [30 mars 2026 nr. 588](forskrift/2026-03-30-588), [7 mai 2026 nr. 764](forskrift/2026-05-07-764), [15 juni 2026 nr. 1093](forskrift/2026-06-15-1093), [14 juli 2026 nr. 1562](forskrift/2026-07-14-1562), [1 okt 2026 nr. 1997](forskrift/2026-10-01-1997), [26 okt 2026 nr. 2151](forskrift/2026-10-26-2151), [18 des 2026 nr. 3162](forskrift/2026-12-18-3162).
 
 ## § 3a. Koksidiostatika og kopper
 
