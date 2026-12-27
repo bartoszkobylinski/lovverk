@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "a1aab703d8c21cc0a3a7e8a1b2808ca7269241cafc386d04bcb56a717852eb34"
+xml_hash: "abeb55ea173fc850c511e7b43536cd96a908a0317a7711de8cfd2e0aa834d929"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2026-12-27T10:59:41.645716+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -60,13 +60,13 @@ Nye [§§ 8-3](forskrift/2016-12-09-1502/§8-3) til 8-10 skal lyde:
 
 [§ 9-2](forskrift/2016-12-09-1502/§9-2) oppheves.
 
-Ny § 10-3 skal lyde:
+Ny [§ 10-3](forskrift/2016-12-09-1502/§10-3) skal lyde:
 
 Ny [§ 12-1](forskrift/2016-12-09-1502/§12-1) skal lyde:
 
-Gjeldende [§§ 12-1](forskrift/2016-12-09-1502/§12-1) til [12-6](forskrift/2016-12-09-1502/§12-6) blir [§§ 12-2](forskrift/2016-12-09-1502/§12-2) til 12-7.
+Gjeldende [§§ 12-1](forskrift/2016-12-09-1502/§12-1) til [12-6](forskrift/2016-12-09-1502/§12-6) blir [§§ 12-2](forskrift/2016-12-09-1502/§12-2) til [12-7](forskrift/2016-12-09-1502/§12-7).
 
-§ 12-7 skal lyde:
+[§ 12-7](forskrift/2016-12-09-1502/§12-7) skal lyde:
 
 [§ 13-1](forskrift/2016-12-09-1502/§13-1) nytt tredje ledd skal lyde:
 
@@ -74,7 +74,7 @@ Heleid datterforetak av utenlandsk finansforetak hjemmehørende i EØS, omfattes
 
 [§ 13-2](forskrift/2016-12-09-1502/§13-2) skal lyde:
 
-Ny § 13-8 skal lyde:
+Ny [§ 13-8](forskrift/2016-12-09-1502/§13-8) skal lyde:
 
 [§ 14-1 første ledd](forskrift/2016-12-09-1502/§14-1/ledd/1) skal lyde:
 
@@ -121,7 +121,7 @@ Finanstilsynet kan i enkeltvedtak senke terskelverdien på 5 milliarder euro som
 
 For ansatte med vesentlig innvirkning foretakets risikoprofil med en årlig variabel godtgjørelse på inntil 20 000 euro og som ikke utgjør mer enn en tredjedel av den ansattes samlede årlige godtgjørelse, gjelder ikke [§ 15-4 trettende](forskrift/2016-12-09-1502/§15-4/ledd/13) og [fjortende ledd](forskrift/2016-12-09-1502/§15-4/ledd/14), og [sekstende ledd annet](forskrift/2016-12-09-1502/§15-4/ledd/16/setning/2) og [tredje punktum](forskrift/2016-12-09-1502/§15-4/ledd/16/setning/3).
 
-Ny § 15-5a skal lyde:
+Ny [§ 15-5a](forskrift/2016-12-09-1502/§15-5a) skal lyde:
 
 [§ 17-1](forskrift/2016-12-09-1502/§17-1) skal lyde:
 
@@ -141,7 +141,7 @@ Konvertibel gjeld som skal dekke minstekravet etter [finansforetaksloven § 20-9
 
 Overskriften til [kapittel 22](forskrift/2016-12-09-1502/kap22) skal lyde:
 
-Ny § 22-1 skal lyde:
+Ny [§ 22-1](forskrift/2016-12-09-1502/§22-1) skal lyde:
 
 [§ 23-2](forskrift/2016-12-09-1502/§23-2) skal lyde:
 
@@ -218,13 +218,13 @@ Maksimalt disponeringsbeløp er summen av delårsresultat og årsresultat som ik
 
 [§ 26](forskrift/2014-08-22-1097/§26) skal lyde:
 
-Ny § 28a i del VII skal lyde:
+Ny [§ 28a](forskrift/2014-08-22-1097/§28a) i del VII skal lyde:
 
 [§ 30 femte ledd](forskrift/2014-08-22-1097/§30/ledd/5) skal lyde:
 
 Finansdepartementet kan i særlige tilfeller bestemme at foretak som oppfyller kriteriene i annet eller tredje ledd, ikke skal anses som systemviktige eller at foretak som utpekes som systemviktig skal ha en lavere eller høyere særskilt kapitalbuffer enn det som følger av annet og tredje ledd. Finansdepartementet kan også fastsette at andre foretak enn de som oppfyller minst ett av kriteriene i annet eller tredje ledd, likevel skal anses som systemviktige. Ved denne vurderingen skal Finansdepartementet legge vekt på kriteriene som er angitt i [§ 32](forskrift/2014-08-22-1097/§32) og råd fra Finanstilsynet.
 
-Ny § 30a skal lyde:
+Ny [§ 30a](forskrift/2014-08-22-1097/§30a) skal lyde:
 
 Ny [§ 31](forskrift/2014-08-22-1097/§31) skal lyde:
 
@@ -234,17 +234,17 @@ Gjeldende [§ 31](forskrift/2014-08-22-1097/§31) blir ny [§ 32](forskrift/2014
 
 Overskrift ny [del IX](forskrift/2014-08-22-1097/delIX) skal settes inn etter ny [§ 32](forskrift/2014-08-22-1097/§32) og skal lyde:
 
-Nye [§§ 33](forskrift/2014-08-22-1097/§33) til [35](forskrift/2014-08-22-1097/§35) i ny del IX skal lyde:
+Nye [§§ 33](forskrift/2014-08-22-1097/§33) til [35](forskrift/2014-08-22-1097/§35) i ny [del IX](forskrift/2014-08-22-1097/delIX) skal lyde:
 
-Gjeldende [del IX](forskrift/2014-08-22-1097/delIX) blir del X.
+Gjeldende [del IX](forskrift/2014-08-22-1097/delIX) blir [del X](forskrift/2014-08-22-1097/delX).
 
-Gjeldende [§§ 32](forskrift/2014-08-22-1097/§32) til [§ 34](forskrift/2014-08-22-1097/§34) i gjeldende [del IX](forskrift/2014-08-22-1097/delIX) blir [§§ 36](forskrift/2014-08-22-1097/§36) til [38](forskrift/2014-08-22-1097/§38) i del X.
+Gjeldende [§§ 32](forskrift/2014-08-22-1097/§32) til [§ 34](forskrift/2014-08-22-1097/§34) i gjeldende [del IX](forskrift/2014-08-22-1097/delIX) blir [§§ 36](forskrift/2014-08-22-1097/§36) til [38](forskrift/2014-08-22-1097/§38) i [del X](forskrift/2014-08-22-1097/delX).
 
 [§ 38 første ledd første punktum](forskrift/2014-08-22-1097/§38/ledd/1/setning/1) skal lyde:
 
 Norges Bank treffer hvert kvartal beslutning om nivået på den motsykliske kapitalbuffersatsen for engasjementer i Norge, jf. [§ 37](forskrift/2014-08-22-1097/§37).
 
-Gjeldende [del X](forskrift/2014-08-22-1097/delX) blir del XI og skal lyde:
+Gjeldende [del X](forskrift/2014-08-22-1097/delX) blir [del XI](forskrift/2014-08-22-1097/delXI) og skal lyde:
 
 Gjeldende [del XI](forskrift/2014-08-22-1097/delXI) blir [del XII](forskrift/2014-08-22-1097/delXII).
 
@@ -258,15 +258,15 @@ Opplysningene skal revideres i henhold til [lov 20. november 2020 nr. 128 om rev
 
 [§ 45 tredje ledd](forskrift/2014-08-22-1097/§45/ledd/3) oppheves.
 
-Gjeldende [del XII](forskrift/2014-08-22-1097/delXII) blir ny [del XIII](forskrift/2014-08-22-1097/delXIII) og slik at gjeldende [§ 44](forskrift/2014-08-22-1097/§44) i [del XII](forskrift/2014-08-22-1097/delXII) blir ny [§ 46](forskrift/2014-08-22-1097/§46) i ny del XIII.
+Gjeldende [del XII](forskrift/2014-08-22-1097/delXII) blir ny [del XIII](forskrift/2014-08-22-1097/delXIII) og slik at gjeldende [§ 44](forskrift/2014-08-22-1097/§44) i [del XII](forskrift/2014-08-22-1097/delXII) blir ny [§ 46](forskrift/2014-08-22-1097/§46) i ny [del XIII](forskrift/2014-08-22-1097/delXIII).
 
-Gjeldende [del XIII](forskrift/2014-08-22-1097/delXIII) blir ny del XIV og slik at gjeldende [§ 45](forskrift/2014-08-22-1097/§45) i [del XIII](forskrift/2014-08-22-1097/delXIII) blir ny § 47 i ny del XIV.
+Gjeldende [del XIII](forskrift/2014-08-22-1097/delXIII) blir ny [del XIV](forskrift/2014-08-22-1097/delXIV) og slik at gjeldende [§ 45](forskrift/2014-08-22-1097/§45) i [del XIII](forskrift/2014-08-22-1097/delXIII) blir ny [§ 47](forskrift/2014-08-22-1097/§47) i ny [del XIV](forskrift/2014-08-22-1097/delXIV).
 
-Nye §§ 47a og 47b i ny del XIV skal lyde:
+Nye §§ 47a og 47b i ny [del XIV](forskrift/2014-08-22-1097/delXIV) skal lyde:
 
-Gjeldende [del XIV](forskrift/2014-08-22-1097/delXIV) blir ny del XV.
+Gjeldende [del XIV](forskrift/2014-08-22-1097/delXIV) blir ny [del XV](forskrift/2014-08-22-1097/delXV).
 
-Gjeldende [§§ 46](forskrift/2014-08-22-1097/§46) og [47](forskrift/2014-08-22-1097/§47) i [del XIV](forskrift/2014-08-22-1097/delXIV) blir [§§ 48](forskrift/2014-08-22-1097/§48) og [49](forskrift/2014-08-22-1097/§49) i ny del XV.
+Gjeldende [§§ 46](forskrift/2014-08-22-1097/§46) og [47](forskrift/2014-08-22-1097/§47) i [del XIV](forskrift/2014-08-22-1097/delXIV) blir [§§ 48](forskrift/2014-08-22-1097/§48) og [49](forskrift/2014-08-22-1097/§49) i ny [del XV](forskrift/2014-08-22-1097/delXV).
 
 [§ 48 første ledd bokstav e](forskrift/2014-08-22-1097/§48/ledd/1/bokstav/e) skal lyde:
 
