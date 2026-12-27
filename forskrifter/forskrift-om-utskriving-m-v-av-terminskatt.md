@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1980-09-05"
 last_change_in_force: "2025-06-25"
 last_updated: null
-xml_hash: "283e83081d95c4c2b0b4e08eb48c751a86580f9cfe307dbd7822ee35f9515a56"
+xml_hash: "cef0592c8b649408db4abd464d01d96c712973d65925de0f75437129eb83b639"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-04-29T11:20:30.048320+00:00"
+retrieved_at: "2026-12-27T10:59:41.645716+00:00"
 status: "current"
 eu_basis: []
 ---
