@@ -11,11 +11,11 @@ ministry:
 date_in_force: null
 last_change_in_force: null
 last_updated: null
-xml_hash: "5d42e4b63e52d28e920d5b753a57e8dcacf00c6c65c5dc473633e41145b58d12"
+xml_hash: "494af7a19d56502910470ffcc7beeed79b0ec2d3bda9dbc1022d02554de37418"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2026-12-27T10:59:41.645716+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -26,7 +26,7 @@ eu_basis: []
 
 ### § 1-1. Vedtakets anvendelsesområde
 
-Dette vedtaket gjelder utskriving av skatt på inntekt og formue for inntektsåret 2027. Vedtaket legges også til grunn for utskriving av forskudd på skatt for inntektsåret 2027 etter reglene i [skattebetalingsloven kapittel 4](lov/2005-06-17-67/kap4) til 6a.
+Dette vedtaket gjelder utskriving av skatt på inntekt og formue for inntektsåret 2027. Vedtaket legges også til grunn for utskriving av forskudd på skatt for inntektsåret 2027 etter reglene i [skattebetalingsloven kapittel 4](lov/2005-06-17-67/kap4) til [6a](lov/2005-06-17-67/kap6).
 
 ### § 1-2. Forholdet til skattelovgivningen
 
@@ -134,7 +134,7 @@ Av inntekt vunnet ved petroleumsvirksomhet som nevnt i [skatteloven § 20-3 før
 
 ### § 4-3. Terminskatt
 
-Terminskatt for inntektsåret 2027 skrives ut og betales i samsvar med skattebetalingsloven kapittel 6a mv. Ved utskrivingen av terminskatt benyttes satsene ovenfor.
+Terminskatt for inntektsåret 2027 skrives ut og betales i samsvar med [skattebetalingsloven kapittel 6a](lov/2005-06-17-67/kap6a) mv. Ved utskrivingen av terminskatt benyttes satsene ovenfor.
 
 ### § 4-4. Utbytte utdelt til utenlandsk eierselskap
 
