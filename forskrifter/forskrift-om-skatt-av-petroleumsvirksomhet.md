@@ -11,11 +11,11 @@ ministry:
 date_in_force: null
 last_change_in_force: "2022-10-17"
 last_updated: null
-xml_hash: "31f79392adb87da91c111e8893f8322c5ed1a96e8ded0398f072f2b3c0b3ea25"
+xml_hash: "47a28acd59af328dfdee5a9256f4a746f78992dbb29b1b67dc57b68507d31c2f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-04-29T11:20:30.048320+00:00"
+retrieved_at: "2026-12-27T10:59:41.645716+00:00"
 status: "current"
 eu_basis: []
 ---
