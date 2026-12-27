@@ -1,21 +1,21 @@
 ---
 id: "sf-19881202-0998"
-slug: "forskr-for-andeler-i-petroleumsforekomst"
+slug: "forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleumsforekomst"
 type: "forskrift"
 ref_id: "forskrift/1988-12-02-998"
 title: "Forskrift for skattemessig behandling av deltakere i samordning og omfordeling av andeler i petroleumsforekomst."
-short_title: "Forskr. for andeler i petroleumsforekomst"
+short_title: null
 language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "1989-01-03"
 last_change_in_force: "2017-01-01"
 last_updated: null
-xml_hash: "86172f327b71a1035644b69b885f0d6e2a635c8d02b9f6f64251c4c8235515d0"
+xml_hash: "748acdd469b467ad68b027061854caa166886f2780019acc4c860f43622a9bad"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-27T10:59:41.645716+00:00"
 status: "current"
 eu_basis: []
 ---
