@@ -394,7 +394,7 @@ Virksomheten skal plassere eksplosivlageret slik at kravene til sikkerhetsavstan
 
 (3) Den som søker om tillatelse til oppbevaring skal dokumentere at kravet i første ledd er oppfylt. Dokumentasjonen kan skje gjennom å påvise at sikkerhetsavstandene i fjerde til tolvte ledd er oppfylt, eller ved en risikovurdering hvor resultatene sammenholdes med akseptkriterier som defineres av Direktoratet for samfunnssikkerhet og beredskap.
 
-(4) Sikkerhetsavstander beregnes etter formelen D = k x Qn hvor:
+(4) Sikkerhetsavstander beregnes etter formelen D = k x Q^n hvor:
 
 1. D = Sikkerhetsavstand i meter
 2. k = konstant som er avhengig av eksplosivets egenskaper og hvilken type objekt som er utsatt
@@ -474,7 +474,7 @@ Virksomhet som har tillatelse til oppbevaring av eksplosiver, skal til enhver ti
 
 ### § 43. Samlagring av eksplosiver og ammoniumnitratholdige stoffer og stoffblandinger i klasse 5.1
 
-(1) Eksplosiver og ammoniumnitratholdige stoffer og stoffblandinger i klasse 5.1 skal oppbevares separert. Separasjonsavstanden beregnes etter formelen D= k\*Qn. Følgende tabell for separasjonsavstander skal brukes:
+(1) Eksplosiver og ammoniumnitratholdige stoffer og stoffblandinger i klasse 5.1 skal oppbevares separert. Separasjonsavstanden beregnes etter formelen D= k\*Q^n. Følgende tabell for separasjonsavstander skal brukes:
 
 |  |  |
 | --- | --- |

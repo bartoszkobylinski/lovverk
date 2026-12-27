@@ -980,22 +980,22 @@ Strømavtakeren skal ha en geometri som beskrevet i EN 50367 Figur B.6 (1800 mm)
 Strømavtakeren skal ha en statisk kontaktkraft på 55 N. På strekninger angitt i infrastrukturforvalters nettveiledning gjelder kravene i TSI LOC & PAS punkt 4.2.8.2.9.5 tilsvarende. For strømavtakerens kontaktkraft (herunder dynamiske egenskaper og aerodynamiske virkninger) gjelder kravene i TSI LOC & PAS punkt 4.2.8.2.9.6 tilsvarende. I tillegg skal strømavtakeren følge en målkurve angitt etter følgende formel:
 
 - Hastighet v ≤ 160 km/t
-- Fm = 0,000586v2 + 70
+- Fm = 0,000586v^2 + 70
 - Hastighet 160 < v ≤ 250 km/t
-- Fm = 0,00097v2 + 60,2
+- Fm = 0,00097v^2 + 60,2
 
 På strekninger angitt i infrastrukturforvalters nettveiledning skal strømavtakere oppfylle krav til å følge en målkurve angitt etter formler gitt i prEN 50367:2017 tabell 6a og 6b:
 
 - Tabell 6a:
 - Hastighet v ≤ 200 km/t
-- Fm = 0,00047v2 + 90
+- Fm = 0,00047v^2 + 90
 - Hastighet v > 200 km/h
-- Fm = 0,00097v2 + 70
+- Fm = 0,00097v^2 + 70
 - Tabell 6b:
 - Hastighet v ≤ 160 km/t
-- Fm = 0,00047(1,25v)2 + 90
+- Fm = 0,00047(1,25v)^2 + 90
 - Hastighet v > 160 km/t
-- Fm = 0,00097(1,25v)2 + 70
+- Fm = 0,00097(1,25v)^2 + 70
 
 8.2.2.4*Arbeidsområde for strømavtakere*
 

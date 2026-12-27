@@ -90,13 +90,13 @@ Minstelasten reduseres til 5 e for vekter i klasse II og III som benyttes til å
 
 ### § 7. Minstedelinger
 
-Den faktiske minstedeling (d) og verifiseringsminstedelingen (e) oppgis i følgende form: 1 × 10k , 2 × 10k eller 5 × 10k masseenheter, der k er et helt tall eller null.
+Den faktiske minstedeling (d) og verifiseringsminstedelingen (e) oppgis i følgende form: 1 × 10^k , 2 × 10^k eller 5 × 10^k masseenheter, der k er et helt tall eller null.
 
 For alle vekter bortsett fra slike som har hjelpeinnretninger for visning, d = e. For alle vekter som har hjelpeinnretninger for visning, gjelder følgende vilkår:
 
-e = 1 × 10k g
+e = 1 × 10^k g
 
-d < e ≤ 10 d, med unntak av vekter i klasse I med d < 10-4 g, der e = 10-3 g.
+d < e ≤ 10 d, med unntak av vekter i klasse I med d < 10^-4 g, der e = 10^-3 g.
 
 > Endret ved [forskrift 3 mai 2016 nr. 470](forskrift/2016-05-03-470).
 
@@ -104,7 +104,7 @@ d < e ≤ 10 d, med unntak av vekter i klasse I med d < 10-4 g, der e = 10-3 g.
 
 Vekter som har en hjelpeinnretning for visning, skal høre til klasse I eller II. Når det gjelder slike vekter, fås lastens minste verdi for de to klassene fra tabell 1 ved å erstatte verifiseringsminstedelingene i kolonne 3 med den faktiske minstedeling (d).
 
-Dersom d < 10-4 g, kan største lasten i klasse I være mindre enn 50 000 e.
+Dersom d < 10^-4 g, kan største lasten i klasse I være mindre enn 50 000 e.
 
 ### § 9. Vekter med flere veieområder
 
@@ -418,7 +418,7 @@ Denne bestemmelsen gjelder for vekter hvor variasjoner i tyngdens akselerasjon h
 
 En endring i g-verdi skal ikke påvirke vektens feilvisning mer enn 1/3 av maksimalt tillatt feil. g-verdien blir bestemt ut i fra følgende formel:
 
-*g* = 9,780 318 (1 + 0,005 3024 sin2 φ – 0,000 0058 sin2 2 φ) – 0,000 003085 *a* m s-2
+*g* = 9,780 318 (1 + 0,005 3024 sin^2 φ – 0,000 0058 sin^2 2 φ) – 0,000 003085 *a* m s^-2
 
 hvor φ er breddegrader oppgitt i radianer
 

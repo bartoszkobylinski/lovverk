@@ -463,9 +463,9 @@ For ferdigvarer omfattet av vedlegget fastsettes tollavgiftssatser etter matrise
 |  | Melkeprotein | 23,50 % |
 | Mysepulver (< 13 % protein) | Melkefett | 1,10 % |
 |  | Melkeprotein | 12,90 % |
-| Melkeprotein1 | Melkeprotein | 100 % |
+| Melkeprotein^1 | Melkeprotein | 100 % |
 |  | Melkefett | 0 % |
-| Melkefett1 | Melkeprotein | 0 % |
+| Melkefett^1 | Melkeprotein | 0 % |
 |  | Melkefett | 100 % |
 | Smør | Melkefett | 82,00 % |
 |  | Melkeprotein | 0,00 % |

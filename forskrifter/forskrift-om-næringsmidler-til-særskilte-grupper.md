@@ -299,7 +299,7 @@ Myndigheten skal avgi vitenskapelige uttalelser etter framgangsmåten i artikkel
 
 Tilgang til dokumenter
 
-Europaparlaments- og rådsforordning [(EF) nr. 1049/2001](eu/32001r1049) av 30. mai 2001 om offentlig tilgang til Europaparlamentets, Rådets og Kommisjonens dokumenter21 får anvendelse på søknader om tilgang til alle dokumenter som omfattes av denne forordning.
+Europaparlaments- og rådsforordning [(EF) nr. 1049/2001](eu/32001r1049) av 30. mai 2001 om offentlig tilgang til Europaparlamentets, Rådets og Kommisjonens dokumenter^21 får anvendelse på søknader om tilgang til alle dokumenter som omfattes av denne forordning.
 
 ###### Artikkel 9
 

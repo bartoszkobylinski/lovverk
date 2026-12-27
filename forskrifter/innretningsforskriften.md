@@ -159,7 +159,7 @@ Innretninger skal inndeles i hovedområder. Hovedområder skal adskilles med bra
 
 Områder der det kan forekomme eksplosjonsfarlig atmosfære, skal klassifiseres.
 
-Områder der det oppholder seg personell, eller der utstyr av sikkerhetsmessig betydning er plassert, skal ikke kunne treffes av bølger med en årlig sannsynlighet større enn 1 x 10-2 .
+Områder der det oppholder seg personell, eller der utstyr av sikkerhetsmessig betydning er plassert, skal ikke kunne treffes av bølger med en årlig sannsynlighet større enn 1 x 10^-2 .
 
 Området for oppbevaring av brannfarlig og eksplosiv vare skal utformes slik at risiko for og ved brann og eksplosjon blir minst mulig. Det skal legges til rette for at eksplosiv vare som kan utgjøre en fare, kan håndteres og fjernes på en enkel måte ved en fare- og ulykkessituasjon.
 
@@ -249,7 +249,7 @@ Designlastene som skal legges til grunn for utforming og drift av anlegg, system
 
 Ved fastsetting av designlaster skal det ikke tas hensyn til effekten av brannvann. Dette gjelder for både brannlaster og eksplosjonslaster.
 
-Anlegg, systemer og utstyr som inngår som elementer i realiseringen av hovedsikkerhetsfunksjoner, jf. [§ 7](forskrift/2010-04-29-634/§7), skal som et minimum utformes slik at dimensjonerende ulykkeslaster eller dimensjonerende naturlaster med årlig sannsynlighet større enn eller lik 1×10-4 , ikke medfører tap av en hovedsikkerhetsfunksjon.
+Anlegg, systemer og utstyr som inngår som elementer i realiseringen av hovedsikkerhetsfunksjoner, jf. [§ 7](forskrift/2010-04-29-634/§7), skal som et minimum utformes slik at dimensjonerende ulykkeslaster eller dimensjonerende naturlaster med årlig sannsynlighet større enn eller lik 1×10^-4 , ikke medfører tap av en hovedsikkerhetsfunksjon.
 
 Ved fastsettelse av laster skal det tas hensyn til virkningene av innsynking av havbunnen over eller i tilknytning til reservoaret.
 
@@ -705,7 +705,7 @@ Produksjonsanlegg omfatter også produksjonsanlegg som er plassert under vann.
 
 ### § 56. Bærende konstruksjoner og maritime systemer
 
-Bærende konstruksjoner skal ha tilfredsstillende sikkerhet i bruks-, brudd-, utmattings- og ulykkesgrensetilstandene. De skal kunne motstå de laster de utsettes for, herunder laster med årlig sannsynlighet på 10-2 i bruddgrensetilstand og lastene som følger av [§ 11](forskrift/2010-04-29-634/§11), i ulykkesgrensetilstanden.
+Bærende konstruksjoner skal ha tilfredsstillende sikkerhet i bruks-, brudd-, utmattings- og ulykkesgrensetilstandene. De skal kunne motstå de laster de utsettes for, herunder laster med årlig sannsynlighet på 10^-2 i bruddgrensetilstand og lastene som følger av [§ 11](forskrift/2010-04-29-634/§11), i ulykkesgrensetilstanden.
 
 Bærende konstruksjoner skal ha tilstrekkelig robusthet slik at lokal skade eller svikt ikke medfører uakseptable konsekvenser.
 

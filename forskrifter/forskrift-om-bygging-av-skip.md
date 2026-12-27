@@ -494,13 +494,13 @@ Verdien «s», beregnet for alle avdelinger plassert foran kollisjonsskottet, sk
 - F = 0,4 + 0,25E (1,2 + a)
 - y = J/Jmaks
 - Hvis y < 1:
-- F1 = y2 – y3 /3
-- F2 = y3 /3 – y4 /12
+- F1 = y^2 – y^3 /3
+- F2 = y^3 /3 – y^4 /12
 - Hvis y > 1:
 - F1 = y – 1/3
-- F2 = y2 /2 – y/3 + 1/12
+- F2 = y^2 /2 – y/3 + 1/12
 - p = F1 Jmaks
-- q = 0,4 F2 (Jmaks )2
+- q = 0,4 F2 (Jmaks )^2
 
 > Endret ved forskrifter [7 des 2015 nr. 1628](forskrift/2015-12-07-1628) (i kraft 1 jan 2016), [27 mars 2023 nr. 459](forskrift/2023-03-27-459).
 
@@ -2703,7 +2703,7 @@ Samsvar med nr. 3.1, 3.2.1, 6 eller 7 skal oppnås ved å påvise at *si*, når 
 
   |  | *For 0,3 L fra skipets forre perpendikulærlinje* | *Enhver annen del av skipet* |
   | --- | --- | --- |
-  | *Langskips utstrekning* | 1/3 *L**2/3* eller 14,5 m, med anvendelse av den minste verdien | 1/3 *L**2/3* eller 14,5 m, med anvendelse av den minste verdien |
+  | *Langskips utstrekning* | 1/3 *L**^{2/3}* eller 14,5 m, med anvendelse av den minste verdien | 1/3 *L**^{2/3}* eller 14,5 m, med anvendelse av den minste verdien |
   | *Tverrskips utstrekning* | *B*/6 eller 10 m, med anvendelse av den minste verdien | *B*/6 eller 5 m, med anvendelse av den minste verdien |
   | *Vertikal utstrekning, målt fra kjøllinjen* | *B*/20, må ikke regnes mindre enn 0,76 m og ikke mer enn 2 m | *B*/20, må ikke regnes mindre enn 0,76 m og ikke mer enn 2 m |
 - .3 Når skade av mindre utstrekning enn den største skaden fastsatt i nr. .2 ville føre til en alvorligere tilstand, skal slik skade tas i betraktning.

@@ -184,7 +184,7 @@ Kravene til brannpumper, brannledninger, brannhydranter og slanger etter [SOLAS]
 For skip etter første ledd
 
 1. skal det hvor som helst på skipets brannledning oppnås et trykk på minst 4,0 bar når kombinert strålerør/tåkespreder er i drift
-2. skal brannpumpen(e), ved trykket etter bokstav a, levere en vannmengde som beregnes etter Q = (0,15 √ L(B+D) + 2,25)2 m3 /t, hvor
+2. skal brannpumpen(e), ved trykket etter bokstav a, levere en vannmengde som beregnes etter Q = (0,15 √ L(B+D) + 2,25)^2 m3 /t, hvor
 
    - L = skipets lengde mellom perpendikulærene i meter
    - B = skipets største bredde på spant i meter

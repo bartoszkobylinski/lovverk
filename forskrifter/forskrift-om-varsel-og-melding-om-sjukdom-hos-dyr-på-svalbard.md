@@ -172,7 +172,7 @@ Forskriften trer i kraft 1. januar 2015. Samtidig oppheves [forskrift 19. mars 1
 | *Norsk betegnelse* | *Internasjonal betegnelse* | *Smittestoff* |
 | --- | --- | --- |
 | **Bovin genital campylobakteriose** | Bovine genital campylobacteriosis | *Campylobacter fetus* subsp. *venerealis* |
-| **Bovin spongiform encefalopati** (BSE) | Bovine spongiform encephalopathy | prion (PrPSc) |
+| **Bovin spongiform encefalopati** (BSE) | Bovine spongiform encephalopathy | prion (PrP^Sc) |
 | **Bovin tritrichomoniasis** | Tritrichomoniasis | *Tritrichomonas foetus* |
 | **Bovin virusdiaré** (BVD) | Bovine viral diarrhoea (BVD) | BVD-virus (Pestivirus, *Flaviviridae*) |
 | **Dyreassosiert MRSA** (LA-MRSA) | Livestock associated Methicillin-resistant Staphylococcus aureus (LA-MRSA) | Meticillinresistente *Staphylococcus aureus* (MRSA) som har vist eller viser evne til å etablere seg og spres mellom dyr i husdyrbesetninger. |
@@ -194,7 +194,7 @@ Forskriften trer i kraft 1. januar 2015. Samtidig oppheves [forskrift 19. mars 1
 | **Infeksiøs agalakti** | Contagious agalactia | *Mycoplasma* agalactiae |
 | **Lungeadenomatose** | Ovine pulmonary adenocarsinoma | Jaagsiekte sheep virus (retrovirus, *Retroviridae*) |
 | **Mædi** | Maedi-visna viral infection | MV-virus (Lentivirus, ovine retrovirus, *Retroviridae*) |
-| **Skrapesjuke** | Scrapie | prion (PrPSc) |
+| **Skrapesjuke** | Scrapie | prion (PrP^Sc) |
 | **Smittsom pleuro-pneumoni** hos geit | Contagious caprine pleuropneumonia (CCPP) | *Mycoplasma capricolum* subsp. *capripneumoniae* |
 
 > Endret ved [forskrift 1 april 2019 nr. 461](forskrift/2019-04-01-461) (i kraft 1 juni 2019).

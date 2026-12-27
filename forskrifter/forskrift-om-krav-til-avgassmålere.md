@@ -211,7 +211,7 @@ For grupper av identiske avgassmålere som brukes på samme sted er det ikke nø
 
 ### § 20. Angivelse av måleverdi
 
-Med mindre annet er angitt i avsnitt II, skal skalaintervallet for en målt verdi være på formen 1 × 10n, 2 × 10n eller 5 × 10n, hvor n er et heltall eller null. Målenheten eller dens symbol skal vises nær tallverdien.
+Med mindre annet er angitt i avsnitt II, skal skalaintervallet for en målt verdi være på formen 1 × 10^n, 2 × 10^n eller 5 × 10^n, hvor n er et heltall eller null. Målenheten eller dens symbol skal vises nær tallverdien.
 
 Det skal benyttes målenheter og symboler som er i samsvar med bestemmelsene i forskrift om målenheter og måling.
 

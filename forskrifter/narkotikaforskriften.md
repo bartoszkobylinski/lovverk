@@ -1616,103 +1616,103 @@ Kjemiske betegnelser på enkelte substanser er oppgitt etter tabellen.
 
 1\. *Benzoylindol-gruppe*
 
-Enhver kjemisk forbindelse som strukturelt er avledet av 1*H*-indol-3-yl(fenyl)metanon ved substitusjon av indolringens 1-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller [2-(morfolino-4-yl)etyl]-gruppe (R1 ), uansett om det er ytterligere substitusjon i benzen- eller indolringen (R2, R3, R4).
+Enhver kjemisk forbindelse som strukturelt er avledet av 1*H*-indol-3-yl(fenyl)metanon ved substitusjon av indolringens 1-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller [2-(morfolino-4-yl)etyl]-gruppe (R^1 ), uansett om det er ytterligere substitusjon i benzen- eller indolringen (R^2, R^3, R^4).
 
 Generell struktur av benzoylindol-avledede kjemiske forbindelser:
 
-- R1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
-- R2, R3, R4 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
+- R^1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
+- R^2, R^3, R^4 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
 
 2\. *Katinon-gruppe*
 
 Enhver kjemisk forbindelse, som strukturelt er avledet av 2-amino-1-fenylpropan-1-on ved en eller flere av følgende endringer:
 
-1. Substitusjon i hovedkjedens 3-posisjon med en alkylgruppe (R1 );
-2. Substitusjon i aminogruppen med en eller to alkyl-, aryl- eller arylalkylgrupper (R2 eller R2 og R3 ) eller ved inklusjon av nitrogenatomet i en syklisk struktur;
-3. Substitusjon i benzenringen med en alkyl-, alkoksy-, alkandiylbis(oksy)-, halogenalkyl- eller halogengrupper og eventuelt ytterligere et antall monovalente substituenter (R4 )n.
+1. Substitusjon i hovedkjedens 3-posisjon med en alkylgruppe (R^1 );
+2. Substitusjon i aminogruppen med en eller to alkyl-, aryl- eller arylalkylgrupper (R^2 eller R^2 og R^3 ) eller ved inklusjon av nitrogenatomet i en syklisk struktur;
+3. Substitusjon i benzenringen med en alkyl-, alkoksy-, alkandiylbis(oksy)-, halogenalkyl- eller halogengrupper og eventuelt ytterligere et antall monovalente substituenter (R^4 )n.
 
 Generell struktur av katinon-avledede kjemiske forbindelser:
 
-- R1 = H, alkyl.
-- R2 = H, alkyl, aryl, arylalkyl.
-- R3 = H, alkyl, dialkyl.
-- R2 R3 N- kan også stå for en nitrogenheterosykel.
-- R4 = H (uten andre substituenter på benzenringen) eller en eller flere alkyl, alkoksy, alkandiylbis(oksy), halogenalkyl eller halogen og eventuelt ytterligere et antall monovalente substituenter.
+- R^1 = H, alkyl.
+- R^2 = H, alkyl, aryl, arylalkyl.
+- R^3 = H, alkyl, dialkyl.
+- R^2 R^3 N- kan også stå for en nitrogenheterosykel.
+- R^4 = H (uten andre substituenter på benzenringen) eller en eller flere alkyl, alkoksy, alkandiylbis(oksy), halogenalkyl eller halogen og eventuelt ytterligere et antall monovalente substituenter.
 
 3\. *Sykloheksylfenol-gruppe*
 
-Enhver kjemisk forbindelse som strukturelt er avledet av 2-(3-hydroksysykloheksyl)fenol ved substitusjon i benzenringens 5-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe (R1 ), uansett om det er ytterligere substituenter i sykloheksanringen (R2 )n.
+Enhver kjemisk forbindelse som strukturelt er avledet av 2-(3-hydroksysykloheksyl)fenol ved substitusjon i benzenringens 5-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe (R^1 ), uansett om det er ytterligere substituenter i sykloheksanringen (R^2 )n.
 
 Generell struktur av sykloheksylfenol-avledede kjemiske forbindelser.
 
-- R1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
-- R2 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
+- R^1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
+- R^2 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
 
 4\. *Naftoylindol-gruppe*
 
-Enhver kjemisk forbindelse som strukturelt er avledet av 3-(1-naftoyl)-1*H*-indol ved substitusjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe i 1-posisjon (R1 ), uansett om det er ytterligere substitusjon i indol- eller naftalenringen (R2 , R3 , R4 , R5 ).
+Enhver kjemisk forbindelse som strukturelt er avledet av 3-(1-naftoyl)-1*H*-indol ved substitusjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe i 1-posisjon (R^1 ), uansett om det er ytterligere substitusjon i indol- eller naftalenringen (R^2 , R^3 , R^4 , R^5 ).
 
 Generell struktur av naftoylindol-avledede kjemiske forbindelser:
 
-- R1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
-- R2 , R3 , R4 , R5 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
+- R^1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
+- R^2 , R^3 , R^4 , R^5 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
 
 5\. *Naftoylpyrrol-gruppe*
 
-Enhver kjemisk forbindelse som strukturelt er avledet av 3-(1-naftoyl)-1*H*-pyrrol ved substitusjon av pyrrolsystemets 1-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe (R1 ), uansett om det er ytterligere substitusjon i pyrrol- eller naftalenringen (R2 , R3 , R4 ).
+Enhver kjemisk forbindelse som strukturelt er avledet av 3-(1-naftoyl)-1*H*-pyrrol ved substitusjon av pyrrolsystemets 1-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe (R^1 ), uansett om det er ytterligere substitusjon i pyrrol- eller naftalenringen (R^2 , R^3 , R^4 ).
 
 Generell struktur av naftoylpyrrol-avledede kjemiske forbindelser:
 
-- R1 = H, alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
-- R2 , R3 , R4 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
+- R^1 = H, alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
+- R^2 , R^3 , R^4 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
 
 6\. *Naftylmetylinden-gruppe*
 
-Enhver kjemisk forbindelse som strukturelt er avledet av 1-(1-naftylmetyl)-1*H*-inden med substitusjon i indensystemets 3-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyetyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe (R1 ), uansett om det er ytterligere substitusjon i inden- eller naftalenringen(R2, R3, R4, R5 ).
+Enhver kjemisk forbindelse som strukturelt er avledet av 1-(1-naftylmetyl)-1*H*-inden med substitusjon i indensystemets 3-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyetyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe (R^1 ), uansett om det er ytterligere substitusjon i inden- eller naftalenringen(R^2, R^3, R^4, R^5 ).
 
 Generell struktur av naftylmetylinden-avledede kjemiske forbindelser:
 
-- R1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyetyl halogenalkyl eller 2-(morfolin-4-yl)etyl.
-- R2, R3, R4, R5 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
+- R^1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyetyl halogenalkyl eller 2-(morfolin-4-yl)etyl.
+- R^2, R^3, R^4, R^5 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
 
 7\. *Naftylmetylindol-gruppe*
 
-Enhver kjemisk forbindelse som strukturelt er avledet av (1*H*-indol-3-yl)(1-naftyl)metan ved substitusjon av indolsystemets 1-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe (R1 ), uansett om det er ytterligere substitusjon i indol- eller naftalenringen (R2 , R3 , R4 , R5 ).
+Enhver kjemisk forbindelse som strukturelt er avledet av (1*H*-indol-3-yl)(1-naftyl)metan ved substitusjon av indolsystemets 1-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe (R^1 ), uansett om det er ytterligere substitusjon i indol- eller naftalenringen (R^2 , R^3 , R^4 , R^5 ).
 
 Generell struktur av naftylmetylindol-avledede kjemiske forbindelser:
 
-- R1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
-- R2 , R3 , R4 , R5 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
+- R^1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
+- R^2 , R^3 , R^4 , R^5 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
 
 8\. *Fenetylamin-gruppe*
 
-Enhver kjemisk forbindelse som strukturelt er avledet av 2-fenyletan-1-amin, N-alkyl-2-fenyletan-1-amin, 1-fenylpropan-2-amin, *N*-alkyl-1-fenylpropan-2-amin, 1-fenylbutan-2-amin, eller *N*-alkyl-1-fenylbutan-2-amin (R1, R2 ) ved enhver substitusjon i ringen med alkyl-, alkoksy-, alkandiylbis(oksy)- eller halogensubstituenter (R3 ). Dette er gjeldende uansett om den kjemiske forbindelse er ytterligere ringsubstituert med en eller flere monovalente grupper (R3 )n og/eller om aminet i sidekjeden er substituert med en 2-metoksybenzylgruppe (R1 ).
+Enhver kjemisk forbindelse som strukturelt er avledet av 2-fenyletan-1-amin, N-alkyl-2-fenyletan-1-amin, 1-fenylpropan-2-amin, *N*-alkyl-1-fenylpropan-2-amin, 1-fenylbutan-2-amin, eller *N*-alkyl-1-fenylbutan-2-amin (R^1, R^2 ) ved enhver substitusjon i ringen med alkyl-, alkoksy-, alkandiylbis(oksy)- eller halogensubstituenter (R^3 ). Dette er gjeldende uansett om den kjemiske forbindelse er ytterligere ringsubstituert med en eller flere monovalente grupper (R^3 )n og/eller om aminet i sidekjeden er substituert med en 2-metoksybenzylgruppe (R^1 ).
 
 Generell struktur av fenetylamin-avledede kjemiske forbindelser:
 
-- R1 = H, alkyl, 2-metoksybenzyl.
-- R2 = H, metyl, etyl.
-- R3 = en eller flere alkyl-, alkoksy- alkandiylbis(oksy)- eller halogensubstituenter og eventuelt ytterligere et antall monovalente substituenter.
+- R^1 = H, alkyl, 2-metoksybenzyl.
+- R^2 = H, metyl, etyl.
+- R^3 = en eller flere alkyl-, alkoksy- alkandiylbis(oksy)- eller halogensubstituenter og eventuelt ytterligere et antall monovalente substituenter.
 
 9\. *Fenylacetylindol-gruppe*
 
-Enhver kjemisk forbindelse som strukturelt er avledet av 3-(fenylacetyl)-1*H*-indol ved substitusjon av indolringens 1-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe (R1 ), uansett om det er ytterligere substitusjon i benzen- eller indolringen (R2, R3 , R4 ).
+Enhver kjemisk forbindelse som strukturelt er avledet av 3-(fenylacetyl)-1*H*-indol ved substitusjon av indolringens 1-posisjon med en alkyl-, alkenyl-, sykloalkylmetyl-, sykloalkyletyl-, halogenalkyl- eller 2-(morfolin-4-yl)etyl-gruppe (R^1 ), uansett om det er ytterligere substitusjon i benzen- eller indolringen (R^2, R^3 , R^4 ).
 
 Generell struktur av fenylacetylindol-avledede kjemiske forbindelser:
 
-- R1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
-- R2, R3 , R4 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
+- R^1 = alkyl, alkenyl, sykloalkylmetyl, sykloalkyletyl, halogenalkyl eller 2-(morfolin-4-yl)etyl.
+- R^2, R^3 , R^4 = H (uten andre substituenter) eller en eller flere vilkårlige substituenter.
 
 10\. *Tryptamin-gruppe*
 
-Enhver kjemisk forbindelse som strukturelt er avledet av enten tryptamin eller tryptamin med en eller flere ringbundne hydroksy-, alkoksy- eller acetoksygrupper (R4 ) og med substitusjon på sidekjedens nitrogenatom med en eller flere alkylgrupper (R1 , R2 ). Dette er gjeldende uansett om den kjemiske forbindelse er ytterligere substituert med en alkylgruppe på alfa-karbonet i sidekjeden (R3 ).
+Enhver kjemisk forbindelse som strukturelt er avledet av enten tryptamin eller tryptamin med en eller flere ringbundne hydroksy-, alkoksy- eller acetoksygrupper (R^4 ) og med substitusjon på sidekjedens nitrogenatom med en eller flere alkylgrupper (R^1 , R^2 ). Dette er gjeldende uansett om den kjemiske forbindelse er ytterligere substituert med en alkylgruppe på alfa-karbonet i sidekjeden (R^3 ).
 
 Generell struktur av tryptamin-avledede kjemiske forbindelser:
 
-- R1 = H, alkyl.
-- R2 = alkyl.
-- R3 = H, alkyl.
-- R4 = H, eller en eller flere hydroksy-, alkoksy- eller acetoksygrupper.
+- R^1 = H, alkyl.
+- R^2 = alkyl.
+- R^3 = H, alkyl.
+- R^4 = H, eller en eller flere hydroksy-, alkoksy- eller acetoksygrupper.
 
 11\. *Fentanyl-gruppe*
 
@@ -1726,13 +1726,13 @@ Enhver kjemisk forbindelse som strukturelt er avledet av fentanyl ved en eller f
 
 Generell struktur av fentanyl-avledede kjemiske forbindelser:
 
-- R1 = Fenyl, tiofenyl, furanyl, metoksykarbonyl, 4-etyl-5-oksotetrazol-1-yl.
-- R2 = H, alkyl, hydroksy.
-- R3 = H, alkyl.
-- R4 = H, alkyl, alkenyl.
-- R5 = H, metoksymetyl, metoksykarbonyl, fenyl.
-- R6 = Alkyl, sykloalkyl, alkenyl, metoksymetyl, fenyl, furanyl, tetrahydrofuranyl.
-- R7 = H, alkyl, alkoksy, halogen.
+- R^1 = Fenyl, tiofenyl, furanyl, metoksykarbonyl, 4-etyl-5-oksotetrazol-1-yl.
+- R^2 = H, alkyl, hydroksy.
+- R^3 = H, alkyl.
+- R^4 = H, alkyl, alkenyl.
+- R^5 = H, metoksymetyl, metoksykarbonyl, fenyl.
+- R^6 = Alkyl, sykloalkyl, alkenyl, metoksymetyl, fenyl, furanyl, tetrahydrofuranyl.
+- R^7 = H, alkyl, alkoksy, halogen.
 
 12\. *Nitazen-gruppe*
 
@@ -1743,9 +1743,9 @@ Enhver kjemisk forbindelse som er avledet av benzimidazol ved en eller flere av 
 3. Substitusjon i 4-posisjon i benzylringen med enten H, alkoksy, hydroksy, halogen, alkyl, alkylthio eller acetoksy (R4).
 4. Substitusjon i benzimidazolringen med enten H, nitro, amino eller alkyl (R5).
 
-- R1 = H, alkyl.
-- R2 = alkyl.
-- R1R2 N kan også stå for en nitrogenheterosykel.
-- R3 = H, alkyl, karboksamid.
-- R4 = H, alkoksy, hydroksy, halogen, alkyl, alkylthio, acetoksy.
-- R5 = H, nitro, amino, alkyl.
+- R^1 = H, alkyl.
+- R^2 = alkyl.
+- R^{1}R^2 N kan også stå for en nitrogenheterosykel.
+- R^3 = H, alkyl, karboksamid.
+- R^4 = H, alkoksy, hydroksy, halogen, alkyl, alkylthio, acetoksy.
+- R^5 = H, nitro, amino, alkyl.

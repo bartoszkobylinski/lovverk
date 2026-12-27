@@ -234,7 +234,7 @@ Dersom elektrisitetsmålerens dimensjoner er for små, eller konstruksjonen er f
 
 ### § 21. Angivelse av måleverdi
 
-Med mindre annet er angitt i avsnitt II, skal skalaintervallet for en målt verdi være på formen 1 × 10n, 2 × 10n eller 5 × 10n, hvor n er et heltall eller null. Målenheten eller dens symbol skal vises nær tallverdien.
+Med mindre annet er angitt i avsnitt II, skal skalaintervallet for en målt verdi være på formen 1 × 10^n, 2 × 10^n eller 5 × 10^n, hvor n er et heltall eller null. Målenheten eller dens symbol skal vises nær tallverdien.
 
 Det skal benyttes målenheter og symboler som er i samsvar med bestemmelsene i kapittel 2 i forskrift om målenheter og måling.
 
@@ -381,7 +381,7 @@ I rimelig tid etter en elektromagnetisk forstyrrelse skal måleren
 3. gi mulighet for innhenting av alle måledata som forelå før forstyrrelsen
 4. ikke vise noen endring i den registrerte energien på mer enn den kritiske endringsverdien.
 
-Den kritiske endringsverdien i kWh er *m · Un · Imax · 10-6* (der *m* er antall måleelementer i måleren, *Un* i volt og *Imax* i ampere). For overstrøm er den kritiske endringsverdien 1,5 %.
+Den kritiske endringsverdien i kWh er *m · Un · Imax · 10^-6* (der *m* er antall måleelementer i måleren, *Un* i volt og *Imax* i ampere). For overstrøm er den kritiske endringsverdien 1,5 %.
 
 > Endret ved forskrift [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023).
 

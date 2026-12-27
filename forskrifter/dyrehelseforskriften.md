@@ -480,7 +480,7 @@ Denne forskrift trer i kraft fra den dato den blir kunngjort i Norsk Lovtidend.
 | **Aviær klamydiose**[^\*] | Avian chlamydiosis | *Chlamydophila* ssp., *C. psittaci*, *C. avium* og *C. gallinacea* | D (*Psittaciformes*) |
 | **Ekinokokkose**[^\*] | Echinococcosis/hydatidosis | *Echinococcus multilocularis* og *Echinococcus granulosus* | C (*Canidae*) |
 | **Infeksiøs bovin rhinotrakeitt, Infeksiøs pustuløs vulvovagenitt**[^\*] | Infectious bovine rhinotracheitis Infectious pustular vulvovaginitis (IBR/IPV) | IBR/IPV-virus (Bovine herpesvirus 1 (BoHV-1), *Herpesviridae*) | C (*Bison* ssp., *Bos* ssp., *Bubalus* ssp.) + D (*Camelidae*, *Cervidae*) |
-| **Overførbare spongiforme encefalopatier**, unntatt skrapesjuke hos småfe og BSE hos storfe | Transmissible spongiform encephalopathy (TSE), inkludert Chronic wasting disease | Prion (PrPSc) | Ikke-listeført i EU – reguleres i stedet av TSE-regelverket |
+| **Overførbare spongiforme encefalopatier**, unntatt skrapesjuke hos småfe og BSE hos storfe | Transmissible spongiform encephalopathy (TSE), inkludert Chronic wasting disease | Prion (PrP^Sc) | Ikke-listeført i EU – reguleres i stedet av TSE-regelverket |
 | **Paratuberkulose**[^\*] | Paratuberculosis Johne's disease | *Mycobacterium avium* subsp. *paratuberculosis* | E (*Bison* ssp., *Bos* ssp., *Bubalus* ssp., *Ovis* ssp., *Capra* ssp., *Camelidae*, *Cervidae*) |
 | **Q-feber** | Q-fever | *Coxiella burnetii* | E (*Bison* ssp., *Bos* ssp., *Bubalus* ssp., *Ovis* ssp., *Capra* ssp.) |
 | **Salmonellainfeksjoner** | Salmonellosis (inkludert Fowl typhoid[^\*]) | *Salmonella* spp. (inkludert *S. abortusovis*[^\*] og *S. gallinarium*[^\*]) | D (*Gallus gallus*, *Meleagris gallopavo*, *Numida meleagris*, *Coturnix coturnix*, *Phasianus colchicus*, *Perdix perdix*, *Anas* spp.) |
@@ -507,7 +507,7 @@ Denne forskrift trer i kraft fra den dato den blir kunngjort i Norsk Lovtidend.
 | *Norsk betegnelse* | *Internasjonal betegnelse* | *Smittestoff* | *Høyest EU-kategori og art t.o.* |
 | --- | --- | --- | --- |
 | **Bovin genital campylobakteriose**[^\*] | Bovine genital campylobacteriosis | *Campylobacter fetus* subsp. *veneralis* | D (*Bison* ssp., *Bos* ssp., *Bubalus* ssp.) |
-| **Bovin spongiform encefalopati**[^\*] (BSE) | Bovine spongiform encephalopathy | Prion (PrPSc) | Ikke-listeført i EU – reguleres i stedet av TSE-regelverket |
+| **Bovin spongiform encefalopati**[^\*] (BSE) | Bovine spongiform encephalopathy | Prion (PrP^Sc) | Ikke-listeført i EU – reguleres i stedet av TSE-regelverket |
 | **Bovin tritrichomoniasis**[^\*] | Trichomonosis | *Tritrichomonas foetus* | D (*Bison* ssp., *Bos* ssp., *Bubalus* ssp.) |
 | **Bovin virusdiaré**[^\*] | Bovine viral diarrhoea (BVD) | Bovint virusdiaré virus | C (*Bison* ssp., *Bos* ssp., *Bubalus* ssp.) |
 | **MRSA** som har vist eller viser evne til å etablere seg og spres mellom dyr i husdyrbesetninger (Dyreassosiert MRSA) | Livestock associated Methicillin-resistant *Staphylococcus aureus* (LA-MRSA) | *Staphylococcus aureus* resistente mot cefoxitin (MIC > 4 mg/L, sonediameter < 22 mm), eller ved påvist *mecA*- eller *mecC*-gen | Ikke-listeført i EU |
@@ -529,7 +529,7 @@ Denne forskrift trer i kraft fra den dato den blir kunngjort i Norsk Lovtidend.
 | **Infeksiøs agalakti**[^\*] | Contagious agalactia | *Mycoplasma agalactiae* | Ikke-listeført i EU |
 | **Lentivirus infeksjoner hos småfe[^\*] (Artritt-encefalitt hos sau og geit og mædi)** | Caprine arthritis-encephalitis (CAE) og maedi-visna viral infection | CAE-virus og MV-virus (Lentivirus og Retrovirus*, Retroviridae*) | Ikke-listeført i EU |
 | **Lungeadenomatose** | Ovine pulmonary adenocarsinoma | Jaagsiekte sheep virus (retrovirus, *Retroviridae*) | Ikke-listeført i EU |
-| **Skrapesyke**[^\*] | Scrapie | Prion (PrPSc) | Ikke-listeført i EU – reguleres i stedet av TSE-regelverket |
+| **Skrapesyke**[^\*] | Scrapie | Prion (PrP^Sc) | Ikke-listeført i EU – reguleres i stedet av TSE-regelverket |
 
 \* Meldepliktig WOAH.
 

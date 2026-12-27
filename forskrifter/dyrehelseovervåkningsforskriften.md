@@ -3985,7 +3985,7 @@ Status som fri for infeksjon med HPR-deletert ILAV kan bare tildeles en medlemss
 *Tabell 2.A*
 *Ordning for medlemsstater, soner og segmenter for den toårige kontrollperioden forut for oppnåelse av status som fri for infeksjon med HPR-deletert ILAV*
 
-| *Overvåkingsår* | *Antall helsebesøk per år i hvert anlegg* | *Antall laboratorieundersøkelser per år1* | *Antall fisk i prøven* |
+| *Overvåkingsår* | *Antall helsebesøk per år i hvert anlegg* | *Antall laboratorieundersøkelser per år^1* | *Antall fisk i prøven* |
 | --- | --- | --- | --- |
 | År 1 | 6 | 2 | 75 |
 | År 2 | 6 | 2 | 75 |

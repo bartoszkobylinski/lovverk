@@ -500,7 +500,7 @@ Forskriften kan endres av Landbruks- og matdepartementet, Klima- og miljødepart
 
 | *Storfe* | *Kg P per individ/årsdyr* | *Justering* | *Regneregel for justering* | *Regneksempel for justering* | *Datakilde for dyretall*[^\*\*] |
 | --- | --- | --- | --- | --- | --- |
-| Melkeku med årsavdrått[^i] i 7–9,5 tonn | 15 | Påslag for høg avdrått | Om middelavdrått[^i] «x» overstiger 9,5 tonn justeres mengden med (x:7,7)2/3. Om middelavdrått «x» er lavere enn 7 tonn kan mengden justeres med (x:7,7)2/3. | Ved avdrått på 10 tonn justeres med (10:7,7)2/3, til snaut 18 kg.<br><br>Ved avdrått 5 tonn, justeres med (5:7,7)2/3, til drøyt 11 kg | PT-kode 120 |
+| Melkeku med årsavdrått[^i] i 7–9,5 tonn | 15 | Påslag for høg avdrått | Om middelavdrått[^i] «x» overstiger 9,5 tonn justeres mengden med (x:7,7)^{2/3}. Om middelavdrått «x» er lavere enn 7 tonn kan mengden justeres med (x:7,7)^{2/3}. | Ved avdrått på 10 tonn justeres med (10:7,7)^{2/3}, til snaut 18 kg.<br><br>Ved avdrått 5 tonn, justeres med (5:7,7)^{2/3}, til drøyt 11 kg | PT-kode 120 |
 | Ammekyr | 8 |  |  |  | PT-kode 121 |
 | Ungdyr, middelverdi per år over livsløpet, med forventet slaktevekt 320 kg ved 18 mnd alder | 5 |  |  |  | PT-kode 119 |
 
@@ -515,7 +515,7 @@ Forskriften kan endres av Landbruks- og matdepartementet, Klima- og miljødepart
 | Avlsgriser, satellitt[^ii] i purkering | 14,3 |  |  |  | PT-kode 155 |
 | Avlsgriser (årspurker), nav i purkering | 2,4 |  |  |  | PT-kode 155 |
 | Unggris til avl, 30 kg fram til bedekning | 0,53 |  |  |  | Antall utrangerte avslgriser (slakta purker) fra leveransedatabasen |
-| Slaktegriser[^iii], livsløpet fra 30 kg til slakt i intervallet 100–130 kg | 0,37 | Påslag ved utsatt slakting | Dersom levendevekt («x») ved slakt overstiger 130 kg, justeres P-mengden med (x:115)3/2 | Dersom levendevekt («x») ved slakt er 150 kg justeres P-mengden med (150:115)3/2, altså regnes 0,55 kg P per individ | PT-kode 184 eller leveransedatabasen |
+| Slaktegriser[^iii], livsløpet fra 30 kg til slakt i intervallet 100–130 kg | 0,37 | Påslag ved utsatt slakting | Dersom levendevekt («x») ved slakt overstiger 130 kg, justeres P-mengden med (x:115)^{3/2} | Dersom levendevekt («x») ved slakt er 150 kg justeres P-mengden med (150:115)^{3/2}, altså regnes 0,55 kg P per individ | PT-kode 184 eller leveransedatabasen |
 
 | *Hest* | *Kg P per individ/årsdyr* | *Justering* | *Regneregel for justering* | *Regneksempel for justering* | *Datakilde for dyretall*[^\*\*] |
 | --- | --- | --- | --- | --- | --- |
@@ -531,8 +531,8 @@ Forskriften kan endres av Landbruks- og matdepartementet, Klima- og miljødepart
 | Verpehøns | 120 |  |  |  | PT-kode 161 |
 | Avlsdyr av høns, ender, kalkuner og gjess | 250 |  |  |  | PT-kode 168 + slaktekyllingmødre[^iv] |
 | Livkyllinger[^iii] | 14 |  |  |  | PT-kode 185 eller leveransedatabasen |
-| Slaktekyllinger[^iii], rasktvoksende rase, livsløpet fram til slakt ved 32–38 dager og levendevekt inntil 2,3 kg | 8,6 | Påslag ved utsatt slakting | Dersom levendevekt («x») ved slakt overstiger 2,3 kg, justeres P-mengden med (x:2,1)3/2 | Om levendevekt («x») ved slakt er 2,5 kg justeres P-mengden med (2,5:2,1)3/2, altså regnes 11,2 g P per individ | PT-kode 176 eller leveransedatabasen |
-| Slaktekyllinger[^iii], saktevoksende rase, livsløpet fram til slakt ved slakt ved 40–45 dager og levendevekt inntil 2,5 kg | 11,6 | Påslag ved utsatt slakting | Dersom levendevekt («x») ved slakt overstiger 2,5 kg, justeres P-mengden med (x:2,3)3/2 | Om levendevekt («x») ved slakt er 2,7 kg justeres P-mengden med (2,7:2,3)3/2, altså regnes 14,8 g P per individ | PT-kode 176 eller leveransedatabasen |
+| Slaktekyllinger[^iii], rasktvoksende rase, livsløpet fram til slakt ved 32–38 dager og levendevekt inntil 2,3 kg | 8,6 | Påslag ved utsatt slakting | Dersom levendevekt («x») ved slakt overstiger 2,3 kg, justeres P-mengden med (x:2,1)^{3/2} | Om levendevekt («x») ved slakt er 2,5 kg justeres P-mengden med (2,5:2,1)^{3/2}, altså regnes 11,2 g P per individ | PT-kode 176 eller leveransedatabasen |
+| Slaktekyllinger[^iii], saktevoksende rase, livsløpet fram til slakt ved slakt ved 40–45 dager og levendevekt inntil 2,5 kg | 11,6 | Påslag ved utsatt slakting | Dersom levendevekt («x») ved slakt overstiger 2,5 kg, justeres P-mengden med (x:2,3)^{3/2} | Om levendevekt («x») ved slakt er 2,7 kg justeres P-mengden med (2,7:2,3)^{3/2}, altså regnes 14,8 g P per individ | PT-kode 176 eller leveransedatabasen |
 | Ender og gjess for slakt[^iii] | 25 |  |  |  | Leveransedatabasen |
 | Kalkuner for<br>slakt[^iii], gitt<br>gjennomsnitts<br>slaktevekt på<br>inntil 9 kg | 106 |  |  |  | Leveransedatabasen |
 

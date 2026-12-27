@@ -1802,15 +1802,15 @@ For å lese tabellen i pdf, se her: [(pdf)](static/SF/sf-19990913-1052-01-06.pdf
    |  | *%* | *% av*<br>*ant.* | *% av*<br>*vekt* | *i alt* | *en*<br>*enkelt*<br>*art* | *Melilotus*<br>*spp.*<br>*(steinkløver)* | *Cuscuta spp.*<br>(merknad e) | *Avena fatua*<br>*(floghavre),*<br>*Avena sterilis* | *Rumex spp. (syre)*<br>*unntatt R.*<br>*acetosella*<br>*(småsyre) og*<br>*R.maritimus*<br>*(fjøre-*<br>*høymole)*<br>(merknad f) | *Echino-*<br>*chloa*<br>*crus-galli*<br>*(hønse-*<br>*hirse)* | *gram* |  |
    | *1* | *2* | *3* | *4* | *5* | *6* | *7* | *8* | *9* | *10* | *11* | *12* | *13* |
    | *Belgvekster:* |  |  |  |  |  |  |  |  |  | 0 |  |  |
-   | *Galega orientalis*<br>(Strekbelg) | 60 | 40 | 97 | 2,0c, i | 1,5 | 0,3 | 0 | 0 | 10 | 0 | 200 | 250 |
-   | *Lotus corniculatus*<br>(Tiriltunge) | 75 | 40 | 95 | 1,8b | 1,0 | 0,3 | 0 | 0 | 10 | 0 | 30 | 200 |
-   | *Lupinus angustifolius*<br>(Kvitlupin)g, h | 75 | 20 | 98 | 0,5c | 0,3 | 0,3 | 0 | 0 | 5 | 0 | 1000 | 1000 |
-   | *Lupinus*, øvrige arter<br>(Lupin)g, h | 80 | 20 | 98 | 0,5c | 0,3 | 0,3 | 0 | 0 | 5 | 0 | 1000 | 1000 |
+   | *Galega orientalis*<br>(Strekbelg) | 60 | 40 | 97 | 2,0^{c, i} | 1,5 | 0,3 | 0 | 0 | 10 | 0 | 200 | 250 |
+   | *Lotus corniculatus*<br>(Tiriltunge) | 75 | 40 | 95 | 1,8^b | 1,0 | 0,3 | 0 | 0 | 10 | 0 | 30 | 200 |
+   | *Lupinus angustifolius*<br>(Kvitlupin)^{g, h} | 75 | 20 | 98 | 0,5^c | 0,3 | 0,3 | 0 | 0 | 5 | 0 | 1000 | 1000 |
+   | *Lupinus*, øvrige arter<br>(Lupin)^{g, h} | 80 | 20 | 98 | 0,5^c | 0,3 | 0,3 | 0 | 0 | 5 | 0 | 1000 | 1000 |
    | *Medicago lupulina*<br>(Sneglebelg) | 80 | 20 | 97 | 1,5 | 1,0 | 0,3 | 0 | 0 | 10 | 0 | 50 | 300 |
    | *Medicago sativa*<br>(Blåluserne) | 80 | 40 | 97 | 1,5 | 1,0 | 0,3 | 0 | 0 | 10 | 0 | 50 | 300 |
    | *Medicago x varia*<br>(Mellomluserne) | 80 | 40 | 97 | 1,5 | 1,0 | 0,3 | 0 | 0 | 10 | 0 | 50 | 300 |
    | *Onobrychis viciifolia*<br>(Esparsett) | 75 | 20 | 95 | 2,5 | 1,0 | 0,3 | 0 | 0 | 5 | 0 | Frukt-600<br>Frø-400 | Frukt-600<br>Frø-400 |
-   | *Pisum sativum*<br>(Åkerert) | 80 | – | 98 | 0,5c | 0,3 | 0,3 | 0 | 0 | 5 | 0 | 1000 | 1000 |
+   | *Pisum sativum*<br>(Åkerert) | 80 | – | 98 | 0,5^c | 0,3 | 0,3 | 0 | 0 | 5 | 0 | 1000 | 1000 |
    | *Trifolium alexandrinum*<br>(Alexandriner-<br>kløver) | 80 | 20 | 97 | 1,5 | 1,0 | 0,3 | 0 | 0 | 10 | 0 | 60 | 400 |
    | *Trifolium hybridum*<br>(Alsikekløver) | 80 | 20 | 97 | 1,5 | 1,0 | 0,3 | 0 | 0 | 10 | 0 | 20 | 200 |
    | *Trifolium incarnatum*<br>(Blodkløver) | 75 | 20 | 97 | 1,5 | 1,0 | 0,3 | 0 | 0 | 10 | 0 | 80 | 500 |
@@ -1818,13 +1818,13 @@ For å lese tabellen i pdf, se her: [(pdf)](static/SF/sf-19990913-1052-01-06.pdf
    | *Trifolium repens*<br>(Kvitkløver) | 80 | 40 | 97 | 1,5 | 1,0 | 0,3 | 0 | 0 | 10 | 0 | 20 | 200 |
    | *Trifolium resupinatum*<br>(Perserkløver) | 80 | 20 | 97 | 1,5 | 1,0 | 0,3 | 0 | 0 | 10 | 0 | 20 | 200 |
    | *Trifolium subterraneum*<br>(Jordkløver) | 80 | 40 | 97 | 0,5 |  |  | 0 | 0 | 10 | 0 | 250 | 25 |
-   | *Vicia faba*<br>(Bønnevikke) | 80 | 5 | 98 | 0,5c | 0,3 | 0,3 | 0 | 0 | 5 | 0 | 1000 | 1000 |
-   | *Vicia*, øvrige arter<br>(Vikke) | 85 | 20 | 98 | 1,0c | 0,5 | 0,3 | 0 | 0 | 5 | 0 | 1000 | 1000 |
+   | *Vicia faba*<br>(Bønnevikke) | 80 | 5 | 98 | 0,5^c | 0,3 | 0,3 | 0 | 0 | 5 | 0 | 1000 | 1000 |
+   | *Vicia*, øvrige arter<br>(Vikke) | 85 | 20 | 98 | 1,0^c | 0,5 | 0,3 | 0 | 0 | 5 | 0 | 1000 | 1000 |
    | *Andre arter:* |  |  |  |  |  |  |  |  |  | 0 |  |  |
-   | *Brassica napus* var. *napobrassica*<br>(Kålrot) | 80 | – | 98 | 1,0d | 0,5 | – | 0 | 0 | 5 | 0 | 100 | 200 |
-   | *Brassica oleracea* convar. *acephala* (Fôrmargkål) | 75 | – | 98 | 1,0d | 0,5 | – | 0 | 0 | 10 | 0 | 100 | 200 |
+   | *Brassica napus* var. *napobrassica*<br>(Kålrot) | 80 | – | 98 | 1,0^d | 0,5 | – | 0 | 0 | 5 | 0 | 100 | 200 |
+   | *Brassica oleracea* convar. *acephala* (Fôrmargkål) | 75 | – | 98 | 1,0^d | 0,5 | – | 0 | 0 | 10 | 0 | 100 | 200 |
    | *Phacelia tanacetifolia*<br>(Honningurt) | 80 | – | 96 | 1,0 | 0,5 | – | 0 | 0 | – | 0 | 40 | 300 |
-   | *Raphanus sativus* var. *oleiformis*<br>(Fôrreddik) | 80 | – | 97 | 1,0d | 0,5 | – | 0 | 0 | 5 | 0 | 300 | 300 |
+   | *Raphanus sativus* var. *oleiformis*<br>(Fôrreddik) | 80 | – | 97 | 1,0^d | 0,5 | – | 0 | 0 | 5 | 0 | 300 | 300 |
 
 *Merknader til kravene for klasse sertifisert frø av belgvekster og andre arter av fôrvekster:*
 

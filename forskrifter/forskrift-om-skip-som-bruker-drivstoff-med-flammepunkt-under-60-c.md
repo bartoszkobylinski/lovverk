@@ -105,7 +105,7 @@ På passasjerskip skal alt utstyr tilknyttet gassinstallasjonen om bord dimensjo
 
 Passasjerskip skal kunne tåle en kinetisk energi som ved et sammenstøt ikke skal være mindre enn:
 
-- E= ½(Δ+m)v2
+- E= ½(Δ+m)v^2
 
   der:
 

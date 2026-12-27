@@ -2158,7 +2158,7 @@ Liste over stoffer som er forbudt i kosmetiske produkter
 | 1045 | Benzyl 2,4-dibrombutanoat | 23085-60-1 | 420-710-8 |
 | 1046 | Trifluorjodmetan | 2314-97-8 | 219-014-5 |
 | 1047 | Tiofanat-metyl | 23564-05-8 | 245-740-7 |
-| 1048 | Dodekaklorpentasyklo[5.2.1.02,6 .03,9 05,8 ]dekan (mirex) | 2385-85-5 | 219-196-6 |
+| 1048 | Dodekaklorpentasyklo[5.2.1.0^{2,6} .0^{3,9} 0^{5,8} ]dekan (mirex) | 2385-85-5 | 219-196-6 |
 | 1049 | Propyzamid | 23950-58-5 | 245-951-4 |
 | 1050 | Butylglycidyleter | 2426-08-6 | 219-376-4 |
 | 1051 | 2,3,4-Triklorbut-1-en | 2431-50-7 | 219-397-9 |
@@ -2639,7 +2639,7 @@ Liste over stoffer som er forbudt i kosmetiske produkter
 |  | Nikkel(II)neodekanoat [15] | 85508-44-7 [15] | 287-469-7 [15] |
 |  | Neodekansyre, nikkelsalt [16] | 51818-56-5 [16] | 257-447-1 [16] |
 |  | Nikkel(II)neoundekanoat [17] | 93920-09-3 [17] | 300-093-0 [17] |
-|  | Bis(d.-glukonat-*O*1,*O*2 )nikkel [18] | 71957-07-8 [18] | 276-205-6 [18] |
+|  | Bis(d.-glukonat-*O*^1,*O*^2 )nikkel [18] | 71957-07-8 [18] | 276-205-6 [18] |
 |  | Nikkel-3,5-bis(tert-butyl)-4-hydroksybenzoat (1:2) [19] | 52625-25-9 [19] | 258-051-1 [19] |
 |  | Nikkel(II)palmitat [20] | 13654-40-5 [20] | 237-138-8 [20] |
 |  | (2-etylheksanoat-*O*)(isononanoat-*O*)nikkel [21] | 85508-45-8 [21] | 287-470-2 [21] |

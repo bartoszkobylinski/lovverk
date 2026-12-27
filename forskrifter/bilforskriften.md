@@ -1254,7 +1254,7 @@ Kolonnene skal leses på følgende måte:
 - *Obligatorisk nye kjøretøy:* dato når rettsakten er obligatorisk ved enkeltgodkjenninger som gjøres i Norge (jf. [§ 4-4](forskrift/2022-06-28-1233/§4-4) og artikkel 45 til forordning [(EU) 2018/858](eu/32018r0858))
 - *Brukes til og med:* Siste dato for når rettsakten kan benyttes ved enkeltgodkjenning i Norge. Se likevel [§ 4-4 sjette ledd](forskrift/2022-06-28-1233/§4-4/ledd/6).
 
-Fotnoter som gjelder mer enn ett kravområde, er merket med tall som er hevet over linja. Eksempel: 01.11.20161. Her står den forklarende teksten helt til slutt, under overskriften Fotnoter til [vedlegg 1](forskrift/2022-06-28-1233/vedlegg1).
+Fotnoter som gjelder mer enn ett kravområde, er merket med tall som er hevet over linja. Eksempel: 01.11.2016^1. Her står den forklarende teksten helt til slutt, under overskriften Fotnoter til [vedlegg 1](forskrift/2022-06-28-1233/vedlegg1).
 
 Fotnoter eller forklaringer som gjelder ett enkelt kravområde er merket med \*. Den forklarende teksten står umiddelbart under tabellen til det aktuelle kravområdet.
 
@@ -1361,7 +1361,7 @@ Gjelder for alle M, N og O.
 
 | *Teknisk rettsakt (krav)* | *Obligatorisk nye kjøretøy* | *Brukes til og med* |
 | --- | --- | --- |
-| FN-reg. 34.02 | 01.11.20161 | 06.07.2024 |
+| FN-reg. 34.02 | 01.11.2016[^1] | 06.07.2024 |
 | FN-reg. 34.03 | 07.07.2024 | 31.08.2026 |
 | FN-reg. 34.04 | 01.09.2026 |  |
 
@@ -1639,7 +1639,7 @@ Gjelder for alle M, N og O.
 
 | *Teknisk rettsakt (krav)* | *Obligatorisk nye kjøretøy* | *Brukes til og med* |
 | --- | --- | --- |
-| FN-reg. 79.01 | 01.11.20161 | 31.08.2021 |
+| FN-reg. 79.01 | 01.11.2016[^1] | 31.08.2021 |
 | FN-reg. 79.03 | 01.09.2021[^\*] | 31.08.2026 |
 | FN-reg. 79.04 | 01.09.2026 |  |
 
@@ -2610,9 +2610,9 @@ De endringsrettsakter til listen over rettsakter i forordning [(EU) 2018/858](eu
 | [(EU) 2022/545](eu/32022r0545) og FN-reg. 160 | X |  |  | X |  |  |  |  |  |  | X |  |  |  |
 | [(EU) 2024/2220](eu/32024r2220) og FN-reg. 169 |  | X | X |  | X | X |  |  |  |  | X |  |  |  |
 | E6 | Systemer, som overtar førerens kontroll | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 157<br><br>Forordning [(EU) 2022/1426](eu/32022r1426) (for helautomatiserte kjøretøy) | X2 | X2 | X2 | X2 | X2 | X2 |  |  |  |  |  |  |  |  |
+| FN-reg. 157<br><br>Forordning [(EU) 2022/1426](eu/32022r1426) (for helautomatiserte kjøretøy) | X^2 | X^2 | X^2 | X^2 | X^2 | X^2 |  |  |  |  |  |  |  |  |
 | E7 | Systemer som gir kjøretøyet informasjon om kjøretøyets tilstand og området rundt | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 157<br><br>Forordning [(EU) 2022/1426](eu/32022r1426) (for helautomatiserte kjøretøy) | X2 | X2 | X2 | X2 | X2 | X2 |  |  |  |  |  |  |  |  |
+| FN-reg. 157<br><br>Forordning [(EU) 2022/1426](eu/32022r1426) (for helautomatiserte kjøretøy) | X^2 | X^2 | X^2 | X^2 | X^2 | X^2 |  |  |  |  |  |  |  |  |
 | E8 | Automatisert kolonnekjøring (Platooning) | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
 | Ennå ikke vedtatt teknisk regelverk |  | X[^1] | X[^1] |  | X[^1] | X[^1] |  |  |  |  |  |  |  |  |
 | E9 | Systemer som gir sikkerhetsinformasjon til andre trafikanter | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |

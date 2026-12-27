@@ -6902,7 +6902,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | I 1,7-bis(4-hydroksy-3-metoksyfenyl)hepta-1,6-dien-3,5-dion<br>II 1-(4-hydroksyfenyl)-7-(4-hydroksy-3-metoksy-fenyl-)hepta-1,6-dien-3,5-dion III 1,7-bis(4-hydroksyfenyl)hepta-1,6-dien-3,5-dion |  |
 | Kjemisk formel | I C21 H20 O6<br>II C20 H18 O5<br>III C19 H16 O4 |  |
 | Molekylvekt | I. 368,39 II. 338,39 III. 308,39 |  |
-| Innhold | Ikke under 90 % fargestoff i alt<br>(E*1cm 1%* ) 1607 ved ca. 426 nm i etanol |  |
+| Innhold | Ikke under 90 % fargestoff i alt<br>(E*1cm ^{1%}* ) 1607 ved ca. 426 nm i etanol |  |
 | **Beskrivelse** | Oransjegult krystallinsk pulver |  |
 | **Identifikasjon** |  |  |
 | Spektrometri | Maksimum ved ca. 426 nm i etanol |  |
@@ -6930,13 +6930,13 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse |  | 7,8-dimetyl-10-(D-ribo-2,3,4,5-tetrahydroksypentyl)benzo(g)pteridin-2,4(3H,10H)-dion, 7,8-dimetyl-10-(1'-D-ribityl)isoalloxazin |  |
 | Kjemisk formel |  | C17 H20 N4 O6 |  |
 | Molekylvekt |  | 376,37 |  |
-| Innhold |  | Ikke under 98 % på tørrstoffbasis<br>(E*1cm 1%* ) 328 ved ca. 444 nm i vandig løsning |  |
+| Innhold |  | Ikke under 98 % på tørrstoffbasis<br>(E*1cm ^{1%}* ) 328 ved ca. 444 nm i vandig løsning |  |
 | **Beskrivelse** |  | Gult til oransjegult krystallinsk pulver med svak lukt |  |
 | **Identifikasjon** |  |  |  |
 | Spektrometri |  | Forholdet A375 /A267 er mellom 0,31 og 0,33 | i vandig løsning |
 |  |  | Forholdet A444 /A267 er mellom 0,36 og 0,39 |  |
 |  |  | Maksimum ved ca. 375 nm i vann |  |
-| Spesifikk rotasjon |  | [α]D 20 mellom –115° og –140° i en 0,05 N natriumhydroksidløsning |  |
+| Spesifikk rotasjon |  | [α]D ^20 mellom –115° og –140° i en 0,05 N natriumhydroksidløsning |  |
 | *Renhet* |  |  |  |
 | Tap ved tørking |  | Ikke over 1,5 % (105 °C, 4 timer) |  |
 | Sulfataske |  | Ikke over 0,1 % |  |
@@ -6992,7 +6992,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Trinatrium-5-hydroksy-1-(4-sulfonatofenyl)-4-<br>(4-sulfonatofenylazo)-H-pyrazol-3-karboksylat |
 | Kjemisk formel | C16 H9 N4 Na3 O9 S2 |
 | Molekylvekt | 534,37 |
-| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm 1 %* ) 530 ved ca. 426 nm i vandig løsning |
+| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm ^{1 %}* ) 530 ved ca. 426 nm i vandig løsning |
 | **Beskrivelse** | Lyst oransje pulver eller lyse oransje korn |
 | Utseende i vandig løsning | Gul |
 | **Identifikasjon** |  |
@@ -7026,7 +7026,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Dinatriumsalt av disulfonatene av 2-(2-kinolyl)indan-1,3-dion (hovedkomponent) |
 | Kjemisk formel | C18 H9 N Na2 O8 S2 (hovedkomponent) |
 | Molekylvekt | 477,38 (hovedkomponent) |
-| Innhold | Ikke under 70 % fargestoff i alt, beregnet som natriumsalt Kinolingult skal ha følgende sammensetning:<br>Av det samlede innhold av fargestoffer kreves at<br>– ikke under 80 % er dinatrium 2-(2-kinolyl)indan-1,3-diondisulfonater<br>– ikke over 15 % er natrium 2-(2-kinolyl)indan-1,3-dionmonosulfonater<br>– ikke over 7 % er trinatrium 2-(2-kinolyl)indan-1,3-diontrisulfonater<br>(E*1cm 1%* ) 865 (hovedkomponent) ved ca. 411 nm i vandig og eddiksur løsning |
+| Innhold | Ikke under 70 % fargestoff i alt, beregnet som natriumsalt Kinolingult skal ha følgende sammensetning:<br>Av det samlede innhold av fargestoffer kreves at<br>– ikke under 80 % er dinatrium 2-(2-kinolyl)indan-1,3-diondisulfonater<br>– ikke over 15 % er natrium 2-(2-kinolyl)indan-1,3-dionmonosulfonater<br>– ikke over 7 % er trinatrium 2-(2-kinolyl)indan-1,3-diontrisulfonater<br>(E*1cm ^{1%}* ) 865 (hovedkomponent) ved ca. 411 nm i vandig og eddiksur løsning |
 | **Beskrivelse** | Gult pulver eller gule korn |
 | Utseende i vandig løsning | Gul |
 | **Identifikasjon** |  |
@@ -7062,7 +7062,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Dinatrium 2-hydroksy-1-(4-sulfonatofenylazo)naftalen-6-sulfonat |
 | Kjemisk formel | C16 H10 N2 Na2 O7 S2 |
 | Molekylvekt | 452,37 |
-| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt .<br>(E*1cm 1 %* ) 555 ved ca. 485 nm i vandig løsning ved pH 7 |
+| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt .<br>(E*1cm ^{1 %}* ) 555 ved ca. 485 nm i vandig løsning ved pH 7 |
 | **Beskrivelse** | Oransjerødt pulver eller oransjerøde korn |
 | Utseende i vandig løsning | Oransje |
 | **Identifikasjon** |  |
@@ -7099,7 +7099,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Innhold | Karminsyreholdige ekstrakter inneholder ikke under 2,0 % karminsyre, chelater inneholder ikke under 50 % karminsyre. |
 | **Beskrivelse** | Rødt til mørkerødt smuldrende fast stoff eller pulver. Ekstrakt av kochenille er vanligvis en mørkerød væske, men kan også foreligge som pulver. |
 | **Identifikasjon** |  |
-| Spektrometri | Maksimum ved ca. 518 nm i vandig ammoniakkløsning<br>For karminsyre: maksimum ved ca. 494 nm i fortynnet saltsyreløsning<br>(E*1cm 1%* ) 139 ved toppen ved ca. 494 nm i fortynnet saltsyre for kaminsyre |
+| Spektrometri | Maksimum ved ca. 518 nm i vandig ammoniakkløsning<br>For karminsyre: maksimum ved ca. 494 nm i fortynnet saltsyreløsning<br>(E*1cm ^{1%}* ) 139 ved toppen ved ca. 494 nm i fortynnet saltsyre for kaminsyre |
 | **Renhet** |  |
 | Arsen | Ikke over 3 mg/kg |
 | Bly | Ikke over 5 mg/kg |
@@ -7119,7 +7119,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Dinatrium 4-hydroksy-3-(4-sulfonato-1-naftylazo)naftalen-1-sulfonat |
 | Kjemisk formel | C20 H12 N2 Na2 O7 S2 |
 | Molekylvekt | 502,44 |
-| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm 1%* ) 510 ved ca. 516 nm i vandig løsning |
+| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm ^{1%}* ) 510 ved ca. 516 nm i vandig løsning |
 | **Beskrivelse** | Rødt til rødbrunt pulver eller røde til rødbrune korn |
 | Utseende i vandig løsning | Rød |
 | **Identifikasjon** |  |
@@ -7150,7 +7150,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Trinatrium 2-hydroksy-1-(4-sulfonato-1-naftylazo)naftalen-3,6-disulfonat |
 | Kjemisk formel | C20 H11 N2 Na3 O10 S3 |
 | Molekylvekt | 604,48 |
-| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm 1%* ) 440 ved ca. 520 nm i vandig løsning |
+| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm ^{1%}* ) 440 ved ca. 520 nm i vandig løsning |
 | **Beskrivelse** | Rødbrunt pulver eller rødbrune korn |
 | Utseende i vandig løsning | Rød |
 | **Identifikasjon** |  |
@@ -7183,7 +7183,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Trinatrium 2-hydroksy-1-(4-sulfonato-1-naftylazo)naftalen-6,8-disulfonat |
 | Kjemisk formel | C20 H11 N2 Na3 O10 S3 |
 | Molekylvekt | 604,48 |
-| Innhold | Ikke under 80 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm 1%* ) 430 ved ca. 505 nm i vandig løsning |
+| Innhold | Ikke under 80 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm ^{1%}* ) 430 ved ca. 505 nm i vandig løsning |
 | **Beskrivelse** | Rødlig pulver eller rødlige korn |
 | Utseende i vandig løsning | Rød |
 | **Identifikasjon** |  |
@@ -7217,7 +7217,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Dinatrium 2-(2,4,5,7-tetraoid-3-oksydo-6-oksoxanten-9-yl)benzoat-monohydrat |
 | Kjemisk formel | C20 H6 I4 Na2 O5 H2 O |
 | Molekylvekt | 897,88 |
-| Innhold | Ikke under 87 % fargestoff i alt, beregnet som vannfritt natriumsalt<br>(E*1cm 1%* )1100 ved ca. 526 nm i vandig løsning ved pH 7 |
+| Innhold | Ikke under 87 % fargestoff i alt, beregnet som vannfritt natriumsalt<br>(E*1cm ^{1%}* )1100 ved ca. 526 nm i vandig løsning ved pH 7 |
 | **Beskrivelse** | Rødt pulver eller røde korn |
 | Utseende i vandig løsning | Rød |
 | **Identifikasjon** |  |
@@ -7249,7 +7249,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Dinatrium 2-hydroksy-1-(2-metoksy-5-metyl-4-sulfonatofenylazo)naftalen-6-sulfonat |
 | Kjemisk formel | C18 H14 N2 Na2 O8 S2 |
 | Molekylvekt | 496,42 |
-| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm 1%* ) 540 ved ca. 504 nm i vandig løsning ved pH 7 |
+| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm ^{1%}* ) 540 ved ca. 504 nm i vandig løsning ved pH 7 |
 | **Beskrivelse** | Mørkerødt pulver eller mørkerøde korn |
 | Utseende i vandig løsning | Rød |
 | **Identifikasjon** |  |
@@ -7281,7 +7281,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Kalsium- eller natriumforbindelse av [4-(α-(4-dietylaminofenyl)-5-<br>hydroksy-2,4-disulfofenylmetyliden)-2,5-sykloheksadien-1-<br>yliden]dietylammoniumhydroksid indre salt |
 | Kjemisk formel | Kalsiumforbindelsen: C27 H31 N2 O7 S2 Ca1/2<br>Natriumforbindelsen: C27 H31 N2 O7 S2 Na |
 | Molekylvekt | Kalsiumforbindelsen: 579,72<br>Natriumforbindelsen: 582,67 |
-| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm 1%* ) 2000 ved ca. 638 nm i vandig løsning ved pH 5 |
+| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm ^{1%}* ) 2000 ved ca. 638 nm i vandig løsning ved pH 5 |
 | **Beskrivelse** | Mørkeblått pulver eller mørkeblå korn |
 | Utseende i vandig løsning | Blå |
 | **Identifikasjon** |  |
@@ -7316,7 +7316,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Dinatrium 3,3'-diokso-2,2'-bi-indolyliden-5,5'-disulfonat |
 | Kjemisk formel | C16 H8 N2 Na2 O8 S2 |
 | Molekylvekt | 466,36 |
-| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt Innhold av dinatrium 3,3'-diokso-2,2'-bi-indolyliden-5,7'-disulfonat: ikke over 18 %<br>(E*1cm 1%* ) 480 ved ca. 610 nm i vandig løsning |
+| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt Innhold av dinatrium 3,3'-diokso-2,2'-bi-indolyliden-5,7'-disulfonat: ikke over 18 %<br>(E*1cm ^{1%}* ) 480 ved ca. 610 nm i vandig løsning |
 | **Beskrivelse** | Mørkeblått pulver eller mørkeblå korn |
 | Utseende i vandig løsning | Blå |
 | **Identifikasjon** |  |
@@ -7348,7 +7348,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Dinatrium-α-(4-N-etyl-3-sulfonatobenzylamino)fenyl)-α-(4-N-etyl-<br>3-sulfonatobenzylamino)sykloheksa-2,5-dienyliden)toluen-2-<br>sulfat |
 | Kjemisk formel | C37 H34 N2 Na2 O9 S3 |
 | Molekylvekt | 792,84 |
-| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm 1%* ) 1 630 ved ca. 630 nm i vandig løsning |
+| Innhold | Ikke under 85 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm ^{1%}* ) 1 630 ved ca. 630 nm i vandig løsning |
 | **Beskrivelse** | Rødblått pulver eller rødblå korn |
 | Utseende i vandig løsning | Blå |
 | **Identifikasjon** |  |
@@ -7377,10 +7377,10 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | **Definisjon** | Klorofyll framstilles ved løsemiddelekstraksjon av sorter av spiselig plantemateriale, gress, luserne og nesle. Ved fjerningen av løsemiddelet kan en del av eller hele det naturlige innhold av koordinert magnesium forsvinne fra klorofyllet, slik at det tilsvarende feofytin dannes. De viktigste fargestoffene er feofytiner og magnesiumklorofyller. Ekstraktet som løsemiddelet er fjernet fra, inneholder andre pigmenter, f.eks. karotenoider, samt oljer, fett og voks fra utgangsmaterialet. Til ekstraksjon kan bare følgende løsemidler benyttes: aceton, metyletylketon, diklormetan, karbondioksid, metanol, etanol, 2-propanol og heksan. |  |
 | Fargeindeksnummer | 75810 |  |
 | EINECS-nummer | Klorofyll: 215-800-7, klorofyll a: 207-536-6, klorofyll b: 208-272-4 |  |
-| Kjemisk betegnelse | De viktigste fargestoffene er: Fytyl(132 R,17S,18S)-3-(8-etyl-132 -metoksykarbonyl-2,7,12,18-<br>tetrametyl-13'-okso-3-vinyl-131 -132 -17,18<br>-tetrahydrosyklopenta[at]porfyrin-17-yl)propionat, (feofytin a), eller<br>som magnesiumkomplekset (klorofyll a)<br>Fytyl(132R,17S,18S)-3-(8-etyl-7-formyl-132-metoksykarbonyl-<br>2,12,18-trimetyl-13'-okso-3-vinyl-131-132-17,18-<br>tetrahydrosyklopenta[at]porfyrin-17-yl)proponat, (feofytin b), eller som magnesiumkomplekset (klorofyll b) |  |
+| Kjemisk betegnelse | De viktigste fargestoffene er: Fytyl(13^2 R,17S,18S)-3-(8-etyl-13^2 -metoksykarbonyl-2,7,12,18-<br>tetrametyl-13'-okso-3-vinyl-13^1 -13^2 -17,18<br>-tetrahydrosyklopenta[at]porfyrin-17-yl)propionat, (feofytin a), eller<br>som magnesiumkomplekset (klorofyll a)<br>Fytyl(132R,17S,18S)-3-(8-etyl-7-formyl-132-metoksykarbonyl-<br>2,12,18-trimetyl-13'-okso-3-vinyl-131-132-17,18-<br>tetrahydrosyklopenta[at]porfyrin-17-yl)proponat, (feofytin b), eller som magnesiumkomplekset (klorofyll b) |  |
 | Kjemisk formel | Klorofyll a (magnesiumkompleks): C55 H72 MgN4 O5<br>Klorofyll a: C55 H74 N4 O5<br>Klorofyll b (magnesiumkompleks): C55 H70 MgN4 O6<br>Klorofyll b: C55 H72 N4 O6 |  |
 | Molekylvekt | Klorofyll a (magnesiumkompleks): 893,51<br>Klorofyll a: 871,22<br>Klorofyll b (magnesiumkompleks): 907,49<br>Klorofyll b: 885,20 |  |
-| Innhold | Ikke under 10 % klorofyller og deres magnesiumkomplekser i alt.<br>(E*1cm 1%* ) 700 ved ca. 409 nm i kloroform |  |
+| Innhold | Ikke under 10 % klorofyller og deres magnesiumkomplekser i alt.<br>(E*1cm ^{1%}* ) 700 ved ca. 409 nm i kloroform |  |
 | **Beskrivelse** | Voksaktig fast stoff der fargen varierer fra olivengrønn til mørkegrønn avhengig av innholdet av koordinert magnesium |  |
 | **Identifikasjon** |  |  |
 | Spektrometri | Maksimum ved ca. 409 nm i kloroform |  |
@@ -7425,7 +7425,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 |  | Avhengig av hydrolysegraden kan syklopentenylringen være åpnet, slik at det dannes enda en karboksylsyrefunksjon.<br>Magnesiumkomplekser kan også være til stede. |  |
 | Kjemisk formel | Klorofyllin a (sur form): C34 H34 N4 O5 Klorofyllin b (sur form): C34 H32 N4 O6 |  |
 | Molekylvekt | Klorofyllin a: 578,68<br>Klorofyllin b: 592,66<br>Begge skal heves med 18 dalton dersom syklopentenylringen er åpnet. |  |
-| Innhold | Etter tørking ved ca. 100 °C i 1 time er det samlede innhold av klorofylliner ikke under 95 %.<br>(E*1cm 1%* ) 700 ved ca. 405 nm i vandig løsning ved pH 9<br>(E*1cm 1%* ) 140 ved ca. 653 nm i vandig løsning ved pH 9 |  |
+| Innhold | Etter tørking ved ca. 100 °C i 1 time er det samlede innhold av klorofylliner ikke under 95 %.<br>(E*1cm ^{1%}* ) 700 ved ca. 405 nm i vandig løsning ved pH 9<br>(E*1cm ^{1%}* ) 140 ved ca. 653 nm i vandig løsning ved pH 9 |  |
 | **Beskrivelse** | Mørkegrønt til blåsvart pulver |  |
 | **Identifikasjon** |  |  |
 | Spektrometri | Maksimum ved ca. 405 nm og ca. 653 nm i vandig fosfatbufferløsning ved pH 9 |  |
@@ -7450,10 +7450,10 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | **Definisjon** | Klorofyll-kobberkomplekset framstilles ved tilsetning av et kobbersalt til det materiale som er framkommet ved løsemiddelekstraksjon av sorter av spiselig plantemateriale, gress, luserne og nesle. Produktet som løsemiddelet er fjernet fra, inneholder andre pigmenter, f.eks. karotenoider, samt fett og voks fra utgangsmaterialet. De viktigste fargestoffene er kobberfeofytiner. Til ekstraksjon kan bare følgende løsemidler benyttes: aceton, metyletylketon, diklormetan, karbondioksid, metanol, etanol, 2-propanol og heksan. |  |
 | Fargeindeksnummer | 75810 |  |
 | EINECS-nummer | Kobberklorofyll a: 239-830-5, kobberklorofyll b: 246-020-5 |  |
-| Kjemisk betegnelse | [Fytyl(132 R,17S,18S)-3-(8-etyl-132 -metoksykarbonyl-2,7,12,18-<br>tetrametyl-13'-okso-3-vinyl-131 -132 -17,18-<br>tetrahydrosyklopenta[at]porfyrin-17-yl)propionat]kobber (II)<br>(Kobberklorofyll a)<br>[Fytyl(132 R,17S,18S)-3-(8-etyl-7-formyl-132 -metoksykarbonyl-<br>2,12,18-trimetyl-13'-okso-3-vinyl-131 -132 -17,18-<br>tetrahydrosyklopenta[at]porfyrin-17-yl)propionat]kobber (II) (kobberklorofyll b) |  |
+| Kjemisk betegnelse | [Fytyl(13^2 R,17S,18S)-3-(8-etyl-13^2 -metoksykarbonyl-2,7,12,18-<br>tetrametyl-13'-okso-3-vinyl-13^1 -13^2 -17,18-<br>tetrahydrosyklopenta[at]porfyrin-17-yl)propionat]kobber (II)<br>(Kobberklorofyll a)<br>[Fytyl(13^2 R,17S,18S)-3-(8-etyl-7-formyl-13^2 -metoksykarbonyl-<br>2,12,18-trimetyl-13'-okso-3-vinyl-13^1 -13^2 -17,18-<br>tetrahydrosyklopenta[at]porfyrin-17-yl)propionat]kobber (II) (kobberklorofyll b) |  |
 | Kjemisk formel | Kobberklorofyll a: C55 H72 Cu N4 O5<br>Kobberklorofyll b: C55 H70 Cu N4 O6 |  |
 | Molekylvekt | Kobberklorofyll a: 932,75<br>Kobberklorofyll b: 946,73 |  |
-| Innhold | Ikke under 10 % kobberklorofyller i alt.<br>(E*1cm 1%* ) 540 ved ca. 422 nm i kloroform<br>(E*1cm 1%* ) 300 ved ca. 652 nm i kloroform |  |
+| Innhold | Ikke under 10 % kobberklorofyller i alt.<br>(E*1cm ^{1%}* ) 540 ved ca. 422 nm i kloroform<br>(E*1cm ^{1%}* ) 300 ved ca. 652 nm i kloroform |  |
 | **Beskrivelse** | Voksaktig fast stoff der fargen varierer fra blågrønn til mørkegrønn avhengig av utgangsmaterialet. |  |
 | **Identifikasjon** |  |  |
 | Spektrometri | Maksimum ved ca. 422 nm og ca. 652 nm |  |
@@ -7485,7 +7485,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | De viktigste fargestoffene i sur form er følgende:<br>3-(10-karboksylato-4-etyl-1,3,5,8-tetrametyl-9-okso-2-vinylforbin-7-<br>yl)propionat, kobberkompleks (kobberklorofyllin a) og 3-(10-<br>karboksylato-4-etyl-3-formyl-1,5,8-trimetyl-9-okso-2-vinylforbin-7-<br>yl)propionat, kobberkompleks (kobberklorofyllin b) |  |
 | Kjemisk formel | Kobberklorofyllin a (sur form): C34 H32 Cu N4 O5<br>Kobberklorofyllin b (sur form): C34 H30 Cu N4 O6 |  |
 | Molekylvekt | Kobberklorofyllin a: 640,20<br>Kobberklorofyllin b: 654,18<br>Begge skal heves med 18 dalton dersom syklopentenylringen er åpnet. |  |
-| Innhold | Etter tørking ved ca. 100 °C i 1 time er det samlede innhold av kobberklorofylliner ikke under 95 %.<br>(E*1cm 1%* ) 565 ved ca. 405 nm i vandig fosfatbufferløsning ved pH 7,5<br>(E*1cm 1%* ) 145 ved ca. 630 nm i vandig fosfatbufferløsning ved pH 7,5 |  |
+| Innhold | Etter tørking ved ca. 100 °C i 1 time er det samlede innhold av kobberklorofylliner ikke under 95 %.<br>(E*1cm ^{1%}* ) 565 ved ca. 405 nm i vandig fosfatbufferløsning ved pH 7,5<br>(E*1cm ^{1%}* ) 145 ved ca. 630 nm i vandig fosfatbufferløsning ved pH 7,5 |  |
 | **Beskrivelse** | Mørkegrønt til blåsvart pulver |  |
 | **Identifikasjon** |  |  |
 | Spektrometri | Maksimum ved ca. 405 nm og 630 nm i vandig fosfatbufferløsning ved pH 7,5 |  |
@@ -7517,7 +7517,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Natrium N-[4-[[4-(dimetylamino)fenyl]\(2-hydroksy-3,6-disulfo-1-<br>naftalenyl)-metylen]-2,5-sykloheksadien-1-yliden]-N-<br>metylmetanaminium; natrium 5-[4-dimetylamino-α-(4-<br>dimetyliminosykloheksa-2,5-dienyliden)benzyl]-6-hydroksy-7-<br>sulfonatonaftalen-2-sulfonat (alternativt kjemisk navn). |
 | Kjemisk formel | C27 H25 N2 NaO7 S2 |
 | Molekylvekt | 576,63 |
-| Innhold | Ikke under 80 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm 1%* ) 1720 ved ca. 632 nm i vandig løsning |
+| Innhold | Ikke under 80 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm ^{1%}* ) 1720 ved ca. 632 nm i vandig løsning |
 | **Beskrivelse** | Mørkeblått eller mørkegrønt pulver eller mørkeblå eller mørkegrønne korn |
 | Utseende i vandig løsning | Blå eller grønn |
 | **Identifikasjon** |  |
@@ -7678,7 +7678,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Tetranatrium-4-acetamido-5-hydroksy-6-[7-sulfonato-4-(4-<br>sulfonatofenylazo)-1-naftylazo]naftalen-1,7-disulfonat |
 | Kjemisk formel | C28 H17 N5 Na4 O14 S4 |
 | Molekylvekt | 867,69 |
-| Innhold | Ikke under 80 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm 1%* ) 530 ved ca. 570 nm i løsning |
+| Innhold | Ikke under 80 % fargestoff i alt, beregnet som natriumsalt<br>(E*1cm ^{1%}* ) 530 ved ca. 570 nm i løsning |
 | **Beskrivelse** | Svart pulver eller svarte korn |
 | Utseende i vandig løsning | Blåsvart |
 | **Identifikasjon** |  |
@@ -7740,7 +7740,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Dinatrium-4,4′-(2,4-dihydroksy-5-hydroksymetyl-1,3-<br>fenylenbisazo)-di(naftalen-1-sulfonat) |
 | Kjemisk formel | C27 H18 N4 Na2 O9 S2 |
 | Molekylvekt | 652,57 |
-| Innhold | Ikke under 70 % fargestoff i alt, beregnet som natriumsalt.<br>(E*1cm 1%* ) 403 ved ca. 460 nm i vandig løsning ved pH 7 |
+| Innhold | Ikke under 70 % fargestoff i alt, beregnet som natriumsalt.<br>(E*1cm ^{1%}* ) 403 ved ca. 460 nm i vandig løsning ved pH 7 |
 | **Beskrivelse** | Rødbrunt pulver eller rødbrune korn |
 | Utseende i vandig løsning | Brun |
 | **Identifikasjon** |  |
@@ -7771,7 +7771,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Betakaroten, beta, betakaroten |
 | Kjemisk formel | C40 H56 |
 | Molekylvekt | 536,88 |
-| Innhold | Ikke under 96 % fargestoff i alt (uttrykt som betakaroten)<br>(E*1cm 1%* )2 500 ved ca. 440 nm til 457 nm i sykloheksan |
+| Innhold | Ikke under 96 % fargestoff i alt (uttrykt som betakaroten)<br>(E*1cm ^{1%}* )2 500 ved ca. 440 nm til 457 nm i sykloheksan |
 | **Beskrivelse** | Røde til brunligrøde krystaller eller krystallinsk pulver |
 | **Identifikasjon** |  |
 | Spektrometri | Maksimum ved ca. 453 nm til 456 nm i sykloheksan |
@@ -7791,7 +7791,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse |  |  |
 | Kjemisk formel | Betakaroten: C40 H56 |  |
 | Molekylvekt | Betakaroten: 536,88 |  |
-| Innhold | Ikke under 5 % karotener (beregnet som betakaroten). For produkter framstilt ved ekstraksjon av vegetabilske oljer: ikke under 0,2 % i matfettstoffer<br>(E*1cm 1%* ) 2 500 ved ca. 440 nm til 457 nm i sykloheksan |  |
+| Innhold | Ikke under 5 % karotener (beregnet som betakaroten). For produkter framstilt ved ekstraksjon av vegetabilske oljer: ikke under 0,2 % i matfettstoffer<br>(E*1cm ^{1%}* ) 2 500 ved ca. 440 nm til 457 nm i sykloheksan |  |
 | **Beskrivelse** |  |  |
 | **Identifikasjon** |  |  |
 | Spektrometri | Maksimum ved 440 nm til 457 nm og 470 nm til 486 nm i sykloheksan |  |
@@ -7819,7 +7819,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | Betakaroten, beta, betakaroten |  |  |
 | Kjemisk formel | C40 H56 |  |  |
 | Molekylvekt | 536,88 |  |  |
-| Innhold | Ikke under 96 % fargestoff i alt (uttrykt som betakaroten)<br>(E*1cm 1%* )2 500 ved ca. 440 nm til 457 nm i sykloheksan |  |  |
+| Innhold | Ikke under 96 % fargestoff i alt (uttrykt som betakaroten)<br>(E*1cm ^{1%}* )2 500 ved ca. 440 nm til 457 nm i sykloheksan |  |  |
 | **Beskrivelse** | Røde, brunligrøde eller lillafiolette krystaller eller krystallinpulver (fargen varierer avhengig av hvilket ekstraksjonsmiddel som brukes, og hvilke vilkår for krystallisering som brukes) |  |  |
 | **Identifikasjon** |  |  |  |
 | Spektrometri | Maksimum ved ca. 453 nm til 456 nm i sykloheksan |  |  |
@@ -7848,7 +7848,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse |  |
 | Kjemisk formel | Betakaroten: C40 H56 |
 | Molekylvekt | Betakaroten: 536,88 |
-| Innhold | Ikke under 20 % karotener (beregnet som betakaroten).<br>(E*1cm 1%* ) 2 500 ved ca. 440 nm til 457 nm i sykloheksan |
+| Innhold | Ikke under 20 % karotener (beregnet som betakaroten).<br>(E*1cm ^{1%}* ) 2 500 ved ca. 440 nm til 457 nm i sykloheksan |
 | **Beskrivelse** |  |
 | **Identifikasjon** |  |
 | Spektrometri | Maksimum ved 440 nm til 457 nm og 474 nm til 486 nm i sykloheksan |
@@ -7869,7 +7869,7 @@ Ingen restmengder over 0,1 mg/kg, uansett opprinnelse, av etylenoksid (summen av
 | Kjemisk betegnelse | *cis*-bixin: Metyl-(9-cis)-hydrogen-6,6'-diapo-Ψ,Ψ-karotendioat |  |
 | Kjemisk formel | *cis*-bixin: C25H30O4 |  |
 | Molekylvekt | 394,5 |  |
-| Innhold | Ikke under 85 % fargestoff (uttrykt som bixin)<br>E1 %1cm 3 090 ved ca. 487 nm i tetrahydrofuran og aceton |  |
+| Innhold | Ikke under 85 % fargestoff (uttrykt som bixin)<br>E^1 %1cm 3 090 ved ca. 487 nm i tetrahydrofuran og aceton |  |
 | **Beskrivelse** | Mørkerødbrunt til rødlilla pulver |  |
 | **Identifikasjon** |  |  |
 | Løselighet | Uløselig i vann, tungt løselig i etanol |  |
@@ -7896,7 +7896,7 @@ II) VANNBEARBEIDET BIXIN
 | Kjemisk betegnelse | *cis*-bixin: Metyl-(9-cis)-hydrogen-6,6'-diapo-Ψ,Ψ-karotendioat |  |
 | Kjemisk formel | *cis*-bixin: C25H30O4 |  |
 | Molekylvekt | 394,5 |  |
-| Innhold | Ikke under 25 % fargestoff (uttrykt som bixin)<br>E1 %1cm 3 090 ved ca. 487 nm i tetrahydrofuran og aceton |  |
+| Innhold | Ikke under 25 % fargestoff (uttrykt som bixin)<br>E^1 %1cm 3 090 ved ca. 487 nm i tetrahydrofuran og aceton |  |
 | **Beskrivelse** | Mørkerødbrunt til rødlilla pulver |  |
 | **Identifikasjon** |  |  |
 | Løselighet | Uløselig i vann, tungt løselig i etanol |  |
@@ -7921,7 +7921,7 @@ I) LØSEMIDDELEKSTRAHERT NORBIXIN
 | Kjemisk betegnelse | *cis*-norbixin: 6,6'-diapo-Ψ,Ψ-karotendiosyre<br>*cis*-norbixin-dikaliumsalt: Dikalium-6,6'-diapo-Ψ,Ψ-karotendioat<br>cis-norbixin-dinatriumsalt: Dinatrium-6,6'-diapo-Ψ,Ψ-karotendioat |  |
 | Kjemisk formel | *cis*-norbixin: C24H28O4<br>*cis*-norbixin-dikaliumsalt: C24H26K2O4<br>*cis*-norbixin-dinatriumsalt: C24H26Na2O4 |  |
 | Molekylvekt | 380,5 (syre), 456,7 (dikaliumsalt), 424,5 (dinatriumsalt) |  |
-| Innhold | Ikke under 85 % fargestoff (uttrykt som norbixin)<br>E1 %1cm 2 870 ved ca. 482 nm i 0,5 % kaliumhydroksidløsning |  |
+| Innhold | Ikke under 85 % fargestoff (uttrykt som norbixin)<br>E^1 %1cm 2 870 ved ca. 482 nm i 0,5 % kaliumhydroksidløsning |  |
 | **Beskrivelse** | Mørkerødbrunt til rødlilla pulver |  |
 | **Identifikasjon** |  |  |
 | Løselighet | Løselig i alkalisk vann, tungt løselig i etanol |  |
@@ -7948,7 +7948,7 @@ II) BASEBEARBEIDET NORBIXIN, SYREFELT
 | Kjemisk betegnelse | *cis*-norbixin: 6,6'-diapo-Ψ,Ψ-karotendiosyre<br>*cis*-norbixin-dikaliumsalt: Dikalium-6,6'-diapo-Ψ,Ψ-karotendioat<br>cis-norbixin-dinatriumsalt: Dinatrium-6,6'-diapo-Ψ,Ψ-karotendioat |  |
 | Kjemisk formel | *cis*-norbixin: C24H28O4<br>*cis*-norbixin-dikaliumsalt: C24H26K2O4<br>*cis*-norbixin-dinatriumsalt: C24H26Na2O4 |  |
 | Molekylvekt | 380,5 (syre), 456,7 (dikaliumsalt), 424,5 (dinatriumsalt) |  |
-| Innhold | Ikke under 35 % fargestoff (uttrykt som norbixin)<br>E1 %1cm 2 870 ved ca. 482 nm i 0,5 % kaliumhydroksidløsning |  |
+| Innhold | Ikke under 35 % fargestoff (uttrykt som norbixin)<br>E^1 %1cm 2 870 ved ca. 482 nm i 0,5 % kaliumhydroksidløsning |  |
 | **Beskrivelse** | Mørkerødbrunt til rødlilla pulver |  |
 | **Identifikasjon** |  |  |
 | Løselighet | Løselig i alkalisk vann, tungt løselig i etanol |  |
@@ -7970,7 +7970,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Kjemisk betegnelse | *cis*-norbixin: 6,6'-diapo-Ψ,Ψ-karotendiosyre<br>*cis*-norbixin-dikaliumsalt: Dikalium-6,6'-diapo-Ψ,Ψ-karotendioat<br>cis-norbixin-dinatriumsalt: Dinatrium-6,6'-diapo-Ψ,Ψ-karotendioat |  |
 | Kjemisk formel | *cis*-norbixin: C24H28O4<br>*cis*-norbixin-dikaliumsalt: C24H26K2O4<br>*cis*-norbixin-dinatriumsalt: C24H26Na2O4 |  |
 | Molekylvekt | 380,5 (syre), 456,7 (dikaliumsalt), 424,5 (dinatriumsalt) |  |
-| Innhold | Ikke under 15 % fargestoff (uttrykt som norbixin)<br>E1 %1cm 2 870 ved ca. 482 nm i 0,5 % kaliumhydroksidløsning |  |
+| Innhold | Ikke under 15 % fargestoff (uttrykt som norbixin)<br>E^1 %1cm 2 870 ved ca. 482 nm i 0,5 % kaliumhydroksidløsning |  |
 | **Beskrivelse** | Mørkerødbrunt til rødlilla pulver |  |
 | **Identifikasjon** |  |  |
 | Løselighet | Løselig i alkalisk vann, tungt løselig i etanol |  |
@@ -7994,7 +7994,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 |  | Capsorubin: |  | C40 H56 O4 |
 | Molekylvekt | Capsantin: |  | 584,85 |
 |  | Capsorubin: |  | 600,85 |
-| Innhold | Paprikaekstrakt: ikke under 7,0 % karotenoider Capsantin/capsorubin: ikke under 30 % karotenoider i alt<br>(E*1cm 1%* )2 100 ved ca. 462 nm i aceton |  |  |
+| Innhold | Paprikaekstrakt: ikke under 7,0 % karotenoider Capsantin/capsorubin: ikke under 30 % karotenoider i alt<br>(E*1cm ^{1%}* )2 100 ved ca. 462 nm i aceton |  |  |
 | **Beskrivelse** | Mørkerød tyktflytende væske |  |  |
 | **Identifikasjon** |  |  |  |
 | Spektrometri | Maksimum ved ca. 462 nm i aceton |  |  |
@@ -8026,7 +8026,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Kjemisk betegnelse | ψ,ψ-Karoten, all-*trans*-lykopen, (all-E)-lykopen, (all-E)-2,6,10,14,19,23,27,31-oktametyl-2,6,8,10,12,14,16,18,20,22,24,26,30-dotriakontatridekaen |
 | Kjemisk formel | C40 H56 |
 | Molekylvekt | 536,85 Innhold |
-|  | Ikke under 96 % lykopener i alt (ikke under 70 % all-*trans*-lykopen)<br>(E*1cm 1%* ) ved 465–475 nm i heksan (for 100 % rent all-*trans*-lykopen) er 3450 |
+|  | Ikke under 96 % lykopener i alt (ikke under 70 % all-*trans*-lykopen)<br>(E*1cm ^{1%}* ) ved 465–475 nm i heksan (for 100 % rent all-*trans*-lykopen) er 3450 |
 | **Beskrivelse** | Rødt krystallinsk pulver |
 | **Identifikasjon** |  |
 | Spektrofotometri | En løsning i heksan viser maksimal absorpsjon ved ca. 470 nm |
@@ -8051,7 +8051,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Kjemisk betegnelse | ψ,ψ-karoten, all-*trans*-lykopen, (all-E)-lykopen,<br>(all-E)-2,6,10,14,19,23,27,31-oktametyl-2,6,8,10,12,14,16,18,20,22,24,26,30-dotriakontatridekaen |  |  |
 | Kjemisk formel | C40 H56 |  |  |
 | Molekylvekt | 536,85 |  |  |
-| Innhold | (E*1cm 1%* ) ved 465–475 nm i heksan (for 100 % rent all-*trans*-lykopen) er 3 450<br>Ikke under 5 % fargestoff i alt |  |  |
+| Innhold | (E*1cm ^{1%}* ) ved 465–475 nm i heksan (for 100 % rent all-*trans*-lykopen) er 3 450<br>Ikke under 5 % fargestoff i alt |  |  |
 | **Beskrivelse** | Mørkerød tyktflytende væske |  |  |
 | **Identifikasjon** |  |  |  |
 | Spektrofotometri | Maksimum ved ca. 472 nm i heksan |  |  |
@@ -8077,7 +8077,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Kjemisk betegnelse | ψ,ψ-karoten, all-*trans*-lykopen, (all-E)-lykopen, (all-E)-<br>2,6,10,14,19,23,27,31-oktametyl-<br>2,6,8,10,12,14,16,18,20,22,24,26,30-dotriakontatridekaen |
 | Kjemisk formel | C40 H56 |
 | Molekylvekt | 536,85 |
-| Innhold | Ikke under 95 % lykopener i alt, og ikke under 90 % all-*trans*-lykopen av alle fargestoffer<br>(E*1cm 1%* ) ved 465–475 nm i heksan (for 100 % rent all-*trans*-lykopen) er 3450 |
+| Innhold | Ikke under 95 % lykopener i alt, og ikke under 90 % all-*trans*-lykopen av alle fargestoffer<br>(E*1cm ^{1%}* ) ved 465–475 nm i heksan (for 100 % rent all-*trans*-lykopen) er 3450 |
 | **Beskrivelse** | Rødt krystallinsk pulver |
 | **Identifikasjon** |  |
 | Spektrofotometri | En løsning i heksan viser maksimal absorpsjon ved ca. 470 nm |
@@ -8102,7 +8102,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Kjemisk betegnelse | β-apo-8′-karotenal, *trans*-β-apo-8′-karoten-aldehyd |
 | Kjemisk formel | C30 H40 O |
 | Molekylvekt | 416,65 |
-| Innhold | Ikke under 96 % fargestoff i alt<br>(E*1cm 1%* ) 2 640 ved ca. 460–462 nm i sykloheksan |
+| Innhold | Ikke under 96 % fargestoff i alt<br>(E*1cm ^{1%}* ) 2 640 ved ca. 460–462 nm i sykloheksan |
 | **Beskrivelse** | Mørkfiolette krystaller med metallglans eller krystallinsk pulver |
 | **Identifikasjon** |  |
 | Spektrometri | Maksimum ved ca. 460–462 nm i sykloheksan |
@@ -8125,7 +8125,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Kjemisk betegnelse | 3,3′-dihydroksy-d-karoten |  |  |
 | Kjemisk formel | C40 H56 O2 |  |  |
 | Molekylvekt | 568,88 |  |  |
-| Innhold | Ikke under 4 % fargestoffer i alt beregnet som lutein.<br>(E*1cm 1%* )2 550 ved ca. 445 nm i kloroform/etanol (10 + 90) eller i heksan/etanol/aceton (80 + 10 + 10) |  |  |
+| Innhold | Ikke under 4 % fargestoffer i alt beregnet som lutein.<br>(E*1cm ^{1%}* )2 550 ved ca. 445 nm i kloroform/etanol (10 + 90) eller i heksan/etanol/aceton (80 + 10 + 10) |  |  |
 | **Beskrivelse** | Mørk gulbrun væske |  |  |
 | **Identifikasjon** |  |  |  |
 | Spektrometri | Maksimum ved ca. 445 nm i kloroform/etanol (1:9) |  |  |
@@ -8151,7 +8151,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Molekylvekt | 564,86 |  |  |
 | Innhold | Ikke under 96 % fargestoff i alt (uttrykt som kantaxantin) |  |  |
 |  |  |  | ved ca. 485 nm i kloroform |
-|  | (E*1cm 1%* ) 2 200 |  | ved ca. 468–472 nm i sykloheksan<br>ved ca. 464–467 nm i petroleumseter |
+|  | (E*1cm ^{1%}* ) 2 200 |  | ved ca. 468–472 nm i sykloheksan<br>ved ca. 464–467 nm i petroleumseter |
 | **Beskrivelse** | Dypfiolette krystaller eller krystallinsk pulver |  |  |
 | **Identifikasjon** |  |  |  |
 | Spektrometri | Maksimum ved ca. 485 nm i kloroform Maksimum ved ca. 468–472 nm i sykloheksan Maksimum ved ca. 464–467 nm i petroleumseter |  |  |
@@ -8174,7 +8174,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Kjemisk betegnelse | (S-(R',R')-4-(2-(2-karboksy-5(β-D-glukopyranosyloksy)-2,3- dihydro-6-hydroksy-1H-indol-1-yl)etenyl)–2,3-dihydro-2,6-pyridin-dikarboksylsyre, 1-(2-(2,6-dikarboksy-1,2,3,4-<br>-tetrahydro-4-pyridyliden)etyliden)-5-β-D-glukopyranosyloksy)-6-hydroksyindolium-2-karboksylat |
 | Kjemisk formel | Betanin: C24 H26 N2 O13 |
 | Molekylvekt | 550,48 |
-| Innhold | Ikke under 0,4 % rødfarge (uttrykt som betanin).<br>(E*1cm 1%* )1 120 ved ca. 535 nm i vandig løsning ved pH 5 |
+| Innhold | Ikke under 0,4 % rødfarge (uttrykt som betanin).<br>(E*1cm ^{1%}* )1 120 ved ca. 535 nm i vandig løsning ved pH 5 |
 | **Beskrivelse** | Rød eller mørkerød væske, pasta, pulver eller fast stoff |
 | **Identifikasjon** |  |
 | Spektrometri | Maksimum ved ca. 535 nm i vann med pH 5 |
@@ -8196,7 +8196,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Kjemisk betegnelse | 3,3′,4′,5,7-pentahydroksy-flavyliumklorid (cyanidin)<br>3,4′,5,7-tetrahydroksy-3′-metoksyflavyliumklorid (peonidin)<br>3,4′,5,7-tetrahydroksy-3′,5'-dimetoksyflavyliumklorid (malvidin)<br>3,5,7-trihydroksy-2-(3,4,5,trihydroksyfenyl)-1-benzopyryliumklorid (delfinidin)<br>3,3′4′,5,7-pentahydroksy-5′-metoksyflavyliumklorid (petunidin)<br>3,5,7-trihydroksy-2-(4-hydroksyfenyl)-1-benzopyriliumklorid (pelargonidin) |  |
 | Kjemisk formel | Cyanidin: C15 H11 O6 Cl<br>Peonidin: C16 H13 O6 Cl<br>Malvidin: C17 H15 O7 Cl<br>Delfinidin: C15 H11 O7 Cl<br><br>Petunidin: C16 H13 O7 Cl<br>Pelargonidin: C15 H11 O5 Cl |  |
 | Molekylvekt | Cyanidin: 322,6<br>Peonidin: 336,7<br>Malvidin: 366,7<br>Delfinidin: 340,6<br>Petunidin: 352,7<br>Pelargonidin: 306,7 |  |
-| Innhold | (E*1cm 1%* ) 300 ved 515–535 nm ved pH 3,0 for det rene pigment |  |
+| Innhold | (E*1cm ^{1%}* ) 300 ved 515–535 nm ved pH 3,0 for det rene pigment |  |
 | **Beskrivelse** | Purpurrød væske, pulver eller pasta med en svak karakteristisk lukt |  |
 | **Identifikasjon** |  |  |
 | Spektrometri | Maksimum i metanol med 0,01 % konsentrert HCl Cyanidin: 535 nm<br>Peonidin: 532 nm<br>Malvidin: 542 nm<br>Delfinidin: 546 nm<br>Petunidin: 543 nm<br>Pelargonidin: 530 nm |  |
@@ -8369,7 +8369,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Kjemisk betegnelse | Kalsium -3-hydroksy-4-(4-metyl-2-sulfonatofenylazo)-2-naftalenkarboksylat |
 | Kjemisk formel | C18 H12 CaN2 O6 S |
 | Molekylvekt | 424,45 |
-| Innhold | Ikke under 90 % fargestoff i alt<br>(E*1cm 1%* ) 200 ved ca. 442 nm i dimetylformamid |
+| Innhold | Ikke under 90 % fargestoff i alt<br>(E*1cm ^{1%}* ) 200 ved ca. 442 nm i dimetylformamid |
 | **Beskrivelse** | Rødt pulver |
 | **Identifikasjon** |  |
 | Spektrometri | Maksimum ved ca. 442 nm i dimetylformamid |
@@ -8877,7 +8877,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Synonymer** | Pimaricin |
 | **Definisjon** | Natamycin er et soppdrepende middel i gruppen av polyene makrolider og dannes av stammer av *Streptomyces natalensis* og andre relevante arter |
 | EINECS-nummer | 231-683-5 |
-| Kjemisk betegnelse | En stereoisomer av 22-(3-amino-3,6-dideoksy-β-D-<br>mannopyranosyloksy)-1,3,26-trihydroksy-12-metyl-10-okso-<br>6,11,28-trioksatricyklo[22.3.1.05,7 ]oktakosa-8,14,16,18,20-<br>pentan-25-karboksylsyre |
+| Kjemisk betegnelse | En stereoisomer av 22-(3-amino-3,6-dideoksy-β-D-<br>mannopyranosyloksy)-1,3,26-trihydroksy-12-metyl-10-okso-<br>6,11,28-trioksatricyklo[22.3.1.0^{5,7} ]oktakosa-8,14,16,18,20-<br>pentan-25-karboksylsyre |
 | Kjemisk formel | C33 H47 O13 N |
 | Molekylvekt | 665,74 |
 | Innhold | Ikke under 95 % etter tørking |
@@ -8886,7 +8886,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Fargereaksjoner | Ved tilsetting av noen få krystaller natamycin på en glassplate til en dråpe av konsentrert saltsyre, utvikles en blå farge,<br>konsentrert fosforsyre, utvikles en grønn farge som endrer seg til blekrød etter noen minutter |
 | Spektrometri | En 0,0005 % løsning (w/v) i 1 % metanoleddiksyre har absorpsjonsmaksima ved ca. 290 nm, 303 nm og 318 nm, avsats ved ca. 280 nm og minima ved ca. 250 nm, 295,5 nm og 311 nm |
 | pH | 5,5–7,5 (1 % løsning (w/v) i en på forhånd nøytralisert blanding av 20 deler dimetylformamid og 80 deler vann) |
-| Spesifikk rotasjon | [α]D 20 mellom + 250° og + 295° (1 % løsning (w/v) i iseddik, ved 20 °C, beregnet på grunnlag av tørrstoff) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 250° og + 295° (1 % løsning (w/v) i iseddik, ved 20 °C, beregnet på grunnlag av tørrstoff) |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 8 % (over P2 O5, under vakuum ved 60 °C til konstant vekt) |
 | Sulfataske | Ikke over 0,5 % |
@@ -8904,7 +8904,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Synonymer** | Heksamin, metenamin |
 | **Definisjon** |  |
 | EINECS-nummer | 202-905-8 |
-| Kjemisk betegnelse | 1,3,5,7-tetraazatrisyklo[3.3.1.13,7 ]-dekan, heksametylentetramin |
+| Kjemisk betegnelse | 1,3,5,7-tetraazatrisyklo[3.3.1.1^{3,7} ]-dekan, heksametylentetramin |
 | Kjemisk formel | C6 H12 N4 |
 | Molekylvekt | 140,19 |
 | Innhold | Ikke under 99 % på tørrstoffbasis |
@@ -8940,7 +8940,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Smeltepunkt | 17 °C |
 | Kokepunkt | 172 °C med spalting |
 | Tetthet 20 °C | Ca. 1,25 g/cm3 |
-| IR-spektrum | Maksima ved 1156 og 1832 cm-1 |
+| IR-spektrum | Maksima ved 1156 og 1832 cm^-1 |
 | **Renhet** |  |
 | Dimetylkarbonat | Ikke over 0,2 % |
 | Klor, totalt | Ikke over 3 mg/kg |
@@ -9548,7 +9548,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Identifikasjon** |  |
 | Prøve påvisning av ascorbinsyre | Positiv test |
 | pH | Mellom 2,4 og 2,8 (2 % vandig løsning) |
-| Spesifikk rotasjon | [α]D 20 mellom + 20,5° og + 21,5° (10 % vandig løsning (w/v)) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 20,5° og + 21,5° (10 % vandig løsning (w/v)) |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,4 % (i vakuumeksikkator over svovelsyre, 24 timer) |
 | Sulfataske | Ikke over 0,1 % |
@@ -9572,7 +9572,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Askorbat-test | Positiv test |
 | Natriumtest | Positiv test |
 | pH | Mellom 6,5 og 8,0 (10 % vandig løsning) |
-| Spesifikk rotasjon | [α]D 20 mellom + 103° og + 106° (10 % vandig løsning (w/v)) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 103° og + 106° (10 % vandig løsning (w/v)) |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,25 % (i vakuumeksikkator over svovelsyre, 24 timer) |
 | Arsen | Ikke over 3 mg/kg |
@@ -9595,7 +9595,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Askorbat-test | Positiv test |
 | Kalsiumtest | Positiv test |
 | pH | Mellom 6,0 og 7,5 (10 % vandig løsning) |
-| Spesifikk rotasjon | [α]D 20 mellom + 95° og + 97° (5 % vandig løsning (w/v)) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 95° og + 97° (5 % vandig løsning (w/v)) |
 | **Renhet** |  |
 | Fluorid | Ikke over 10 mg/kg (uttrykt som fluor) |
 | Flyktige stoffer | Ikke over 0,3 %, bestemt ved tørking ved romtemperatur i 24 timer i en eksikkator med svovelsyre eller fosforpentoksid |
@@ -9617,7 +9617,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Beskrivelse** | Hvitt eller gulhvitt pulver med en sitrusaktig lukt |
 | **Identifikasjon** |  |
 | Smeltepunktsområde | Mellom 107 °C og 117 °C |
-| Spesifikk rotasjon | [α]D 20 mellom + 21° og + 24° (5 % i metanolløsning (w/v)) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 21° og + 24° (5 % i metanolløsning (w/v)) |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 2,0 % (vakuumovn 56–60 °C, 1 time) |
 | Sulfataske | Ikke over 0,1 % |
@@ -9660,7 +9660,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Beskrivelse** | Klar, rødbrun til rød, tyktflytende olje med en mild, karakteristisk lukt og smak. Vokslignende bestanddeler kan utskilles i mikrokrystallinsk form |
 | **Identifikasjon** |  |
 | Ved en egnet gass/væske-kromatografimetode |  |
-| Spesifikk rotasjon | [α]D 20 ikke under +20° |
+| Spesifikk rotasjon | [α]D ^20 ikke under +20° |
 | Løselighet | Uløselig i vann. Løselig i etanol. Blandbar med eter |
 | **Renhet** |  |
 | Sulfataske | Ikke over 0,1 % |
@@ -9683,10 +9683,10 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Identifikasjon** |  |
 | Løselighet | Uløselig i vann, lett løselig i etanol, blandbar med eter |
 | Spektrofotometri | I absolutt etanol er maksimal absorpsjon cirka 292 nm |
-| Spesifikk rotasjon | [α]25 D 0° ± 0,05° (1:10-løsning i kloroform) |
+| Spesifikk rotasjon | [α]25 ^D 0° ± 0,05° (1:10-løsning i kloroform) |
 | **Renhet** |  |
-| Brytningstall | [n]D 20 1 503–1 507 |
-| Spesifikk absorpsjon i etanol | (E*1cm 1%* ) (292 nm) 71–76<br>(0,01 g i 200 ml absolutt etanol) |
+| Brytningstall | [n]D ^20 1 503–1 507 |
+| Spesifikk absorpsjon i etanol | (E*1cm ^{1%}* ) (292 nm) 71–76<br>(0,01 g i 200 ml absolutt etanol) |
 | Sulfataske | Ikke over 0,1 % |
 | Bly | Ikke over 2 mg/kg |
 
@@ -9705,8 +9705,8 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Identifikasjon** |  |
 | Spektrometri | Maksimal absorpsjon i absolutt etanol ved ca. 298 nm og 257 nm |
 | **Renhet** |  |
-| Spesifikk absorpsjon i etanol | (E*1cm 1%* ) (298 nm) mellom 91 og 97<br>(E*1cm 1%* ) (257 nm) mellom 5,0 og 8,0 |
-| Brytningstall | [n]D 20 1 503–1 507 |
+| Spesifikk absorpsjon i etanol | (E*1cm ^{1%}* ) (298 nm) mellom 91 og 97<br>(E*1cm ^{1%}* ) (257 nm) mellom 5,0 og 8,0 |
+| Brytningstall | [n]D ^20 1 503–1 507 |
 | Sulfataske | Ikke over 0,1 % |
 | Arsen | Ikke over 3 mg/kg |
 | Bly | Ikke over 2 mg/kg |
@@ -9727,8 +9727,8 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Identifikasjon** |  |
 | Spektrometri | Maksimal absorpsjon i absolutt etanol ved ca. 298 nm og 257 nm |
 | **Renhet** |  |
-| Spesifikk absorpsjon (E*1cm 1%* ) i etanol | (E*1cm 1%* ) (298 nm) mellom 89 og 95<br>(E*1cm 1%* ) (257 nm) mellom 3,0 og 6,0 |
-| Brytningstall | [n]D 20 1 500–1 504 |
+| Spesifikk absorpsjon (E*1cm ^{1%}* ) i etanol | (E*1cm ^{1%}* ) (298 nm) mellom 89 og 95<br>(E*1cm ^{1%}* ) (257 nm) mellom 3,0 og 6,0 |
+| Brytningstall | [n]D ^20 1 500–1 504 |
 | Sulfataske | Ikke over 0,1 % |
 | Arsen | Ikke over 3 mg/kg |
 | Bly | Ikke over 2 mg/kg |
@@ -9775,7 +9775,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Identifikasjon** |  |
 | Smeltepunktsområde | Ca. 164 °C til 172 °C med spalting |
 | Test for askorbinsyre/fargereaksjon | Positiv test |
-| Spesifikk rotasjon | [α]D 25 10 % (w/v) vandig løsning mellom –16,5° til –18,0° |
+| Spesifikk rotasjon | [α]D ^25 10 % (w/v) vandig løsning mellom –16,5° til –18,0° |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,4 %, etter tørking (under nedsatt trykk på silikagel, 3 timer) |
 | Sulfataske | Ikke over 0,3 % |
@@ -9799,7 +9799,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | Test for askorbinsyre/fargereaksjon | Positiv test |
 | Natriumtest | Positiv test |
 | pH | 5,5 til 8,0 (10 % vandig løsning) |
-| Spesifikk rotasjon | [α]D 25 10 % (w/v) vandig løsning mellom + 95° og + 98° |
+| Spesifikk rotasjon | [α]D ^25 10 % (w/v) vandig løsning mellom + 95° og + 98° |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,25 % etter tørking (i vakuumeksikkator over svovelsyre, 24 timer) |
 | Oksalat | Til en løsning av 1 g i 10 ml vann tilsettes 2 dråper iseddik og 5 ml 10 % kalsiumacetatløsning. Løsningen skal forbli klar. |
@@ -9849,7 +9849,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Renhet** |  |
 | Sulfataske | Ikke over 0,05 % etter gløding ved 800 ± 25 °C |
 | Fenolurenheter | Ikke over 0,5 % |
-| Spesifikk absorpsjon | (E*1cm 1%* ) (290 nm) ikke under 190 og ikke over 210<br>(E*1cm 1%* ) (228 nm) ikke under 326 og ikke over 345 |
+| Spesifikk absorpsjon | (E*1cm ^{1%}* ) (290 nm) ikke under 190 og ikke over 210<br>(E*1cm ^{1%}* ) (228 nm) ikke under 326 og ikke over 345 |
 | Arsen | Ikke over 3 mg/kg |
 | Bly | Ikke over 2 mg/kg |
 | Kvikksølv | Ikke over 1 mg/kg |
@@ -9873,7 +9873,7 @@ III) BASEBEARBEIDET NORBIXIN, IKKE SYREFELT
 | **Renhet** |  |
 | Sulfataske | Ikke over 0 005 % |
 | Fenolurenheter | Ikke over 0,5 % |
-| Spesifikk absorpsjon i etanol | (E*1cm 1%* ) (278 nm) ikke under 81 og ikke over 88 |
+| Spesifikk absorpsjon i etanol | (E*1cm ^{1%}* ) (278 nm) ikke under 81 og ikke over 88 |
 | Arsen | Ikke over 3 mg/kg |
 | Bly | Ikke over 2 mg/kg |
 | Kvikksølv | Ikke over 1 mg/kg |
@@ -10252,7 +10252,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Smeltepunktsområde | Mellom 168 °C og 170 °C |
 | Tartrat-test | Positiv test |
-| Spesifikk rotasjon | [α]D 20 mellom + 11,5° og + 13,5° (20 % vandig løsning (w/v)) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 11,5° og + 13,5° (20 % vandig løsning (w/v)) |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,5 % (tørking over P2 O5, 3 timer) |
 | Sulfataske | Ikke over 1 000 mg/kg (etter gløding ved 800 ± 25 °C) |
@@ -10398,8 +10398,8 @@ E 330 SITRONSYRE
 | **Renhet** |  |
 | Flyktige syrer | Ikke over 10 mg/kg (som eddiksyre) |
 | Klorid | Ikke over 200 mg/kg (uttrykt som klor) |
-| Nitrater | Ikke over 5 mg/kg (som NaNO33 ) |
-| Sulfat | Ikke over 1 500 mg/kg (som CaSO44 ) |
+| Nitrater | Ikke over 5 mg/kg (som NaNO3_3 ) |
+| Sulfat | Ikke over 1 500 mg/kg (som CaSO4_4 ) |
 | Fluorid | Ikke over 10 mg/kg (uttrykt som fluor) |
 | Arsen | Ikke over 1 mg/kg |
 | Kadmium | Ikke over 1 mg/kg |
@@ -10878,7 +10878,7 @@ E 330 SITRONSYRE
 | **Beskrivelse** | Fint krystallinsk pulver med hvit eller hvitlig farge |
 | **Identifikasjon** |  |
 | Løselighet | Svakt løselig i vann. Løselighet ca. 0,01 g/100 ml vann (20 °C). Tungt løselig i etanol. Lett løselig i dietyleter. Løselig i syrer |
-| Spesifikk rotasjon | [α]D 20 + 7,0° til + 7,4° (0,1 % i en 1N HCl-løsning) |
+| Spesifikk rotasjon | [α]D ^20 + 7,0° til + 7,4° (0,1 % i en 1N HCl-løsning) |
 | pH | Mellom 6,0 og 9,0 (5 %-oppslemming) |
 | **Renhet** |  |
 | Sulfat | Ikke over 1 g/kg (som H2 SO4 ) |
@@ -11001,7 +11001,7 @@ E 330 SITRONSYRE
 | **Synonymer** | Kalsiumdinatrium-EDTA, kalsiumdinatriumedetat |
 | **Definisjon** |  |
 | EINECS-nummer | 200-529-9 |
-| Kjemisk betegnelse | N,N′-1,2-etandiylbis[N-(karboksymetyl)-glysinat][(4-)-O,O′,ON ,ON ]kalsiat(2)-dinatrim, kalsiumdinatriumetylendiamintetraacetat, kalsiumdinatrium (etylendinitrilo)tetraacetat |
+| Kjemisk betegnelse | N,N′-1,2-etandiylbis[N-(karboksymetyl)-glysinat][(4-)-O,O′,O^N ,O^N ]kalsiat(2)-dinatrim, kalsiumdinatriumetylendiamintetraacetat, kalsiumdinatrium (etylendinitrilo)tetraacetat |
 | Kjemisk formel | C10 H12 O8 CaN2 Na2 &#183;2H2 O |
 | Molekylvekt | 410,31 |
 | Innhold | Ikke under 97 % på tørrstoffbasis |
@@ -11688,7 +11688,7 @@ E 330 SITRONSYRE
 | Løselighet | Løselig i vann, svært tungt løselig i etanol, praktisk talt uløselig i eter |
 | Smeltepunktsområde | Mellom 164 og 169 °C |
 | Infrarød absorpsjonsspektrometri | Sammenligning med en referansestandard, f.eks. EP eller USP |
-| Spesifikk rotasjon | [α]D 20 mellom + 23° og + 25° (boratløsning) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 23° og + 25° (boratløsning) |
 | pH | Mellom 5 og 8. Bland 0,5 ml av en mettet løsning av kaliumklorid i 10 ml av en 10 % w/v prøveløsning og mål deretter pH |
 | ►**M4** **Renhet** |  |
 | Vanninnhold | Ikke over 0,5 % (Karl Fischer-metoden) |
@@ -11714,7 +11714,7 @@ E 330 SITRONSYRE
 | Løselighet | Løselig i vann, svært tungt løselig i etanol, praktisk talt uløselig i eter |
 | Smeltepunktsområde | Mellom 164 og 169 °C |
 | Infrarød absorpsjonsspektrometri | Sammenligning med en referansestandard, f.eks. EP eller USP |
-| Spesifikk rotasjon | [α]D 20 mellom + 23° og + 25° (boratløsning) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 23° og + 25° (boratløsning) |
 | pH | Mellom 5 og 8 Bland 0,5 ml av en mettet løsning av kaliumklorid i 10 ml av en 10 % w/v prøveløsning og mål deretter pH |
 | ►**M4** **Renhet** |  |
 | Arabitol | Høyst 0,3 % |
@@ -11813,7 +11813,7 @@ E 330 SITRONSYRE
 | Tap ved tørking | Ikke over 12 % (105 °C, 5 timer) |
 | Stivelse | Ikke over 3 % |
 | Proteiner | Ikke over 3 % (faktor N × 5,7) |
-| Viskositet (1 % løsning) | Ikke under 3 kgm-1 s-1 ved 25 °C |
+| Viskositet (1 % løsning) | Ikke under 3 kgm^-1 s^-1 ved 25 °C |
 | Eterløselige stoffer | Ikke over 0,1 % |
 | Totalt askeinnhold | Ikke over 5,0 % (800 °C, 3–4 timer) |
 | Arsen | Ikke over 3 mg/kg |
@@ -11840,7 +11840,7 @@ E 330 SITRONSYRE
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 8 % (105 °C, 3 timer) |
 | Stivelse | Ikke over 1 % |
-| Viskositet (1 % løsning) | Ikke under 20 kgm– 1 s-1 ved 25 °C |
+| Viskositet (1 % løsning) | Ikke under 20 kgm– 1 s^-1 ved 25 °C |
 | Proteiner | Ikke over 1,5 % (N × 5,7)<br>Bestem nitrogen med Kjeldahl-metoden. Prosentandelen nitrogen i prøven multiplisert med 5,7 gir prosentandelen protein i prøven |
 | Eterløselige stoffer | Ikke over 0,5 % |
 | Sulfitt (som SO2 ) | Ikke over 4 mg/kg |
@@ -12178,8 +12178,8 @@ E 330 SITRONSYRE
 | **Beskrivelse** | Lys strågul væske, klar og fri for bunnfall, med en svak lukt |
 | **Identifikasjon** |  |
 | Løselighet | Uløselig i vann. Løselig i de fleste organiske løsemidler |
-| Brytningstall | [n]D 40 : 1,4492–1,4504 |
-| Spesifikk vekt | [d]25 D : 1,141–1,151 |
+| Brytningstall | [n]D ^40 : 1,4492–1,4504 |
+| Spesifikk vekt | [d]^25 D : 1,141–1,151 |
 | **Renhet** |  |
 | Triacetin | Ikke over 0,1 % |
 | Syretall | Ikke over 0,2 |
@@ -12205,7 +12205,7 @@ E 330 SITRONSYRE
 | Løselighet | Uløselig i vann, løselig i aceton |
 | IR-spektrum | Karakteristisk for forbindelsen |
 | **Renhet** |  |
-| Løsningens spesifikke vekt | [d]20 25 ikke under 0,935 bestemt i en 50 % løsning i d-limonen (97 %, kokepunkt 175,5–176 °C, d20 4 : 0,84) |
+| Løsningens spesifikke vekt | [d]^20 25 ikke under 0,935 bestemt i en 50 % løsning i d-limonen (97 %, kokepunkt 175,5–176 °C, d^20 4 : 0,84) |
 | Mykningsområde (ring og kule) | Mellom 82 °C og 90 °C |
 | Syretall | Ikke under 3 og ikke over 9 |
 | Hydroksyltall | Ikke under 15 og ikke over 45 |
@@ -12617,7 +12617,7 @@ E 330 SITRONSYRE
 | Utseende i vandig løsning | Klar og fargeløs |
 | **Identifikasjon** |  |
 | Løselighet | Tungt løselig i vann, lett løselig i varmt vann, svakt løselig i etanol |
-| Spesifikk rotasjon | [α]D 25 mellom + 160° og + 164° (1 %-løsning) |
+| Spesifikk rotasjon | [α]D ^25 mellom + 160° og + 164° (1 %-løsning) |
 | pH-verdi: | 5,0–8,0 (1 % løsning) |
 | **Renhet** |  |
 | Vanninnhold | Ikke over 14 % (Karl Fischer-metoden) |
@@ -13321,7 +13321,7 @@ E 330 SITRONSYRE
 | Glyseroltest | Positiv test |
 | Polyglyseroltest | Positiv test |
 | Eddiksyretest | Positiv test |
-| Brytningstall | [n]D65 mellom 1,4630 og 1,4665 |
+| Brytningstall | [n]D^65 mellom 1,4630 og 1,4665 |
 | **Renhet** |  |
 | Polyglyseroler | Polyglyseroldelen skal bestå av minst 75 % di-, tri- og tetraglyserider og skal inneholde høyst 10 % polyglyseroler som er likeverdige med eller høyere enn heptaglyserol |
 | Hydroksyltall | Minst 80 og høyst 100 |
@@ -14619,7 +14619,7 @@ E 330 SITRONSYRE
 | Innhold |  |
 | **Beskrivelse** | Lett, homogent, hvitt eller nesten hvitt pulver, fettet å ta på |
 | **Identifikasjon** |  |
-| IR-spektrum | Karakteristiske topper ved 3 677, 1 018 og 669 cm-1 |
+| IR-spektrum | Karakteristiske topper ved 3 677, 1 018 og 669 cm^-1 |
 | Røntgendiffraksjon | Topper ved 9,34/4,66/3,12 Å |
 | Løselighet | Uløselig i vann og etanol |
 | **Renhet** |  |
@@ -14970,7 +14970,7 @@ E 330 SITRONSYRE
 | **Beskrivelse** | Hvite krystaller eller hvitt, krystallinsk pulver |
 | **Identifikasjon** |  |
 | Glutaminsyretest (ved tyntsjiktskromatografi) | Positiv test |
-| Spesifikk rotasjon | [α]D 20 mellom + 31,5° og + 32,2°<br>(10 %-løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 31,5° og + 32,2°<br>(10 %-løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
 | pH | Mellom 3,0 og 3,5 (mettet løsning) |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,2 % (80 °C, 3 timer) |
@@ -14996,7 +14996,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Natriumtest | Positiv test |
 | Glutaminsyretest (ved tyntsjiktskromatografi) | Positiv test |
-| Spesifikk rotasjon | [α]D 20 mellom + 24,8° og + 25,3°<br>(10 %-løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 24,8° og + 25,3°<br>(10 %-løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
 | pH | Mellom 6,7 og 7,2 (5 %-løsning) |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,5 % (98 °C, 5 timer) |
@@ -15020,7 +15020,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Kaliumtest | Positiv test |
 | Glutaminsyretest (ved tyntsjiktskromatografi) | Positiv test |
-| Spesifikk rotasjon | [α]D 20 mellom + 22,5° og + 24,0°<br>(10 %-løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 22,5° og + 24,0°<br>(10 %-løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
 | pH | Mellom 6,7 og 7,3 (2 %-løsning) |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,2 % (80 °C, 5 timer) |
@@ -15044,7 +15044,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Kalsiumtest | Positiv test |
 | Glutaminsyretest (ved tyntsjiktskromatografi) | Positiv test |
-| Spesifikk rotasjon | [α]D 20 mellom + 27,4° og + 29,2° (for kalsiumdiglutamat med x = 4<br>(10 % løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 27,4° og + 29,2° (for kalsiumdiglutamat med x = 4<br>(10 % løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
 | **Renhet** |  |
 | Vanninnhold | Ikke over 19,0 % (for kalsiumdiglutamat med n = 4) (Karl Fischer) |
 | Klorid | Ikke over 0,2 % |
@@ -15067,7 +15067,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Ammoniumtest | Positiv test |
 | Glutaminsyretest (ved tyntsjiktskromatografi) | Positiv test |
-| Spesifikk rotasjon | [α]D 20 mellom + 25,4° og + 26,4°<br>(10 %-løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 25,4° og + 26,4°<br>(10 %-løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
 | pH | Mellom 6,0 og 7,0 (5 %-løsning) |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,5 % (50 °C, 4 timer) |
@@ -15091,7 +15091,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Magnesiumtest | Positiv test |
 | Glutaminsyretest (ved tyntsjiktskromatografi) | Positiv test |
-| Spesifikk rotasjon | [α]D 20 mellom + 23,8° og + 24,4°<br>(10 %-løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 23,8° og + 24,4°<br>(10 %-løsning (tørrstoffbasis) i 2N HCl, 200 mm reagensglass) |
 | pH | Mellom 6,4 og 7,5 (10 %-løsning) |
 | **Renhet** |  |
 | Vanninnhold | Ikke over 24 % (Karl Fischer) |
@@ -15452,11 +15452,11 @@ E 330 SITRONSYRE
 | **Beskrivelse** | Klar, fargeløs, tyktflytende væske |
 | **Identifikasjon** |  |
 | Spesifikk vekt (25° C/25 °C) | Mellom 0,964 og 0,977 |
-| Brytningstall | [n]D 25 mellom 1,400 og 1,405 |
+| Brytningstall | [n]D ^25 mellom 1,400 og 1,405 |
 | IR-spektrum | Det infrarøde absorpsjonsspektrum for en væskefilm av prøven plassert mellom to natriumkloridplater har relative toppunkt ved samme bølgelengder som en lignende tilberedning av referansestandarden dimetylpolysiloksan |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,5 % (150 °C, 4 timer) |
-| Viskositet | Ikke under 1,00 &#183; 10-4 m2 s-1 ved 25 °C |
+| Viskositet | Ikke under 1,00 &#183; 10^-4 m2 s^-1 ved 25 °C |
 | Arsen | Ikke over 3 mg/kg |
 | Bly | Ikke over 1 mg/kg |
 | Kvikksølv | Ikke over 1 mg/kg |
@@ -15566,10 +15566,10 @@ E 330 SITRONSYRE
 | **Beskrivelse** | Hvit til oransje, luktfri voks |
 | **Identifikasjon** |  |
 | Løselighet | Uløselig i vann, svært tungt løselig i etanol |
-| Brytningstall | [n]D 100 1,434–1,448<br>Alternativt [n]D 120 1,426–1,440 |
+| Brytningstall | [n]D ^100 1,434–1,448<br>Alternativt [n]D ^120 1,426–1,440 |
 | **Renhet** |  |
 | Molekylvekt | Ikke under 500 i gjennomsnitt |
-| Viskositet | Ikke under 1,1 × 10-5 m2 s-1 ved 100 °C<br>Alternativt: Ikke under 0,8 × 10-5m 2 s-1 ved 120 °C dersom fast ved 100 °C |
+| Viskositet | Ikke under 1,1 × 10^-5 m2 s^-1 ved 100 °C<br>Alternativt: Ikke under 0,8 × 10^-5m ^2 s^-1 ved 120 °C dersom fast ved 100 °C |
 | Gløderest | Ikke over 0,1 % |
 | Karbontall ved 5 % destillasjonspunkt | Ikke over 5 % molekyler med karbontall under 25 |
 | Farge | Positiv test |
@@ -15593,7 +15593,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Løselighet | Uløselig i vann, svakt løselig i etanol, løselig i toluen |
 | Forbrenning | Brenner med en klar flamme og en parafinaktig karakteristisk lukt |
-| Viskositet | Mellom 5,7 × 10-6 og 6,1 × 10-6 m2 s-1 ved 100 °C |
+| Viskositet | Mellom 5,7 × 10^-6 og 6,1 × 10^-6 m2 s^-1 ved 100 °C |
 | **Renhet** |  |
 | Forbindelser med karbontall under 30 | Ikke over 1,5 % |
 | Lett karboniserbare stoffer | Etter 10 minutters risting i kokende vannbad er et reagensglass med svovelsyre med en prøve på 5 g hydrogenert poly-1-decen ikke mørkere enn svakt stråfarget |
@@ -15619,7 +15619,7 @@ E 330 SITRONSYRE
 | Dråpepunkt | Over 95 °C |
 | **Renhet** |  |
 | Syretall | Ikke over 70 |
-| Viskositet | Ikke under 8,1 &#183; 10-5 m2 s-1 ved 120 °C |
+| Viskositet | Ikke under 8,1 &#183; 10^-5 m2 s^-1 ved 120 °C |
 | Andre vokstyper | Ikke påviselig (ved differensialskanningkalorimetri og/eller IR-spektroskopi) |
 | Oksygen | Ikke over 9,5 % |
 | Krom | Ikke over 5 mg/kg |
@@ -15641,7 +15641,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Løselighet | Lett løselig i vann og etanol |
 | Smeltepunktsområde | Vannfri form smelter ved ca. 175 °C |
-| Spesifikk rotasjon | [α]D 20 mellom + 5,0° og + 8,0° eller<br>[α]D 25 mellom + 4,9° og + 7,9° |
+| Spesifikk rotasjon | [α]D ^20 mellom + 5,0° og + 8,0° eller<br>[α]D ^25 mellom + 4,9° og + 7,9° |
 | **Renhet** |  |
 | Tap ved tørking | Mellom 8,0 % og 12,0 %<br>Ikke over 2,0 % (vannfri form) |
 | Gløderest | Ikke over 0,1 % |
@@ -15888,7 +15888,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Løselighet | Svakt løselig i vann og etanol |
 | pH | Mellom 4,5 og 6,0 (1:125-løsning) |
-| Spesifikk rotasjon | [α]D 20 mellom + 14,5° og + 16,5°<br>Bestemmes i en 4 % løsning i 15 N maursyre innen 30 minutter etter tilberedning av prøveløsningen |
+| Spesifikk rotasjon | [α]D ^20 mellom + 14,5° og + 16,5°<br>Bestemmes i en 4 % løsning i 15 N maursyre innen 30 minutter etter tilberedning av prøveløsningen |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 4,5 % (105 °C, 4 timer) |
 | Sulfataske | Ikke over 0,2 % (på tørrstoffbasis) |
@@ -16115,7 +16115,7 @@ E 330 SITRONSYRE
 | Løselighet | Lett løselig i vann, metanol og etanol<br>Svakt løselig i etylacetat |
 | IR-spektrum | En suspensjon av prøven i kaliumbromid skal ha et infrarødt absorpsjonsspektrum som viser relative toppunkt ved bølgetall tilsvarende bølgetallene i referansespekteret ved bruk av en referansestandard av sukralose |
 | Tyntsjiktskromatografi | Hovedflekken i prøveløsningen har samme Rf-verdi som hovedflekken i standardløsning A i prøven for andre klorerte disakkarider. Denne standardløsningen oppnås ved å løse 1,0 g referansestandard av sukralose i 10 ml metanol |
-| Spesifikk rotasjon | [α]D 20 mellom + 84,0° og + 87,5°, beregnet på grunnlag av tørrstoffet (10 % w/v-løsning) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 84,0° og + 87,5°, beregnet på grunnlag av tørrstoffet (10 % w/v-løsning) |
 | **Renhet** |  |
 | Vanninnhold | Ikke over 2,0 % (Karl Fischer-metoden) |
 | Sulfataske | Ikke over 0,7 % |
@@ -16500,7 +16500,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Løselighet | Tungt løselig i vann, svakt løselig i etanol |
 | Transmisjonsfaktor | Transmisjonsfaktoren for en 1 %-løsning i vann, bestemt i en celle på 1 cm ved 430 nm ved hjelp av et egnet spektrofotometer og med vann som referanseløsning, skal ikke være under 0,95, som tilsvarer en absorbans på ikke over ca. 0,022. |
-| Spesifikk rotasjon | [α]D 20 mellom + 14,5° og + 16,5°<br>Fastsettes ved en konsentrasjon på 6,2 g i 100 ml maursyre (15N) innen 30 min. etter at løsningen er framstilt. Beregnet spesifikk rotasjon divideres med 0,646 for å korrigere for aspartaminnholdet i saltet av aspartam og acesulfam. |
+| Spesifikk rotasjon | [α]D ^20 mellom + 14,5° og + 16,5°<br>Fastsettes ved en konsentrasjon på 6,2 g i 100 ml maursyre (15N) innen 30 min. etter at løsningen er framstilt. Beregnet spesifikk rotasjon divideres med 0,646 for å korrigere for aspartaminnholdet i saltet av aspartam og acesulfam. |
 | **Renhet** |  |
 | Tap ved tørking | Ikke over 0,5 % (105 °C, 4 timer) |
 | 5-benzyl-3,6-diokso-2-piperazineddiksyre | Ikke over 0,5 % |
@@ -16551,7 +16551,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | Løselighet | Svært løselig i vann, tungt løselig i etanol |
 | Smeltepunktsområde | 148–151 °C |
-| Spesifikk rotasjon | [α]D 20 mellom + 105,5° og + 108,5° (5 % w/v løsning) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 105,5° og + 108,5° (5 % w/v løsning) |
 | ►**M4** **Renhet** |  |
 | Utseende i vandig løsning | Løsningen er klar og fargeløs |
 | Vanninnhold | Ikke over 1 % (Karl Fischer-metoden) |
@@ -16598,7 +16598,7 @@ E 330 SITRONSYRE
 | **Beskrivelse** | Krystallinsk pulver eller fargeløs løsning. Krystallinske produkter forekommer i vannfri form og som mono- og dihydrat. Nikkel brukes som katalysator. |
 | **Identifikasjon** |  |
 | Løselighet | Svært løselig i vann |
-| Spesifikk rotasjon | [α]D 20 mellom + 13° og + 16° på tørrstoffbasis (10 % w/v vandig løsning) |
+| Spesifikk rotasjon | [α]D ^20 mellom + 13° og + 16° på tørrstoffbasis (10 % w/v vandig løsning) |
 | **Renhet** |  |
 | Vanninnhold | Krystallinske produkter: ikke over 10,5 % (Karl Fischer-metoden) |
 | Andre polyoler | Ikke over 2,5 % (på tørrstoffbasis) |
@@ -16767,7 +16767,7 @@ E 330 SITRONSYRE
 | Bly | Ikke over 5 mg/kg |
 | Kvikksølv | Ikke over 1 mg/kg |
 | **Mikrobiologiske kriterier** |  |
-| Kimtall | Ikke over 5 × 104 kolonier per gram |
+| Kimtall | Ikke over 5 × 10^4 kolonier per gram |
 | *Salmonella* spp. | Ikke påvist i 25 g |
 | *Staphylococcus aureus* | Ikke påvist i 1 g |
 | *Escherichia coli* | Ikke påvist i 1 g |
@@ -16911,7 +16911,7 @@ E 330 SITRONSYRE
 | **Identifikasjon** |  |
 | IR-spektroskopi | Skal identifiseres |
 | Viskositet av en 12,5 %-løsning i en 2-propanol-aceton-blanding i forholdet 60:40 (w/w) | 3–6 mPa.s |
-| Brytningstall | [n]D 20 1,380–1,385 |
+| Brytningstall | [n]D ^20 1,380–1,385 |
 | Løselighet | 1 g oppløses i 7 g metanol, etanol, 2-propanol, diklormetan, vandig saltsyre 1N.<br>Ikke løselig i petroleumeter. |
 | ►**M6** **Renhet** |  |
 | Tap ved tørking | Ikke over 2,0 % (105 °C, 3 timer) |
@@ -17399,7 +17399,7 @@ E 1413 FOSFATERT DISTIVELSESFOSFAT
 | **Beskrivelse** | Luktfri, praktisk talt fargeløs, oljeaktig væske |
 | **Identifikasjon** |  |
 | Spesifikk vekt (25° C/25 °C) | 1,135–1,139 |
-| Brytningstall | [n]D 20 : 1,439–1,441 |
+| Brytningstall | [n]D ^20 : 1,439–1,441 |
 | **Renhet** |  |
 | Vanninnhold | Ikke over 0,25 % (Karl Fischer-metoden) |
 | Surhetsgrad | Ikke over 0,02 % (som sitronsyre) |
@@ -17445,7 +17445,7 @@ E 1413 FOSFATERT DISTIVELSESFOSFAT
 | **Identifikasjon** |  |
 | Acetat-test | Positiv test |
 | Glyseroltest | Positiv test |
-| Brytningstall | [n]D 25 mellom 1,429 og 1,431 |
+| Brytningstall | [n]D ^25 mellom 1,429 og 1,431 |
 | Spesifikk vekt (25/25 °C) | Mellom 1,154 og 1,158 |
 | Kokeområde | Mellom 258 og 270 °C |
 | **Renhet** |  |
@@ -17492,7 +17492,7 @@ E 1413 FOSFATERT DISTIVELSESFOSFAT
 | **Identifikasjon** |  |
 | Løselighet | Løselig i vann, etanol og aceton |
 | Spesifikk vekt (20° C/20 °C) | 1,035–1,040 |
-| Brytningstall | [n]D 20 1,431-1,433 |
+| Brytningstall | [n]D ^20 1,431-1,433 |
 | **Renhet** |  |
 | Destillasjonstest | 99,5 % av produktet destillerer i intervallet 185–189 °C. De resterende 0,5 % består hovedsakelig av dimerer og spor av trimerer fra propylenglykol. |
 | Sulfataske | Ikke over 0,07 % |

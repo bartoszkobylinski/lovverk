@@ -4196,7 +4196,7 @@ X.B.I.001 Equipment for the manufacture of electronic components or materials, a
          2. «Stored program controlled» crystal pullers having any of the following characteristics:
 
             1. Rechargeable without replacing the crucible container;
-            2. Capable of operation at pressures above 2,5 x 105 Pa; or
+            2. Capable of operation at pressures above 2,5 x 10^5 Pa; or
             3. Capable of pulling crystals of a diameter exceeding 100 mm;
       4. «Stored program controlled» equipment for epitaxial growth having any of the following characteristics:
 
@@ -4229,7 +4229,7 @@ X.B.I.001 Equipment for the manufacture of electronic components or materials, a
          2. «Single wafer types» refers to machines specially designed for production processing of single wafers. These machines may use automatic wafer handling techniques to load a single wafer into the equipment for processing. The definition includes equipment that can load and process several wafers but where the etching parameters, e.g., RF power or end point, can be independently determined for each individual wafer.
       9. Chemical vapour deposition (CVD) equipment, e.g., plasma-enhanced CVD (PECVD) or photo-enhanced CVD, for semiconductor device manufacturing, having either of the following capabilities, for deposition of oxides, nitrides, metals or polysilicon:
 
-         1. Chemical vapour deposition equipment operating below 105 Pa; or
+         1. Chemical vapour deposition equipment operating below 10^5 Pa; or
          2. PECVD equipment operating either below 60 Pa or having automatic cassette-to-cassette and load lock wafer handling;
 
          Note: X.B.I.001.b.1.i does not control low pressure chemical vapour deposition (LPCVD) systems or reactive «sputtering» equipment.
@@ -5483,7 +5483,7 @@ X.C.IX.003 Chemical precursors to Central Nervous System Acting Chemicals, as fo
    1. X.C.IX.003 does not control «chemical mixtures» containing one or more of the chemicals specified in entry X.C.IX.003 in which no individually specified chemical constitutes more than 1 % by the weight of the mixture.
    2. X.C.IX.003 does not control products identified as consumer goods packaged for retail sale for personal use or packaged for individual use.
 
-X.C.IX.004 Fibrous and filamentary materials, not controlled by 1C010 or 1C210 [(25)](https://eur-lex.europa.eu/eli/reg/2025/932/oj/eng), for use in «composite» structures and with a specific modulus of 3,18 x 106 m or greater and a specific tensile strength of 7,62 x 104 m or greater.
+X.C.IX.004 Fibrous and filamentary materials, not controlled by 1C010 or 1C210 [(25)](https://eur-lex.europa.eu/eli/reg/2025/932/oj/eng), for use in «composite» structures and with a specific modulus of 3,18 x 10^6 m or greater and a specific tensile strength of 7,62 x 10^4 m or greater.
 
 X.C.IX.005 «Vaccines», «immunotoxins», «medical products», «diagnostic and food testing kits», as follows (see List of Items controlled):
 

@@ -41,7 +41,7 @@ I denne forskrift betyr:
 5. *fremdriftsmaskineriets effekt:* Den totale maksimale kontinuerlige merkeytelsen i kilowatt av skipets samlede hovedfremdriftsmaskineri som er angitt på skipets registreringsbevis eller annet offisielt dokument (1 kW = 1,36 HK)
 6. *hurtiggående passasjerskip:*
 
-   1. *utenriks fart:* Passasjerskip som etter sitt sertifikat kan føre mer enn 12 passasjerer, og som er i stand til å oppnå en hastighet i meter pr. sekund (m/s) som er lik eller større enn: 3.7 Ñ0.1667
+   1. *utenriks fart:* Passasjerskip som etter sitt sertifikat kan føre mer enn 12 passasjerer, og som er i stand til å oppnå en hastighet i meter pr. sekund (m/s) som er lik eller større enn: 3.7 Ñ^{0.1667}
 
       der:
 

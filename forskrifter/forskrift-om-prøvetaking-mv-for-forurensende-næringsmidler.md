@@ -2287,7 +2287,7 @@ Presisjonen RSDr kan beregnes som 0,66 ganger presisjonen RSDR ved de relevante 
 
 - Konsentrasjonsområdene er ikke angitt, da presisjonsverdiene er beregnet ved de relevante konsentrasjoner.
 - Presisjonsverdiene beregnes ut fra Horwitz' ligning, dvs.:
-  RSDR = 2(1-0,5logC) der:
+  RSDR = 2^{(1-0,5logC)} der:
 - RSDR står for det relative standardavviket beregnet ut fra resultater som er oppnådd under reproduserbarhetsforhold \\([(s_{R}/\\bar{x})\\times100]\\)
 - C er konsentrasjonsforholdet (dvs. 1 = 100 g/100 g, 0,001 = 1000 mg/kg).
 
@@ -2866,21 +2866,21 @@ Om mulig skal valideringen omfatte et sertifisert referansemateriale.
    | Grense for mengdebestemmelse (LOQ) | ≤ to femdeler av grenseverdien |
 5. Merknader til ytelseskriteriene:
 
-   Horwitz' ligning[^\*] (for konsentrasjoner 1,2 × 10-7 ≤ C ≤ 0,138) og Horwitz' endrede ligning[^\*\*] (for konsentrasjoner C < 1,2 × 10-7) er generelle presisjonsligninger som er uavhengige av analytt og matrise og som bare er avhengige av konsentrasjonen for de fleste rutineanalysemetoders vedkommende.
+   Horwitz' ligning[^\*] (for konsentrasjoner 1,2 × 10^-7 ≤ C ≤ 0,138) og Horwitz' endrede ligning[^\*\*] (for konsentrasjoner C < 1,2 × 10^-7) er generelle presisjonsligninger som er uavhengige av analytt og matrise og som bare er avhengige av konsentrasjonen for de fleste rutineanalysemetoders vedkommende.
 
-   Horwitz' endrede ligning for konsentrasjoner C < 1,2 × 10-7:
+   Horwitz' endrede ligning for konsentrasjoner C < 1,2 × 10^-7:
    RSDR = 22 %
    der:
 
    - RSDR står for det relative standardavviket beregnet ut fra resultater som er oppnådd under reproduserbarhetsforhold [(sR/X) × 100]
-   - C er konsentrasjonsforholdet (dvs. 1 = 100g/100g, 0,001 = 1 000 mg/kg). Horwitz' endrede ligning gjelder for konsentrasjoner C < 1,2 × 10-7.
+   - C er konsentrasjonsforholdet (dvs. 1 = 100g/100g, 0,001 = 1 000 mg/kg). Horwitz' endrede ligning gjelder for konsentrasjoner C < 1,2 × 10^-7.
 
-   Horwitz' ligning for konsentrasjoner 1,2 × 10-7 ≤ C ≤ 0,138:
-   RSDR = 2C(-0,15)
+   Horwitz' ligning for konsentrasjoner 1,2 × 10^-7 ≤ C ≤ 0,138:
+   RSDR = 2C^{(-0,15)}
    der:
 
    - RSDR står for det relative standardavviket beregnet ut fra resultater som er oppnådd under reproduserbarhetsforhold [(sR/X) × 100]
-   - C er konsentrasjonsforholdet (dvs. 1 = 100g/100g, 0,001 = 1 000 mg/kg). Horwitz' ligning gjelder for konsentrasjoner 1,2 × 10-7 ≤ C ≤ 0,138.
+   - C er konsentrasjonsforholdet (dvs. 1 = 100g/100g, 0,001 = 1 000 mg/kg). Horwitz' ligning gjelder for konsentrasjoner 1,2 × 10^-7 ≤ C ≤ 0,138.
 
      \* W. Horwitz, L.R. Kamps, K.W. Boyer, J.Assoc.Off.Analy.Chem.,63, 1980, 1344–1354.
 
@@ -2892,7 +2892,7 @@ Om mulig skal valideringen omfatte et sertifisert referansemateriale.
 C.3.3.2.*Metode for å bedømme egnethet*
 
 For internt validerte metoder kan det alternativt benyttes en metode for å bedømme egnethet[^\*] for å vurdere om de er egnet for offentlig kontroll. Metoder som er egnet for offentlig kontroll, må gi resultater med en kombinert standard måleusikkerhet (u) som er lavere enn høyeste standard måleusikkerhet beregnet ved hjelp av formelen nedenfor:
-Uf = √(((LOD/2)2) + ((αC)2))
+Uf = √(((LOD/2)^2) + ((αC)^2))
 der:
 
 - Uf er høyeste standard måleusikkerhet (μg/kg),
@@ -3334,7 +3334,7 @@ GRUNNLEGGENDE KRAV TIL ANALYSEMETODER FOR DIOKSINER (PCDD/F) OG DIOKSINLIGNENDE 
 
 5.1.*Lavt måleområde og lave grenser for mengdebestemmelse*
 
-- På grunn av den ekstremt høye giftigheten noen av PCDD/F-forbindelsene har, skal påvisningsgrensen for disse ligge innenfor størrelsesordenen øvre femtogram (1015 g). For de fleste PCB-forbindelser er det tilstrekkelig med en grense for mengdebestemmelse i nanogram-området (10-9 g). Ved måling av de giftigere dioksinlignende PCB-forbindelsene (særlig non-orto-substituerte forbindelser) må imidlertid den laveste delen av måleområdet nå de lave pikogramnivåene(1012 g).
+- På grunn av den ekstremt høye giftigheten noen av PCDD/F-forbindelsene har, skal påvisningsgrensen for disse ligge innenfor størrelsesordenen øvre femtogram (10^15 g). For de fleste PCB-forbindelser er det tilstrekkelig med en grense for mengdebestemmelse i nanogram-området (10^-9 g). Ved måling av de giftigere dioksinlignende PCB-forbindelsene (særlig non-orto-substituerte forbindelser) må imidlertid den laveste delen av måleområdet nå de lave pikogramnivåene(10^12 g).
 
 5.2.*Høy selektivitet (spesifisitet)*
 
@@ -3457,7 +3457,7 @@ Dersom et veiledende nivå uttrykkes i BEQ skal resultatene for prøven angis i 
 7.1.2.1.*Kalibrering med standardkurve*
 
 - Innholdet i prøver kan beregnes ved å sammenligne analyseresponsen med en TCDD-kalibreringskurve (eller PCB 126 eller en standardblanding av PCDD/PCDF/dioksinlignende PCB) for å beregne BEQ-nivået i ekstraktet og deretter i prøven.
-- Kalibreringskurvene skal inneholde 8-12 konsentrasjoner (minst en dobbeltanalyse) med nok konsentrasjoner i den nedre delen av kurven (måleområdet). Det skal legges særlig vekt på kvaliteten på kurvetilpasningen i måleområdet. Når tilpasningsgraden ved ikke-lineær regresjon skal bedømmes, har R2-verdien liten eller ingen betydning. En bedre kurvetilpasning oppnås ved å redusere forskjellen mellom beregnede og observerte konsentrasjoner innenfor kurvens måleområde til et minimum (f.eks. ved å redusere residualsummen)
+- Kalibreringskurvene skal inneholde 8-12 konsentrasjoner (minst en dobbeltanalyse) med nok konsentrasjoner i den nedre delen av kurven (måleområdet). Det skal legges særlig vekt på kvaliteten på kurvetilpasningen i måleområdet. Når tilpasningsgraden ved ikke-lineær regresjon skal bedømmes, har R^2-verdien liten eller ingen betydning. En bedre kurvetilpasning oppnås ved å redusere forskjellen mellom beregnede og observerte konsentrasjoner innenfor kurvens måleområde til et minimum (f.eks. ved å redusere residualsummen)
 - Beregnet innhold i prøveekstraktet korrigeres deretter for BEQ-nivået som er beregnet for en matrise- eller løsemiddelblindprøve (for å ta hensyn til urenheter fra løsemidler og kjemikalier som er brukt), og for gjenfinningsgraden (beregnet ut fra BEQ-nivået i egnede referanseprøver med representative forbindelsesmønstre nær grenseverdien eller tiltaksgrensen). Når man korrigerer for gjenfinning, skal gjenfinningsgraden alltid være innenfor påkrevd område (se nr. 7.1.4). Referanseprøver som brukes for å korrigere gjenfinningen, må oppfylle kravene angitt i nr. 7.2.
 
 7.1.2.2.*Kalibrering med referanseprøver*
@@ -3968,25 +3968,25 @@ Om mulig skal valideringen av de internt validerte metodene omfatte et sertifise
 
 *Merknader til ytelseskriteriene:*
 
-Horwitz' ligning[^7] (for konsentrasjoner 1,2 × 10-7 ≤ C ≤ 0,138) og Horwitz' endrede ligning[^8] (for konsentrasjoner C < 1,2 × 10-7) er generelle presisjonsligninger som er uavhengige av analytt og matrise, og som bare er avhengige av konsentrasjonen for de fleste rutineanalysemetoders vedkommende.
+Horwitz' ligning[^7] (for konsentrasjoner 1,2 × 10^-7 ≤ C ≤ 0,138) og Horwitz' endrede ligning[^8] (for konsentrasjoner C < 1,2 × 10^-7) er generelle presisjonsligninger som er uavhengige av analytt og matrise, og som bare er avhengige av konsentrasjonen for de fleste rutineanalysemetoders vedkommende.
 
-Horwitz' endrede ligning for konsentrasjoner C < 1,2 × 10-7:
+Horwitz' endrede ligning for konsentrasjoner C < 1,2 × 10^-7:
 
 RSDR = 22 %
 
 der:
 
 - RSDR står for det relative standardavviket beregnet ut fra resultater oppnådd under reproduserbarhetsforhold [(sR/) × 100],
-- C er konsentrasjonsforholdet (dvs. 1 = 100 g/100 g, 0,001 = 1 000 mg/kg). Horwitz' endrede ligning gjelder for konsentrasjoner C < 1,2 × 10-7.
+- C er konsentrasjonsforholdet (dvs. 1 = 100 g/100 g, 0,001 = 1 000 mg/kg). Horwitz' endrede ligning gjelder for konsentrasjoner C < 1,2 × 10^-7.
 
-Horwitz' ligning for konsentrasjoner 1,2 × 10-7 ≤ C ≤ 0,138:
+Horwitz' ligning for konsentrasjoner 1,2 × 10^-7 ≤ C ≤ 0,138:
 
-RSDR = 2C(-0.15)
+RSDR = 2C^{(-0.15)}
 
 der:
 
 - RSDR står for det relative standardavviket beregnet ut fra resultater oppnådd under reproduserbarhetsforhold [(sR/) × 100],
-- C er konsentrasjonsforholdet (dvs. 1 = 100 g/100 g, 0,001 = 1 000 mg/kg). Horwitz' ligning gjelder for konsentrasjoner 1,2 × 10-7 ≤ C ≤ 0,138.
+- C er konsentrasjonsforholdet (dvs. 1 = 100 g/100 g, 0,001 = 1 000 mg/kg). Horwitz' ligning gjelder for konsentrasjoner 1,2 × 10^-7 ≤ C ≤ 0,138.
 
 C.3.3.2.*Metode for å bedømme egnethet*
 

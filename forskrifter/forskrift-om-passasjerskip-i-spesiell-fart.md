@@ -317,14 +317,14 @@ Skip som anvendes på reiser mellom nære nabohavner i to eller flere land, kan 
 
    P1 = P + 0,4 LN + 7 A (i kubikk fot)
 
-   hvor A = det totale areal i m2 eller fot2 av rommene målt for å bestemme antallet passasjerer i spesiell fart som kan føres over grenselinjen, heri innbefattet arealet av mulige lugarer som er utstyrt med mer enn åtte køyer. Arealet som benyttes til bysse, messerom, WC, vaskesteder, bagasje- og lagerrom, sykerom og luftesteder for mellomdekkspassasjerer skal ikke medregnes,
+   hvor A = det totale areal i m2 eller fot^2 av rommene målt for å bestemme antallet passasjerer i spesiell fart som kan føres over grenselinjen, heri innbefattet arealet av mulige lugarer som er utstyrt med mer enn åtte køyer. Arealet som benyttes til bysse, messerom, WC, vaskesteder, bagasje- og lagerrom, sykerom og luftesteder for mellomdekkspassasjerer skal ikke medregnes,
 
    L = skipets lengde som definert i regel 2 i [kapittel II](forskrift/1977-02-15-2/kapii),
 
    N = det totale antall køyer for passasjerer med køyeplass som føres over grenselinjen, hvor en passasjer med køyeplass er definert som en passasjer i lugarer som ikke rommer mer enn 8 passasjerer.
 2. I disse regler skal regel 5 (d) (iv) i kapittel II i konvensjonen erstattes med:
 
-   Bestemmelsene i punkt (d) (iii) skal også gjelde for skip av en hvilken som helst lengde, som er sertifisert til å føre et samlet antall passasjerer som ikke overstiger L2 / 117 (L i meter) eller L2 / 1260 (L i fot) eller 280, hvor det minste tall velges og hvor antallet passasjerer med køyeplass ikke skal overstige L2 / 7000 (L i fot), eller 50, hvor det minste tall velges.
+   Bestemmelsene i punkt (d) (iii) skal også gjelde for skip av en hvilken som helst lengde, som er sertifisert til å føre et samlet antall passasjerer som ikke overstiger L^2 / 117 (L i meter) eller L^2 / 1260 (L i fot) eller 280, hvor det minste tall velges og hvor antallet passasjerer med køyeplass ikke skal overstige L^2 / 7000 (L i fot), eller 50, hvor det minste tall velges.
 
    I skip som har en lengde på 131 meter (430 fot) og derover som dette punkt gjelder for, skal oppdelingen aktenfor kollisjonsskottet beregnes på grunnlag av faktoren 1.
 3. I disse regler skal bestemmelsene i regel 4 (d) og 5 (e) i kapittel II i konvensjonen ikke gjelde for noe skip som i henhold til bestemmelsene i regel 27 (c) (iii) i [kapittel III](forskrift/1977-02-15-2/kapiii), har tillatelse til å føre passasjerer utover hva skipet har livbåtkapasitet for.

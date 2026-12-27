@@ -321,7 +321,7 @@ Kosttilskudd som inneholder mer enn den maksimale døgndosen av kalsium for unge
     1. pteroylmonoglutaminsyre
     2. kalsium-L-metylfolat
     3. (6S)-5-metyltetrahydrofolsyre, glukosaminsalt
-    4. mononatriumsalt av L-5-metyltetrahydrofolsyre1
+    4. mononatriumsalt av L-5-metyltetrahydrofolsyre^1
 11. VITAMIN B12
 
     1. cyanokobalamin

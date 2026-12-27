@@ -595,7 +595,7 @@ Opphevet fra 1 juli 2017 med unntak av bestemmelsene som gjelder pyrotekniske mi
 
 1. Rom, bygning eller innretning for oppbevaring av eksplosiv vare må plasseres og utformes slik at sannsynligheten for og konsekvensen av en eventuell brann eller eksplosjon begrenses.
 2. Den som søker om tillatelse til oppbevaring, skal dokumentere at kravet i bokstav a oppfylles. Dokumentasjonen kan skje gjennom å påvise at sikkerhetsavstandene i bokstav c er overholdt, eller ved risikoanalyse hvor resultatene sammenholdes med akseptkriterier som defineres av tilsynsmyndighetene.
-3. Sikkerhetsavstander beregnes etter formelen D = k x Qn hvor:
+3. Sikkerhetsavstander beregnes etter formelen D = k x Q^n hvor:
 
    - D = Sikkerhetsavstand i meter
    - k = konstant som er avhengig av den eksplosive varens egenskaper og hvilken type objekt som er utsatt

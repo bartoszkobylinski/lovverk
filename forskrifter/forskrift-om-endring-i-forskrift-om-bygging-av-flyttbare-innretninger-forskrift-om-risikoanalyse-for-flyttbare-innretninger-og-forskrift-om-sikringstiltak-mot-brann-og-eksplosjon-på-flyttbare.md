@@ -135,12 +135,12 @@ Innretningen skal være slik konstruert at den kan tåle miljølastene som kan f
 
 1.2.
 
-Ved dimensjonering av bærende konstruksjoner skal det som minimum benyttes samtidige miljølaster med årlig sannsynlighet på 10-2 for bølger og vind og årlig sannsynlighet på 10-1 for strøm. Som alternativ til lastkombinasjon med gitt sannsynlighet kan det brukes respons med samme sannsynlighet. For oppjekkbare innretninger skal det i tillegg utføres beregninger for ulykkesgrensetilstander der miljølaster med årlig sannsynlighet for overskridelse skal kombineres i samsvar med tabellen under, men der last- og materialfaktorene er redusert til 1,0:
+Ved dimensjonering av bærende konstruksjoner skal det som minimum benyttes samtidige miljølaster med årlig sannsynlighet på 10^-2 for bølger og vind og årlig sannsynlighet på 10^-1 for strøm. Som alternativ til lastkombinasjon med gitt sannsynlighet kan det brukes respons med samme sannsynlighet. For oppjekkbare innretninger skal det i tillegg utføres beregninger for ulykkesgrensetilstander der miljølaster med årlig sannsynlighet for overskridelse skal kombineres i samsvar med tabellen under, men der last- og materialfaktorene er redusert til 1,0:
 
 | *Ulykkesgrensetilstander* |  | *Vind (a)* | *Bølger (b)* | *Strøm (c)* | *Vannstand (d)* |
 | --- | --- | --- | --- | --- | --- |
-|  | 1 | 10-4 | 10-2 | 10-1 | MWL+S10-4 |
-|  | 2 | 10-2 | 10-4 | 10-1 | MWL+S10-4 |
+|  | 1 | 10^-4 | 10^-2 | 10^-1 | MWL+S10^-4 |
+|  | 2 | 10^-2 | 10^-4 | 10^-1 | MWL+S10^-4 |
 | (a) Vind kan estimeres ved å tilpasse en treparametrisk Weibull-modell til én times hindcast-data fra ti meter over havflaten. Metoden beskrevet i NORSOK N-003 kan benyttes som veiledning.<br>(b) Dersom konturlinjetilnærming brukes, skal verste kombinasjon av signifikant bølgehøyde (Hs) og peakperiode (Tp) for gitt sannsynlighet brukes.<br>(c) For strøm skal én times middelverdi brukes.<br>(d) MWL = middelvannstand; MWL+S = middelvannstand, inkludert effekten fra stormflo med gitt sannsynlighet. |  |  |  |  |  |
 
 Materialfaktor for knekking av skallkonstruksjoner skal ta høyde for redusert slankhet, gitt av følgende tabell:

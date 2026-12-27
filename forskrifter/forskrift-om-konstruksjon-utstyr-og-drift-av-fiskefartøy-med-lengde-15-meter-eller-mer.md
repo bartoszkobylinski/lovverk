@@ -472,8 +472,8 @@ Ellers kan vanntette dører være av hengslet type.
 
 (4) Fartøy med lengde (L) under 24 meter bygget før 1. juli 2022 skal minst ha følgende ankerutrustning:
 
-1. Total ankervekt: 0,1 x LOA 2,43 [kg], hvor LOA er største lengde.[^3]
-2. Det er valgfritt om ett eller to ankre benyttes. Dersom to ankre benyttes, skal det ene ankeret ha følgende minimumsvekt: 5 x (LOA -15)1,4 + 50 [kg].
+1. Total ankervekt: 0,1 x LOA ^{2,43} [kg], hvor LOA er største lengde.[^3]
+2. Det er valgfritt om ett eller to ankre benyttes. Dersom to ankre benyttes, skal det ene ankeret ha følgende minimumsvekt: 5 x (LOA -15)^{1,4} + 50 [kg].
 3. Kjettingen skal ha følgende lengde: Lmin = 5 x LOA /3 + 55 [m]. Wire kan erstatte kjetting, forutsatt at det arrangeres 12,5 meter kjettingforløper, wirelengden økes med 50 prosent sammenlignet med kravet for kjetting, og at bruddstyrken for wire er minst den samme som for kjetting.
 4. Kjettingen skal minst være av kvalitet VL K1 i henhold til DNVs stålskipsregler eller tilsvarende standard fra anerkjent klassifikasjonsselskap. Dimensjonen skal ikke være mindre enn angitt i tabellen under.
 
@@ -640,15 +640,15 @@ Fartøy som opererer med spesielle fiskemetoder der ekstra ytre krefter påvirke
    1. Kravene i [§ 3-2](forskrift/2000-06-13-660/§3-2) første ledd punkt 1 og 2 skal økes med 20 prosent.
    2. Initialmetasenterhøyden (GM) skal minst være 500 millimeter.
    3. Hvis fartøyets maskinkraft N (bremsehestekrefter) er større enn
-      No = c x L2 der
+      No = c x L^2 der
       c = 0,8 for L ≤ 35 m
       c = 0,05 L-0,95 for 35 m < L ≤ 37 m
       c = 0,9 for L > 37 m
       og L (m) er den minste av fartøyets største lengde og 1,12 x Lpp; skal areal- og GZ-kravene nevnt ovenfor økes ytterligere, N i forholdet N/N0.
    4. For fartøy bygget 1. januar 2003 eller senere kommer kravene i bokstav a bare til anvendelse for fartøy med en fremdriftseffekt som ikke overstiger:
 
-      - N = 0,6 x L2 for fartøy med lengde (L) lik 35 meter eller mindre
-      - N = 0,7 x L2 for fartøy med lengde (L) lik på 37 meter eller større
+      - N = 0,6 x L^2 for fartøy med lengde (L) lik 35 meter eller mindre
+      - N = 0,7 x L^2 for fartøy med lengde (L) lik på 37 meter eller større
       - For fartøy med lengde (L) mellom 35 og 37 meter finnes koeffisienten til L ved interpolasjon mellom 0,6 og 0,7.
 
       Hvis fartøyets fremdriftseffekt overstiger standardverdiene for effekt i overstående formler skal kravene i litra a økes direkte proporsjonalt med den økte fremdriftseffekt.
@@ -1473,7 +1473,7 @@ Tittelen på hver kategori er å forstå som typisk, og ikke begrensende. Tallet
 | Maskinrom av kategori A | (6) | A-60 | A-60 | A-60 | A-60 | A-60 | \* | A-<br>60[^f] | A-30 | A-60 | \* |
 | Andre maskinrom | (7) | A-15 | A-0 | A-0 | A-0 | A-0 | A-0 | \* | A-0 | A-0 | \* |
 | Lasterom | (8) | A-60 | A-0 | A-0 | A-0 | A-0 | A-0 | A-0 | \* | A-0 | \* |
-| Arbeidsrom med høy brannrisiko | (9) | A-60 | A-0 | A-0 | A-0 | A-0 | A-60 | A-0 | A-0 | A-0d | \* |
+| Arbeidsrom med høy brannrisiko | (9) | A-60 | A-0 | A-0 | A-0 | A-0 | A-60 | A-0 | A-0 | A-0^d | \* |
 | Åpent dekk | (10) | \* | \* | \* | \* | \* | \* | \* | \* | \* | – |
 
 Anmerkninger: Gjelder både tabell 1 og 2 som det passer.
@@ -1484,7 +1484,7 @@ b Når metode IIIF benyttes, skal skott klasse B av klasse B-0 være montert mel
 
 c Se [§ 5-4](forskrift/2000-06-13-660/§5-4) og [§ 5-5](forskrift/2000-06-13-660/§5-5) for avklaring av hva som gjelder.
 
-d Når rom er av samme numeriske kategori og henvisning d forekommer, kreves skott eller dekk av den standard som framgår av tabellene bare når de tilstøtende rom tjener et annet formål, f.eks. i kategori (9). En bysse som ligger vegg i vegg med en annen bysse, trenger ikke skott, men en bysse som ligger vegg i vegg med et malingsrom krever skott A-0.
+d Når rom er av samme numeriske kategori og henvisning ^d forekommer, kreves skott eller dekk av den standard som framgår av tabellene bare når de tilstøtende rom tjener et annet formål, f.eks. i kategori (9). En bysse som ligger vegg i vegg med en annen bysse, trenger ikke skott, men en bysse som ligger vegg i vegg med et malingsrom krever skott A-0.
 
 e Skott som skiller styrehus, kartrom og radiorom fra hverandre, kan være av klasse B-0.
 
@@ -2109,7 +2109,7 @@ Frityrkokere som er installert i innelukkede rom eller på åpent dekk, skal væ
 
 (7) Motordrevne hovedbrannpumper skal ha en total kapasitet (Q) på minst:
 
-- Q= (0,15 √L (B + D) + 2,25)2 m3/h
+- Q= (0,15 √L (B + D) + 2,25)^2 m3/h
 - hvor: L, B og D er angitt i meter.
 
 (8) Når to uavhengige motordrevne brannpumper er installert, skal hver pumpe ha en kapasitet tilsvarende minst 40 prosent av det som er fastsatt i syvende ledd, eller 25 m3 /t, når dette er størst.
@@ -2325,7 +2325,7 @@ Bestemmelsen i [§ 5-12](forskrift/2000-06-13-660/§5-12) gjelder tilsvarende.
 
 4\. Maskindrevne brannpumper skal ha en totalkapasitet (Q) på minst:
 
-- Q = (0,15 √L (B + D) + 2,25)2 m3 /h
+- Q = (0,15 √L (B + D) + 2,25)^2 m3 /h
 - hvor L, B og D er angitt i meter.
 
 5\. Når brannpumpen leverer den vannmengde som er påbudt i henhold til fjerde ledd, gjennom brannledninger, brannslanger og strålerør, skal trykket ved enhver hydrant kunne holdes på minst 0,25 N/mm2 . Ingen brannpumpe skal ha mindre kapasitet enn 16 m3 /time.

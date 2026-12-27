@@ -2293,9 +2293,9 @@ Kunngjøringstjenesten for luftfarten skal utarbeide regler for flyplassoperatø
 
 (3) Integriteten til flyplassdataene skal opprettholdes gjennom hele dataprosessen fra opprinnelse til kunngjøring, og det skal tas hensyn til at dataene kan bli forstyrret, forvrengt, ødelagt eller misbrukt. Derfor skal følgende klassifisering og integritetsnivåer benyttes:
 
-1. Kritiske data, integritetsnivå 1 x 10-8 : Det er stor sannsynlighet for at feil ved kritiske data kan resultere i en luftfartsulykke.
-2. Viktige data, integritetsnivå 1 x 10-5 : Det er liten sannsynlighet for at feil ved viktige data kan resultere i en luftfartsulykke.
-3. Rutinedata, integritetsnivå 1 x 10-3 : Det er liten sannsynlighet for at feil ved rutinedata kan resultere i en luftfartsulykke.
+1. Kritiske data, integritetsnivå 1 x 10^-8 : Det er stor sannsynlighet for at feil ved kritiske data kan resultere i en luftfartsulykke.
+2. Viktige data, integritetsnivå 1 x 10^-5 : Det er liten sannsynlighet for at feil ved viktige data kan resultere i en luftfartsulykke.
+3. Rutinedata, integritetsnivå 1 x 10^-3 : Det er liten sannsynlighet for at feil ved rutinedata kan resultere i en luftfartsulykke.
 
 ### § 17-4. Elektroniske data
 

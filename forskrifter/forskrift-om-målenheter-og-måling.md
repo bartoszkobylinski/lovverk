@@ -88,14 +88,14 @@ Følgende SI-grunnenheter gjelder:
 
 SI-grunnenhetene har følgende definisjoner:
 
-1. *Enhet for tid:* Sekund, symbol s, er SI-enheten for tid. Den er definert ved å la den faste numeriske verdien av cesiumfrekvensen ΔvCs, som hyperfin-overgangsfrekvensen i den uperturberte grunntilstanden i cesium 133 atomet, være 9 192 631 770 når den er uttrykt i enheten Hz, som er lik s-1.
+1. *Enhet for tid:* Sekund, symbol s, er SI-enheten for tid. Den er definert ved å la den faste numeriske verdien av cesiumfrekvensen ΔvCs, som hyperfin-overgangsfrekvensen i den uperturberte grunntilstanden i cesium 133 atomet, være 9 192 631 770 når den er uttrykt i enheten Hz, som er lik s^-1.
 2. *Enhet for lengde:* Meter, symbol m, er SI-enheten for lengde. Den er definert ved å la den faste numeriske verdien av lyshastigheten i vakuum c være 299 792 458 når den er uttrykt i enheten m/s, der sekund er definert ut fra ΔvCs.
-3. *Enhet for masse:* Kilogram, symbol kg, er SI-enheten for masse. Det er definert ved å la den faste numeriske verdien av Plancks konstant h være 6,626 070 15 x 10-34 når den er uttrykt i enheten J s, som er lik kg m2 s-1, der meter og sekund er definert ut fra c og ΔvCs.
-4. *Enhet for elektrisk strøm:* Ampere, symbol A, er SI-enheten for elektrisk strøm. Den er definert ved å la den faste numeriske verdien av elementærladningen e være 1,602 176 634 x 10-19 når den er uttrykt i enheten C, som er lik A s, der sekund er definert ut fra ΔvCs.
-5. *Enhet for termodynamisk temperatur:* Kelvin, symbol K, er SI-enheten for termodynamisk temperatur. Den er definert ved å la den faste numeriske verdien av Boltzmanns konstant k være 1,380 649 x 10-23 når den er uttrykt i enheten J K-1, som er lik kg m2 s-2 K-1, der kilogram, meter og sekund er definert ut fra h, c og ΔvCs.
-6. *Enhet for stoffmengde:* Mol, symbol mol, er SI-enheten for stoffmengde. Et mol inneholder eksakt 6,022 140 76 x 1023 elementære enheter. Dette tallet er den faste numeriske verdien av Avogadros konstant, NA, når den er uttrykt i enheten mol-1 og kalles Avogadros tall.
+3. *Enhet for masse:* Kilogram, symbol kg, er SI-enheten for masse. Det er definert ved å la den faste numeriske verdien av Plancks konstant h være 6,626 070 15 x 10^-34 når den er uttrykt i enheten J s, som er lik kg m2 s^-1, der meter og sekund er definert ut fra c og ΔvCs.
+4. *Enhet for elektrisk strøm:* Ampere, symbol A, er SI-enheten for elektrisk strøm. Den er definert ved å la den faste numeriske verdien av elementærladningen e være 1,602 176 634 x 10^-19 når den er uttrykt i enheten C, som er lik A s, der sekund er definert ut fra ΔvCs.
+5. *Enhet for termodynamisk temperatur:* Kelvin, symbol K, er SI-enheten for termodynamisk temperatur. Den er definert ved å la den faste numeriske verdien av Boltzmanns konstant k være 1,380 649 x 10^-23 når den er uttrykt i enheten J K^-1, som er lik kg m2 s^-2 K^-1, der kilogram, meter og sekund er definert ut fra h, c og ΔvCs.
+6. *Enhet for stoffmengde:* Mol, symbol mol, er SI-enheten for stoffmengde. Et mol inneholder eksakt 6,022 140 76 x 10^23 elementære enheter. Dette tallet er den faste numeriske verdien av Avogadros konstant, NA, når den er uttrykt i enheten mol^-1 og kalles Avogadros tall.
 7. Stoffmengde, symbol n, av et system er et mål på antallet spesifiserte elementære enheter. En elementær enhet kan være et atom, et molekyl, et ion, et elektron, andre partikler eller spesifiserte grupper av partikler.
-8. *Enhet for lysstyrke:* Candela, symbol cd, er SI-enheten for lysstyrke i en gitt retning. Den er definert ved å la den faste numeriske verdien av lysstyrken til monokromatisk stråling med frekvens 540 x 1012 Hz, Kcd, til å være 683 når den er uttrykt i enheten lm W-1, som er lik cd sr W-1, eller cd sr kg-1 m-2 s3, der kilogram, meter og sekund er definert ut fra h, c og ΔvCs.
+8. *Enhet for lysstyrke:* Candela, symbol cd, er SI-enheten for lysstyrke i en gitt retning. Den er definert ved å la den faste numeriske verdien av lysstyrken til monokromatisk stråling med frekvens 540 x 1^012 Hz, Kcd, til å være 683 når den er uttrykt i enheten lm W^-1, som er lik cd sr W^-1, eller cd sr kg^-1 m^-2 s3, der kilogram, meter og sekund er definert ut fra h, c og ΔvCs.
 
    *Tabell 2. Særlig navn og symbol for den avledede SI-enheten for temperatur ved angivelse av celsius-temperatur.*
 
@@ -135,27 +135,27 @@ Følgende avledede SI-enheter har egne navn og symboler:
 | *Størrelse* | *SI-enhet* |  | *Uttrykt i* |  |
 | --- | --- | --- | --- | --- |
 |  | *Navn* | *Symbol* | *Avledede enheter* | *Grunnenheter og supplementenheter* |
-| Plan vinkel | radian | rad |  | m·m-1 |
-| Romvinkel | steradian | sr |  | m2 ·m-2 |
-| Frekvens | hertz | Hz |  | s-1 |
-| Kraft | newton | N |  | m · kg·s-2 |
-| Trykk, spenning | pascal | Pa | N/m2 | m-1 ·kg ·s-2 |
-| Energi, arbeid, varme | joule | J | N·m | m2 ·kg ·s-2 |
-| Effekt | watt | W | J/s | m2 ·kg ·s-3 |
+| Plan vinkel | radian | rad |  | m·m^-1 |
+| Romvinkel | steradian | sr |  | m2 ·m^-2 |
+| Frekvens | hertz | Hz |  | s^-1 |
+| Kraft | newton | N |  | m · kg·s^-2 |
+| Trykk, spenning | pascal | Pa | N/m2 | m^-1 ·kg ·s^-2 |
+| Energi, arbeid, varme | joule | J | N·m | m2 ·kg ·s^-2 |
+| Effekt | watt | W | J/s | m2 ·kg ·s^-3 |
 | Elektrisk ladning, elektrisitetsmengde | coulomb | C |  | A·s |
-| Elektrisk potensial, spenning, potensialdifferens, elektromotorisk spenning | volt | V | J/C = W/A | ms ·kg ·s-3 ·A-1 |
-| Kapasitans | farad | F | C/V | m-2 ·kg-1 ·s4 ·A2 |
-| Resistans | ohm | Ω | V/A = 1/S | m2 ·kg ·s-3 ·A-2 |
-| Konduktans | siemens | S | A/V = 1/Ohm | m-2 ·kg-1 ·s3 ·A2 |
-| Magnetisk fluks | weber | Wb | V·s | m2 ·kg ·s-2 ·A-1 |
-| Magnetisk flukstetthet, magnetisk induksjon | tesla | T | Wb/m2 | kg ·s-2 ·A-1 |
-| Induktans | henry | H | V ·s/A = Wb/A | m2 ·kg ·s-2 ·A-2 |
+| Elektrisk potensial, spenning, potensialdifferens, elektromotorisk spenning | volt | V | J/C = W/A | m^s ·kg ·s^-3 ·A^-1 |
+| Kapasitans | farad | F | C/V | m^-2 ·kg^-1 ·s^4 ·A^2 |
+| Resistans | ohm | Ω | V/A = 1/S | m2 ·kg ·s^-3 ·A^-2 |
+| Konduktans | siemens | S | A/V = 1/Ohm | m^-2 ·kg^-1 ·s3 ·A^2 |
+| Magnetisk fluks | weber | Wb | V·s | m2 ·kg ·s^-2 ·A^-1 |
+| Magnetisk flukstetthet, magnetisk induksjon | tesla | T | Wb/m2 | kg ·s^-2 ·A^-1 |
+| Induktans | henry | H | V ·s/A = Wb/A | m2 ·kg ·s^-2 ·A^-2 |
 | Lysfluks, lysstrøm | lumen | lm |  | cd·sr |
-| Illuminans | Lux | lx | lm/m2 | m-2 ·cd·sr |
-| Aktivitet for en radionuklide | becquerel | Bq |  | s-1 |
-| Absorbert dose, spesifikk energi (tildelt), kerma | gray | Gy | J/kg | m2 ·s-2 |
-| Doseekvivalent, miljødoseekvivalent, retningsdoseekvivalent, persondoseekvivalent | sievert | Sv | J/kg | m2 ·s-2 |
-| Katalytisk aktivitet | katal | Kat |  | s-1 ·mol |
+| Illuminans | Lux | lx | lm/m2 | m^-2 ·cd·sr |
+| Aktivitet for en radionuklide | becquerel | Bq |  | s^-1 |
+| Absorbert dose, spesifikk energi (tildelt), kerma | gray | Gy | J/kg | m2 ·s^-2 |
+| Doseekvivalent, miljødoseekvivalent, retningsdoseekvivalent, persondoseekvivalent | sievert | Sv | J/kg | m2 ·s^-2 |
+| Katalytisk aktivitet | katal | Kat |  | s^-1 ·mol |
 
 De avledede SI-enhetene radian og steradian har følgende definisjoner:
 
@@ -169,13 +169,13 @@ De avledede SI-enhetene kan igjen brukes til å uttrykke andre avledede enheter 
 | *Størrelse* | *SI-enhet* |  |  |
 | --- | --- | --- | --- |
 |  | *Navn* | *Symbol* | *Uttrykt i grunnenheter* |
-| Dynamisk viskositet | pascal sekund | Pa.s | m-1 ·kg ·s-1 |
-| Kraftmoment | meter newton | m.N | m2 ·kg ·s-2 |
-| Varmekapasitet | joule pr. kelvin | J/K | m2 ·kg ·s-2 ·K-1 |
-| Spesifikk varmekapasitet | joule pr. kilogram kelvin | J/(kg.K) | m2 ·s-2 ·K-1 |
-| Elektrisk feltstyrke | volt pr. meter | V/m | m ·kg ·s-3 ·A1 |
-| Permittivitet | farad pr. meter | F/m | m-3 ·kg-1 ·s4 ·A-2 |
-| Molar entropi | joule pr. mol kelvin | J/(mol. K) | m2 ·kg ·s-2 ·K-1 ·mol-1 |
+| Dynamisk viskositet | pascal sekund | Pa.s | m^-1 ·kg ·s^-1 |
+| Kraftmoment | meter newton | m.N | m2 ·kg ·s^-2 |
+| Varmekapasitet | joule pr. kelvin | J/K | m2 ·kg ·s^-2 ·K^-1 |
+| Spesifikk varmekapasitet | joule pr. kilogram kelvin | J/(kg.K) | m2 ·s^-2 ·K^-1 |
+| Elektrisk feltstyrke | volt pr. meter | V/m | m ·kg ·s^-3 ·A^1 |
+| Permittivitet | farad pr. meter | F/m | m^-3 ·kg^-1 ·s^4 ·A^-2 |
+| Molar entropi | joule pr. mol kelvin | J/(mol. K) | m2 ·kg ·s^-2 ·K^-1 ·mol^-1 |
 
 ### § 2-6. Desimale multipler av SI-enheter (prefikser)
 
@@ -186,26 +186,26 @@ Følgende prefikser brukes for å danne navn og symboler for desimale multipler 
 | *Faktorer som enhetene multipliseres med* | *Prefiks* |  |
 | --- | --- | --- |
 |  | *Navn* | *Symbol* |
-| 1024 | yotta | Y |
-| 1021 | zetta | Z |
-| 1018 | exa | E |
-| 1015 | peta | P |
-| 1012 | tera | T |
-| 109 | giga | G |
-| 106 | mega | M |
+| 10^24 | yotta | Y |
+| 10^21 | zetta | Z |
+| 10^18 | exa | E |
+| 10^15 | peta | P |
+| 10^12 | tera | T |
+| 10^9 | giga | G |
+| 10^6 | mega | M |
 | 1 000 | kilo | k |
 | 100 | hekto | h |
 | 10 | deka | da |
 | 0,1 | deci | d |
 | 0,01 | centi | c |
 | 0,001 | milli | m |
-| 10-6 | mikro | μ |
-| 10-9 | nano | n |
-| 10-12 | piko | p |
-| 10-15 | femto | f |
-| 10-18 | atto | a |
-| 10-21 | zepto | z |
-| 10-24 | yokto | y |
+| 10^-6 | mikro | μ |
+| 10^-9 | nano | n |
+| 10^-12 | piko | p |
+| 10^-15 | femto | f |
+| 10^-18 | atto | a |
+| 10^-21 | zepto | z |
+| 10^-24 | yokto | y |
 
 Sammensatte prefikser, dvs. prefikser som dannes ved at flere av ovennevnte prefikser settes sammen, skal ikke brukes.
 
@@ -270,7 +270,7 @@ I trykk settes enhetssymboler med rett (vertikal) skrift uavhengig av hvilken sk
 
 Navn og symboler for enheter skrives med små bokstaver, men er enheten basert på et personnavn, skrives første bokstav i symbolet med stor bokstav. Symbolet for enheten for volum (liter) kan likevel skrives med stor bokstav.
 
-Når en avledet enhet er kvotient mellom enheter og denne skal skrives ut i et datasystem med begrenset utvalg av skrifttegn, skal kvotienten angis ved å skille teller og nevner med en skråbrøkstrek (/), eller ved å angi nevneren med negativ eksponent, f.eks. m/s eller ms-1 for meter per sekund.
+Når en avledet enhet er kvotient mellom enheter og denne skal skrives ut i et datasystem med begrenset utvalg av skrifttegn, skal kvotienten angis ved å skille teller og nevner med en skråbrøkstrek (/), eller ved å angi nevneren med negativ eksponent, f.eks. m/s eller ms^-1 for meter per sekund.
 
 Et prefiks skrives uten mellomrom foran et enhetssymbol. Prefikset velges slik at det gir praktiske verdier av måltallene. Det er vanlig å velge prefiks som gir måltall mellom 0,1 og 1 000.
 

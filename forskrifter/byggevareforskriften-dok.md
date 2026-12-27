@@ -586,15 +586,15 @@ Klasser for byggevarers ytelse ved brannpåvirkning, unntatt gulvbelegg, lineær
 | *Klasse* | *Prøvingsmetode(r)* | *Klassifiseringskriterier* | *Tilleggsklassifisering* |
 | --- | --- | --- | --- |
 | **A1** | EN ISO 1182[^1]<br>*og* | ΔT ≤ 30 °C *og*<br>Δm ≤ 50 % *og*<br>tf = 0 (dvs. ingen vedvarende flammeavgivning) |  |
-|  | EN ISO 1716 | PCS ≤ 2,0 MJkg- [^1] *og*<br>PCS ≤ 2,0 MJkg- [^2] [^2a] *og*<br>PCS ≤ 1,4 MJm- [^3] *og*<br>PCS ≤ 2,0 MJkg-1 [^4] |  |
+|  | EN ISO 1716 | PCS ≤ 2,0 MJkg- [^1] *og*<br>PCS ≤ 2,0 MJkg- [^2] [^2a] *og*<br>PCS ≤ 1,4 MJm- [^3] *og*<br>PCS ≤ 2,0 MJkg^-1 [^4] |  |
 | **A2** | EN ISO 1182[^1]<br>*eller* | ΔT ≤ 50 °C *og*<br>Δm ≤ 50 % *og*<br>tf ≤ 20 s |  |
-|  | EN ISO 1716<br>*og* | PCS ≤ 3,0 MJkg-1 [^1] *og*<br>PCS ≤ 4,0 MJm-2 [^2] *og*<br>PCS ≤ 4,0 MJm-2 [^3] *og*<br>PCS ≤ 3,0 MJkg-1 [^4] |  |
-|  | EN 13823 (SBI) | FIGRA ≤ 120 Ws-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 7,5 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
-| **B** | EN 13823 (SBI)<br>*og* | FIGRA ≤ 120 Ws-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 7,5 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
+|  | EN ISO 1716<br>*og* | PCS ≤ 3,0 MJkg^-1 [^1] *og*<br>PCS ≤ 4,0 MJm^-2 [^2] *og*<br>PCS ≤ 4,0 MJm^-2 [^3] *og*<br>PCS ≤ 3,0 MJkg^-1 [^4] |  |
+|  | EN 13823 (SBI) | FIGRA ≤ 120 Ws^-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 7,5 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
+| **B** | EN 13823 (SBI)<br>*og* | FIGRA ≤ 120 Ws^-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 7,5 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
 |  | EN ISO 11925-2:[^8]<br>*Eksponering = 30* s | Fs ≤ 150 mm innen 60 s |  |
-| **C** | EN 13823 (SBI)<br>*og* | FIGRA ≤ 250 Ws-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 15 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
+| **C** | EN 13823 (SBI)<br>*og* | FIGRA ≤ 250 Ws^-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 15 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
 |  | EN ISO 11925-2:[^8]<br>*Eksponering = 30* s | Fs ≤ 150 mm innen 60 s |  |
-| **D** | EN 13823 (SBI)<br>*og* | FIGRA ≤ 750 Ws-1 | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
+| **D** | EN 13823 (SBI)<br>*og* | FIGRA ≤ 750 Ws^-1 | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
 |  | EN ISO 11925-2:[^8]<br>*Eksponering = 30* s | Fs ≤ 150 mm innen 60 s |  |
 | **E** | EN ISO 11925-2:[^8]<br>*Eksponering = 15* s | Fs ≤ 150 mm innen 20 s | Brennende dråper/partikler[^7] |
 | **F** | EN ISO 11925-2:[^8]<br>*Eksponering = 15* s | Fs > 150 mm innen 20 s |  |
@@ -609,7 +609,7 @@ Klasser for byggevarers ytelse ved brannpåvirkning, unntatt gulvbelegg, lineær
 
 4 For varen som helhet.
 
-5 **s1** = SMOGRA ≤ 30 m2 s-2 *og* TSP600s ≤ 50 m2 , *s2* = SMOGRA ≤ 180 m2 s-2 *og* TSP600s ≤ 200 m2 , *s3* = ikke s1 eller s2.
+5 **s1** = SMOGRA ≤ 30 m2 s^-2 *og* TSP600s ≤ 50 m2 , *s2* = SMOGRA ≤ 180 m2 s^-2 *og* TSP600s ≤ 200 m2 , *s3* = ikke s1 eller s2.
 
 6 **d0** = ingen brennende dråper/partikler i EN 13823 (SBI) innen 600 s, **d1** = ingen brennende dråper/partikler i mer enn 10 s i EN 13823 (SBI) innen 600 s, **d2** = ikke d0 eller d1, antenning av papiret i EN ISO 11925-2 medfører klassifisering i d2.
 
@@ -624,15 +624,15 @@ Klasser for gulvbeleggs ytelse ved brannpåvirkning
 | *Klasse* | *Prøvingsmetode(r)* | *Klassifiseringskriterier* | *Tilleggsklassifisering* |
 | --- | --- | --- | --- |
 | **A1FL** | EN ISO 1182[^1]<br>*og* | ΔT ≤ 30 °C *og*<br>Δm ≤ 50 % *og*<br>tf = 0 (dvs. ingen vedvarende flammeavgivning) |  |
-|  | EN ISO 1716 | PCS ≤ 2,0 MJkg-1 [^1] *og*<br>PCS ≤ 2,0 MJkg-1 [^2] *og*<br>PCS ≤ 1,4 MJm-2 [^3] *og*<br>PCS ≤ 2,0 MJkg-1 [^4] |  |
+|  | EN ISO 1716 | PCS ≤ 2,0 MJkg^-1 [^1] *og*<br>PCS ≤ 2,0 MJkg^-1 [^2] *og*<br>PCS ≤ 1,4 MJm^-2 [^3] *og*<br>PCS ≤ 2,0 MJkg^-1 [^4] |  |
 | **A2FL** | EN ISO 1182[^1]<br>*eller* | ΔT ≤ 50 °C *og*<br>Δm ≤ 50 % *og*<br>tf ≤ 20 s |  |
-|  | EN ISO 1716<br>*og* | PCS ≤ 3,0 MJkg-1 [^1] *og*<br>PCS ≤ 4,0 MJm-2 [^2] *og*<br>PCS ≤ 4,0 MJm-2 [^3] *og*<br>PCS ≤ 3,0 MJkg-1 [^4] |  |
-|  | EN ISO 9239-1[^5] | Kritisk fluks[^6] ≥ 8,0 kWm- 2 | Røykutvikling[^7] |
-| **BFL** | EN ISO 9239-1[^5]<br>*og* | Kritisk fluks[^6] ≥ 8,0 kWm- 2 | Røykutvikling[^7] |
+|  | EN ISO 1716<br>*og* | PCS ≤ 3,0 MJkg^-1 [^1] *og*<br>PCS ≤ 4,0 MJm^-2 [^2] *og*<br>PCS ≤ 4,0 MJm^-2 [^3] *og*<br>PCS ≤ 3,0 MJkg^-1 [^4] |  |
+|  | EN ISO 9239-1[^5] | Kritisk fluks[^6] ≥ 8,0 kW^{m-} ^2 | Røykutvikling[^7] |
+| **BFL** | EN ISO 9239-1[^5]<br>*og* | Kritisk fluks[^6] ≥ 8,0 kW^{m-} ^2 | Røykutvikling[^7] |
 |  | EN ISO 11925-2:[^8]<br>*Eksponering = 15* s | Fs ≤ 150 mm innen 20 s |  |
-| **CFL** | EN ISO 9239-1[^5]<br>*og* | Kritisk fluks[^6] ≥ 4,5 kWm- 2 | Røykutvikling[^7] |
+| **CFL** | EN ISO 9239-1[^5]<br>*og* | Kritisk fluks[^6] ≥ 4,5 kW^{m-} ^2 | Røykutvikling[^7] |
 |  | EN ISO 11925-2:[^8]<br>*Eksponering = 15* s | Fs ≤ 150 mm innen 20 s |  |
-| **DFL** | EN ISO 9239-1[^5]<br>*og* | Kritisk fluks[^6] ≥ 3,0 kWm- 2 | Røykutvikling[^7] |
+| **DFL** | EN ISO 9239-1[^5]<br>*og* | Kritisk fluks[^6] ≥ 3,0 kW^{m-} ^2 | Røykutvikling[^7] |
 |  | EN ISO 11925-2:[^8]<br>*Eksponering = 15* s | Fs ≤ 150 mm innen 20 s |  |
 | **EFL** | EN ISO 11925-2:[^8]<br>*Eksponering = 15* s | Fs ≤ 150 mm innen 20 s |  |
 | **FFL** | EN ISO 11925-2:[^8]<br>*Eksponering = 15* s | Fs > 150 mm innen 20 s |  |
@@ -660,15 +660,15 @@ Klasser for ytelse ved brannpåvirkning med hensyn til lineære varmeisolerende 
 | *Klasse* | *Prøvingsmetode(r)* | *Klassifiseringskriterier* | *Tilleggsklassifisering* |
 | --- | --- | --- | --- |
 | **A1L** | EN ISO 1182[^1]<br>*og* | ΔT ≤ 30 °C *og*<br>Δm ≤ 50 % *og*<br>tf = 0 (dvs. ingen vedvarende flammeavgivning) |  |
-|  | EN ISO 1716 | PCS ≤ 2,0 MJkg-1 [^1] *og*<br>PCS ≤ 2,0 MJkg-1 [^2] *og*<br>PCS ≤ 1,4 MJm-2 [^3] *og*<br>PCS ≤ 2,0 MJkg-1 [^4] |  |
+|  | EN ISO 1716 | PCS ≤ 2,0 MJkg^-1 [^1] *og*<br>PCS ≤ 2,0 MJkg^-1 [^2] *og*<br>PCS ≤ 1,4 MJm^-2 [^3] *og*<br>PCS ≤ 2,0 MJkg^-1 [^4] |  |
 | **A2L** | EN ISO 1182[^1]<br>*eller* | ΔT ≤ 50 °C *og*<br>Δm ≤ 50 % *og* tf ≤ 20 s |  |
-|  | EN ISO 1716<br>*og* | PCS ≤ 3,0 MJkg-1 [^1] *og*<br>PCS ≤ 4,0 MJm-2 [^2] *og*<br>PCS ≤ 4,0 MJm-2 [^3] *og*<br>PCS ≤ 3,0 MJkg-1 [^4] |  |
-|  | EN 13823 (SBI) | FIGRA ≤ 270 Ws-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 7,5 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
-| **BL** | EN 13823 (SBI)<br>*og* | FIGRA ≤ 270 Ws-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 7,5 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
+|  | EN ISO 1716<br>*og* | PCS ≤ 3,0 MJkg^-1 [^1] *og*<br>PCS ≤ 4,0 MJm^-2 [^2] *og*<br>PCS ≤ 4,0 MJm^-2 [^3] *og*<br>PCS ≤ 3,0 MJkg^-1 [^4] |  |
+|  | EN 13823 (SBI) | FIGRA ≤ 270 Ws^-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 7,5 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
+| **BL** | EN 13823 (SBI)<br>*og* | FIGRA ≤ 270 Ws^-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 7,5 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
 |  | EN ISO 11925-2:[^8]<br>*Eksponering = 30* s | Fs ≤ 150 mm innen 60 s |  |
-| **CL** | EN 13823 (SBI)<br>*og* | FIGRA ≤ 460 Ws-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 15 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
+| **CL** | EN 13823 (SBI)<br>*og* | FIGRA ≤ 460 Ws^-1 *og*<br>LFS < prøvelegemets kant *og*<br>THR600s ≤ 15 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
 |  | EN ISO 11925-2:[^8]<br>*Eksponering = 30* s | Fs ≤ 150 mm innen 60 s |  |
-| **DL** | EN 13823 (SBI) *og* | FIGRA ≤ 2100 Ws-1<br>THR600s ≤ 100 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
+| **DL** | EN 13823 (SBI) *og* | FIGRA ≤ 2100 Ws^-1<br>THR600s ≤ 100 MJ | Røykutvikling[^5] *og*<br>brennende dråper/partikler[^6] |
 |  | EN ISO 11925-2:[^8]<br>*Eksponering = 30* s | Fs ≤ 150 mm innen 60 s |  |
 | **EL** | EN ISO 11925-2:[^8]<br>*Eksponering = 15* s | Fs ≤ 150 mm innen 20 s | Brennende dråper/partikler[^7] |
 | **FL** | EN ISO 11925-2:[^8]<br>*Eksponering = 15* s | Fs > 150mm innen 20 s |  |
@@ -681,7 +681,7 @@ Klasser for ytelse ved brannpåvirkning med hensyn til lineære varmeisolerende 
 
 4 For varen som helhet.
 
-5 **s1** = SMOGRA ≤ 30 m2 s-2 *og* TSP600s ≤ 50m2, *s2* = SMOGRA ≤ 180 m2 s-2 *og* TSP600s ≤ 200 m2 , *s3* = ikke s1 eller s2.
+5 **s1** = SMOGRA ≤ 30 m2 s^-2 *og* TSP600s ≤ 50m2, *s2* = SMOGRA ≤ 180 m2 s^-2 *og* TSP600s ≤ 200 m2 , *s3* = ikke s1 eller s2.
 
 6 **d0** = ingen brennende dråper/partikler i EN 13823 (SBI) innen 600 s, **d1** = ingen brennende dråper/partikler i mer enn 10 s i EN 13823 (SBI) innen 600 s, **d2** = ikke d0 eller d1, antenning av papiret i EN ISO 11925-2 medfører klassifisering i d2.
 
@@ -696,13 +696,13 @@ Klasser for elektriske kablers ytelse ved brannpåvirkning
 | *Klasse* | *Prøvingsmetode(r)* | *Klassifiseringskriterier* | *Tilleggsklassifisering* |
 | --- | --- | --- | --- |
 | **Aca** | EN ISO 1716 | PCS ≤ 2,0 MJ/kg[^1] |  |
-| **B1ca** | EN 50399 (30 kW flammekilde)<br>*og* | FS ≤ 1,75 m *og*<br>THR1200s ≤ 10 MJ *og*<br>Største HRR ≤ 20 kW *og*<br>FIGRA ≤ 120 Ws-1 | Røykutvikling[^2] [^5] og brennende dråper/partikler[^3] og surhetsgrad (pH og konduktivitet)[^4] |
+| **B1ca** | EN 50399 (30 kW flammekilde)<br>*og* | FS ≤ 1,75 m *og*<br>THR1200s ≤ 10 MJ *og*<br>Største HRR ≤ 20 kW *og*<br>FIGRA ≤ 120 Ws^-1 | Røykutvikling[^2] [^5] og brennende dråper/partikler[^3] og surhetsgrad (pH og konduktivitet)[^4] |
 |  | EN 60332-1-2 | H ≤ 425 mm |  |
-| **B2ca** | EN 50399 (20,5 kW flammekilde)<br>*og* | FS ≤ 1,5 m *og*<br>THR1200s ≤ 15 MJ *og*<br>Største HRR ≤ 30 kW *og*<br>FIGRA ≤ 150 Ws-1 | Røykutvikling[^2] [^6] og brennende dråper/partikler[^3] og surhetsgrad (pH og konduktivitet)[^4] |
+| **B2ca** | EN 50399 (20,5 kW flammekilde)<br>*og* | FS ≤ 1,5 m *og*<br>THR1200s ≤ 15 MJ *og*<br>Største HRR ≤ 30 kW *og*<br>FIGRA ≤ 150 Ws^-1 | Røykutvikling[^2] [^6] og brennende dråper/partikler[^3] og surhetsgrad (pH og konduktivitet)[^4] |
 |  | EN 60332-1-2 | H ≤ 425 mm |  |
-| **Cca** | EN 50399 (20,5 kW flammekilde)<br>*og* | FS ≤ 2,0 m *og*<br>THR1200s ≤ 30 MJ *og*<br>Største HRR ≤ 60 kW *og*<br>FIGRA ≤ 300 Ws-1 | Røykutvikling[^2] [^6] og brennende dråper/partikler[^3] og surhetsgrad (pH og konduktivitet)[^4] |
+| **Cca** | EN 50399 (20,5 kW flammekilde)<br>*og* | FS ≤ 2,0 m *og*<br>THR1200s ≤ 30 MJ *og*<br>Største HRR ≤ 60 kW *og*<br>FIGRA ≤ 300 Ws^-1 | Røykutvikling[^2] [^6] og brennende dråper/partikler[^3] og surhetsgrad (pH og konduktivitet)[^4] |
 |  | EN 60332-1-2 | H ≤ 425 mm |  |
-| **Dca** | EN 50399 (20,5 kW flammekilde)<br>*og* | THR1200s ≤ 70 MJ *og*<br>Største HRR ≤ 400 kW *og*<br>FIGRA ≤ 1 300 Ws-1 | Røykutvikling[^2] [^6] og brennende dråper/partikler[^3] og surhetsgrad (pH og konduktivitet)[^4] |
+| **Dca** | EN 50399 (20,5 kW flammekilde)<br>*og* | THR1200s ≤ 70 MJ *og*<br>Største HRR ≤ 400 kW *og*<br>FIGRA ≤ 1 300 Ws^-1 | Røykutvikling[^2] [^6] og brennende dråper/partikler[^3] og surhetsgrad (pH og konduktivitet)[^4] |
 |  | EN 60332-1-2 | H ≤ 425 mm |  |
 | **Eca** | EN 60332-1-2 | H ≤ 425 mm |  |
 | **Fca** | EN 60332-1-2 | H > 425 mm |  |

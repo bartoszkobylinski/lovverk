@@ -401,7 +401,7 @@ Når skumslokkingsanlegget består av skummonitorer, skal disse
 
 (3) Ved helikopterdekket skal det være:
 
-1. Et 10 kg CO2-apparat med tilkoblet forlengelsesslange og munnstykke som kan slukke brann i helikopterets motor. To tilsvarende CO2-apparater skal finnes i reservelageret i nærheten av helikopterdekket.
+1. Et 10 kg CO^2-apparat med tilkoblet forlengelsesslange og munnstykke som kan slukke brann i helikopterets motor. To tilsvarende CO^2-apparater skal finnes i reservelageret i nærheten av helikopterdekket.
 2. En kombinert skum/pulverpost med slanger og dyser med dobbelt funksjon (dual purpose nozzles) til slukking av mindre branner på hvilken som helst del av helikopterdekket. Pulvermengden skal være minst 250 kg og anlegget skal ha en kapasitet på 2 til 3 kg pulver pr. sekund. Anlegget skal kunne levere minst 200 l/min skumoppløsning i minimum 10 minutter.
 
 ### § 42. Nødutstyr
@@ -724,7 +724,7 @@ Helikopterdekket skal til en hver tid ha alt utstyr nødvendig for driften, heru
 
 (8) Slokkesystemene som nevnt under fjerde, sjette og syvende ledd skal være tilknyttet to separate pumpesystemer hvorav ett skal være tilknyttet innretningens nødtavle. Arrangementet av brannledninger, ventiler og pumpesystemer skal være slik at hvert pumpesystem alene skal kunne sikre tilstrekkelig vannleveranse (kapasitet og trykk) når slokkesystemene (4., 6. og 7. ledd) er i bruk samtidig. Trykket i brannledningene ved helikopterdekket skal ikke være mindre enn 7 bar. Brannledningene skal alltid være vannfylt og trykksatt fram til slokkeutstyret nevnt under denne paragraf.
 
-(9) Til slokking av brann i helikopterets motorer skal det finnes et 10 kg CO2-apparat med forlengelsesslange og munnstykke som kan nå motoren på de helikoptertyper som kan lande på dekket. To tilsvarende CO2-apparater skal finnes i reservelagret i nærheten av helikopterdekket.
+(9) Til slokking av brann i helikopterets motorer skal det finnes et 10 kg CO^2-apparat med forlengelsesslange og munnstykke som kan nå motoren på de helikoptertyper som kan lande på dekket. To tilsvarende CO^2-apparater skal finnes i reservelagret i nærheten av helikopterdekket.
 
 (10) Til slokking av mindre branner på helikopterdekket skal det finnes en kombinert skum/pulverpost med slanger og dyser med dobbelt funksjon (dual purpose nozzles) som kan nå en hvilken som helst del av helikopterdekket. Pulvermengden skal være minst 250 kg og anlegget skal ha en kapasitet på 2–3 kg pulver pr. sekund. Anlegget skal inneholde min. 250 l skumkonsentrat og skal kunne levere minst 200 l skumoppløsning pr. minutt.
 

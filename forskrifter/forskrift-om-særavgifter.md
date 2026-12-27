@@ -927,7 +927,7 @@ Skattekontoret kan gi tillatelse til at merking skjer på et senere tidspunkt en
 
 Merking av mineralolje og biodiesel kan skje med følgende stoffer og i følgende mengder pr. liter levert olje:
 
-1. mellom 0,0125 gram og 0,01875 gram ACCUTRACETM PLUS, og
+1. mellom 0,0125 gram og 0,01875 gram ACCUTRACE^TM PLUS, og
 2. 0,005 gram av følgende derivater av 1,4-diaminoantrakinon, enkeltvis eller i blanding:
 
    1. |  |  |  |  |
@@ -944,7 +944,7 @@ Merking av mineralolje og biodiesel kan skje med følgende stoffer og i følgend
 
    1. andre tilsvarende antrakinonderivater i en slik mengde at de enkeltvis eller i blanding vil gi like sterk blå farge ved en spektrofotometrisk bestemmelse.
 
-Frem til og med 31. desember 2025 kan merking etter første ledd bokstav a skje med 0,005 gram 4-, N-etyl, N- [ 2- [ 1-(2-metylpropoxy)etoxyl ] etyl ] aminoazobenzen (Solvent Yellow 124) i stedet for ACCUTRACETM PLUS.
+Frem til og med 31. desember 2025 kan merking etter første ledd bokstav a skje med 0,005 gram 4-, N-etyl, N- [ 2- [ 1-(2-metylpropoxy)etoxyl ] etyl ] aminoazobenzen (Solvent Yellow 124) i stedet for ACCUTRACE^TM PLUS.
 
 > Endret ved [forskrifter 26 juni 2020 nr. 1393](forskrift/2020-06-26-1393) (i kraft 1 juli 2020), [26 juni 2024 nr. 1319](forskrift/2024-06-26-1319) (i kraft 1 juli 2024).
 

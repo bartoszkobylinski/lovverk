@@ -1689,27 +1689,27 @@ et sammendrag av eventuelle ytterligere midlertidige tiltak som er truffet i hen
 | (26) | Pentaklorbenzen[^A] | 608-93-5 | 0,007 | 0,0007 | Ikke oppgitt | Ikke oppgitt |
 | (27) | Pentaklorfenol | 87-86-5 | 0,4 | 0,4 | 1,0 | 1,0 |
 | (28) | Polyaromatiske hydrokarboner (PAH)[^A][^11] | Ikke relevant | Ikke oppgitt | Ikke oppgitt | Ikke oppgitt | Ikke oppgitt |
-|  | Benzo(a)pyren | 50-32-8 | 1,7x10-4 | 1,7x10-4 | 0,27 | 0,027 |
+|  | Benzo(a)pyren | 50-32-8 | 1,7x10^-4 | 1,7x10^-4 | 0,27 | 0,027 |
 |  | Benzo(b)fluoranten | 205-99-2 | Se fotnote 11 | Se fotnote 11 | 0,017 | 0,017 |
 |  | Benzo(k)fluoranten | 207-08-9 | Se fotnote 11 | Se fotnote 11 | 0,017 | 0,017 |
-|  | Benzo(g,h,i)perylen | 191-24-2 | Se fotnote 11 | Se fotnote 11 | 8,2x10-3 | 8,2x10-4 |
+|  | Benzo(g,h,i)perylen | 191-24-2 | Se fotnote 11 | Se fotnote 11 | 8,2x10^-3 | 8,2x10^-4 |
 |  | Indeno((1,2,3-cd)pyren | 193-39-5 | Se fotnote 11 | Se fotnote 11 | Ikke oppgitt | Ikke oppgitt |
 | (29) | Simazin | 122-34-9 | 1,0 | 1,0 | 4,0 | 4,0 |
 | (30) | Tributyltinn forbindelser (tributyltinn kation)[^A] | 36643-28-4 | 0,0002 | 0,0002 | 0,0015 | 0,0015 |
 | (31) | Triklorobenzener | 12002-48-1 | 0,4 | 0,4 | Ikke oppgitt | Ikke oppgitt |
 | (32) | Triklormetan (Kloroform) | 67-66-3 | 2,5 | 2,5 | Ikke oppgitt | Ikke oppgitt |
 | (33) | Trifluralin[^A] | 1582-09-8 | 0,03 | 0,03 | Ikke oppgitt | Ikke oppgitt |
-| (34)[^12] | Dicofol[^A] | 115-32-2 | 1,3 x 10-3 | 3,2 x 10-5 | Ikke oppgitt[^13] | Ikke oppgitt[^13] |
-| (35)[^12] | Perfluoroktylsulfonat og dets derivater (PFOS)[^A] | 1763-23-1 | 6,5 x 10-4 | 1,3 x 10-4 | 36 | 7,2 |
+| (34)[^12] | Dicofol[^A] | 115-32-2 | 1,3 x 10^-3 | 3,2 x 10^-5 | Ikke oppgitt[^13] | Ikke oppgitt[^13] |
+| (35)[^12] | Perfluoroktylsulfonat og dets derivater (PFOS)[^A] | 1763-23-1 | 6,5 x 10^-4 | 1,3 x 10^-4 | 36 | 7,2 |
 | (36)[^12] | Quinoxyfen[^A] | 124495-18-7 | 0,15 | 0,015 | 2,7 | 0,54 |
 | (37)[^12] | Dioksin og dioksinlignende forbindelser[^A] | Se fotnote [^14] |  |  | Ikke oppgitt | Ikke oppgitt |
 | (38)[^12] | Aklonifen | 74070-46-5 | 0,12 | 0,012 | 0,12 | 0,012 |
 | (39)[^12] | Bifenox | 42576-02-3 | 0,012 | 0,0012 | 0,04 | 0,004 |
 | (40)[^12] | Cybutryne | 28159-98-0 | 0,0025 | 0,0025 | 0,016 | 0,016 |
-| (41)[^12] | Cypermetrin[^15] | 52315-07-8 | 8 x 10-5 | 8 x 10-6 | 6 x 10-4 | 6 x 10-5 |
-| (42)[^12] | Diklorvos | 62-73-7 | 6 x 10-4 | 6 x 10-5 | 7 x 10-4 | 7 x 10-5 |
+| (41)[^12] | Cypermetrin[^15] | 52315-07-8 | 8 x 10^-5 | 8 x 10^-6 | 6 x 10^-4 | 6 x 10^-5 |
+| (42)[^12] | Diklorvos | 62-73-7 | 6 x 10^-4 | 6 x 10^-5 | 7 x 10^-4 | 7 x 10^-5 |
 | (43)[^12] | Heksabromsyklododdekan (HBCDD)[^A] | Se fotnote [^16] | 0,0016 | 0,0008 | 0,5 | 0,05 |
-| (44)[^12] | Heptaklor og heptaklorepoksid[^A] | 76-44-8/1024-57-3 | 2 x 10-7 | 1 x 10-8 | 3 x 10-4 | 3 x 10-5 |
+| (44)[^12] | Heptaklor og heptaklorepoksid[^A] | 76-44-8/1024-57-3 | 2 x 10^-7 | 1 x 10^-8 | 3 x 10^-4 | 3 x 10^-5 |
 | (45)[^12] | Terbutryn | 886-50-0 | 0,065 | 0,0065 | 0,34 | 0,034 |
 
 1 CAS- Chemical Abstracs service.
@@ -1779,7 +1779,7 @@ A Prioritert farlige stoffer
 | (20) | Perfluoroktylsulfonat og dets derivater (PFOS)[^A] | 1763-21-1 | 9,1 |
 | (21) | Dioksin og dioksinlignende forbindelser[^A] | Se fotnote [^14] i del A i dette vedlegg. | Sum av PCDD+PCDF+PVB-DL 0,0065 µg/kg TEQ[^5] |
 | (22) | Heksabromsyklododekan (HBCDD)[^A] | Se fotnote [^16] i del A i dette vedlegg. | 167 |
-| (23) | Heptaklor og heptaklorepoksid[^A] | 76-44-8/1024-57-3 | 6,7x10-3 |
+| (23) | Heptaklor og heptaklorepoksid[^A] | 76-44-8/1024-57-3 | 6,7x10^-3 |
 
 1 CAS- Chemical Abstracs service.
 
@@ -1828,7 +1828,7 @@ A Prioritert farlige stoffer
 | (24) | Triklorbenzener | 12002-48-1 | 0,0056 |  |
 | (25) | Trifluralin[^A] | 1582-09-8 | 1,6 |  |
 | (26) | Perfluoroktylsulfonat og dets derivater (PFOS)[^A] | 1763-23-1 | 0,00023 | 0,0023 |
-| (27) | Dioksin og dioksinlignende PCB[^A] | Se fotnote [^14] i tabell A i dette vedlegg. | 8,6 x 10-7 TEQ |  |
+| (27) | Dioksin og dioksinlignende PCB[^A] | Se fotnote [^14] i tabell A i dette vedlegg. | 8,6 x 10^-7 TEQ |  |
 | (28) | Heksabromsyklododdekan (HBCDD)[^A] | Se fotnote [^16] i tabell A i dette vedlegg. | 0,034 | 0,17 |
 
 1 CAS- Chemical Abstracs service.

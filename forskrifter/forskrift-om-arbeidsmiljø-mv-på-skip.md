@@ -1902,7 +1902,7 @@ I dette kapittelet betyr:
 
 1. *grenseverdier for eksponering:* grensen for eksponering for optisk stråling som er direkte basert på fastsatte helsevirkninger og biologiske vurderinger. Overholdelse av grenseverdiene vil sikre at de som har sitt arbeid om bord som er eksponert for kunstige kilder for optisk stråling, vernes mot alle kjente helseskadelige virkninger,
 2. *ikke-koherent optisk stråling:* optisk stråling, unntatt laserstråling,
-3. *irradians (E) eller innstrålingstetthet:* effekten av den strålingen som treffer en flate pr. arealenhet, uttrykt iwatt pr. kvadratmeter (Wm-2 ),
+3. *irradians (E) eller innstrålingstetthet:* effekten av den strålingen som treffer en flate pr. arealenhet, uttrykt iwatt pr. kvadratmeter (Wm^-2 ),
 4. *kunstig optisk stråling:* elektromagnetisk stråling i bølgelengdeområdet 100 nm-1 mm som ikke emitteres fra solen. Det optiske strålingsspekteret inndeles i ultrafiolett stråling, synlig stråling og infrarød stråling:
 
    1. *Ultrafiolett stråling:* optisk stråling med bølgelengde i området 100 nm og 400 nm. Området oppdeles videre i UVA (315-400 nm), UVB (280-315 nm) og UVC (100-280 nm),
@@ -1911,8 +1911,8 @@ I dette kapittelet betyr:
 5. *laser:* («light amplification by stimulated emission of radiation» – lysforsterkning ved hjelp av stimulert strålingsemisjon): enhver innretning som kan fås til å produsere eller forsterke elektromagnetisk stråling innenfor bølgelengdeområdet for optisk stråling gjennom prosessen med kontrollert stimulert emisjon,
 6. *laserstråling:* optisk stråling fra laser,
 7. *nivå (eksponering):* den kombinasjonen av irradians, strålingseksponering og radians som en arbeidstaker eksponeres for. ().
-8. *radians (L):* strålingseffekt pr. romvinkelenhet pr. arealenhet, uttrykt i watt pr. kvadratmeter pr. steradian (Wm-2 sr-1 ),
-9. *strålingseksponering (H):* tidsintegralet av irradiansen, uttrykt i joule pr. kvadratmeter (Jm-2 ),
+8. *radians (L):* strålingseffekt pr. romvinkelenhet pr. arealenhet, uttrykt i watt pr. kvadratmeter pr. steradian (Wm^-2 sr^-1 ),
+9. *strålingseksponering (H):* tidsintegralet av irradiansen, uttrykt i joule pr. kvadratmeter (Jm^-2 ),
 
 > Tilføyd ved [forskrift 27 april 2010 nr. 606](forskrift/2010-04-27-606), endret ved [forskrift 19 aug 2013 nr. 1036](forskrift/2013-08-19-1036) (i kraft 20 aug 2013).
 
@@ -3789,25 +3789,25 @@ I dette direktiv kan formlene ovenfor erstattes med følgende uttrykk, samtidig 
 
 |  |  |
 | --- | --- |
-| Eλ (λ,t), Eλ | *spektral irradians eller spektral innstrålingstetthet:* effekten av den innfallende stråling på en flate per arealenhet, uttrykt i watt per kvadratmeter [Wm-2 nm-1 ]; verdiene for Eλ (λ, t) og Eλ er fra målinger eller kan fås fra produsenten av utstyret, |
-| Eeff | *effektiv irradians (UV-området):* beregnet irradians i UV-bølgelengdeområdet 180 til 400 nm, spektralt veid med S (λ), uttrykt i watt per kvadratmeter [Wm-2 ], |
-| H | *strålingseksponering:* tidsintegralet av irradiansen, uttrykt i joule per kvadratmeter (Jm-2 ), |
-| Heff | *effektiv strålingseksponering:* strålingseksponering, spektralt veid med S (λ), uttrykt i joule per kvadratmeter [Jm-2 ], |
-| EUVA | *total irradians (UVA):* beregnet irradians i UVA-bølgelengdeområdet 315 til 400 nm, uttrykt i watt per kvadratmeter [Wm-2 ], |
-| HUVA | *strålingseksponering:* tids- og bølgelengdeintegralet av irradiansen, eller summen, i bølgelengdeområdet 315 til 400 nm, uttrykt i joule per kvadratmeter [Jm-2 ], |
+| Eλ (λ,t), Eλ | *spektral irradians eller spektral innstrålingstetthet:* effekten av den innfallende stråling på en flate per arealenhet, uttrykt i watt per kvadratmeter [Wm^-2 nm^-1 ]; verdiene for Eλ (λ, t) og Eλ er fra målinger eller kan fås fra produsenten av utstyret, |
+| Eeff | *effektiv irradians (UV-området):* beregnet irradians i UV-bølgelengdeområdet 180 til 400 nm, spektralt veid med S (λ), uttrykt i watt per kvadratmeter [Wm^-2 ], |
+| H | *strålingseksponering:* tidsintegralet av irradiansen, uttrykt i joule per kvadratmeter (Jm^-2 ), |
+| Heff | *effektiv strålingseksponering:* strålingseksponering, spektralt veid med S (λ), uttrykt i joule per kvadratmeter [Jm^-2 ], |
+| EUVA | *total irradians (UVA):* beregnet irradians i UVA-bølgelengdeområdet 315 til 400 nm, uttrykt i watt per kvadratmeter [Wm^-2 ], |
+| HUVA | *strålingseksponering:* tids- og bølgelengdeintegralet av irradiansen, eller summen, i bølgelengdeområdet 315 til 400 nm, uttrykt i joule per kvadratmeter [Jm^-2 ], |
 | S (λ) | *spektral veiing:* det tas hensyn til at UV-strålingens helsevirkninger på øyne og hud avhenger av bølgelengden (tabell 1.2) [dimensjonsløs], |
 | t, δt | *tid, eksponeringstid*, uttrykt i sekunder [s], |
 | λ | *bølgelengde*, uttrykt i nanometer [nm], |
 | δ λ | *båndbredde:* beregnings- eller målingsintervallene, uttrykt i nanometer [nm], |
-| Lλ (λ), Lλ | *kildens spektralradians:* uttrykt i watt per kvadratmeter per steradian per nanometer [Wm-2 sr-1 nm-1 ], |
+| Lλ (λ), Lλ | *kildens spektralradians:* uttrykt i watt per kvadratmeter per steradian per nanometer [Wm^-2 sr^-1 nm^-1 ], |
 | R (λ) | *spektral veiing:* det tas hensyn til at den termiske skaden på øyne forårsaket av synlig stråling og IR-A-stråling avhenger av bølgelengden (tabell 1.3) [dimensjonsløs], |
-| LR | *effektiv radians (termisk skade*): beregnet radians, spektralt veid med R (λ), uttrykt i watt per kvadratmeter per steradian [Wm-2 sr-1 ], |
+| LR | *effektiv radians (termisk skade*): beregnet radians, spektralt veid med R (λ), uttrykt i watt per kvadratmeter per steradian [Wm^-2 sr^-1 ], |
 | B (λ) | *spektral veiing:* det tas hensyn til at den fotokjemiske skaden på øyne som skyldes stråling fra blått lys, avhenger av bølgelengden (tabell 1.3) [dimensjonsløs], |
-| LB | *effektiv radians (blått lys*): beregnet radians, spektralt veid med B (λ), uttrykt i watt per kvadratmeter per steradian [Wm-2 sr-1 ], |
-| EB | *effektiv irradians (blått lys*): beregnet irradians, spektralt meid ved B (λ), uttrykt i watt per kvadratmeter[Wm-2 ], |
-| EIR | *total irradians (termisk skade):* beregnet irradians i det infrarøde bølgelengdeområdet 780 til 3000 nm, uttrykt i watt per kvadratmeter [Wm-2 ], |
-| Eskin | *total irradians (synlig, IR-A og IR-B):* beregnet irradians i det synlige og infrarøde bølgelengdeområdet 380 til 3000 nm, uttrykt i watt per kvadratmeter [Wm-2 ], |
-| Hskin | *strålingseksponering:* tids- og bølgelengdeintegralet av irradiansen, eller summen, i det synlige og infrarøde bølgelengdeområdet 380 til 3000 nm, uttrykt i joule per kvadratmeter [Jm-2 ], |
+| LB | *effektiv radians (blått lys*): beregnet radians, spektralt veid med B (λ), uttrykt i watt per kvadratmeter per steradian [Wm^-2 sr^-1 ], |
+| EB | *effektiv irradians (blått lys*): beregnet irradians, spektralt meid ved B (λ), uttrykt i watt per kvadratmeter[Wm^-2 ], |
+| EIR | *total irradians (termisk skade):* beregnet irradians i det infrarøde bølgelengdeområdet 780 til 3000 nm, uttrykt i watt per kvadratmeter [Wm^-2 ], |
+| Eskin | *total irradians (synlig, IR-A og IR-B):* beregnet irradians i det synlige og infrarøde bølgelengdeområdet 380 til 3000 nm, uttrykt i watt per kvadratmeter [Wm^-2 ], |
+| Hskin | *strålingseksponering:* tids- og bølgelengdeintegralet av irradiansen, eller summen, i det synlige og infrarøde bølgelengdeområdet 380 til 3000 nm, uttrykt i joule per kvadratmeter [Jm^-2 ], |
 | α | *vinkelmessig utstrekning:* den vinkel som dannes av en synlig kilde, sett fra et punkt i rommet, uttrykt i milliradianer (mrad). Med synlig kilde menes den virkelige eller virtuelle gjenstand som danner det minst mulige bildet på netthinnen. |
 
 > Tilføyd ved [forskrift 27 april 2010 nr. 606](forskrift/2010-04-27-606), endret ved forskrift [23 jan 2024 nr. 165](forskrift/2024-01-23-165) (tidligere vedlegg 3).
@@ -3854,11 +3854,11 @@ For å lese tabellen se her: [(pdf)](static/SF/sf-20050101-0008-17-01.pdf)
 | 490 | 0,22 | 2,2 |
 | 495 | 0,16 | 1,6 |
 | 500 | 0,1 | 1 |
-| 500 <λ≤ 600 | 100,02·(450-λ) | 1 |
+| 500 <λ≤ 600 | 10^{0,02·(450-λ)} | 1 |
 | 600 <λ≤ 700 | 0,001 | 1 |
-| 700 <λ≤ 1050 | – | 100,002·(700-λ) |
+| 700 <λ≤ 1050 | – | 10^{0,002·(700-λ)} |
 | 1050 <λ≤ 1150 | – | 0,2 |
-| 1150 <λ≤ 1200 | – | 0,2·100,02·(1150-λ) |
+| 1150 <λ≤ 1200 | – | 0,2·10^{0,02·(1150-λ)} |
 | 1200 <λ≤ 1400 | – | 0,02 |
 
 > Tilføyd ved [forskrift 27 april 2010 nr. 606](forskrift/2010-04-27-606).
@@ -3879,15 +3879,15 @@ $$H = \\int\\limits_0^t E(t) \\cdot dt [Jm^{-2}]$$
 | --- | --- |
 | dP | *effekt*, uttrykt i watt [W], |
 | dA | *flate*, uttrykt i kvadratmeter [m2 ], |
-| E(t), E | *irradians eller innstrålingstetthet* effekten av den strålingen som treffer en flate per arealenhet, vanligvis uttrykt i watt per kvadratmeter (Wm-2 ). Verdiene for E(t) og E er fra målinger eller kan fås fra produsenten av utstyret, |
-| H | *strålingseksponering* tidsintegralet av irradiansen, uttrykt i joule per kvadratmeter (Jm-2 ), |
+| E(t), E | *irradians eller innstrålingstetthet* effekten av den strålingen som treffer en flate per arealenhet, vanligvis uttrykt i watt per kvadratmeter (Wm^-2 ). Verdiene for E(t) og E er fra målinger eller kan fås fra produsenten av utstyret, |
+| H | *strålingseksponering* tidsintegralet av irradiansen, uttrykt i joule per kvadratmeter (Jm^-2 ), |
 | t | *tid, eksponeringstid*, uttrykt i sekunder [s], |
 | λ | *bølgelengde*, uttrykt i nanometer [nm], |
 | γ | *begrensende konusvinkel for målefeltet*, uttrykt i milliradianer [mrad], |
 | γm | *målefelt*, uttrykt i milliradianer [mrad], |
 | α | *en kildes vinkelmessige utstrekning:* uttrykt i milliradianer [mrad]. |
 |  | *begrensende blender* den sirkelformede flate der gjennomsnittlig irradians og strålingseksponering beregnes, |
-| G | *integrert radians* integralet av radiansen over en gitt eksponeringstid, uttrykt som strålingsenergi per arealenhet av en strålingsflate per romvinkelenhet av emisjonen, uttrykt i joule per kvadratmeter per steradian [Jm-2 sr-1 ], |
+| G | *integrert radians* integralet av radiansen over en gitt eksponeringstid, uttrykt som strålingsenergi per arealenhet av en strålingsflate per romvinkelenhet av emisjonen, uttrykt i joule per kvadratmeter per steradian [Jm^-2 sr^-1 ], |
 
 > Tilføyd ved [forskrift 27 april 2010 nr. 606](forskrift/2010-04-27-606), endret ved forskrift [23 jan 2024 nr. 165](forskrift/2024-01-23-165) (tidligere vedlegg 4).
 
@@ -3903,9 +3903,9 @@ $$H = \\int\\limits_0^t E(t) \\cdot dt [Jm^{-2}]$$
 | 700 til 1400 | IR-A | Øye | termisk skade | 2.2, 2.3 |
 | 700 til 1400 | IR-A | Hud | termisk skade | 2.4 |
 | 1400 til 2600 | IR-B | Øye | termisk skade | 2.2 |
-| 2600 til 106 | IR-C | Øye | termisk skade | 2.2 |
-| 1400 til 106 | IR-B, IR-C | Øye | termisk skade | 2.3 |
-| 1400 til 106 | I-RB, IR-C | Hud | termisk skade | 2.4 |
+| 2600 til 10^6 | IR-C | Øye | termisk skade | 2.2 |
+| 1400 til 10^6 | IR-B, IR-C | Øye | termisk skade | 2.3 |
+| 1400 til 10^6 | I-RB, IR-C | Hud | termisk skade | 2.4 |
 
 > Tilføyd ved [forskrift 27 april 2010 nr. 606](forskrift/2010-04-27-606).
 
@@ -3933,32 +3933,32 @@ For å lese tabellen se her: [(pdf)](static/SF/sf-20050101-0008-22-01.pdf)
 | --- | --- | --- |
 | Parameter i henhold til ICNIRP | Gyldig spektralområde (nm) | Verdi |
 | CA | λ < 700 | CA = 1,0 |
-|  | 700-1050 | CA = 10 0,002(λ-700) |
+|  | 700-1050 | CA = 10 ^{0,002(λ-700)} |
 |  | 1050-1400 | CA = 5,0 |
 | CB | 400-450 | CB = 1,0 |
-|  | 450-700 | CA = 10 0,02(λ-450) |
+|  | 450-700 | CA = 10 ^{0,02(λ-450)} |
 | CC | 700-1150 | CC = 1,0 |
-|  | 1150-1200 | Cc = 10 0,018(λ-1150) |
+|  | 1150-1200 | Cc = 10 ^{0,018(λ-1150)} |
 |  | 1200-1400 | CC = 8,0 |
 | T1 | λ < 450 | T1 = 10 s |
-|  | 450-500 | T1 = 10 · [10 0,02(λ-450) ] s |
+|  | 450-500 | T1 = 10 · [10 ^{0,02(λ-450)} ] s |
 |  | λ > 500 | T1 = 100 s |
 | Parameter i henhold til ICNIRP | Gyldig for biologisk virkning | Verdi |
 | αmin | alle varmevirkninger | αmin = 1,5 mrad |
 | Parameter i henhold til ICNIRP | Gyldig vinkelområde (mrad) | Verdi |
 | CE | α < αmin | CE = 1,0 |
 |  | αmin < α < 100 | CE = α/αmin |
-|  | α > 100 | CE = α2 /(αmin · αmax ) mrad med αmax = 100 mrad |
+|  | α > 100 | CE = α^2 /(αmin · αmax ) mrad med αmax = 100 mrad |
 | T2 | α < 1,5 | T2 = 10 s |
-|  | 1,5 < α < 100 | T2 = 10 · [10 (α-1,5)/98,5 ] s |
+|  | 1,5 < α < 100 | T2 = 10 · [10 ^{(α-1,5)/98,5} ] s |
 |  | α > 100 | T2 = 100 s |
 
 |  |  |  |
 | --- | --- | --- |
 | Parameter i henhold til ICNIRP | Gyldig eksponeringstidsrom (s) | Verdi |
 | Γ | t ≤ 100 | γ = 11 [mrad] |
-|  | 100 < t < 104 | γ = 1,1 t 0,5 [mrad] |
-|  | t > 104 | γ = 110 [mrad] |
+|  | 100 < t < 10^4 | γ = 1,1 t ^{0,5} [mrad] |
+|  | t > 10^4 | γ = 110 [mrad] |
 
 > Tilføyd ved [forskrift 27 april 2010 nr. 606](forskrift/2010-04-27-606).
 
@@ -3968,16 +3968,16 @@ Hver av følgende tre generelle regler bør anvendes på alle gjentatte eksponer
 
 1. Eksponeringen for enhver enkeltimpuls i et impulstog skal ikke overskride grenseverdien for eksponering for en enkeltimpuls av denne impulsvarigheten.
 2. Eksponeringen for enhver impulsgruppe (eller undergruppe av impulser i et impulstog) innenfor et tidsrom t skal ikke overskride grenseverdien for eksponering for tidsrommet t.
-3. Eksponeringen for enhver enkeltimpuls i en gruppe impulser skal ikke overskride grenseverdien for eksponering for en enkeltimpuls multiplisert med en korreksjonsfaktor for akkumulert varmevirkning Cp =N-0,25, der N er antallet impulser. Denne regelen gjelder bare eksponeringsgrenser som skal gi beskyttelse mot termisk skade der alle impulser avgitt i et kortere tidsrom enn Tmin anses som en enkeltpuls.
+3. Eksponeringen for enhver enkeltimpuls i en gruppe impulser skal ikke overskride grenseverdien for eksponering for en enkeltimpuls multiplisert med en korreksjonsfaktor for akkumulert varmevirkning Cp =N^{-0,25}, der N er antallet impulser. Denne regelen gjelder bare eksponeringsgrenser som skal gi beskyttelse mot termisk skade der alle impulser avgitt i et kortere tidsrom enn Tmin anses som en enkeltpuls.
 
    | *Parameter* | *Gyldig spektralområde (nm)* | *Verdi* |
    | --- | --- | --- |
-   | Tmin | 315 < λ ≤ 400 | Tmin = 10 -9 s (= 1 ns) |
-   |  | 400 < λ ≤ 1050 | Tmin = 18· 10 -6 s (= 18 μs) |
-   |  | 1050 < λ ≤ 1400 | Tmin = 50· 10 -6 s (= 50 μs) |
-   |  | 1400 <λ≤ 1500 | Tmin = 10 -3 s (= 1 ms) |
+   | Tmin | 315 < λ ≤ 400 | Tmin = 10 ^-9 s (= 1 ns) |
+   |  | 400 < λ ≤ 1050 | Tmin = 18· 10 ^-6 s (= 18 μs) |
+   |  | 1050 < λ ≤ 1400 | Tmin = 50· 10 ^-6 s (= 50 μs) |
+   |  | 1400 <λ≤ 1500 | Tmin = 10 ^-3 s (= 1 ms) |
    |  | 1500 <λ≤ 1800 | Tmin = 10 s |
-   |  | 1800 <λ≤ 2600 | Tmin = 10 -3 s (= 1 ms) |
-   |  | 2600 <λ≤ 106 | Tmin = 10 -7 s (= 100 ns) |
+   |  | 1800 <λ≤ 2600 | Tmin = 10 ^-3 s (= 1 ms) |
+   |  | 2600 <λ≤ 10^6 | Tmin = 10 ^-7 s (= 100 ns) |
 
 > Tilføyd ved [forskrift 27 april 2010 nr. 606](forskrift/2010-04-27-606).

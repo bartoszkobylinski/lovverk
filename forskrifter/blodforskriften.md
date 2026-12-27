@@ -498,7 +498,7 @@ Unntaksvis kan en kvalifisert person ved blodbanken gi tillatelse til enkelte do
 
 |  |  |  |
 | --- | --- | --- |
-| *Trombocytter* | Trombocyttall ≥ 150 x 109 /l | Nivåkrav for trombocyttaferesegivere |
+| *Trombocytter* | Trombocyttall ≥ 150 x 10^9 /l | Nivåkrav for trombocyttaferesegivere |
 
 *2. Kriterier for utelukkelse av blod- og blodkomponentgivere*
 
@@ -637,26 +637,26 @@ Blodkomponenter som er omtalt i EUs bloddirektiv, men ikke i denne forskriften k
 | --- | --- | --- |
 | Erytrocytter i additivløsning, leukocyttdepletert | Volum | Gyldig for oppbevaringskarakteristika, som kan bevare produktet innenfor spesifikasjonene for hemoglobin og hemolyse |
 |  | Hemoglobin\* | Ikke < 40 g/porsjon |
-|  | Leukocyttinnhold | < 1 x 106 pr. enhet |
+|  | Leukocyttinnhold | < 1 x 10^6 pr. enhet |
 |  | Hemolyse | < 0,8 % av erytrocyttmassen ved utløpet av holdbarhetsperioden |
 | Trombocytter, leukocyttdepletert, aferese | Volum | Gyldig for oppbevaringskarakteristika, som kan bevare produktet innenfor spesifikasjonene for pH |
 |  | Trombocyttinnhold | Variasjoner i trombocyttinnhold pr. enkelttapping tillates innenfor de grenser, som er i overensstemmelse med validerte framstillings- og konserveringsbetingelser |
-|  | Leukocyttinnhold | < 1 x 106 pr. enhet |
+|  | Leukocyttinnhold | < 1 x 10^6 pr. enhet |
 |  | pH | ≥ 6,4 korrigert for 22 °C, ved utløpet av holdbarhetsperioden |
 | Trombocytter fra blodtappinger, poolet, leukocyttdepletert. | Volum | Gyldig for oppbevaringskarakteristika som kan bevare produktet innenfor spesifikasjonene for pH |
 |  | Trombocyttinnhold | Variasjoner i trombocyttinnhold pr. pool tillates innenfor de grenser, som er i overensstemmelse med validerte framstillings- og konserveringsbetingelser |
-|  | Leukocyttinnhold | < 1 x 106 pr. pool |
+|  | Leukocyttinnhold | < 1 x 10^6 pr. pool |
 |  | pH | ≥ 6,4 korrigert for 22 °C, ved utløpet av holdbarhetsperioden |
 | Friskfrosset plasma | Volum | Opplyst volum +/– 10 % |
 |  | Faktor VIIIc\* | Gjennomsnittlig (etter nedfrysing og opptining) 70 % eller mer av verdien for den frisktappede plasmaporsjon |
 |  | Totalprotein\* | Ikke < 50 g/l |
-|  | Innhold av residuale celler\* | Erytrocytter: < 6,0 x 109 /l<br>Leukocytter: < 0,1 x 109 /l<br>Trombocytter: < 50 x 109 /l |
+|  | Innhold av residuale celler\* | Erytrocytter: < 6,0 x 10^9 /l<br>Leukocytter: < 0,1 x 10^9 /l<br>Trombocytter: < 50 x 10^9 /l |
 | Friskfrosset plasma, kryoprecipitatdepletert | Volum | Opplyst volum: +/– 10 % |
-|  | Innhold av residuale celler\* | Erytrocytter: < 6,0 x 109 /l<br>Leukocytter: < 0,1 x 109 /l<br>Trombocytter: < 50 x 109 /l |
+|  | Innhold av residuale celler\* | Erytrocytter: < 6,0 x 10^9 /l<br>Leukocytter: < 0,1 x 10^9 /l<br>Trombocytter: < 50 x 10^9 /l |
 | Kryopresipitat | Fibrinogeninnhold\* | ≥ 140 mg pr. porsjon |
 |  | Faktor VIIIc-innhold\* | ≥ 70 IU pr. porsjon |
 | Granulocytter, aferese | Volum | < 500 ml |
-|  | Granulocyttinnhold | > 1 1010 granulocytter/porsjon |
+|  | Granulocyttinnhold | > 1 10^10 granulocytter/porsjon |
 
 > Vedlegg II endret ved [forskrift 26 okt 2012 nr. 991](forskrift/2012-10-26-991).
 

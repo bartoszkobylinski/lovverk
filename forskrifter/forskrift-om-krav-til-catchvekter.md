@@ -243,7 +243,7 @@ Alle merker og påskrifter skal være tydelige og utvetydige og de skal ikke kun
 
 ### § 22. Angivelse av måleverdi
 
-Med mindre annet er angitt i avsnitt II, skal skalaintervallet for en målt verdi være på formen 1 x 10n , 2 x 10n eller 5 x 10n , hvor n er et heltall eller null. Målenheten eller dens symbol skal vises nær tallverdien.
+Med mindre annet er angitt i avsnitt II, skal skalaintervallet for en målt verdi være på formen 1 x 10^n , 2 x 10^n eller 5 x 10^n , hvor n er et heltall eller null. Målenheten eller dens symbol skal vises nær tallverdien.
 
 Det skal benyttes målenheter og symboler som er i samsvar med bestemmelsene i forskrift om målenheter og måling.
 
@@ -317,7 +317,7 @@ Følgende nøyaktighetsklasser skal anvendes til følgende type veiing:
 
 Kategori X omfatter catchvekter som brukes til å kontrollere ferdigpakkede produkter framstilt i samsvar med kravene i [forskrift 16. juni 2021 nr. 2130 om krav til nettoinnhold i ferdigpakninger](forskrift/2021-06-16-2130).
 
-Nøyaktighetsklassene suppleres med en faktor (x) som kvantifiserer maksimalt tillatt standardavvik som angitt i tabell 5. Produsenten skal angi faktoren (x), der (x) skal være ≤ 2 og ha formen 1 x 10k , 2 x 10k eller 5 x 10k, hvor k er et negativt heltall eller null.
+Nøyaktighetsklassene suppleres med en faktor (x) som kvantifiserer maksimalt tillatt standardavvik som angitt i tabell 5. Produsenten skal angi faktoren (x), der (x) skal være ≤ 2 og ha formen 1 x 10^k , 2 x 10^k eller 5 x 10^k, hvor k er et negativt heltall eller null.
 
 > Endret ved forskrift [12 des 2024 nr. 3135](forskrift/2024-12-12-3135) (i kraft 1 jan 2025).
 

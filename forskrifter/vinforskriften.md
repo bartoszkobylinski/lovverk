@@ -2576,7 +2576,7 @@ Spesifikasjoner for kjemisk og mikrobiologisk renhet:
 | As | Under 2 ppm |
 | Koliformer totalt | Ingen |
 | *Salmonella* spp. | Ingen i en prøve på 25 g |
-| Aerobe bakterier totalt | Under 5 × 104 celler/g |
+| Aerobe bakterier totalt | Under 5 × 10^4 celler/g |
 
 Urease til behandling av vin skal produseres under tilsvarende forhold som den urease som Vitenskapskomiteen for næringsmidler avga uttalelse om 10. desember 1998.
 
@@ -2732,7 +2732,7 @@ Elektromembranbehandling («behandlingen») er en fysisk metode for ionekstraksj
 
 1. Anionmembranene må disponeres slik at det bare er anionene og særlig de organiske syrene i mosten og vinen, som ekstraheres.
 2. De bipolare membranene skal være ugjennomtrengelige for anioner og kationer fra most og vin.
-3. Vin som framstilles av most eller vin som er avsyrnet ved denne behandlingen, må inneholde minst 1 g.l-1 vinsyre.
+3. Vin som framstilles av most eller vin som er avsyrnet ved denne behandlingen, må inneholde minst 1 g.l^-1 vinsyre.
 4. Avsyrning ved membranbehandling kan ikke kombineres med syrning av vin.
 5. Behandlingen skal gjennomføres under ansvar av en ønolog eller kvalifisert tekniker.
 6. Behandlingen må angis i registeret nevnt i artikkel 185c nr. 2 i forordning [(EF) nr. 1234/2007](eu/32007r1234).
@@ -7744,15 +7744,15 @@ Liste over vindruesorter og deres synonymer som kan forekomme ved merking av vin
 
 |  | *Beskyttet opprinnelsesbetegnelse eller beskyttet geografisk betegnelse* | *Sortsnavn eller synonym for dette* | *Land som kan bruke sortsnavnet eller synonymene*[^(1)] |
 | --- | --- | --- | --- |
-| 1 | Alba (IT) | **Albarossa** | Italiao |
-| 2 | Alicante (ES) | **Alicante Bouschet** | **Hellaso, Italiao, Portugalo, Algeriao, Tunisiao, De forente statero, Kyproso**, Sør-Afrika, Kroatia<br>Merk: *Navnet «Alicante» kan ikke brukes alene som vinbetegnelse.* |
-| 3 |  | **Alicante Branco** | **Portugal**o |
-| 4 |  | **Alicante Henri Bouschet** | **Frankrikeo, Serbia og Montenegro** (6) |
-| 5 |  | **Alicante** | **Italia**o |
+| 1 | Alba (IT) | **Albarossa** | Italia^o |
+| 2 | Alicante (ES) | **Alicante Bouschet** | **Hellas^o, Italia^o, Portugal^o, Algeria^o, Tunisia^o, De forente stater^o, Kypros^o**, Sør-Afrika, Kroatia<br>Merk: *Navnet «Alicante» kan ikke brukes alene som vinbetegnelse.* |
+| 3 |  | **Alicante Branco** | **Portugal**^o |
+| 4 |  | **Alicante Henri Bouschet** | **Frankrike^o, Serbia og Montenegro** (6) |
+| 5 |  | **Alicante** | **Italia**^o |
 | 6 |  | Alikant Buse | Serbia og Montenegro (4) |
 | 7 | Avola (IT) | Nero d'Avola | Italia |
 | 8 | Bohotin (RO) | **Busuioacă de Bohotin** | **Romania** |
-| 9 | Borba (PT) | **Borba** | **Spania**o |
+| 9 | Borba (PT) | **Borba** | **Spania**^o |
 | 10 | Bourgogne (FR) | Blauburgunder | Den tidligere jugoslaviske republikken Makedonia (13-**20**-30), Østerrike (18-20), Canada (20-30), Chile (20-30), Italia (20-30), Sveits |
 | 11 |  | **Blauer Burgunder** | **Østerrike** (10-13), Serbia og Montenegro (**17**-30) |
 | 12 |  | **Blauer Frühburgunder** | **Tyskland** (24) |
@@ -7762,13 +7762,13 @@ Liste over vindruesorter og deres synonymer som kan forekomme ved merking av vin
 | 15 |  | **Burgundac beli** | **Serbia og Montenegro** (34) |
 | 15a |  | Burgundac bijeli | Kroatia |
 | 17 |  | **Burgundac crni** | **Serbia og Montenegro** (11-30), Kroatia |
-| 18 |  | **Burgundac sivi** | Kroatiao, **Serbia og Montenegro**o |
-| 19 |  | **Burgundec bel** | **Den tidligere jugoslaviske republikken Makedonia**o |
+| 18 |  | **Burgundac sivi** | Kroatiao, **Serbia og Montenegro**^o |
+| 19 |  | **Burgundec bel** | **Den tidligere jugoslaviske republikken Makedonia**^o |
 | 20 |  | **Burgundec crn** | **Den tidligere jugoslaviske republikken Makedonia** (10-13-30) |
-| 21 |  | **Burgundec siv** | **Den tidligere jugoslaviske republikken Makedonia**o |
-| 22 |  | **Early Burgundy** | **De forente stater**o |
+| 21 |  | **Burgundec siv** | **Den tidligere jugoslaviske republikken Makedonia**^o |
+| 22 |  | **Early Burgundy** | **De forente stater**^o |
 | 23 |  | Fehér Burgundi, Burgundi | Ungarn (31) |
-| 24 |  | Frühburgunder | Tyskland (12), **Nederland**o |
+| 24 |  | Frühburgunder | Tyskland (12), **Nederland**^o |
 | 25 |  | Grauburgunder | Tyskland, Bulgaria, Ungarno, Romania (26) |
 | 26 |  | Grauer Burgunder | Canada, Romania (25), Tyskland, **Østerrike** |
 | 27 |  | Grossburgunder | Romania (37, **14**, 40, 42) |
@@ -7777,7 +7777,7 @@ Liste over vindruesorter og deres synonymer som kan forekomme ved merking av vin
 | 30 |  | Spätburgunder | Den tidligere jugoslaviske republikken Makedonia (10-13-**20**), Serbia og Montenegro (11-**17**), Bulgaria (13), Canada (10-13), Chile, Ungarn (29), Moldovao, Romania (13), Italia (10-13), **Det forente kongerike**, Tyskland (**13**) |
 | 31 |  | Weißburgunder | Sør-Afrika (33), Canada, Chile (32), Ungarn (23), Tyskland (**32**, 33), Østerrike (**32**), Det forente kongerikeo, Italia |
 | 32 |  | **Weißer Burgunder** | **Tyskland** (31, 33), **Østerrike** (31), Chile (31), Slovenia, Italia |
-| 33 |  | **Weissburgunder** | Sør-Afrika (31), Tyskland (31, **32**), Det forente kongerike, Italia, **Sveits**o |
+| 33 |  | **Weissburgunder** | Sør-Afrika (31), Tyskland (31, **32**), Det forente kongerike, Italia, **Sveits**^o |
 | 34 |  | Weisser Burgunder | Serbia og Montenegro (**15**) |
 | 35 | Calabria (IT) | Calabrese | **Italia** |
 | 36 | Cotnari (RO) | **Grasă de Cotnari** | **Romania** |
@@ -7787,16 +7787,16 @@ Liste over vindruesorter og deres synonymer som kan forekomme ved merking av vin
 | 40 |  | **Frankovka modrá** | **Slovakia** (39) |
 | 41 |  | **Kékfrankos** | Ungarn, Romania (37, **14**, 27, 39) |
 | 42 | Friuli (IT) | Friulano | Italia |
-| 43 | Graciosa (PT) | **Graciosa** | **Portugal**o |
+| 43 | Graciosa (PT) | **Graciosa** | **Portugal**^o |
 | 44 | Meлник (BU)<br>*Melnik* | **Meлник**<br>*Melnik* | **Bulgaria** |
-| 45 | Montepulciano (IT) | **Montepulciano** | **Italia**o |
-| 46 | Moravské (CZ) | Cabernet Moravia | **Den tsjekkiske republikk**o |
-| 47 |  | Moravia dulce | **Spania**o |
-| 48 |  | Moravia agria | **Spania**o |
-| 49 |  | **Muškat moravský** | **Den tsjekkiske republikko, Slovakia** |
+| 45 | Montepulciano (IT) | **Montepulciano** | **Italia**^o |
+| 46 | Moravské (CZ) | Cabernet Moravia | **Den tsjekkiske republikk**^o |
+| 47 |  | Moravia dulce | **Spania**^o |
+| 48 |  | Moravia agria | **Spania**^o |
+| 49 |  | **Muškat moravský** | **Den tsjekkiske republikk^o, Slovakia** |
 | 50 | Odobești (RO) | **Galbenă de Odobești** | **Romania** |
-| 51 | Porto (PT) | **Portoghese** | **Italia**o |
-| 52 | Rioja (ES) | **Torrontés riojano** | **Argentina**o |
+| 51 | Porto (PT) | **Portoghese** | **Italia**^o |
+| 52 | Rioja (ES) | **Torrontés riojano** | **Argentina**^o |
 | 53 | Sardegna (IT) | Barbera Sarda | Italia |
 | 54 | Sciacca (IT) | Sciaccarello | Frankrike |
 | 55 | Teran (SI) | Teran | Kroatia[^(2)] |
@@ -7820,25 +7820,25 @@ Liste over vindruesorter og deres synonymer som kan forekomme ved merking av vin
 
 |  | *Beskyttet opprinnelses-*<br>*betegnelse eller beskyttet geografisk betegnelse* | *Sortsnavn eller synonym for dette* | *Land som kan bruke sortsnavnet eller synonymene*[^(1)] |
 | --- | --- | --- | --- |
-| 1 | Mount Athos – Agioritikos (GR) | **Agiorgitiko** | **Hellas**, Kyproso |
-| 2 | Aglianico del Taburno (IT) | **Aglianico** | **Italiao, Hellaso, Maltao, De forente stater** |
+| 1 | Mount Athos – Agioritikos (GR) | **Agiorgitiko** | **Hellas**, Kypros^o |
+| 2 | Aglianico del Taburno (IT) | **Aglianico** | **Italia^o, Hellas^o, Malta^o, De forente stater** |
 | 2a | Aglianico del Taburno | Aglianico crni | Kroatia |
 |  | Aglianico del Vulture (IT) | **Aglianicone** | **Italia** |
 | 4 | Aleatico di Gradoli (IT)<br>Aleatico di Puglia (IT) | **Aleatico** | **Italia, Australia, De forente stater** |
 | 5 | Ansonica Costa dell'Argentario (IT) | **Ansonica** | **Italia, Australia** |
-| 6 | Conca de Barbera (ES) | **Barbera Bianca** | **Italia**o |
-| 7 |  | **Barbera** | **Sør-Afrikao, Argentinao, Australiao, Kroatiao, Mexicoo, Sloveniao, Uruguayo, De forente statero, Hellaso, Italiao, Maltao** |
-| 8 |  | **Barbera Sarda** | **Italia**o |
-| 9 | Malvasia di Castelnuovo Don Bosco (IT)<br>Bosco Eliceo (IT) | **Bosco** | **Italia**o |
+| 6 | Conca de Barbera (ES) | **Barbera Bianca** | **Italia**^o |
+| 7 |  | **Barbera** | **Sør-Afrika^o, Argentina^o, Australia^o, Kroatia^o, Mexico^o, Slovenia^o, Uruguay^o, De forente stater^o, Hellas^o, Italia^o, Malta^o** |
+| 8 |  | **Barbera Sarda** | **Italia**^o |
+| 9 | Malvasia di Castelnuovo Don Bosco (IT)<br>Bosco Eliceo (IT) | **Bosco** | **Italia**^o |
 | 10 | Brachetto d'Acqui (IT) | **Brachetto** | **Italia, Australia** |
-| 11 | Etyek-Buda (HU) | **Budai** | **Ungarn**o |
+| 11 | Etyek-Buda (HU) | **Budai** | **Ungarn**^o |
 | 12 | Cesanese del Piglio (IT)<br>Cesanese di Olevano Romano (IT)<br>Cesanese di Affile (IT) | **Cesanese** | **Italia, Australia** |
 | 13 | Cortese di Gavi (IT)<br>Cortese dell'Alto Monferrato (IT) | **Cortese** | **Italia, Australia, De forente stater** |
 | 14 | Duna (HU) | **Duna gyöngye** | **Ungarn** |
 | 15 | Dunajskostredský (SK) | **Dunaj** | **Slovakia** |
 | 16 | Côte de Duras (FR) | **Durasa** | **Italia** |
-| 17 | Korinthos-Korinthiakos (GR) | **Corinto Nero** | **Italia**o |
-| 18 |  | **Korinthiaki** | **Hellas**o |
+| 17 | Korinthos-Korinthiakos (GR) | **Corinto Nero** | **Italia**^o |
+| 18 |  | **Korinthiaki** | **Hellas**^o |
 | 19 | Fiano di Avellino (IT) | **Fiano** | **Italia, Australia, De forente stater** |
 | 20 | Fortana del Taro (IT) | **Fortana** | **Italia, Australia** |
 | 21 | Freisa d'Asti (IT)<br>Freisa di Chieri (IT) | **Freisa** | **Italia, Australia, De forente stater** |
@@ -7860,24 +7860,24 @@ Liste over vindruesorter og deres synonymer som kan forekomme ved merking av vin
 | 37 | Primitivo di Manduria | **Primitivo** | **Italia, Australia, De forente stater, Kroatia** |
 | 38 | Rheingau (DE) | **Rajnai rizling** | **Ungarn (41)** |
 | 39 | Rheinhessen (DE) | Rajnski rizling | Serbia og Montenegro (40-41-**46**), Kroatia |
-| 40 |  | Renski rizling | Serbia og Montenegro (39-43-**46**), **Slovenia**o (45) |
+| 40 |  | Renski rizling | Serbia og Montenegro (39-43-**46**), **Slovenia**^o (45) |
 | 41 |  | Rheinriesling | Bulgariao, Østerrike, Tyskland (43), Ungarn (**38**), Den tsjekkiske republikk (**49**), Italia (43), Hellas, Portugal, Slovenia |
-| 42 |  | Rhine Riesling | Sør-Afrikao, Australiao, Chile (44), Moldovao, New Zealando, **Kypros, Ungarn**o |
+| 42 |  | Rhine Riesling | Sør-Afrikao, Australiao, Chile (44), Moldovao, New Zealando, **Kypros, Ungarn**^o |
 | 43 |  | Riesling renano | Tyskland (41), Serbia og Montenegro (39-40-**46**), **Italia** (41) |
-| 44 |  | Riesling Renano | Chile (42), **Malta**o |
+| 44 |  | Riesling Renano | Chile (42), **Malta**^o |
 | 45 |  | Radgonska ranina | **Slovenia, Kroatia** |
 | 46 |  | **Rizling rajnski** | **Serbia og Montenegro** (39-40-43) |
-| 47 |  | **Rizling Rajnski** | **Den tidligere jugoslaviske republikken Makedoniao, Kroatiao** |
-| 48 |  | **Rizling rýnsky** | **Slovakia**o |
+| 47 |  | **Rizling Rajnski** | **Den tidligere jugoslaviske republikken Makedoniao, Kroatia^o** |
+| 48 |  | **Rizling rýnsky** | **Slovakia**^o |
 | 49 |  | **Ryzlink rýnský** | **Den tsjekkiske republikk** (41) |
 | 50 | Rossese di Dolceacqua (IT) | **Rossese** | **Italia, Australia** |
 | 51 | Sangiovese di Romagna (IT) | **Sangiovese** | **Italia, Australia, De forente stater, Kroatia** |
 | 52 | Štajerska Slovenija (SI) | Štajerska belina | Slovenia, Kroatia |
 | 52a | Štajerska Slovenija (SI) | Štajerka | Kroatia |
 | 53 | Teroldego Rotaliano (IT) | Teroldego | **Italia, Australia, De forente stater** |
-| 54 | Vinho Verde (PT) | **Verdea** | **Italia**o |
+| 54 | Vinho Verde (PT) | **Verdea** | **Italia**^o |
 | 55 |  | **Verdeca** | **Italia** |
-| 56 |  | **Verdese** | **Italia**o |
+| 56 |  | **Verdese** | **Italia**^o |
 | 57 | Verdicchio dei Castelli di Jesi (IT)<br>Verdicchio di Matelica (IT) | **Verdicchio** | **Italia, Australia** |
 | 58 | Vermentino di Gallura (IT)<br>Vermentino di Sardegna (IT) | **Vermentino** | **Italia, Australia, De forente stater, Kroatia** |
 | 59 | Vernaccia di San Gimignano (IT)<br>Vernaccia di Oristano (IT)<br>Vernaccia di Serrapetrona (IT) | **Vernaccia** | **Italia, Australia** |
@@ -9943,7 +9943,7 @@ Krav til urease
    | As | Under 2 ppm |
    | Koliformer i alt | Ingen |
    | *Salmonella* spp. | Ingen i en prøve på 25 g |
-   | Aerobe bakterier i alt | Under 5 × 104 bakterier/g |
+   | Aerobe bakterier i alt | Under 5 × 10^4 bakterier/g |
 
    Urease til behandling av vin skal framstilles under tilsvarende forhold som den ureasen som Vitenskapskomiteen for næringsmidler avga uttalelse om («Opinion on the use of urease prepared from *Lactobacillus fermentum* in wine production») 10. desember 1998.
 

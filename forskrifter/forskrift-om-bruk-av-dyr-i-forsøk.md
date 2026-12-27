@@ -1007,7 +1007,7 @@ Den korteste siden skal være minst 1,5 ganger dyrets mankehøyde i stangmål. H
 | *Mankehøyde<br>(m)* | *Minste gulvareal per dyr<br>(m2 /dyr)* |  |  | *Minste høyde i oppholdsenhet<br>(m)* |
 | --- | --- | --- | --- | --- |
 |  | *For hvert dyr oppstallet enkeltvis eller i grupper på opp til 3 dyr* | *For hvert dyr holdt i grupper på 4 dyr eller flere* | *Føllingsboks/hoppe med føll* |  |
-| 1,00 til 1,40<br>fra 1,40 til 1,60<br>over 1,60 | 9,0<br>12,0<br>16,0 | 6,0<br>9,0<br>(2 x MH)2  [^\*] | 16<br>20<br>20 | 3,00<br>3,00<br>3,00 |
+| 1,00 til 1,40<br>fra 1,40 til 1,60<br>over 1,60 | 9,0<br>12,0<br>16,0 | 6,0<br>9,0<br>(2 x MH)^2  [^\*] | 16<br>20<br>20 | 3,00<br>3,00<br>3,00 |
 
 \* For å sikre tilstrekkelig plass skal tilgjengelig areal for hvert enkelt dyr beregnes ut fra mankehøyden (MH – stangmål).
 

@@ -356,7 +356,7 @@ Variasjonskoeffisienten (CV) ved gjentatt analyse av et referansemateriale eller
 
 $$CV=2^{(1-0{,}5 \\log C)}$$
 
-der C er massefraksjonen uttrykt som en potens av 10 (f.eks. 1 mg/g = 10–3). For massefraksjoner under 120 µg/kg gir Horwitz' ligning uakseptabelt høye verdier. Den høyeste tillatte variasjonskoeffisienten skal derfor ikke overstige verdiene angitt i tabell 2.
+der C er massefraksjonen uttrykt som en potens av 10 (f.eks. 1 mg/g = 10^–3). For massefraksjoner under 120 µg/kg gir Horwitz' ligning uakseptabelt høye verdier. Den høyeste tillatte variasjonskoeffisienten skal derfor ikke overstige verdiene angitt i tabell 2.
 
 Tabell 2
 Akseptabel variasjonskoeffisient
@@ -450,7 +450,7 @@ Et system av identifikasjonspunkter skal brukes til å velge egnede innsamlingsm
    | LC-MS | LC | n (MS) | 1 + n |
    | GC- eller LC-MS/MS | GC eller LC | 1 morion + 2 datterioner | 1 + 1 + 2 × 1,5 = 5 |
    | GC- eller LC-MS/MS | GC eller LC | 2 morioner + 2 datterioner | 1 + 2 + 2 × 1,5 = 6 |
-   | GC- eller LC-MS3 | GC eller LC | 1 morion + 1 MS2-datterion + 1 MS3-produkt | 1 + 1 + 1,5 + 1,5 = 5 |
+   | GC- eller LC-MS3 | GC eller LC | 1 morion + 1 MS^2-datterion + 1 MS^3-produkt | 1 + 1 + 1,5 + 1,5 = 5 |
    | GC- eller LC-HRMS | GC eller LC | n | 1 + n × 1,5 |
    | GC- eller LC-HRMS/MS | GC eller LC | 1 morion (< ± 0,5 Da-masseintervall) + 1 datterion | 1 + 1 + 2,5 = 4,5 |
    | GC- eller LC-HRMS og HRMS/MS | GC eller LC | 1 fullskann-ion + 1 HRMS-datterion[^a] | 1 + 1,5 + 2,5 = 5 |

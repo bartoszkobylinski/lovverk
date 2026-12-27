@@ -7825,7 +7825,7 @@ Følgende krav gjelder ved anvendelse av tabellene:
       - Alle rom som brukes til last (herunder lastoljetanker), og sjakter og luker til slike rom, unntatt spesiallasterom.
    9. Arbeidsrom (høy risiko):
 
-      - Bysser, penterier som inneholder kokeapparater, malings- og lamperom, skap og lagerrom med areal på 4 m 2 eller mer, rom til oppbevaring av brannfarlige væsker, badstuer samt andre verksteder enn dem som er en del av maskinrom.
+      - Bysser, penterier som inneholder kokeapparater, malings- og lamperom, skap og lagerrom med areal på 4 m ^2 eller mer, rom til oppbevaring av brannfarlige væsker, badstuer samt andre verksteder enn dem som er en del av maskinrom.
    10. Åpent dekk:
 
        - Åpne plasser på dekk og innelukkede promenadedekk uten brannrisiko. Utendørs områder (dekksareal utenfor overbygninger og dekkshus).

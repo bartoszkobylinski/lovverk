@@ -757,11 +757,11 @@ Regler som er gitt eller godkjent med hjemmel i § 2 i Særskilte sjøveisregler
 
    1. Lanternenes minimum lysstyrke skal beregnes etter følgende formel:
 
-      I = 3,43 x 106 x T x D2 x K-D hvor
+      I = 3,43 x 10^6 x T x D^2 x K^-D hvor
 
       I er lysstyrke i candela under drift,
 
-      T er terskelfaktor 2 x 10-7 lux,
+      T er terskelfaktor 2 x 10^-7 lux,
 
       D er foreskrevet lysvidde i nautiske mil,
 
@@ -873,7 +873,7 @@ Regler som er gitt eller godkjent med hjemmel i § 2 i Særskilte sjøveisregler
 
       En fløyte som er installert på et fartøy, skal i den retning hvor styrken er størst, og på en avstand av 1 meter fra den, gi et lydtrykknivå i minst et 1/3 oktavbånd innenfor frekvensområdet 180-700 Hz ( ± 1%) for et fartøy på 20 meters lengde eller mer, eller 180-2100 Hz (± 1%) for et fartøy på under 20 meters lengde, og som minst svarer til det trykk som er gitt i tabellen nedenfor:
 
-      | *Fartøyets lengde i meter* | *1/3 oktavbåndnivå<br>ved 1 meter i dB<br>med referanseverdi<br>2 X 10-5 N/m2* | *Rekkevidden av<br>hørbarheten i<br>nautiske mil* |
+      | *Fartøyets lengde i meter* | *1/3 oktavbåndnivå<br>ved 1 meter i dB<br>med referanseverdi<br>2 X 10^-5 N/m2* | *Rekkevidden av<br>hørbarheten i<br>nautiske mil* |
       | --- | --- | --- |
       | 200 eller mer | 143 | 2 |
       | 75 men mindre enn 200 | 138 | 1,5 |

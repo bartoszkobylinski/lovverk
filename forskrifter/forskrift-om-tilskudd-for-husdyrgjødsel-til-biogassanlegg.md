@@ -42,7 +42,7 @@ Foretaket må følge krav om gjødslingsplan etter [§ 26](forskrift/2025-01-29-
 
 ## § 4. Beregning av tilskudd
 
-Tilskudd gis med maksimalt 833 kroner per tonn levert husdyrgjødsel. Tilskuddssatsen avtar med minkende andel tørrstoff i gjødselen ved at maksimalsatsen multipliseres med (2x-x2), der x er andelen tørrstoff i gjødselen og angis som et tall mellom 0 og 1. For gjødsel med kun tørrstoff er x lik 1, som gir (2x-x2) = 1 og 833 kroner i tilskudd per tonn husdyrgjødsel.
+Tilskudd gis med maksimalt 833 kroner per tonn levert husdyrgjødsel. Tilskuddssatsen avtar med minkende andel tørrstoff i gjødselen ved at maksimalsatsen multipliseres med (2x-x^2), der x er andelen tørrstoff i gjødselen og angis som et tall mellom 0 og 1. For gjødsel med kun tørrstoff er x lik 1, som gir (2x-x^2) = 1 og 833 kroner i tilskudd per tonn husdyrgjødsel.
 
 Der foretaket benytter eget biogassanlegg, kan tilskudd utmåles direkte ut fra foretakets dyretall såfremt all husdyrgjødsel benyttes i anlegget. Satsen for de ulike dyreslagene er:
 

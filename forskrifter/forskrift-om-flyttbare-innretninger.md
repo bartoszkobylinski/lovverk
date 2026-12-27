@@ -230,7 +230,7 @@ Innretningen skal være slik konstruert at den kan tåle de vær- og vindforhold
 
 1.2.
 
-Ved dimensjonering av bærende konstruksjoner skal det som minimum benyttes samtidige miljølaster med årlig sannsynlighet på 10-2 for bølger og vind og årlig sannsynlighet på 10-1 for strøm. Som alternativ til lastkombinasjon med gitt sannsynlighet kan det brukes respons med samme sannsynlighet.
+Ved dimensjonering av bærende konstruksjoner skal det som minimum benyttes samtidige miljølaster med årlig sannsynlighet på 10^-2 for bølger og vind og årlig sannsynlighet på 10^-1 for strøm. Som alternativ til lastkombinasjon med gitt sannsynlighet kan det brukes respons med samme sannsynlighet.
 
 2\.
 
@@ -510,11 +510,11 @@ Det skal ved hjelp av modellforsøk eller beregninger bevises at innretningens n
 
 Oppjekkbare innretninger.
 
-I oppjekket tilstand skal avstanden mellom underste dekk og høyeste bølgetopp være positiv ved høyeste bølge med en årlig sannsynlighet på 10-4 med sesongjustering. Utregningen av høyeste beregningsbølge skal baseres på maksimal vannstand. Miljøeffektene skal kombineres i henhold til tabellen under:
+I oppjekket tilstand skal avstanden mellom underste dekk og høyeste bølgetopp være positiv ved høyeste bølge med en årlig sannsynlighet på 10^-4 med sesongjustering. Utregningen av høyeste beregningsbølge skal baseres på maksimal vannstand. Miljøeffektene skal kombineres i henhold til tabellen under:
 
 |  | *Vind* | *Bølger* | *Strøm* | *Vannstand*[^\*] |
 | --- | --- | --- | --- | --- |
-| Kombinering av miljøeffekter iht. [§ 10](forskrift/1987-09-04-856/§10).1.2.<br>(Returperiode). | 10-4 | 10-4 | 10-1 | 10-2 |
+| Kombinering av miljøeffekter iht. [§ 10](forskrift/1987-09-04-856/§10).1.2.<br>(Returperiode). | 10^-4 | 10^-4 | 10^-1 | 10^-2 |
 
 \* Maksimal vannstand (maks stormflo og høyeste astronomiske tidevann).
 

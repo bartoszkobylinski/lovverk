@@ -1413,10 +1413,10 @@ Metodens ytelsesegenskaper for urea målt ved λ = 420 nm i alle materialer
 |  | *MAT 2* | *MAT 5* | *MAT 3* | *MAT 4* | *MAT 6* |
 | --- | --- | --- | --- | --- | --- |
 |  | *Sau* | *Storfe* | *Sau* | *Sau* | *Storfe* |
-| Målmassefraksjon (mg kg-1) | 3 000 | 5 000 | 7 001 | 9 036 | 11 000 |
-| Gjennomsnittlig massefraksjoner (mg kg-1) | 4 241 | 6 993 | 7 830 | 9 962 | 12 071 |
-| Standardavvik for reproduserbarhet, sR (mg kg-1) | 1 141 | 1 303 | 985 | 994 | 1 711 |
-| Standardavvik for repeterbarhet, sr (mg kg-1) | 723 | 601 | 549 | 712 | 737 |
+| Målmassefraksjon (mg kg^-1) | 3 000 | 5 000 | 7 001 | 9 036 | 11 000 |
+| Gjennomsnittlig massefraksjoner (mg kg^-1) | 4 241 | 6 993 | 7 830 | 9 962 | 12 071 |
+| Standardavvik for reproduserbarhet, sR (mg kg^-1) | 1 141 | 1 303 | 985 | 994 | 1 711 |
+| Standardavvik for repeterbarhet, sr (mg kg^-1) | 723 | 601 | 549 | 712 | 737 |
 | Relativt standardavvik for reproduserbarhet RSDR (%) | 27 | 19 | 13 | 10 | 14 |
 | Relativt standardavvik for repeterbarhet RSDr (%) | 17 | 9 | 7 | 7 | 6 |
 | Reproduserbarhetsgrense*, R*<br>[R = 2,8 × sR] | 3 195 | 3 649 | 2 759 | 2 784 | 4 790 |
@@ -1429,10 +1429,10 @@ Metodens ytelsesegenskaper for urea målt ved λ = 435 nm i alle materialer
 |  | *MAT 2* | *MAT 5* | *MAT 3* | *MAT 4* | *MAT 6* |
 | --- | --- | --- | --- | --- | --- |
 |  | *Sau* | *Storfe* | *Sau* | *Sau* | *Storfe* |
-| Målmassefraksjon (mg kg-1) | 3 000 | 5 000 | 7 001 | 9 036 | 11 000 |
-| Gjennomsnittlig massefraksjoner (mg kg-1) | 4 101 | 6 467 | 7 890 | 10 062 | 11 642 |
-| Standardavvik for reproduserbarhet, sR (mg kg-1) | 706 | 1 194 | 675 | 745 | 1 378 |
-| Standardavvik for repeterbarhet, sr (mg kg-1) | 570 | 628 | 613 | 196 | 167 |
+| Målmassefraksjon (mg kg^-1) | 3 000 | 5 000 | 7 001 | 9 036 | 11 000 |
+| Gjennomsnittlig massefraksjoner (mg kg^-1) | 4 101 | 6 467 | 7 890 | 10 062 | 11 642 |
+| Standardavvik for reproduserbarhet, sR (mg kg^-1) | 706 | 1 194 | 675 | 745 | 1 378 |
+| Standardavvik for repeterbarhet, sr (mg kg^-1) | 570 | 628 | 613 | 196 | 167 |
 | Relativt standardavvik for<br>reproduserbarhet RSDr (%) | 17 | 18 | 9 | 7 | 12 |
 | Relativt standardavvik for repeterbarhet RSDr (%) | 14 | 10 | 8 | 2 | 1 |
 | Reproduserbarhetsgrense*, R*<br>[R = 2,8 × sR] | 1977 | 3344 | 1889 | 2087 | 3859 |
@@ -6301,7 +6301,7 @@ Laboratorier som bruker screeningmetoder til rutinekontroll av prøver, skal ha 
 
 Lavt måleområde og lave kvantifiseringsgrenser
 
-Noen PCDD-/PCDF-forbindelser er ekstremt giftige, og de påviselige mengdene skal derfor ligge i øvre femtogramområde (10–15 g). For de fleste PCB-forbindelsene er det tilstrekkelig med en kvantifiseringsgrense i nanogram-området (10–9 g). Ved måling av de mer giftige dioksinlignende PCB-forbindelsene (særlig non-orto-substituerte forbindelser) skal nedre del av måleområdet nå de lave pikogram-nivåene (10–12 g). For alle andre PCB-forbindelser er det tilstrekkelig med en kvantifiseringsgrense i nanogram-området (10–9 g).
+Noen PCDD-/PCDF-forbindelser er ekstremt giftige, og de påviselige mengdene skal derfor ligge i øvre femtogramområde (10^–15 g). For de fleste PCB-forbindelsene er det tilstrekkelig med en kvantifiseringsgrense i nanogram-området (10^–9 g). Ved måling av de mer giftige dioksinlignende PCB-forbindelsene (særlig non-orto-substituerte forbindelser) skal nedre del av måleområdet nå de lave pikogram-nivåene (10^–12 g). For alle andre PCB-forbindelser er det tilstrekkelig med en kvantifiseringsgrense i nanogram-området (10^–9 g).
 
 5.2.
 
@@ -7085,7 +7085,7 @@ Alle trinn skal utføres i en skilletrakt av glass med konisk bunn på 250 ml so
 
 - En porsjon på 10 g (med en nøyaktighet på 0,01 g) av den malte delprøven overføres til skilletrakten og gjennomgår først en enkelt sedimentering med TCE som beskrevet i nr. 2.1.3.4.3, herunder oppsamling av bunnfallet på et filterpapir plassert i en trakt. Dette bunnfallet kan brukes slik som det som er framstilt i henhold til nr. 2.1.3.4.3.
 - Den lille mengden TCE som helles ut sammen med bunnfallet, overføres til en målesylinder. Ved å åpne stoppekranen i skilletrakten må målesylinderen fylles ytterligere til det oppnås 30 ml TCE. Når denne mengden er oppnådd, skal stoppekranen stenges.
-- Denne oppsamlede mengden TCE erstattes ved å tilføye 30 ml petroleumseter med kokepunkt 40–60 °C i skilletrakten. Innholdet i skilletrakten blandes grundig for å oppnå en blanding med 30 % PE og 70 % TCE (med en tetthet på ca. 1,26 g/cm3-3). La materialet hvile i 10 minutter. To nye fraksjoner vil utskilles: et andre bunnfall og et endelig flytende materiale (< 1,26 g.cm-3). Det andre bunnfallet samles opp i en petriskål (eller på et filterpapir plassert i en trakt) ved å åpne stoppekranen til bare litt løsningsmiddelblanding og det endelige flytende materialet er igjen i skilletrakten. Den gjenværende væsken og det endelige flytende materialet samles opp hver for seg på et filterpapir plassert i en trakt. Veggen i skilletrakten skal skylles med en skvett PE for å samle alt materialet fra det endelige flytende materialet. Det endelige flytende materialet skal få tørke. Til slutt siktes bunnfallet med en maskevidde på 0,25 mm og begge fraksjonene undersøkes for påvisning av bestanddeler av virvelløse landdyr, med mindre sikting anes som unødvendig.
+- Denne oppsamlede mengden TCE erstattes ved å tilføye 30 ml petroleumseter med kokepunkt 40–60 °C i skilletrakten. Innholdet i skilletrakten blandes grundig for å oppnå en blanding med 30 % PE og 70 % TCE (med en tetthet på ca. 1,26 g/cm3^-3). La materialet hvile i 10 minutter. To nye fraksjoner vil utskilles: et andre bunnfall og et endelig flytende materiale (< 1,26 g.cm^-3). Det andre bunnfallet samles opp i en petriskål (eller på et filterpapir plassert i en trakt) ved å åpne stoppekranen til bare litt løsningsmiddelblanding og det endelige flytende materialet er igjen i skilletrakten. Den gjenværende væsken og det endelige flytende materialet samles opp hver for seg på et filterpapir plassert i en trakt. Veggen i skilletrakten skal skylles med en skvett PE for å samle alt materialet fra det endelige flytende materialet. Det endelige flytende materialet skal få tørke. Til slutt siktes bunnfallet med en maskevidde på 0,25 mm og begge fraksjonene undersøkes for påvisning av bestanddeler av virvelløse landdyr, med mindre sikting anes som unødvendig.
 
 2.1.4.*Mikroskopundersøkelse*
 
@@ -7224,7 +7224,7 @@ Bare Master Mix-løsninger som ikke inneholder reagenser som kan føre til feil 
 
 2.2.2.1.2.3.2.*Blekemiddel (løsning av natriumhypokloritt med 0,15 % aktivt klor)*
 
-2.2.2.1.2.3.3.*Ikke-etsende reagenser for dekontaminering av kostbare enheter som analysevekter (f.eks. DNA EraseTM fra MP Biomedicals)*
+2.2.2.1.2.3.3.*Ikke-etsende reagenser for dekontaminering av kostbare enheter som analysevekter (f.eks. DNA Erase^TM fra MP Biomedicals)*
 
 2.2.2.2.*Utstyr*
 

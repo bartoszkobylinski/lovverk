@@ -2983,9 +2983,9 @@ Infeksiøs bovin rhinotrakeitt/infeksiøs pustuløs vulvovaginitt
 
 |  | Metoder: |
 | --- | --- |
-| Uvaksinert storfe | BoHV-1 I-ELISAa |
-|  | gB B-ELISAb |
-| Storfe vaksinert med en deletert gE-vaksine | gE B-ELISAc |
+| Uvaksinert storfe | BoHV-1 I-ELISA^a |
+|  | gB B-ELISA^b |
+| Storfe vaksinert med en deletert gE-vaksine | gE B-ELISA^c |
 | a Enzymmerket antistoffprøve (ELISA) for påvisning av antistoffer mot helvirus av BoHV-1. |  |
 | b ELISA for påvisning av antistoffer mot BoHV-1-gB-protein. Denne metoden kan også brukes når det henvises til tester for påvisning av antistoffer mot BoHV-1-helvirus. |  |
 | c ELISA for påvisning av antistoffer mot BoHV-1-gE-protein. |  |
@@ -3012,8 +3012,8 @@ Infeksjon med pseudorabiesvirus
 
 |  | Metoder: |
 | --- | --- |
-| Svin | Pseudorabiesvirus (ADV) ELISAa |
-| Svin som er yngre enn 4 måneder og avkom av mordyr vaksinert med en deletert gE-vaksine | gE ELISAb |
+| Svin | Pseudorabiesvirus (ADV) ELISA^a |
+| Svin som er yngre enn 4 måneder og avkom av mordyr vaksinert med en deletert gE-vaksine | gE ELISA^b |
 | a ELISA for påvisning av antistoffer mot helvirus av ADV, ADV-gB-protein eller ADV-gD-protein. For partikontroll av ADV-gB-testsett og ADV-gD-testsett eller ADV (helvirus)-testsett skal EF-referanseserum ADV 1, eller understandarder, gi et positivt resultat ved en fortynning på 1:2. |  |
 | b ELISA for påvisning av antistoffer mot ADV-gE-protein. For partikontroll skal EF-referanseserum ADV 1, eller understandarder, gi et positivt resultat ved en fortynning på 1:8. |  |
 

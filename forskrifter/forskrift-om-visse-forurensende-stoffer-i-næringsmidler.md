@@ -331,7 +331,7 @@ Henvisninger til den opphevede forordningen skal forstås som henvisninger til d
 5. 1\. september 2022 når det de gjelder grenseverdiene for tropanalkaloider fastsatt i nr. 2.2.2–2.2.9 i vedlegg I.
 6. 1\. januar 2023 når det gjelder grenseverdiene for okratoksin A fastsatt i nr. 1.2 i vedlegg I.
 7. 1\. januar 2023 når det gjelder grenseverdiene for hydrogencyanid fastsatt i nr. 2.3 i vedlegg I.
-8. 1\. januar 2023 når det gjelder grenseverdiene for summen av Δ9-THC og Δ9-THCA fastsatt i nr. 2.6 i vedlegg I.
+8. 1\. januar 2023 når det gjelder grenseverdiene for summen av Δ^9-THC og Δ^9-THCA fastsatt i nr. 2.6 i vedlegg I.
 9. 1\. januar 2023 når det gjelder grenseverdiene for summen av dioksiner og for summen av dioksiner og DL-PCB fastsatt i nr. 4.1.1, 4.1.2, 4.1.11 og 4.1.12 i vedlegg I.
 10. 1\. januar 2023 når det gjelder grenseverdiene for summen av perfluoralkylstoffer fastsatt i nr. 4.2 i vedlegg I.
 11. 26\. mars 2023 når det gjelder grenseverdiene for arsen fastsatt i nr. 3.4 i vedlegg I.
@@ -598,9 +598,9 @@ Grenseverdier for visse forurensende stoffer i næringsmidler[^1]
 | 2.5.1 | Hele, malte eller knuste valmuefrø som bringes i omsetning til sluttforbrukeren | 20 |  |
 | 2.5.2 | Bakervarer som inneholder valmuefrø eller foredlede produkter av valmuefrø | 1,50 | Bakervarer omfatter også melbaserte spiseferdige snacks.<br>Med «foredlede produkter av valmuefrø» menes produkter som inneholder minst 80 % valmuefrøprodukter.<br>Den driftsansvarlige for næringsmiddelforetaket som leverer valmuefrøene til den driftsansvarlige for næringsmiddelforetaket som produserer bakervarene, skal framlegge informasjonen som er nødvendig for at produsenten av bakervarene kan bringe i omsetning produkter som overholder grenseverdien. Dersom det er relevant, skal denne informasjonen omfatte analysedata. |
 
-| 2.6 | *Delta-9-tetrahydrocannabinol-ekvivalenter (Δ9-THC-ekvivalenter)* | *Øvre gren­se­verdi (mg/<br>kg)* | *Merknader* |
+| 2.6 | *Delta-9-tetrahydrocannabinol-ekvivalenter (Δ^9-THC-ekvivalenter)* | *Øvre gren­se­verdi (mg/<br>kg)* | *Merknader* |
 | --- | --- | --- | --- |
-|  |  |  | For delta-9-tetrahydrocannabinol-ekvivalenter (Δ9-THC-ekvivalenter) viser grenseverdiene til nedre konsentrasjoner som beregnes ved å anta at alle verdier som ligger under grensen for mengdebestemmelse, er null.<br>Grenseverdien viser til summen av delta-9-tetrahydrocannabinol (Δ9-THC) og delta-9-tetrahydrocannabinolsyre (Δ9-THCA) uttrykt som Δ9-THC.<br>Det brukes en faktor på 0,877 på innholdet av Δ9-THCA, og grenseverdien viser til summen av Δ9-THC + 0,877 × Δ9-THCA (ved separat bestemmelse og mengdebestemmelse av Δ9-THC og Δ9-THCA). |
+|  |  |  | For delta-9-tetrahydrocannabinol-ekvivalenter (Δ9-THC-ekvivalenter) viser grenseverdiene til nedre konsentrasjoner som beregnes ved å anta at alle verdier som ligger under grensen for mengdebestemmelse, er null.<br>Grenseverdien viser til summen av delta-9-tetrahydrocannabinol (Δ^9-THC) og delta-9-tetrahydrocannabinolsyre (Δ^9-THCA) uttrykt som Δ^9-THC.<br>Det brukes en faktor på 0,877 på innholdet av Δ^9-THCA, og grenseverdien viser til summen av Δ^9-THC + 0,877 × Δ^9-THCA (ved separat bestemmelse og mengdebestemmelse av Δ^9-THC og Δ^9-THCA). |
 | 2.6.1 | Hampefrø | 3,0 |  |
 | 2.6.2 | Malte hampefrø, (delvis) avfettede hampefrø og andre foredlede produkter av hampefrø, unntatt produkter oppført i nr. 2.6.3 | 3,0 | Foredlede produkter av hampefrø er produkter som er foredlet utelukkende av hampefrø. |
 | 2.6.3 | Hampefrøolje | 7,5 |  |
@@ -779,7 +779,7 @@ Grenseverdier for visse forurensende stoffer i næringsmidler[^1]
 
 | 3.4 | *Arsen* | *Øvre gren­se­verdi (mg/<br>kg)* | *Merknader* |
 | --- | --- | --- | --- |
-| ►**M10** |  | Uorganisk arsen (sum­men av As(III) og As(V)) | Grenseverdien for uorganisk arsen gjelder for produkter oppført i nr. 3.4.1-3.4.8.<br>◄**M10** |
+| ►**M10** |  | Uorganisk arsen (sum­men av As^{(III)} og As^{(V)}) | Grenseverdien for uorganisk arsen gjelder for produkter oppført i nr. 3.4.1-3.4.8.<br>◄**M10** |
 | 3.4.1 | Korn og kornbaserte produkter |  | Ris, avskallet ris, slipt ris og forvellet ris som definert i Codex-standard 198–1995. |
 | 3.4.1.1 | Ikke-forvellet slipt ris (polert eller hvit ris) | 0,15 |  |
 | 3.4.1.2 | Forvellet ris og avskallet ris | 0,25 |  |

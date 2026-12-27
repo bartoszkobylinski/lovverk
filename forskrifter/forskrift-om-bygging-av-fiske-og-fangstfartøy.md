@@ -946,7 +946,7 @@ For fartøy med lengde mellom perpendikulærene mindre enn 45 meter, skal i till
 
 3.12.6.
 
-Hvis fartøyets maskinkraft N (bremsebestekrefter) er større enn N0 = c x L2 der
+Hvis fartøyets maskinkraft N (bremsebestekrefter) er større enn N0 = c x L^2 der
 
 |  |  |
 | --- | --- |

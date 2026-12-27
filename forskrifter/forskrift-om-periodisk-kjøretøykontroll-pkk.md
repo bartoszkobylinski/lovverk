@@ -172,7 +172,7 @@ I tillegg til nødvendig håndverktøy skal kontrollorgan ha følgende utstyr, a
 15. Kontrollorgan som kontrollerer kjøretøy med hydrauliske bremser skal ha utstyr for måling av kokepunkt på bremsevæske. Måleområde 120 °C til 210 °C, måleusikkerhet maksimalt 15 °C.
 16. Kontrollorgan som kontrollerer tilhengere med påløpsbremseanlegg skal ha utstyr til funksjonskontroll av tilhengers påløpsbremseanlegg.
 
-Kontrollorgan godkjent for å kontrollere kjøretøy med tillatt totalvekt til og med 3500 kg skal ha utstyr for OBD-avlesning av OBFCM-data, jf. forordning [2021/392](eu/32021r0392) artikkel 10 og 11, som gjennomført i [forskrift om krav til CO2-utslipp mv. for produsenter av person- og varebiler og tunge kjøretøy](forskrift/2018-12-28-2247) (M, N og O) [§ 1](forskrift/2018-12-28-2247/§1). Kontrollorgan som kun er godkjent for å kontrollere kjøretøy med tillatt totalvekt over 3500 kg skal også ha slikt utstyr, dersom de skal tilby periodisk kontroll av personbiler (M1).
+Kontrollorgan godkjent for å kontrollere kjøretøy med tillatt totalvekt til og med 3500 kg skal ha utstyr for OBD-avlesning av OBFCM-data, jf. forordning [2021/392](eu/32021r0392) artikkel 10 og 11, som gjennomført i [forskrift om krav til CO^2-utslipp mv. for produsenter av person- og varebiler og tunge kjøretøy](forskrift/2018-12-28-2247) (M, N og O) [§ 1](forskrift/2018-12-28-2247/§1). Kontrollorgan som kun er godkjent for å kontrollere kjøretøy med tillatt totalvekt over 3500 kg skal også ha slikt utstyr, dersom de skal tilby periodisk kontroll av personbiler (M1).
 
 Kontrollorgan som kun kontrollerer traktorer gis fritak for utstyr i henhold til a, b, d, g, i, l og m. Fritak fra a betinger utstyr og område for å utføre retardasjonsmåling og praktisk kontroll av bremsevirkning. Fritak fra b betinger annet egnet løfteutstyr.
 
@@ -377,7 +377,7 @@ Statens vegvesen lagrer informasjon om alle utførte periodiske kontroller i sit
 
 ### § 20a. Innsamling og rapportering av OBFCM-data
 
-Kontrollorgan skal samle inn OBFCM-data, jf. forordning [(EU)2021/392](eu/32021r0392) artikkel 10 og 11, som gjennomført i [forskrift om krav til CO2-utslipp mv. for produsenter av person- og varebiler og tunge kjøretøy](forskrift/2018-12-28-2247) (M, N og O) [§ 1](forskrift/2018-12-28-2247/§1).
+Kontrollorgan skal samle inn OBFCM-data, jf. forordning [(EU)2021/392](eu/32021r0392) artikkel 10 og 11, som gjennomført i [forskrift om krav til CO^2-utslipp mv. for produsenter av person- og varebiler og tunge kjøretøy](forskrift/2018-12-28-2247) (M, N og O) [§ 1](forskrift/2018-12-28-2247/§1).
 
 Ved slik innsamling skal kontrollorganet bruke utstyr for OBD- avlesning og overføre OBFCM-data til Statens vegvesen med en sikker løsning, slik Statens vegvesen har spesifisert.
 

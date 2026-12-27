@@ -4780,9 +4780,9 @@ Ettermontering av avgassetterbehandlingsutstyr (f.eks. 3-veis katalysator og par
 
 1. For bil med dieselmotor:
 
-   Absorpsjonskoeffisienten målt med opasimeter ved fri akselerasjon, skal ikke overskride 2,5 m-1 for bil med sugemotor. For kjøretøy angitt i tabellen i siste ledd er grenseverdien 1,5 m-1 eller etter fabrikantens anvisning.
+   Absorpsjonskoeffisienten målt med opasimeter ved fri akselerasjon, skal ikke overskride 2,5 m^-1 for bil med sugemotor. For kjøretøy angitt i tabellen i siste ledd er grenseverdien 1,5 m^-1 eller etter fabrikantens anvisning.
 
-Absorpsjonskoeffisienten målt med opasimeter ved fri akselerasjon, skal ikke overskride 3,0 m-1 for bil med turbolader. For kjøretøy angitt i tabellen i siste ledd er grenseverdien 1,5 m-1 eller etter fabrikantens anvisning.
+Absorpsjonskoeffisienten målt med opasimeter ved fri akselerasjon, skal ikke overskride 3,0 m^-1 for bil med turbolader. For kjøretøy angitt i tabellen i siste ledd er grenseverdien 1,5 m^-1 eller etter fabrikantens anvisning.
 
 Følgende biler, som tilfredsstiller direktiv [70/220/EØF](eu/31970l0220*) senest endret ved direktiv [98/69/EF](eu/31998l0069*) trinn B («Euro 4, lette») eller kjøretøy med dieselmotor som tilfredsstiller direktiv [88/77/EØF](eu/31988l0077), senest endret ved direktiv [1999/96/EF](eu/31999l0096) trinn B1, B2 eller C («Euro 4, tunge», «Euro 5, tunge» eller Enhanced Environmentally Vehicle, EEV), skal tilfredsstille de strengere grenseverdiene over:
 
@@ -5521,7 +5521,7 @@ Direktiv [2005/55/EF](eu/32005l0055), som endret ved direktiv [2005/78/EF](eu/32
 
 Grenseverdier for dieseldrevne motorer – ESC- og ELR-test
 
-| *Kravnivå* | *CO*<br>*g/kWh* | *HC*<br>*g/kWh* | *NOx*<br>*g/kWh* | *PM*<br>*g/kWh* | *Røk*<br>*m-1* |
+| *Kravnivå* | *CO*<br>*g/kWh* | *HC*<br>*g/kWh* | *NOx*<br>*g/kWh* | *PM*<br>*g/kWh* | *Røk*<br>*m^-1* |
 | --- | --- | --- | --- | --- | --- |
 | A (2000), euro 3 | 2,1 | 0,66 | 5,0 | 0,10 0,13[^b] | 0,8 |
 | B1 (2005), euro 4 | 1,5 | 0,46 | 3,5 | 0,02 | 0,5 |
@@ -5530,7 +5530,7 @@ Grenseverdier for dieseldrevne motorer – ESC- og ELR-test
 
 a Grenseverdier som EEV-kjøretøy må tilfredsstille.
 
-b For motorer med slagvolum på mindre enn 0,75 dm3 pr. sylinder og turtall ved nominell effekt på over 3000 min-1 .
+b For motorer med slagvolum på mindre enn 0,75 dm3 pr. sylinder og turtall ved nominell effekt på over 3000 min^-1 .
 
 Grenseverdier for diesel- og gassmotorer – ETC-test
 
@@ -5547,7 +5547,7 @@ b Gjelder ikke for gassdrevne motorer på trinn B.
 
 c Grenseverdier som EEV-kjøretøy må tilfredsstille.
 
-d For motorer med slagvolum under 0,75 dm3 pr. sylinder og turtall ved nominell effekt på over 3000 min-1 .
+d For motorer med slagvolum under 0,75 dm3 pr. sylinder og turtall ved nominell effekt på over 3000 min^-1 .
 
 Gassmotorprodusenten kan velge å kun måle totale HC, dvs. slå sammen NMHC- og CH4 (metangass)-utslippet. Grenseverdien blir da den samme som for NMHC.
 
@@ -5640,7 +5640,7 @@ Alle motorer skal fra 1. oktober 2005 testes både med ESC+ELR og ETC unntatt ga
 
 Grenseverdier for dieseldrevne motorer – ESC- og ELR-test
 
-| *Kravnivå* | *CO*<br>*g/kWh* | *HC*<br>*g/kWh* | *NOx*<br>*g/kWh* | *PM<br>g/kWh* | *Røk*<br>*m-1* |
+| *Kravnivå* | *CO*<br>*g/kWh* | *HC*<br>*g/kWh* | *NOx*<br>*g/kWh* | *PM<br>g/kWh* | *Røk*<br>*m^-1* |
 | --- | --- | --- | --- | --- | --- |
 | B2 (2008) | 1,5 | 0,46 | 2,0 | 0,02 | 0,5 |
 | C (EEV)[^a] | 1,5 | 0,25 | 2,0 | 0,02 | 0,15 |
@@ -5692,7 +5692,7 @@ Alle motorer skal fra 1. oktober 2005 testes både med ESC+ELR og ETC unntatt ga
 
 Grenseverdier for dieseldrevne motorer – ESC- og ELR-test
 
-| *Kravnivå* | *CO*<br>*g/kWh* | *HC*<br>*g/kWh* | *NOx*<br>*g/kWh* | *PM*<br>*g/kWh* | *Røk*<br>*m-1* |
+| *Kravnivå* | *CO*<br>*g/kWh* | *HC*<br>*g/kWh* | *NOx*<br>*g/kWh* | *PM*<br>*g/kWh* | *Røk*<br>*m^-1* |
 | --- | --- | --- | --- | --- | --- |
 | B2 (2005) | 1,5 | 0,46 | 3,5 | 0,02 | 0,5 |
 | C (EEV)[^a] | 1,5 | 0,25 | 2,0 | 0,02 | 0,15 |
@@ -5750,12 +5750,12 @@ Alle vanlige dieselmotorer (også med EGR og/eller oksydasjonskatalysator) skal 
 
 Grenseverdier for dieseldrevne motorer – ESC- og ELR-test:
 
-| *Kravnivå* | *CO<br>g/kWh* | *HC<br>g/kWh* | *NOx<br>g/kWh* | *PM<br>g/kWh* | *Røk<br>m-1* |
+| *Kravnivå* | *CO<br>g/kWh* | *HC<br>g/kWh* | *NOx<br>g/kWh* | *PM<br>g/kWh* | *Røk<br>m^-1* |
 | --- | --- | --- | --- | --- | --- |
 | A (2000) | 2,1 | 0,66 | 5,0 | 0,10 0,13[^a] | 0,8 |
 | C, (EEV)[^b] | 1,5 | 0,25 | 2,0 | 0,02 | 0,15 |
 
-a For motorer med slagvolum på mindre end 0,75 dm3 pr. sylinder og turtall ved nominell effekt på over 3000 min-1 .
+a For motorer med slagvolum på mindre end 0,75 dm3 pr. sylinder og turtall ved nominell effekt på over 3000 min^-1 .
 
 b Grenseverdier som EEV-kjøretøy må tilfredsstille.
 
@@ -5770,7 +5770,7 @@ a Kun for naturgassmotorer.
 
 b Gjelder ikke for gassdrevne motorer på trinn A.
 
-c For motorer med slagvolum under 0,75 dm3 pr. sylinder og turtall ved nominell effekt på over 3000 min-1 .
+c For motorer med slagvolum under 0,75 dm3 pr. sylinder og turtall ved nominell effekt på over 3000 min^-1 .
 
 d Grenseverdier som EEV-kjøretøy må tilfredsstille.
 
@@ -5817,7 +5817,7 @@ Direktivet inneholder to sett krav, «A» og «B» (ofte kalt «Euro 1» og «Eu
 
 Grenseverdi:
 
-1 Ifølge direktiv [96/1/EF](eu/31996l0001*) er inntil 1. oktober 1997 grenseverdien for partikler 0,25 g/kWh for motorer med slagvolum under 0,7 dm3 pr. sylinder og med maksimaleffektturtall over 3.000 0 /min.
+1 Ifølge direktiv [96/1/EF](eu/31996l0001*) er inntil 1. oktober 1997 grenseverdien for partikler 0,25 g/kWh for motorer med slagvolum under 0,7 dm3 pr. sylinder og med maksimaleffektturtall over 3.000 ^0 /min.
 
 5\. Endringene i direktiv [96/1/EF](eu/31996l0001*) trer i kraft 1. november 1997.
 
@@ -5845,7 +5845,7 @@ Grenseverdier «A», produksjonskrav (COP = Conformity og Production):
 
 | *Masse av CO<br>g/k Wh* | *Masse av HC<br>g/k Wh* | *Masse av NOx<br>g/k Wh* | *Masse av partikler<br>g/k Wh* |
 | --- | --- | --- | --- |
-| 4,9 | 1,23 | 9,0 | 0,41 |
+| 4,9 | 1,23 | 9,0 | 0,4[^1] |
 
 > Endret ved [forskrifter 8 des 2006 nr. 1505](forskrift/2006-12-08-1505) (tidligere § 25-14), [22 sep 2008 nr. 1038](forskrift/2008-09-22-1038) (tidligere § 25-15).
 
@@ -6720,7 +6720,7 @@ Motoren skal være frakoplet under bremseprøven.
 
 For motorvogn er kravene til drifts- og nødbremseanleggs virkning basert på en største stopplengde som beregnes etter følgende formel:
 
-S = t\*V/3,6 + (V2 /25,92\*r))
+S = t\*V/3,6 + (V^2 /25,92\*r))
 S = stopplengde i m
 V = begynnelseshastighet i km/t
 t = teoretisk tapstid i sek.
@@ -6864,7 +6864,7 @@ Tabell 6
 | Begynnelseshastighet V | 40 km/t | 40 km/t |
 | Største betjeningskraft håndbetjent anlegg | 20 kp | 20 kp |
 | Største betjeningskraft fotbetjent anlegg | 40 kp | 40 kp |
-| Største stopplengde (formel) | S = 0,1 V + (V2 /55)m | S = 0,1 V + (V2 /110)m |
+| Største stopplengde (formel) | S = 0,1 V + (V^2 /55)m | S = 0,1 V + (V^2 /110)m |
 | Største stopplengde (beregnet) | 34 m | 19 m |
 | Tilsvarende minste midlere maksimalretardasjon | 2,1 m/sek2<br>(21,5%) | 4,2 m/sek2<br>(43%) |
 
@@ -6878,7 +6878,7 @@ Tabell 7
 | Begynnelseshastighet V | 40 km/t | 40 km/t | 40 km/t |
 | Største betjeningskraft for håndbetjent anlegg | 20 kp | 20 kp | 20 kp |
 | Største betjeningskraft for fotbetjent anlegg | 40 kp | 40 kp | 40 kp |
-| Største stopplengde (formel) | S = 0,1 V + (v2 /45)m | S = 0,1 V + (v2 /45)m | S = 0,1 V + (v2 /110)m |
+| Største stopplengde (formel) | S = 0,1 V + (v^2 /45)m | S = 0,1 V + (v^2 /45)m | S = 0,1 V + (v^2 /110)m |
 | Største stopplengde (beregnet) | 40 m | 40 m | 19 m |
 | Tilsvarende minste midlere maksimalretardasjon | 1,7 m/sek2 (17,5%) | 1,7 m/sek2<br>(17,5%) | 4,2 m/sek2<br>(43%) |
 
@@ -6892,7 +6892,7 @@ Tabell 8
 | Begynnelseshastighet V | 40 km/t | 40 km/t | 40 km/t | 60 km/t |
 | Største betjeningskraft for håndbetjent anlegg | 20 kp | 20 kp | 20 kp | 20 kp |
 | Største betjeningskraft for fotbetjent anlegg | 50 kp | 50 kp | 50 kp | 50 kp |
-| Største stopplengde (formel) | S = 0,1 V + (v2 /100)m | S = 0,1 V + (v2 /80)m | S = 0,1 V + (v2 /95)m | S = 0,1 V + (v2 /130)m |
+| Største stopplengde (formel) | S = 0,1 V + (v^2 /100)m | S = 0,1 V + (v^2 /80)m | S = 0,1 V + (v^2 /95)m | S = 0,1 V + (v^2 /130)m |
 | Største stopplengde (beregnet) | 20 m | 24 m | 21 m | 34 m |
 | Tilsvarende minste midlere retardasjon | 3,9 m/sek2<br>(40%) | 3,1 m/sek2<br>(31,5%) | 3,7 m/sek2<br>(38%) | 5,0 m/sek2<br>(51%) |
 
@@ -6906,7 +6906,7 @@ Tabell 9
 | Begynnelseshastighet V | 60 km/t |
 | Største betjeningskraft for håndbetjente anlegg | 20 kp |
 | Største betjeningskraft for fotbetjente anlegg | 50 kp |
-| Største stopplengde (formel) | S = 0,1 V + (v2 /120)m |
+| Største stopplengde (formel) | S = 0,1 V + (v^2 /120)m |
 | Største stopplengde (beregnet) | 36 m |
 | Tilsvarende minste midlere maksimalretardasjon | 4,6 m/sek2 (47%) |
 
@@ -6920,7 +6920,7 @@ Tabell 10
 | Begynnelseshastighet V | 40 km/t | 40 km/t | 60 km/t |
 | Største betjeningskraft for håndbetjent anlegg | 20 kp | 20 kp | 20 kp |
 | Største betjeningskraft for fotbetjent anlegg | 50 kp | 50 kp | 50 kp |
-| Største stopplengde (formel) | S = 0,1 V + (v2 /50)m | S = 0,1 V + (v2 /50)m | S = 0,1 V + (v2 /120)m |
+| Største stopplengde (formel) | S = 0,1 V + (v^2 /50)m | S = 0,1 V + (v^2 /50)m | S = 0,1 V + (v^2 /120)m |
 | Største stopplengde (beregnet) | 36 m | 36 m | 36 m |
 | Tilsvarende minste midlere maksimalretardasjon | 1,9 m/sek2<br>(19,5%) | 1,9 m/sek2<br>(19,5%) | 4,6 m/sek2<br>(47%) |
 
@@ -6976,7 +6976,7 @@ Tabell 11
 | --- | --- |
 | Største betjeningskraft for håndbetjente anlegg | 20 kp |
 | Største betjeningskraft for fotbetjente anlegg | 50 kp |
-| Største stopplengde (formel) | S = 0,15 V + (v2 /65)m |
+| Største stopplengde (formel) | S = 0,15 V + (v^2 /65)m |
 | Største stopplengde (beregnet) | 36 m |
 | Tilsvarende minste midlere maksimalretardasjon | 2,5 m/sek2 (25,5%) |
 
@@ -7044,7 +7044,7 @@ Tabell 12
 | --- | --- | --- | --- |
 | Begynnelseshastighet V | 60 km/t eller den hastighet kjøretøyet er konstruert for dersom 60 km/t ikke kan oppnås | Den hastighet kjøretøyet er konstruert for | Den hastighet kjøretøyet er konstruert for |
 | Største betjeningskraft | 60 kp | 60 kp | 60 kp |
-| Største stopplengde i m (formel) | S = 0,15 V + (V2 /115)m | S = 0,15 V + (V2 /92)m | S = 0,15 V + (V2 /65)m |
+| Største stopplengde i m (formel) | S = 0,15 V + (V^2 /115)m | S = 0,15 V + (V^2 /92)m | S = 0,15 V + (V^2 /65)m |
 | Tilsvarende minste midlere maksimalretardasjon | 4,4 m/sek2<br>(44%) | 3,5 m/sek2<br>(35,5%) | 2,5 m/sek2<br>(25,5%) |
 
 *Krav til driftsbremseanleggets virkning på traktor og motorredskap ved bremseprøve med varm brems etter [§ 26-5](forskrift/1994-10-04-918/§26-5) nr. 3.1 og 3.3*
@@ -7055,7 +7055,7 @@ Tabell 13
 | --- | --- | --- | --- |
 | Begynnelseshastighet V | 80% av den hastighet kjøretøyet er konstruert for, dog ikke over 60 km/t | 80% av den hastighet kjøretøyet er konstruert for | 80% av den hastighet kjøretøyet er konstruert for |
 | Største betjeningskraft | 60 kp | 60 kp | 60 kp |
-| Største stopplengde i m (formel) | S = 0,15 V + (V2 /92)m | S = 0,15 V + (V2 /74)m | S = 0,15 V + (V2 /52)m |
+| Største stopplengde i m (formel) | S = 0,15 V + (V^2 /92)m | S = 0,15 V + (V^2 /74)m | S = 0,15 V + (V^2 /52)m |
 | Tilsvarende minste midlere maksimalretardasjon | 3,5 m/sek2<br>(35,5%) | 2,8 m/sek2<br>(28,5%) | 2,0 m/sek2<br>(20,5%) |
 
 3.*Nødbremseanlegg*
@@ -7078,7 +7078,7 @@ Tabell 14
 | --- | --- |
 | Begynnelseshastighet V | 60 km/t eller den hastighet kjøretøyet er konstruert for dersom 60 km/t kan oppnås |
 | Største betjeningskraft | 60 kp |
-| Største stopplengde (formel) | S = 0,15 V + (V2 /57,5)m |
+| Største stopplengde (formel) | S = 0,15 V + (V^2 /57,5)m |
 | Tilsvarende minste midlere maksimalretardasjon | 2,5 m/sek2 (25,5%) |
 
 4.1.

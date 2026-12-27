@@ -228,7 +228,7 @@ Alle merker og påskrifter skal være tydelige og utvetydige og de skal ikke kun
 
 ### § 23. Angivelse av måleverdi
 
-Med mindre annet er angitt i avsnitt II, skal skalaintervallet for en målt verdi være på formen 1 × 10n , 2 × 10n eller 5 × 10n , hvor n er et heltall eller null. Målenheten eller dens symbol skal vises nær tallverdien.
+Med mindre annet er angitt i avsnitt II, skal skalaintervallet for en målt verdi være på formen 1 × 10^n , 2 × 10^n eller 5 × 10^n , hvor n er et heltall eller null. Målenheten eller dens symbol skal vises nær tallverdien.
 
 Det skal benyttes målenheter og symboler som er i samsvar med bestemmelsene i forskrift om målenheter og måling.
 
@@ -277,10 +277,10 @@ Dimensjoner og eventuelt K-faktor innenfor intervallet angis av produsenten for 
 
 | *Gruppe* | *K-intervall* | *Produkt* |
 | --- | --- | --- |
-| I | 0 < K < 2 × 10-2 N/m2 | lav tøyelighet |
-| II | 2 × 10-2 N/m2 < K < 8 × 10-2 N/m2 | middels tøyelighet |
-| III | 8 × 10-2 N/m2 < K < 24 × 10-2 N/m2 | høy tøyelighet |
-| IV | 24 × 10-2 N/m2 < K | svært høy tøyelighet |
+| I | 0 < K < 2 × 10^-2 N/m2 | lav tøyelighet |
+| II | 2 × 10^-2 N/m2 < K < 8 × 10^-2 N/m2 | middels tøyelighet |
+| III | 8 × 10^-2 N/m2 < K < 24 × 10^-2 N/m2 | høy tøyelighet |
+| IV | 24 × 10^-2 N/m2 < K | svært høy tøyelighet |
 
 Dersom det målte objektet ikke transporteres av måleinstrumentet, må dets hastighet være innenfor området produsenten har angitt for instrumentet.
 

@@ -857,7 +857,7 @@ For petroleumsvirksomhet til havs gjelder grenseverdiene med sikkerhetsfaktorer 
 | 14464-46-1 | Kristobalitt |  |  |  |  |
 |  | Totalstøv |  | 0,15 | K[^7] |  |
 |  | Respirabelt støv |  | 0,05 | KG[^7] | 2021 |
-|  | Krom og Cr2+ og Cr 3+– forb. (beregnet som Cr) inhalerbar |  | 0,5 |  | 2024 |
+|  | Krom og Cr^2+ og Cr ^{3+}– forb. (beregnet som Cr) inhalerbar |  | 0,5 |  | 2024 |
 |  | Kromsyre og Kromater (beregnet som Cr(VI)), se seksverdige kromforbindelser (beregnet som Cr(VI)) |  |  |  |  |
 |  | Krotonaldehyd se (E)-2-butenal |  |  |  |  |
 |  | (E)-krotonaldehyd se (E)-2-butenal |  |  |  |  |
@@ -1955,25 +1955,25 @@ I denne forskriften kan formlene ovenfor erstattes med følgende uttrykk, samtid
 
 |  |  |
 | --- | --- |
-| Eλ (λ,t), Eλ | *spektral irradians eller spektral innstrålingstetthet:* effekten av den innfallende stråling på en flate per arealenhet, uttrykt i watt per kvadratmeter [Wm-2 nm-1 ] ; verdiene for Eλ (λ, t) og Eλ er fra målinger eller kan fås fra produsenten av utstyret, |
-| Eeff | *effektiv irradians (UV-området):* beregnet irradians i UV-bølgelengdeområdet 180 til 400 nm, spektralt veid med S (λ), uttrykt i watt per kvadratmeter [Wm-2 ], |
-| H | *strålingseksponering:* tidsintegralet av irradiansen, uttrykt i joule per kvadratmeter (Jm-2 ), |
-| Heff | *effektiv strålingseksponering:* strålingseksponering, spektralt veid med S (λ), uttrykt i joule per kvadratmeter [Jm-2 ], |
-| EUVA | *total irradians (UVA):* beregnet irradians i UVA-bølgelengdeområdet 315 til 400 nm, uttrykt i watt per kvadratmeter [ Wm-2 ], |
-| HUVA | *strålingseksponering:* tids- og bølgelengdeintegralet av irradiansen, eller summen, i bølgelengdeområdet 315 til 400 nm, uttrykt i joule per kvadratmeter [Jm-2 ], |
+| Eλ (λ,t), Eλ | *spektral irradians eller spektral innstrålingstetthet:* effekten av den innfallende stråling på en flate per arealenhet, uttrykt i watt per kvadratmeter [Wm^-2 nm^-1 ] ; verdiene for Eλ (λ, t) og Eλ er fra målinger eller kan fås fra produsenten av utstyret, |
+| Eeff | *effektiv irradians (UV-området):* beregnet irradians i UV-bølgelengdeområdet 180 til 400 nm, spektralt veid med S (λ), uttrykt i watt per kvadratmeter [Wm^-2 ], |
+| H | *strålingseksponering:* tidsintegralet av irradiansen, uttrykt i joule per kvadratmeter (Jm^-2 ), |
+| Heff | *effektiv strålingseksponering:* strålingseksponering, spektralt veid med S (λ), uttrykt i joule per kvadratmeter [Jm^-2 ], |
+| EUVA | *total irradians (UVA):* beregnet irradians i UVA-bølgelengdeområdet 315 til 400 nm, uttrykt i watt per kvadratmeter [ Wm^-2 ], |
+| HUVA | *strålingseksponering:* tids- og bølgelengdeintegralet av irradiansen, eller summen, i bølgelengdeområdet 315 til 400 nm, uttrykt i joule per kvadratmeter [Jm^-2 ], |
 | S (λ) | *spektral veiing:* det tas hensyn til at UV-strålingens helsevirkninger på øyne og hud avhenger av bølgelengden (tabell 3.2) [dimensjonsløs], |
 | t, Δt | *tid, eksponeringstid*, uttrykt i sekunder [s], |
 | λ | bølgelengde, uttrykt i nanometer [nm], |
 | Δ λ | *båndbredde:* beregnings- eller målingsintervallene, uttrykt i nanometer [nm], |
-| Lλ (λ), Lλ | *kildens spektralradians:* uttrykt i watt per kvadratmeter per steradian per nanometer [Wm-2 sr-1 nm-1 ], |
+| Lλ (λ), Lλ | *kildens spektralradians:* uttrykt i watt per kvadratmeter per steradian per nanometer [Wm^-2 sr^-1 nm^-1 ], |
 | R (λ) | *spektral veiing:* det tas hensyn til at den termiske skaden på øyne forårsaket av synlig stråling og IR-A-stråling avhenger av bølgelengden (tabell 3.3) [dimensjonsløs], |
-| LR | *effektiv radians (termisk skade):* beregnet radians, spektralt veid med R (λ), uttrykt i watt per kvadratmeter per steradian [ Wm-2 sr-1 ] . |
+| LR | *effektiv radians (termisk skade):* beregnet radians, spektralt veid med R (λ), uttrykt i watt per kvadratmeter per steradian [ Wm^-2 sr^-1 ] . |
 | B (λ) | *spektral veiing:* det tas hensyn til at den fotokjemiske skaden på øyne som skyldes stråling fra blått lys, avhenger av bølgelengden (tabell 3.3) [dimensjonsløs], |
-| LB | *effektiv radians (blått lys):* beregnet radians, spektralt veid med B (λ), uttrykt i watt per kvadratmeter per steradian [Wm-2 sr-1 ], |
-| EB | *effektiv irradians (blått lys):* beregnet irradians, spektralt meid ved B (λ), uttrykt i watt per kvadratmeter [Wm-2 ] , |
-| EIR | *total irradians (termisk skade):* beregnet irradians i det infrarøde bølgelengdeområdet 780 til 3000 nm, uttrykt i watt per kvadratmeter [Wm-2 ], |
-| Eskin | *total irradians (synlig, IR-A og IR-B):* beregnet irradians i det synlige og infrarøde bølgelengdeområdet 380 til 3000 nm, uttrykt i watt per kvadratmeter [Wm-2 ], |
-| Hskin | *strålingseksponering:* tids- og bølgelengdeintegralet av irradiansen, eller summen, i det synlige og infrarøde bølgelengdeområdet 380 til 3000 nm, uttrykt i joule per kvadratmeter [Jm-2 ], |
+| LB | *effektiv radians (blått lys):* beregnet radians, spektralt veid med B (λ), uttrykt i watt per kvadratmeter per steradian [Wm^-2 sr^-1 ], |
+| EB | *effektiv irradians (blått lys):* beregnet irradians, spektralt meid ved B (λ), uttrykt i watt per kvadratmeter [Wm^-2 ] , |
+| EIR | *total irradians (termisk skade):* beregnet irradians i det infrarøde bølgelengdeområdet 780 til 3000 nm, uttrykt i watt per kvadratmeter [Wm^-2 ], |
+| Eskin | *total irradians (synlig, IR-A og IR-B):* beregnet irradians i det synlige og infrarøde bølgelengdeområdet 380 til 3000 nm, uttrykt i watt per kvadratmeter [Wm^-2 ], |
+| Hskin | *strålingseksponering:* tids- og bølgelengdeintegralet av irradiansen, eller summen, i det synlige og infrarøde bølgelengdeområdet 380 til 3000 nm, uttrykt i joule per kvadratmeter [Jm^-2 ], |
 | α | *vinkelmessig utstrekning:* den vinkel som dannes av en synlig kilde, sett fra et punkt i rommet, uttrykt i milliradianer (mrad). Med synlig kilde menes den virkelige eller virtuelle gjenstand som danner det minst mulige bildet på netthinnen. |
 
 *Tabell 3.1. Grenseverdier for eksponering for ikke-koherent optisk stråling*
@@ -2063,11 +2063,11 @@ For å lese tabell 3.1 se her: [(pdf)](static/SF/sf-20111206-1358-15-01.pdf)
 | 490 | 0,22 | 2,2 |
 | 495 | 0,16 | 1,6 |
 | 500 | 0,1 | 1 |
-| 500 < λ ≤ 600 | 100,02·(450-λ) | 1 |
+| 500 < λ ≤ 600 | 10^{0,02·(450-λ)} | 1 |
 | 600 < λ ≤ 700 | 0,001 | 1 |
-| 700 < λ ≤ 1050 | – | 100,002·(700-λ) |
+| 700 < λ ≤ 1050 | – | 10^{0,002·(700-λ)} |
 | 1050 < λ ≤ 1150 | – | 0,2 |
-| 1150 < λ ≤ 1200 | – | 0,2 · 100,02·(1150-λ) |
+| 1150 < λ ≤ 1200 | – | 0,2 · 10^{0,02·(1150-λ)} |
 | 1200 < λ ≤ 1400 | – | 0,02 |
 
 ## Vedlegg 4: Optisk stråling fra laser
@@ -2086,15 +2086,15 @@ $$H = \\int\\limits_0^t E(t) \\cdot dt [Jm^{-2}]$$
 | --- | --- |
 | dP | *effekt*, uttrykt i watt [W], |
 | dA | *flate*, uttrykt i kvadratmeter [m2 ], |
-| E(t), E | *irradians eller innstrålingstetthet* effekten av den strålingen som treffer en flate per arealenhet, vanligvis uttrykt i watt per kvadratmeter (Wm-2 ). Verdiene for E(t) og E er fra målinger eller kan fås fra produsenten av utstyret, |
-| H | *strålingseksponering* tidsintegralet av irradiansen, uttrykt i joule per kvadratmeter (Jm-2 ), |
+| E(t), E | *irradians eller innstrålingstetthet* effekten av den strålingen som treffer en flate per arealenhet, vanligvis uttrykt i watt per kvadratmeter (Wm^-2 ). Verdiene for E(t) og E er fra målinger eller kan fås fra produsenten av utstyret, |
+| H | *strålingseksponering* tidsintegralet av irradiansen, uttrykt i joule per kvadratmeter (Jm^-2 ), |
 | t | *tid, eksponeringstid*, uttrykt i sekunder [s], |
 | λ | *bølgelengde*, uttrykt i nanometer [nm], |
 | γ | *begrensende konusvinkel for målefeltet*, uttrykt i milliradianer [mrad], |
 | γm | *målefelt*, uttrykt i milliradianer [mrad], |
 | α | *en kildes vinkelmessige utstrekning:* uttrykt i milliradianer [mrad] . |
 |  | *begrensende blender* den sirkelformede flate der gjennomsnittlig irradians og strålingseksponering beregnes, |
-| G | *integrert radians* integralet av radiansen over en gitt eksponeringstid, uttrykt som strålingsenergi per arealenhet av en strålingsflate per romvinkelenhet av emisjonen, uttrykt i joule per kvadratmeter per steradian [Jm-2 sr-1 ], |
+| G | *integrert radians* integralet av radiansen over en gitt eksponeringstid, uttrykt som strålingsenergi per arealenhet av en strålingsflate per romvinkelenhet av emisjonen, uttrykt i joule per kvadratmeter per steradian [Jm^-2 sr^-1 ], |
 
 *Tabell 4.1. Strålingsrisikoer*
 
@@ -2108,9 +2108,9 @@ $$H = \\int\\limits_0^t E(t) \\cdot dt [Jm^{-2}]$$
 | 700 til 1400 | IR-A | Øye | termisk skade | 4.2, 4.3 |
 | 700 til 1400 | IR-A | Hud | termisk skade | 4.4 |
 | 1400 til 2600 | IR-B | Øye | termisk skade | 4.2 |
-| 2600 til 106 | IR-C | Øye | termisk skade | 4.2 |
-| 1400 til 106 | IR-B, IR-C | Øye | termisk skade | 4.3 |
-| 1400 til 106 | I-RB, IR-C | Hud | termisk skade | 4.4 |
+| 2600 til 10^6 | IR-C | Øye | termisk skade | 4.2 |
+| 1400 til 10^6 | IR-B, IR-C | Øye | termisk skade | 4.3 |
+| 1400 til 10^6 | I-RB, IR-C | Hud | termisk skade | 4.4 |
 
 *Tabell 4.2. Grenseverdier for lasereksponering av øyet – Kort eksponeringstid < 10 s*
 
@@ -2129,28 +2129,28 @@ For å lese tabell 4.4 se her: [(pdf)](static/SF/sf-20111206-1358-20-01.pdf)
 | *Parameter i henhold til ICNIRP* | *Gyldig spektralområde (nm)* | *Verdi* |
 | --- | --- | --- |
 | CA | λ < 700 | CA = 1,0 |
-|  | 700 – 1050 | CA = 100,002(λ-700) |
+|  | 700 – 1050 | CA = 10^{0,002(λ-700)} |
 |  | 1050 – 1400 | CA = 5,0 |
 | CB | 400 – 450 | CB = 1,0 |
-|  | 450 – 700 | CA = 100,02(λ-450) |
+|  | 450 – 700 | CA = 10^{0,02(λ-450)} |
 | CC | 700 – 1150 | CC = 1,0 |
-|  | 1150 – 1200 | CC = 100,018(λ-1150) |
+|  | 1150 – 1200 | CC = 10^{0,018(λ-1150)} |
 |  | 1200 – 1400 | CC = 8,0 |
 | T1 | λ < 450 | T1 = 10 s |
-|  | 450 – 500 | T1 = 10 · [100,02((λ-450)] s |
+|  | 450 – 500 | T1 = 10 · [10^{0,02((λ-450)]} s |
 |  | λ > 500 | T1 = 100 s |
 | Parameter i henhold til ICNIRP | Gyldig for biologisk virkning | Verdi |
 | αmin | alle varmevirkninger | αmin = 1,5 mrad |
 | Parameter i henhold til ICNIRP | Gyldig vinkelområde (mrad) | Verdi |
 | CE | α < αmin | CE = 1,0 |
 |  | αmin < α < 100 | CE = α/αmin |
-|  | α > 100 | CE = α2 /(αmin · αmax ) mrad med αmax = 100 mrad |
+|  | α > 100 | CE = α^2 /(αmin · αmax ) mrad med αmax = 100 mrad |
 | T2 | α < 1,5 | T2 = 10 s |
-|  | 1,5 < α < 100 | T2 = 10 · [ 10(α-1,5)/98,5] s |
+|  | 1,5 < α < 100 | T2 = 10 · [ 10^{(α-1,5)/98,5]} s |
 |  | α > 100 | T2 = 100 s |
 | Γ | t ≤ 100 | γ = 11 [mrad] |
-|  | 100 < t < 104 | γ = 1,1 t0,5 [mrad] |
-|  | t > 104 | γ = 110 [mrad] |
+|  | 100 < t < 10^4 | γ = 1,1 t^{0,5} [mrad] |
+|  | t > 10^4 | γ = 110 [mrad] |
 
 *Tabell 4.6. Korreksjon for gjentatt eksponering*
 
@@ -2158,30 +2158,30 @@ Hver av følgende tre generelle regler bør anvendes på alle gjentatte eksponer
 
 1. Eksponeringen for enhver enkeltimpuls i et impulstog skal ikke overskride grenseverdien for eksponering for en enkeltimpuls av denne impulsvarigheten.
 2. Eksponeringen for enhver impulsgruppe (eller undergruppe av impulser i et impulstog) innenfor et tidsrom t skal ikke overskride grenseverdien for eksponering for tidsrommet t.
-3. Eksponeringen for enhver enkeltimpuls i en gruppe impulser skal ikke overskride grenseverdien for eksponering for en enkeltimpuls multiplisert med en korreksjonsfaktor for akkumulert varmevirkning Cp =N-0,25, der N er antallet impulser. Denne regelen gjelder bare eksponeringsgrenser som skal gi beskyttelse mot termisk skade der alle impulser avgitt i et kortere tidsrom enn Tmin anses som en enkeltpuls.
+3. Eksponeringen for enhver enkeltimpuls i en gruppe impulser skal ikke overskride grenseverdien for eksponering for en enkeltimpuls multiplisert med en korreksjonsfaktor for akkumulert varmevirkning Cp =N^{-0,25}, der N er antallet impulser. Denne regelen gjelder bare eksponeringsgrenser som skal gi beskyttelse mot termisk skade der alle impulser avgitt i et kortere tidsrom enn Tmin anses som en enkeltpuls.
 
 | *Parameter* | *Gyldig spektralområde (nm)* | *Verdi* |
 | --- | --- | --- |
-| Tmin | 315 < λ ≤ 400 | Tmin = 10-9 s (= 1 ns) |
-|  | 400 < λ ≤ 1050 | Tmin = 18· 10-6 s (= 18 μs) |
-|  | 1050 < λ ≤ 1400 | Tmin = 50· 10-6 s (= 50 μs) |
-|  | 1400 < λ ≤ 1500 | Tmin = 10-3 s (= 1 ms) |
+| Tmin | 315 < λ ≤ 400 | Tmin = 10^-9 s (= 1 ns) |
+|  | 400 < λ ≤ 1050 | Tmin = 18· 10^-6 s (= 18 μs) |
+|  | 1050 < λ ≤ 1400 | Tmin = 50· 10^-6 s (= 50 μs) |
+|  | 1400 < λ ≤ 1500 | Tmin = 10^-3 s (= 1 ms) |
 |  | 1500 < λ ≤ 1800 | Tmin = 10 s |
-|  | 1800 < λ ≤ 2600 | Tmin = 10-3 s (= 1 ms) |
-|  | 2600 < λ ≤ 106 | Tmin = 10-7 s (= 100 ns) |
+|  | 1800 < λ ≤ 2600 | Tmin = 10^-3 s (= 1 ms) |
+|  | 2600 < λ ≤ 10^6 | Tmin = 10^-7 s (= 100 ns) |
 
 ## Vedlegg 5: Nedre tiltaksverdier for elektromagnetisk felt
 
 *Tabell 5.1. Nedre tiltaksverdier for eksponering for elektrisk felt fra 1 Hz til 300 GHz*
 
-| *Frekvensområde, f* | *Nedre tiltaksverdi for elektrisk feltstyrke*<br>*(E)*<br>*[Vm-1 ]*<br>*(RMS)* | *Nedre tiltaksverdi for effekttetthet (S)*<br>*[Wm-2 ]* |
+| *Frekvensområde, f* | *Nedre tiltaksverdi for elektrisk feltstyrke*<br>*(E)*<br>*[Vm^-1 ]*<br>*(RMS)* | *Nedre tiltaksverdi for effekttetthet (S)*<br>*[Wm^-2 ]* |
 | --- | --- | --- |
-| 1 Hz ≤ f < 25 Hz | 2,0 x 104 | – (Verdi ikke oppgitt i direktivet, men disse kan beregnes basert på E. S=E2 /120π) |
-| 25 Hz ≤ f < 3 kHz | 5,0 x 105 /f | – |
+| 1 Hz ≤ f < 25 Hz | 2,0 x 10^4 | – (Verdi ikke oppgitt i direktivet, men disse kan beregnes basert på E. S=E^2 /120π) |
+| 25 Hz ≤ f < 3 kHz | 5,0 x 10^5 /f | – |
 | 3 kHz ≤ f < 3,59 MHz | 170 | – |
-| 3,59 MHz ≤ f < 10 MHz | 6,1 x 108 /f | – |
+| 3,59 MHz ≤ f < 10 MHz | 6,1 x 10^8 /f | – |
 | 10 MHz ≤ f < 400 MHz | 61 | – |
-| 400 MHz ≤ f < 2 GHz | 3,0 x 10–3 f1/2 | – |
+| 400 MHz ≤ f < 2 GHz | 3,0 x 10^–3 f^{1/2} | – |
 | 2 GHz ≤ f ≤ 300 GHz | 140 | 50 |
 
 Note 5.1-1: f er frekvens i hertz [Hz].
@@ -2190,22 +2190,22 @@ Note 5.1-2: Nedre tiltaksverdier for elektrisk feltstyrke er Root-Mean-Square, R
 
 Note 5.1-3: Tiltaksverdiene representerer maksimale beregnede eller målte verdier ved arbeidstakers kroppsposisjon.
 
-Note 5.1-4: Effekttetthet beregnes som middelverdi for 20 cm2 eksponert område. Den lokale maksimale effekttetthet, beregnet som middelverdi for 1 cm2 , bør ikke være mer enn 20 ganger 50 Wm-2 . Effekttettheter fra 6 til 10 GHz beregnes som middelverdi for en seksminutters-periode. Over 10 GHz beregnes effekttettheten som middelverdi over en 68/f1,05 -minutters-periode (hvor f er frekvensen i GHz) for å kompensere for at inntrengningsdybden blir gradvis mindre ved økende frekvens.
+Note 5.1-4: Effekttetthet beregnes som middelverdi for 20 cm2 eksponert område. Den lokale maksimale effekttetthet, beregnet som middelverdi for 1 cm2 , bør ikke være mer enn 20 ganger 50 Wm^-2 . Effekttettheter fra 6 til 10 GHz beregnes som middelverdi for en seksminutters-periode. Over 10 GHz beregnes effekttettheten som middelverdi over en 68/f^{1,05} -minutters-periode (hvor f er frekvensen i GHz) for å kompensere for at inntrengningsdybden blir gradvis mindre ved økende frekvens.
 
-Note 5.1-5: Gjelder for frekvenser i området 100 kHz-300 GHz: [Nedre tiltaksverdier (E)]2 beregnes som middelverdi for en seksminutters-periode. For radiofrekvente pulser (RF) skal ikke toppens effekttetthet midlet over pulsbredden overstige 1000 ganger nedre tiltaksverdi for effekttetthet (S). For høyfrekvente felter skal multifrekvente felter summeres.
+Note 5.1-5: Gjelder for frekvenser i området 100 kHz-300 GHz: [Nedre tiltaksverdier (E)]^2 beregnes som middelverdi for en seksminutters-periode. For radiofrekvente pulser (RF) skal ikke toppens effekttetthet midlet over pulsbredden overstige 1000 ganger nedre tiltaksverdi for effekttetthet (S). For høyfrekvente felter skal multifrekvente felter summeres.
 
 *Tabell 5.2. Nedre tiltaksverdier for eksponering for magnetfelt fra 1 Hz til 300 GHz*
 
 | *Frekvensområde, f* | *Nedre tiltaksverdi for magnetisk flukstetthet*<br>*(B)*<br>*[µT] (RMS)* | *Nedre tiltaksverdier for magnetisk flukstetthet (B) ved eksponering av lemmer i et avgrenset magnetfelt [µT] (RMS)* |
 | --- | --- | --- |
-| 1 Hz ≤ f < 8 Hz | 2,0 x 105 /f2 | 9,0 x 105 /f |
-| 8 Hz ≤ f < 25 Hz | 2,5 x 104 /f | 9,0 x 105 /f |
-| 25 Hz ≤ f < 300 Hz | 1000 | 9,0 x 105 /f |
-| 300 Hz ≤ f < 3 kHz | 3,0 x 105 /f | 9,0 x 105 /f |
+| 1 Hz ≤ f < 8 Hz | 2,0 x 10^5 /f^2 | 9,0 x 10^5 /f |
+| 8 Hz ≤ f < 25 Hz | 2,5 x 10^4 /f | 9,0 x 10^5 /f |
+| 25 Hz ≤ f < 300 Hz | 1000 | 9,0 x 10^5 /f |
+| 300 Hz ≤ f < 3 kHz | 3,0 x 10^5 /f | 9,0 x 10^5 /f |
 | 3 kHz ≤ f <100 kHz | 100 | 300 |
-| 100 kHz ≤ f < 10 MHz | 2,0 x 106 /f | 300 |
+| 100 kHz ≤ f < 10 MHz | 2,0 x 10^6 /f | 300 |
 | 10 MHz ≤ f < 400 MHz | 0,2 | – |
-| 400 MHz ≤ f < 2 GHz | 1,0 x 10-5 f1/2 | – |
+| 400 MHz ≤ f < 2 GHz | 1,0 x 10^-5 f^{1/2} | – |
 | 2 GHz ≤ f ≤ 300 GHz | 0,45 | – |
 
 Note 5.2-1: f er frekvens i hertz [Hz].
@@ -2214,7 +2214,7 @@ Note 5.2-2: Nedre tiltaksverdier for eksponering for magnetfelt er Root-Mean-Squ
 
 Note 5.2-3: Tiltaksverdier for eksponering for magnetfelt representerer maksimale beregnede eller målte verdier ved arbeidstakers kroppsposisjon.
 
-Note 5.2-4: Gjelder for frekvenser i området 100 kHz-300 GHz: [Nedre tiltaksverdi for magnetisk flukstetthet (B)]2 beregnes som middelverdi for en seksminutters-periode.
+Note 5.2-4: Gjelder for frekvenser i området 100 kHz-300 GHz: [Nedre tiltaksverdi for magnetisk flukstetthet (B)]^2 beregnes som middelverdi for en seksminutters-periode.
 
 *Tabell 5.3. Nedre tiltaksverdier for eksponering for kontaktstrøm og indusert strøm i lemmer*
 
@@ -2227,7 +2227,7 @@ Note 5.2-4: Gjelder for frekvenser i området 100 kHz-300 GHz: [Nedre tiltaksver
 
 Note 5.3-1: f er frekvens i kilohertz [kHz].
 
-Note 5.3-2: [Tiltaksverdier for indusert strøm (Ii )]2 beregnes som middelverdi for en seksminutters-periode.
+Note 5.3-2: [Tiltaksverdier for indusert strøm (Ii )]^2 beregnes som middelverdi for en seksminutters-periode.
 
 *Tabell 5.4. Nedre tiltaksverdier for eksponering for statiske magnetfelt*
 
@@ -2242,13 +2242,13 @@ Note 5.3-2: [Tiltaksverdier for indusert strøm (Ii )]2 beregnes som middelverdi
 
 *Tabell 6.1. Øvre tiltaksverdier for eksponering for elektrisk felt fra 1 Hz til 300 GHz*
 
-| *Frekvensområde, f* | *Øvre tiltaksverdi for elektrisk feltstyrke (E)*<br>*[Vm-1 ]<br>(RMS)* |
+| *Frekvensområde, f* | *Øvre tiltaksverdi for elektrisk feltstyrke (E)*<br>*[Vm^-1 ]<br>(RMS)* |
 | --- | --- |
-| 1 Hz ≤ f < 50 Hz | 2,0 x 104 |
-| 50 Hz ≤ f < 1,64 kHz | 1,0 x 106 /f |
+| 1 Hz ≤ f < 50 Hz | 2,0 x 10^4 |
+| 50 Hz ≤ f < 1,64 kHz | 1,0 x 10^6 /f |
 | 1,64 kHz ≤ f < 10 MHz | 610 |
 | 10 MHz ≤ f < 400 MHz | 61 |
-| 400 MHz ≤ f < 2 GHz | 3,0 x 10-3 f1/2 |
+| 400 MHz ≤ f < 2 GHz | 3,0 x 10^-3 f^{1/2} |
 | 2 GHz ≤ f ≤ 300 GHz | 140 |
 
 Note 6.1-1: f er frekvens i hertz [Hz].
@@ -2257,16 +2257,16 @@ Note 6.1-2: Øvre tiltaksverdier for elektrisk feltstyrke er Root-Mean-Square, R
 
 Note 6.1-3: Tiltaksverdiene representerer maksimale beregnede eller målte verdier ved arbeidstakers kroppsposisjon.
 
-Note 6.1-4: Gjelder for frekvenser i området 100 kHz-300 GHz: [Øvre tiltaksverdier for elektrisk feltstyrke (E)]2 beregnes som middelverdi for en seksminutters-periode.
+Note 6.1-4: Gjelder for frekvenser i området 100 kHz-300 GHz: [Øvre tiltaksverdier for elektrisk feltstyrke (E)]^2 beregnes som middelverdi for en seksminutters-periode.
 
 *Tabell 6.2. Øvre tiltaksverdier for eksponering for magnetfelt fra 1 Hz til 300 GHz*
 
 | *Frekvensområde, f* | *Øvre tiltaksverdi for magnetisk flukstetthet (B) [µT] (RMS)* |
 | --- | --- |
-| 1 Hz ≤ f < 3 kHz | 3,0 x 105 /f |
+| 1 Hz ≤ f < 3 kHz | 3,0 x 10^5 /f |
 | 3 kHz ≤ f < 10 MHz | 100 |
 | 10 MHz ≤ f < 400 MHz | 0,2 |
-| 400 MHz ≤ f < 2 GHz | 1,0 x 10-5 f1/2 |
+| 400 MHz ≤ f < 2 GHz | 1,0 x 10^-5 f^{1/2} |
 | 2 GHz ≤ f ≤ 300 GHz | 0,45 |
 
 Note 6.2-1: f er frekvens i hertz [Hz].
@@ -2275,7 +2275,7 @@ Note 6.2-2: Øvre tiltaksverdier for eksponering for magnetfelt er Root-Mean-Squ
 
 Note 6.2-3: Tiltaksverdier for eksponering for magnetfelt representerer maksimale beregnede eller målte verdier ved arbeidstakers kroppsposisjon.
 
-Note 6.2-4: Gjelder for frekvenser i området 100 kHz-300 GHz: [Øvre tiltaksverdi for magnetisk flukstetthet (B)]2 beregnes som middelverdi for en seksminutters-periode.
+Note 6.2-4: Gjelder for frekvenser i området 100 kHz-300 GHz: [Øvre tiltaksverdi for magnetisk flukstetthet (B)]^2 beregnes som middelverdi for en seksminutters-periode.
 
 > Vedlegg 6 tilføyd ved [forskrift 21 juni 2016 nr. 760](forskrift/2016-06-21-760) (i kraft 1 juli 2016), endret ved [forskrifter 22 des 2016 nr. 1860](forskrift/2016-12-22-1860) (i kraft 1 jan 2017), [20 des 2017 nr. 2353](forskrift/2017-12-20-2353) (i kraft 1 jan 2018), [5 juni 2026 nr. 1019](forskrift/2026-06-05-1019).
 
@@ -2292,10 +2292,10 @@ Note 6.2-4: Gjelder for frekvenser i området 100 kHz-300 GHz: [Øvre tiltaksver
 
 *Tabell 7.2. Grenseverdier for helsemessige virkninger ved eksponering for intern elektrisk feltstyrke (E) fra 1 Hz til 10 MHz*
 
-| *Frekvensområde, f* | *Grenseverdier for helsemessige virkninger [Vm-1 ]* |
+| *Frekvensområde, f* | *Grenseverdier for helsemessige virkninger [Vm^-1 ]* |
 | --- | --- |
 | 1 Hz ≤ f < 3 kHz | 1,1 |
-| 3 kHz ≤ f ≤ 10 MHz | 3,8 x 10-4 f |
+| 3 kHz ≤ f ≤ 10 MHz | 3,8 x 10^-4 f |
 
 Note 7.2-1: f er frekvens i hertz [Hz].
 
@@ -2305,7 +2305,7 @@ Note 7.2-3: Grenseverdier for helsemessige virkninger er peak-verdier i tid som 
 
 *Tabell 7.3. Grenseverdier for sensoriske virkninger ved eksponering for intern elektrisk feltstyrke (E) fra 1 til 400 Hz*
 
-| *Frekvensområde, f* | *Grenseverdier for sensoriske virkninger*<br>*[Vm-1 ]* |
+| *Frekvensområde, f* | *Grenseverdier for sensoriske virkninger*<br>*[Vm^-1 ]* |
 | --- | --- |
 | 1 Hz ≤ f < 10 Hz | 0,7/f |
 | 10 Hz ≤ f < 25 Hz | 0,07 |
@@ -2319,7 +2319,7 @@ Note 7.3-3: Grenseverdier for sensoriske virkninger er peak-verdier i tid som sv
 
 *Tabell 7.4. Grenseverdier for helsemessige virkninger ved eksponering for elektromagnetisk felt fra 100 kHz til 6 GHz*
 
-| *Helsemessige virkninger* | *Spesifikk energiabsorpsjonsrate (SAR) over en seksminutters-periode*<br>*[W/kg-1 ]* |
+| *Helsemessige virkninger* | *Spesifikk energiabsorpsjonsrate (SAR) over en seksminutters-periode*<br>*[W/kg^-1 ]* |
 | --- | --- |
 | Grenseverdi relatert til helkropps oppvarmingsbelastning | 0,4 |
 | Grenseverdi relatert til lokal oppvarmingsbelastning i hode og kropp | 10 |
@@ -2331,7 +2331,7 @@ Note 7.4-2: Lokal SAR beregnes som middelverdi i en masse av 10 g sammenhengende
 
 *Tabell 7.5. Grenseverdier for sensoriske virkninger ved eksponering for elektromagnetisk felt fra 0,3 GHz til 6 GHz*
 
-| *Frekvensområde, f* | *Lokal spesifikk energiabsorpsjon*<br>*(SA)*<br>*[mJ/kg-1 ]* |
+| *Frekvensområde, f* | *Lokal spesifikk energiabsorpsjon*<br>*(SA)*<br>*[mJ/kg^-1 ]* |
 | --- | --- |
 | 0,3 ≤ f ≤ 6 GHz | 10 |
 
@@ -2339,10 +2339,10 @@ Note 7.5-1: Lokal SA beregnes som gjennomsnittlig masse for 10 g kroppsvev.
 
 *Tabell 7.6. Grenseverdier for helsemessige virkninger ved eksponering for elektromagnetisk felt fra 6 GHz til 300 GHz*
 
-| *Frekvensområde, f* | *Grenseverdier for helsemessige virkninger relatert til strålingstetthet*<br>*[Wm-2 ]* |
+| *Frekvensområde, f* | *Grenseverdier for helsemessige virkninger relatert til strålingstetthet*<br>*[Wm^-2 ]* |
 | --- | --- |
 | 6 ≤ f ≤ 300 GHz | 50 |
 
-Note 7.6-1: Effekttetthet beregnes som middelverdi for 20 cm2 eksponert område. Den lokale maksimale effekttetthet, beregnet som middelverdi for 1 cm2 , bør ikke være mer enn 20 ganger 50 Wm-2 . Effekttettheter fra 6 til 10 GHz beregnes som middelverdi for en seksminutters-periode. Over 10 GHz beregnes effekttettheten som middelverdi over en 68/f1,05 -minutters-periode (hvor f er frekvensen i GHz) for å kompensere for at inntrengningsdybden blir gradvis mindre ved økende frekvens.
+Note 7.6-1: Effekttetthet beregnes som middelverdi for 20 cm2 eksponert område. Den lokale maksimale effekttetthet, beregnet som middelverdi for 1 cm2 , bør ikke være mer enn 20 ganger 50 Wm^-2 . Effekttettheter fra 6 til 10 GHz beregnes som middelverdi for en seksminutters-periode. Over 10 GHz beregnes effekttettheten som middelverdi over en 68/f^{1,05} -minutters-periode (hvor f er frekvensen i GHz) for å kompensere for at inntrengningsdybden blir gradvis mindre ved økende frekvens.
 
 > Vedlegg 7 tilføyd ved [forskrift 21 juni 2016 nr. 760](forskrift/2016-06-21-760) (i kraft 1 juli 2016), endret ved [forskrift 22 des 2016 nr. 1860](forskrift/2016-12-22-1860) (i kraft 1 jan 2017).

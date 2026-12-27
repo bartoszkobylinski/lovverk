@@ -3110,9 +3110,9 @@ Disse bestemmelsene kan fravikes på deponier for inert avfall.
 
   Fyllingens bunn og sider skal bestå av et mineralsk sjikt som oppfyller følgende krav til permeabilitet og tykkelse:
 
-  - deponi beregnet på farlig avfall: K[^1] ≤ 1,0 x 10-9 m/s, tykkelse ≥ 5 m,
-  - deponi beregnet på ordinært avfall: K ≤ 1,0 x 10-9 m/s, tykkelse ≥ 1 m,
-  - deponi beregnet på inert avfall: K ≤ 1,0 x 10-7 m/s, tykkelse ≥ 1 m,
+  - deponi beregnet på farlig avfall: K[^1] ≤ 1,0 x 10^-9 m/s, tykkelse ≥ 5 m,
+  - deponi beregnet på ordinært avfall: K ≤ 1,0 x 10^-9 m/s, tykkelse ≥ 1 m,
+  - deponi beregnet på inert avfall: K ≤ 1,0 x 10^-7 m/s, tykkelse ≥ 1 m,
 
   eller på annen måte gir tilsvarende beskyttelse av jord, grunnvann og overflatevann.
 

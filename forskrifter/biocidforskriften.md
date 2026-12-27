@@ -1313,7 +1313,7 @@ Miljødirektoratet kan ilegge et tilleggsgebyr for behandling av søknader nevnt
 | Reaksjonsprodukter av 5,5-dimetylhydantoin, 5-etyl-5-metylhydantoin med klor (DCEMH) | – | 11 | 21.07.2026[^1] | [(EU) 2025/1262](eu/32025d1262) | Nr. 12zzzzzzzzzzzzze |
 | Etofenproks | 80844-07-1 | 8, 18 | 11.09.2026[^1] | [(EU) 2026/378](eu/32026*0378) | Nr. 12zzzzzzzzzzzzzi |
 | Formaldehyd som frigjøres fra reaksjonsproduktene av paraformaldehyd og 2-hydroksypropylamin (forhold 1:1) | – | 6 | 09.04.2027[^1] | [(EU) 2026/599](eu/32026*0599) | Nr. 12zzzzzzzzzzzzzl |
-| Cypermetrin | 52315-07-8 | 8 | 15.06.20271 | [(EU) 2026/1112](eu/32026d1112) | Nr. 12zzzzzzzzzzzzzp |
+| Cypermetrin | 52315-07-8 | 8 | 15.06.2027[^1] | [(EU) 2026/1112](eu/32026d1112) | Nr. 12zzzzzzzzzzzzzp |
 | Terbutryn | 886-50-0 | 9 | 23.07.2027[^1] | [(EU) 2026/1420](eu/32026d1420) | Nr. 12zzzzzzzzzzzzzs |
 | 1,2-benzisotiazol-3(2H)-on (BIT) | 2634-33-5 | 9 | 23.07.2027[^1] | [(EU) 2026/1420](eu/32026d1420) | Nr. 12zzzzzzzzzzzzzs |
 | Tetrahydro-1,3,4,6-tetrakis(hydroksymetyl)imidazo[4,5-d]imidazol-2,5(1H,3H)-dion (TMAD) | 5395-50-6 | 12 | 23.07.2027[^1] | [(EU) 2026/1420](eu/32026d1420) | Nr. 12zzzzzzzzzzzzzs |

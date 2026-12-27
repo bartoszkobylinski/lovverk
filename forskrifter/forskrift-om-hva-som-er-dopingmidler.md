@@ -87,7 +87,7 @@ Som dopingmidler regnes følgende stoffer og disse stoffers salter og mulige ste
 | boldion, androstadiendion, 1-dehydroandrostendion | androsta-1,4-dien-3,17-dion; 1,4-androstadien-3,17-dion | 897-06-3 |
 | BPC-157 (bepecin) |  | 137525-51-0 |
 | bromantan, bromontan, adamantylbromfenylamin | N-(4-bromofenyl)adamantan-2-amin | 87913-26-6 |
-| CJC-1295<br>(CJC-1295 DAC) | Nɛ30-maleimidopropionyl-[D-Ala2, Gln8, Ala15, Leu27]-Sermorelin-Lys30 | 446262-90-4 |
+| CJC-1295<br>(CJC-1295 DAC) | N^ɛ30-maleimidopropionyl-[D-Ala^2, Gln^8, Ala^15, Leu^27]-Sermorelin-Lys^30 | 446262-90-4 |
 | cyclazodon | (RS)-2-(syklopropylamino)-5-fenyl-1,3-oxazol-4-on | 14461-91-7 |
 | danazol | 17α-etynyl-17β-hydroksyandrost-4-eno[2,3-d]isoksazol | 17230-88-5 |
 | dehydroklormetyltestosteron, klorodehydrometyltestosteron | 4-klor-17β-hydroksy-17α-metylandrosta-1,4-dien-3-on | 2446-23-3 |
@@ -113,7 +113,7 @@ Som dopingmidler regnes følgende stoffer og disse stoffers salter og mulige ste
 | fenprometamin | N-metyl-2-fenylpropan-1-amin | 93-88-9 |
 | fenylpropanolamin, PPA | (1R,2S)-2-amino-1-fenylpropan-1-ol | 14838-15-4 |
 | fluoksymesteron, androfluoren | 9α-fluor-11β-hydroksy-17α-metyltestosteron; 9α-fluor-17α-metylandrost-4-en-11β,17β-diol-3-on | 76-43-7 |
-| formebolon, formyldienolon | 2-formyl-11α-hydroksy-17α-metyl-δ1-testosteron | 2454-11-7 |
+| formebolon, formyldienolon | 2-formyl-11α-hydroksy-17α-metyl-δ^1-testosteron | 2454-11-7 |
 | furazabol, androfurazanol | 17α-metyl-5α-androsta[2,3-c]furazan-17β-ol | 1239-29-8 |
 | furfenoreks | furfurylmetylamfetamin | 3776-93-0 |
 | gestrinon, etylnorgestrienon | 17α-etynyl-18-metylestra-4,9,11-trien-17β-ol-3-on | 16320-04-0 |
@@ -143,7 +143,7 @@ Som dopingmidler regnes følgende stoffer og disse stoffers salter og mulige ste
 | metasteron, metyldrostanolon | 2α,17α-dimetyl-4,5α-dihydrotestosteron | 3381-88-2 |
 | metenolon, metylandrostenolon | 1-metyl-5α-androst-1-en-17β-ol-3-on | 153-00-4 |
 | metoksyfenamin, 2-metoksy-N-metylamfetamin | 1-(2-metoksyfenyl)-N-metylpropan-2-amin | 93-30-1 |
-| metyldienolon | 17α-metyl-19-nor-δ9-testosteron; 17α-metylestra-4,9-dien-17β-ol-3-on | 14531-89-6 |
+| metyldienolon | 17α-metyl-19-nor-δ^9-testosteron; 17α-metylestra-4,9-dien-17β-ol-3-on | 14531-89-6 |
 | metylefedrin, N-metylefedrin | (1R,2S)-2-(dimetylamino)-1-fenyl-1-propanol | 552-79-4 |
 | metylnortestosteron, 11β-metyl-19-nortestosteron, 11β-MNT | 11β-metylestr-4-en-17β-ol-3-on | 18046-77-0 |
 | metyltestosteron, 17α-metyltestosteron | 17α-metylandrost-4-en-17β-ol-3-on | 58-18-4 |
@@ -185,7 +185,7 @@ Som dopingmidler regnes følgende stoffer og disse stoffers salter og mulige ste
 | TB-500 | (2S)-2-[[(2S,3R)-2-[[(2S)-2-[[(2S,3R)-2-[[(2S)-2-[[(2S)-2-[[(2S)-2-acetamido-4-metylpentanoyl]amino]-6-aminoheksanoyl]amino]-6-aminoheksanoyl]amino]-3-hydroksybutanoyl]amino]-4-karboksybutanoyl]amino]-3-hydroksybutanoyl]amino]-5-amino-5-oksopentansyre | 885340-08-9 |
 | Tesamorelin |  | 218949-48-5 |
 | testosteron | 17β-hydroksyandrost-4-en-3-on; androst-4-en-17β-ol-3-on | 58-22-0 |
-| 1-testosteron, δ1-dihydrotestosteron, dihydroboldenon | 17β-hydroksy-5α-androst-1-en-3-on | 65-06-5 |
+| 1-testosteron, δ^1-dihydrotestosteron, dihydroboldenon | 17β-hydroksy-5α-androst-1-en-3-on | 65-06-5 |
 | tetrahydrogestrinon, THG | 18a-homo-pregna-4,9,11-trien-17β-ol-3-on; 17α-etyl-18-metylestra-4,9,11-trien-17β-ol-3-on | 618903-56-3 |
 | tibolon | 7α-metyl-19-nor-17α-pregn-5(10)-en-20-yn-17-ol-3-on | 5630-53-5 |
 | trenbolon, trienolon, trienbolon | estra-4,9,11-trien-17β-ol-3-on | 10161-33-8 |

@@ -802,7 +802,7 @@ Tabell 1
 
 |  |  |  |  |  |  |  |  | (g/kWh) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Type* | *Karbonmonoksid<br>CO = A + B/PN n* |  |  | *Hydrokarboner<br>HC = A + B/PN n* |  |  | *Nitrogenoksider<br>NOx* | *Partikler PT* |
+| *Type* | *Karbonmonoksid<br>CO = A + B/PN ^n* |  |  | *Hydrokarboner<br>HC = A + B/PN ^n* |  |  | *Nitrogenoksider<br>NOx* | *Partikler PT* |
 |  | *A* | *B* | *n* | *A* | *B* | *n* |  |  |
 | Totakts med gnisttenning | 150,0 | 600,0 | 1,0 | 30,0 | 100,0 | 0,75 | 10,0 | Ikke relevant |
 | Firetakts med gnisttenning | 150,0 | 600,0 | 1,0 | 6,0 | 50,0 | 0,75 | 15,0 | Ikke relevant |
@@ -1775,7 +1775,7 @@ Teknisk kontrollorgan skal underrette den som bringer produktet i omsetning elle
 
    S er standardavvik, der:
 
-   S2 ∑ (x – X)2 / (n – 1)
+   S^2 ∑ (x – X)^2 / (n – 1)
 
    X = det aritmetiske gjennomsnittet av resultatene innhentet fra utvalget
 
