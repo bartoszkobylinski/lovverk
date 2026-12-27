@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2015-01-01"
-last_change_in_force: "2017-09-08"
+last_change_in_force: "2026-12-21"
 last_updated: null
-xml_hash: "a2aa6dd7785a883dadef5efb20f4bbf1c917d18978e45015350af2096ef0c3a9"
+xml_hash: "ed3434d85465e068c46e231e9938abda88e5313d936ec3a308c15fa8f2b80d0c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2026-12-27T10:59:41.645716+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -472,9 +472,11 @@ Infrastrukturen skal prosjekteres, bygges og testes i henhold til nasjonale og i
 
 Infrastrukturforvalter skal benytte prosesstandarden EN 50126 ved bygging av ny infrastruktur og ved endring av programmerbare tekniske systemer. Ved andre endringer av infrastruktur skal infrastrukturforvalter vurdere om endringen er av en slik karakter at bruk av EN 50126 er hensiktsmessig. Vurderingen skal dokumenteres.
 
-Infrastrukturforvalter skal benytte standardene EN 50128 og EN 50129 ved anskaffelse av nye signalanlegg og ved endring av elektroniske signalanlegg.
+Infrastrukturforvalter skal benytte standardene EN 50716 og EN 50129 ved anskaffelse av nye signalanlegg og ved endring av elektroniske signalanlegg.
 
 Der det ikke er oppgitt noe annet i denne forskriften er det den siste versjonen av standardene som gjelder.
+
+> Endret ved forskrift [21 des 2026 nr. 3112](forskrift/2026-12-21-3112).
 
 ### § 11-2. Trasé m.m.
 
