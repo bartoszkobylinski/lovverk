@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2000-01-01"
-last_change_in_force: "2026-09-10"
+last_change_in_force: "2026-12-21"
 last_updated: "2023-08-03"
-xml_hash: "9fe7a334db0cf4cd6b3d9a18fbde6d9bc0f8c3a08a49c21e27b5fc45491f8b36"
+xml_hash: "bb31df1b117249a170a5e1f8e505220cd4f7219eaeda3ff21b496085b164a046"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-10T19:19:11.230559+00:00"
+retrieved_at: "2026-12-27T10:59:41.645716+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -903,11 +903,11 @@ Skiftes den bil som brukes privat i løpet av året med en bil med en annen list
 
 > Endret ved [forskrifter 10 jan 2000 nr. 19](forskrift/2000-01-10-19) (fom skatteåret 2000), [17 des 2004 nr. 1709](forskrift/2004-12-17-1709) (fom inntektsåret 2005), [12 des 2008 nr. 1329](forskrift/2008-12-12-1329) (fom inntektsåret 2009).
 
-### § 5-13-8. Innslagspunkt for trinn 2 ved fordelsberegning etter skatteloven § 5-13
+### § 5-13-8. Kostnadskomponent ved fordelsberegning etter skatteloven § 5-13
 
 Departementets myndighet etter [skatteloven § 5-13](lov/1999-03-26-14/§5-13) første ledd første punktum delegeres til Skattedirektoratet.
 
-> Endret ved [forskrift 10 jan 2000 nr. 19](forskrift/2000-01-10-19) (fom skatteåret 2000), opphevet ved [forskrift 17 des 2004 nr. 1709](forskrift/2004-12-17-1709) (fom inntektsåret 2005), tilføyd igjen ved [forskrift 14 des 2005 nr. 1463](forskrift/2005-12-14-1463) (fom inntektsåret 2006).
+> Endret ved [forskrift 10 jan 2000 nr. 19](forskrift/2000-01-10-19) (fom skatteåret 2000), opphevet ved [forskrift 17 des 2004 nr. 1709](forskrift/2004-12-17-1709) (fom inntektsåret 2005), tilføyd igjen ved [forskrift 14 des 2005 nr. 1463](forskrift/2005-12-14-1463) (fom inntektsåret 2006), endret ved forskrift [21 des 2026 nr. 3145](forskrift/2026-12-21-3145) (med virkning fra inntektsåret 2027).
 
 ### § 5-13-9. (Opphevet)
 
@@ -1490,9 +1490,9 @@ Når det er gitt fradrag for premie etter skatteloven § 6-47 c og d første og 
 4. tap som nevnt i [skatteloven § 14-5](lov/1999-03-26-14/§14-5) fjerde ledd bokstav g, når fordringen er en del av kreditors ordinære utlånsvirksomhet,
 5. valutatap på fordringer, i samme utstrekning som valutagevinst er skattepliktig.
 
-(3) Tap på kundefordringer som nevnt i annet ledd bokstav a og rentefordringer etter annet ledd bokstav b, kan likevel avskjæres etter [skatteloven § 6-2 tredje ledd](lov/1999-03-26-14/§6-2/ledd/3) om vilkårene for tapsføring ikke er oppfylt, innen 24 måneder fra fordringen ble etablert. Kundefordring anses etablert da den nærstående ble fakturert eller skulle vært fakturert etter bestemmelser fastsatt i eller i medhold av [bokføringsloven](lov/2004-11-19-73). Rentefordring anses etablert ved utløpet av det kalenderår rentene er påløpt. Tidsperioden forlenges mens debitor er i offentlige gjeldsforhandlinger, under bobehandling etter konkursåpning eller er under rekonstruksjonsforhandlinger.
+(3) Tap på kundefordringer som nevnt i annet ledd bokstav a og rentefordringer etter annet ledd bokstav b, kan likevel avskjæres etter [skatteloven § 6-2 tredje ledd](lov/1999-03-26-14/§6-2/ledd/3) om vilkårene for tapsføring ikke er oppfylt, innen 24 måneder fra fordringen ble etablert. Kundefordring anses etablert da den nærstående ble fakturert eller skulle vært fakturert etter bestemmelser fastsatt i eller i medhold av [bokføringsloven](lov/2004-11-19-73). Rentefordring anses etablert ved utløpet av det kalenderår rentene er påløpt. Tidsperioden forlenges mens debitor er under konkursbehandling eller rekonstruksjonsforhandling etter [konkursloven](lov/1984-06-08-58).
 
-> Tilføyd ved [forskrift 8 mars 2012 nr. 205](forskrift/2012-03-08-205) (med virkning fom 6 okt 2011), endret ved forskrifter [10 nov 2025 nr. 2260](forskrift/2025-11-10-2260) (med virkning fra inntektsåret 2025), [18 des 2025 nr. 2888](forskrift/2025-12-18-2888) (med virkning fra inntektsåret 2026 for fordringer etablert etter 31. desember 2025).
+> Tilføyd ved [forskrift 8 mars 2012 nr. 205](forskrift/2012-03-08-205) (med virkning fom 6 okt 2011), endret ved forskrifter [10 nov 2025 nr. 2260](forskrift/2025-11-10-2260) (med virkning fra inntektsåret 2025), [18 des 2025 nr. 2888](forskrift/2025-12-18-2888) (med virkning fra inntektsåret 2026 for fordringer etablert etter 31. desember 2025), [17 des 2026 nr. 3105](forskrift/2026-12-17-3105) (med virkning fra inntektsåret 2027).
 
 ### Fradrag for kostnader til erverv, vedlikehold eller sikring av inntekt
 
@@ -1519,13 +1519,13 @@ Når det er gitt fradrag for premie etter skatteloven § 6-47 c og d første og 
 
 ### § 6-13-1. Delegasjon
 
-(1) Det kan gis fradrag for merutgifter ved kost og losji for skattyter som på grunn av arbeidet må bo utenfor hjemmet. Fradraget for slike kostnader gis for en periode på inntil 24 måneder fra det tidspunktet skattyteren først gis fradrag. Fradragsperioden kan forlenges med inntil nye 24 måneder ved skifte av kommune for både pendlerbolig og arbeidssted. Tidsbegrensningen gjelder ikke for pendler som bor på brakke.
+(1) Det kan gis fradrag for merutgifter ved kost og losji for skattyter som på grunn av arbeidet må bo utenfor hjemmet. Fradraget for slike kostnader gis for en periode på inntil 24 måneder fra det tidspunktet skattyteren først gis fradrag. Fradragsperioden kan forlenges med inntil nye 24 måneder ved skifte av kommune for både pendlerbolig og arbeidssted. Tidsbegrensningen gjelder ikke for pendler som bor på brakke, flypiloter eller kabinpersonale på fly.
 
 (2) Pendlerbolig i form av brakke eller pensjonat regnes ikke å være egnet for å oppbevare og tilberede mat, og anses ikke for å ha kokemuligheter.
 
 (3) Departementets myndighet etter [skatteloven § 6-13](lov/1999-03-26-14/§6-13) annet ledd til å fastsette satser og etter fjerde ledd til å gi regler til utfylling og gjennomføring, delegeres til Skattedirektoratet.
 
-> Endret ved [forskrifter 19 des 2017 nr. 2376](forskrift/2017-12-19-2376) (med virkning fra inntektsåret 2018, men likevel slik at bortfall av fradragsrett etter [§ 6-13-1](forskrift/1999-11-19-1158/§6-13-1) første ledd tidligst får virkning fra 1. januar 2020), [25 mai 2018 nr. 762](forskrift/2018-05-25-762) (fra inntektsåret 2018), [20 des 2022 nr. 2397](forskrift/2022-12-20-2397) (med virkning fra og med inntektsåret 2023), [20 des 2024 nr. 3405](forskrift/2024-12-20-3405) (med virkning fra inntektsåret 2025).
+> Endret ved [forskrifter 19 des 2017 nr. 2376](forskrift/2017-12-19-2376) (med virkning fra inntektsåret 2018, men likevel slik at bortfall av fradragsrett etter [§ 6-13-1](forskrift/1999-11-19-1158/§6-13-1) første ledd tidligst får virkning fra 1. januar 2020), [25 mai 2018 nr. 762](forskrift/2018-05-25-762) (fra inntektsåret 2018), [20 des 2022 nr. 2397](forskrift/2022-12-20-2397) (med virkning fra og med inntektsåret 2023), [20 des 2024 nr. 3405](forskrift/2024-12-20-3405) (med virkning fra inntektsåret 2025), [21 des 2026 nr. 3145](forskrift/2026-12-21-3145) (med virkning fra inntektsåret 2027, endringen utført i første, ikke andre, ledd, Lovdatas anm.).
 
 ### B. Særlig om merkostnader for skattyter med hjem i annen stat
 
@@ -4828,15 +4828,15 @@ Departementets myndighet etter [skatteloven § 16-30](lov/1999-03-26-14/§16-30)
 
 (1) Bestemmelsene i [§ 16-40](forskrift/1999-11-19-1158/§16-40) gjelder ved krav om fradrag i skatt og trygdeavgift for kostnader til egenutført og innkjøpt forsknings- og utviklingsprosjekt.
 
-(2) Støtte etter [skatteloven § 16-40](lov/1999-03-26-14/§16-40) og denne forskrift [§ 16-40](lov/1999-03-26-14/§16-40) er forenlig med [forskrift 14. november 2008 nr. 1213](forskrift/2008-11-14-1213) om unntak fra notifikasjonsplikt for offentlig støtte, jf. EØS-avtalens vedlegg XV nr. 1j og forordning [(EU) nr. 651/2014](eu/32014r0651) (gruppeunntaksforordningen) artikkel 25.
+(2) Støtte etter [skatteloven § 16-40](lov/1999-03-26-14/§16-40) og denne forskrift § 16-40 er forenlig med [forskrift 2. januar 2023 nr. 2 om unntak fra notifikasjonsplikt for offentlig støtte](forskrift/2023-01-02-2), jf. [EØS-avtalens vedlegg XV](avtale/avt-1992-05-02-1-v15) nr. 1j og forordning (gruppeunntaksforordningen) artikkel 25.
 
-> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 19 aug 2009 nr. 1096](forskrift/2009-08-19-1096), 4 mars 2015 nr. 192 (fom inntektsåret 2015).
+> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 19 aug 2009 nr. 1096](forskrift/2009-08-19-1096), 4 mars 2015 nr. 192 (fom inntektsåret 2015), [21 des 2026 nr. 3200](forskrift/2026-12-21-3200).
 
 ### § 16-40-2. Definisjon av forsknings- og utviklingsprosjekt (FoU)
 
 (1) Med forsknings- og utviklingsprosjekt i [skatteloven § 16-40](lov/1999-03-26-14/§16-40) forstås et avgrenset og målrettet prosjekt med sikte på å fremskaffe ny kunnskap eller nye ferdigheter som antas å være til nytte for bedriften i forbindelse med utvikling av nye eller bedre varer, tjenester eller produksjonsprosesser. Dette omfatter tilegnelse, kombinasjon og bruk av eksisterende kunnskap og ferdigheter for å utarbeide planer, prosjekter eller utkast til nye, endrede eller forbedrede varer, tjenester eller produksjonsprosesser. Eksperimentell produksjon og prøving av varer, tjenester eller produksjonsprosesser er tilsvarende støtteberettiget, forutsatt at de ikke kan brukes eller endres for å brukes til industrielle eller kommersielle formål.
 
-(2) Utvikling av kommersielt anvendelige prototyper og forsøksprosjekter er også omfattet, dersom prototypen nødvendigvis er det endelige, kommersielle produktet, og dersom den er for kostbar å fremstille for bare å brukes til demonstrasjon og validering. I tilfelle en etterfølgende kommersiell bruk av prototype eller pilotprosjekt genererer inntekter, må disse trekkes fra i de berettigede kostnader.
+(2) Utvikling av kommersielt anvendelige prototyper og forsøksprosjekter er også omfattet, dersom prototypen nødvendigvis er det endelige, kommersielle produktet, og dersom den er for kostbar å fremstille for bare å brukes til demonstrasjon og validering.
 
 (3) Alminnelig bedriftsorientert produktutvikling uten forskningspreg omfattes ikke, herunder:
 
@@ -4852,22 +4852,24 @@ Departementets myndighet etter [skatteloven § 16-30](lov/1999-03-26-14/§16-30)
 10. kontingenter, eller andeler til finansiering av fellesforskning der hvor dette ikke er knyttet til gjennomføring av et konkret samarbeidsprosjekt hvor bedriften er aktivt involvert,
 11. kontroll, kvalitetssikring og validering av løpende produksjon og levering av varer og tjenester.
 
-> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 24 mars 2003 nr. 393](forskrift/2003-03-24-393) (fom inntektsåret 2003), [14 jan 2011 nr. 31](forskrift/2011-01-14-31) (fom inntektsåret 2011).
+> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 24 mars 2003 nr. 393](forskrift/2003-03-24-393) (fom inntektsåret 2003), [14 jan 2011 nr. 31](forskrift/2011-01-14-31) (fom inntektsåret 2011), [21 des 2026 nr. 3200](forskrift/2026-12-21-3200) (med virkning fra inntektsåret 2027).
 
-### § 16-40-3. Definisjon av nærstående
+### § 16-40-3. Definisjoner
 
 (1) Med nærstående menes i dette kapittel:
 
 1. selskap mv. som virksomheten, direkte eller indirekte, eier eller kontrollerer med minst 50 prosent,
 2. person eller selskap mv. som, direkte eller indirekte, eier eller kontrollerer virksomheten med minst 50 prosent,
-3. selskap mv. som nærstående etter b, direkte eller indirekte, eier eller kontrollerer med minst 50 prosent,
+3. selskap mv. som nærstående etter bokstav b, direkte eller indirekte, eier eller kontrollerer med minst 50 prosent,
 4. nærstående person etter bokstav b sine foreldre, søsken, barn, barnebarn, ektefelle, samboer, ektefelles foreldre og samboers foreldre, samt selskap mv. som disse, direkte eller indirekte, eier eller kontrollerer med minst 50 prosent,
 5. styremedlem eller daglig leder i virksomheten, og
-6. ektefelle til, eller en person som lever sammen i ekteskapsliknende forhold med, person som er nevnt i e.
+6. ektefelle til, eller en person som lever sammen i ekteskapsliknende forhold med, person som er nevnt i bokstav e.
 
 (2) Person eller selskap mv. regnes som nærstående dersom kravet til eierskap eller kontroll har vært oppfylt på noe tidspunkt i inntektsåret.
 
-> Tilføyd ved [forskrift 17 des 2019 nr. 1886](forskrift/2019-12-17-1886) (med virkning fra inntektsåret 2020), endret ved [forskrift 30 okt 2020 nr. 2206](forskrift/2020-10-30-2206) (med virkning fra inntektsåret 2020, tidligere § 16-40-12).
+(3) Med konsern menes i [skatteloven § 16-40 sjette ledd](lov/1999-03-26-14/§16-40/ledd/6) et morselskap sammen med ett eller flere datterselskaper. Et selskap mv. er morselskap når det ved utgangen av inntektsåret eier aksjer eller andeler som representerer mer enn 50 prosent av stemmene i et annet selskap mv. Det andre selskapet er datterselskap. Et selskap mv. er også datterselskap når ett eller flere datterselskaper, alene eller sammen med morselskapet, ved utgangen av inntektsåret eier aksjer eller andeler som representerer mer enn 50 prosent av stemmene i selskapet.
+
+> Tilføyd ved [forskrift 17 des 2019 nr. 1886](forskrift/2019-12-17-1886) (med virkning fra inntektsåret 2020), endret ved [forskrifter 30 okt 2020 nr. 2206](forskrift/2020-10-30-2206) (med virkning fra inntektsåret 2020, tidligere § 16-40-12), [21 des 2026 nr. 3200](forskrift/2026-12-21-3200) (med virkning fra inntektsåret 2027).
 
 ### § 16-40-4. Godkjenning av prosjekter mv.
 
@@ -4875,9 +4877,12 @@ Departementets myndighet etter [skatteloven § 16-30](lov/1999-03-26-14/§16-30)
 
 (2) Søknad om godkjennelse må inneholde alle nødvendige opplysninger for at Norges forskningsråd skal kunne ta stilling til om prosjektet oppfyller vilkårene i lov og forskrift. Søknad skal sendes på skjema fastsatt av Norges forskningsråd.
 
-(3) Søknad om godkjennelse av prosjekt som mottas av Norges forskningsråd før 1. september skal realitetsbehandles innen utløpet av søknadsåret. Tidspunktet for avslag på søknad om godkjenning av prosjekt i første instans legges til grunn etter [§ 16-40-6](forskrift/1999-11-19-1158/§16-40-6) annet ledd siste punktum dersom det er søkt før søknadsfristen og det særskilte klageorganet godkjenner prosjektet etter klage fra skattyter, jf. [§ 16-40-9](forskrift/1999-11-19-1158/§16-40-9) tredje ledd. Norges forskningsråd kan gi regler om rekkefølge for behandling av søknader som mottas etter søknadsfristen i søknadsåret.
+(3) Søknaden skal inneholde:
 
-> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 23 mai 2006 nr. 534](forskrift/2006-05-23-534) (fom inntektsåret 2006), [30 okt 2020 nr. 2206](forskrift/2020-10-30-2206) (med virkning fra inntektsåret 2020).
+1. Opplysninger om kompetansebehov og nødvendig prosjektpersonell for gjennomføring av prosjektet, herunder om skattyter skal benytte egne ansatte eller innleid personell. Videre skal det opplyses om fordeling av stillingsprosent dersom egne ansatte også skal utføre arbeid i skattyters ordinære virksomhet. Det skal også opplyses om prosjektpersonellet er ansatt hos eller utleid til nærstående, og om det utfører arbeid i andre godkjente prosjekter.
+2. En finansieringsplan for hele prosjektperioden. Planen skal angi prosjektets budsjetterte kostnader fordelt på inntektsår og redegjøre for hvordan kostnadene skal finansieres. Herunder skal det fremgå om kostnadene skal finansieres med skattyters egne midler, ny egenkapital, lån, fradrag etter [skatteloven § 16-40](lov/1999-03-26-14/§16-40), annen offentlig støtte eller andre midler. Skal kostnader finansieres med skattyters egne midler, skal planen bygge på skattyters siste avlagte årsregnskap eller tilsvarende. Har skattyter styre, skal finansieringsplanen være vedtatt av styret før søknaden sendes. Søknaden skal opplyse om datoen for styrets vedtak.
+
+> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 23 mai 2006 nr. 534](forskrift/2006-05-23-534) (fom inntektsåret 2006), [30 okt 2020 nr. 2206](forskrift/2020-10-30-2206) (med virkning fra inntektsåret 2020), [21 des 2026 nr. 3200](forskrift/2026-12-21-3200) (med virkning fra inntektsåret 2027, se endringsforskriften romertall III for overgangsbestemmelse).
 
 ### § 16-40-5. Definisjon av små og mellomstore bedrifter (SMB)
 
@@ -4926,9 +4931,9 @@ Departementets myndighet etter [skatteloven § 16-30](lov/1999-03-26-14/§16-30)
 
 (1) Det gis fradrag for kostnader etter [§ 16-40](forskrift/1999-11-19-1158/§16-40) som er attestert av revisor.
 
-(2) Fradraget gis for kostnader direkte tilknyttet godkjent prosjekt, og som er fradragsberettiget i henhold til [skatteloven kapittel 6](lov/1999-03-26-14/kap6). Videre må kostnadene være omfattet av artikkel 25 (3) i forordning [(EU) nr. 651/2014](eu/32014r0651) (gruppeunntaksforordningen). Kostnader pådratt før godkjennelse av prosjektet kommer til fradrag når de er pådratt i det inntektsår godkjennelsen ble gitt.
+(2) Fradraget gis for kostnader direkte tilknyttet godkjent prosjekt, og som er fradragsberettiget i henhold til [skatteloven kapittel 6](lov/1999-03-26-14/kap6). Videre må kostnadene være omfattet av artikkel 25 (3) i forordning [(EU) nr. 651/2014](eu/32014r0651) (gruppeunntaksforordningen). Ved beregningen av den forholdsmessige reduksjonen av kostnadsrammen i oppstarts- og avslutningsåret etter [skatteloven § 16-40 tredje ledd](lov/1999-03-26-14/§16-40/ledd/3) benyttes hele måneder. For prosjekter godkjent til og med den femtende i måneden medregnes hele måneden. For prosjekter godkjent fra og med den sekstende skjer beregningen fra påfølgende måned.
 
-(3) Personalkostnader og indirekte kostnader henført til godkjent prosjekt beregnes med utgangspunkt i antall timer som ansatt FoU-personell (prosjektleder, vitenskaplig og teknisk personell) utfører på prosjektet med en timesats på 1,2 promille av avtalt og reell årslønn ved utløpet av prosjektperioden eller inntektsåret. Faste avtalte naturalytelser anses som avtalt årslønn etter første punktum. Uregelmessige tillegg som bonuser, overtidsgodtgjørelse mv. inngår ikke i avtalt årslønn etter første punktum. Avtalt årslønn til deltidsansatt FoU-personell omregnes til heltidsstilling ved beregningen etter første punktum. Ved beregningen av kostnader etter første punktum begrenses antall timer for egne ansatte til maksimalt 1850 timer pr. år, og timesatsen begrenses til maksimum 700 kroner pr. time. Tilsvarende maksimal timesats gjelder også ved kjøp av FoU-tjenester fra nærstående. Ved avgjørelsen av hvem som anses som nærstående, gjelder [§ 16-40-3](forskrift/1999-11-19-1158/§16-40-3).
+(3) Personalkostnader og indirekte kostnader henført til godkjent prosjekt beregnes med utgangspunkt i antall timer som ansatt FoU-personell (prosjektleder, vitenskapelig og teknisk personell) utfører på prosjektet med en timesats på 1,2 promille av avtalt og reell årslønn ved utløpet av prosjektperioden eller inntektsåret. Faste avtalte naturalytelser anses som avtalt årslønn etter første punktum. Uregelmessige tillegg som bonuser, overtidsgodtgjørelse mv. inngår ikke i avtalt årslønn etter første punktum. Avtalt årslønn til deltidsansatt FoU-personell omregnes til heltidsstilling ved beregningen etter første punktum. Ved beregningen av kostnader etter første punktum begrenses antall timer for egne ansatte til maksimalt 1850 timer pr. år, og timesatsen begrenses til maksimum 700 kroner pr. time. Tilsvarende maksimal timesats gjelder også ved kjøp av FoU-tjenester fra nærstående. Ved avgjørelsen av hvem som anses som nærstående, gjelder [§ 16-40-3](forskrift/1999-11-19-1158/§16-40-3).
 
 (4) Små og mellomstore bedrifter får fradrag for kostnader knyttet til førstegangs patentering. Fradraget gjelder alle kostnader forut for tildelingen av rettigheten i første jurisdiksjon, herunder kostnader knyttet til utarbeiding, inngivelse og oppfølgning av søknaden så vel som kostnader til å fornye søknaden før rettigheten er tildelt.
 
@@ -4938,7 +4943,7 @@ Departementets myndighet etter [skatteloven § 16-30](lov/1999-03-26-14/§16-30)
 
 (7) Dersom skattyter mottar annen offentlig støtte, må det fremgå av revisorbekreftet dokument at summen av den offentlige støtten til prosjektet ikke overstiger høyeste tillatte samlet støtte i henhold til artikkel 8 i forordning [(EU) nr. 651/2014](eu/32014r0651) (gruppeunntaksforordningen). Hvor samlet offentlig støtte til prosjektet overstiger høyeste tillatte samlet støtte gjøres det reduksjon i skattefradraget. Som offentlig støtte regnes finansiell bistand til prosjektet fra offentlige virkemidler, støtte til prosjektet fra Den europeiske union og differensiert arbeidsgiveravgift.
 
-> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 13 des 2006 nr. 1412](forskrift/2006-12-13-1412) (fom inntektsskatteåret 2007), [14 jan 2011 nr. 31](forskrift/2011-01-14-31) (fom inntektsåret 2011), [10 jan 2014 nr. 20](forskrift/2014-01-10-20) (fom inntektsåret 2014), 4 mars 2015 nr. 192 (fom inntektsåret 2015), [17 des 2019 nr. 1886](forskrift/2019-12-17-1886) (med virkning fra inntektsåret 2020), [18 okt 2024 nr. 2531](forskrift/2024-10-18-2531).
+> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 13 des 2006 nr. 1412](forskrift/2006-12-13-1412) (fom inntektsskatteåret 2007), [14 jan 2011 nr. 31](forskrift/2011-01-14-31) (fom inntektsåret 2011), [10 jan 2014 nr. 20](forskrift/2014-01-10-20) (fom inntektsåret 2014), 4 mars 2015 nr. 192 (fom inntektsåret 2015), [17 des 2019 nr. 1886](forskrift/2019-12-17-1886) (med virkning fra inntektsåret 2020), [18 okt 2024 nr. 2531](forskrift/2024-10-18-2531), [21 des 2026 nr. 3200](forskrift/2026-12-21-3200), [21 des 2026 nr. 3200](forskrift/2026-12-21-3200) (med virkning fra inntektsåret 2027).
 
 ### § 16-40-7. Skattefradrag
 
@@ -4950,11 +4955,13 @@ Ved fordeling av skatt mellom skattekreditorene skal skattefradraget etter skatt
 
 (1) Skattyter som krever fradrag etter [skatteloven § 16-40](lov/1999-03-26-14/§16-40) skal i tilknytning til aktuelle opplysninger i skattemeldingen fremlegge revisors bekreftelse som nevnt i [§ 16-40-6](forskrift/1999-11-19-1158/§16-40-6). Det skal føres eget regnskap for prosjektet som på oppfordring fremlegges for skattemyndighetene.
 
-(2) Regnskapet etter første ledd må dokumentere både de beregnede og de faktiske kostnadene. Prosjektregnskapet må føres løpende gjennom året. Som dokumentasjon av personal- og indirekte kostnader må det kunne fremlegges timelister for FoU-personale som viser, fordelt pr. dag, navn på FoU-person, antall timer samt hvilke delmål som er bearbeidet. FoU-medarbeider og prosjektansvarlig signerer timelistene løpende, og minst hvert kvartal. Vedkommendes nominelle årslønn samt tidspunkt og størrelse på siste lønnsregulering må kunne dokumenteres. Virksomhet som krever fradrag for FoU-tjenester kjøpt fra nærstående for over 100 000 kr eks. mva., plikter som dokumentasjon for kostnadene å vedlegge underleverandørers prosjektregnskap og grunnlagsdokumentasjon ved faktura. Ved avgjørelsen av hvem som anses som nærstående, gjelder [§ 16-40-3](forskrift/1999-11-19-1158/§16-40-3).
+(2) Regnskapet etter første ledd må dokumentere både de beregnede og de faktiske kostnadene. Prosjektregnskapet må føres løpende gjennom året. Som dokumentasjon av personal- og indirekte kostnader må det kunne fremlegges timelister for FoU-personale som viser, fordelt pr. dag, navn på FoU-person, antall timer samt hvilke delmål som er bearbeidet. FoU-medarbeider og prosjektansvarlig signerer timelistene løpende, og minst hvert kvartal. Vedkommendes nominelle årslønn samt tidspunkt og størrelse på siste lønnsregulering må kunne dokumenteres.
 
-(3) Norges forskningsråd gir skattemyndighetene underretning om godkjente prosjekter.
+(3) Skattyter som krever fradrag for kostnader knyttet til transaksjoner med nærstående for over 100 000 kroner eks. mva. i inntektsåret, plikter som dokumentasjon for kostnadene å vedlegge nærståendes prosjektregnskap og grunnlagsdokumentasjon ved faktura. For nærståendes personal- og indirekte kostnader gjelder samme dokumentasjonsplikt som i annet ledd. For øvrige kostnader fra nærstående skal dokumentasjonen beskrive hva som er levert, hvilken tilknytning kostnaden har til prosjektet, og hvilke delmål kostnaden er brukt til. Ved avgjørelsen av hvem som anses som nærstående, gjelder [§ 16-40-3](forskrift/1999-11-19-1158/§16-40-3).
 
-> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 14 jan 2011 nr. 31](forskrift/2011-01-14-31) (fom inntektsåret 2011), [9 des 2016 nr. 1534](forskrift/2016-12-09-1534) (i kraft 1 jan 2017), [17 des 2019 nr. 1886](forskrift/2019-12-17-1886) (med virkning fra inntektsåret 2020), [12 mai 2022 nr. 865](forskrift/2022-05-12-865) (i kraft 1 jan 2023 med virkning for levering av skattemeldingen for 2022), [18 okt 2024 nr. 2531](forskrift/2024-10-18-2531).
+(4) Norges forskningsråd gir skattemyndighetene underretning om godkjente prosjekter.
+
+> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 14 jan 2011 nr. 31](forskrift/2011-01-14-31) (fom inntektsåret 2011), [9 des 2016 nr. 1534](forskrift/2016-12-09-1534) (i kraft 1 jan 2017), [17 des 2019 nr. 1886](forskrift/2019-12-17-1886) (med virkning fra inntektsåret 2020), [12 mai 2022 nr. 865](forskrift/2022-05-12-865) (i kraft 1 jan 2023 med virkning for levering av skattemeldingen for 2022), [18 okt 2024 nr. 2531](forskrift/2024-10-18-2531), [21 des 2026 nr. 3200](forskrift/2026-12-21-3200) (med virkning fra inntektsåret 2027).
 
 ### § 16-40-9. Kompetanseforhold og klageadgang
 
@@ -4968,17 +4975,21 @@ Ved fordeling av skatt mellom skattekreditorene skal skattefradraget etter skatt
 
 ### § 16-40-10. Rapportering til Norges forskningsråd
 
-(1) Norges forskningsråd kan kreve at bedriften skal rapportere fremdrift og oppnådde resultater i godkjent prosjekt.
+(1) Norges forskningsråd kan kreve at skattyter skal rapportere fremdrift og oppnådde resultater i godkjent prosjekt. Er prosjektets kostnader i et inntektsår mer enn 20 prosent høyere enn budsjettert i finansieringsplanen etter [§ 16-40-4 tredje ledd bokstav b](forskrift/1999-11-19-1158/§16-40-4/ledd/3/bokstav/b), skal rapporteringen redegjøre for hvordan merkostnadene er finansiert. Rapporteringen skal også omfatte andre vesentlige endringer i opplysningene etter [§ 16-40-4 tredje ledd](forskrift/1999-11-19-1158/§16-40-4/ledd/3).
 
 (2) Norges forskningsråd kan inndra godkjenningen etter [§ 16-40-4](forskrift/1999-11-19-1158/§16-40-4) dersom skattyter ikke oppfyller rapporteringsplikten etter første ledd, eller innrapporterer uriktige eller mangelfulle opplysninger. Det samme gjelder godkjent prosjekt som ikke oppfyller vilkårene for forsknings- og utviklingsarbeid i [§ 16-40-4](forskrift/1999-11-19-1158/§16-40-4). Inndragning av godkjenning etter første og andre punktum kan gis virkning for inneværende og tidligere inntektsår. Krav om tilbakesøking av skattefradrag etter [§ 16-40](forskrift/1999-11-19-1158/§16-40) anses som et skatte- og avgiftskrav etter skattebetalingsloven.
 
-> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 14 jan 2011 nr. 31](forskrift/2011-01-14-31) (fom inntektsåret 2011), [1 juli 2011 nr. 709](forskrift/2011-07-01-709).
+> Tilføyd ved [forskrift 4 des 2002 nr. 1347](forskrift/2002-12-04-1347) (fom inntektsåret 2002 jf. [forskrift 20 des 2002 nr. 1626](forskrift/2002-12-20-1626)), endret ved [forskrifter 14 jan 2011 nr. 31](forskrift/2011-01-14-31) (fom inntektsåret 2011), [1 juli 2011 nr. 709](forskrift/2011-07-01-709), [21 des 2026 nr. 3200](forskrift/2026-12-21-3200) (med virkning fra inntektsåret 2027, se endringsforskriften romertall III for overgangsbestemmelse).
 
 ### § 16-40-11. Utveksling av opplysninger
 
-Norges forskningsråd og skattemyndighetene kan uavhengig av taushetsplikt utveksle opplysninger for å sikre kontroll av et forsknings- og utviklingsprosjekt etter [skatteloven § 16-40](lov/1999-03-26-14/§16-40). Også opplysninger som Norges forskningsråd mottar etter første punktum er underlagt taushetspliktsreglene i skatteforvaltningsloven.
+(1) Skattemyndighetene skal, uten hinder av taushetsplikt hos Norges forskningsråd, ha tilgang til opplysninger som er nødvendige for å sikre effektiv forvaltning og kontroll av forsknings- og utviklingsprosjekter etter [skatteloven § 16-40](lov/1999-03-26-14/§16-40). Dette omfatter blant annet opplysninger som er innhentet i forbindelse med søknaden, opplysninger etter [§ 16-40-4 tredje ledd](forskrift/1999-11-19-1158/§16-40-4/ledd/3), års- og sluttrapport, samt oppdaterte prosjektopplysninger. Det skal i tillegg deles opplysninger om godkjente prosjekter som Norges forskningsråd mener bør kontrolleres nærmere.
 
-> Tilføyd ved [forskrift 1 juli 2011 nr. 709](forskrift/2011-07-01-709), endret ved [forskrift 9 des 2016 nr. 1534](forskrift/2016-12-09-1534) (i kraft 1 jan 2017).
+(2) Norges forskningsråd skal, uten hinder av taushetsplikt hos skattemyndighetene, få tilgang til opplysninger som er nødvendige for å sikre effektiv forvaltning og kontroll av forsknings- og utviklingsprosjekter etter [skatteloven § 16-40](lov/1999-03-26-14/§16-40). Dette omfatter blant annet opplysninger som er gitt i skattemeldingen eller som er innhentet eller mottatt ved skattefastsettingen. Det samme gjelder opplysninger om kontroll av fradrag etter [skatteloven § 16-40](lov/1999-03-26-14/§16-40) og resultatet av kontrollen. Opplysninger om straffbare forhold og administrative reaksjoner kan likevel ikke deles når det er gått mer enn fem år siden rettskraftig dom, vedtak om administrativ reaksjon ble endelig eller vedtatt forelegg.
+
+(3) Opplysninger som Norges forskningsråd mottar etter annet ledd, er underlagt taushetspliktreglene i [skatteforvaltningsloven kapittel 3](lov/2016-05-27-14/kap3).
+
+> Tilføyd ved [forskrift 1 juli 2011 nr. 709](forskrift/2011-07-01-709), endret ved [forskrifter 9 des 2016 nr. 1534](forskrift/2016-12-09-1534) (i kraft 1 jan 2017), [21 des 2026 nr. 3200](forskrift/2026-12-21-3200) (med virkning fra inntektsåret 2027).
 
 ## Kapittel 17. Skattebegrensning
 
@@ -5740,7 +5751,7 @@ Den risikofrie renten ved fremføring av negativ grunnrenteinntekt, jf. [skattel
 
 ## Kapittel 20. Særregler om skattlegging av utenlandske arbeidstakere mv. (kildeskatteordning)
 
-> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrift [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere kapittel 19).
+> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrift [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere kapittel 19). **Endres** ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
 
 ### § 20-1. Anvendelsesområde
 
@@ -5788,7 +5799,7 @@ Har skattyter som blir bosatt i riket, jf. skatteloven 2-1, brutto kapitalinntek
 
 ## Kapittel 21. Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
 
-> Endret ved [forskrifter 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere kapittel 19), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere kapittel 20).
+> Endret ved [forskrifter 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere kapittel 19), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere kapittel 20). **Endres** ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
 
 ### § 21-1. Ikrafttredelse
 
