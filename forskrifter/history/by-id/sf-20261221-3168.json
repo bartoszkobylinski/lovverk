@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261221-3168",
+  "events": [
+    {
+      "commit": "c6fc65c",
+      "date": "2026-12-27",
+      "from_path": null,
+      "lines_added": 105,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-regulering-av-fisket-etter-brosme-og-lange-nord-for-62-n-i-2027.md",
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-brosme-og-lange-nord-for-62-n-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # kravforskriften — Change history
 
-_3 events; doc_id `sf-20141210-1572`._
+_4 events; doc_id `sf-20141210-1572`._
+
+## 2026-12-27 — Content updated
+Lines: +6 -4.
+Subject: `update(forskrift): kravforskriften`
+Commit: `4a8a398`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

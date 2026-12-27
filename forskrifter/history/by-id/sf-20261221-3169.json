@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261221-3169",
+  "events": [
+    {
+      "commit": "796f0c8",
+      "date": "2026-12-27",
+      "from_path": null,
+      "lines_added": 26,
+      "lines_removed": 32,
+      "path": "forskrifter/forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjøen-og-skagerrak-i-2027.md",
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjøen-og-skagerrak-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

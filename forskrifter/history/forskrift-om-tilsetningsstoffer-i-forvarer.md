@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tilsetningsstoffer-i-forvarer — Change history
 
-_11 events; doc_id `sf-20050412-0319`._
+_12 events; doc_id `sf-20050412-0319`._
+
+## 2026-12-27 — Content updated
+Lines: +40 -29.
+Subject: `update(forskrift): forskrift-om-tilsetningsstoffer-i-forvarer`
+Commit: `547e719`.
 
 ## 2026-12-17 — Content updated
 Lines: +42 -25.

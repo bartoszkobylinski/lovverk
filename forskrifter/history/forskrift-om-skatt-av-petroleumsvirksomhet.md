@@ -7,7 +7,17 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-skatt-av-petroleumsvirksomhet — Change history
 
-_2 events; doc_id `sf-19930430-0316`._
+_4 events; doc_id `sf-19930430-0316`._
+
+## 2026-12-27 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-skatt-av-petroleumsvirksomhet`
+Commit: `d3f5102`.
+
+## 2026-04-29 — Content updated
+Lines: +2 -1.
+Subject: `migration: backfill eu_basis for 4523 documents`
+Commit: `3d499af`.
 
 ## 2026-04-27 — Filename renamed
 Renamed: `forskrifter/sf-19930430-0316.md` → `forskrifter/forskrift-om-skatt-av-petroleumsvirksomhet.md`.

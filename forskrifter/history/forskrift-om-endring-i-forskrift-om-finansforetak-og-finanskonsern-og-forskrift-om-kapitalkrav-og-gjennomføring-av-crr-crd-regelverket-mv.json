@@ -2,6 +2,16 @@
   "doc_id": "sf-20261218-3087",
   "events": [
     {
+      "commit": "9994529",
+      "date": "2026-12-27",
+      "from_path": null,
+      "lines_added": 19,
+      "lines_removed": 19,
+      "subject": "update(forskrift): forskrift-om-endring-i-forskrift-om-finansforetak-og-finanskonsern-og-forskrift-om-kapitalkrav-og-gjennomføring-av-crr-crd-regelverket-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "27d5373",
       "date": "2026-12-24",
       "from_path": null,

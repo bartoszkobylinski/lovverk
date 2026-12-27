@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-regnskap-for-oljeskattepliktige — Change history
 
-_4 events; doc_id `sf-19761217-0008`._
+_5 events; doc_id `sf-19761217-0008`._
+
+## 2026-12-27 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-regnskap-for-oljeskattepliktige`
+Commit: `d41aa4c`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

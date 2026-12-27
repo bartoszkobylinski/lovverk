@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-interesseoverføring-etter-petrsktl — Change history
 
-_4 events; doc_id `sf-20090701-0956`._
+_5 events; doc_id `sf-20090701-0956`._
+
+## 2026-12-27 — Content updated
+Lines: +2 -2.
+Subject: `update(forskrift): forskrift-om-interesseoverføring-etter-petrsktl`
+Commit: `dd3a953`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Sentrale forskrifter
 
-_5368 current documents_
+_5374 current documents_
 
 - [12-pax-forskriften](12-pax-forskriften.md) — Forskrift om fartøy under 24 meter som fører 12 eller færre passasjerer
 - [a-kriminformasjonsforskriften](a-kriminformasjonsforskriften.md) — Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)
@@ -1321,6 +1321,7 @@ _5368 current documents_
 - [endr-i-forurensningsforskriften-2026](endr-i-forurensningsforskriften-2026.md) — Forskrift om endring i forurensningsforskriften kapittel 39 (indeksregulering av gebyrsatser)
 - [endr-i-fsfin-forskrift-til-skatteloven](endr-i-fsfin-forskrift-til-skatteloven.md) — Forskrift om endring i forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14
 - [endr-i-fsfin-forskrift-til-skatteloven-2026](endr-i-fsfin-forskrift-til-skatteloven-2026.md) — Forskrift om endring i forskrift til skatteloven
+- [endr-i-fsfin-forskrift-til-skatteloven-2026-12-18](endr-i-fsfin-forskrift-til-skatteloven-2026-12-18.md) — Forskrift om endring i forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14
 - [endr-i-førerkortforskriften](endr-i-førerkortforskriften.md) — Forskrift om endring i forskrift om førerkort m.m. (førerkortforskriften)
 - [endr-i-førerkortforskriften-2026](endr-i-førerkortforskriften-2026.md) — Forskrift om endring i forskrift om førerkort (førerkortforskriften)
 - [endr-i-høstingsforskriften](endr-i-høstingsforskriften.md) — Forskrift om endring i forskrift om gjennomføring av fiske, fangst og høsting av viltlevende marine ressurser
@@ -1464,7 +1465,6 @@ _5368 current documents_
 - [forskningsetikkforskriften](forskningsetikkforskriften.md) — Forskrift om forskningsetiske komiteer og utvalg (forskningsetikkforskriften)
 - [forskr-ang-beskyttelse-av-kulturverdier](forskr-ang-beskyttelse-av-kulturverdier.md) — Erklæring angående beskyttelse av kulturverdier i tilfelle av væpnet konflikt.
 - [forskr-fangstdokumentasjon-for-makrellstørje-mv](forskr-fangstdokumentasjon-for-makrellstørje-mv.md) — Forskrift om fangstdokumentasjon for makrellstørje (Thunnus thynnus), storøyet tunfisk (bigeye tuna/Thunnus obesus) og sverdfisk (Xiphias gladius)
-- [forskr-for-andeler-i-petroleumsforekomst](forskr-for-andeler-i-petroleumsforekomst.md) — Forskrift for skattemessig behandling av deltakere i samordning og omfordeling av andeler i petroleumsforekomst.
 - [forskr-om-administrasjon-av-fiskerpensjonstrygd](forskr-om-administrasjon-av-fiskerpensjonstrygd.md) — Forskrift om administrasjon av pensjonstrygden for fiskere.
 - [forskr-om-ansatterepresentasjon-i-vinmonopolet](forskr-om-ansatterepresentasjon-i-vinmonopolet.md) — Forskrift om ansattes rett til representasjon i AS Vinmonopolets styre og bedriftsforsamling.
 - [forskr-om-ansattes-styrerepresentasjon-i-hf](forskr-om-ansattes-styrerepresentasjon-i-hf.md) — Forskrift til helseforetakslovens bestemmelser om de ansattes rett til representasjon i regionale helseforetaks og helseforetaks styrer.
@@ -1606,6 +1606,7 @@ _5368 current documents_
 - [forskrift-for-osm-aviation-academy](forskrift-for-osm-aviation-academy.md) — Forskrift for OSM Aviation Academy
 - [forskrift-for-reindriftens-utviklingsfond](forskrift-for-reindriftens-utviklingsfond.md) — Forskrift for Reindriftens Utviklingsfond
 - [forskrift-for-sivil-transportberedskap](forskrift-for-sivil-transportberedskap.md) — Forskrift for sivil transportberedskap
+- [forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleumsforekomst](forskrift-for-skattemessig-behandling-av-deltakere-i-samordning-og-omfordeling-av-andeler-i-petroleumsforekomst.md) — Forskrift for skattemessig behandling av deltakere i samordning og omfordeling av andeler i petroleumsforekomst.
 - [forskrift-for-statens-banksikringsfond](forskrift-for-statens-banksikringsfond.md) — Forskrift for virksomheten til Statens Banksikringsfond.
 - [forskrift-for-statens-barne-og-ungdomsråd](forskrift-for-statens-barne-og-ungdomsråd.md) — Forskrifter for Statens barne- og ungdomsråd.
 - [forskrift-for-strømstøtteordningen-for-frivillig-sektor](forskrift-for-strømstøtteordningen-for-frivillig-sektor.md) — Forskrift for strømstøtteordningen for frivillig sektor
@@ -2246,6 +2247,7 @@ _5368 current documents_
 - [forskrift-om-forbud-mot-fiske-av-brudge-og-pigghå-mv](forskrift-om-forbud-mot-fiske-av-brudge-og-pigghå-mv.md) — Forskrift om forbud mot fiske og fangst av brugde, pigghå, håbrann og silkehai
 - [forskrift-om-forbud-mot-fiske-i-gytefelt-for-torsk](forskrift-om-forbud-mot-fiske-i-gytefelt-for-torsk.md) — Forskrift om forbud mot fiske i gytefelt for torsk
 - [forskrift-om-forbud-mot-fiske-i-gyteområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-i-2026](forskrift-om-forbud-mot-fiske-i-gyteområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-i-2026.md) — Forskrift om forbud mot fiske i gyteområder for torsk i Norges økonomiske sone sør for 62° i 2026
+- [forskrift-om-forbud-mot-fiske-i-gyteområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-i-2027](forskrift-om-forbud-mot-fiske-i-gyteområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-i-2027.md) — Forskrift om forbud mot fiske i gyteområder for torsk i Norges økonomiske sone sør for 62° i 2027
 - [forskrift-om-forbud-mot-fiske-i-oppvekstområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-n-i-2026](forskrift-om-forbud-mot-fiske-i-oppvekstområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-n-i-2026.md) — Forskrift om forbud mot fiske i oppvekstområder for torsk i Norges økonomiske sone sør for 62° N i 2026
 - [forskrift-om-forbud-mot-fiske-mv-på-nornefeltet](forskrift-om-forbud-mot-fiske-mv-på-nornefeltet.md) — Forskrift om område med forbud mot oppankring og fiske på Nornefeltet.
 - [forskrift-om-forbud-mot-fisket-etter-lodde-i-barentshavet-i-2026](forskrift-om-forbud-mot-fisket-etter-lodde-i-barentshavet-i-2026.md) — Forskrift om forbud mot fisket etter lodde i Barentshavet i 2026
@@ -3445,6 +3447,7 @@ _5368 current documents_
 - [forskrift-om-regulering-av-fisket-etter-blåkveite-nord-for-62-n-i-2026](forskrift-om-regulering-av-fisket-etter-blåkveite-nord-for-62-n-i-2026.md) — Forskrift om regulering av fisket etter blåkveite nord for 62° N i 2026
 - [forskrift-om-regulering-av-fisket-etter-blåkveite-nord-for-62-n-i-2027](forskrift-om-regulering-av-fisket-etter-blåkveite-nord-for-62-n-i-2027.md) — Forskrift om regulering av fisket etter blåkveite nord for 62° N i 2027
 - [forskrift-om-regulering-av-fisket-etter-brisling-i-2026-2027](forskrift-om-regulering-av-fisket-etter-brisling-i-2026-2027.md) — Forskrift om regulering av fisket etter brisling i 2026–2027
+- [forskrift-om-regulering-av-fisket-etter-brosme-og-lange-nord-for-62-n-i-2027](forskrift-om-regulering-av-fisket-etter-brosme-og-lange-nord-for-62-n-i-2027.md) — Forskrift om regulering av fisket etter brosme og lange nord for 62° N i 2027
 - [forskrift-om-regulering-av-fisket-etter-bunnfisk-i-færøyenes-fiskerisone-i-2026](forskrift-om-regulering-av-fisket-etter-bunnfisk-i-færøyenes-fiskerisone-i-2026.md) — Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2026
 - [forskrift-om-regulering-av-fisket-etter-bunnfisk-i-færøyenes-fiskerisone-i-2027](forskrift-om-regulering-av-fisket-etter-bunnfisk-i-færøyenes-fiskerisone-i-2027.md) — Forskrift om regulering av fisket etter bunnfisk i Færøyenes fiskerisone i 2027
 - [forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafc-reguleringsområde-i-2026](forskrift-om-regulering-av-fisket-etter-dyphavsarter-i-neafc-reguleringsområde-i-2026.md) — Forskrift om regulering av fisket etter dyphavsarter i NEAFC' reguleringsområde i 2026
@@ -3453,6 +3456,7 @@ _5368 current documents_
 - [forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027](forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027.md) — Forskrift om regulering av fisket etter hestmakrell i 2027
 - [forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2026](forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2026.md) — Forskrift om regulering av fisket etter hyse i fiskevernsonen ved Svalbard i 2026
 - [forskrift-om-regulering-av-fisket-etter-hyse-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-hyse-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter hyse i Nordsjøen og Skagerrak i 2026
+- [forskrift-om-regulering-av-fisket-etter-hyse-sør-for-62-grader-nord-i-nordsjøen-og-skagerrak-i-2027](forskrift-om-regulering-av-fisket-etter-hyse-sør-for-62-grader-nord-i-nordsjøen-og-skagerrak-i-2027.md) — Forskrift om regulering av fisket etter hyse sør for 62 grader nord i Nordsjøen og Skagerrak i 2027
 - [forskrift-om-regulering-av-fisket-etter-kolmule-i-2026](forskrift-om-regulering-av-fisket-etter-kolmule-i-2026.md) — Forskrift om regulering av fisket etter kolmule i 2026
 - [forskrift-om-regulering-av-fisket-etter-kveite-nord-for-62-n-i-2026](forskrift-om-regulering-av-fisket-etter-kveite-nord-for-62-n-i-2026.md) — Forskrift om regulering av fisket etter kveite nord for 62° N i 2026
 - [forskrift-om-regulering-av-fisket-etter-leppefisk-i-2026](forskrift-om-regulering-av-fisket-etter-leppefisk-i-2026.md) — Forskrift om regulering av fisket etter leppefisk i 2026
@@ -3478,6 +3482,7 @@ _5368 current documents_
 - [forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2026](forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2026.md) — Forskrift om regulering av fisket etter torsk i fiskevernsonen ved Svalbard i 2026
 - [forskrift-om-regulering-av-fisket-etter-torsk-i-nafo-underområde-3m-i-2026](forskrift-om-regulering-av-fisket-etter-torsk-i-nafo-underområde-3m-i-2026.md) — Forskrift om regulering av fisket etter torsk i NAFO-underområde 3M i 2026
 - [forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter torsk i Nordsjøen og Skagerrak i 2026
+- [forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjøen-og-skagerrak-i-2027](forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjøen-og-skagerrak-i-2027.md) — Forskrift om regulering av fisket etter torsk i Nordsjøen og Skagerrak i 2027
 - [forskrift-om-regulering-av-fisket-etter-vassild-og-strømsild-i-2026](forskrift-om-regulering-av-fisket-etter-vassild-og-strømsild-i-2026.md) — Forskrift om regulering av fisket etter vassild og strømsild i 2026
 - [forskrift-om-regulering-av-fisket-etter-vassild-og-strømsild-i-2027](forskrift-om-regulering-av-fisket-etter-vassild-og-strømsild-i-2027.md) — Forskrift om regulering av fisket etter vassild og strømsild i 2027
 - [forskrift-om-regulering-av-fisket-etter-øyepål-i-2026](forskrift-om-regulering-av-fisket-etter-øyepål-i-2026.md) — Forskrift om regulering av fisket etter øyepål i 2026
@@ -4579,7 +4584,7 @@ _5368 current documents_
 - [kirkebyggforskriften](kirkebyggforskriften.md) — Forskrift om forvaltning av kulturhistorisk verdifulle kirker (kirkebyggforskriften)
 - [kirkeordning-for-den-norske-kirke](kirkeordning-for-den-norske-kirke.md) — Kirkeordning for Den norske kirke
 - [kjernejournalforskriften](kjernejournalforskriften.md) — Forskrift om nasjonal kjernejournal (kjernejournalforskriften)
-- [kjæledyrforskriften](kjæledyrforskriften.md) — Forskrift om ikke-kommersiell forflytning av kjæledyr (kjæledyrforskriften)
+- [kjæledyrforskriften-2026](kjæledyrforskriften-2026.md) — Forskrift om ikke-kommersiell forflytning av kjæledyr (kjæledyrforskriften)
 - [kjøretøyforskriften](kjøretøyforskriften.md) — Forskrift om tekniske krav og godkjenning av kjøretøy, deler og utstyr (kjøretøyforskriften)
 - [kjøttvareforskriften](kjøttvareforskriften.md) — Forskrift om kjøttråvarer og kjøttprodukter.
 - [klareringsforskriften](klareringsforskriften.md) — Forskrift om sikkerhetsklarering og annen klarering (klareringsforskriften)
@@ -5115,6 +5120,7 @@ _5368 current documents_
 - [stortingsvedtak-om-frekvens-og-nummeravgift-for-2027](stortingsvedtak-om-frekvens-og-nummeravgift-for-2027.md) — Stortingsvedtak om frekvens- og nummeravgift for 2027
 - [stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser](stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser.md) — Stortingsvedtak om inntekter ved tildeling av tillatelser
 - [stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser-for-2026](stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser-for-2026.md) — Stortingsvedtak om inntekter ved tildeling av tillatelser for 2026
+- [stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser-for-2027](stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser-for-2027.md) — Stortingsvedtak om inntekter ved tildeling av tillatelser for 2027
 - [stortingsvedtak-om-merverdiavgift-for-2026](stortingsvedtak-om-merverdiavgift-for-2026.md) — Stortingsvedtak om merverdiavgift for 2026
 - [stortingsvedtak-om-merverdiavgift-for-2027](stortingsvedtak-om-merverdiavgift-for-2027.md) — Stortingsvedtak om merverdiavgift for 2027
 - [stortingsvedtak-om-miljøavgift-på-plantevernmidler-for-2026](stortingsvedtak-om-miljøavgift-på-plantevernmidler-for-2026.md) — Stortingsvedtak om miljøavgift på plantevernmidler for 2026

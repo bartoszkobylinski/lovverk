@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261221-3170",
+  "events": [
+    {
+      "commit": "aeacb33",
+      "date": "2026-12-27",
+      "from_path": null,
+      "lines_added": 16,
+      "lines_removed": 20,
+      "subject": "add(forskrift): forskrift-om-forbud-mot-fiske-i-gyteområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-forbud-mot-fiske-i-gyteområder-for-torsk-i-norges-økonomiske-sone-sør-for-62-i-2027"
+}

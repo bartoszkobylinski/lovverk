@@ -2,6 +2,17 @@
   "doc_id": "sf-20050412-0319",
   "events": [
     {
+      "commit": "547e719",
+      "date": "2026-12-27",
+      "from_path": null,
+      "lines_added": 40,
+      "lines_removed": 29,
+      "path": "forskrifter/forskrift-om-tilsetningsstoffer-i-forvarer.md",
+      "subject": "update(forskrift): forskrift-om-tilsetningsstoffer-i-forvarer",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "27976a0",
       "date": "2026-12-17",
       "from_path": null,

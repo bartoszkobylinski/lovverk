@@ -2,6 +2,17 @@
   "doc_id": "sf-19991119-1158",
   "events": [
     {
+      "commit": "05b1348",
+      "date": "2026-12-27",
+      "from_path": null,
+      "lines_added": 42,
+      "lines_removed": 31,
+      "path": "forskrifter/fsfin-forskrift-til-skatteloven.md",
+      "subject": "update(forskrift): fsfin-forskrift-til-skatteloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "b6591ef",
       "date": "2026-12-10",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-innkjøpsordning-for-funksjonell-internettilgang — Change history
 
-_4 events; doc_id `sf-20250925-1997`._
+_5 events; doc_id `sf-20250925-1997`._
+
+## 2026-12-27 — Content updated
+Lines: +7 -5.
+Subject: `update(forskrift): forskrift-om-innkjøpsordning-for-funksjonell-internettilgang`
+Commit: `e4c2a64`.
 
 ## 2026-12-24 — Content updated
 Lines: +7 -5.

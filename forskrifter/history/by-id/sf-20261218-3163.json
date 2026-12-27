@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261218-3163",
+  "events": [
+    {
+      "commit": "f93c7d7",
+      "date": "2026-12-27",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "path": "forskrifter/stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser-for-2027.md",
+      "subject": "add(forskrift): stortingsvedtak-om-inntekter-ved-tildeling-av-tillatelser-for-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}
