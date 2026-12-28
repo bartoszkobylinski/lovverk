@@ -2,6 +2,16 @@
   "doc_id": "sf-20240326-0541",
   "events": [
     {
+      "commit": "7af2f9a",
+      "date": "2026-12-28",
+      "from_path": null,
+      "lines_added": 632,
+      "lines_removed": 216,
+      "subject": "update(forskrift): forskrift-til-utfylling-og-gjennomføring-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "72e1b11",
       "date": "2026-09-09",
       "from_path": null,

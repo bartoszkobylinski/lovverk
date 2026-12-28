@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261221-3195",
+  "events": [
+    {
+      "commit": "6bd7c97",
+      "date": "2026-12-28",
+      "from_path": null,
+      "lines_added": 62,
+      "lines_removed": 97,
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-sild-i-nordsjøen-og-skagerrak-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-regulering-av-fisket-etter-sild-i-nordsjøen-og-skagerrak-i-2027"
+}

@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Sentrale forskrifter
 
-_5374 current documents_
+_5382 current documents_
 
 - [12-pax-forskriften](12-pax-forskriften.md) — Forskrift om fartøy under 24 meter som fører 12 eller færre passasjerer
 - [a-kriminformasjonsforskriften](a-kriminformasjonsforskriften.md) — Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)
@@ -2076,6 +2076,7 @@ _5374 current documents_
 - [forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-lån-til-små-og-mellomstore-bedrifter](forskrift-om-endring-i-forskrift-til-lov-om-statlig-garantiordning-for-lån-til-små-og-mellomstore-bedrifter.md) — Forskrift om endring i forskrift til lov om statlig garantiordning for lån til små og mellomstore bedrifter
 - [forskrift-om-endring-i-forskrift-til-skatteforvaltningsloven](forskrift-om-endring-i-forskrift-til-skatteforvaltningsloven.md) — Forskrift om endring i forskrift til skatteforvaltningsloven
 - [forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomføring-mv-av-regnskapsloven-av-17-juli-1998-nr-56](forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomføring-mv-av-regnskapsloven-av-17-juli-1998-nr-56.md) — Forskrift om endring i forskrift til utfylling og gjennomføring mv. av regnskapsloven av 17. juli 1998 nr. 56
+- [forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomføring-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1](forskrift-om-endring-i-forskrift-til-utfylling-og-gjennomføring-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1.md) — Forskrift om endring i forskrift til utfylling og gjennomføring mv. av suppleringsskatteloven av 12. januar 2024 nr. 1
 - [forskrift-om-endring-i-forskrifter-på-finansmarkedsområdet](forskrift-om-endring-i-forskrifter-på-finansmarkedsområdet.md) — Forskrift om endring i forskrifter på finansmarkedsområdet
 - [forskrift-om-endring-i-midlertidig-forskrift-om-støtte-som-følge-av-ekstraordinære-utgifter-til-elektrisk-kraft-for-jordbruksforetak-veksthus-og-vanningslag](forskrift-om-endring-i-midlertidig-forskrift-om-støtte-som-følge-av-ekstraordinære-utgifter-til-elektrisk-kraft-for-jordbruksforetak-veksthus-og-vanningslag.md) — Forskrift om endring i midlertidig forskrift om støtte som følge av ekstraordinære utgifter til elektrisk kraft for jordbruksforetak, veksthus og vanningslag
 - [forskrift-om-endring-i-spesialistforskriften](forskrift-om-endring-i-spesialistforskriften.md) — Forskrift om endring i spesialistforskriften
@@ -2275,7 +2276,9 @@ _5374 current documents_
 - [forskrift-om-forbud-mot-visse-kosttilskudd](forskrift-om-forbud-mot-visse-kosttilskudd.md) — Forskrift om forbud mot omsetning av visse kosttilskudd.
 - [forskrift-om-forbud-mot-å-fiske-makrellstørje-i-2027](forskrift-om-forbud-mot-å-fiske-makrellstørje-i-2027.md) — Forskrift om forbud mot å fiske makrellstørje i 2027
 - [forskrift-om-forbud-mot-å-fiske-norsk-vårgytende-sild-i-fiskevernsonen-ved-svalbard-i-2026](forskrift-om-forbud-mot-å-fiske-norsk-vårgytende-sild-i-fiskevernsonen-ved-svalbard-i-2026.md) — Forskrift om forbud mot å fiske norsk vårgytende sild i fiskevernsonen ved Svalbard i 2026
+- [forskrift-om-forbud-mot-å-fiske-norsk-vårgytende-sild-i-fiskevernsonen-ved-svalbard-i-2027](forskrift-om-forbud-mot-å-fiske-norsk-vårgytende-sild-i-fiskevernsonen-ved-svalbard-i-2027.md) — Forskrift om forbud mot å fiske norsk vårgytende sild i fiskevernsonen ved Svalbard i 2027
 - [forskrift-om-forbud-mot-å-fiske-norsk-vårgytende-sild-i-territorialfarvannet-ved-svalbard-i-2026](forskrift-om-forbud-mot-å-fiske-norsk-vårgytende-sild-i-territorialfarvannet-ved-svalbard-i-2026.md) — Forskrift om forbud mot å fiske norsk vårgytende sild i territorialfarvannet ved Svalbard i 2026
+- [forskrift-om-forbud-mot-å-fiske-norsk-vårgytende-sild-i-territorialfarvannet-ved-svalbard-i-2027](forskrift-om-forbud-mot-å-fiske-norsk-vårgytende-sild-i-territorialfarvannet-ved-svalbard-i-2027.md) — Forskrift om forbud mot å fiske norsk vårgytende sild i territorialfarvannet ved Svalbard i 2027
 - [forskrift-om-forbud-mot-å-fiske-reker-i-nafo-området](forskrift-om-forbud-mot-å-fiske-reker-i-nafo-området.md) — Forskrift om forbud mot å fiske reker i NAFO-området
 - [forskrift-om-forbud-mot-å-gjennomføre-grensekryssende-fiskeoperasjoner-mv](forskrift-om-forbud-mot-å-gjennomføre-grensekryssende-fiskeoperasjoner-mv.md) — Forskrift om forbud mot å gjennomføre grensekryssende fiskeoperasjoner mv.
 - [forskrift-om-forbudsområde-heidrunfeltet](forskrift-om-forbudsområde-heidrunfeltet.md) — Forskrift om område med forbud mot oppankring og fiske på Heidrunfeltet.
@@ -3455,9 +3458,11 @@ _5374 current documents_
 - [forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2026](forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2026.md) — Forskrift om regulering av fisket etter hestmakrell i 2026
 - [forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027](forskrift-om-regulering-av-fisket-etter-hestmakrell-i-2027.md) — Forskrift om regulering av fisket etter hestmakrell i 2027
 - [forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2026](forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2026.md) — Forskrift om regulering av fisket etter hyse i fiskevernsonen ved Svalbard i 2026
+- [forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2027](forskrift-om-regulering-av-fisket-etter-hyse-i-fiskevernsonen-ved-svalbard-i-2027.md) — Forskrift om regulering av fisket etter hyse i fiskevernsonen ved Svalbard i 2027
 - [forskrift-om-regulering-av-fisket-etter-hyse-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-hyse-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter hyse i Nordsjøen og Skagerrak i 2026
 - [forskrift-om-regulering-av-fisket-etter-hyse-sør-for-62-grader-nord-i-nordsjøen-og-skagerrak-i-2027](forskrift-om-regulering-av-fisket-etter-hyse-sør-for-62-grader-nord-i-nordsjøen-og-skagerrak-i-2027.md) — Forskrift om regulering av fisket etter hyse sør for 62 grader nord i Nordsjøen og Skagerrak i 2027
 - [forskrift-om-regulering-av-fisket-etter-kolmule-i-2026](forskrift-om-regulering-av-fisket-etter-kolmule-i-2026.md) — Forskrift om regulering av fisket etter kolmule i 2026
+- [forskrift-om-regulering-av-fisket-etter-kolmule-i-2027](forskrift-om-regulering-av-fisket-etter-kolmule-i-2027.md) — Forskrift om regulering av fisket etter kolmule i 2027
 - [forskrift-om-regulering-av-fisket-etter-kveite-nord-for-62-n-i-2026](forskrift-om-regulering-av-fisket-etter-kveite-nord-for-62-n-i-2026.md) — Forskrift om regulering av fisket etter kveite nord for 62° N i 2026
 - [forskrift-om-regulering-av-fisket-etter-leppefisk-i-2026](forskrift-om-regulering-av-fisket-etter-leppefisk-i-2026.md) — Forskrift om regulering av fisket etter leppefisk i 2026
 - [forskrift-om-regulering-av-fisket-etter-leppefisk-i-2027](forskrift-om-regulering-av-fisket-etter-leppefisk-i-2027.md) — Forskrift om regulering av fisket etter leppefisk i 2027
@@ -3466,6 +3471,7 @@ _5374 current documents_
 - [forskrift-om-regulering-av-fisket-etter-makrell-i-2027](forskrift-om-regulering-av-fisket-etter-makrell-i-2027.md) — Forskrift om regulering av fisket etter makrell i 2027
 - [forskrift-om-regulering-av-fisket-etter-makrellstørje-i-2026](forskrift-om-regulering-av-fisket-etter-makrellstørje-i-2026.md) — Forskrift om regulering av fisket etter makrellstørje (Thunnus thynnus) i 2026
 - [forskrift-om-regulering-av-fisket-etter-norsk-vårgytende-sild-i-2026](forskrift-om-regulering-av-fisket-etter-norsk-vårgytende-sild-i-2026.md) — Forskrift om regulering av fisket etter norsk vårgytende sild (nvg) i 2026
+- [forskrift-om-regulering-av-fisket-etter-norsk-vårgytende-sild-i-2027](forskrift-om-regulering-av-fisket-etter-norsk-vårgytende-sild-i-2027.md) — Forskrift om regulering av fisket etter norsk vårgytende sild i 2027
 - [forskrift-om-regulering-av-fisket-etter-reker-i-nordsjøen-og-skagerrak-i-2026-2027](forskrift-om-regulering-av-fisket-etter-reker-i-nordsjøen-og-skagerrak-i-2026-2027.md) — Forskrift om regulering av fisket etter reker i Nordsjøen og Skagerrak i 2026–2027
 - [forskrift-om-regulering-av-fisket-etter-rognkjeks-i-2026](forskrift-om-regulering-av-fisket-etter-rognkjeks-i-2026.md) — Forskrift om regulering av fisket etter rognkjeks i 2026
 - [forskrift-om-regulering-av-fisket-etter-rognkjeks-i-2027](forskrift-om-regulering-av-fisket-etter-rognkjeks-i-2027.md) — Forskrift om regulering av fisket etter rognkjeks i 2027
@@ -3474,12 +3480,14 @@ _5374 current documents_
 - [forskrift-om-regulering-av-fisket-etter-sei-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-sei-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter sei i Nordsjøen og Skagerrak i 2026
 - [forskrift-om-regulering-av-fisket-etter-sei-i-nordsjøen-og-skagerrak-i-2027](forskrift-om-regulering-av-fisket-etter-sei-i-nordsjøen-og-skagerrak-i-2027.md) — Forskrift om regulering av fisket etter sei i Nordsjøen og Skagerrak i 2027
 - [forskrift-om-regulering-av-fisket-etter-sild-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-sild-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter sild i Nordsjøen og Skagerrak i 2026
+- [forskrift-om-regulering-av-fisket-etter-sild-i-nordsjøen-og-skagerrak-i-2027](forskrift-om-regulering-av-fisket-etter-sild-i-nordsjøen-og-skagerrak-i-2027.md) — Forskrift om regulering av fisket etter sild i Nordsjøen og Skagerrak i 2027
 - [forskrift-om-regulering-av-fisket-etter-snabeluer-nord-for-62-n-i-2026](forskrift-om-regulering-av-fisket-etter-snabeluer-nord-for-62-n-i-2026.md) — Forskrift om regulering av fisket etter snabeluer (S. mentella) nord for 62° N i 2026
 - [forskrift-om-regulering-av-fisket-etter-snabeluer-nord-for-62-n-i-2027](forskrift-om-regulering-av-fisket-etter-snabeluer-nord-for-62-n-i-2027.md) — Forskrift om regulering av fisket etter snabeluer (S. mentella) nord for 62° N i 2027
 - [forskrift-om-regulering-av-fisket-etter-tobis-i-2026](forskrift-om-regulering-av-fisket-etter-tobis-i-2026.md) — Forskrift om regulering av fisket etter tobis i 2026
 - [forskrift-om-regulering-av-fisket-etter-tobis-i-2027](forskrift-om-regulering-av-fisket-etter-tobis-i-2027.md) — Forskrift om regulering av fisket etter tobis i 2027
 - [forskrift-om-regulering-av-fisket-etter-torsk-hyse-og-sei-nord-for-62-grader-nord-i-2026](forskrift-om-regulering-av-fisket-etter-torsk-hyse-og-sei-nord-for-62-grader-nord-i-2026.md) — Forskrift om regulering av fisket etter torsk, hyse og sei nord for 62 grader nord i 2026
 - [forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2026](forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2026.md) — Forskrift om regulering av fisket etter torsk i fiskevernsonen ved Svalbard i 2026
+- [forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027](forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027.md) — Forskrift om regulering av fisket etter torsk i fiskevernsonen ved Svalbard i 2027
 - [forskrift-om-regulering-av-fisket-etter-torsk-i-nafo-underområde-3m-i-2026](forskrift-om-regulering-av-fisket-etter-torsk-i-nafo-underområde-3m-i-2026.md) — Forskrift om regulering av fisket etter torsk i NAFO-underområde 3M i 2026
 - [forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjøen-og-skagerrak-i-2026](forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjøen-og-skagerrak-i-2026.md) — Forskrift om regulering av fisket etter torsk i Nordsjøen og Skagerrak i 2026
 - [forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjøen-og-skagerrak-i-2027](forskrift-om-regulering-av-fisket-etter-torsk-i-nordsjøen-og-skagerrak-i-2027.md) — Forskrift om regulering av fisket etter torsk i Nordsjøen og Skagerrak i 2027

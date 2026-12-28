@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20260128-0125",
+  "events": [
+    {
+      "commit": "34bba7c",
+      "date": "2026-11-05",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-gebyr-til-luftfartstilsynet-mv.md",
+      "subject": "update(forskrift): forskrift-om-gebyr-til-luftfartstilsynet-mv",
+      "to_path": null,
+      "type": "updated"
+    }
+  ],
+  "schema_version": 1
+}

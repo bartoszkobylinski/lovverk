@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261222-3201",
+  "events": [
+    {
+      "commit": "3af3c40",
+      "date": "2026-12-28",
+      "from_path": null,
+      "lines_added": 27,
+      "lines_removed": 37,
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-kolmule-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-regulering-av-fisket-etter-kolmule-i-2027"
+}

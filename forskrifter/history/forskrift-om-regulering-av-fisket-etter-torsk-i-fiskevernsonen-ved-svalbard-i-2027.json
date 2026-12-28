@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261222-3204",
+  "events": [
+    {
+      "commit": "d8a08b5",
+      "date": "2026-12-28",
+      "from_path": null,
+      "lines_added": 16,
+      "lines_removed": 16,
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-regulering-av-fisket-etter-torsk-i-fiskevernsonen-ved-svalbard-i-2027"
+}

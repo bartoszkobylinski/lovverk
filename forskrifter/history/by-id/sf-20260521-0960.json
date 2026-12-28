@@ -1,0 +1,28 @@
+{
+  "doc_id": "sf-20260521-0960",
+  "events": [
+    {
+      "commit": "70f27c7",
+      "date": "2026-09-09",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/nord-irland-forskriften.md",
+      "subject": "update(forskrift): nord-irland-forskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "bfe4350",
+      "date": "2026-06-04",
+      "from_path": null,
+      "lines_added": 433,
+      "lines_removed": 0,
+      "path": "forskrifter/nord-irland-forskriften.md",
+      "subject": "add(forskrift): nord-irland-forskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

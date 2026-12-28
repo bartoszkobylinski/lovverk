@@ -1,0 +1,105 @@
+{
+  "doc_id": "sf-20200309-0717",
+  "events": [
+    {
+      "commit": "65d6986",
+      "date": "2026-11-05",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter.md",
+      "subject": "update(forskrift): forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "e36f400",
+      "date": "2026-09-14",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter.md",
+      "subject": "update(forskrift): forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "8e944ae",
+      "date": "2026-09-12",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter.md",
+      "subject": "update(forskrift): forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "5041999",
+      "date": "2026-07-02",
+      "from_path": null,
+      "lines_added": 17,
+      "lines_removed": 10,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter.md",
+      "subject": "update(forskrift): forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "8865927",
+      "date": "2026-05-16",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 13,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter.md",
+      "subject": "update(forskrift): forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "20d6cdd",
+      "date": "2026-05-09",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 3,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter.md",
+      "subject": "update(forskrift): forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20200309-0717.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/forskrift-om-offentlig-kontroll-importkontroll-av-ikke-animalske-produkter.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 322,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20200309-0717.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

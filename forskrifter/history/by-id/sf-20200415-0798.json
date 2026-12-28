@@ -1,0 +1,94 @@
+{
+  "doc_id": "sf-20200415-0798",
+  "events": [
+    {
+      "commit": "87884d9",
+      "date": "2026-10-25",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-om-utdanningsstøtte.md",
+      "subject": "update(forskrift): forskrift-om-utdanningsstøtte",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "cb1bb4e",
+      "date": "2026-07-10",
+      "from_path": null,
+      "lines_added": 125,
+      "lines_removed": 18,
+      "path": "forskrifter/forskrift-om-utdanningsstøtte.md",
+      "subject": "update(forskrift): forskrift-om-utdanningsstøtte",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "9a62444",
+      "date": "2026-05-30",
+      "from_path": null,
+      "lines_added": 47,
+      "lines_removed": 47,
+      "path": "forskrifter/forskrift-om-utdanningsstøtte.md",
+      "subject": "update(forskrift): forskrift-om-utdanningsstøtte",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "e634003",
+      "date": "2026-05-29",
+      "from_path": null,
+      "lines_added": 47,
+      "lines_removed": 47,
+      "path": "forskrifter/forskrift-om-utdanningsstøtte.md",
+      "subject": "update(forskrift): forskrift-om-utdanningsstøtte",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-utdanningsstøtte.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "072b50c",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 118,
+      "lines_removed": 110,
+      "path": "forskrifter/forskrift-om-utdanningsstøtte.md",
+      "subject": "update(forskrift): forskrift-om-utdanningsstøtte",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20200415-0798.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-utdanningsstøtte.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/forskrift-om-utdanningsstøtte.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 995,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20200415-0798.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

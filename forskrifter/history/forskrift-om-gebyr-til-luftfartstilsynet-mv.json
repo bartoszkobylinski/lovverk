@@ -10,16 +10,6 @@
       "subject": "update(forskrift): forskrift-om-gebyr-til-luftfartstilsynet-mv",
       "to_path": null,
       "type": "updated"
-    },
-    {
-      "commit": "5511aa4",
-      "date": "2026-05-04",
-      "from_path": null,
-      "lines_added": 0,
-      "lines_removed": 587,
-      "subject": "sync: 2 new, 20 changed, 30 renamed, 373 removed",
-      "to_path": null,
-      "type": "updated"
     }
   ],
   "schema_version": 1,
