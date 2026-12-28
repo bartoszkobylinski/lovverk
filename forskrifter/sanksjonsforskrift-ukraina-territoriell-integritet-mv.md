@@ -7839,8 +7839,8 @@ Henvisningen til 3. september 2025 i kolonnen «Date of application» skal forst
 | *CN Code* | *Description* | *Price per barrel (USD)* | *Date of application* | *Date of expiry* | *Transitional period* |
 | --- | --- | --- | --- | --- | --- |
 | 2709 00 | Petroleum oils and oils obtained from bituminous minerals, crude | 60 | 5 December 2022 | 2 September 2025 | 18 October 2025 for the execution of any contract concluded before 20 July 2025 which was compliant with the price per barrel of 60 USD on the date of conclusion of that contract. |
-| 47,6 | 3 September 2025 | 31 January 2026 | 16 April 2026 for the execution of any contract concluded before 1 February 2026 which was compliant with the price per barrel of 47,6 USD on the date of conclusion of that contract. |  |  |
-| 44,1 | 1 February 2026 |  |  |  |  |
+| 〃 2709 00 | 〃 Petroleum oils and oils obtained from bituminous minerals, crude | 47,6 | 3 September 2025 | 31 January 2026 | 16 April 2026 for the execution of any contract concluded before 1 February 2026 which was compliant with the price per barrel of 47,6 USD on the date of conclusion of that contract. |
+| 〃 2709 00 | 〃 Petroleum oils and oils obtained from bituminous minerals, crude | 44,1 | 1 February 2026 |  |  |
 
 *Priser for petroleumsprodukter*
 

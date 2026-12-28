@@ -2915,7 +2915,7 @@ Utferdiget i Brussel, 22. desember 2009.
 |  |  | Dyr av hestefamilien | 10 μg/kg<br>20 μg/kg<br>100 μg/kg<br>200 μg/kg | Muskel<br>Fett<br>Lever<br>Nyre |  |  |  |
 |  | 5-Hydroksyfluniksin | Storfe | 40 μg/kg | Melk |  |  |  |
 | Fluralaner | Fluralaner | Fjørfe | 65 μg/kg<br><br>650 μg/kg<br><br>650 μg/kg<br>420 μg/kg<br>1300 μg/kg | Muskel<br><br>Hud og fett i naturlig forhold<br>Lever<br>Nyre<br>Egg | Ingen angivelse | Antiparasittære legemidler/midler mot ektoparasitter | Forordning [(EU) nr. 37/2010](eu/32010r0037), endret ved forordning [(EU) 2017/201](eu/32017r0201) og forordning [(EU) 2025/1908](eu/32025r1908) |
-| Fluralaner | Fisk | 65 μg/kg | Muskel og skinn i naturlig forhold |  |  |  |  |
+| 〃 Fluralaner | Fluralaner | Fisk | 65 μg/kg | Muskel og skinn i naturlig forhold | 〃 Ingen angivelse | 〃 Antiparasittære legemidler/midler mot ektoparasitter | 〃 Forordning [(EU) nr. 37/2010](eu/32010r0037), endret ved forordning [(EU) 2017/201](eu/32017r0201) og forordning [(EU) 2025/1908](eu/32025r1908) |
 | Foeniculi aeteroleum | Ikke relevant | Alle dyr som<br>brukes til<br>matproduksjon | Ikke krav om<br>MRL | Ikke relevant | Ingen angivelse | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 | Foksim | Foksim | Alle dyr som brukes til matproduksjon unntatt fisk | 25 μg/kg<br>550 μg/kg<br>50 μg/kg<br>30 μg/kg<br>60 μg/kg | Muskel<br>Fett<br>Lever<br>Nyre<br>Egg | For svin og fjørfe refererer MRL for fett til «hud og fett i naturlig forhold».<br><br>Skal ikke brukes til dyr som produserer melk til humant konsum | Antiparasittære legemidler/midler mot ektoparasitter | Forordning [(EU) nr. 37/2010](eu/32010r0037*), endret ved forordning [(EU) nr. 1186/2012](eu/32012r1186) |
 | Fluazuron | Fluazuron | Alle drøvtyggere bortsett fra storfe og sau | 200 μg/kg<br>7 000 μg/kg<br>1 500 μg/kg<br>1 500 μg/kg | Muskel<br>Fett<br>Lever<br>Nyre | Skal ikke brukes til dyr som produserer melk til humant konsum | Antiparasittære legemidler/midler mot ektoparasitter | Forordning [(EU) nr. 37/2010](eu/32010r0037*), endret ved forordning [(EU) 2018/523](eu/32018r0523) |
@@ -3042,7 +3042,7 @@ Utferdiget i Brussel, 22. desember 2009.
 | Ketamin | Ikke relevant | Alle dyr som<br>brukes til<br>matproduksjon | Ikke krav om<br>MRL | Ikke relevant | Ingen angivelse | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 | Ketanserin tartrat | Ikke relevant | Dyr av hestefamilien | Ikke krav om<br>MRL | Ikke relevant | Ingen angivelse | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 | Ketoprofen | Ikke relevant | Alle drøvtyggere, svin, dyr av hestefamilien | 50 μg/kg<br>20 μg/kg<br>20 μg/kg<br>50 μg/kg<br>20 μg/kg | Muskel<br>Fett<br>Lever<br>Nyre<br>Melk | For svin gjelder den øvre grenseverdien for fett «hud og fett i naturlig forhold». | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037), endret ved forordning [(EU) 2023/2194](eu/32023r2194) og [(EU) 2025/1105](eu/32025r1105) |
-| Ketoprofen | Fjørfe | 10 μg/kg<br>30 μg/kg<br><br>10 μg/kg<br>10 μg/kg | Muskel<br>Skinn og fett i naturlig forhold<br>Lever<br>Nyre | Skal ikke brukes til dyr som produserer egg beregnet på konsum. | Ingen angivelse |  |  |
+| 〃 Ketoprofen | Ketoprofen | Fjørfe | 10 μg/kg<br>30 μg/kg<br><br>10 μg/kg<br>10 μg/kg | Muskel<br>Skinn og fett i naturlig forhold<br>Lever<br>Nyre | Skal ikke brukes til dyr som produserer egg beregnet på konsum. | Ingen angivelse |  |
 | Klazuril | Ikke relevant | Duer | Ikke krav om<br>MRL | Ikke relevant | Ingen angivelse | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 | Klavulansyre | Klavulansyre | Storfe, svin | 100 μg/kg<br>100 μg/kg<br>200 μg/kg<br>400 μg/kg | Muskel<br>Fett<br>Lever<br>Nyre | For svin refererer MRL for fett til «hud og fett i naturlig forhold» | Antimikrobielle legemidler/<br>antibiotika | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 |  |  | Storfe | 200 μg/kg | Melk |  |  |  |
@@ -3113,8 +3113,8 @@ Utferdiget i Brussel, 22. desember 2009.
 | Levometadon | Ikke relevant | Dyr av hestefamilien | Ikke krav om<br>MRL | Ikke relevant | Kun til intravenøs bruk | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 | Levotyroksin | Ikke relevant | Alle pattedyr som brukes til matproduksjon | Ikke krav om<br>MRL | Ikke relevant | Ingen angivelse | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 | Lidokain | IKKE RELEVANT | Dyr av hestefamilien | Ikke krav om MRL | IKKE RELEVANT | Bare til lokal og regional anestesi. | Lokalbedøvende middel | Forordning [(EU) nr. 37/2010](eu/32010r0037), endret ved forordning [(EU) 2020/1712](eu/32020r1712) og [(EU) 2026/892](eu/32026r0892) |
-| Lidokain | Svin | Ikke krav om MRL | IKKE RELEVANT | Bare til bruk på hud og lesjoner hos opptil sju dager gamle smågriser.<br><br>Bare til injeksjon i pung, testikler og sædstreng hos opptil sju dager gamle smågriser. |  |  |  |
-| Storfe | 150 μg/kg<br>200 μg/kg<br>1 μg/kg<br>200 μg/kg<br>30 μg/kg | Muskler<br>Fett<br>Lever<br>Nyrer<br>Melk | IKKE RELEVANT |  |  |  |  |
+| 〃 Lidokain | Lidokain | Svin | Ikke krav om MRL | IKKE RELEVANT | Bare til bruk på hud og lesjoner hos opptil sju dager gamle smågriser.<br><br>Bare til injeksjon i pung, testikler og sædstreng hos opptil sju dager gamle smågriser. | 〃 Lokalbedøvende middel | 〃 Forordning [(EU) nr. 37/2010](eu/32010r0037), endret ved forordning [(EU) 2020/1712](eu/32020r1712) og [(EU) 2026/892](eu/32026r0892) |
+| 〃 Lidokain | 〃 Lidokain | Storfe | 150 μg/kg<br>200 μg/kg<br>1 μg/kg<br>200 μg/kg<br>30 μg/kg | Muskler<br>Fett<br>Lever<br>Nyrer<br>Melk | IKKE RELEVANT |  |  |
 | Lincomycin | Lincomycin | Alle dyr som<br>brukes til<br>matproduksjon | 100 μg/kg | Muskel | For fisk refererer MRL for muskel til «muskel og skinn i naturlig forhold» | Antimikrobielle legemidler/<br>antibiotika | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 |  |  |  | 50 μg/kg | Fett | MRL for fett, lever og nyre gjelder ikke for fisk |  |  |
 |  |  |  | 500 μg/kg | Lever | For svin og fjørfe refererer MRL for fett til «hud og fett i naturlig forhold» |  |  |
@@ -3224,15 +3224,15 @@ Utferdiget i Brussel, 22. desember 2009.
 | Natriumpropionat | Ikke relevant | Alle dyr som<br>brukes til<br>matproduksjon | Ikke krav om<br>MRL | Ikke relevant | Ingen angivelse | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 | Natriumpyrosulfitt | Ikke relevant | Alle dyr som<br>brukes til<br>matproduksjon | Ikke krav om<br>MRL | Ikke relevant | Ingen angivelse | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 | Natrium­salisylat | Ikke relevant | Storfe, svin | Ikke krav om MRL | Ikke relevant | Til oral bruk. Skal ikke brukes til dyr som produserer melk til humant konsum | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037), endret ved forordning [(EU) nr. 914/2010](eu/32010r0914), forordning [(EU) nr. 1191/2012](eu/32012r1191) og forordning [(EU) 2024/859](eu/32024r0859) |
-|  | Alle dyr som brukes til matproduksjon unntatt fisk | Ikke krav om MRL | Ikke relevant | Kun til lokal bruk |  |  |  |
+| 〃 Natrium­salisylat |  | Alle dyr som brukes til matproduksjon unntatt fisk | Ikke krav om MRL | Ikke relevant | Kun til lokal bruk | 〃 Ingen angivelse |  |
 |  | Salisylsyre | Kalkuner | 400 μg/kg | Muskel | Skal ikke brukes til dyr som produserer egg til humant konsum | Antiinflamma­toriske legemidler / ikke-steroide antiinflamma­toriske legemidler |  |
-| 2 500 μg/kg | Hud og fett i naturlig forhold |  |  |  |  |  |  |
-| 200 μg/kg μg/kg | Lever |  |  |  |  |  |  |
-| 150 μg/kg | Nyre |  |  |  |  |  |  |
-| Annet fjørfe enn kalkun | 250 μg/kg | Muskler |  |  |  |  |  |
-| 250 μg/kg | Skinn og fett i naturlig forhold |  |  |  |  |  |  |
-| 500 μg/kg | Lever |  |  |  |  |  |  |
-| 1 000 μg/kg | Nyrer |  |  |  |  |  |  |
+|  | 〃 Salisylsyre | 〃 Kalkuner | 2 500 μg/kg | Hud og fett i naturlig forhold | 〃 Skal ikke brukes til dyr som produserer egg til humant konsum | 〃 Antiinflamma­toriske legemidler / ikke-steroide antiinflamma­toriske legemidler |  |
+|  | 〃 Salisylsyre | 〃 Kalkuner | 200 μg/kg μg/kg | Lever | 〃 Skal ikke brukes til dyr som produserer egg til humant konsum | 〃 Antiinflamma­toriske legemidler / ikke-steroide antiinflamma­toriske legemidler |  |
+|  | 〃 Salisylsyre | 〃 Kalkuner | 150 μg/kg | Nyre | 〃 Skal ikke brukes til dyr som produserer egg til humant konsum | 〃 Antiinflamma­toriske legemidler / ikke-steroide antiinflamma­toriske legemidler |  |
+|  | 〃 Salisylsyre | Annet fjørfe enn kalkun | 250 μg/kg | Muskler | 〃 Skal ikke brukes til dyr som produserer egg til humant konsum | 〃 Antiinflamma­toriske legemidler / ikke-steroide antiinflamma­toriske legemidler |  |
+|  | 〃 Salisylsyre | 〃 Annet fjørfe enn kalkun | 250 μg/kg | Skinn og fett i naturlig forhold | 〃 Skal ikke brukes til dyr som produserer egg til humant konsum | 〃 Antiinflamma­toriske legemidler / ikke-steroide antiinflamma­toriske legemidler |  |
+|  | 〃 Salisylsyre | 〃 Annet fjørfe enn kalkun | 500 μg/kg | Lever | 〃 Skal ikke brukes til dyr som produserer egg til humant konsum | 〃 Antiinflamma­toriske legemidler / ikke-steroide antiinflamma­toriske legemidler |  |
+|  | 〃 Salisylsyre | 〃 Annet fjørfe enn kalkun | 1 000 μg/kg | Nyrer | 〃 Skal ikke brukes til dyr som produserer egg til humant konsum | 〃 Antiinflamma­toriske legemidler / ikke-steroide antiinflamma­toriske legemidler |  |
 |  |  | Alle dyr som brukes til matproduksjon unntatt fisk | Ikke krav om<br>MRL | Ikke relevant | Kun til lokal bruk |  |  |
 | Natriumselenat | Ikke relevant | Alle dyr som<br>brukes til<br>matproduksjon | Ikke krav om<br>MRL | Ikke relevant | Ingen angivelse | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |
 | Natriumselenit | Ikke relevant | Alle dyr som<br>brukes til<br>matproduksjon | Ikke krav om<br>MRL | Ikke relevant | Ingen angivelse | Ingen angivelse | Forordning [(EU) nr. 37/2010](eu/32010r0037*) |

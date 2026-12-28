@@ -185,6 +185,6 @@ Reinavlsområdet for krainerbier i Nordland omfatter kommunene Bodø, Fauske, Sa
 
 | *Rase* | *Kubitalindeks (Ci)* |  |  |
 | --- | --- | --- | --- |
-| *Minimum* | *Maksimum* | *Gjennomsnitt* |  |
+| 〃 *Rase* | *Minimum* | *Maksimum* | *Gjennomsnitt* |
 | Brune bier | 1,2 | 2,2 | ˂ 1,75 |
 | Krainerbier | 2,2 | 6,0 | > 2,5 |

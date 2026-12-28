@@ -1044,33 +1044,33 @@ Studium og institusjonar med krav om opptaksprøve etter nærare reglar fastsett
 | Universitetet i Innlandet | Bachelorstudium i dokumentar- og TV-produksjon | To studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
 | Noregs miljø- og biovitskapelege universitet | Veterinærstudiet | Éin studieplass i kvoten for førstegongsvitnemål |
 | Universitetet i Tromsø – Noregs arktiske universitet | Studium i akvakultur, fiskerifag og fiskehelse | Éin studieplass |
-| Farmasistudiet | Inntil to studieplassar er reservert på |  |
-| Ergoterapistudiet | 10 prosent av studieplassane innan kvoten for nordnorske søkarar på |  |
-| Helsefaglege profesjonsstudium i sjukepleie, fysioterapi, tannpleie, bioingeniør og radiografi | 10 prosent av studieplassane innan kvoten for nordnorske søkarar på |  |
-| Profesjonsstudiet i medisin | Inntil seks studieplassar |  |
-| Paramedisinstudiet | Inntil to studieplassar |  |
-| Profesjonsstudiet i psykologi | Inntil to studieplassar |  |
-| Odontologistudiet | Inntil to studieplassar |  |
-| Masterstudiet i rettsvitskap | Tre studieplassar |  |
-| Ernæringstudiet | Inntil to studieplassar |  |
-| Masterstudiet i teknologiske fag | 5 prosent av studieplassane |  |
-| Vernepleiestudiet | Inntil to studieplassar |  |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Farmasistudiet | Inntil to studieplassar er reservert på |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Ergoterapistudiet | 10 prosent av studieplassane innan kvoten for nordnorske søkarar på |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Helsefaglege profesjonsstudium i sjukepleie, fysioterapi, tannpleie, bioingeniør og radiografi | 10 prosent av studieplassane innan kvoten for nordnorske søkarar på |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i medisin | Inntil seks studieplassar |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Paramedisinstudiet | Inntil to studieplassar |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i psykologi | Inntil to studieplassar |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Odontologistudiet | Inntil to studieplassar |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i rettsvitskap | Tre studieplassar |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Ernæringstudiet | Inntil to studieplassar |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i teknologiske fag | 5 prosent av studieplassane |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Vernepleiestudiet | Inntil to studieplassar |
 
 *Tabell B: Kvote for søkarar med med regional tilknyting*
 
 | *Institusjon* | *Studium* | *Kvote* |
 | --- | --- | --- |
 | Universitetet i Tromsø – Noregs arktiske universitet | Helsefaglege profesjonsstudium i sjukepleie, fysioterapi, tannpleie, bioingeniørutdanning og radiografi | 80 prosent av studieplassane |
-| Ergoterapistudiet | 50 prosent av studieplassane |  |
-| Ernæringstudiet | 60 prosent av studieplassane |  |
-| Farmasistudiet | 50 prosent av studieplassane |  |
-| Profesjonsstudiet i medisin | 60 prosent av studieplassane. Åtte av desse plassane er reservert søkarar frå Nord-Troms og Finnmark. |  |
-| Odontologistudiet | 60 prosent av studieplassane |  |
-| Paramedisinstudiet | 50 prosent av studieplassane |  |
-| Profesjonsstudiet i psykologi | 60 prosent av studieplassane |  |
-| Masterstudiet i rettsvitskap | 67 prosent av studieplassane |  |
-| Masterstudiet i teknologiske fag | 50 prosent av studieplassane |  |
-| Vernepleiestudiet | 60 prosent av studieplassane |  |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Ergoterapistudiet | 50 prosent av studieplassane |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Ernæringstudiet | 60 prosent av studieplassane |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Farmasistudiet | 50 prosent av studieplassane |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i medisin | 60 prosent av studieplassane. Åtte av desse plassane er reservert søkarar frå Nord-Troms og Finnmark. |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Odontologistudiet | 60 prosent av studieplassane |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Paramedisinstudiet | 50 prosent av studieplassane |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i psykologi | 60 prosent av studieplassane |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i rettsvitskap | 67 prosent av studieplassane |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i teknologiske fag | 50 prosent av studieplassane |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Vernepleiestudiet | 60 prosent av studieplassane |
 
 *Tabell C: Andre spesielle kvotar*
 
@@ -1079,8 +1079,8 @@ Studium og institusjonar med krav om opptaksprøve etter nærare reglar fastsett
 | Alle | Journaliststudium | Institusjonane kan sjølv sette av inntil 10 prosent av studieplassane til søkarar som dokumenterer minst ½ års relevant arbeidserfaring i fulltidsstilling |
 | Alle | Ingeniørstudium (bachelor) | Institusjonane kan sjølv sette av inntil 20 prosent av studieplassane til søkarar med godkjent eittårig forkurs med full fagkrets. Søkarane blir poengberekna på grunnlag av karakterpoengsum frå forkurset. Det blir ikkje gitt tilleggspoeng. Søkarar som ikkje blir tekne opp i kvoten, konkurrerer vidare om andre studieplassar med grunnlag i forkurset og eventuell tilleggsdokumentasjon som gir grunnlag for tilleggspoeng. |
 | Noregs idrettshøgskole | Bachelorstudium i sports management | 10 studieplassar for søkarar innstilte av Norges Idrettsforbund |
-| Bachelorstudium i trening, helse og presentasjon | 10 studieplassar for søkarar innstilte av Norges Idrettsforbund |  |
-| Bachelorstudium i treningsrolla og idrettspsykologi | 10 studieplassar for søkarar innstilte av Norges Idrettsforbund |  |
+| 〃 Noregs idrettshøgskole | Bachelorstudium i trening, helse og presentasjon | 10 studieplassar for søkarar innstilte av Norges Idrettsforbund |
+| 〃 Noregs idrettshøgskole | Bachelorstudium i treningsrolla og idrettspsykologi | 10 studieplassar for søkarar innstilte av Norges Idrettsforbund |
 | OsloMet – storbyuniversitetet | Journalistutdanning | 5 studieplassar til søkarar med minoritetsbakgrunn |
 | Noregs miljø- og biovitskapelege universitet | Bachelorstudium i landsksapsingeniør | Inntil 20 prosent av studieplassane til søkjarar med minst eitt års relevant praksis |
 | Noregs teknisk-naturvitskaplege universitet | Sosionomutdanning | Inntil 20 prosent av studieplassane til søkarar med interkulturell/internasjonal erfaring |

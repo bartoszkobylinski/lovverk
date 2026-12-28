@@ -39,7 +39,7 @@ Personer som har tillatelse til å delta i jakt på kystsel i henhold til [forsk
 | Vestland fylke | Sogn og Fjordane | 20 |
 | Møre og Romsdal fylke | Møre og Romsdal | 29 |
 | Trøndelag fylke | Sør-Trøndelag | 36 |
-| Nord-Trøndelag | 14 |  |
+| 〃 Trøndelag fylke | Nord-Trøndelag | 14 |
 | Nordland fylke | Nordland | 59 |
 | Troms fylke | Troms | 57 |
 | Finnmark fylke | Finnmark | 84 |

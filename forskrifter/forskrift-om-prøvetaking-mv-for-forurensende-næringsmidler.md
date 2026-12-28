@@ -2744,13 +2744,13 @@ Om mulig skal valideringen omfatte et sertifisert referansemateriale.
    | Gjenvinning | Bestemmelsene i punkt D.1.2 får anvendelse |  |  |  |
    | Påvisningsgrense | = tre tideler av LOQ |  |  |  |
    | LOQ | Uorganisk tinn | ≤ 10 mg/kg |  |  |
-   | Bly | Grenseverdi ≤ 0,02 mg/kg | 0,02 < grenseverdi < 0,1 mg/kg | Grenseverdi ≥ 0,1 mg/kg |  |
-   | ≤ grenseverdi | ≤ to tredeler av grenseverdien | ≤ en femdel av grenseverdien |  |  |
-   | Kadmium, kvikksølv | Grenseverdi ≤ 0,02 mg/kg | 0,02 < grenseverdi < 0,1 mg/kg | Grenseverdi ≥ 0,1 mg/kg |  |
-   | ≤ to femdeler av grenseverdien | ≤ to femdeler av grenseverdien | ≤ en femdel av grenseverdien |  |  |
-   | Uorganisk arsen og samlet arseninnhold | Grenseverdi ≤ 0,03 mg/kg | 0,03 < grenseverdi < 0,1 mg/kg | Grenseverdi ≥ 0,1 mg/kg |  |
-   | ≤ grenseverdi | ≤ to tredeler av grenseverdien | ≤ to tredeler av grenseverdien |  |  |
-   | Nikkel | Grenseverdi ≤ 0,3 mg/kg | 0,3 < grenseverdi < 0,6 mg/kg | Grenseverdi ≥ 0,6 mg/kg |  |
+   | 〃 LOQ | Bly | Grenseverdi ≤ 0,02 mg/kg | 0,02 < grenseverdi < 0,1 mg/kg | Grenseverdi ≥ 0,1 mg/kg |
+   | 〃 LOQ | 〃 Bly | ≤ grenseverdi | ≤ to tredeler av grenseverdien | ≤ en femdel av grenseverdien |
+   | 〃 LOQ | Kadmium, kvikksølv | Grenseverdi ≤ 0,02 mg/kg | 0,02 < grenseverdi < 0,1 mg/kg | Grenseverdi ≥ 0,1 mg/kg |
+   | 〃 LOQ | 〃 Kadmium, kvikksølv | ≤ to femdeler av grenseverdien | ≤ to femdeler av grenseverdien | ≤ en femdel av grenseverdien |
+   | 〃 LOQ | Uorganisk arsen og samlet arseninnhold | Grenseverdi ≤ 0,03 mg/kg | 0,03 < grenseverdi < 0,1 mg/kg | Grenseverdi ≥ 0,1 mg/kg |
+   | 〃 LOQ | 〃 Uorganisk arsen og samlet arseninnhold | ≤ grenseverdi | ≤ to tredeler av grenseverdien | ≤ to tredeler av grenseverdien |
+   | 〃 LOQ | Nikkel | Grenseverdi ≤ 0,3 mg/kg | 0,3 < grenseverdi < 0,6 mg/kg | Grenseverdi ≥ 0,6 mg/kg |
 
 ◄**M7**
 

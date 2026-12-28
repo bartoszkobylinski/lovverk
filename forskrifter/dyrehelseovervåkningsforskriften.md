@@ -6257,24 +6257,24 @@ Medlemsstater eller soner i medlemsstater med sykdomsfri status med hensyn til i
 | ►**M6** Frankrike | Hele territoriet ◄**M6** |
 | ►**M15** Kroatia | Hele territoriet ◄**M15** |
 | ►**M12** ►**M11** ►**M6** Italia | Regione Abruzzo |
-| Regione Basilicata: Province di Matera |  |
-| Regione Calabria: Province di Catanzaro, Cosenza |  |
-| Regione Campania: Provincia di Benevento, Napoli, Salerno |  |
-| Regione Emilia-Romagna |  |
-| Regione Friuli Venezia Giulia |  |
-| Regione Lazio |  |
-| Regione Liguria |  |
-| Regione Lombardia |  |
-| Regione Marche |  |
-| Regione Molise |  |
-| Regione Piemonte: Provincia de Asti, Biella, Cuneo, Novara, Verbano-Cusio-Ossola, Vercelli og Citta Metropolitana di Torino |  |
-| Regione Puglia: Province di Bari, Barletta-Andria-Trani, Brindisi, Lecce, Taranto |  |
-| Regione Sardegna |  |
-| Regione Toscana |  |
-| Regione Trentino – Alto Adige |  |
-| Regione Umbria |  |
-| Regione Valle d'Aosta |  |
-| Regione Veneto ◄**M6** ◄**M11** ◄**M12** |  |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Basilicata: Province di Matera |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Calabria: Province di Catanzaro, Cosenza |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Campania: Provincia di Benevento, Napoli, Salerno |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Emilia-Romagna |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Friuli Venezia Giulia |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Lazio |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Liguria |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Lombardia |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Marche |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Molise |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Piemonte: Provincia de Asti, Biella, Cuneo, Novara, Verbano-Cusio-Ossola, Vercelli og Citta Metropolitana di Torino |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Puglia: Province di Bari, Barletta-Andria-Trani, Brindisi, Lecce, Taranto |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Sardegna |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Toscana |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Trentino – Alto Adige |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Umbria |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Valle d'Aosta |
+| 〃 ►**M12** ►**M11** ►**M6** Italia | Regione Veneto ◄**M6** ◄**M11** ◄**M12** |
 | Kypros | Hele territoriet |
 | Latvia | Hele territoriet |
 | Litauen | Hele territoriet |
@@ -7071,38 +7071,38 @@ Medlemsstater[^1] eller deler av medlemsstater som anses som frie for visse sykd
 | Vårviremi hos karpe (SVC) | Det forente kongerike (Nord-Irland) | UK (NI) | Nord-Irland |  |
 | ►**M6** Bakteriell nyresyke (BKD) | Danmark | DK | Følgende individuelle segmenter, som hvert består av et akvakulturanlegg med angitt godkjenningsnummer: |  |
 |  |  |  | 84470 | Brænderigårdens Dambrug |
-|  | 92158 | Hørup Mølle Dambrug |  |  |
-|  | 103471 | Abildvad Dambrug |  |  |
-|  | 103559 | Fårup Mølle Dambrug |  |  |
-|  | 103587 | Trend Å Dambrug |  |  |
-|  | 103606 | Lundby Dambrug |  |  |
-|  | 103623 | Hårkjær Dambrug |  |  |
-|  | 103682 | Sangild Dambrug |  |  |
-|  | 103733 | Skade Dambrug |  |  |
-|  | 118656 | AquaSearch Ova, Billund |  |  |
-|  | 118844 | Ravning ægpakkeri |  |  |
-|  | 128165 | Ollerupgård Dambrug ◄**M6** |  |  |
+|  |  |  | 92158 | Hørup Mølle Dambrug |
+|  |  |  | 103471 | Abildvad Dambrug |
+|  |  |  | 103559 | Fårup Mølle Dambrug |
+|  |  |  | 103587 | Trend Å Dambrug |
+|  |  |  | 103606 | Lundby Dambrug |
+|  |  |  | 103623 | Hårkjær Dambrug |
+|  |  |  | 103682 | Sangild Dambrug |
+|  |  |  | 103733 | Skade Dambrug |
+|  |  |  | 118656 | AquaSearch Ova, Billund |
+|  |  |  | 118844 | Ravning ægpakkeri |
+|  |  |  | 128165 | Ollerupgård Dambrug ◄**M6** |
 | Bakteriell nyresyke (BKD) | Finland | FI | Følgende individuelle segmenter, som hvert består av akvakulturanlegg med angitte godkjenningsnumre:<br>177-1 Hanka-Taimen Oy, Venekoski fiskeoppdrettsanlegg<br>177-2 Hanka-Taimen Oy, Vanaja fiskeoppdrettsanlegg<br>386-1 Pohjois-Karjalan kalanviljely Oy, Keskijärvi fiskeoppdrettsanlegg<br>386-2 Pohjois-Karjalan kalanviljely Oy, Kontiolahti fiskeoppdrettsanlegg<br>065-3 Kainuun Lohi Oy, Likolampi fiskeoppdrettsanlegg<br>185-2 Terhontammi Oy, Sorsakoski klekkeri<br>383 Kuusamon Jalokala Oy, Käylä klekkeri<br>253-3 Naturressursinstituttet Finland – Luke, Taivalkoski fiskeoppdrettsanlegg |  |
 | Bakteriell nyresyke (BKD) | Irland | IE | Hele territoriet |  |
 | Bakteriell nyresyke (BKD) | Det forente kongerike (Nord-Irland) | UK (NI) | Nord-Irland |  |
 | ►**M6** Infeksiøs pankreasnekrose (IPN) | Danmark | DK | Følgende individuelle segmenter, som hvert består av et akvakulturanlegg med angitt godkjenningsnummer: |  |
 |  |  |  | 83138 | Hallesøhuse Dambrug |
-|  | 92158 | Hørup Mølle Dambrug |  |  |
-|  | 103554 | Fruerlund Dambrug |  |  |
-|  | 103559 | Fårup Mølle Dambrug |  |  |
-|  | 103571 | Hallesø Dambrug |  |  |
-|  | 103606 | Lundby Dambrug |  |  |
-|  | 103623 | Hårkjær Dambrug |  |  |
-|  | 103668 | Ravning Dambrug |  |  |
-|  | 103670 | Refsgård Fiskeri I |  |  |
-|  | 103682 | Sangild Dambrug |  |  |
-|  | 103802 | Ådal Dambrug |  |  |
-|  | 106314 | Ravningkær Dambrug |  |  |
-|  | 108516 | Hulsig Dambrug |  |  |
-|  | 118656 | AquaSearch Ova, Billund |  |  |
-|  | 118844 | Ravning ægpakkeri |  |  |
-|  | 125770 | Aquasearch Ova |  |  |
-|  | 128165 | Ollerupgård Dambrug ◄**M6** |  |  |
+|  |  |  | 92158 | Hørup Mølle Dambrug |
+|  |  |  | 103554 | Fruerlund Dambrug |
+|  |  |  | 103559 | Fårup Mølle Dambrug |
+|  |  |  | 103571 | Hallesø Dambrug |
+|  |  |  | 103606 | Lundby Dambrug |
+|  |  |  | 103623 | Hårkjær Dambrug |
+|  |  |  | 103668 | Ravning Dambrug |
+|  |  |  | 103670 | Refsgård Fiskeri I |
+|  |  |  | 103682 | Sangild Dambrug |
+|  |  |  | 103802 | Ådal Dambrug |
+|  |  |  | 106314 | Ravningkær Dambrug |
+|  |  |  | 108516 | Hulsig Dambrug |
+|  |  |  | 118656 | AquaSearch Ova, Billund |
+|  |  |  | 118844 | Ravning ægpakkeri |
+|  |  |  | 125770 | Aquasearch Ova |
+|  |  |  | 128165 | Ollerupgård Dambrug ◄**M6** |
 | Infeksiøs pankreasnekrose (IPN) | Finland | FI | Territoriets fastlandsområder |  |
 | Infeksiøs pankreasnekrose (IPN) | Slovenia | SI | Følgende individuelle segmenter, som hvert består av et akvakulturanlegg med angitt godkjenningsnummer:<br>SIRIB050108 Pšata<br>SIRIB120102 Ilirska Bistrica |  |
 | Infeksiøs pankreasnekrose (IPN) | Sverige | SE | Territoriets fastlandsområder |  |
@@ -7125,7 +7125,7 @@ Medlemsstater[^1] eller deler av medlemsstater som har utryddelsesprogrammer for
 | --- | --- | --- | --- | --- |
 | ►**M6** Bakteriell nyresyke (BKD) | Danmark | DK | Følgende segmenter, som består av et akvakulturanlegg med angitt godkjenningsnummer: |  |
 |  |  |  | 83138 | Halle Søhuse Dambrug |
-|  | 103670 | Refsgård Fiskeri I ◄**M6** |  |  |
+|  |  |  | 103670 | Refsgård Fiskeri I ◄**M6** |
 | Bakteriell nyresyke (BKD) | Sverige | SE | Territoriets fastlandsområder |  |
 | Infeksiøs pankreasnekrose (IPN) | Sverige | SE | Territoriets kystområder |  |
 

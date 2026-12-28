@@ -148,9 +148,9 @@ For utstedelse av luftdyktighetsbevis / særskilt luftdyktighetsbevis / Permit t
 | --- | --- | --- |
 | a. Seilfly, motorseilfly, ballong |  | 5 880 |
 | b. Motordrevet luftfartøy | 1. t.o.m 1 200 kg | 7 250 |
-| 2. fra 1 201–2 730 kg | 10 650 |  |
-| 3. fra 2 731–5 700 kg | 16 880 |  |
-| 4. over 5 701 kg | 41 850 |  |
+| 〃 b. Motordrevet luftfartøy | 2. fra 1 201–2 730 kg | 10 650 |
+| 〃 b. Motordrevet luftfartøy | 3. fra 2 731–5 700 kg | 16 880 |
+| 〃 b. Motordrevet luftfartøy | 4. over 5 701 kg | 41 850 |
 | c. Selvbygde luftfartøy |  | 7 610 |
 | d. Historisk luftfartøy |  | 7 610 |
 

@@ -93,7 +93,7 @@ Sement
 | 25070080 | - Annen kaolinholdig leire | Karbondioksid |
 | *2523* | *Portlandsement, aluminatsement, slaggsement, supersulfatsement og liknende hydraulisk sement, også farget eller i form av klinker:* |  |
 | 25231000 | - Sementklinker | Karbondioksid |
-| - Portlandsement: | Karbondioksid |  |
+| 〃 25231000 | - Portlandsement: | Karbondioksid |
 | 25232100 | - - Hvit sement, også kunstig farget | Karbondioksid |
 | 25232900 | - - Andre | Karbondioksid |
 | 25233000 | - Aluminatsement | Karbondioksid |
@@ -114,16 +114,16 @@ Gjødsel
 | 28141000 | - Vannfriammoniakk | Karbondioksid |
 | 28142000 | - Ammoniakk i vandig oppløsning |  |
 | *2834* | *Nitritter; nitrater:* |  |
-| - Nitrater: |  |  |
+| 〃 *2834* | - Nitrater: |  |
 | 28342100 | - - Av kalium | Karbondioksid og dinitrogenoksid |
 | *3102* | *Nitrogengjødsel, mineralsk eller kjemisk:* | Karbondioksid og dinitrogenoksid |
 | 310210 | - Urea, også i vandig oppløsning: | Karbondioksid og dinitrogenoksid |
-| - - Urea inneholdende mer enn 45 vektprosent nitrogen beregnet på vannfri tørrsubstans: | Karbondioksid og dinitrogenoksid |  |
+| 〃 310210 | - - Urea inneholdende mer enn 45 vektprosent nitrogen beregnet på vannfri tørrsubstans: | Karbondioksid og dinitrogenoksid |
 | 31021012 | - - - I vandig oppløsning, som inneholder minst 31,8 vektprosent, men ikke over 33,2 vektprosent urea | Karbondioksid og dinitrogenoksid |
 | 31021015 | - - - I vandig oppløsning, som inneholder mer enn 33,2 vektprosent, men ikke mer enn 55 vektprosent urea | Karbondioksid og dinitrogenoksid |
 | 31021019 | - - - Ellers | Karbondioksid og dinitrogenoksid |
 | 31021090 | - - Ellers | Karbondioksid og dinitrogenoksid |
-| - Ammoniumsulfat; dobbeltsalter og blandinger av ammoniumsulfat og ammoniumnitrat: | Karbondioksid og dinitrogenoksid |  |
+| 〃 31021090 | - Ammoniumsulfat; dobbeltsalter og blandinger av ammoniumsulfat og ammoniumnitrat: | Karbondioksid og dinitrogenoksid |
 | 31022100 | - - Ammoniumsulfat | Karbondioksid og dinitrogenoksid |
 | 31022900 | - - Annen | Karbondioksid og dinitrogenoksid |
 | 310230 | - Ammoniumnitrat, også i vandig oppløsning: | Karbondioksid og dinitrogenoksid |
@@ -143,7 +143,7 @@ Gjødsel
 | 31052090 | - - Ellers | Karbondioksid og dinitrogenoksid |
 | 31053000 | - Diammonium hydrogenortofosfat (di-ammoniumfosfat) | Karbondioksid og dinitrogenoksid |
 | 31054000 | - ammonium dihydrogenortofosfat (monoammoniumfosfat) og blandinger derav med diammonium hydrogenortofosfat (diammoniumfosfat) | Karbondioksid og dinitrogenoksid |
-| - Annen mineralsk eller kjemisk gjødsel som inneholder de to gjødselelementene nitrogen og fosfor: | Karbondioksid og dinitrogenoksid |  |
+| 〃 31054000 | - Annen mineralsk eller kjemisk gjødsel som inneholder de to gjødselelementene nitrogen og fosfor: | Karbondioksid og dinitrogenoksid |
 | 31055100 | - - Med innhold av nitrater og fosfater | Karbondioksid og dinitrogenoksid |
 | 31055900 | - - Annen | Karbondioksid og dinitrogenoksid |
 | 310590 | - Ellers: | Karbondioksid og dinitrogenoksid |
@@ -155,11 +155,11 @@ Jern og stål
 | *Varekode* | *Varebeskrivelse* | *Klimagass* |
 | --- | --- | --- |
 | *2601* | *Jernmalm, også konsentrert, herunder røstet svovelkis (kisavbrann):* |  |
-| - Jernmalm, også konsentrert, unntatt røstet svovelkis (kisavbrann): |  |  |
+| 〃 *2601* | - Jernmalm, også konsentrert, unntatt røstet svovelkis (kisavbrann): |  |
 | 26011200 | - - Agglomerert | Karbondioksid |
 | *7201* | *Råjern og speiljern i barrer, blokker eller i andre ubearbeidde former:* | Karbondioksid |
 | 720110 | - Ulegert stål som inneholder høyst 0,5 vektprosent fosfor: | Karbondioksid |
-| - - Som inneholder minst 0,4 vektprosent mangan: | Karbondioksid |  |
+| 〃 720110 | - - Som inneholder minst 0,4 vektprosent mangan: | Karbondioksid |
 | 72011011 | - - - Som inneholder høyst 1 vektprosent silikon | Karbondioksid |
 | 72011019 | - - - Som inneholder mer enn 1 vektprosent silikon | Karbondioksid |
 | 72011030 | - - Som inneholder minst 0,1 vektprosent, men mindre enn 0,4 vektprosent mangan | Karbondioksid |
@@ -169,12 +169,12 @@ Jern og stål
 | 72015010 | - - Legert jern med innhold av minst 0,3 vektprosent, men ikke mer enn 1 vektprosent titan og minst 0,5 vektprosent, men ikke mer enn 1 vektprosent vanadium | Karbondioksid |
 | 72015090 | - - Ellers | Karbondioksid |
 | *7202* | *Ferrolegeringer:* |  |
-| - Ferromangan: | Karbondioksid |  |
+| 〃 *7202* | - Ferromangan: | Karbondioksid |
 | 720211 | - - Som inneholder over 2 vektprosent karbon: | Karbondioksid |
 | 72021120 | - - - Med kornstørrelse som ikke overstiger 5 mm og som inneholder mer enn 65 vektprosent mangan | Karbondioksid |
 | 72021180 | - - - Ellers | Karbondioksid |
 | 72021900 | - Ellers | Karbondioksid |
-| - Ferrokrom: | Karbondioksid |  |
+| 〃 72021900 | - Ferrokrom: | Karbondioksid |
 | 720241 | - - Som inneholder over 4 vektprosent karbon: | Karbondioksid |
 | 72024110 | - - - Som inneholder over 4 vektprosent, men høyst 6 vektprosent karbon | Karbondioksid |
 | 72024190 | - - - Som inneholder over 6 vektprosent karbon | Karbondioksid |
@@ -188,18 +188,18 @@ Jern og stål
 | 72039000 | - Ellers | Karbondioksid |
 | *7205* | *Granulater og pulver av råjern, speiljern, jern eller stål:* | Karbondioksid |
 | 72051000 | - Granulater | Karbondioksid |
-| - Pulver: | Karbondioksid |  |
+| 〃 72051000 | - Pulver: | Karbondioksid |
 | 72052100 | - - Av legert stål | Karbondioksid |
 | 72052900 | - - Ellers | Karbondioksid |
 | *7206* | *Jern og ulegert stål i blokker (ingots) eller andre ubearbeidde former (unntatt jern som hører under posisjon 72.03):* | Karbondioksid |
 | 72061000 | - Blokker (ingots) | Karbondioksid |
 | 72069000 | - Ellers | Karbondioksid |
 | *7207* | *Halvfabrikater av jern eller ulegert stål:* | Karbondioksid |
-| - Som inneholder under 0,25 vektprosent karbon: | Karbondioksid |  |
+| 〃 *7207* | - Som inneholder under 0,25 vektprosent karbon: | Karbondioksid |
 | 720711 | - - Med kvadratisk eller rektangulært tverrsnitt og med bredde mindre enn to ganger tykkelsen: | Karbondioksid |
-| - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid |  |
+| 〃 720711 | - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid |
 | 72071111 | - - - - Av automatstål | Karbondioksid |
-| - - - Andre: | Karbondioksid |  |
+| 〃 72071111 | - - - Andre: | Karbondioksid |
 | 72071114 | - - - - Med tykkelse høyst 130 mm | Karbondioksid |
 | 72071116 | - - - - Med tykkelse over 130 mm | Karbondioksid |
 | 72071190 | - - - Smidde | Karbondioksid |
@@ -207,46 +207,46 @@ Jern og stål
 | 72071210 | - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid |
 | 72071290 | - - - Smidde | Karbondioksid |
 | 720719 | - - Ellers: | Karbondioksid |
-| - - - Med sirkelrundt eller polygonalt tverrsnitt: | Karbondioksid |  |
+| 〃 720719 | - - - Med sirkelrundt eller polygonalt tverrsnitt: | Karbondioksid |
 | 72071912 | - - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid |
 | 72071919 | - - - - Smidde | Karbondioksid |
 | 72071980 | - - - Ellers | Karbondioksid |
 | 720720 | - Som inneholder minst 0,25 vektprosent karbon: | Karbondioksid |
-| - - Med kvadratisk eller rektangulært tverrsnitt og med bredde mindre enn to ganger tykkelsen: | Karbondioksid |  |
-| - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid |  |
+| 〃 720720 | - - Med kvadratisk eller rektangulært tverrsnitt og med bredde mindre enn to ganger tykkelsen: | Karbondioksid |
+| 〃 720720 | - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid |
 | 72072011 | - - - - Av automatstål | Karbondioksid |
-| - - - - Andre, inneholdende etter vekt: | Karbondioksid |  |
+| 〃 72072011 | - - - - Andre, inneholdende etter vekt: | Karbondioksid |
 | 72072015 | - - - - - Minst 0,25 vektprosent karbon, men mindre enn 0,6 vektprosent karbon | Karbondioksid |
 | 72072017 | - - - - - Minst 0,6 vektprosent karbon | Karbondioksid |
 | 72072019 | - - - Smidde | Karbondioksid |
-| - - Andre, med rektangulært (unntatt kvadratisk) tverrsnitt: | Karbondioksid |  |
+| 〃 72072019 | - - Andre, med rektangulært (unntatt kvadratisk) tverrsnitt: | Karbondioksid |
 | 72072032 | - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid |
 | 72072039 | - - - Smidde | Karbondioksid |
-| - - Med sirkelrundt eller polygonalt tverrsnitt: | Karbondioksid |  |
+| 〃 72072039 | - - Med sirkelrundt eller polygonalt tverrsnitt: | Karbondioksid |
 | 72072052 | - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid |
 | 72072059 | - - - Smidde | Karbondioksid |
 | 72072080 | - - Ellers | Karbondioksid |
 | *7208* | *Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, varmvalsede, uten plettering, belegg eller overdrag:* | Karbondioksid |
 | 72081000 | - I ringer eller ruller, ikke videre bearbeidde enn varmvalsede, med mønstre i relieff | Karbondioksid |
-| - Andre, i ringer eller ruller, ikke videre bearbeidde enn varmvalsede, syrebehandlet: | Karbondioksid |  |
+| 〃 72081000 | - Andre, i ringer eller ruller, ikke videre bearbeidde enn varmvalsede, syrebehandlet: | Karbondioksid |
 | 72082500 | - - Med tykkelse minst 4,75 mm | Karbondioksid |
 | 72082600 | - - Med tykkelse minst 3 mm, men under 4,75 mm | Karbondioksid |
 | 72082700 | - - Med tykkelse under 3 mm | Karbondioksid |
-| - Andre, i ringer eller ruller, ikke videre bearbeidde enn varmvalsede: | Karbondioksid |  |
+| 〃 72082700 | - Andre, i ringer eller ruller, ikke videre bearbeidde enn varmvalsede: | Karbondioksid |
 | 72083600 | - - Med tykkelse over 10 mm | Karbondioksid |
 | 72083700 | - - Med tykkelse minst 4,75 mm, men høyst 10 mm | Karbondioksid |
 | 72083800 | - - Med tykkelse minst 3 mm, men under 4,75 mm | Karbondioksid |
 | 72083900 | - - - - Med tykkelse under 3 mm | Karbondioksid |
 | 72084000 | - Ikke i ringer eller ruller, ikke videre bearbeidde enn varmvalsede, med mønstre i relieff | Karbondioksid |
-| - Andre, ikke i ringer eller ruller, ikke videre bearbeidde enn varmvalsede: | Karbondioksid |  |
+| 〃 72084000 | - Andre, ikke i ringer eller ruller, ikke videre bearbeidde enn varmvalsede: | Karbondioksid |
 | 720851 | - - Med tykkelse over 10 mm: | Karbondioksid |
 | 72085120 | - - - Med tykkelse over 15 mm | Karbondioksid |
-| - - - Med tykkelse over 10 mm men ikke over 15 mm, med bredde: | Karbondioksid |  |
+| 〃 72085120 | - - - Med tykkelse over 10 mm men ikke over 15 mm, med bredde: | Karbondioksid |
 | 72085191 | - - - - Minst 2050 mm | Karbondioksid |
 | 72085198 | - - - - Mindre enn 2050 mm | Karbondioksid |
 | 720852 | - - Med tykkelse minst 4,75 mm, men høyst 10 mm: | Karbondioksid |
 | 72085210 | - - - Valset på fire sider eller i lukket valsekaliber, med bredde høyst 1250 mm | Karbondioksid |
-| - - - Andre, med bredde: | Karbondioksid |  |
+| 〃 72085210 | - - - Andre, med bredde: | Karbondioksid |
 | 72085291 | - - - - Minst 2050 mm | Karbondioksid |
 | 72085299 | - - - - Mindre enn 2050 mm | Karbondioksid |
 | 720853 | - - Med tykkelse minst 3 mm, men under 4,75 mm: | Karbondioksid |
@@ -257,7 +257,7 @@ Jern og stål
 | 72089020 | - - Perforerte | Karbondioksid |
 | 72089080 | - - Ellers | Karbondioksid |
 | *7209* | *Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, kaldvalsede, uten plettering, belegg eller overdrag:* | Karbondioksid |
-| - I ringer eller ruller, ikke videre bearbeidde enn kaldvalsede: | Karbondioksid |  |
+| 〃 *7209* | - I ringer eller ruller, ikke videre bearbeidde enn kaldvalsede: | Karbondioksid |
 | 72091500 | - - Med tykkelse minst 3 mm | Karbondioksid |
 | 720916 | - - Med tykkelse over 1 mm, men under 3 mm: | Karbondioksid |
 | 72091610 | - - - Elektroplate | Karbondioksid |
@@ -267,10 +267,10 @@ Jern og stål
 | 72091790 | - - - Ellers | Karbondioksid |
 | 720918 | - - Med tykkelse under 0,5 mm: | Karbondioksid |
 | 72091810 | - - - Elektroplate | Karbondioksid |
-| - - - Andre: | Karbondioksid |  |
+| 〃 72091810 | - - - Andre: | Karbondioksid |
 | 72091891 | - - - - Med tykkelse minst 0,35 mm, men høyst 0,5 mm | Karbondioksid |
 | 72091899 | - - - - Med tykkelse mindre enn 0,35 mm | Karbondioksid |
-| - Ikke i ringer eller ruller, ikke videre bearbeidde enn kaldvalsede: | Karbondioksid |  |
+| 〃 72091899 | - Ikke i ringer eller ruller, ikke videre bearbeidde enn kaldvalsede: | Karbondioksid |
 | 72092500 | - - Med tykkelse minst 3 mm | Karbondioksid |
 | 720926 | - - Med tykkelse over 1 mm, men under 3 mm: | Karbondioksid |
 | 72092610 | - - - Elektroplate | Karbondioksid |
@@ -285,18 +285,18 @@ Jern og stål
 | 72099020 | - - - Perforerte | Karbondioksid |
 | 72099080 | - - - Ellers | Karbondioksid |
 | *7210* | *Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, med plettering, belegg eller overdrag:* | Karbondioksid |
-| - Belagt eller overtrukket med tinn: | Karbondioksid |  |
+| 〃 *7210* | - Belagt eller overtrukket med tinn: | Karbondioksid |
 | 72101100 | - - Med tykkelse minst 0,5 mm | Karbondioksid |
 | 721012 | - - Med tykkelse under 0,5 mm: | Karbondioksid |
 | 72101220 | - - - Blikk | Karbondioksid |
 | 72101280 | - - - Ellers | Karbondioksid |
 | 72102000 | - Belagt eller overtrukket med bly, herunder mattblikk | Karbondioksid |
 | 72103000 | - Elektrolytisk belagt eller overtrukket med sink | Karbondioksid |
-| - Belagt eller overtrukket med sink på annen måte: | Karbondioksid |  |
+| 〃 72103000 | - Belagt eller overtrukket med sink på annen måte: | Karbondioksid |
 | 72104100 | - - Korrugerte | Karbondioksid |
 | 72104900 | - - Andre | Karbondioksid |
 | 72105000 | - Belagt eller overtrukket med kromoksider eller med krom og kromoksider | Karbondioksid |
-| - Belagt eller overtrukket med aluminium: | Karbondioksid |  |
+| 〃 72105000 | - Belagt eller overtrukket med aluminium: | Karbondioksid |
 | 72106100 | - - Belagt eller overtrukket med aluminium-sinklegeringer | Karbondioksid |
 | 72106900 | - - Andre | Karbondioksid |
 | 721070 | - Malt, lakkert eller plastbelagt: | Karbondioksid |
@@ -307,14 +307,14 @@ Jern og stål
 | 72109040 | - - Tinnbelagt og trykt | Karbondioksid |
 | 72109080 | - - Ellers | Karbondioksid |
 | *7211* | *Flatvalsede produkter av jern eller ulegert stål, med bredde under 600 mm, uten plettering, belegg eller overdrag:* | Karbondioksid |
-| - Ikke videre bearbeidde enn varmvalsede: | Karbondioksid |  |
+| 〃 *7211* | - Ikke videre bearbeidde enn varmvalsede: | Karbondioksid |
 | 72111300 | - - Valsede på fire sider eller i lukket kaliber, med bredde over 150 mm og med tykkelse minst 4 mm, ikke i ringer eller ruller og uten mønstre i relieff | Karbondioksid |
 | 72111400 | - - Andre, med tykkelse minst 4,75 mm | Karbondioksid |
 | 72111900 | - - Andre | Karbondioksid |
-| - Ikke videre bearbeidde enn kaldvalsede: | Karbondioksid |  |
+| 〃 72111900 | - Ikke videre bearbeidde enn kaldvalsede: | Karbondioksid |
 | 721123 | - - Som inneholder under 0,25 vektprosent karbon: | Karbondioksid |
 | 72112320 | - - - Elektroplate | Karbondioksid |
-| - - - Andre: | Karbondioksid |  |
+| 〃 72112320 | - - - Andre: | Karbondioksid |
 | 72112330 | - - - - Med tykkelse minst 0,35 mm | Karbondioksid |
 | 72112380 | - - - - Med tykkelse under 0,35 mm | Karbondioksid |
 | 72112900 | - - Andre | Karbondioksid |
@@ -334,7 +334,7 @@ Jern og stål
 | 72125020 | - - Belagt eller overtrukket med kromoksider eller med krom og kromoksider | Karbondioksid |
 | 72125030 | - - Belagt eller overtrukket med krom eller nikkel | Karbondioksid |
 | 72125040 | - - Belagt eller overtrukket med kopper | Karbondioksid |
-| - - Belagt eller overtrukket med aluminium: | Karbondioksid |  |
+| 〃 72125040 | - - Belagt eller overtrukket med aluminium: | Karbondioksid |
 | 72125061 | - - - Belagt eller overtrukket med aluminiumsink-legeringer | Karbondioksid |
 | 72125069 | - - - Ellers | Karbondioksid |
 | 72125090 | - - Andre | Karbondioksid |
@@ -342,11 +342,11 @@ Jern og stål
 | *7213* | *Stenger av jern eller ulegert stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller:* | Karbondioksid |
 | 72131000 | - Som inneholder fordypninger, rifler, riller eller liknende fremkommet under valseprosessen | Karbondioksid |
 | 72132000 | - Andre, av automatstål | Karbondioksid |
-| - Andre: | Karbondioksid |  |
+| 〃 72132000 | - Andre: | Karbondioksid |
 | 721391 | - - Med sirkelrundt tverrsnitt som måler under 14 mm i diameter: | Karbondioksid |
 | 72139110 | - - - Av det slag som brukes som betongforsterker | Karbondioksid |
 | 72139120 | - - - Av det slag som brukes som dekk-kord | Karbondioksid |
-| - - - Andre: | Karbondioksid |  |
+| 〃 72139120 | - - - Andre: | Karbondioksid |
 | 72139141 | - - - - Som inneholder 0,06 vektprosent eller mindre karbon | Karbondioksid |
 | 72139149 | - - - - Som inneholder mer enn 0,06 vektprosent, men mindre enn 0,25 vektprosent karbon | Karbondioksid |
 | 72139170 | - - - - Som inneholder mer enn 0,25 vektprosent, men ikke mer enn 0,75 vektprosent karbon | Karbondioksid |
@@ -358,44 +358,44 @@ Jern og stål
 | 72141000 | - Smidde | Karbondioksid |
 | 72142000 | - Som inneholder fordypninger, rifler, riller eller liknende fremkommet under valseprosessen, eller vridde etter valsingen | Karbondioksid |
 | 72143000 | - Andre, av automatstål | Karbondioksid |
-| - Andre: | Karbondioksid |  |
+| 〃 72143000 | - Andre: | Karbondioksid |
 | 721491 | - - Med rektangulært tverrsnitt: | Karbondioksid |
 | 72149110 | - - - Som inneholder mindre enn 0,25 vektprosent karbon | Karbondioksid |
 | 72149190 | - - - Som inneholder minst 0,25 vektprosent karbon | Karbondioksid |
 | 721499 | - - Ellers: | Karbondioksid |
-| - - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid |  |
+| 〃 721499 | - - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid |
 | 72149910 | - - - - Av det slag som brukes som betongforsterker | Karbondioksid |
-| - - - - Andre, med et sirkelrundt tverrsnitt som måler i diameter: | Karbondioksid |  |
+| 〃 72149910 | - - - - Andre, med et sirkelrundt tverrsnitt som måler i diameter: | Karbondioksid |
 | 72149931 | - - - - - Minst 80 mm | Karbondioksid |
 | 72149939 | - - - - - Mindre enn 80 mm | Karbondioksid |
 | 72149950 | - - - - Ellers | Karbondioksid |
-| - - - Som inneholder minst 0,25 vektprosent karbon: | Karbondioksid |  |
-| - - - - Med et sirkelrundt tverrsnitt som måler i diameter: | Karbondioksid |  |
+| 〃 72149950 | - - - Som inneholder minst 0,25 vektprosent karbon: | Karbondioksid |
+| 〃 72149950 | - - - - Med et sirkelrundt tverrsnitt som måler i diameter: | Karbondioksid |
 | 72149971 | - - - - - Minst 80 mm | Karbondioksid |
 | 72149979 | - - - - Mindre enn 80 mm | Karbondioksid |
 | 72149995 | - - - - Ellers | Karbondioksid |
 | *7215* | *Andre stenger av jern eller ulegert stål:* | Karbondioksid |
 | 72151000 | - Av automatstål, ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte | Karbondioksid |
 | 721550 | - Andre, ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte: | Karbondioksid |
-| - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid |  |
+| 〃 721550 | - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid |
 | 72155011 | - - - Med et rektangulært (unntatt kvadratisk) tverrsnitt | Karbondioksid |
 | 72155019 | - - - Ellers | Karbondioksid |
 | 72155080 | - - Som inneholder minst 0,25 vektprosent karbon | Karbondioksid |
 | 72159000 | - Andre | Karbondioksid |
 | *7216* | *Profiler av jern eller ulegert stål:* | Karbondioksid |
 | 72161000 | - U-, I- eller H-profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede, med høyde under 80 mm | Karbondioksid |
-| - L- eller T-profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede, med høyde under 80 mm: | Karbondioksid |  |
+| 〃 72161000 | - L- eller T-profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede, med høyde under 80 mm: | Karbondioksid |
 | 72162100 | - - L-profiler | Karbondioksid |
 | 72162200 | - - T-profiler | Karbondioksid |
-| - U-, I- eller H-profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede, med høyde minst 80 mm: | Karbondioksid |  |
+| 〃 72162200 | - U-, I- eller H-profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede, med høyde minst 80 mm: | Karbondioksid |
 | 721631 | - - U-profiler: | Karbondioksid |
 | 72163110 | - - - Med høyde minst 80 mm, men ikke over 220 mm | Karbondioksid |
 | 72163190 | - - - Med høyde over 220 mm | Karbondioksid |
 | 721632 | - - I-profiler: | Karbondioksid |
-| - - - Med høyde minst 80 mm, men ikke over 220 mm: | Karbondioksid |  |
+| 〃 721632 | - - - Med høyde minst 80 mm, men ikke over 220 mm: | Karbondioksid |
 | 72163211 | - - - - Med parallelle flenseflater | Karbondioksid |
 | 72163219 | - - - - Ellers | Karbondioksid |
-| - - - Med høyde over 220 mm: | Karbondioksid |  |
+| 〃 72163219 | - - - Med høyde over 220 mm: | Karbondioksid |
 | 72163291 | - - - - Med parallelle flenseflater | Karbondioksid |
 | 72163299 | - - - - Ellers | Karbondioksid |
 | 721633 | - - H-profiler: | Karbondioksid |
@@ -406,36 +406,36 @@ Jern og stål
 | 72164090 | - - T-profiler | Karbondioksid |
 | 721650 | - Andre profiler, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede: | Karbondioksid |
 | 72165010 | - - Med et tverrsnitt som passer i et kvadrat hvis sidelengde er 80 mm | Karbondioksid |
-| - - Andre: | Karbondioksid |  |
+| 〃 72165010 | - - Andre: | Karbondioksid |
 | 72165091 | - - - Flatt bulbjern eller bulbstål | Karbondioksid |
 | 72165099 | - - - Ellers | Karbondioksid |
-| - Profiler, ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte: | Karbondioksid |  |
+| 〃 72165099 | - Profiler, ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte: | Karbondioksid |
 | 721661 | - - Fremstilt av flatvalsede produkter: | Karbondioksid |
 | 72166110 | - - - C-, L-, U-, Z-, omega- eller åpne profiler | Karbondioksid |
 | 72166190 | - - - Ellers | Karbondioksid |
 | 72166900 | - - Andre | Karbondioksid |
-| - Ellers: | Karbondioksid |  |
+| 〃 72166900 | - Ellers: | Karbondioksid |
 | 721691 | - - Kaldbearbeidde eller kalibrerte av flatvalsede produkter: | Karbondioksid |
 | 72169110 | - - - Profilplater | Karbondioksid |
 | 72169190 | - - - Ellers | Karbondioksid |
 | 72169900 | - - Andre | Karbondioksid |
 | *7217* | *Tråd av jern eller ulegert stål* | Karbondioksid |
 | 721710 | - Ikke belagt eller overtrukket, også polert: | Karbondioksid |
-| - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid |  |
+| 〃 721710 | - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid |
 | 72171010 | - - - Med et tverrsnitt mindre enn 0,8 mm | Karbondioksid |
-| - - - Med et tverrsnitt på minst 0,8 mm: | Karbondioksid |  |
+| 〃 72171010 | - - - Med et tverrsnitt på minst 0,8 mm: | Karbondioksid |
 | 72171031 | - - - - Som inneholder fordypninger, rifler, riller eller liknende fremkommet under valseprosessen | Karbondioksid |
 | 72171039 | - - - - Ellers | Karbondioksid |
 | 72171050 | - - Som inneholder minst 0,25 men mindre enn 0,6 vektprosent karbon | Karbondioksid |
 | 72171090 | - - Som inneholder minst 0,6 vektprosent karbon | Karbondioksid |
 | 721720 | - Belagt eller overtrukket med sink: | Karbondioksid |
-| - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid |  |
+| 〃 721720 | - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid |
 | 72172010 | - - - Med et tverrsnitt mindre enn 0,8 mm | Karbondioksid |
 | 72172030 | - - - Med et tverrsnitt på minst 0,8 mm | Karbondioksid |
 | 72172050 | - - Som inneholder minst 0,25 men mindre enn 0,6 vektprosent karbon | Karbondioksid |
 | 72172090 | - - Som inneholder minst 0,6 vektprosent karbon | Karbondioksid |
 | 721730 | - Belagt eller overtrukket med andre uedle metaller: | Karbondioksid |
-| - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid |  |
+| 〃 721730 | - - Som inneholder mindre enn 0,25 vektprosent karbon: | Karbondioksid |
 | 72173041 | - - - Belagt eller overtrukket med kopper | Karbondioksid |
 | 72173049 | - - - Ellers | Karbondioksid |
 | 72173050 | - - Som inneholder minst 0,25 men mindre enn 0,6 vektprosent karbon | Karbondioksid |
@@ -446,19 +446,19 @@ Jern og stål
 | 72179090 | - - som inneholder minst 0,6 vektprosent karbon | Karbondioksid |
 | *7218* | *Rustfritt stål i blokker (ingots) eller andre, ubearbeidde former; halvfabrikater av rustfritt stål:* | Karbondioksid |
 | 72181000 | - Blokker (ingots) og andre, ubearbeidde former | Karbondioksid |
-| - Ellers: | Karbondioksid |  |
+| 〃 72181000 | - Ellers: | Karbondioksid |
 | 721891 | - - Med rektangulært (unntatt kvadratisk) tverrsnitt: | Karbondioksid |
 | 72189110 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72189180 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
 | 721899 | - - Andre: | Karbondioksid |
-| - - - Med kvadratisk tverrsnitt: | Karbondioksid |  |
+| 〃 721899 | - - - Med kvadratisk tverrsnitt: | Karbondioksid |
 | 72189911 | - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid |
 | 72189919 | - - - Smidde | Karbondioksid |
-| - - - Ellers: | Karbondioksid |  |
+| 〃 72189919 | - - - Ellers: | Karbondioksid |
 | 72189920 | - - - - Varmvalset eller fremstilt ved kontinuerlig støpning | Karbondioksid |
 | 72189980 | - - - - Smidde | Karbondioksid |
 | *7219* | *Flatvalsede produkter av rustfritt stål, med bredde minst 600 mm:* | Karbondioksid |
-| - Ikke videre bearbeidde enn varmvalsede, i ringer eller ruller: | Karbondioksid |  |
+| 〃 *7219* | - Ikke videre bearbeidde enn varmvalsede, i ringer eller ruller: | Karbondioksid |
 | 72191100 | - - Med tykkelse over 10 mm | Karbondioksid |
 | 721912 | - - Med tykkelse minst 4,75 mm, men høyst 10 mm: | Karbondioksid |
 | 72191210 | - - - som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
@@ -469,7 +469,7 @@ Jern og stål
 | 721914 | - - Med tykkelse under 3 mm: | Karbondioksid |
 | 72191410 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72191490 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
-| - Ikke videre bearbeidde enn varmvalsede, ikke i ringer eller ruller: | Karbondioksid |  |
+| 〃 72191490 | - Ikke videre bearbeidde enn varmvalsede, ikke i ringer eller ruller: | Karbondioksid |
 | 721921 | - - Med tykkelse over 10 mm: | Karbondioksid |
 | 72192110 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72192190 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
@@ -478,7 +478,7 @@ Jern og stål
 | 72192290 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
 | 72192300 | - - Med tykkelse minst 3 mm, men under 4,75 mm | Karbondioksid |
 | 72192400 | - - Med tykkelse under 3 mm | Karbondioksid |
-| - Ikke videre bearbeidde enn kaldvalsede: | Karbondioksid |  |
+| 〃 72192400 | - Ikke videre bearbeidde enn kaldvalsede: | Karbondioksid |
 | 72193100 | - - Med tykkelse minst 4,75 mm | Karbondioksid |
 | 721932 | - - Med tykkelse minst 3 mm, men under 4,75 mm: | Karbondioksid |
 | 72193210 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
@@ -496,17 +496,17 @@ Jern og stål
 | 72199020 | - - - Perforerte | Karbondioksid |
 | 72199080 | - - - Ellers | Karbondioksid |
 | *7220* | *Flatvalsede produkter av rustfritt stål, med bredde under 600 mm:* | Karbondioksid |
-| - Ikke videre bearbeidde enn varmvalsede: | Karbondioksid |  |
+| 〃 *7220* | - Ikke videre bearbeidde enn varmvalsede: | Karbondioksid |
 | 72201100 | - - Med tykkelse minst 4,75 mm | Karbondioksid |
 | 72201200 | - - Med tykkelse under 4,75 mm | Karbondioksid |
 | 722020 | - Ikke videre bearbeidde enn kaldvalsede: | Karbondioksid |
-| - - Med tykkelse minst 3 mm: | Karbondioksid |  |
+| 〃 722020 | - - Med tykkelse minst 3 mm: | Karbondioksid |
 | 72202021 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72202029 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
-| - - Med tykkelse over 0,35 mm, men under 3 mm: | Karbondioksid |  |
+| 〃 72202029 | - - Med tykkelse over 0,35 mm, men under 3 mm: | Karbondioksid |
 | 72202041 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72202049 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
-| - - Med tykkelse høyst 0,35 mm: | Karbondioksid |  |
+| 〃 72202049 | - - Med tykkelse høyst 0,35 mm: | Karbondioksid |
 | 72202081 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72202089 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
 | 722090 | - Ellers: | Karbondioksid |
@@ -516,33 +516,33 @@ Jern og stål
 | 72210010 | - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72210090 | - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
 | *7222* | *Andre stenger av rustfritt stål; profiler av rustfritt stål:* | Karbondioksid |
-| - Stenger ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede: | Karbondioksid |  |
+| 〃 *7222* | - Stenger ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede: | Karbondioksid |
 | 722211 | - - Med sirkelrundt tverrsnitt: | Karbondioksid |
-| - - - Med diameter minst 80 mm: | Karbondioksid |  |
+| 〃 722211 | - - - Med diameter minst 80 mm: | Karbondioksid |
 | 72221111 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72221119 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
-| - - - Med diameter under 80 mm: | Karbondioksid |  |
+| 〃 72221119 | - - - Med diameter under 80 mm: | Karbondioksid |
 | 72221181 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72221189 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
 | 722219 | - - Andre: | Karbondioksid |
 | 72221910 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72221990 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
 | 722220 | - Stenger ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte: | Karbondioksid |
-| - - Med sirkelrundt tverrsnitt: | Karbondioksid |  |
-| - - - Med diameter minst 80 mm: | Karbondioksid |  |
+| 〃 722220 | - - Med sirkelrundt tverrsnitt: | Karbondioksid |
+| 〃 722220 | - - - Med diameter minst 80 mm: | Karbondioksid |
 | 72222011 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72222019 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
-| - - - Med diameter minst 25 mm, men under 80 mm: | Karbondioksid |  |
+| 〃 72222019 | - - - Med diameter minst 25 mm, men under 80 mm: | Karbondioksid |
 | 72222021 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72222029 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
-| - - - Med diameter under 25 mm: | Karbondioksid |  |
+| 〃 72222029 | - - - Med diameter under 25 mm: | Karbondioksid |
 | 72222031 | - - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72222039 | - - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
-| - - Andre: | Karbondioksid |  |
+| 〃 72222039 | - - Andre: | Karbondioksid |
 | 72222081 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72222089 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
 | 722230 | - Andre stenger: | Karbondioksid |
-| - - Smidde: | Karbondioksid |  |
+| 〃 722230 | - - Smidde: | Karbondioksid |
 | 72223051 | - - - Som inneholder minst 2,5 vektprosent nikkel | Karbondioksid |
 | 72223091 | - - - Som inneholder mindre enn 2,5 vektprosent nikkel | Karbondioksid |
 | 72223097 | - - Ellers | Karbondioksid |
@@ -551,36 +551,36 @@ Jern og stål
 | 72224050 | - - Stenger ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte | Karbondioksid |
 | 72224090 | - - Ellers | Karbondioksid |
 | *722300* | *Tråd av rustfritt stål:* | Karbondioksid |
-| - Som inneholder minst 2,5 vektprosent nikkel: | Karbondioksid |  |
+| 〃 *722300* | - Som inneholder minst 2,5 vektprosent nikkel: | Karbondioksid |
 | 72230011 | - - Som inneholder minst 28 vektprosent, men ikke over 31 vektprosent nikkel, og som inneholder minst 20 vektprosent, men ikke over 22 vektprosent krom | Karbondioksid |
 | 72230019 | - - Ellers | Karbondioksid |
-| - Som inneholder mindre enn 2,5 vektprosent nikkel: | Karbondioksid |  |
+| 〃 72230019 | - Som inneholder mindre enn 2,5 vektprosent nikkel: | Karbondioksid |
 | 72230091 | - - Som inneholder minst 13 vektprosent, men ikke over 25 vektprosent krom, og som inneholder minst 3,5 vektprosent, men ikke over 6 vektprosent aluminium | Karbondioksid |
 | 72230099 | - - Ellers | Karbondioksid |
 | *7224* | *Annet legert stål i blokker (ingots) eller andre, ubearbeidde former; halvfabrikater av annet legert stål:* | Karbondioksid |
-| - Blokker (ingots) og andre ubearbeidde former: | Karbondioksid |  |
+| 〃 *7224* | - Blokker (ingots) og andre ubearbeidde former: | Karbondioksid |
 | 72241010 | - - Av verktøystål | Karbondioksid |
 | 72241090 | - - Ellers | Karbondioksid |
 | 722490 | - Ellers: | Karbondioksid |
 | 72249002 | - - Av verktøystål | Karbondioksid |
-| - - Andre: | Karbondioksid |  |
-| - - - Med rektangulært (også kvadratisk) tverrsnitt: | Karbondioksid |  |
-| - - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid |  |
-| - - - - - Med bredde under to ganger tykkelsen: | Karbondioksid |  |
+| 〃 72249002 | - - Andre: | Karbondioksid |
+| 〃 72249002 | - - - Med rektangulært (også kvadratisk) tverrsnitt: | Karbondioksid |
+| 〃 72249002 | - - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid |
+| 〃 72249002 | - - - - - Med bredde under to ganger tykkelsen: | Karbondioksid |
 | 72249003 | - - - - - - Av hurtigstål | Karbondioksid |
 | 72249005 | - - - - - - Som inneholder høyst 0,7 vektprosent karbon, minst 0,5 vektprosent men høyst 1,2 vektprosent mangan og minst 0,6 vektprosent men høyst 2,3 vektrprosent silikon; som inneholder 0,0008 vektprosent bor uten at noen annen bestanddel når opp til den minimumsmengde som er anført i note 1.f til dette kapittel | Karbondioksid |
 | 72249007 | - - - - - - Ellers | Karbondioksid |
 | 72249014 | - - - - - Ellers | Karbondioksid |
 | 72249018 | - - - - Smidde | Karbondioksid |
-| - - - Andre: | Karbondioksid |  |
-| - - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid |  |
+| 〃 72249018 | - - - Andre: | Karbondioksid |
+| 〃 72249018 | - - - - Varmvalset eller fremstilt ved kontinuerlig støpning: | Karbondioksid |
 | 72249031 | - - - - - Som inneholder minst 0,9 vektprosent, men ikke mer enn 1,5 vektprosent karbon og minst 0,5 vektprosent, men ikke mer enn 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid |
 | 72249038 | - - - - - Ellers | Karbondioksid |
 | 72249090 | - - - - Smidde | Karbondioksid |
 | *7225* | *Flatvalsede produkter av annet legert stål, med bredde minst 600 mm:* | Karbondioksid |
-| - Av silisium-elektrostål: | Karbondioksid |  |
+| 〃 *7225* | - Av silisium-elektrostål: | Karbondioksid |
 | 72251100 | - - Kornorientert | Karbondioksid |
-| - - Andre: | Karbondioksid |  |
+| 〃 72251100 | - - Andre: | Karbondioksid |
 | 72251910 | - - - Varmvalsede | Karbondioksid |
 | 72251990 | - - - Kaldvalsede | Karbondioksid |
 | 722530 | - Andre, ikke videre bearbeidde enn varmvalsede, i ringer eller ruller: | Karbondioksid |
@@ -590,28 +590,28 @@ Jern og stål
 | 722540 | - Andre, ikke videre bearbeidde enn varmvalsede, ikke i ringer eller ruller: | Karbondioksid |
 | 72254012 | - - Av verktøystål | Karbondioksid |
 | 72254015 | - - Av hurtigstål | Karbondioksid |
-| - - Ellers: | Karbondioksid |  |
+| 〃 72254015 | - - Ellers: | Karbondioksid |
 | 72254040 | - - - Med tykkelse over 10 mm | Karbondioksid |
 | 72254060 | - - - Med tykkelse minst 4,75 mm, men høyst 10 mm | Karbondioksid |
 | 72254090 | - - - Med tykkelse under 4,75 mm | Karbondioksid |
 | 722550 | - Andre, ikke videre bearbeidde enn kaldvalsede: | Karbondioksid |
 | 72255020 | - - Av hurtigstål | Karbondioksid |
 | 72255080 | - - Ellers | Karbondioksid |
-| - Ellers: | Karbondioksid |  |
+| 〃 72255080 | - Ellers: | Karbondioksid |
 | 72259100 | - - Elektrolytisk belagt eller overtrukket med sink | Karbondioksid |
 | 72259200 | - - Belagt eller overtrukket med sink på annen måte | Karbondioksid |
 | 72259900 | - - Andre | Karbondioksid |
 | *7226* | *Flatvalsede produkter av annet legert stål, med bredde under 600 mm:* | Karbondioksid |
-| - Av silisium-elektrostål: | Karbondioksid |  |
+| 〃 *7226* | - Av silisium-elektrostål: | Karbondioksid |
 | 72261100 | - - Kornorientert | Karbondioksid |
-| - - Andre: | Karbondioksid |  |
+| 〃 72261100 | - - Andre: | Karbondioksid |
 | 72261910 | - - - Ikke videre bearbeidde enn varmvalsede | Karbondioksid |
 | 72261980 | - - - Ellers | Karbondioksid |
 | 72262000 | - - Av hurtigstål | Karbondioksid |
-| - Andre: | Karbondioksid |  |
+| 〃 72262000 | - Andre: | Karbondioksid |
 | 722691 | - - Ikke videre bearbeidde enn varmvalsede: | Karbondioksid |
 | 72269120 | - - - Av verktøystål | Karbondioksid |
-| - - - Ellers: | Karbondioksid |  |
+| 〃 72269120 | - - - Ellers: | Karbondioksid |
 | 72269191 | - - - - Med tykkelse minst 4,75 mm | Karbondioksid |
 | 72269199 | - - - - Med tykkelse under 4,75 mm | Karbondioksid |
 | 72269200 | - - Ikke videre bearbeidde enn kaldvalsede | Karbondioksid |
@@ -622,7 +622,7 @@ Jern og stål
 | *7227* | *Stenger av annet legert stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller:* | Karbondioksid |
 | 72271000 | - Av hurtigstål | Karbondioksid |
 | 72272000 | - Av silicomanganstål | Karbondioksid |
-| - Ellers: | Karbondioksid |  |
+| 〃 72272000 | - Ellers: | Karbondioksid |
 | 72279010 | - - Som inneholder minst 0,0008 vektprosent bor, uten at noen annen bestanddel når opp til den minimumsmengde som er anført i note 1.f til dette kapittel. | Karbondioksid |
 | 72279050 | - - Som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid |
 | 72279095 | - - Ellers | Karbondioksid |
@@ -633,16 +633,16 @@ Jern og stål
 | 72281090 | - - Ellers | Karbondioksid |
 | 722820 | - Stenger av silicomanganstål: | Karbondioksid |
 | 72282010 | - - Med rektangulært (unntatt kvadratisk) tverrsnitt, varmvalset på fire sider | Karbondioksid |
-| - - Ellers: | Karbondioksid |  |
+| 〃 72282010 | - - Ellers: | Karbondioksid |
 | 72282091 | - - - Ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede; varmvalsede, varmtrukne eller strengpressede, kun pletterte | Karbondioksid |
 | 72282099 | - - - Ellers | Karbondioksid |
 | 722830 | - Andre stenger, ikke videre bearbeidde enn varmvalsede, varmtrukne eller strengpressede: | Karbondioksid |
 | 72283020 | - - Av verktøystål | Karbondioksid |
-| - - Som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent: | Karbondioksid |  |
+| 〃 72283020 | - - Som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent: | Karbondioksid |
 | 72283041 | - - - Med sirkelrundt tverrsnitt på minst 80 mm | Karbondioksid |
 | 72283049 | - - - Ellers | Karbondioksid |
-| - - Ellers: | Karbondioksid |  |
-| - - - Med sirkelrundt tverrsnitt, med diameter: | Karbondioksid |  |
+| 〃 72283049 | - - Ellers: | Karbondioksid |
+| 〃 72283049 | - - - Med sirkelrundt tverrsnitt, med diameter: | Karbondioksid |
 | 72283061 | - - - - Minst 80 mm | Karbondioksid |
 | 72283069 | - - - - Under 80 mm | Karbondioksid |
 | 72283070 | - - - Med rektangulært (unntatt kvadratisk) tverrsnitt, varmvalset på fire sider | Karbondioksid |
@@ -653,8 +653,8 @@ Jern og stål
 | 722850 | - Andre stenger, ikke videre bearbeidde enn kaldbearbeidde eller kalibrerte: | Karbondioksid |
 | 72285020 | - - Av verktøystål | Karbondioksid |
 | 72285040 | - - Som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid |
-| - - Ellers: | Karbondioksid |  |
-| - - - Med sirkelrundt tverrsnitt, med diameter: | Karbondioksid |  |
+| 〃 72285040 | - - Ellers: | Karbondioksid |
+| 〃 72285040 | - - - Med sirkelrundt tverrsnitt, med diameter: | Karbondioksid |
 | 72285061 | - - - - Minst 80 mm | Karbondioksid |
 | 72285069 | - - - - Under 80 mm | Karbondioksid |
 | 72285080 | - - - Ellers | Karbondioksid |
@@ -677,9 +677,9 @@ Jern og stål
 | *7302* | *Følgende skinnemateriell av jern eller stål, til jernbaner eller sporveger: skinner, motskinner og tannskinner, sporvekseltunger, sporkryss, sporvekselstag og andre deler til sporveksler, sviller, lasker, skinnestoler, stolkiler, underlagsplater, klemplater, traversjern og annet spesielt materiell til sammenføyning eller festing av skinner.* | Karbondioksid |
 | 730210 | - Skinner: | Karbondioksid |
 | 73021010 | - - Strømskinner med ledere av annet metall enn jern | Karbondioksid |
-| - - Andre: | Karbondioksid |  |
-| - - - Nye: | Karbondioksid |  |
-| - - - - Vignolskinner: | Karbondioksid |  |
+| 〃 73021010 | - - Andre: | Karbondioksid |
+| 〃 73021010 | - - - Nye: | Karbondioksid |
+| 〃 73021010 | - - - - Vignolskinner: | Karbondioksid |
 | 73021022 | - - - - - Med vekt minst 36 kg per meter | Karbondioksid |
 | 73021028 | - - - - - Med vekt under 36 kg per meter | Karbondioksid |
 | 73021040 | - - - - Riflede skinner | Karbondioksid |
@@ -692,13 +692,13 @@ Jern og stål
 | 73030010 | - Trykkrør | Karbondioksid |
 | 73030090 | - Andre | Karbondioksid |
 | *7304* | *Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål:* | Karbondioksid |
-| - Rør av det slag som brukes til olje- eller gassledninger («pipelines»): | Karbondioksid |  |
+| 〃 *7304* | - Rør av det slag som brukes til olje- eller gassledninger («pipelines»): | Karbondioksid |
 | 73041100 | - - Av rustfritt stål | Karbondioksid |
 | 730419 | - - Andre: | Karbondioksid |
 | 73041910 | - - - Med ytre diameter høyst 168,3 mm | Karbondioksid |
 | 73041930 | - - - Med ytre diameter på over 168,3 mm, men høyst 406,4 mm | Karbondioksid |
 | 73041990 | - - - Med ytre diameter over 406,4 mm | Karbondioksid |
-| - Fôringsrør, produksjonsrør og borerør av det slag som brukes ved boring etter olje eller gass: | Karbondioksid |  |
+| 〃 73041990 | - Fôringsrør, produksjonsrør og borerør av det slag som brukes ved boring etter olje eller gass: | Karbondioksid |
 | 73042200 | - - Borerør av rustfritt stål | Karbondioksid |
 | 73042300 | - - Andre borerør | Karbondioksid |
 | 73042400 | - - Andre, av rustfritt stål | Karbondioksid |
@@ -706,62 +706,62 @@ Jern og stål
 | 73042910 | - - - Med ytre diameter høyst 168,3 mm | Karbondioksid |
 | 73042930 | - - - Med ytre diameter på over 168,3 mm, men høyst 406,4 mm | Karbondioksid |
 | 73042990 | - - - Med ytre diameter over 406,4 mm | Karbondioksid |
-| - Andre, med sirkelrundt tverrsnitt, av jern eller ulegert stål: | Karbondioksid |  |
+| 〃 73042990 | - Andre, med sirkelrundt tverrsnitt, av jern eller ulegert stål: | Karbondioksid |
 | 730431 | - - Kaldtrukne eller kaldvalsede: | Karbondioksid |
 | 73043120 | - - - Presisjonsrør | Karbondioksid |
 | 73043180 | - - - Ellers | Karbondioksid |
 | 730439 | - - Ellers: | Karbondioksid |
 | 73043950 | - - - Gjengede rør eller rør som kan gjengeskjæres (gassrør) | Karbondioksid |
-| - - - Andre, med ytre diameter: | Karbondioksid |  |
+| 〃 73043950 | - - - Andre, med ytre diameter: | Karbondioksid |
 | 73043982 | - - - - Høyst 168,3 mm | Karbondioksid |
 | 73043983 | - - - - Over 168,3 mm, men høyst 406,4 mm | Karbondioksid |
 | 73043988 | - - - - Over 406,4 mm | Karbondioksid |
-| - Andre, med sirkelrundt tverrsnitt, av rustfritt stål | Karbondioksid |  |
+| 〃 73043988 | - Andre, med sirkelrundt tverrsnitt, av rustfritt stål | Karbondioksid |
 | 73044100 | - - Kaldtrukne eller kaldvalsede | Karbondioksid |
 | 730449 | - - Ellers: | Karbondioksid |
 | 73044983 | - - - Med ytre diameter høyst 168,3 mm | Karbondioksid |
 | 73044985 | - - - Med ytre diameter på over 168,3 mm, men høyst 406,4 mm | Karbondioksid |
 | 73044989 | - - - Med ytre diameter over 406,4 mm | Karbondioksid |
-| - Andre, med sirkelrundt tverrsnitt, av annet legert stål: | Karbondioksid |  |
+| 〃 73044989 | - Andre, med sirkelrundt tverrsnitt, av annet legert stål: | Karbondioksid |
 | 730451 | - - Kaldtrukne eller kaldvalsede: | Karbondioksid |
 | 73045110 | - - - Rette rør med ensartet veggtykkelse, av legert stål som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid |
-| - - - Ellers: | Karbondioksid |  |
+| 〃 73045110 | - - - Ellers: | Karbondioksid |
 | 73045181 | - - - - Presisjonsrør | Karbondioksid |
 | 73045189 | - - - - Ellers | Karbondioksid |
 | 730459 | - - Ellers: | Karbondioksid |
 | 73045930 | - - - Rette rør med ensartet veggtykkelse, av legert stål som inneholder minst 0,9 vektprosent men høyst 1,15 vektprosent karbon, minst 0,5 vektprosent men høyst 2 vektprosent krom, også med innhold av molybden på høyst 0,5 vektprosent | Karbondioksid |
-| - - - Ellers: | Karbondioksid |  |
+| 〃 73045930 | - - - Ellers: | Karbondioksid |
 | 73045982 | - - - Med ytre diameter høyst 168,3 mm | Karbondioksid |
 | 73045983 | - - - Med ytre diameter på over 168,3 mm, men høyst 406,4 mm | Karbondioksid |
 | 73045989 | - - - Med ytre diameter over 406,4 mm | Karbondioksid |
 | 73049000 | - Andre | Karbondioksid |
 | *7305* | *Andre rør (f.eks. sveisede, naglede eller falsede) med sirkelrundt tverrsnitt og med ytre diameter over 406,4 mm, av jern eller stål:* | Karbondioksid |
-| - Rør av det slag som brukes til olje- eller gassledninger («pipelines»): | Karbondioksid |  |
+| 〃 *7305* | - Rør av det slag som brukes til olje- eller gassledninger («pipelines»): | Karbondioksid |
 | 73051100 | - - Sveisede på langs med pulverdekket lysbue | Karbondioksid |
 | 73051200 | - - Andre, sveisede på langs | Karbondioksid |
 | 73051900 | - - Ellers | Karbondioksid |
 | 73052000 | - Fôringsrør av det slag som brukes ved boring etter olje eller gass | Karbondioksid |
-| - Andre, sveisede: | Karbondioksid |  |
+| 〃 73052000 | - Andre, sveisede: | Karbondioksid |
 | 73053100 | - - Sveisede på langs | Karbondioksid |
 | 73053900 | - - Ellers | Karbondioksid |
 | 73059000 | - Ellers | Karbondioksid |
 | *7306* | *Andre rør og hule profiler (f.eks. med åpen søm, sveisede, naglede eller falsede), av jern eller stål:* | Karbondioksid |
-| - Rør av det slag som brukes til olje- eller gassledninger («pipelines»): | Karbondioksid |  |
+| 〃 *7306* | - Rør av det slag som brukes til olje- eller gassledninger («pipelines»): | Karbondioksid |
 | 73061100 | - - Sveisede, av rustfritt stål | Karbondioksid |
 | 73061900 | - - Andre | Karbondioksid |
-| - Fôringsrør av det slag som brukes ved boring etter olje eller gass: | Karbondioksid |  |
+| 〃 73061900 | - Fôringsrør av det slag som brukes ved boring etter olje eller gass: | Karbondioksid |
 | 73062100 | - - Sveisede, av rustfritt stål | Karbondioksid |
 | 73062900 | - Andre | Karbondioksid |
 | 730630 | - Andre, sveisede, med sirkelrundt tverrsnitt, av jern eller ulegert stål: | Karbondioksid |
-| - - Presisjonsrør: | Karbondioksid |  |
+| 〃 730630 | - - Presisjonsrør: | Karbondioksid |
 | 73063012 | - - - Kaldtrukne eller kaldvalsede | Karbondioksid |
 | 73063018 | - - - Ellers | Karbondioksid |
-| - - Ellers: | Karbondioksid |  |
-| - - - Gjengede rør eller rør som kan gjengeskjæres (gassrør): | Karbondioksid |  |
+| 〃 73063018 | - - Ellers: | Karbondioksid |
+| 〃 73063018 | - - - Gjengede rør eller rør som kan gjengeskjæres (gassrør): | Karbondioksid |
 | 73063041 | - - - - Belagt eller overtrukket med sink | Karbondioksid |
 | 73063049 | - - - - Ellers | Karbondioksid |
-| - - - Andre, med ytre diameter: | Karbondioksid |  |
-| - - - - Høyst 168,3 mm: | Karbondioksid |  |
+| 〃 73063049 | - - - Andre, med ytre diameter: | Karbondioksid |
+| 〃 73063049 | - - - - Høyst 168,3 mm: | Karbondioksid |
 | 73063072 | - - - - - Belagt eller overtrukket med sink | Karbondioksid |
 | 73063077 | - - - - - Ellers | Karbondioksid |
 | 73063080 | - - - - Over 168,3 mm, men høyst 406,4 mm | Karbondioksid |
@@ -769,14 +769,14 @@ Jern og stål
 | 73064020 | - - Kaldtrukne eller kaldvalsede | Karbondioksid |
 | 73064080 | - - Ellers | Karbondioksid |
 | 730650 | - Andre, sveisede, med sirkelrundt tverrsnitt, av annet legert stål: | Karbondioksid |
-| - - Presisjonsrør: | Karbondioksid |  |
+| 〃 730650 | - - Presisjonsrør: | Karbondioksid |
 | 73065021 | - - - Kaldtrukne eller kaldvalsede | Karbondioksid |
 | 73065029 | - - - Ellers | Karbondioksid |
 | 73065080 | - - Ellers | Karbondioksid |
-| - Andre, sveisede, med annet tverrsnitt enn sirkelrundt: | Karbondioksid |  |
+| 〃 73065080 | - Andre, sveisede, med annet tverrsnitt enn sirkelrundt: | Karbondioksid |
 | 730661 | - - Med kvadratisk eller rektangulært tverrsnitt: | Karbondioksid |
 | 73066110 | - - - Av rustfritt stål | Karbondioksid |
-| - - - Ellers: | Karbondioksid |  |
+| 〃 73066110 | - - - Ellers: | Karbondioksid |
 | 73066192 | - - - - Med veggtykkelse høyst 2 mm | Karbondioksid |
 | 73066199 | - - - - Med veggtykkelse over 2 mm | Karbondioksid |
 | 730669 | - - Med andre tverrsnitt enn sirkelrundt, kvadratisk eller rektangulært: | Karbondioksid |
@@ -784,14 +784,14 @@ Jern og stål
 | 73066990 | - - - Ellers | Karbondioksid |
 | 73069000 | - Andre | Karbondioksid |
 | *7307* | *Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av jern eller stål:* | Karbondioksid |
-| - Støpte rørdeler: | Karbondioksid |  |
+| 〃 *7307* | - Støpte rørdeler: | Karbondioksid |
 | 730711 | - - Av støpejern, unntatt adusergods: | Karbondioksid |
 | 73071110 | - - - Til bruk i trykkrør | Karbondioksid |
 | 73071190 | - - - Ellers | Karbondioksid |
 | 730719 | - - Andre: | Karbondioksid |
 | 73071910 | - - - Av støpejern | Karbondioksid |
 | 73071990 | - - - Ellers | Karbondioksid |
-| - Andre, av rustfritt stål: | Karbondioksid |  |
+| 〃 73071990 | - Andre, av rustfritt stål: | Karbondioksid |
 | 73072100 | - - Flenser | Karbondioksid |
 | 730722 | - - Gjengede knær, vinkelrør og muffer: | Karbondioksid |
 | 73072210 | - - - Muffer | Karbondioksid |
@@ -802,16 +802,16 @@ Jern og stål
 | 730729 | - - Ellers: | Karbondioksid |
 | 73072910 | - - - Gjengede | Karbondioksid |
 | 73072980 | - - - Ellers | Karbondioksid |
-| - Andre: | Karbondioksid |  |
+| 〃 73072980 | - Andre: | Karbondioksid |
 | 73079100 | - - Flenser | Karbondioksid |
 | 730792 | - - Gjengede knær, vinkelrør og muffer: | Karbondioksid |
 | 73079210 | - - - Muffer | Karbondioksid |
 | 73079290 | - - - Knær og vinkelrør | Karbondioksid |
 | 730793 | - - Buttsveisede rørdeler: | Karbondioksid |
-| - - - Med største ytre diameter høyst 609,6 mm: | Karbondioksid |  |
+| 〃 730793 | - - - Med største ytre diameter høyst 609,6 mm: | Karbondioksid |
 | 73079311 | - - - - Knær og vinkelrør | Karbondioksid |
 | 73079319 | - - - - Ellers | Karbondioksid |
-| - - - Med største ytre diameter over 609,6 mm: | Karbondioksid |  |
+| 〃 73079319 | - - - Med største ytre diameter over 609,6 mm: | Karbondioksid |
 | 73079391 | - - - - Knær og vinkelrør | Karbondioksid |
 | 73079399 | - - - - Ellers | Karbondioksid |
 | 730799 | - - Ellers: | Karbondioksid |
@@ -823,7 +823,7 @@ Jern og stål
 | 73083000 | - Dører, vinduer samt rammer og karmer dertil og dørterskler | Karbondioksid |
 | 73084000 | - Utstyr for bygningsstillaser, forskaling og avstiving (også til bruk i gruver) | Karbondioksid |
 | 730890 | - Andre: | Karbondioksid |
-| - - Utelukkende eller hovedsakelig av plater: | Karbondioksid |  |
+| 〃 730890 | - - Utelukkende eller hovedsakelig av plater: | Karbondioksid |
 | 73089051 | - - - Dobbelplater med isolerende mellomlag | Karbondioksid |
 | 73089053 | - - - Monopælfundamenter av stål til vindmøller og seksjoner derav | Karbondioksid |
 | 73089058 | - - - Ellers | Karbondioksid |
@@ -832,17 +832,17 @@ Jern og stål
 | 73090010 | - For gasser (unntatt komprimerte eller flytende gasser) | Karbondioksid |
 |  | - For væsker: | Karbondioksid |
 | 73090030 | - - Fôret eller varmeisolert | Karbondioksid |
-| - - Andre, med kapasitet på: | Karbondioksid |  |
+| 〃 73090030 | - - Andre, med kapasitet på: | Karbondioksid |
 | 73090051 | - - - Over 100 000 liter | Karbondioksid |
 | 73090059 | - - - Høyst 100 000 liter | Karbondioksid |
 | 73090090 | - For faste stoffer | Karbondioksid |
 | *7310* | *Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr.* | Karbondioksid |
 | 73101000 | - Med rominnhold minst 50 liter | Karbondioksid |
-| - Med rominnhold under 50 liter: | Karbondioksid |  |
+| 〃 73101000 | - Med rominnhold under 50 liter: | Karbondioksid |
 | 731021 | - - Bokser som skal lukkes ved lodding eller falsing: | Karbondioksid |
 | 73102111 | - - - Av det slag som brukes for matvarer | Karbondioksid |
 | 73102119 | - - - Av det slag som brukes for drikkevarer | Karbondioksid |
-| - - - Andre: | Karbondioksid |  |
+| 〃 73102119 | - - - Andre: | Karbondioksid |
 | 73102191 | - - - - Med en veggtykkelse under 0,5 mm | Karbondioksid |
 | 73102199 | - - - - Med en veggtykkelse 0,5 mm eller mer | Karbondioksid |
 | 731029 | - - Ellers: | Karbondioksid |
@@ -850,17 +850,17 @@ Jern og stål
 | 73102990 | - - - - Med en veggtykkelse 0,5 mm eller mer | Karbondioksid |
 | *7311* | *Beholdere av jern eller stål for komprimerte eller flytende gasser:* | Karbondioksid |
 | 731100 | Beholdere av jern eller stål for komprimerte eller flytende gasser: | Karbondioksid |
-| - Sømløse: | Karbondioksid |  |
-| - - For et trykk på minst 165 bar, med rominnhold: | Karbondioksid |  |
+| 〃 731100 | - Sømløse: | Karbondioksid |
+| 〃 731100 | - - For et trykk på minst 165 bar, med rominnhold: | Karbondioksid |
 | 73110011 | - - - Under 20 liter | Karbondioksid |
 | 73110013 | - - - Minst 20 liter, men ikke over 50 liter | Karbondioksid |
 | 73110019 | - - - Over 50 liter | Karbondioksid |
 | 73110030 | - - Ellers | Karbondioksid |
-| - Andre, med rominnhold: | Karbondioksid |  |
+| 〃 73110030 | - Andre, med rominnhold: | Karbondioksid |
 | 73110091 | - - Under 1000 liter | Karbondioksid |
 | 73110099 | - - Minst 1000 liter | Karbondioksid |
 | *7318* | *Skruer, bolter, muttere, skinneskruer (franske treskruer), skruekroker, nagler, kiler, splittpinner, underlagsskiver (herunder sprengskiver) og liknende varer, av jern eller stål.* | Karbondioksid |
-| - Gjengede varer: | Karbondioksid |  |
+| 〃 *7318* | - Gjengede varer: | Karbondioksid |
 | 73181100 | - - Skinneskruer (franske treskruer) | Karbondioksid |
 | 731812 | - - Andre treskruer: | Karbondioksid |
 | 73181210 | - - - Av rustfritt stål | Karbondioksid |
@@ -868,60 +868,60 @@ Jern og stål
 | 73181300 | - - Skruekroker og øyeskruer | Karbondioksid |
 | 731814 | - - Selvgjengende skruer: | Karbondioksid |
 | 73181410 | - - - Av rustfritt stål | Karbondioksid |
-| - - - Andre: | Karbondioksid |  |
+| 〃 73181410 | - - - Andre: | Karbondioksid |
 | 73181491 | - - - - Plateskruer | Karbondioksid |
 | 73181499 | - - - - Andre | Karbondioksid |
 | 731815 | - - Andre skruer og bolter, også med tilhørende muttere eller underlagsskiver | Karbondioksid |
 | 73181520 | - - - For å feste skinnemateriell | Karbondioksid |
-| - - - Andre: | Karbondioksid |  |
-| - - - - Uten hode: | Karbondioksid |  |
+| 〃 73181520 | - - - Andre: | Karbondioksid |
+| 〃 73181520 | - - - - Uten hode: | Karbondioksid |
 | 73181535 | - - - - - Av rustfritt stål | Karbondioksid |
-| - - - - - Andre: | Karbondioksid |  |
+| 〃 73181535 | - - - - - Andre: | Karbondioksid |
 | 73181542 | - - - - - - Med strekkfasthet under 800 Mpa | Karbondioksid |
 | 73181548 | - - - - - - Med strekkfasthet minst 800 Mpa | Karbondioksid |
-| - - - - Med hode: | Karbondioksid |  |
-| - - - - - Med spor eller kryss: | Karbondioksid |  |
+| 〃 73181548 | - - - - Med hode: | Karbondioksid |
+| 〃 73181548 | - - - - - Med spor eller kryss: | Karbondioksid |
 | 73181552 | - - - - - - Av rustfritt stål | Karbondioksid |
 | 73181558 | - - - - - - Ellers | Karbondioksid |
-| - - - - - Med innvendig sekskantet hode: | Karbondioksid |  |
+| 〃 73181558 | - - - - - Med innvendig sekskantet hode: | Karbondioksid |
 | 73181562 | - - - - - - Av rustfritt stål | Karbondioksid |
 | 73181568 | - - - - - - Ellers | Karbondioksid |
-| - - - - - Med sekskantet hode: | Karbondioksid |  |
+| 〃 73181568 | - - - - - Med sekskantet hode: | Karbondioksid |
 | 73181575 | - - - - - - Av rustfritt stål | Karbondioksid |
-| - - - - - - Andre: | Karbondioksid |  |
+| 〃 73181575 | - - - - - - Andre: | Karbondioksid |
 | 73181582 | - - - - - - - Med strekkfasthet under 800 Mpa | Karbondioksid |
 | 73181588 | - - - - - - - Med strekkfasthet minst 800 Mpa | Karbondioksid |
 | 73181595 | - - - - - Ellers | Karbondioksid |
 | 731816 | - - Muttere: | Karbondioksid |
-| - - - Av rustfritt stål: | Karbondioksid |  |
+| 〃 731816 | - - - Av rustfritt stål: | Karbondioksid |
 | 73181631 | - - - - Blindnaglemuttere | Karbondioksid |
 | 73181639 | - - - - Andre | Karbondioksid |
-| - - - Ellers: | Karbondioksid |  |
+| 〃 73181639 | - - - Ellers: | Karbondioksid |
 | 73181640 | - - - - Blindnaglemuttere | Karbondioksid |
 | 73181660 | - - - - Selvlåsende muttere | Karbondioksid |
-| - - - - Andre: | Karbondioksid |  |
+| 〃 73181660 | - - - - Andre: | Karbondioksid |
 | 73181692 | - - - - - Med indre diameter høyst 12 mm | Karbondioksid |
 | 73181699 | - - - - - Med indre diameter over 12 mm | Karbondioksid |
 | 73181900 | - - Andre | Karbondioksid |
-| - Varer uten gjenger: | Karbondioksid |  |
+| 〃 73181900 | - Varer uten gjenger: | Karbondioksid |
 | 73182100 | - - Sprengskiver og andre låseskiver | Karbondioksid |
 | 73182200 | - - Andre underlagsskiver | Karbondioksid |
 | 73182300 | - - Nagler | Karbondioksid |
 | 73182400 | - - Kiler og splittpinner | Karbondioksid |
 | 73182900 | - - Andre | Karbondioksid |
 | *7326* | *Andre varer av jern eller stål:* | Karbondioksid |
-| - Smidde eller utstansede, men ikke videre bearbeidde: | Karbondioksid |  |
+| 〃 *7326* | - Smidde eller utstansede, men ikke videre bearbeidde: | Karbondioksid |
 | 73261100 | - - Malelegemer og liknende varer til bruk i møller | Karbondioksid |
 | 732619 | - - Andre: | Karbondioksid |
 | 73261910 | - - - Støpt i åpen form | Karbondioksid |
 | 73261990 | - - - Ellers | Karbondioksid |
 | 73262000 | - - Varer av jern- eller ståltråd | Karbondioksid |
-| - Ellers: | Karbondioksid |  |
+| 〃 73262000 | - Ellers: | Karbondioksid |
 | 73269030 | - - Stiger og trappestiger | Karbondioksid |
 | 73269040 | - - Lastepaller og lignende varer | Karbondioksid |
 | 73269050 | - - Ruller for kabler, slanger, mv. | Karbondioksid |
 | 73269060 | - - Ikke-mekaniske ventilatorer, takrenner, kroker og liknende varer for byggeindustrien | Karbondioksid |
-| - - Andre varer av jern aller stål: | Karbondioksid |  |
+| 〃 73269060 | - - Andre varer av jern aller stål: | Karbondioksid |
 | 73269092 | - - - Støpt i åpen form | Karbondioksid |
 | 73269094 | - - - Senkesmidde | Karbondioksid |
 | 73269096 | - - - Sintret | Karbondioksid |
@@ -935,7 +935,7 @@ Aluminium
 | 760110 | - Ulegert aluminium: | Karbondioksid og perfluorkarboner |
 | 76011010 | - - Plater | Karbondioksid og perfluorkarboner |
 | 76011090 | - - Ellers | Karbondioksid og perfluorkarboner |
-| - Aluminiumslegeringer: | Karbondioksid og perfluorkarboner |  |
+| 〃 76011090 | - Aluminiumslegeringer: | Karbondioksid og perfluorkarboner |
 | 76012030 | - - Plater | Karbondioksid og perfluorkarboner |
 | 76012040 | - - Barrer («billets») | Karbondioksid og perfluorkarboner |
 | 76012080 | - - Ellers | Karbondioksid og perfluorkarboner |
@@ -943,49 +943,49 @@ Aluminium
 | 76031000 | - Pulver uten bladstruktur | Karbondioksid og perfluorkarboner |
 | 76032000 | - Pulver med bladstruktur; flak | Karbondioksid og perfluorkarboner |
 | *7604* | *Stenger og profiler av aluminium:* | Karbondioksid og perfluorkarboner |
-| - Av ulegert aluminium: | Karbondioksid og perfluorkarboner |  |
+| 〃 *7604* | - Av ulegert aluminium: | Karbondioksid og perfluorkarboner |
 | 76041010 | - - Stenger | Karbondioksid og perfluorkarboner |
 | 76041090 | - - Profiler | Karbondioksid og perfluorkarboner |
-| - Av aluminiumslegeringer: | Karbondioksid og perfluorkarboner |  |
+| 〃 76041090 | - Av aluminiumslegeringer: | Karbondioksid og perfluorkarboner |
 | 76042100 | - - Hule profiler | Karbondioksid og perfluorkarboner |
 | 760429 | - - Andre: | Karbondioksid og perfluorkarboner |
 | 76042910 | - - - Stenger | Karbondioksid og perfluorkarboner |
 | 76042990 | - - - Profiler | Karbondioksid og perfluorkarboner |
 | *7605* | *Tråd av aluminium* | Karbondioksid og perfluorkarboner |
-| - Av ulegert aluminium: | Karbondioksid og perfluorkarboner |  |
+| 〃 *7605* | - Av ulegert aluminium: | Karbondioksid og perfluorkarboner |
 | 76051100 | - - Med største tverrmål over 7 mm | Karbondioksid og perfluorkarboner |
 | 76051900 | - - Annen | Karbondioksid og perfluorkarboner |
-| - Av aluminiumlegeringer: | Karbondioksid og perfluorkarboner |  |
+| 〃 76051900 | - Av aluminiumlegeringer: | Karbondioksid og perfluorkarboner |
 | 76052100 | - - Med største tverrmål over 7 mm | Karbondioksid og perfluorkarboner |
 | 76052900 | - - Annen | Karbondioksid og perfluorkarboner |
 | *7606* | *Plater og bånd av aluminium med tykkelse over 0,2 mm:* | Karbondioksid og perfluorkarboner |
-| - Kvadratiske eller rektangulære: | Karbondioksid og perfluorkarboner |  |
+| 〃 *7606* | - Kvadratiske eller rektangulære: | Karbondioksid og perfluorkarboner |
 | 760611 | - - Av ulegert aluminium: | Karbondioksid og perfluorkarboner |
 | 76061130 | - - - Aluminiumkomposittplater | Karbondioksid og perfluorkarboner |
-| - - - Ellers: | Karbondioksid og perfluorkarboner |  |
+| 〃 76061130 | - - - Ellers: | Karbondioksid og perfluorkarboner |
 | 76061150 | - - - - Malt, lakkert eller overtrukket med plast | Karbondioksid og perfluorkarboner |
-| - - - Andre, av tykkelse: | Karbondioksid og perfluorkarboner |  |
+| 〃 76061150 | - - - Andre, av tykkelse: | Karbondioksid og perfluorkarboner |
 | 76061191 | - - - - Under 3 mm | Karbondioksid og perfluorkarboner |
 | 76061193 | - - - - Minst 3 mm, men under 6 mm | Karbondioksid og perfluorkarboner |
 | 76061199 | - - - - Minst 6 mm | Karbondioksid og perfluorkarboner |
-| - - Av aluminiumlegeringer: | Karbondioksid og perfluorkarboner |  |
-| - - - Materiale til drikkeboksers hoveddel, ender (lokk) og ringer: | Karbondioksid og perfluorkarboner |  |
+| 〃 76061199 | - - Av aluminiumlegeringer: | Karbondioksid og perfluorkarboner |
+| 〃 76061199 | - - - Materiale til drikkeboksers hoveddel, ender (lokk) og ringer: | Karbondioksid og perfluorkarboner |
 | 76061211 | - - - - Materiale til drikkeboksers hoveddel | Karbondioksid og perfluorkarboner |
 | 76061219 | - - - - Materiale til drikkeboksers ender (lokk) og ringer | Karbondioksid og perfluorkarboner |
 | 76061230 | - - - - Aluminiumkomposittplater | Karbondioksid og perfluorkarboner |
-| - - - Ellers: | Karbondioksid og perfluorkarboner |  |
+| 〃 76061230 | - - - Ellers: | Karbondioksid og perfluorkarboner |
 | 76061250 | - - - - Malt, lakkert eller overtrukket med plast | Karbondioksid og perfluorkarboner |
-| - - - - Andre, av tykkelse: | Karbondioksid og perfluorkarboner |  |
+| 〃 76061250 | - - - - Andre, av tykkelse: | Karbondioksid og perfluorkarboner |
 | 76061292 | - - - - - Under 3 mm | Karbondioksid og perfluorkarboner |
 | 76061293 | - - - - - Minst 3 mm, men under 6 mm | Karbondioksid og perfluorkarboner |
 | 76061299 | - - - - - Minst 6 mm | Karbondioksid og perfluorkarboner |
-| - Andre: | Karbondioksid og perfluorkarboner |  |
+| 〃 76061299 | - Andre: | Karbondioksid og perfluorkarboner |
 | 76069100 | - - Av ulegert aluminium | Karbondioksid og perfluorkarboner |
 | 76069200 | - - Av aluminiumlegeringer | Karbondioksid og perfluorkarboner |
 | *7607* | *Folier av aluminium (også trykte eller med underlag av papir, papp, plast eller liknende materiale), med tykkelse høyst 0,2 mm (underlag ikke medregnet).* | Karbondioksid og perfluorkarboner |
-| - Uten underlag: | Karbondioksid og perfluorkarboner |  |
+| 〃 *7607* | - Uten underlag: | Karbondioksid og perfluorkarboner |
 | 760711 | - - Valsede, men ikke videre bearbeidete: | Karbondioksid og perfluorkarboner |
-| - - - Med tykkelse mindre enn 0,021 mm: | Karbondioksid og perfluorkarboner |  |
+| 〃 760711 | - - - Med tykkelse mindre enn 0,021 mm: | Karbondioksid og perfluorkarboner |
 | 76071111 | - - - - I ruller med vekt høyst 10 kg | Karbondioksid og perfluorkarboner |
 | 76071119 | - - - - Andre | Karbondioksid og perfluorkarboner |
 | 76071190 | - - - Med tykkelse minst 0,021 mm, men høyst 0,2 mm | Karbondioksid og perfluorkarboner |
@@ -994,14 +994,14 @@ Aluminium
 | 76071990 | - - - Med tykkelse minst 0,021 mm, men høyst 0,2 mm | Karbondioksid og perfluorkarboner |
 | 760720 | - Med underlag: | Karbondioksid og perfluorkarboner |
 | 76072010 | - - Med tykkelse (unntatt ethvert underlag) mindre enn 0,021 mm | Karbondioksid og perfluorkarboner |
-| - - Med tykkelse (unntatt ethvert underlag) minst 0,021 mm, men høyst 0,2 mm: | Karbondioksid og perfluorkarboner |  |
+| 〃 76072010 | - - Med tykkelse (unntatt ethvert underlag) minst 0,021 mm, men høyst 0,2 mm: | Karbondioksid og perfluorkarboner |
 | 76072091 | - - - Aluminiumkomposittplater | Karbondioksid og perfluorkarboner |
 | 76072099 | - - - Andre | Karbondioksid og perfluorkarboner |
 | *7608* | *Rør av aluminium* | Karbondioksid og perfluorkarboner |
 | 76081000 | - Av ulegert aluminium | Karbondioksid og perfluorkarboner |
 | 760820 | - Av aluminiumslegeringer: | Karbondioksid og perfluorkarboner |
 | 76082020 | - - Sveisede | Karbondioksid og perfluorkarboner |
-| - - Andre: | Karbondioksid og perfluorkarboner |  |
+| 〃 76082020 | - - Andre: | Karbondioksid og perfluorkarboner |
 | 76082081 | - - - Ikke videre bearbeidd enn strengpresset | Karbondioksid og perfluorkarboner |
 | 76082089 | - - - Ellers | Karbondioksid og perfluorkarboner |
 | *76090000* | *Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av aluminium* | Karbondioksid og perfluorkarboner |
@@ -1023,7 +1023,7 @@ Aluminium
 | 76149000 | - Ellers | Karbondioksid og perfluorkarboner |
 | *7616* | *Andre varer av aluminium:* | Karbondioksid og perfluorkarboner |
 | 76161000 | - Spiker, stifter, kramper (unntatt de hakestifter som hører under posisjon 83.05), skruer, bolter, muttere, skruekroker, nagler, kiler, splittpinner, underlagsskiver og liknende varer | Karbondioksid og perfluorkarboner |
-| - Andre: | Karbondioksid og perfluorkarboner |  |
+| 〃 76161000 | - Andre: | Karbondioksid og perfluorkarboner |
 | 76169100 | - - Duk, gitter og netting, av aluminiumtråd | Karbondioksid og perfluorkarboner |
 | 761699 | - - Ellers: | Karbondioksid og perfluorkarboner |
 | 76169910 | - - - Støpte | Karbondioksid og perfluorkarboner |
@@ -1221,81 +1221,81 @@ Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene, 
 | *Kode* | *Beskrivelse* | *HS 2022-kode* | *Beskrivelse av varer* | *Primærregler* |
 | --- | --- | --- | --- | --- |
 | 72 | Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.01 | Råjern og speiljern i blokker eller andre ubearbeidede former. | CTH |
-| 72.02 | Ferrolegeringer. | CTH |  |  |
-| 72.03 | Jern- og stålprodukter fremstilt ved direkte reduksjon av jernmalm og andre jern- og stålsvamper, i klumper, pelleter eller liknende former; jern med en renhet av minst 99,94 vektprosent, i klumper, pelleter eller liknende former. | CTH |  |  |
-| 72.05 | Granulater og pulver av råjern, speiljern, jern eller stål. | Som angitt for underposisjoner |  |  |
-| 7205.10 | – Granulater | CTH |  |  |
-| – Pulver: |  |  |  |  |
-| 7205.21 | -- Av legert stål | Som angitt for splittede underposisjoner |  |  |
-| ex7205.21(a) | --- Blandede pulver av legert stål | CTSH eller CTSHS, forutsatt omsmelting eller forstøvning av den støpte legeringen |  |  |
-| ex7205.21(b) | --- Ublandede pulver av legert stål | CTSH |  |  |
-| 7205.29 | -- Ellers | Som angitt for splittede underposisjoner |  |  |
-| ex7205.29(a) | --- Andre blandede pulver | CTSH eller CTSHS, forutsatt omsmelting eller forstøvning av den støpte legeringen |  |  |
-| ex7205.29(b) | --- Andre ublandede pulver | CTSH |  |  |
-| 72.06 | Jern og ulegert stål i blokker (ingots) eller andre ubearbeidde former (unntatt jern som hører under posisjon 72.03). | CTH |  |  |
-| 72.07 | Halvfabrikater av jern eller ulegert stål. | CTH, unntatt fra posisjon 72.06 |  |  |
-| 72.08 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, varmvalsede, uten plettering, belegg eller overdrag. | CTH |  |  |
-| 72.09 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, kaldvalsede, uten plettering, belegg eller overdrag. | CTH |  |  |
-| 72.10 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, med plettering belegg eller overdrag. | Som angitt for splittede posisjoner |  |  |
-| ex72.10(a) | – Plettert | CTHS |  |  |
-| ex72.10(b) | – Belagt eller overtrukket med tinn, og trykt eller lakkert | CTH |  |  |
-| ex72.10(c) | – Belagt eller overtrukket med sink, og korrugert | CTH |  |  |
-| ex72.10(d) | – Andre | CTH |  |  |
-| 72.11 | Flatvalsede produkter av jern eller ulegert stål, med bredde under 600 mm, uten plettering, belegg eller overdrag. | Som angitt for splittede posisjoner |  |  |
-| ex72.11(a) | – Varmvalset | CTH, unntatt fra posisjon 72.08 |  |  |
-| ex72.11(b) | – Kaldvalset (kaldredusert) | CTHS, unntatt fra posisjon 72.09 |  |  |
-| 72.12 | Flatvalsede produkter av jern eller ulegert stål, med bredde under 600 mm, med plettering, belegg eller overdrag. | Som angitt for splittede posisjoner |  |  |
-| ex72.12(a) | – Plettert | CTHS, unntatt fra posisjon 72.10 |  |  |
-| ex72.12(b) | – Andre | CTH, unntatt fra posisjon 72.10 |  |  |
-| 72.13 | Stenger av jern eller ulegert stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller. | CTH, unntatt fra posisjon 72.14 |  |  |
-| 72.14 | Andre stenger av jern eller ulegert stål, smidde, varmvalsede, varmtrukne eller varmstrengpressede, også de som er vridde etter valsingen, men ikke videre bearbeidde. | CTH, unntatt fra posisjon 72.13 |  |  |
-| 72.15 | Andre stenger av jern eller ulegert stål. | CTH |  |  |
-| 72.16 | Profiler av jern eller ulegert stål. | Som angitt for splittede posisjoner |  |  |
-| ex72.16(a) | – Ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.08, 72.09, 72.10, 72.11 eller 72.12, og unntatt fra posisjon 72.13, 72.14 eller 72.15 når denne endringen skyldes tilskjæring eller bøying. |  |  |
-| ex72.16(b) | – Ikke videre bearbeidet enn kaldvalset | CTH, unntatt fra posisjon 72.09 eller splittet posisjon ex72.11(b), og unntatt fra posisjon 72.15 når denne endringen skyldes tilskjæring eller bøying. |  |  |
-| ex72.16(c) | – Plettert | CTHS |  |  |
-| ex72.16(d) | – Andre | CTH, unntatt fra posisjon 72.08 til 72.15 |  |  |
-| 72.17 | Tråd av jern eller ulegert stål. | CTH, unntatt fra posisjon 72.13 til 72.15; eller endring fra posisjon 72.13 til 72.15, forutsatt at materialet er kaldbearbeidet. |  |  |
-| 72.18 | Rustfritt stål i blokker (ingots) eller andre ubearbeidde former; halvfabrikater av rustfritt stål. | CTH |  |  |
-| 72.19 | Flatvalsede produkter av rustfritt stål, med bredde på minst 600 mm. | Som angitt for splittede posisjoner |  |  |
-| ex72.19(a) | – Ikke videre bearbeidet enn varmvalset | CTH |  |  |
-| ex72.19(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS |  |  |
-| ex72.19(c) | – Plettert | CTHS |  |  |
-| ex72.19(d) | – Andre | CTHS |  |  |
-| 72.20 | Flatvalsede produkter av rustfritt stål, med bredde under 600 mm. | Som angitt for splittede posisjoner |  |  |
-| ex72.20(a) | – Ikke videre bearbeidet enn varmvalset | CTH, unntatt fra 72.19 |  |  |
-| ex72.20(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS |  |  |
-| ex72.20(c) | – Plettert | CTHS |  |  |
-| ex72.20(d) | – Andre | CTHS |  |  |
-| 72.21 | Stenger av rustfritt stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller. | CTH, unntatt fra posisjon 72.22 |  |  |
-| 72.22 | Andre stenger av rustfritt stål; profiler av rustfritt stål. | Som angitt for splittede posisjoner |  |  |
-| ex72.22(a) | – Stenger, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.21 |  |  |
-| ex72.22(b) | – Profiler, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.19 eller 72.20 og unntatt fra posisjon 72.21 eller splittet posisjon ex72.22(a) når denne endringen skyldes tilskjæring eller bøying. |  |  |
-| ex72.22(c) | – Stenger og profiler, ikke videre bearbeidet enn kaldvalset | CTH, unntatt fra splittet posisjon ex72.19(b) eller ex72.20(b); eller CTHS fra splittet posisjon ex72.22(a) |  |  |
-| ex72.22(d) | – Stenger og profiler, plettert | CTHS |  |  |
-| ex72.22(e) | – Andre stenger | CTH, unntatt fra posisjon 72.21 |  |  |
-| ex72.22(f) | – Andre profiler | CTHS |  |  |
-| 72.23 | Tråd av rustfritt stål. | CTH, unntatt fra posisjon 72.21 til 72.22; eller endring fra posisjon 72.21 til 72.22, forutsatt at materialet er kaldbearbeidet. |  |  |
-| 72.24 | Annet legert stål i blokker (ingots) eller andre ubearbeidde former; halvfabrikater av annet legert stål. | CTH |  |  |
-| 72.25 | Flatvalsede produkter av annet legert stål, med bredde minst 600 mm. | Som angitt for splittede posisjoner |  |  |
-| ex72.25(a) | – Ikke videre bearbeidet enn varmvalset | CTH |  |  |
-| ex72.25(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS |  |  |
-| ex72.25(c) | – Plettert | CTHS |  |  |
-| ex72.25(d) | – Andre | CTH |  |  |
-| 72.26 | Flatvalsede produkter av annet legert stål, med bredde under 600 mm. | Som angitt for splittede posisjoner |  |  |
-| ex72.26(a) | – Ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.25 |  |  |
-| ex72.26(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS, unntatt fra kaldvalsede produkter under posisjon 72.25 |  |  |
-| ex72.26(c) | – Plettert | CTHS |  |  |
-| ex72.26(d) | – Andre | CTHS, unntatt fra samme underposisjon |  |  |
-| 72.27 | Stenger av annet legert stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller. | CTH, unntatt fra posisjon 72.28 |  |  |
-| 72.28 | Andre stenger av annet legert stål; profiler av annet legert stål; hule borstenger av legert eller ulegert stål. | Som angitt for splittede posisjoner |  |  |
-| ex72.28(a) | – Stenger, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.27 |  |  |
-| ex72.28(b) | – Profiler, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.25 eller 72.26, og unntatt fra posisjon 72.27 eller splittet posisjon ex 72.28(a) når denne endringen skyldes tilskjæring eller bøying. |  |  |
-| ex72.28(c) | – Stenger og profiler, ikke videre bearbeidet enn kaldvalset | CTH, unntatt fra splittet posisjon ex72.25(b) eller ex72.26(b), eller CTHS fra splittet posisjon ex 72.28(a) |  |  |
-| ex72.28(d) | – Stenger og profiler, plettert | CTHS |  |  |
-| ex72.28(e) | – Andre stenger | CTHS |  |  |
-| ex72.28(f) | – Andre profiler | CTHS |  |  |
-| 72.29 | Tråd av annet legert stål. | CTH, unntatt fra posisjon 72.27 til 72.28; eller endring fra posisjon 72.27 til 72.28, forutsatt at materialet er kaldformet. |  |  |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.02 | Ferrolegeringer. | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.03 | Jern- og stålprodukter fremstilt ved direkte reduksjon av jernmalm og andre jern- og stålsvamper, i klumper, pelleter eller liknende former; jern med en renhet av minst 99,94 vektprosent, i klumper, pelleter eller liknende former. | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.05 | Granulater og pulver av råjern, speiljern, jern eller stål. | Som angitt for underposisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 7205.10 | – Granulater | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | – Pulver: |  |  |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 7205.21 | -- Av legert stål | Som angitt for splittede underposisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex7205.21(a) | --- Blandede pulver av legert stål | CTSH eller CTSHS, forutsatt omsmelting eller forstøvning av den støpte legeringen |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex7205.21(b) | --- Ublandede pulver av legert stål | CTSH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 7205.29 | -- Ellers | Som angitt for splittede underposisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex7205.29(a) | --- Andre blandede pulver | CTSH eller CTSHS, forutsatt omsmelting eller forstøvning av den støpte legeringen |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex7205.29(b) | --- Andre ublandede pulver | CTSH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.06 | Jern og ulegert stål i blokker (ingots) eller andre ubearbeidde former (unntatt jern som hører under posisjon 72.03). | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.07 | Halvfabrikater av jern eller ulegert stål. | CTH, unntatt fra posisjon 72.06 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.08 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, varmvalsede, uten plettering, belegg eller overdrag. | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.09 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, kaldvalsede, uten plettering, belegg eller overdrag. | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.10 | Flatvalsede produkter av jern eller ulegert stål, med bredde minst 600 mm, med plettering belegg eller overdrag. | Som angitt for splittede posisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.10(a) | – Plettert | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.10(b) | – Belagt eller overtrukket med tinn, og trykt eller lakkert | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.10(c) | – Belagt eller overtrukket med sink, og korrugert | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.10(d) | – Andre | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.11 | Flatvalsede produkter av jern eller ulegert stål, med bredde under 600 mm, uten plettering, belegg eller overdrag. | Som angitt for splittede posisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.11(a) | – Varmvalset | CTH, unntatt fra posisjon 72.08 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.11(b) | – Kaldvalset (kaldredusert) | CTHS, unntatt fra posisjon 72.09 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.12 | Flatvalsede produkter av jern eller ulegert stål, med bredde under 600 mm, med plettering, belegg eller overdrag. | Som angitt for splittede posisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.12(a) | – Plettert | CTHS, unntatt fra posisjon 72.10 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.12(b) | – Andre | CTH, unntatt fra posisjon 72.10 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.13 | Stenger av jern eller ulegert stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller. | CTH, unntatt fra posisjon 72.14 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.14 | Andre stenger av jern eller ulegert stål, smidde, varmvalsede, varmtrukne eller varmstrengpressede, også de som er vridde etter valsingen, men ikke videre bearbeidde. | CTH, unntatt fra posisjon 72.13 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.15 | Andre stenger av jern eller ulegert stål. | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.16 | Profiler av jern eller ulegert stål. | Som angitt for splittede posisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.16(a) | – Ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.08, 72.09, 72.10, 72.11 eller 72.12, og unntatt fra posisjon 72.13, 72.14 eller 72.15 når denne endringen skyldes tilskjæring eller bøying. |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.16(b) | – Ikke videre bearbeidet enn kaldvalset | CTH, unntatt fra posisjon 72.09 eller splittet posisjon ex72.11(b), og unntatt fra posisjon 72.15 når denne endringen skyldes tilskjæring eller bøying. |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.16(c) | – Plettert | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.16(d) | – Andre | CTH, unntatt fra posisjon 72.08 til 72.15 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.17 | Tråd av jern eller ulegert stål. | CTH, unntatt fra posisjon 72.13 til 72.15; eller endring fra posisjon 72.13 til 72.15, forutsatt at materialet er kaldbearbeidet. |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.18 | Rustfritt stål i blokker (ingots) eller andre ubearbeidde former; halvfabrikater av rustfritt stål. | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.19 | Flatvalsede produkter av rustfritt stål, med bredde på minst 600 mm. | Som angitt for splittede posisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.19(a) | – Ikke videre bearbeidet enn varmvalset | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.19(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.19(c) | – Plettert | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.19(d) | – Andre | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.20 | Flatvalsede produkter av rustfritt stål, med bredde under 600 mm. | Som angitt for splittede posisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.20(a) | – Ikke videre bearbeidet enn varmvalset | CTH, unntatt fra 72.19 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.20(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.20(c) | – Plettert | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.20(d) | – Andre | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.21 | Stenger av rustfritt stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller. | CTH, unntatt fra posisjon 72.22 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.22 | Andre stenger av rustfritt stål; profiler av rustfritt stål. | Som angitt for splittede posisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.22(a) | – Stenger, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.21 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.22(b) | – Profiler, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.19 eller 72.20 og unntatt fra posisjon 72.21 eller splittet posisjon ex72.22(a) når denne endringen skyldes tilskjæring eller bøying. |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.22(c) | – Stenger og profiler, ikke videre bearbeidet enn kaldvalset | CTH, unntatt fra splittet posisjon ex72.19(b) eller ex72.20(b); eller CTHS fra splittet posisjon ex72.22(a) |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.22(d) | – Stenger og profiler, plettert | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.22(e) | – Andre stenger | CTH, unntatt fra posisjon 72.21 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.22(f) | – Andre profiler | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.23 | Tråd av rustfritt stål. | CTH, unntatt fra posisjon 72.21 til 72.22; eller endring fra posisjon 72.21 til 72.22, forutsatt at materialet er kaldbearbeidet. |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.24 | Annet legert stål i blokker (ingots) eller andre ubearbeidde former; halvfabrikater av annet legert stål. | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.25 | Flatvalsede produkter av annet legert stål, med bredde minst 600 mm. | Som angitt for splittede posisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.25(a) | – Ikke videre bearbeidet enn varmvalset | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.25(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.25(c) | – Plettert | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.25(d) | – Andre | CTH |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.26 | Flatvalsede produkter av annet legert stål, med bredde under 600 mm. | Som angitt for splittede posisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.26(a) | – Ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.25 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.26(b) | – Ikke videre bearbeidet enn kaldvalset | CTHS, unntatt fra kaldvalsede produkter under posisjon 72.25 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.26(c) | – Plettert | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.26(d) | – Andre | CTHS, unntatt fra samme underposisjon |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.27 | Stenger av annet legert stål, varmvalsede, i uregelmessig oppkveilede ringer eller ruller. | CTH, unntatt fra posisjon 72.28 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.28 | Andre stenger av annet legert stål; profiler av annet legert stål; hule borstenger av legert eller ulegert stål. | Som angitt for splittede posisjoner |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.28(a) | – Stenger, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.27 |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.28(b) | – Profiler, ikke videre bearbeidet enn varmvalset | CTH, unntatt fra posisjon 72.25 eller 72.26, og unntatt fra posisjon 72.27 eller splittet posisjon ex 72.28(a) når denne endringen skyldes tilskjæring eller bøying. |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.28(c) | – Stenger og profiler, ikke videre bearbeidet enn kaldvalset | CTH, unntatt fra splittet posisjon ex72.25(b) eller ex72.26(b), eller CTHS fra splittet posisjon ex 72.28(a) |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.28(d) | – Stenger og profiler, plettert | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.28(e) | – Andre stenger | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | ex72.28(f) | – Andre profiler | CTHS |
+| 〃 72 | 〃 Jern og stål<br>Unntatt:<br>7202 2 – Ferrosilisium<br>7202 30 00 – Ferrosilicomangan<br>7202 50 00 – Ferrosilicokrom<br>7202 70 00 – Ferromolybden<br>7202 80 00 – Ferrowolfram og ferrosilicowolfram<br>7202 91 00 – Ferrotitan og ferrosilicotitan<br>7202 92 00 – Ferrovanadium<br>7202 93 00 – Ferroniob<br>7202 99 – ellers:<br>7202 99 10 – Ferrofosfor<br>7202 99 30 – Ferrosilicomagnesium | 72.29 | Tråd av annet legert stål. | CTH, unntatt fra posisjon 72.27 til 72.28; eller endring fra posisjon 72.27 til 72.28, forutsatt at materialet er kaldformet. |
 
 ### Kapittel 73
 
@@ -1315,31 +1315,31 @@ Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene, 
 | 7302 | Følgende skinnemateriell av jern eller stål, til jernbaner eller sporveger: skinner, motskinner og tannskinner, sporvekseltunger, sporkryss, sporvekselstag og andre deler til sporveksler, sviller, lasker, skinnestoler, stolkiler, underlagsplater, klemplater, traversjern og annet spesielt materiell til sammenføyning eller festing av skinner | 73.02 | Følgende skinnemateriell av jern eller stål, til jernbaner eller sporveger: skinner, motskinner og tannskinner, sporvekseltunger, sporkryss, sporvekselstag og andre deler til sporveksler, sviller, lasker, skinnestoler, stolkiler, underlagsplater, klemplater, traversjern og annet spesielt materiell til sammenføyning eller festing av skinner. | CTH |
 | 7303 00 | Rør og hule profiler, av støpejern | 73.03 | Rør og hule profiler, av støpejern. | CTH |
 | 7304 | Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 73.04 | Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål. | Som angitt for underposisjoner |
-|  | – Rør av det slag som brukes til olje- eller gassledninger («pipelines»): |  |  |  |
-| 7304.11 | -- Av rustfritt stål | CTH |  |  |
-| 7304.19 | -- Andre | CTH |  |  |
-|  | – Fôringsrør, produksjonsrør og borerør av det slag som brukes ved boring etter olje eller gass |  |  |  |
-| 7304.22 | -- Borerør av rustfritt stål | CTH |  |  |
-| 7304.23 | -- Andre borerør | CTH |  |  |
-| 7304.24 | -- Andre, av rustfritt stål | CTH |  |  |
-| 7304.29 | -- Andre | CTH |  |  |
-|  | – Andre, med sirkelrundt tverrsnitt, av jern eller ulegert stål: |  |  |  |
-| 7304 31 | -- Kaldtrukne eller kaldvalsede | CTH; eller endring fra hule profiler i underposisjon 7304 39 |  |  |
-| 7304.39 | -- Andre | CTH |  |  |
-|  | – Andre, med sirkelrundt tverrsnitt, av rustfritt stål: |  |  |  |
-| 7304.41 | -- Kaldtrukne eller kaldvalsede |  |  |  |
-| 7304.49 | -- Ellers | CTH |  |  |
-|  | – Andre, med sirkelrundt tverrsnitt, av annet legert stål: |  |  |  |
-| 7304.51 | -- Kaldtrukne eller kaldvalsede | CTH; eller endring fra hule profiler i underposisjon 7304 59 |  |  |
-| 7304.59 | -- Ellers | CTH |  |  |
-| 7304.90 | – Andre | CTH |  |  |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål |  | – Rør av det slag som brukes til olje- eller gassledninger («pipelines»): |  |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.11 | -- Av rustfritt stål | CTH |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.19 | -- Andre | CTH |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål |  | – Fôringsrør, produksjonsrør og borerør av det slag som brukes ved boring etter olje eller gass |  |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.22 | -- Borerør av rustfritt stål | CTH |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.23 | -- Andre borerør | CTH |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.24 | -- Andre, av rustfritt stål | CTH |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.29 | -- Andre | CTH |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål |  | – Andre, med sirkelrundt tverrsnitt, av jern eller ulegert stål: |  |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304 31 | -- Kaldtrukne eller kaldvalsede | CTH; eller endring fra hule profiler i underposisjon 7304 39 |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.39 | -- Andre | CTH |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål |  | – Andre, med sirkelrundt tverrsnitt, av rustfritt stål: |  |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.41 | -- Kaldtrukne eller kaldvalsede |  |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.49 | -- Ellers | CTH |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål |  | – Andre, med sirkelrundt tverrsnitt, av annet legert stål: |  |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.51 | -- Kaldtrukne eller kaldvalsede | CTH; eller endring fra hule profiler i underposisjon 7304 59 |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.59 | -- Ellers | CTH |
+| 〃 7304 | 〃 Rør og hule profiler, sømløse, av jern (unntatt støpejern) eller stål | 7304.90 | – Andre | CTH |
 | 7305 | Andre rør (f.eks. sveisede, naglede eller falsede) med sirkelrundt tverrsnitt og med ytre diameter over 406,4 mm, av jern eller stål | 73.05 | Andre rør (f.eks. sveisede, naglede eller falsede) med sirkelrundt tverrsnitt og med ytre diameter over 406,4 mm, av jern eller stål. | CTH |
 | 7306 | Andre rør og hule profiler (f.eks. med åpen søm, sveisede, naglede eller falsede), av jern eller stål | 73.06 | Andre rør og hule profiler (f.eks. med åpen søm, sveisede, naglede eller falsede), av jern eller stål. | CTH |
 | 7307 | Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av jern eller stål | 73.07 | Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av jern eller stål. | CTH |
 | 7308 | Jern og stålkonstruksjoner (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer og bruseksjoner, sluseporter, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, skodder, rekkverk, søyler og pilarer), av jern eller stål; plater, stenger, profiler, rør og liknende av jern eller stål, bearbeidde til bruk i konstruksjoner | 73.08 | Jern- og stålkonstruksjoner (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer og bruseksjoner, sluseporter, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, skodder, rekkverk, søyler og pilarer), av jern eller stål; plater, stenger, profiler, rør og liknende av jern eller stål, bearbeidde til bruk i konstruksjoner. | Som angitt for splittede posisjoner |
-| ex73.08(a) | – Konstruksjoner | CTHS |  |  |
-| ex73.08(b) | – Deler til konstruksjoner | CTH |  |  |
-| ex73.08(c) | – Andre | CTH, unntatt fra posisjon 72.08 til 72.16, 73.01, 73.04 til 73.06 |  |  |
+| 〃 7308 | 〃 Jern og stålkonstruksjoner (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer og bruseksjoner, sluseporter, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, skodder, rekkverk, søyler og pilarer), av jern eller stål; plater, stenger, profiler, rør og liknende av jern eller stål, bearbeidde til bruk i konstruksjoner | ex73.08(a) | – Konstruksjoner | CTHS |
+| 〃 7308 | 〃 Jern og stålkonstruksjoner (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer og bruseksjoner, sluseporter, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, skodder, rekkverk, søyler og pilarer), av jern eller stål; plater, stenger, profiler, rør og liknende av jern eller stål, bearbeidde til bruk i konstruksjoner | ex73.08(b) | – Deler til konstruksjoner | CTH |
+| 〃 7308 | 〃 Jern og stålkonstruksjoner (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer og bruseksjoner, sluseporter, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, skodder, rekkverk, søyler og pilarer), av jern eller stål; plater, stenger, profiler, rør og liknende av jern eller stål, bearbeidde til bruk i konstruksjoner | ex73.08(c) | – Andre | CTH, unntatt fra posisjon 72.08 til 72.16, 73.01, 73.04 til 73.06 |
 | 7309 00 | Tanker, kar og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold over 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr | 7309.00 | Tanker, kar og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold over 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | CTH |
 | 7310 | Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr | 73.10 | Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av jern eller stål, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | CTH |
 | 7311 00 | Beholdere av jern eller stål for komprimerte eller flytende gasser | 73.11 | Beholdere av jern eller stål for komprimerte eller flytende gasser. | CTH |
@@ -1370,10 +1370,10 @@ Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene o
 |  |  | ex25.07(a) | – Brent | CTHS |
 |  |  | ex25.07(b) | – Andre | Opprinnelsen skal være det landet der mineralene under denne splittede posisjonen er utvunnet i sin naturlige eller ubearbeidede tilstand. |
 | 2523 10 00 | Sementklinker | 25.23 | Portlandsement, aluminatsement, slaggsement, supersulfatsement og liknende hydraulisk sement, også farget eller i form av klinker | CTH |
-| 2523 21 00 | Hvit portlandsement, også kunstig farget |  |  |  |
-| 2523 29 00 | Annen portlandsement |  |  |  |
-| 2523 30 00 | Aluminatsement |  |  |  |
-| 2523 90 00 | Annen hydraulisk sement |  |  |  |
+| 2523 21 00 | Hvit portlandsement, også kunstig farget | 〃 25.23 | 〃 Portlandsement, aluminatsement, slaggsement, supersulfatsement og liknende hydraulisk sement, også farget eller i form av klinker | 〃 CTH |
+| 2523 29 00 | Annen portlandsement | 〃 25.23 | 〃 Portlandsement, aluminatsement, slaggsement, supersulfatsement og liknende hydraulisk sement, også farget eller i form av klinker | 〃 CTH |
+| 2523 30 00 | Aluminatsement | 〃 25.23 | 〃 Portlandsement, aluminatsement, slaggsement, supersulfatsement og liknende hydraulisk sement, også farget eller i form av klinker | 〃 CTH |
+| 2523 90 00 | Annen hydraulisk sement | 〃 25.23 | 〃 Portlandsement, aluminatsement, slaggsement, supersulfatsement og liknende hydraulisk sement, også farget eller i form av klinker | 〃 CTH |
 
 ### CBAM: Elektrisitet
 
@@ -1492,15 +1492,15 @@ Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene o
 | --- | --- | --- | --- | --- |
 | 3102 | Nitrogengjødsel, mineralsk eller kjemisk | 31.02 | Nitrogengjødsel, mineralsk eller kjemisk. | CTH |
 | 3105 | - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg<br>Unntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium | 31.05 | Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg. | Som angitt for underposisjoner |
-| 3105.10 | – Varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg | CTSH, unntatt når dette skyldes pakking i tabletter eller liknende former eller i pakninger. |  |  |
-| 3105.20 | – Mineralsk eller kjemisk gjødsel som inneholder de tre gjødselelementene nitrogen, fosfor og kalium | CTH |  |  |
-| 3105.30 | – Diammonium hydrogenortofosfat (di-ammoniumfosfat) | CTH |  |  |
-| 3105.40 | – Ammonium dihydrogenortofosfat (monoammoniumfosfat) og blandinger derav med diammonium hydrogenortofosfat (diammoniumfosfat) | CTH |  |  |
-|  | – Annen mineralsk eller kjemisk gjødsel som inneholder de to gjødselelementene nitrogen og fosfor: |  |  |  |
-| 3105.51 | -- Med innhold av nitrater og fosfater | CTH |  |  |
-| 3105.59 | -- annen | CTH |  |  |
-|  | – |  |  |  |
-| 3105.90 | – ellers | CTH |  |  |
+| 〃 3105 | 〃 - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg<br>Unntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium | 3105.10 | – Varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg | CTSH, unntatt når dette skyldes pakking i tabletter eller liknende former eller i pakninger. |
+| 〃 3105 | 〃 - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg<br>Unntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium | 3105.20 | – Mineralsk eller kjemisk gjødsel som inneholder de tre gjødselelementene nitrogen, fosfor og kalium | CTH |
+| 〃 3105 | 〃 - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg<br>Unntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium | 3105.30 | – Diammonium hydrogenortofosfat (di-ammoniumfosfat) | CTH |
+| 〃 3105 | 〃 - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg<br>Unntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium | 3105.40 | – Ammonium dihydrogenortofosfat (monoammoniumfosfat) og blandinger derav med diammonium hydrogenortofosfat (diammoniumfosfat) | CTH |
+| 〃 3105 | 〃 - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg<br>Unntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium |  | – Annen mineralsk eller kjemisk gjødsel som inneholder de to gjødselelementene nitrogen og fosfor: |  |
+| 〃 3105 | 〃 - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg<br>Unntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium | 3105.51 | -- Med innhold av nitrater og fosfater | CTH |
+| 〃 3105 | 〃 - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg<br>Unntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium | 3105.59 | -- annen | CTH |
+| 〃 3105 | 〃 - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg<br>Unntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium |  | – |  |
+| 〃 3105 | 〃 - Mineralsk eller kjemisk gjødsel som inneholder to eller tre av gjødselelementene nitrogen, fosfor og kalium; annen gjødsel; varer som hører under dette kapittel, i form av tabletter eller liknende former eller i pakninger med bruttovekt høyst 10 kg<br>Unntatt: 3105 60 00 Mineralsk eller kjemisk gjødsel som inneholder de to gjødselselementene fosfor og kalium | 3105.90 | – ellers | CTH |
 
 ### CBAM: Jern og stål
 
@@ -1515,8 +1515,8 @@ Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene o
 | *Kode* | *Beskrivelse* | *HS 2022-kode* | *Beskrivelse av varer* | *Primærregler* |
 | --- | --- | --- | --- | --- |
 | 2601 12 00 | Agglomerert jernmalm, også konsentrert, unntatt røstet svovelkis (kisavbrann) | 26.01 | Jernmalm også konsentrert, herunder røstet svovelkis (kisavbrann). | Som angitt for splittede posisjoner |
-| ex26.01(a) | – Konsentrert | CTHS |  |  |
-| ex26.01(b) | – annet | Opprinnelsen skal være det landet der metallmalmene er utvunnet i sin naturlige eller ubearbeidede tilstand. |  |  |
+| 〃 2601 12 00 | 〃 Agglomerert jernmalm, også konsentrert, unntatt røstet svovelkis (kisavbrann) | ex26.01(a) | – Konsentrert | CTHS |
+| 〃 2601 12 00 | 〃 Agglomerert jernmalm, også konsentrert, unntatt røstet svovelkis (kisavbrann) | ex26.01(b) | – annet | Opprinnelsen skal være det landet der metallmalmene er utvunnet i sin naturlige eller ubearbeidede tilstand. |
 
 ### CBAM: Aluminium
 
@@ -1535,38 +1535,38 @@ Dersom opprinnelseslandet ikke kan fastsettes ved anvendelse av primærreglene, 
 | *Kode* | *Beskrivelse* | *HS 2022-kode* | *Beskrivelse av varer* | *Primærregler* |
 | --- | --- | --- | --- | --- |
 | 7601 | Ubearbeidet aluminium | 76.01 | Ubearbeidet aluminium | Som angitt for underposisjoner |
-| 7601.10 | – Ulegert aluminium | Som angitt for splittede underposisjoner |  |  |
-| ex7601.10(a) | – Med en renhet på minst 99,9 % | CTSHS |  |  |
-| ex7601.10(b) | – Andre | CTH |  |  |
-| 7601.20 | – Aluminiumlegeringer | CTSH |  |  |
+| 〃 7601 | 〃 Ubearbeidet aluminium | 7601.10 | – Ulegert aluminium | Som angitt for splittede underposisjoner |
+| 〃 7601 | 〃 Ubearbeidet aluminium | ex7601.10(a) | – Med en renhet på minst 99,9 % | CTSHS |
+| 〃 7601 | 〃 Ubearbeidet aluminium | ex7601.10(b) | – Andre | CTH |
+| 〃 7601 | 〃 Ubearbeidet aluminium | 7601.20 | – Aluminiumlegeringer | CTSH |
 | 7603 | Pulver og flak av aluminium | 76.03 | Pulver og flak av aluminium | Som angitt for underposisjoner |
-| 7603.10 | – Pulver uten bladstruktur | CTSHS, unntatt fra splittet posisjon ex7603 20(a) |  |  |
-| 7603.20 | – Pulver med bladstruktur; flak | Som angitt for splittede underposisjoner |  |  |
-| ex7603.20(a) | -- Pulver med bladstruktur | CTH |  |  |
-| ex7603.20(b) | -- Flak | CTH |  |  |
+| 〃 7603 | 〃 Pulver og flak av aluminium | 7603.10 | – Pulver uten bladstruktur | CTSHS, unntatt fra splittet posisjon ex7603 20(a) |
+| 〃 7603 | 〃 Pulver og flak av aluminium | 7603.20 | – Pulver med bladstruktur; flak | Som angitt for splittede underposisjoner |
+| 〃 7603 | 〃 Pulver og flak av aluminium | ex7603.20(a) | -- Pulver med bladstruktur | CTH |
+| 〃 7603 | 〃 Pulver og flak av aluminium | ex7603.20(b) | -- Flak | CTH |
 | 7604 | Stenger og profiler av aluminium | 76.04 | Stenger og profiler av aluminium | CTH |
 | 7605 | Tråd av aluminium | 76.05 | Tråd av aluminium | CTH |
 | 7606 | Plater og bånd av aluminium med tykkelse over 0,2 mm | 76.06 | Plater og bånd av aluminium med tykkelse over 0,2 mm | CTH |
 | 7607 | Folier av aluminium (også trykte eller med underlag av papir, papp, plast eller liknende materiale), med tykkelse høyst 0,2 mm (underlag ikke medregnet) | 76.07 | Folier av aluminium (også trykte eller med underlag av papir, papp, plast eller liknende materiale), med tykkelse høyst 0,2 mm (underlag ikke medregnet) | Som angitt for underposisjoner |
-|  | – Uten underlag: |  |  |  |
-| 7607.11 | -- Valsede, men ikke videre bearbeidete | CTH |  |  |
-| 7607.19 | -- Andre | CTH |  |  |
-| 7607.20 | – Med underlag | CTH |  |  |
+| 〃 7607 | 〃 Folier av aluminium (også trykte eller med underlag av papir, papp, plast eller liknende materiale), med tykkelse høyst 0,2 mm (underlag ikke medregnet) |  | – Uten underlag: |  |
+| 〃 7607 | 〃 Folier av aluminium (også trykte eller med underlag av papir, papp, plast eller liknende materiale), med tykkelse høyst 0,2 mm (underlag ikke medregnet) | 7607.11 | -- Valsede, men ikke videre bearbeidete | CTH |
+| 〃 7607 | 〃 Folier av aluminium (også trykte eller med underlag av papir, papp, plast eller liknende materiale), med tykkelse høyst 0,2 mm (underlag ikke medregnet) | 7607.19 | -- Andre | CTH |
+| 〃 7607 | 〃 Folier av aluminium (også trykte eller med underlag av papir, papp, plast eller liknende materiale), med tykkelse høyst 0,2 mm (underlag ikke medregnet) | 7607.20 | – Med underlag | CTH |
 | 7608 | Rør av aluminium | 76.08 | Rør av aluminium | CTH |
 | 7609 00 00 | Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av aluminium | 76.09 | Rørdeler (fittings) (f.eks. forbindelsesstykker, knær, muffer) av aluminium. | CTH |
 | 7610 | Konstruksjoner av aluminium (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer, bruseksjoner, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, rekkverk, søyler og pilarer); plater, stenger, profiler, rør og liknende av aluminium, bearbeidet til bruk i konstruksjoner | 76.10 | Konstruksjoner av aluminium (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer, bruseksjoner, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, rekkverk, søyler og pilarer); plater, stenger, profiler, rør og liknende av aluminium, bearbeidete til bruk i konstruksjoner. | Som angitt for splittede posisjoner |
-| ex76.10(a) | Konstruksjoner | CTHS |  |  |
-| ex76.10(b) | Deler til konstruksjoner | CTH |  |  |
-| ex76.10(c) | Andre | CTH, unntatt fra posisjon 7604, 7605, 7606, 7608 eller 7609 |  |  |
+| 〃 7610 | 〃 Konstruksjoner av aluminium (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer, bruseksjoner, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, rekkverk, søyler og pilarer); plater, stenger, profiler, rør og liknende av aluminium, bearbeidet til bruk i konstruksjoner | ex76.10(a) | Konstruksjoner | CTHS |
+| 〃 7610 | 〃 Konstruksjoner av aluminium (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer, bruseksjoner, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, rekkverk, søyler og pilarer); plater, stenger, profiler, rør og liknende av aluminium, bearbeidet til bruk i konstruksjoner | ex76.10(b) | Deler til konstruksjoner | CTH |
+| 〃 7610 | 〃 Konstruksjoner av aluminium (unntatt prefabrikkerte bygninger som hører under posisjon 94.06) og deler dertil (f.eks. bruer, bruseksjoner, tårn, master, tak, taksperrer, dører og vinduer samt rammer og karmer dertil og dørterskler, rekkverk, søyler og pilarer); plater, stenger, profiler, rør og liknende av aluminium, bearbeidet til bruk i konstruksjoner | ex76.10(c) | Andre | CTH, unntatt fra posisjon 7604, 7605, 7606, 7608 eller 7609 |
 | 7611 00 00 | Tanker, kar og liknende beholdere, av aluminium, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold over 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr | 76.11 | Tanker, kar og liknende beholdere, av aluminium, for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold over 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | CTH |
 | 7612 | Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av aluminium (herunder rørformede beholdere og tuber), for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr | 76.12 | Tanker, fat, tromler, spann, bokser, esker og liknende beholdere, av aluminium (herunder rørformede beholdere og tuber), for ethvert materiale (unntatt beholdere for komprimerte eller flytende gasser), med rominnhold høyst 300 liter, også fôret eller varmeisolert, men uten mekanisk eller termisk utstyr. | CTH |
 | 7613 00 00 | Beholdere av aluminium for komprimerte eller flytende gasser | 76.13 | Beholdere av aluminium for komprimerte eller flytende gasser | CTH |
 | 7614 | Tau, liner, kabler, flettede bånd og liknende varer, av aluminium, uten elektrisk isolasjon | 76.14 | Tau, liner, kabler, flettede bånd og liknende varer, av aluminium, uten elektrisk isolasjon. | CTH |
 | 7616 | Andre varer av aluminium | 76.16 | Andre varer av aluminium | Som angitt for underposisjoner |
-| 7616.10 | – Spiker, stifter, kramper (unntatt de hakestifter som hører under posisjon 83.05), skruer, bolter, muttere, skruekroker, nagler, kiler, splittpinner, underlagsskiver og liknende varer | CTH |  |  |
-|  | – Andre: |  |  |  |
-| 7616.91 | -- Duk, gitter og netting, av aluminiumtråd | CTH |  |  |
-| 7616.99 | -- Ellers | CTSH |  |  |
+| 〃 7616 | 〃 Andre varer av aluminium | 7616.10 | – Spiker, stifter, kramper (unntatt de hakestifter som hører under posisjon 83.05), skruer, bolter, muttere, skruekroker, nagler, kiler, splittpinner, underlagsskiver og liknende varer | CTH |
+| 〃 7616 | 〃 Andre varer av aluminium |  | – Andre: |  |
+| 〃 7616 | 〃 Andre varer av aluminium | 7616.91 | -- Duk, gitter og netting, av aluminiumtråd | CTH |
+| 〃 7616 | 〃 Andre varer av aluminium | 7616.99 | -- Ellers | CTSH |
 
 ### CBAM: Kjemikalier
 

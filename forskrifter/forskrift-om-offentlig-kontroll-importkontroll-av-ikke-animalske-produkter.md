@@ -474,101 +474,101 @@ Nærings­midler og fôr av ikke-animalsk opprinnelse fra visse tredjestater som
 | *Rad* | *Opprinnelses­stat* | *Fôrvarer og nærings­midler (tiltenkt bruk)* | *KN-kode*[^1] | *TARIC – inndeling*[^a] | *Norske varenummer* | *Risiko* | *Hyppighet av fysiske kontroller og identitets­kontroller (%)* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | **Argentina (AR)** | Jordnøtter (peanøtter), med skall | 1202 41 00 |  | 12.02.4110;<br>12.02.4190 |  |  |
-| Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 |  |  |  |  |
-| Peanøttsmør | 2008 11 10 |  | 20.08.1110 |  |  |  |  |
-| Jordnøtter (peanøtter), tilberedt eller konservert på annen måte | 2008 11 91 |  | 20.08.1180;<br>20.08.1191; |  |  |  |  |
-| 2008 11 96 |  |  |  |  |  |  |  |
-| 2008 11 98 |  |  |  |  |  |  |  |
-| Oljekaker og andre faste restprodukter, også malt eller i form av pellets, som følge av utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 | Aflatoksiner | 20 |  |  |
-| Jordnøttmel | ex 1208 90 00<br>12.08.9090 | 20 | 12.08.9010 |  |  |  |  |
-| Jordnøttpasta | ex 2007 10 10 | 80 | 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
-|  | ex 2007 99 39 | 50 |  |  |  |  |  |
-|  | ex 2007 99 39 | 07; 08 |  |  |  |  |  |
+| 〃 1 | 〃 **Argentina (AR)** | Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 |  |  |
+| 〃 1 | 〃 **Argentina (AR)** | Peanøttsmør | 2008 11 10 |  | 20.08.1110 |  |  |
+| 〃 1 | 〃 **Argentina (AR)** | Jordnøtter (peanøtter), tilberedt eller konservert på annen måte | 2008 11 91 |  | 20.08.1180;<br>20.08.1191; |  |  |
+| 〃 1 | 〃 **Argentina (AR)** | 〃 Jordnøtter (peanøtter), tilberedt eller konservert på annen måte | 2008 11 96 |  | 〃 20.08.1180;<br>20.08.1191; |  |  |
+| 〃 1 | 〃 **Argentina (AR)** | 〃 Jordnøtter (peanøtter), tilberedt eller konservert på annen måte | 2008 11 98 |  | 〃 20.08.1180;<br>20.08.1191; |  |  |
+| 〃 1 | 〃 **Argentina (AR)** | Oljekaker og andre faste restprodukter, også malt eller i form av pellets, som følge av utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 | Aflatoksiner | 20 |
+| 〃 1 | 〃 **Argentina (AR)** | Jordnøttmel | ex 1208 90 00<br>12.08.9090 | 20 | 12.08.9010 |  |  |
+| 〃 1 | 〃 **Argentina (AR)** | Jordnøttpasta | ex 2007 10 10 | 80 | 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |
+| 〃 1 | 〃 **Argentina (AR)** |  | ex 2007 99 39 | 50 | 〃 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |
+| 〃 1 | 〃 **Argentina (AR)** |  | ex 2007 99 39 | 07; 08 | 〃 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |
 | 2 | **Aserbajdsjan (AZ)**<br><br><br>**(Nærings­midler)** | Hasselnøtter (*Corylus sp.*), med skall | 0802 21 00 |  | 08.02.2100 | Aflatoksiner | 20 |
-| Hasselnøtter (*Corylus sp.*), uten skall | 0802 22 00 |  | 08.02.2200 |  |  |  |  |
-| Blandinger av nøtter eller tørket frukt som inneholder hasselnøtter | ex 0813 50 39;<br>ex 0813 50 91;<br>ex 0813 50 99 | 70<br>70<br>70 | ex 08.13.5010;<br>ex 08.13.5091;<br>ex 08.13.5092;<br>ex 08.13.5099 |  |  |  |  |
-| Pasta av hasselnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97 | 70<br>40<br>05; 06<br>33<br>23 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
-| Hasselnøtter, tilberedt/konservert, herunder blandinger | ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99;<br>ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98 | 30<br>30<br>30<br>20<br>30<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15 | ex 20.08.1900;<br>ex 20.08.9701;<br>ex 20.08.9709 |  |  |  |  |
-| Mel og pulver av hasselnøtter | ex 1106 30 90 | 40 | ex 11.06.3090 |  |  |  |  |
-| Hasselnøttolje | ex 1515 90 99 | 20 | ex 15.15.9099 |  |  |  |  |
+| 〃 2 | 〃 **Aserbajdsjan (AZ)**<br><br><br>**(Nærings­midler)** | Hasselnøtter (*Corylus sp.*), uten skall | 0802 22 00 |  | 08.02.2200 | 〃 Aflatoksiner | 〃 20 |
+| 〃 2 | 〃 **Aserbajdsjan (AZ)**<br><br><br>**(Nærings­midler)** | Blandinger av nøtter eller tørket frukt som inneholder hasselnøtter | ex 0813 50 39;<br>ex 0813 50 91;<br>ex 0813 50 99 | 70<br>70<br>70 | ex 08.13.5010;<br>ex 08.13.5091;<br>ex 08.13.5092;<br>ex 08.13.5099 | 〃 Aflatoksiner | 〃 20 |
+| 〃 2 | 〃 **Aserbajdsjan (AZ)**<br><br><br>**(Nærings­midler)** | Pasta av hasselnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97 | 70<br>40<br>05; 06<br>33<br>23 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner | 〃 20 |
+| 〃 2 | 〃 **Aserbajdsjan (AZ)**<br><br><br>**(Nærings­midler)** | Hasselnøtter, tilberedt/konservert, herunder blandinger | ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99;<br>ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98 | 30<br>30<br>30<br>20<br>30<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15 | ex 20.08.1900;<br>ex 20.08.9701;<br>ex 20.08.9709 | 〃 Aflatoksiner | 〃 20 |
+| 〃 2 | 〃 **Aserbajdsjan (AZ)**<br><br><br>**(Nærings­midler)** | Mel og pulver av hasselnøtter | ex 1106 30 90 | 40 | ex 11.06.3090 | 〃 Aflatoksiner | 〃 20 |
+| 〃 2 | 〃 **Aserbajdsjan (AZ)**<br><br><br>**(Nærings­midler)** | Hasselnøttolje | ex 1515 90 99 | 20 | ex 15.15.9099 | 〃 Aflatoksiner | 〃 20 |
 | 3 | **Bangladesh (BD)**<br><br><br>**(Nærings­midler)** | Hjelmbønner (*Lablab purpureus*) | ex 0708 90 00 | 30 | ex 07.08.9000 | Rester av plantevern­midler[^3] | 30 |
-| **Bangladesh (BD)**<br><br><br>**(Nærings­midler)** | Jara sitroner (zara) (*Citrus medica*) | ex 0805 90 00 | 20 | ex 08.05.9090 | Rester av plantevern­midler[^3] | 20 |  |
+| 〃 3 | **Bangladesh (BD)**<br><br><br>**(Nærings­midler)** | Jara sitroner (zara) (*Citrus medica*) | ex 0805 90 00 | 20 | ex 08.05.9090 | Rester av plantevern­midler[^3] | 20 |
 | 4 | **Burkina Faso (BF)**<br><br><br>**(Nærings­midler)** | Afrikansk eggplante / afrikansk aubergine (*Solanum aethiopicum*) | ex 0709 30 00 | 70 | ex 07.09.3000 | Rester av plantevern­midler[^3] | 30 |
 | 5 | **Elfenbenskysten (CI)**<br><br><br>**(Nærings­midler)** | Palmeolje[^12] | 1511 10 90;<br>1511 90 11;<br>ex 1511 90 19;<br>1511 90 99 | 90 | ex 15.11.1090;<br>ex 15.11.9020;<br>ex 15.11.9099 | Sudan-fargestoff[^14] | 30 |
 | 6 | **Kina (CN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), med skall | 1202 41 00 |  | 12.02.4110;<br>12.02.4190 | Aflatoksiner | 10 |
-| Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 |  |  |  |  |
-| Peanøttsmør | 2008 11 10 |  | 20.08.1110 |  |  |  |  |
-| Jordnøtter (peanøtter), tilberedt/konservert på annen måte | 2008 11 91;<br>2008 11 96;<br>2008 11 98 |  | 20.08.1180;<br>20.08.1191 |  |  |  |  |
-| Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 |  |  |  |  |
-| Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 |  |  |  |  |
-| Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
-| **Kina (CN)**<br><br><br>**(Nærings­midler – knuste eller malte)** | Pepperfrukter (søte) (*Capsicum annuum*) | ex 0904 22 00 | 11 | ex 09.04.2200 | Salmonella[^4] | 10 |  |
-| **Kina (CN)**<br><br><br>**(Nærings­midler)** | Te, også tilsatt smaksstoffer | 0902 |  | 09.02 | Rester av plantevern­midler[^3] [^5] | 20 |  |
+| 〃 6 | 〃 **Kina (CN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 | 〃 Aflatoksiner | 〃 10 |
+| 〃 6 | 〃 **Kina (CN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Peanøttsmør | 2008 11 10 |  | 20.08.1110 | 〃 Aflatoksiner | 〃 10 |
+| 〃 6 | 〃 **Kina (CN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), tilberedt/konservert på annen måte | 2008 11 91;<br>2008 11 96;<br>2008 11 98 |  | 20.08.1180;<br>20.08.1191 | 〃 Aflatoksiner | 〃 10 |
+| 〃 6 | 〃 **Kina (CN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 | 〃 Aflatoksiner | 〃 10 |
+| 〃 6 | 〃 **Kina (CN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 | 〃 Aflatoksiner | 〃 10 |
+| 〃 6 | 〃 **Kina (CN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner | 〃 10 |
+| 〃 6 | **Kina (CN)**<br><br><br>**(Nærings­midler – knuste eller malte)** | Pepperfrukter (søte) (*Capsicum annuum*) | ex 0904 22 00 | 11 | ex 09.04.2200 | Salmonella[^4] | 10 |
+| 〃 6 | **Kina (CN)**<br><br><br>**(Nærings­midler)** | Te, også tilsatt smaksstoffer | 0902 |  | 09.02 | Rester av plantevern­midler[^3] [^5] | 20 |
 | 7 | **Columbia (CO)**<br><br><br>**(Nærings­midler)** | Granadilla og pasjonsfrukt (*Passiflora ligularis og Passiflora edulis*) | ex 0810 90 20 | 40; 50 | ex 08.10.9090 | Rester av plantevern­midler[^3] | 20 |
 | 8 | **Den dominikanske republikk (DO)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (søte og annet) (*Capsicum annuum & Capsicum* spp.) | 0709 60 10;<br>ex 0709 60 99;<br>0710 80 51;<br>ex 0710 80 59 | 20<br><br>20 | 07.09.6010;<br>07.09.6020;<br>ex 07.09.6090;<br>07.10.8095;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] [^16] | 50 |
 | 9 | **Egypt (EG)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (søte og annet) (*Capsicum annuum & Capsicum* spp.) | 0709 60 10;<br>ex 0709 60 99;<br>0710 80 51;<br>ex 0710 80 59 | 20<br><br>20 | 07.09.6010;<br>07.09.6020;<br>ex 07.09.6090;<br>07.10.8095;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] [^6] | 30 |
-| **Egypt (EG)**<br><br><br>**(Nærings­midler – friske eller tørkede)** | Appelsiner | 0805 10 |  | 08.05.1090 | Rester av plantevern­midler[^3] | 10 |  |
-| **Egypt (EG)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Søtannona (*Annona squamosa*) | ex 0810 90 75 | 20 | ex 08.10.9090 | Rester av plantevern­midler[^3] | 30 |  |
-| **Egypt (EG)**<br><br><br>**(Nærings­midler)** | Vinblader | ex 2008 99 99 | 11; 99 | ex 20.08.9909 | Rester av plantevern­midler[^3] | 50 |  |
-| **Egypt (EG)**<br><br><br>**(Nærings­midler)** | Mango (*Mangifera indica*) | ex 0804 50 00 | 40 | 08.04.5002 | Rester av plantevern­midler[^3] | 20 |  |
-| **Egypt (EG)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Jordbær | 0810 10 00;<br>0811 10 |  | 08.10.1011;<br>08.10.1023;<br>08.10.1024;<br>08.10.1025;<br>08.10.1030;<br>08.10.1040;<br>08.11.1000 | Rester av plantevern­midler[^3] | 20 |  |
+| 〃 9 | **Egypt (EG)**<br><br><br>**(Nærings­midler – friske eller tørkede)** | Appelsiner | 0805 10 |  | 08.05.1090 | Rester av plantevern­midler[^3] | 10 |
+| 〃 9 | **Egypt (EG)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Søtannona (*Annona squamosa*) | ex 0810 90 75 | 20 | ex 08.10.9090 | Rester av plantevern­midler[^3] | 30 |
+| 〃 9 | **Egypt (EG)**<br><br><br>**(Nærings­midler)** | Vinblader | ex 2008 99 99 | 11; 99 | ex 20.08.9909 | Rester av plantevern­midler[^3] | 50 |
+| 〃 9 | **Egypt (EG)**<br><br><br>**(Nærings­midler)** | Mango (*Mangifera indica*) | ex 0804 50 00 | 40 | 08.04.5002 | Rester av plantevern­midler[^3] | 20 |
+| 〃 9 | **Egypt (EG)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Jordbær | 0810 10 00;<br>0811 10 |  | 08.10.1011;<br>08.10.1023;<br>08.10.1024;<br>08.10.1025;<br>08.10.1030;<br>08.10.1040;<br>08.11.1000 | Rester av plantevern­midler[^3] | 20 |
 | 10 | **Etiopia (ET)**<br><br><br>**(Nærings­midler)** | Sesamfrø | 1207 40 90;<br>ex 2008 19 19;<br>ex 2008 19 99 | 49<br>49 | 12.07.4090;<br>ex 20.08.1900 | Salmonella[^2] | 50 |
-| **Etiopia (ET)**<br><br><br>**(Nærings­midler – tørkede krydder)** | Pepperfrukter av slekten *Piper*; tørkede, knuste eller malte frukter av slekten *Capsicum* eller *Pimenta* | 0904 |  | 09.04 | Aflatoksiner | 30 |  |
-| Ingefær, safran, gurkemeie (kurkuma), timian, laurbærblad, karri og andre krydderier | 0910 |  | 09.10 |  |  |  |  |
+| 〃 10 | **Etiopia (ET)**<br><br><br>**(Nærings­midler – tørkede krydder)** | Pepperfrukter av slekten *Piper*; tørkede, knuste eller malte frukter av slekten *Capsicum* eller *Pimenta* | 0904 |  | 09.04 | Aflatoksiner | 30 |
+| 〃 10 | 〃 **Etiopia (ET)**<br><br><br>**(Nærings­midler – tørkede krydder)** | Ingefær, safran, gurkemeie (kurkuma), timian, laurbærblad, karri og andre krydderier | 0910 |  | 09.10 | 〃 Aflatoksiner | 〃 30 |
 | 11 | **Georgia (GE)**<br><br><br>**(Nærings­midler)** | Hasselnøtter (Corylus sp.), med skall | 0802 21 00 |  | 08.02.2100 | Aflatoksiner | 20 |
-| Hasselnøtter (Corylus sp.), uten skall | 0802 22 00 |  | 08.02.2200 |  |  |  |  |
-| Blandinger av nøtter eller tørket frukt som inneholder hasselnøtter | ex 0813 50 39;<br>ex 0813 50 91;<br>ex 0813 50 99 | 70<br>70<br>70 | ex 08.13.5010;<br>ex 08.13.5091;<br>ex 08.13.5092;<br>ex 08.13.5099 |  |  |  |  |
-| Pasta av hasselnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97 | 70<br>40<br>05; 06<br>33<br>23 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
-| Hasselnøtter, tilberedt/konservert, herunder blandinger | ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99;<br>ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98 | 30<br>30<br>30<br>20<br>30<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15 | ex 20.08.1900;<br>ex 20.08.9701;<br>ex 20.08.9709 |  |  |  |  |
-| Mel og pulver av hasselnøtter | ex 1106 30 90 | 40 | ex 11.06.3090 |  |  |  |  |
-| Hasselnøttolje | ex 1515 90 99 | 20 | ex 15.15.9099 |  |  |  |  |
+| 〃 11 | 〃 **Georgia (GE)**<br><br><br>**(Nærings­midler)** | Hasselnøtter (Corylus sp.), uten skall | 0802 22 00 |  | 08.02.2200 | 〃 Aflatoksiner | 〃 20 |
+| 〃 11 | 〃 **Georgia (GE)**<br><br><br>**(Nærings­midler)** | Blandinger av nøtter eller tørket frukt som inneholder hasselnøtter | ex 0813 50 39;<br>ex 0813 50 91;<br>ex 0813 50 99 | 70<br>70<br>70 | ex 08.13.5010;<br>ex 08.13.5091;<br>ex 08.13.5092;<br>ex 08.13.5099 | 〃 Aflatoksiner | 〃 20 |
+| 〃 11 | 〃 **Georgia (GE)**<br><br><br>**(Nærings­midler)** | Pasta av hasselnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97 | 70<br>40<br>05; 06<br>33<br>23 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner | 〃 20 |
+| 〃 11 | 〃 **Georgia (GE)**<br><br><br>**(Nærings­midler)** | Hasselnøtter, tilberedt/konservert, herunder blandinger | ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99;<br>ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98 | 30<br>30<br>30<br>20<br>30<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15<br>15 | ex 20.08.1900;<br>ex 20.08.9701;<br>ex 20.08.9709 | 〃 Aflatoksiner | 〃 20 |
+| 〃 11 | 〃 **Georgia (GE)**<br><br><br>**(Nærings­midler)** | Mel og pulver av hasselnøtter | ex 1106 30 90 | 40 | ex 11.06.3090 | 〃 Aflatoksiner | 〃 20 |
+| 〃 11 | 〃 **Georgia (GE)**<br><br><br>**(Nærings­midler)** | Hasselnøttolje | ex 1515 90 99 | 20 | ex 15.15.9099 | 〃 Aflatoksiner | 〃 20 |
 | 12 | **Ghana (GH)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), med skall | 1202 41 00 |  | 12.02.4110;<br>12.02.4190 | Aflatoksiner | 50 |
-| Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 |  |  |  |  |
-| Peanøttsmør | 2008 11 10 |  | 20.08.1110 |  |  |  |  |
-| Jordnøtter (peanøtter), tilberedt/konservert på annen måte, inkludert blandinger | 2008 11 91;<br>2008 11 96;<br>2008 11 98;<br>ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99 | 40<br>50<br>40<br>40<br>50 | 20.08.1180;<br>20.08.1191;<br>ex 20.08.1900 |  |  |  |  |
-| Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 |  |  |  |  |
-| Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 |  |  |  |  |
-| Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
+| 〃 12 | 〃 **Ghana (GH)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 | 〃 Aflatoksiner | 〃 50 |
+| 〃 12 | 〃 **Ghana (GH)**<br><br><br>**(Fôrvarer og nærings­midler)** | Peanøttsmør | 2008 11 10 |  | 20.08.1110 | 〃 Aflatoksiner | 〃 50 |
+| 〃 12 | 〃 **Ghana (GH)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), tilberedt/konservert på annen måte, inkludert blandinger | 2008 11 91;<br>2008 11 96;<br>2008 11 98;<br>ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99 | 40<br>50<br>40<br>40<br>50 | 20.08.1180;<br>20.08.1191;<br>ex 20.08.1900 | 〃 Aflatoksiner | 〃 50 |
+| 〃 12 | 〃 **Ghana (GH)**<br><br><br>**(Fôrvarer og nærings­midler)** | Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 | 〃 Aflatoksiner | 〃 50 |
+| 〃 12 | 〃 **Ghana (GH)**<br><br><br>**(Fôrvarer og nærings­midler)** | Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 | 〃 Aflatoksiner | 〃 50 |
+| 〃 12 | 〃 **Ghana (GH)**<br><br><br>**(Fôrvarer og nærings­midler)** | Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner | 〃 50 |
 | 13 | **Israel (IL)**[^15]<br><br><br>**(Nærings­midler)** | Basilikum (*Ocimum basilicum*) | ex 1211 90 86 | 20 | ex 12.11.9000 | Rester av plantevern­midler[^3] | 10 |
 | 14 | **India (IN)**<br><br><br>**(Nærings­midler)** | Betelblader (paanblader) (Piper betle L.) | ex 1404 90 00[^11] | 10 | ex 14.04.9000 | Salmonella[^4] | 50 |
-| **India (IN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Okra | ex 0709 99 90<br>ex 0710 80 95 | 20<br>30 | ex 07.09.9990<br>ex 07.10.8099 | Rester av plantevern­midler[^3] [^7] | 30 |  |
-| **India (IN)**<br><br><br>**(Nærings­midler)** | Ris | 1006 |  | 10.06 | Rester av plantevern­midler[^3] | 10 |  |
-| **India (IN)**<br><br><br>**(Nærings­midler)** | Guava (*Psidium guajava*) | ex 0804 50 00 | 30 | ex 08.04.5009 | Rester av plantevern­midler[^3] | 30 |  |
-| **India (IN)**<br><br><br><br>**(Nærings­midler)** | Spisskummen frø | 0909 31 00 |  | ex 09.09.3100 | Rester av plantevern­midler[^3] | 50 |  |
-| Spisskummen frø, malte eller knuste | 0909 32 00 |  | ex 09.09.3200 |  |  |  |  |
-| **India (IN)**<br><br><br>**(Nærings­midler)** | Blandinger av tilsetningsstoffer som inneholder johannesbrødkjernemel eller guarkjernemel | ex 2106 90 92;<br>ex 2106 90 98;<br>ex 3824 99 93;<br>ex 3824 99 96 |  | ex 21.06.9098;<br>ex 38.24.9901;<br>ex 38.24.9909 | Rester av plantevern­midler[^13] | 20 |  |
-| **India (IN)**<br><br><br>**(Nærings­midler – tørkede krydder)** | Pepper (av slekten *Piper*), tørkede, knuste eller malte frukter av slekten *Capsicum* eller slekten *Pimenta* | 0904 |  | 09.04 | Rester av plantevern­midler[^13] | 20 |  |
-| **India (IN)**<br><br><br>**(Fôrvarer og næringsmidler)** | Kalsiumkarbonat | ex 2106 90 92; ex 2106 90 98;<br>ex 2530 90 00;<br>ex 2836 50 00 | 55<br>60<br>10 | ex 21.06.9098;<br>ex 25.30.9000;<br>ex 28.36.5000 | Rester av plantevern­midler[^13] | 30 |  |
-| **India (IN)**<br><br>**(Nærings­midler – tørkede krydder)** | Kanel og kanelblomster | 0906 |  | 09.06 | Rester av plantevern­midler[^9] | 20 |  |
-| **India (IN)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Flaskegresskar (*Lagenaria siceraria*) | ex 0709 93 90 | 10 | ex 07.09.9309 | Rester av plantevern­midler[^3] | 20 |  |
+| 〃 14 | **India (IN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Okra | ex 0709 99 90<br>ex 0710 80 95 | 20<br>30 | ex 07.09.9990<br>ex 07.10.8099 | Rester av plantevern­midler[^3] [^7] | 30 |
+| 〃 14 | **India (IN)**<br><br><br>**(Nærings­midler)** | Ris | 1006 |  | 10.06 | Rester av plantevern­midler[^3] | 10 |
+| 〃 14 | **India (IN)**<br><br><br>**(Nærings­midler)** | Guava (*Psidium guajava*) | ex 0804 50 00 | 30 | ex 08.04.5009 | Rester av plantevern­midler[^3] | 30 |
+| 〃 14 | **India (IN)**<br><br><br><br>**(Nærings­midler)** | Spisskummen frø | 0909 31 00 |  | ex 09.09.3100 | Rester av plantevern­midler[^3] | 50 |
+| 〃 14 | 〃 **India (IN)**<br><br><br><br>**(Nærings­midler)** | Spisskummen frø, malte eller knuste | 0909 32 00 |  | ex 09.09.3200 | 〃 Rester av plantevern­midler[^3] | 〃 50 |
+| 〃 14 | **India (IN)**<br><br><br>**(Nærings­midler)** | Blandinger av tilsetningsstoffer som inneholder johannesbrødkjernemel eller guarkjernemel | ex 2106 90 92;<br>ex 2106 90 98;<br>ex 3824 99 93;<br>ex 3824 99 96 |  | ex 21.06.9098;<br>ex 38.24.9901;<br>ex 38.24.9909 | Rester av plantevern­midler[^13] | 20 |
+| 〃 14 | **India (IN)**<br><br><br>**(Nærings­midler – tørkede krydder)** | Pepper (av slekten *Piper*), tørkede, knuste eller malte frukter av slekten *Capsicum* eller slekten *Pimenta* | 0904 |  | 09.04 | Rester av plantevern­midler[^13] | 20 |
+| 〃 14 | **India (IN)**<br><br><br>**(Fôrvarer og næringsmidler)** | Kalsiumkarbonat | ex 2106 90 92; ex 2106 90 98;<br>ex 2530 90 00;<br>ex 2836 50 00 | 55<br>60<br>10 | ex 21.06.9098;<br>ex 25.30.9000;<br>ex 28.36.5000 | Rester av plantevern­midler[^13] | 30 |
+| 〃 14 | **India (IN)**<br><br>**(Nærings­midler – tørkede krydder)** | Kanel og kanelblomster | 0906 |  | 09.06 | Rester av plantevern­midler[^9] | 20 |
+| 〃 14 | **India (IN)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Flaskegresskar (*Lagenaria siceraria*) | ex 0709 93 90 | 10 | ex 07.09.9309 | Rester av plantevern­midler[^3] | 20 |
 | 15 | **Kenya (KE)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Bønner (*Vigna* spp., *Phaseolus* spp.) | 0708 20 |  | 07.08.2001;<br>07.08.2009 | Rester av plantevern­midler[^3] | 10 |
-| **Kenya (KE)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (annet enn søte) (*Capsicum* spp.) | ex 0709 60 99;<br>ex 0710 80 59 | 20<br>20 | ex 07.09.6090;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] | 20 |  |
+| 〃 15 | **Kenya (KE)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (annet enn søte) (*Capsicum* spp.) | ex 0709 60 99;<br>ex 0710 80 59 | 20<br>20 | ex 07.09.6090;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] | 20 |
 | 16 | **Sri Lanka (LK)**<br><br><br>**(Nærings­midler)** | Mukunuwenna (*Alternanthera sessilis*) | ex 0709 99 90 | 35 | ex 07.09.9990 | Rester av plantevern­midler[^3] | 50 |
-| **Sri Lanka (LK)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Langbønner<br>(*Vigna unguiculata* spp. *sesquipedalis, Vigna unguiculata* spp. *unguiculata*) | ex 0708 20 00;<br>ex 0710 22 00 | 10<br>10 | ex 07.08.2009;<br>ex 07.10.2209 | Rester av plantevern­midler[^3] | 50 |  |
-| **Sri Lanka (LK)**<br><br><br>**(Nærings­midler – tørkede, ristede, knuste eller malte)** | Pepperfrukter (søte og annet) (*Capsicum* spp.) | 0904 21 10;<br>ex 0904 21 90;<br>ex 0904 22 00;<br>ex 2005 99 10<br>ex 2005 99 80 | 20<br>11; 19<br>10; 90<br>94 | ex 09.04.2100;<br>ex 09.04.2200;<br>ex 20.05.9901;<br>ex 20.05.9908 | Aflatoksiner | 50 |  |
+| 〃 16 | **Sri Lanka (LK)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Langbønner<br>(*Vigna unguiculata* spp. *sesquipedalis, Vigna unguiculata* spp. *unguiculata*) | ex 0708 20 00;<br>ex 0710 22 00 | 10<br>10 | ex 07.08.2009;<br>ex 07.10.2209 | Rester av plantevern­midler[^3] | 50 |
+| 〃 16 | **Sri Lanka (LK)**<br><br><br>**(Nærings­midler – tørkede, ristede, knuste eller malte)** | Pepperfrukter (søte og annet) (*Capsicum* spp.) | 0904 21 10;<br>ex 0904 21 90;<br>ex 0904 22 00;<br>ex 2005 99 10<br>ex 2005 99 80 | 20<br>11; 19<br>10; 90<br>94 | ex 09.04.2100;<br>ex 09.04.2200;<br>ex 20.05.9901;<br>ex 20.05.9908 | Aflatoksiner | 50 |
 | 17 | **Madagaskar (MG)**<br><br><br>**(Nærings­midler)** | Sortøyebønner (*Vigna unguiculata*) | 0713 35 00 |  | ex 07.13.3500 | Rester av plantevern­midler[^3] | 50 |
 | 18 | **Mexico (MX)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Grønn papaya (*Carica papaya*) | 0807 20 00 |  | ex 08.07.2000 | Rester av plantevern­midler[^3] | 20 |
 | 19 | **Malaysia (MY)**<br><br><br>**(Nærings­midler – friske)** | Jackfrukt (*Artocarpus heterophyllus*) | ex 0810 90 20 | 20 | ex 08.10.9090 | Rester av plantevern­midler[^3] | 50 |
 | 19 | **Pakistan (PK)**<br><br><br>**(Nærings­midler)** | Krydderblandinger | 0910 91 10;<br>0910 91 90 |  | 09.10.9109 | Aflatoksiner | 30 |
-| **Pakistan (PK)**<br><br><br>**(Nærings­midler)** | Ris | 1006 |  | 10.06 | Aflatoksiner og Okratoksin A<br><br>Rester av plantevern­midler[^3] | 10<br><br><br><br><br>10 |  |
+| 〃 19 | **Pakistan (PK)**<br><br><br>**(Nærings­midler)** | Ris | 1006 |  | 10.06 | Aflatoksiner og Okratoksin A<br><br>Rester av plantevern­midler[^3] | 10<br><br><br><br><br>10 |
 | 20 | **Rwanda (RW)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (annet enn søte) (*Capsicum* spp.) | ex 0709 60 99;<br>ex 0710 80 59 | 20<br>20 | ex 07.09.6090;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] | 50 |
 | 21 | **Syria (SY)**<br><br><br>**(Nærings­midler)** | Tahini og halva fra sesamfrø | ex 1704 90 99;<br>ex 1806 20 95;<br>ex 1806 90 50;<br>ex 1806 90 60;<br>ex 2008 19 19;<br>ex 2008 19 99 | 12; 92<br>13; 93<br>10<br>11; 91<br>41<br>41 | ex 17.04.9099;<br>ex 18.06.2090;<br>ex 18.06.9091;<br>ex 18.06.9099;<br>ex 20.08.1900 | Salmonella[^2] | 50 |
 | 22 | **Thailand (TH)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (annet enn søte) (*Capsicum* spp.) | ex 0709 60 99;<br>ex 0710 80 59 | 20<br>20 | ex 07.09.6090;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] [^8] | 50 |
-| **Thailand (TH)**<br><br><br>**(Nærings­midler – friske)** | Granadilla og pasjonsfrukt (*Passiflora ligularis og Passiflora edulis*) | ex 0810 90 20 | 40; 50 | ex 08.10.9090 | Rester av plantevern­midler[^3] | 10 |  |
+| 〃 22 | **Thailand (TH)**<br><br><br>**(Nærings­midler – friske)** | Granadilla og pasjonsfrukt (*Passiflora ligularis og Passiflora edulis*) | ex 0810 90 20 | 40; 50 | ex 08.10.9090 | Rester av plantevern­midler[^3] | 10 |
 | 23 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske, kjølte eller tørkede)** | Sitroner (*Citrus limon, Citrus limonum*) | 0805 50 10 |  | 08.05.5020 | Rester av plantevern­midler[^3] | 20 |
-| **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Granatepler | ex 0810 90 75 | 30 | ex 08.10.9090 | Rester av plantevern­midler[^3] [^9] | 30 |  |
-| **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (søte og annet) (*Capsicum* spp.) | 0709 60 10;<br>ex 0709 60 99;<br>0710 80 51;<br>ex 0710 80 59 | 20<br><br>20 | 07.09.6010;<br>07.09.6020;<br>ex 07.09.6090;<br>07.10.8095;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] [^10] | 20 |  |
-| **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Tørket oregano | ex 1211 90 86 | 40 | ex 12.11.9000 | Pyrrolizidin-alkaloider | 30 |  |
-| **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Sesamfrø | 1207 40 90;<br>ex 2008 19 19;<br>ex 2008 19 99 | 49<br>49 | 12.07.4090;<br>ex 20.08.1900 | Salmonella[^2] | 30 |  |
-| **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Tomater (*Solanum lycopersicum L.*) | 0702;<br>0710 80 70 |  | 07.02;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] | 20 |  |
+| 〃 23 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Granatepler | ex 0810 90 75 | 30 | ex 08.10.9090 | Rester av plantevern­midler[^3] [^9] | 30 |
+| 〃 23 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (søte og annet) (*Capsicum* spp.) | 0709 60 10;<br>ex 0709 60 99;<br>0710 80 51;<br>ex 0710 80 59 | 20<br><br>20 | 07.09.6010;<br>07.09.6020;<br>ex 07.09.6090;<br>07.10.8095;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] [^10] | 20 |
+| 〃 23 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Tørket oregano | ex 1211 90 86 | 40 | ex 12.11.9000 | Pyrrolizidin-alkaloider | 30 |
+| 〃 23 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Sesamfrø | 1207 40 90;<br>ex 2008 19 19;<br>ex 2008 19 99 | 49<br>49 | 12.07.4090;<br>ex 20.08.1900 | Salmonella[^2] | 30 |
+| 〃 23 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Tomater (*Solanum lycopersicum L.*) | 0702;<br>0710 80 70 |  | 07.02;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] | 20 |
 | 24 | **Uganda (UG)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (annet enn søte) (*Capsicum* spp.) | ex 0709 60 99;<br>ex 0710 80 59 | 20<br>20 | ex 07.09.6090;<br>ex 07.10.8099 | Rester av plantevern­midler[^3] | 50 |
 | 25 | **USA (US)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), med skall | 1202 41 00 |  | 12.02.4110;<br>12.02.4190 | Aflatoksiner | 20 |
-| Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 |  |  |  |  |
-| Peanøttsmør | 2008 11 10 |  | 20.08.1110 |  |  |  |  |
-| Jordnøtter (peanøtter), tilberedt/konservert på annen måte | 2008 11 91;<br>2008 11 96;<br>2008 11 98 |  | 20.08.1180;<br>20.08.1191 |  |  |  |  |
-| Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 |  |  |  |  |
-| Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 |  |  |  |  |
-| Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
+| 〃 25 | 〃 **USA (US)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 | 〃 Aflatoksiner | 〃 20 |
+| 〃 25 | 〃 **USA (US)**<br><br><br>**(Fôrvarer og nærings­midler)** | Peanøttsmør | 2008 11 10 |  | 20.08.1110 | 〃 Aflatoksiner | 〃 20 |
+| 〃 25 | 〃 **USA (US)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), tilberedt/konservert på annen måte | 2008 11 91;<br>2008 11 96;<br>2008 11 98 |  | 20.08.1180;<br>20.08.1191 | 〃 Aflatoksiner | 〃 20 |
+| 〃 25 | 〃 **USA (US)**<br><br><br>**(Fôrvarer og nærings­midler)** | Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 | 〃 Aflatoksiner | 〃 20 |
+| 〃 25 | 〃 **USA (US)**<br><br><br>**(Fôrvarer og nærings­midler)** | Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 | 〃 Aflatoksiner | 〃 20 |
+| 〃 25 | 〃 **USA (US)**<br><br><br>**(Fôrvarer og nærings­midler)** | Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner | 〃 20 |
 | 26 | **Vietnam (VN)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Durian (*Durio zibethius*) | 0810 60 00 |  | 08.10.6000 | Rester av plantevern­midler[^3] | 20 |
 
 1 Når bare visse produkter i en underposisjon skal undersøkes, og det ikke finnes noen særskilt varenummer i [tolltariffen](forskrift/2025-12-16-2594), står det «ex» foran underposisjonen.
@@ -623,87 +623,87 @@ Nærings­midler og fôr fra visse tredjestater som er underlagt særlige vilkå
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | **Bangladesh (BD)**<br><br><br>**(Nærings­midler)** | Nærings­midler som inneholder eller består av Betelblader (paanblader) (Piper betle L.) | 1404 90 00[^24] | 10 | ex 14.04.9000 | Salmonella[^21] | 50 |
 | 2 | **Bolivia (BO)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), med skall | 1202 41 00 |  | 12.02.4110;<br>12.02.4190 | Aflatoksiner | 50 |
-| Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 |  |  |  |  |
-| Peanøttsmør | 2008 11 10 |  | 20.08.1110 |  |  |  |  |
-| Jordnøtter (peanøtter), tilberedt/konservert på annen måte | 2008 11 91;<br>2008 11 96;<br>2008 11 98;<br>ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99 | 40<br>50<br>40<br>40<br>50 | 20.08.1180;<br>20.08.1191;<br>ex 20.08.1900 |  |  |  |  |
-| Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 |  |  |  |  |
-| Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 |  |  |  |  |
-| Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
+| 〃 2 | 〃 **Bolivia (BO)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 | 〃 Aflatoksiner | 〃 50 |
+| 〃 2 | 〃 **Bolivia (BO)**<br><br><br>**(Fôrvarer og nærings­midler)** | Peanøttsmør | 2008 11 10 |  | 20.08.1110 | 〃 Aflatoksiner | 〃 50 |
+| 〃 2 | 〃 **Bolivia (BO)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), tilberedt/konservert på annen måte | 2008 11 91;<br>2008 11 96;<br>2008 11 98;<br>ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99 | 40<br>50<br>40<br>40<br>50 | 20.08.1180;<br>20.08.1191;<br>ex 20.08.1900 | 〃 Aflatoksiner | 〃 50 |
+| 〃 2 | 〃 **Bolivia (BO)**<br><br><br>**(Fôrvarer og nærings­midler)** | Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 | 〃 Aflatoksiner | 〃 50 |
+| 〃 2 | 〃 **Bolivia (BO)**<br><br><br>**(Fôrvarer og nærings­midler)** | Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 | 〃 Aflatoksiner | 〃 50 |
+| 〃 2 | 〃 **Bolivia (BO)**<br><br><br>**(Fôrvarer og nærings­midler)** | Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner | 〃 50 |
 | 3 | **Brasil (BR)**<br><br><br>**(Nærings­midler – ikke knuste eller malte)** | Svart pepper (*Piper nigrum*) | ex 0904 11 00 | 10 | ex 09.04.1100 | Salmonella[^18] | 30 |
 | 4 | **Kina (CN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Xantangummi | ex 3913 90 00 | 40 | ex 39.13.9000 | Rester av plantevern­midler[^25] | 20 |
 |  |  | Arakidonsyreolje (næringsmiddel) | ex 1517 90 99 | 30; 90 |  | Cereulidtoksin[^31] | 50 |
-| ex 1515 60 91 | 10 |  |  |  |  |  |  |
-| ex 1515 60 99 | 10 |  |  |  |  |  |  |
+|  |  | 〃 Arakidonsyreolje (næringsmiddel) | ex 1515 60 91 | 10 |  | 〃 Cereulidtoksin[^31] | 〃 50 |
+|  |  | 〃 Arakidonsyreolje (næringsmiddel) | ex 1515 60 99 | 10 |  | 〃 Cereulidtoksin[^31] | 〃 50 |
 | 5 | **Den dominikanske republikk (DO)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Auberginer (*Solanum melongena*) | 0709 30 00 | 05 | 07.09.3000 | Rester av plantevern­midler[^19] | 50 |
 | 6 | **Egypt (EG)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), med skall | 1202 41 00 |  | 12.02.4110;<br>12.02.4190 | Aflatoksiner | 30 |
-| Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 |  |  |  |  |
-| Peanøttsmør | 2008 11 10 |  | 20.08.1110 |  |  |  |  |
-| Jordnøtter (peanøtter), tilberedt/konservert på annen måte, inkludert blandinger | 2008 11 91;<br>2008 11 96;<br>2008 11 98;<br>ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99 | 40<br>50<br>40<br>40<br>50 | 20.08.1180;<br>20.08.1191;<br>ex 20.08.1900 |  |  |  |  |
-| Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 |  |  |  |  |
-| Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 |  |  |  |  |
-| Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
+| 〃 6 | 〃 **Egypt (EG)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 | 〃 Aflatoksiner | 〃 30 |
+| 〃 6 | 〃 **Egypt (EG)**<br><br><br>**(Fôrvarer og nærings­midler)** | Peanøttsmør | 2008 11 10 |  | 20.08.1110 | 〃 Aflatoksiner | 〃 30 |
+| 〃 6 | 〃 **Egypt (EG)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), tilberedt/konservert på annen måte, inkludert blandinger | 2008 11 91;<br>2008 11 96;<br>2008 11 98;<br>ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99 | 40<br>50<br>40<br>40<br>50 | 20.08.1180;<br>20.08.1191;<br>ex 20.08.1900 | 〃 Aflatoksiner | 〃 30 |
+| 〃 6 | 〃 **Egypt (EG)**<br><br><br>**(Fôrvarer og nærings­midler)** | Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 | 〃 Aflatoksiner | 〃 30 |
+| 〃 6 | 〃 **Egypt (EG)**<br><br><br>**(Fôrvarer og nærings­midler)** | Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 | 〃 Aflatoksiner | 〃 30 |
+| 〃 6 | 〃 **Egypt (EG)**<br><br><br>**(Fôrvarer og nærings­midler)** | Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner | 〃 30 |
 | 7 | **Ghana (GH)**<br><br><br>**(Nærings­midler)** | Palmeolje | 1511 10 90;<br>1511 90 11;<br>ex 1511 90 19;<br>1511 90 99 | 90 | ex 15.11.1090;<br>ex 15.11.9020;<br>ex 15.11.9099 | Sudan-fargestoff[^26] | 50 |
 | 8 | **Indonesia (ID)**<br><br><br>**(Nærings­midler – tørkede krydder)** | Muskat<br>(*Myristica fragrans*) | 0908 11 00;<br>0908 12 00 |  | 09.08.1100;<br>09.08.1200 | Aflatoksiner | 30 |
 | 9 | **India (IN)**<br><br><br>**(Nærings­midler – friske, kjølte, fryste eller tørkede)** | Karriblader (*Bergera / Murraya koenigii*) | ex 1211 90 86 | 10 | ex 12.11.9000 | Rester av plantevern­midler[^19] [^27] | 50 |
-| **India (IN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), med skall | 1202 41 00 |  | 12.02.4110;<br>12.02.4190 | Aflatoksiner | 50 |  |
-| Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 |  |  |  |  |
-| Peanøttsmør | 2008 11 10 |  | 20.08.1110 |  |  |  |  |
-| Jordnøtter (peanøtter), tilberedt/konservert på annen måte, inkludert blandinger | 2008 11 91;<br>2008 11 96;<br>2008 11 98;<br>ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99 | 40<br>50<br>40<br>40<br>50 | 20.08.1180;<br>20.08.1191;<br>ex 20.08.1900 |  |  |  |  |
-| Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 |  |  |  |  |
-| Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 |  |  |  |  |
-| Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
-| **India (IN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (annet enn søte) (*Capsicum* spp.) | ex 0709 60 99;<br>ex 0710 80 59 | 20<br>20 | ex 07.09.6090;<br>ex 07.10.8099 | Rester av plantevern­midler[^19] [^20] | 30 |  |
-| **India (IN)**<br><br><br>**(Nærings­midler)midler** | Sesamfrø | 1207 40 90;<br>ex 2008 19 19;<br>ex 2008 19 99 | 49<br>49 | 12.07.4090;<br>ex 20.08.1900 | Salmonella[^21] | 30 |  |
-| **India (IN)**<br><br><br>**(Fôrvarer og nærings­midler)midler** | Sesamfrø | 1207 40 90;<br>ex 2008 19 19; ex 2008 19 99 | 49<br>49 | 12.07.4090;<br>ex 20.08.1900 | Rester av plantevern­midler[^25] | 20 |  |
-| **India (IN)**<br><br><br>**(Nærings­midler – tørkede krydder)** | Muskatnøtt | 0908 11 00<br>0908 12 00 |  | 0908.11.00<br>0908.12.00 | Rester av plantevern­midler[^25] | 30 |  |
-|  | Muskatblomme | 0908 21 00<br>0908 22 00 |  | 0908.21.00<br>0908.22.00 | Rester av plantevern­midler[^25] | 30 |  |
-|  | Kardemomme | 0908 31 00<br>0908 32 00 |  | 0908.31.00<br>0908.32.00 | Rester av plantevern­midler[^25] | 30 |  |
-|  | Koriander | 0909 21 00<br>0909 22 00 |  | 0909.21.00<br>0909.22.00 | Rester av plantevern­midler[^25] | 20 |  |
-|  | Spisskummen | 0909 31 00<br>0909 32 00 |  | 0909.31.00<br>0909.32.00 | Rester av plantevern­midler[^25] | 20 |  |
-|  | Frø av anis, stjerneanis, karve eller fennikel, einerbær | 0909 61 00<br>0909 62 00 |  | 0909.61.00<br>0909.62.00 | Rester av plantevern­midler[^25] | 20 |  |
-|  | Ingefær | 0910 11 00<br>0910 12 00 |  | 0910.11.00<br>0910.12.00 | Rester av plantevern­midler[^25] | 20 |  |
-|  | Safran | 0910 20 10<br>0910 20 90 |  | 0910.20.00 | Rester av plantevern­midler[^25] | 20 |  |
-|  | Gurkemeie | 0910 30 00 |  | 0910.20.00 | Rester av plantevern­midler[^25] | 20 |  |
-|  | Karri | 0910 91 05 |  | 0910.91.01 | Rester av plantevern­midler[^25] | 20 |  |
-|  | Bukkehornkløverfrø | 0910 99 10 |  | 0910.91.09 | Rester av plantevern­midler[^25] | 20 |  |
-|  | Timian | 0910 99 31<br>0910 99 33<br>0910 99 39 |  | 0910.91.09 | Rester av plantevern­midler[^25] | 20 |  |
-|  | Laurbærblad | 0910 99 50 |  | 0910.91.09 | Rester av plantevern­midler[^25] | 20 |  |
-|  | Andre krydder | 0910 99 91<br>0910 99 99<br>0910 91 10<br>0910 91 90 |  | 0910.99.00 | Rester av plantevern­midler[^25] | 20 |  |
-| **India (IN)**<br><br><br>**(Nærings­midler)** | Sauser og preparater for tillaging av sauser;<br>tilberedte smaksstoffer; sennepsmel og<br>tilberedt sennep | 2103 |  | 21.03 | Rester av plantevern­midler[^25] | 20 |  |
-| **India (IN)**<br><br><br>**(Nærings­midler)** | Kosttilskudd som inneholder botaniske ingredienser[^28] | ex 1302;<br>ex 2106 |  | ex 13.02;<br>ex 21.06 | Rester av plantevern­midler[^25] | 10 |  |
-| **India (IN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Moringa (drumsticks) (*Moringa oleifera*) | ex 0709 99 90;<br>ex 0710 80 95 | 10<br>75 | ex 07.09.9990;<br>ex 07.10.8099 | Rester av plantevern­midler[^19] | 30 |  |
-| **India (IN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne grønnsaker)** | Langbønner<br>(*Vigna unguiculata* spp. *sesquipedalis, vigna unguiculata* spp. *unguiculata*) | ex 0708 20 00;<br>ex 0710 22 00 | 10<br>10 | ex 07.08.2009;<br>ex 07.10.2209 | Rester av plantevern­midler[^19] | 50 |  |
+| 〃 9 | **India (IN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), med skall | 1202 41 00 |  | 12.02.4110;<br>12.02.4190 | Aflatoksiner | 50 |
+| 〃 9 | 〃 **India (IN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), uten skall | 1202 42 00 |  | 12.02.4210;<br>12.02.4290 | 〃 Aflatoksiner | 〃 50 |
+| 〃 9 | 〃 **India (IN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Peanøttsmør | 2008 11 10 |  | 20.08.1110 | 〃 Aflatoksiner | 〃 50 |
+| 〃 9 | 〃 **India (IN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Jordnøtter (peanøtter), tilberedt/konservert på annen måte, inkludert blandinger | 2008 11 91;<br>2008 11 96;<br>2008 11 98;<br>ex 2008 19 12;<br>ex 2008 19 19;<br>ex 2008 19 92;<br>ex 2008 19 95;<br>ex 2008 19 99 | 40<br>50<br>40<br>40<br>50 | 20.08.1180;<br>20.08.1191;<br>ex 20.08.1900 | 〃 Aflatoksiner | 〃 50 |
+| 〃 9 | 〃 **India (IN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Oljekaker og andre faste reststoffer, også malte eller i form av pelleter, etter utvinning av jordnøttolje | 2305 00 00 |  | 23.05.0010;<br>23.05.0090 | 〃 Aflatoksiner | 〃 50 |
+| 〃 9 | 〃 **India (IN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Mel av jordnøtter (peanøtter) | ex 1208 90 00 | 20 | ex 12.08.9010;<br>ex 12.08.9090 | 〃 Aflatoksiner | 〃 50 |
+| 〃 9 | 〃 **India (IN)**<br><br><br>**(Fôrvarer og nærings­midler)** | Pasta av jordnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39 | 80<br>50<br>07; 08 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner | 〃 50 |
+| 〃 9 | **India (IN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (annet enn søte) (*Capsicum* spp.) | ex 0709 60 99;<br>ex 0710 80 59 | 20<br>20 | ex 07.09.6090;<br>ex 07.10.8099 | Rester av plantevern­midler[^19] [^20] | 30 |
+| 〃 9 | **India (IN)**<br><br><br>**(Nærings­midler)midler** | Sesamfrø | 1207 40 90;<br>ex 2008 19 19;<br>ex 2008 19 99 | 49<br>49 | 12.07.4090;<br>ex 20.08.1900 | Salmonella[^21] | 30 |
+| 〃 9 | **India (IN)**<br><br><br>**(Fôrvarer og nærings­midler)midler** | Sesamfrø | 1207 40 90;<br>ex 2008 19 19; ex 2008 19 99 | 49<br>49 | 12.07.4090;<br>ex 20.08.1900 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 | **India (IN)**<br><br><br>**(Nærings­midler – tørkede krydder)** | Muskatnøtt | 0908 11 00<br>0908 12 00 |  | 0908.11.00<br>0908.12.00 | Rester av plantevern­midler[^25] | 30 |
+| 〃 9 |  | Muskatblomme | 0908 21 00<br>0908 22 00 |  | 0908.21.00<br>0908.22.00 | Rester av plantevern­midler[^25] | 30 |
+| 〃 9 |  | Kardemomme | 0908 31 00<br>0908 32 00 |  | 0908.31.00<br>0908.32.00 | Rester av plantevern­midler[^25] | 30 |
+| 〃 9 |  | Koriander | 0909 21 00<br>0909 22 00 |  | 0909.21.00<br>0909.22.00 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 |  | Spisskummen | 0909 31 00<br>0909 32 00 |  | 0909.31.00<br>0909.32.00 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 |  | Frø av anis, stjerneanis, karve eller fennikel, einerbær | 0909 61 00<br>0909 62 00 |  | 0909.61.00<br>0909.62.00 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 |  | Ingefær | 0910 11 00<br>0910 12 00 |  | 0910.11.00<br>0910.12.00 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 |  | Safran | 0910 20 10<br>0910 20 90 |  | 0910.20.00 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 |  | Gurkemeie | 0910 30 00 |  | 0910.20.00 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 |  | Karri | 0910 91 05 |  | 0910.91.01 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 |  | Bukkehornkløverfrø | 0910 99 10 |  | 0910.91.09 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 |  | Timian | 0910 99 31<br>0910 99 33<br>0910 99 39 |  | 0910.91.09 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 |  | Laurbærblad | 0910 99 50 |  | 0910.91.09 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 |  | Andre krydder | 0910 99 91<br>0910 99 99<br>0910 91 10<br>0910 91 90 |  | 0910.99.00 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 | **India (IN)**<br><br><br>**(Nærings­midler)** | Sauser og preparater for tillaging av sauser;<br>tilberedte smaksstoffer; sennepsmel og<br>tilberedt sennep | 2103 |  | 21.03 | Rester av plantevern­midler[^25] | 20 |
+| 〃 9 | **India (IN)**<br><br><br>**(Nærings­midler)** | Kosttilskudd som inneholder botaniske ingredienser[^28] | ex 1302;<br>ex 2106 |  | ex 13.02;<br>ex 21.06 | Rester av plantevern­midler[^25] | 10 |
+| 〃 9 | **India (IN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Moringa (drumsticks) (*Moringa oleifera*) | ex 0709 99 90;<br>ex 0710 80 95 | 10<br>75 | ex 07.09.9990;<br>ex 07.10.8099 | Rester av plantevern­midler[^19] | 30 |
+| 〃 9 | **India (IN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne grønnsaker)** | Langbønner<br>(*Vigna unguiculata* spp. *sesquipedalis, vigna unguiculata* spp. *unguiculata*) | ex 0708 20 00;<br>ex 0710 22 00 | 10<br>10 | ex 07.08.2009;<br>ex 07.10.2209 | Rester av plantevern­midler[^19] | 50 |
 | 10 | **Iran (IR)**<br><br><br>**(Nærings­midler)** | Pistasjnøtter, med skall | 0802 51 00 |  | 08.02.5100 | Aflatoksiner | 50 |
-| Pistasjnøtter, uten skall | 0802 52 00 |  | 08.02.5200 |  |  |  |  |
-| Blanding av nøtter eller tørket frukt som inneholder pistasjnøtter | ex 0813 50 39;<br>ex 0813 50 91;<br>ex 0813 50 99; | 60<br>60<br>60 | ex 08.13.5010;<br>ex 08.13.5091;<br>ex 08.13.5092;<br>ex 08.13.5099 |  |  |  |  |
-| Pasta av pistasjnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97 | 60<br>30<br>03; 04<br>32<br>22 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
-| Pistasjnøtter, tilberedt/konservert, herunder blandinger | ex 2008 19 13;<br>ex 2008 19 93;<br>ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98 | 20<br>20<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19 | ex 20.08.1900;<br>ex 20.08.9701;<br>ex 20.08.9709 |  |  |  |  |
-| Mel og pulver av pistasjnøtter | ex 1106 30 90 | 50 | ex 11.06.3090 |  |  |  |  |
+| 〃 10 | 〃 **Iran (IR)**<br><br><br>**(Nærings­midler)** | Pistasjnøtter, uten skall | 0802 52 00 |  | 08.02.5200 | 〃 Aflatoksiner | 〃 50 |
+| 〃 10 | 〃 **Iran (IR)**<br><br><br>**(Nærings­midler)** | Blanding av nøtter eller tørket frukt som inneholder pistasjnøtter | ex 0813 50 39;<br>ex 0813 50 91;<br>ex 0813 50 99; | 60<br>60<br>60 | ex 08.13.5010;<br>ex 08.13.5091;<br>ex 08.13.5092;<br>ex 08.13.5099 | 〃 Aflatoksiner | 〃 50 |
+| 〃 10 | 〃 **Iran (IR)**<br><br><br>**(Nærings­midler)** | Pasta av pistasjnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97 | 60<br>30<br>03; 04<br>32<br>22 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner | 〃 50 |
+| 〃 10 | 〃 **Iran (IR)**<br><br><br>**(Nærings­midler)** | Pistasjnøtter, tilberedt/konservert, herunder blandinger | ex 2008 19 13;<br>ex 2008 19 93;<br>ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98 | 20<br>20<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19 | ex 20.08.1900;<br>ex 20.08.9701;<br>ex 20.08.9709 | 〃 Aflatoksiner | 〃 50 |
+| 〃 10 | 〃 **Iran (IR)**<br><br><br>**(Nærings­midler)** | Mel og pulver av pistasjnøtter | ex 1106 30 90 | 50 | ex 11.06.3090 | 〃 Aflatoksiner | 〃 50 |
 | 11 | **Sri Lanka (LK)**<br><br><br>**(Nærings­midler)** | Gotukola (*Centella asiatica*) | ex 1211 90 86 | 60 | ex 12.11.9000 | Rester av plantevern­midler[^19] | 50 |
 | 12 | **Nigeria (NG)**<br><br><br>**(Nærings­midler)** | Sesamfrø | 1207 40 90;<br>ex 2008 19 19; ex 2008 19 99 | 49<br>49 | 12.07.4090;<br>ex 20.08.1900 | Salmonella[^21] | 50 |
 | 13 | **Sudan (SD)**<br><br><br>**(Nærings­midler)** | Sesamfrø | 1207 40 90;<br>ex 2008 19 19; ex 2008 19 99 | 49<br>49 | 12.07.4090;<br>ex 20.08.1900 | Salmonella[^21] | 50 |
 | 14 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Tørkede fiken | 0804 20 90 |  | 08.04.2090 | Aflatoksiner og Okratoksin A | 30 |
-| Blanding av nøtter eller tørket frukt som inneholder fiken | ex 0813 50 99 | 50 | ex 08.13.5092;<br>ex 08.13.5099 |  |  |  |  |
-| Tørket pasta av fiken | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97 | 50<br>20<br>01; 02<br>31<br>21 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |  |
-| Tørkede fiken, tilberedt/konservert, herunder blandinger | ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98;<br>ex 2008 99 28;<br>ex 2008 99 34;<br>ex 2008 99 37;<br>ex 2008 99 40;<br>ex 2008 99 49;<br>ex 2008 99 67;<br>ex 2008 99 99 | 11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>10<br>10<br>10<br>10<br>60<br>95<br>60 | ex 20.08.9701;<br>ex 20.08.9709;<br>ex 20.08.9909 |  |  |  |  |
-| Mel og pulver av tørkede fiken | ex 1106 30 90 | 60 | ex 11.06.3090 |  |  |  |  |
-| **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Pistasjnøtter, med skall | 0802 51 00 |  | 08.02.5100 | Aflatoksiner | 50 |  |
-|  | Pistasjnøtter, uten skall | 0802 52 00 |  | 08.02.5200 |  |  |  |
-|  | Blanding av nøtter eller tørket frukt som inneholder pistasjnøtter | ex 0813 50 39;<br>ex 0813 50 91;<br>ex 0813 50 99; | 60<br>60<br>60 | ex 08.13.5010;<br>ex 08.13.5091;<br>ex 08.13.5092;<br>ex 08.13.5099 |  |  |  |
-|  | Pasta av pistasjnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97 | 60<br>30<br>03; 04<br>32<br>22 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 |  |  |  |
-|  | Pistasjnøtter, tilberedt/konservert, herunder blandinger | ex 2008 19 13;<br>ex 2008 19 93;<br>ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98 | 20<br>20<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19 | ex 20.08.1900;<br>ex 20.08.9701;<br>ex 20.08.9709 |  |  |  |
-|  | Mel og pulver av pistasjnøtter | ex 1106 30 90 | 50 | ex 11.06.3090 |  |  |  |
-| **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Vinblader | ex 2008 99 99 | 11; 19 | ex 20.08.9909 | Rester av plantevern­midler[^19] [^22] | 50 |  |
-| **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske eller tørkede)** | Mandariner (inkl. tangeriner og satsumas), klementiner, wilkings og liknende krysninger av sitrusfrukter | 0805 21;<br>0805 22 00;<br>0805 29 00 |  | 08.05.2190;<br>08.05.2290;<br>08.05.2990 | Rester av plantevern­midler[^19] | 10 |  |
-| **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske eller tørkede)** | Appelsiner | 0805 10 |  | 08.05.1090 | Rester av plantevern­midler[^19] | 20 |  |
-| **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Aprikoskjerner, uforedlede hele, malte, freste, knekte, hakkede, beregnet på å bli sluppet på markedet til sluttbruker[^29] [^30] | ex 1212 99 95 | 20 | ex 12.12.9900 | Cyanid | 50 |  |
-| **Tyrkia (TR)**<br><br><br><br>**(Nærings­midler)** | Spisskummen frø | 0909 31 00 |  | ex 09.09.3100 | Pyrrolizidin-alkaloider | 50 |  |
-| Spisskummen frø, malte eller knuste | 0909 32 00 |  | ex 09.09.3200 |  |  |  |  |
+| 〃 14 | 〃 **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Blanding av nøtter eller tørket frukt som inneholder fiken | ex 0813 50 99 | 50 | ex 08.13.5092;<br>ex 08.13.5099 | 〃 Aflatoksiner og Okratoksin A | 〃 30 |
+| 〃 14 | 〃 **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Tørket pasta av fiken | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97 | 50<br>20<br>01; 02<br>31<br>21 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner og Okratoksin A | 〃 30 |
+| 〃 14 | 〃 **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Tørkede fiken, tilberedt/konservert, herunder blandinger | ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98;<br>ex 2008 99 28;<br>ex 2008 99 34;<br>ex 2008 99 37;<br>ex 2008 99 40;<br>ex 2008 99 49;<br>ex 2008 99 67;<br>ex 2008 99 99 | 11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>11<br>10<br>10<br>10<br>10<br>60<br>95<br>60 | ex 20.08.9701;<br>ex 20.08.9709;<br>ex 20.08.9909 | 〃 Aflatoksiner og Okratoksin A | 〃 30 |
+| 〃 14 | 〃 **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Mel og pulver av tørkede fiken | ex 1106 30 90 | 60 | ex 11.06.3090 | 〃 Aflatoksiner og Okratoksin A | 〃 30 |
+| 〃 14 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Pistasjnøtter, med skall | 0802 51 00 |  | 08.02.5100 | Aflatoksiner | 50 |
+| 〃 14 |  | Pistasjnøtter, uten skall | 0802 52 00 |  | 08.02.5200 | 〃 Aflatoksiner | 〃 50 |
+| 〃 14 |  | Blanding av nøtter eller tørket frukt som inneholder pistasjnøtter | ex 0813 50 39;<br>ex 0813 50 91;<br>ex 0813 50 99; | 60<br>60<br>60 | ex 08.13.5010;<br>ex 08.13.5091;<br>ex 08.13.5092;<br>ex 08.13.5099 | 〃 Aflatoksiner | 〃 50 |
+| 〃 14 |  | Pasta av pistasjnøtter | ex 2007 10 10;<br>ex 2007 10 99;<br>ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97 | 60<br>30<br>03; 04<br>32<br>22 | ex 20.07.1001;<br>ex 20.07.1008;<br>ex 20.07.9905;<br>ex 20.07.9909 | 〃 Aflatoksiner | 〃 50 |
+| 〃 14 |  | Pistasjnøtter, tilberedt/konservert, herunder blandinger | ex 2008 19 13;<br>ex 2008 19 93;<br>ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98 | 20<br>20<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19 | ex 20.08.1900;<br>ex 20.08.9701;<br>ex 20.08.9709 | 〃 Aflatoksiner | 〃 50 |
+| 〃 14 |  | Mel og pulver av pistasjnøtter | ex 1106 30 90 | 50 | ex 11.06.3090 | 〃 Aflatoksiner | 〃 50 |
+| 〃 14 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Vinblader | ex 2008 99 99 | 11; 19 | ex 20.08.9909 | Rester av plantevern­midler[^19] [^22] | 50 |
+| 〃 14 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske eller tørkede)** | Mandariner (inkl. tangeriner og satsumas), klementiner, wilkings og liknende krysninger av sitrusfrukter | 0805 21;<br>0805 22 00;<br>0805 29 00 |  | 08.05.2190;<br>08.05.2290;<br>08.05.2990 | Rester av plantevern­midler[^19] | 10 |
+| 〃 14 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler – friske eller tørkede)** | Appelsiner | 0805 10 |  | 08.05.1090 | Rester av plantevern­midler[^19] | 20 |
+| 〃 14 | **Tyrkia (TR)**<br><br><br>**(Nærings­midler)** | Aprikoskjerner, uforedlede hele, malte, freste, knekte, hakkede, beregnet på å bli sluppet på markedet til sluttbruker[^29] [^30] | ex 1212 99 95 | 20 | ex 12.12.9900 | Cyanid | 50 |
+| 〃 14 | **Tyrkia (TR)**<br><br><br><br>**(Nærings­midler)** | Spisskummen frø | 0909 31 00 |  | ex 09.09.3100 | Pyrrolizidin-alkaloider | 50 |
+| 〃 14 | 〃 **Tyrkia (TR)**<br><br><br><br>**(Nærings­midler)** | Spisskummen frø, malte eller knuste | 0909 32 00 |  | ex 09.09.3200 | 〃 Pyrrolizidin-alkaloider | 〃 50 |
 | 15 | **Uganda (UG)**<br><br><br>**(Nærings­midler)** | Sesamfrø | 1207 40 90;<br>ex 2008 19 19; ex 2008 19 99 | 49<br>49 | 12.07.4090;<br>ex 20.08.1900 | Salmonella[^21] | 30 |
 | 16 | **USA (US)**<br><br><br>**(Nærings­midler)** | Vanilje-ekstrakt | 1302 19 05 |  | ex 13.02.1909 | Rester av plantevern­midler[^25] | 20 |
 | 17 | **Vietnam (VN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Okra | ex 0709 99 90<br>ex 0710 80 95 | 20<br>30 | ex 07.09.9990<br>ex 07.10.8099 | Rester av plantevern­midler[^19] [^23] | 50 |
-| **Vietnam (VN)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Pitahaya (dragefrukt) | ex 0810 90 20 | 10 | ex 08.10.9090 | Rester av plantevern­midler[^19] [^23] | 30 |  |
-| **Vietnam (VN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (annet enn søte) (*Capsicum* spp.) | ex 0709 60 99<br>ex 0710 80 59 | 20<br>20 | ex 07.09.6090;<br>ex 07.10.8099 | Rester av plantevern­midler[^19] [^23] | 50 |  |
+| 〃 17 | **Vietnam (VN)**<br><br><br>**(Nærings­midler – friske eller kjølte)** | Pitahaya (dragefrukt) | ex 0810 90 20 | 10 | ex 08.10.9090 | Rester av plantevern­midler[^19] [^23] | 30 |
+| 〃 17 | **Vietnam (VN)**<br><br><br>**(Nærings­midler – friske, kjølte eller frosne)** | Pepperfrukter (annet enn søte) (*Capsicum* spp.) | ex 0709 60 99<br>ex 0710 80 59 | 20<br>20 | ex 07.09.6090;<br>ex 07.10.8099 | Rester av plantevern­midler[^19] [^23] | 50 |
 
 17 Dersom bare visse produkter under en KN-kode skal undersøkes, er KN-koden angitt med «ex».
 
@@ -740,12 +740,12 @@ Nærings­midler og fôr fra visse tredjestater som er underlagt særlige vilkå
 | *Rad* | *Opprinnelses­stat* | *Avsenderstat* | *Fôrvarer og nærings­midler (tiltenkt bruk)* | *KN-kode*[^32] | *TARIC inn­deling* | *Norske varenummer* | *Risiko* | *Hyppighet av fysiske kontroller og identitets­kontroller (%)* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **1** | **USA (US)** | **Tyrkia (TR)**[^33] | Pistasjnøtter, med skall | 0802 51 00 |  | 08.02.5100 | Afla-toksiner | 50 |
-| Pistasjnøtter, uten skall | 0802 52 00 |  | 08.02.5200 |  |  |  |  |  |
-| Blanding av nøtter eller tørket frukt som inneholder pistasjnøtter | ex 0813 50 39;<br>ex 0813 50 91;<br>ex 0813 50 99; | 60<br>60<br>60 | ex 08.13.5010;<br>ex 08.13.5091:<br>ex 08.13.5092;<br>ex 08.13.5099 |  |  |  |  |  |
-| Pasta av pistasjnøtter | ex 2007 10 10;<br>ex 2007 10 99 | 60<br>30 | ex 20.07.1001;<br>ex 20.07.1008 |  |  |  |  |  |
-| Pistasjnøtter, tilberedt/konservert, herunder blandinger | ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97;<br>ex 2008 19 13;<br>ex 2008 19 93;<br>ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98 | 03; 04<br>32<br>22<br>20<br>20<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19 | ex 20.07.9905;<br>ex 20.07.9909;<br>ex 20.08.1900;<br>ex 20.08.9701;<br>ex 20.08.9709 |  |  |  |  |  |
-| Mel og pulver av pistasjnøtter | ex 1106 30 90 | 50 | ex 11.06.3090 |  |  |  |  |  |
-| **(Nærings­midler)** |  |  |  |  |  |  |  |  |
+| 〃 **1** | 〃 **USA (US)** | 〃 **Tyrkia (TR)**[^33] | Pistasjnøtter, uten skall | 0802 52 00 |  | 08.02.5200 | 〃 Afla-toksiner | 〃 50 |
+| 〃 **1** | 〃 **USA (US)** | 〃 **Tyrkia (TR)**[^33] | Blanding av nøtter eller tørket frukt som inneholder pistasjnøtter | ex 0813 50 39;<br>ex 0813 50 91;<br>ex 0813 50 99; | 60<br>60<br>60 | ex 08.13.5010;<br>ex 08.13.5091:<br>ex 08.13.5092;<br>ex 08.13.5099 | 〃 Afla-toksiner | 〃 50 |
+| 〃 **1** | 〃 **USA (US)** | 〃 **Tyrkia (TR)**[^33] | Pasta av pistasjnøtter | ex 2007 10 10;<br>ex 2007 10 99 | 60<br>30 | ex 20.07.1001;<br>ex 20.07.1008 | 〃 Afla-toksiner | 〃 50 |
+| 〃 **1** | 〃 **USA (US)** | 〃 **Tyrkia (TR)**[^33] | Pistasjnøtter, tilberedt/konservert, herunder blandinger | ex 2007 99 39;<br>ex 2007 99 50;<br>ex 2007 99 97;<br>ex 2008 19 13;<br>ex 2008 19 93;<br>ex 2008 97 12;<br>ex 2008 97 14;<br>ex 2008 97 16;<br>ex 2008 97 18;<br>ex 2008 97 32;<br>ex 2008 97 34;<br>ex 2008 97 36;<br>ex 2008 97 38;<br>ex 2008 97 51;<br>ex 2008 97 59;<br>ex 2008 97 72;<br>ex 2008 97 74;<br>ex 2008 97 76;<br>ex 2008 97 78;<br>ex 2008 97 92;<br>ex 2008 97 93;<br>ex 2008 97 94;<br>ex 2008 97 96;<br>ex 2008 97 97;<br>ex 2008 97 98 | 03; 04<br>32<br>22<br>20<br>20<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19<br>19 | ex 20.07.9905;<br>ex 20.07.9909;<br>ex 20.08.1900;<br>ex 20.08.9701;<br>ex 20.08.9709 | 〃 Afla-toksiner | 〃 50 |
+| 〃 **1** | 〃 **USA (US)** | 〃 **Tyrkia (TR)**[^33] | Mel og pulver av pistasjnøtter | ex 1106 30 90 | 50 | ex 11.06.3090 | 〃 Afla-toksiner | 〃 50 |
+| 〃 **1** | 〃 **USA (US)** | 〃 **Tyrkia (TR)**[^33] | **(Nærings­midler)** |  |  |  |  | 〃 50 |
 
 32 Dersom bare visse produkter under en KN-kode skal undersøkes, er KN-koden angitt med «ex».
 

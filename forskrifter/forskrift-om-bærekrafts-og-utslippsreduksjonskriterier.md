@@ -957,91 +957,91 @@ Med hensyn til beregningen nevnt i nr. 3, når det gjelder flytende biobrensel s
 
 | *System for produksjon av biomassebrensel* | *Transportavstand* | *Reduksjon av klimagassutslipp – standardverdi* |  |
 | --- | --- | --- | --- |
-| *Varme* | *Elektrisitet* |  |  |
+| 〃 *System for produksjon av biomassebrensel* | 〃 *Transportavstand* | *Varme* | *Elektrisitet* |
 | Treflis fra rester fra skogbruk | 1–500 km | 91 % | 87 % |
-| 500–2 500 km | 87 % | 81 % |  |
-| 2 500–10 000 km | 78 % | 67 % |  |
-| Over 10 000 km | 60 % | 41 % |  |
+| 〃 Treflis fra rester fra skogbruk | 500–2 500 km | 87 % | 81 % |
+| 〃 Treflis fra rester fra skogbruk | 2 500–10 000 km | 78 % | 67 % |
+| 〃 Treflis fra rester fra skogbruk | Over 10 000 km | 60 % | 41 % |
 | Treflis fra skog med kort omløpstid (eukalyptus) | 2 500–10 000 km | 73 % | 60 % |
 | Treflis fra skog med kort omløpstid (poppel – med gjødsel) | 1–500 km | 87 % | 81 % |
-| 500–2 500 km | 84 % | 76 % |  |
-| 2 500–10 000 km | 74 % | 62 % |  |
-| Over 10 000 km | 57 % | 35 % |  |
+| 〃 Treflis fra skog med kort omløpstid (poppel – med gjødsel) | 500–2 500 km | 84 % | 76 % |
+| 〃 Treflis fra skog med kort omløpstid (poppel – med gjødsel) | 2 500–10 000 km | 74 % | 62 % |
+| 〃 Treflis fra skog med kort omløpstid (poppel – med gjødsel) | Over 10 000 km | 57 % | 35 % |
 | Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | 1–500 km | 90 % | 85 % |
-| 500–2 500 km | 86 % | 79 % |  |
-| 2 500–10 000 km | 77 % | 65 % |  |
-| Over 10 000 km | 59 % | 39 % |  |
+| 〃 Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | 500–2 500 km | 86 % | 79 % |
+| 〃 Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | 2 500–10 000 km | 77 % | 65 % |
+| 〃 Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | Over 10 000 km | 59 % | 39 % |
 | Treflis fra stammeved | 1–500 km | 92 % | 88 % |
-| 500–2 500 km | 88 % | 82 % |  |
-| 2 500–10 000 km | 79 % | 68 % |  |
-| Over 10 000 km | 61 % | 42 % |  |
+| 〃 Treflis fra stammeved | 500–2 500 km | 88 % | 82 % |
+| 〃 Treflis fra stammeved | 2 500–10 000 km | 79 % | 68 % |
+| 〃 Treflis fra stammeved | Over 10 000 km | 61 % | 42 % |
 | Treflis fra rester fra treforedlingsindustri | 1–500 km | 93 % | 90 % |
-| 500–2 500 km | 90 % | 85 % |  |
-| 2 500–10 000 km | 80 % | 71 % |  |
-| Over 10 000 km | 63 % | 44 % |  |
+| 〃 Treflis fra rester fra treforedlingsindustri | 500–2 500 km | 90 % | 85 % |
+| 〃 Treflis fra rester fra treforedlingsindustri | 2 500–10 000 km | 80 % | 71 % |
+| 〃 Treflis fra rester fra treforedlingsindustri | Over 10 000 km | 63 % | 44 % |
 
 *Trepellets[^\*]*
 
 | *System for produksjon av biomassebrensel* |  | *Transportavstand* | *Reduksjon av klimagassutslipp – standardverdi* |  |
 | --- | --- | --- | --- | --- |
-| *Varme* | *Elektrisitet* |  |  |  |
+| 〃 *System for produksjon av biomassebrensel* |  | 〃 *Transportavstand* | *Varme* | *Elektrisitet* |
 | Trebriketter eller trepellets fra rester fra skogbruk | Tilfelle 1 | 1–500 km | 49 % | 24 % |
-| 500–2 500 km | 49 % | 25 % |  |  |
-| 2 500–10 000 km | 47 % | 21 % |  |  |
-| Over 10 000 km | 40 % | 11 % |  |  |
-| Tilfelle 2a | 1–500 km | 72 % | 59 % |  |
-| 500–2 500 km | 72 % | 59 % |  |  |
-| 2 500–10 000 km | 70 % | 55 % |  |  |
-| Over 10 000 km | 63 % | 45 % |  |  |
-| Tilfelle 3a | 1–500 km | 90 % | 85 % |  |
-| 500–2 500 km | 90 % | 86 % |  |  |
-| 2 500–10 000 km | 88 % | 81 % |  |  |
-| Over 10 000 km | 81 % | 72 % |  |  |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | 〃 Tilfelle 1 | 500–2 500 km | 49 % | 25 % |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | 〃 Tilfelle 1 | 2 500–10 000 km | 47 % | 21 % |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | 〃 Tilfelle 1 | Over 10 000 km | 40 % | 11 % |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | Tilfelle 2a | 1–500 km | 72 % | 59 % |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | 〃 Tilfelle 2a | 500–2 500 km | 72 % | 59 % |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | 〃 Tilfelle 2a | 2 500–10 000 km | 70 % | 55 % |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | 〃 Tilfelle 2a | Over 10 000 km | 63 % | 45 % |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | Tilfelle 3a | 1–500 km | 90 % | 85 % |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | 〃 Tilfelle 3a | 500–2 500 km | 90 % | 86 % |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | 〃 Tilfelle 3a | 2 500–10 000 km | 88 % | 81 % |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk | 〃 Tilfelle 3a | Over 10 000 km | 81 % | 72 % |
 | Trebriketter eller trepellets fra skog med kort omløpstid (eukalyptus) | Tilfelle 1 | 2 500–10 000 km | 43 % | 15 % |
-| Tilfelle 2a | 2 500–10 000 km | 66 % | 49 % |  |
-| Tilfelle 3a | 2 500–10 000 km | 83 % | 75 % |  |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (eukalyptus) | Tilfelle 2a | 2 500–10 000 km | 66 % | 49 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (eukalyptus) | Tilfelle 3a | 2 500–10 000 km | 83 % | 75 % |
 | Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel) | Tilfelle 1 | 1–500 km | 46 % | 20 % |
-| 500–10 000 km | 44 % | 16 % |  |  |
-| Over 10 000 km | 37 % | 7 % |  |  |
-| Tilfelle 2a | 1–500 km | 69 % | 54 % |  |
-| 500–10 000 km | 67 % | 50 % |  |  |
-| Over 10 000 km | 60 % | 41 % |  |  |
-| Tilfelle 3a | 1–500 km | 87 % | 81 % |  |
-| 500–10 000 km | 84 % | 77 % |  |  |
-| Over 10 000 km | 78 % | 67 % |  |  |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel) | 〃 Tilfelle 1 | 500–10 000 km | 44 % | 16 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel) | 〃 Tilfelle 1 | Over 10 000 km | 37 % | 7 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel) | Tilfelle 2a | 1–500 km | 69 % | 54 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel) | 〃 Tilfelle 2a | 500–10 000 km | 67 % | 50 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel) | 〃 Tilfelle 2a | Over 10 000 km | 60 % | 41 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel) | Tilfelle 3a | 1–500 km | 87 % | 81 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel) | 〃 Tilfelle 3a | 500–10 000 km | 84 % | 77 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel) | 〃 Tilfelle 3a | Over 10 000 km | 78 % | 67 % |
 | Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel) | Tilfelle 1 | 1–500 km | 48 % | 23 % |
-| 500–10 000 km | 46 % | 20 % |  |  |
-| Over 10 000 km | 40 % | 10 % |  |  |
-| Tilfelle 2a | 1–500 km | 72 % | 58 % |  |
-| 500–10 000 km | 69 % | 54 % |  |  |
-| Over 10 000 km | 63 % | 45 % |  |  |
-| Tilfelle 3a | 1–500 km | 90 % | 85 % |  |
-| 500–10 000 km | 87 % | 81 % |  |  |
-| Over 10 000 km | 81 % | 71 % |  |  |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel) | 〃 Tilfelle 1 | 500–10 000 km | 46 % | 20 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel) | 〃 Tilfelle 1 | Over 10 000 km | 40 % | 10 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel) | Tilfelle 2a | 1–500 km | 72 % | 58 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel) | 〃 Tilfelle 2a | 500–10 000 km | 69 % | 54 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel) | 〃 Tilfelle 2a | Over 10 000 km | 63 % | 45 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel) | Tilfelle 3a | 1–500 km | 90 % | 85 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel) | 〃 Tilfelle 3a | 500–10 000 km | 87 % | 81 % |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel) | 〃 Tilfelle 3a | Over 10 000 km | 81 % | 71 % |
 | Stammeved | Tilfelle 1 | 1–500 km | 49 % | 24 % |
-| 500–2 500 km | 49 % | 25 % |  |  |
-| 2 500–10 000 km | 47 % | 21 % |  |  |
-| Over 10 000 km | 40 % | 11 % |  |  |
-| Tilfelle 2a | 1 to 500 km | 73 % | 60 % |  |
-| 500 to 2 500 km | 73 % | 60 % |  |  |
-| 2 500 to 10 000 km | 70 % | 56 % |  |  |
-| Over 10 000 km | 64 % | 46 % |  |  |
-| Tilfelle 3a | 1–500 km | 91 % | 86 % |  |
-| 500–2 500 km | 91 % | 87 % |  |  |
-| 2 500–10 000 km | 88 % | 83 % |  |  |
-| Over 10 000 km | 82 % | 73 % |  |  |
+| 〃 Stammeved | 〃 Tilfelle 1 | 500–2 500 km | 49 % | 25 % |
+| 〃 Stammeved | 〃 Tilfelle 1 | 2 500–10 000 km | 47 % | 21 % |
+| 〃 Stammeved | 〃 Tilfelle 1 | Over 10 000 km | 40 % | 11 % |
+| 〃 Stammeved | Tilfelle 2a | 1 to 500 km | 73 % | 60 % |
+| 〃 Stammeved | 〃 Tilfelle 2a | 500 to 2 500 km | 73 % | 60 % |
+| 〃 Stammeved | 〃 Tilfelle 2a | 2 500 to 10 000 km | 70 % | 56 % |
+| 〃 Stammeved | 〃 Tilfelle 2a | Over 10 000 km | 64 % | 46 % |
+| 〃 Stammeved | Tilfelle 3a | 1–500 km | 91 % | 86 % |
+| 〃 Stammeved | 〃 Tilfelle 3a | 500–2 500 km | 91 % | 87 % |
+| 〃 Stammeved | 〃 Tilfelle 3a | 2 500–10 000 km | 88 % | 83 % |
+| 〃 Stammeved | 〃 Tilfelle 3a | Over 10 000 km | 82 % | 73 % |
 | Trebriketter eller trepellets fra rester fra treforedlingsindustri | Tilfelle 1 | 1–500 km | 69 % | 55 % |
-| 500–2 500 km | 70 % | 55 % |  |  |
-| 2 500–10 000 km | 67 % | 51 % |  |  |
-| Over 10 000 km | 61 % | 42 % |  |  |
-| Tilfelle 2a | 1–500 km | 84 % | 76 % |  |
-| 500–2 500 km | 84 % | 77 % |  |  |
-| 2 500–10 000 km | 82 % | 73 % |  |  |
-| Over 10 000 km | 75 % | 63 % |  |  |
-| Tilfelle 3a | 1–500 km | 94 % | 91 % |  |
-| 500–2 500 km | 94 % | 92 % |  |  |
-| 2 500–10 000 km | 92 % | 88 % |  |  |
-| Over 10 000 km | 85 % | 78 % |  |  |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | 〃 Tilfelle 1 | 500–2 500 km | 70 % | 55 % |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | 〃 Tilfelle 1 | 2 500–10 000 km | 67 % | 51 % |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | 〃 Tilfelle 1 | Over 10 000 km | 61 % | 42 % |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | Tilfelle 2a | 1–500 km | 84 % | 76 % |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | 〃 Tilfelle 2a | 500–2 500 km | 84 % | 77 % |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | 〃 Tilfelle 2a | 2 500–10 000 km | 82 % | 73 % |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | 〃 Tilfelle 2a | Over 10 000 km | 75 % | 63 % |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | Tilfelle 3a | 1–500 km | 94 % | 91 % |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | 〃 Tilfelle 3a | 500–2 500 km | 94 % | 92 % |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | 〃 Tilfelle 3a | 2 500–10 000 km | 92 % | 88 % |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri | 〃 Tilfelle 3a | Over 10 000 km | 85 % | 78 % |
 
 \* Tilfelle 1 viser til prosesser der en naturgasskjel brukes til å levere prosessvarme til pelletspressen. Elektrisitet til pelletspressen leveres fra strømnettet. Tilfelle 2a viser til prosesser der en trefliskjel fyrt med treflis som er tørket på forhånd, brukes til å levere prosessvarme. Elektrisitet til pelletspressen leveres fra strømnettet. Tilfelle 3a viser til prosesser der et kogenereringsanlegg fyrt med tre flis som er tørket på forhånd, brukes til å levere elektrisitet og varme til pelletspressen.
 
@@ -1049,20 +1049,20 @@ Med hensyn til beregningen nevnt i nr. 3, når det gjelder flytende biobrensel s
 
 | *System for produksjon av biomassebrensel* | *Transportavstand* | *Reduksjon av klimagassutslipp – standardverdi* |  |
 | --- | --- | --- | --- |
-|  | *Varme* | *Elektrisitet* |  |
+| 〃 *System for produksjon av biomassebrensel* |  | *Varme* | *Elektrisitet* |
 | Rester fra jordbruk med tetthet < 0,2 t/m3 [^\*] | 1–500 km | 93 % | 90 % |
-| 500–2 500 km | 86 % | 80 % |  |
-| 2 500–10 000 km | 73 % | 60 % |  |
-| Over 10 000 km | 48 % | 23 % |  |
+| 〃 Rester fra jordbruk med tetthet < 0,2 t/m3 [^\*] | 500–2 500 km | 86 % | 80 % |
+| 〃 Rester fra jordbruk med tetthet < 0,2 t/m3 [^\*] | 2 500–10 000 km | 73 % | 60 % |
+| 〃 Rester fra jordbruk med tetthet < 0,2 t/m3 [^\*] | Over 10 000 km | 48 % | 23 % |
 | Rester fra jordbruk med tetthet > 0,2 t/m3 [^\*\*] | 1–500 km | 93 % | 90 % |
-| 500–2 500 km | 92 % | 87 % |  |
-| 2 500–10 000 km | 85 % | 78 % |  |
-| Over 10 000 km | 74 % | 61 % |  |
+| 〃 Rester fra jordbruk med tetthet > 0,2 t/m3 [^\*\*] | 500–2 500 km | 92 % | 87 % |
+| 〃 Rester fra jordbruk med tetthet > 0,2 t/m3 [^\*\*] | 2 500–10 000 km | 85 % | 78 % |
+| 〃 Rester fra jordbruk med tetthet > 0,2 t/m3 [^\*\*] | Over 10 000 km | 74 % | 61 % |
 | Halmpellets | 1–500 km | 85 % | 78 % |
-| 500–10 000 km | 83 % | 74 % |  |
-| Over 10 000 km | 76 % | 64 % |  |
+| 〃 Halmpellets | 500–10 000 km | 83 % | 74 % |
+| 〃 Halmpellets | Over 10 000 km | 76 % | 64 % |
 | Bagassebriketter | 500–10 000 km | 91 % | 87 % |
-| Over 10 000 km | 85 % | 77 % |  |
+| 〃 Bagassebriketter | Over 10 000 km | 85 % | 77 % |
 | Palmekjernemel | Over 10 000 km | 11 % | -33 % |
 | Palmekjernemel (uten CH4-utslipp fra oljemøllen) | Over 10 000 km | 42 % | 14 % |
 
@@ -1075,23 +1075,23 @@ Med hensyn til beregningen nevnt i nr. 3, når det gjelder flytende biobrensel s
 | *System for produksjon av biogass* |  | *Teknologiske muligheter* | *Reduksjon av klimagassutslipp – standardverdi* |
 | --- | --- | --- | --- |
 | Bløtgjødsel[^1] | Tilfelle 1 | Åpen lagring av biorester[^2] | 94 % |
-| Lukket lagring av biorester[^3] | 240 % |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 85 % |  |
-| Lukket lagring av biorester | 219 % |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 86 % |  |
-| Lukket lagring av biorester | 235 % |  |  |
+| 〃 Bløtgjødsel[^1] | 〃 Tilfelle 1 | Lukket lagring av biorester[^3] | 240 % |
+| 〃 Bløtgjødsel[^1] | Tilfelle 2 | Åpen lagring av biorester | 85 % |
+| 〃 Bløtgjødsel[^1] | 〃 Tilfelle 2 | Lukket lagring av biorester | 219 % |
+| 〃 Bløtgjødsel[^1] | Tilfelle 3 | Åpen lagring av biorester | 86 % |
+| 〃 Bløtgjødsel[^1] | 〃 Tilfelle 3 | Lukket lagring av biorester | 235 % |
 | Mais, hele planten[^4] | Tilfelle 1 | Åpen lagring av biorester | 21 % |
-| Lukket lagring av biorester | 53 % |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 18 % |  |
-| Lukket lagring av biorester | 47 % |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 10 % |  |
-| Lukket lagring av biorester | 43 % |  |  |
+| 〃 Mais, hele planten[^4] | 〃 Tilfelle 1 | Lukket lagring av biorester | 53 % |
+| 〃 Mais, hele planten[^4] | Tilfelle 2 | Åpen lagring av biorester | 18 % |
+| 〃 Mais, hele planten[^4] | 〃 Tilfelle 2 | Lukket lagring av biorester | 47 % |
+| 〃 Mais, hele planten[^4] | Tilfelle 3 | Åpen lagring av biorester | 10 % |
+| 〃 Mais, hele planten[^4] | 〃 Tilfelle 3 | Lukket lagring av biorester | 43 % |
 | Bioavfall | Tilfelle 1 | Åpen lagring av biorester | 26 % |
-| Lukket lagring av biorester | 78 % |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 21 % |  |
-| Lukket lagring av biorester | 68 % |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 14 % |  |
-| Lukket lagring av biorester | 66 % |  |  |
+| 〃 Bioavfall | 〃 Tilfelle 1 | Lukket lagring av biorester | 78 % |
+| 〃 Bioavfall | Tilfelle 2 | Åpen lagring av biorester | 21 % |
+| 〃 Bioavfall | 〃 Tilfelle 2 | Lukket lagring av biorester | 68 % |
+| 〃 Bioavfall | Tilfelle 3 | Åpen lagring av biorester | 14 % |
+| 〃 Bioavfall | 〃 Tilfelle 3 | Lukket lagring av biorester | 66 % |
 
 \* Tilfelle 1 viser til prosesser der elektrisitet og varme som kreves i prosessen, leveres av motoren i kogenereringsanlegget. Tilfelle 2 viser til prosesser der elektrisiteten som kreves i prosessen, tas fra strømnettet, og prosessvarmen leveres av motoren i kogenereringsanlegget. I noen medlemsstater kan ikke operatørene kreve støtte til bruttoproduksjon og tilfelle 1 er den mest sannsynlige konfigurasjonen. Tilfelle 3 viser til prosesser der elektrisiteten som kreves i prosessen, tas fra strømnettet, og prosessvarmen leveres av en biogasskjel. Dette tilfellet gjelder for noen anlegg der motoren i kogenereringsanlegget ikke er på stedet og biogassen selges (men ikke oppgraderes til biometan).
 
@@ -1108,40 +1108,40 @@ Med hensyn til beregningen nevnt i nr. 3, når det gjelder flytende biobrensel s
 | *System for produksjon av biogass* |  | *Teknologiske muligheter* | *Reduksjon av klimagassutslipp – standardverdi* |
 | --- | --- | --- | --- |
 | Husdyrgjødsel – mais<br>80 %–20 % | Tilfelle 1 | Åpen lagring av biorester | 45 % |
-| Lukket lagring av biorester | 114 % |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 40 % |  |
-| Lukket lagring av biorester | 103 % |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 35 % |  |
-| Lukket lagring av biorester | 106 % |  |  |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | 〃 Tilfelle 1 | Lukket lagring av biorester | 114 % |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | Tilfelle 2 | Åpen lagring av biorester | 40 % |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | 〃 Tilfelle 2 | Lukket lagring av biorester | 103 % |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | Tilfelle 3 | Åpen lagring av biorester | 35 % |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | 〃 Tilfelle 3 | Lukket lagring av biorester | 106 % |
 | Husdyrgjødsel – mais<br>70 %–30 % | Tilfelle 1 | Åpen lagring av biorester | 37 % |
-| Lukket lagring av biorester | 94 % |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 32 % |  |
-| Lukket lagring av biorester | 85 % |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 27 % |  |
-| Lukket lagring av biorester | 85 % |  |  |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | 〃 Tilfelle 1 | Lukket lagring av biorester | 94 % |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | Tilfelle 2 | Åpen lagring av biorester | 32 % |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | 〃 Tilfelle 2 | Lukket lagring av biorester | 85 % |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | Tilfelle 3 | Åpen lagring av biorester | 27 % |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | 〃 Tilfelle 3 | Lukket lagring av biorester | 85 % |
 | Husdyrgjødsel – mais<br>60 %–40 % | Tilfelle 1 | Åpen lagring av biorester | 32 % |
-| Lukket lagring av biorester | 82 % |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 28 % |  |
-| Lukket lagring av biorester | 73 % |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 22 % |  |
-| Lukket lagring av biorester | 72 % |  |  |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | 〃 Tilfelle 1 | Lukket lagring av biorester | 82 % |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | Tilfelle 2 | Åpen lagring av biorester | 28 % |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | 〃 Tilfelle 2 | Lukket lagring av biorester | 73 % |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | Tilfelle 3 | Åpen lagring av biorester | 22 % |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | 〃 Tilfelle 3 | Lukket lagring av biorester | 72 % |
 
 *Biometan til transport[^\*]*
 
 | *System for produksjon av biometan* | *Teknologiske muligheter* | *Reduksjon av klimagassutslipp – standardverdi* |
 | --- | --- | --- |
 | Bløtgjødsel | Åpen lagring av biorester, ingen forbrenning av avgasser | 72 % |
-| Åpen lagring av biorester, forbrenning av avgasser | 94 % |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 179 % |  |
-| Lukket lagring av biorester, forbrenning av avgasser | 202 % |  |
+| 〃 Bløtgjødsel | Åpen lagring av biorester, forbrenning av avgasser | 94 % |
+| 〃 Bløtgjødsel | Lukket lagring av biorester, ingen forbrenning av avgasser | 179 % |
+| 〃 Bløtgjødsel | Lukket lagring av biorester, forbrenning av avgasser | 202 % |
 | Mais, hele planten | Åpen lagring av biorester, ingen forbrenning av avgasser | 17 % |
-| Åpen lagring av biorester, forbrenning av avgasser | 39 % |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 41 % |  |
-| Lukket lagring av biorester, forbrenning av avgasser | 63 % |  |
+| 〃 Mais, hele planten | Åpen lagring av biorester, forbrenning av avgasser | 39 % |
+| 〃 Mais, hele planten | Lukket lagring av biorester, ingen forbrenning av avgasser | 41 % |
+| 〃 Mais, hele planten | Lukket lagring av biorester, forbrenning av avgasser | 63 % |
 | Bioavfall | Åpen lagring av biorester, ingen forbrenning av avgasser | 20 % |
-| Åpen lagring av biorester, forbrenning av avgasser | 42 % |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 58 % |  |
-| Lukket lagring av biorester, forbrenning av avgasser | 80 % |  |
+| 〃 Bioavfall | Åpen lagring av biorester, forbrenning av avgasser | 42 % |
+| 〃 Bioavfall | Lukket lagring av biorester, ingen forbrenning av avgasser | 58 % |
+| 〃 Bioavfall | Lukket lagring av biorester, forbrenning av avgasser | 80 % |
 
 \* Reduksjonen av klimagassutslipp for biometan viser bare til komprimert biometan i forhold til det fossile brenslet for transport som det sammenlignes med, på 94 g CO2eq/MJ.
 
@@ -1150,17 +1150,17 @@ Med hensyn til beregningen nevnt i nr. 3, når det gjelder flytende biobrensel s
 | *System for produksjon av biometan* | *Teknologiske muligheter* | *Reduksjon av klimagassutslipp – standardverdi* |
 | --- | --- | --- |
 | Husdyrgjødsel – mais<br>80 %–20 % | Åpen lagring av biorester, ingen forbrenning av avgasser[^1] | 35 % |
-| Åpen lagring av biorester, forbrenning av avgasser[^2] | 57 % |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 86 % |  |
-| Lukket lagring av biorester, forbrenning av avgasser | 108 % |  |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | Åpen lagring av biorester, forbrenning av avgasser[^2] | 57 % |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | Lukket lagring av biorester, ingen forbrenning av avgasser | 86 % |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | Lukket lagring av biorester, forbrenning av avgasser | 108 % |
 | Husdyrgjødsel – mais<br>70 %–30 % | Åpen lagring av biorester, ingen forbrenning av avgasser | 29 % |
-| Åpen lagring av biorester, forbrenning av avgasser | 51 % |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 71 % |  |
-| Lukket lagring av biorester, forbrenning av avgasser | 94 % |  |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | Åpen lagring av biorester, forbrenning av avgasser | 51 % |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | Lukket lagring av biorester, ingen forbrenning av avgasser | 71 % |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | Lukket lagring av biorester, forbrenning av avgasser | 94 % |
 | Husdyrgjødsel – mais<br>60 %–40 % | Åpen lagring av biorester, ingen forbrenning av avgasser | 25 % |
-| Åpen lagring av biorester, forbrenning av avgasser | 48 % |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 62 % |  |
-| Lukket lagring av biorester, forbrenning av avgasser | 84 % |  |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | Åpen lagring av biorester, forbrenning av avgasser | 48 % |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | Lukket lagring av biorester, ingen forbrenning av avgasser | 62 % |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | Lukket lagring av biorester, forbrenning av avgasser | 84 % |
 
 \* Reduksjonen av klimagassutslipp for biometan viser bare til komprimert biometan i forhold til det fossile brenslet for transport som det sammenlignes med, på 94 g CO2eq/MJ.
 
@@ -1429,26 +1429,26 @@ Med hensyn til beregningen nevnt i nr. 3, når det gjelder fast og gassformig bi
 | --- | --- | --- | --- | --- | --- |
 |  |  | *Dyrking* | *Foredling* | *Transport* | *Andre utslipp enn CO2 fra bruk av brenslet* |
 | Treflis fra rester fra skogbruk | 1–500 km | 0,0 | 1,9 | 3,6 | 0,5 |
-| 500–2 500 km | 0,0 | 1,9 | 6,2 | 0,5 |  |
-| 2 500–10 000 km | 0,0 | 1,9 | 12,6 | 0,5 |  |
-| Over 10 000 km | 0,0 | 1,9 | 24,6 | 0,5 |  |
+| 〃 Treflis fra rester fra skogbruk | 500–2 500 km | 0,0 | 1,9 | 6,2 | 0,5 |
+| 〃 Treflis fra rester fra skogbruk | 2 500–10 000 km | 0,0 | 1,9 | 12,6 | 0,5 |
+| 〃 Treflis fra rester fra skogbruk | Over 10 000 km | 0,0 | 1,9 | 24,6 | 0,5 |
 | Treflis fra skog med kort omløpstid (eukalyptus) | 2 500–10 000 km | 4,4 | 0,0 | 13,2 | 0,5 |
 | Treflis fra skog med kort omløpstid (poppel – med gjødsel) | 1–500 km | 3,9 | 0,0 | 4,2 | 0,5 |
-| 500–2 500 km | 3,9 | 0,0 | 6,8 | 0,5 |  |
-| 2 500–10 000 km | 3,9 | 0,0 | 13,2 | 0,5 |  |
-| Over 10 000 km | 3,9 | 0,0 | 25,2 | 0,5 |  |
+| 〃 Treflis fra skog med kort omløpstid (poppel – med gjødsel) | 500–2 500 km | 3,9 | 0,0 | 6,8 | 0,5 |
+| 〃 Treflis fra skog med kort omløpstid (poppel – med gjødsel) | 2 500–10 000 km | 3,9 | 0,0 | 13,2 | 0,5 |
+| 〃 Treflis fra skog med kort omløpstid (poppel – med gjødsel) | Over 10 000 km | 3,9 | 0,0 | 25,2 | 0,5 |
 | Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | 1–500 km | 2,2 | 0,0 | 4,2 | 0,5 |
-| 500–2 500 km | 2,2 | 0,0 | 6,8 | 0,5 |  |
-| 2 500–10 000 km | 2,2 | 0,0 | 13,2 | 0,5 |  |
-| Over 10 000 km | 2,2 | 0,0 | 25,2 | 0,5 |  |
+| 〃 Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | 500–2 500 km | 2,2 | 0,0 | 6,8 | 0,5 |
+| 〃 Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | 2 500–10 000 km | 2,2 | 0,0 | 13,2 | 0,5 |
+| 〃 Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | Over 10 000 km | 2,2 | 0,0 | 25,2 | 0,5 |
 | Treflis fra stammeved | 1–500 km | 1,1 | 0,4 | 3,6 | 0,5 |
-| 500–2 500 km | 1,1 | 0,4 | 6,2 | 0,5 |  |
-| 2 500–10 000 km | 1,1 | 0,4 | 12,6 | 0,5 |  |
-| Over 10 000 km | 1,1 | 0,4 | 24,6 | 0,5 |  |
+| 〃 Treflis fra stammeved | 500–2 500 km | 1,1 | 0,4 | 6,2 | 0,5 |
+| 〃 Treflis fra stammeved | 2 500–10 000 km | 1,1 | 0,4 | 12,6 | 0,5 |
+| 〃 Treflis fra stammeved | Over 10 000 km | 1,1 | 0,4 | 24,6 | 0,5 |
 | Treflis fra rester fra treforedlingsindustri | 1–500 km | 0,0 | 0,4 | 3,6 | 0,5 |
-| 500–2 500 km | 0,0 | 0,4 | 6,2 | 0,5 |  |
-| 2 500–10 000 km | 0,0 | 0,4 | 12,6 | 0,5 |  |
-| Over 10 000 km | 0,0 | 0,4 | 24,6 | 0,5 |  |
+| 〃 Treflis fra rester fra treforedlingsindustri | 500–2 500 km | 0,0 | 0,4 | 6,2 | 0,5 |
+| 〃 Treflis fra rester fra treforedlingsindustri | 2 500–10 000 km | 0,0 | 0,4 | 12,6 | 0,5 |
+| 〃 Treflis fra rester fra treforedlingsindustri | Over 10 000 km | 0,0 | 0,4 | 24,6 | 0,5 |
 
 *Trebriketter eller trepellets*
 
@@ -1456,62 +1456,62 @@ Med hensyn til beregningen nevnt i nr. 3, når det gjelder fast og gassformig bi
 | --- | --- | --- | --- | --- | --- |
 |  |  | *Dyrking* | *Foredling* | *Transport og distribusjon* | *Andre utslipp enn CO2 fra bruk av brenslet* |
 | Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 1) | 1–500 km | 0,0 | 30,9 | 3,5 | 0,3 |
-| 500–2 500 km | 0,0 | 30,9 | 3,3 | 0,3 |  |
-| 2 500–10 000 km | 0,0 | 30,9 | 5,2 | 0,3 |  |
-| Over 10 000 km | 0,0 | 30,9 | 9,5 | 0,3 |  |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 1) | 500–2 500 km | 0,0 | 30,9 | 3,3 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 1) | 2 500–10 000 km | 0,0 | 30,9 | 5,2 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 1) | Over 10 000 km | 0,0 | 30,9 | 9,5 | 0,3 |
 | Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 2a) | 1–500 km | 0,0 | 15,0 | 3,6 | 0,3 |
-| 500–2 500 km | 0,0 | 15,0 | 3,5 | 0,3 |  |
-| 2 500–10 000 km | 0,0 | 15,0 | 5,3 | 0,3 |  |
-| Over 10 000 km | 0,0 | 15,0 | 9,8 | 0,3 |  |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 2a) | 500–2 500 km | 0,0 | 15,0 | 3,5 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 2a) | 2 500–10 000 km | 0,0 | 15,0 | 5,3 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 2a) | Over 10 000 km | 0,0 | 15,0 | 9,8 | 0,3 |
 | Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 3a) | 1–500 km | 0,0 | 2,8 | 3,6 | 0,3 |
-| 500–2 500 km | 0,0 | 2,8 | 3,5 | 0,3 |  |
-| 2 500–10 000 km | 0,0 | 2,8 | 5,3 | 0,3 |  |
-| Over 10 000 km | 0,0 | 2,8 | 9,8 | 0,3 |  |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 3a) | 500–2 500 km | 0,0 | 2,8 | 3,5 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 3a) | 2 500–10 000 km | 0,0 | 2,8 | 5,3 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 3a) | Over 10 000 km | 0,0 | 2,8 | 9,8 | 0,3 |
 | Trebriketter fra skog med kort omløpstid (eukalyptus – tilfelle1) | 2 500–10 000 km | 3,9 | 29,4 | 5,2 | 0,3 |
 | Trebriketter fra skog med kort omløpstid (eukalyptus – tilfelle 2a) | 2 500–10 000 km | 5,0 | 12,7 | 5,3 | 0,3 |
 | Trebriketter fra fra skog med kort omløpstid (eukalyptus – tilfelle 3a) | 2 500–10 000 km | 5,3 | 0,4 | 5,3 | 0,3 |
 | Trebriketter fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 1) | 1–500 km | 3,4 | 29,4 | 3,5 | 0,3 |
-| 500–10 000 km | 3,4 | 29,4 | 5,2 | 0,3 |  |
-| Over 10 000 km | 3,4 | 29,4 | 9,5 | 0,3 |  |
+| 〃 Trebriketter fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 1) | 500–10 000 km | 3,4 | 29,4 | 5,2 | 0,3 |
+| 〃 Trebriketter fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 1) | Over 10 000 km | 3,4 | 29,4 | 9,5 | 0,3 |
 | Trebriketter fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 2a) | 1–500 km | 4,4 | 12,7 | 3,6 | 0,3 |
-| 500–10 000 km | 4,4 | 12,7 | 5,3 | 0,3 |  |
-| Over 10 000 km | 4,4 | 12,7 | 9,8 | 0,3 |  |
+| 〃 Trebriketter fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 2a) | 500–10 000 km | 4,4 | 12,7 | 5,3 | 0,3 |
+| 〃 Trebriketter fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 2a) | Over 10 000 km | 4,4 | 12,7 | 9,8 | 0,3 |
 | Trebriketter fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 3a) | 1–500 km | 4,6 | 0,4 | 3,6 | 0,3 |
-| 500–10 000 km | 4,6 | 0,4 | 5,3 | 0,3 |  |
-| Over 10 000 km | 4,6 | 0,4 | 9,8 | 0,3 |  |
+| 〃 Trebriketter fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 3a) | 500–10 000 km | 4,6 | 0,4 | 5,3 | 0,3 |
+| 〃 Trebriketter fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 3a) | Over 10 000 km | 4,6 | 0,4 | 9,8 | 0,3 |
 | Trebriketter fra fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 1) | 1–500 km | 2,0 | 29,4 | 3,5 | 0,3 |
-| 500–2 500 km | 2,0 | 29,4 | 5,2 | 0,3 |  |
-| 2 500–10 000 km | 2,0 | 29,4 | 9,5 | 0,3 |  |
+| 〃 Trebriketter fra fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 1) | 500–2 500 km | 2,0 | 29,4 | 5,2 | 0,3 |
+| 〃 Trebriketter fra fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 1) | 2 500–10 000 km | 2,0 | 29,4 | 9,5 | 0,3 |
 | Trebriketter fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 2a) | 1–500 km | 2,5 | 12,7 | 3,6 | 0,3 |
-| 500–10 000 km | 2,5 | 12,7 | 5,3 | 0,3 |  |
-| Over 10 000 km | 2,5 | 12,7 | 9,8 | 0,3 |  |
+| 〃 Trebriketter fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 2a) | 500–10 000 km | 2,5 | 12,7 | 5,3 | 0,3 |
+| 〃 Trebriketter fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 2a) | Over 10 000 km | 2,5 | 12,7 | 9,8 | 0,3 |
 | Trebriketter fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 3a) | 1–500 km | 2,6 | 0,4 | 3,6 | 0,3 |
-| 500–10 000 km | 2,6 | 0,4 | 5,3 | 0,3 |  |
-| Over 10 000 km | 2,6 | 0,4 | 9,8 | 0,3 |  |
+| 〃 Trebriketter fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 3a) | 500–10 000 km | 2,6 | 0,4 | 5,3 | 0,3 |
+| 〃 Trebriketter fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 3a) | Over 10 000 km | 2,6 | 0,4 | 9,8 | 0,3 |
 | Trebriketter eller trepellets fra stammeved (tilfelle 1) | 1–500 km | 1,1 | 29,8 | 3,5 | 0,3 |
-| 500–2 500 km | 1,1 | 29,8 | 3,3 | 0,3 |  |
-| 2 500–10 000 km | 1,1 | 29,8 | 5,2 | 0,3 |  |
-| Over 10 000 km | 1,1 | 29,8 | 9,5 | 0,3 |  |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 1) | 500–2 500 km | 1,1 | 29,8 | 3,3 | 0,3 |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 1) | 2 500–10 000 km | 1,1 | 29,8 | 5,2 | 0,3 |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 1) | Over 10 000 km | 1,1 | 29,8 | 9,5 | 0,3 |
 | Trebriketter eller trepellets fra stammeved (tilfelle 2a) | 1–500 km | 1,4 | 13,2 | 3,6 | 0,3 |
-| 500–2 500 km | 1,4 | 13,2 | 3,5 | 0,3 |  |
-| 2 500–10 000 km | 1,4 | 13,2 | 5,3 | 0,3 |  |
-| Over 10 000 km | 1,4 | 13,2 | 9,8 | 0,3 |  |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 2a) | 500–2 500 km | 1,4 | 13,2 | 3,5 | 0,3 |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 2a) | 2 500–10 000 km | 1,4 | 13,2 | 5,3 | 0,3 |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 2a) | Over 10 000 km | 1,4 | 13,2 | 9,8 | 0,3 |
 | Trebriketter eller trepellets fra stammeved (tilfelle 3a) | 1–500 km | 1,4 | 0,9 | 3,6 | 0,3 |
-| 500–2 500 km | 1,4 | 0,9 | 3,5 | 0,3 |  |
-| 2 500–10 000 km | 1,4 | 0,9 | 5,3 | 0,3 |  |
-| Over 10 000 km | 1,4 | 0,9 | 9,8 | 0,3 |  |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 3a) | 500–2 500 km | 1,4 | 0,9 | 3,5 | 0,3 |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 3a) | 2 500–10 000 km | 1,4 | 0,9 | 5,3 | 0,3 |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 3a) | Over 10 000 km | 1,4 | 0,9 | 9,8 | 0,3 |
 | Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 1) | 1–500 km | 0,0 | 17,2 | 3,3 | 0,3 |
-| 500–2 500 km | 0,0 | 17,2 | 3,2 | 0,3 |  |
-| 2 500–10 000 km | 0,0 | 17,2 | 5,0 | 0,3 |  |
-| Over 10 000 km | 0,0 | 17,2 | 9,2 | 0,3 |  |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 1) | 500–2 500 km | 0,0 | 17,2 | 3,2 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 1) | 2 500–10 000 km | 0,0 | 17,2 | 5,0 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 1) | Over 10 000 km | 0,0 | 17,2 | 9,2 | 0,3 |
 | Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 2a) | 1–500 km | 0,0 | 7,2 | 3,4 | 0,3 |
-| 500–2 500 km | 0,0 | 7,2 | 3,3 | 0,3 |  |
-| 2 500–10 000 km | 0,0 | 7,2 | 5,1 | 0,3 |  |
-| Over 10 000 km | 0,0 | 7,2 | 9,3 | 0,3 |  |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 2a) | 500–2 500 km | 0,0 | 7,2 | 3,3 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 2a) | 2 500–10 000 km | 0,0 | 7,2 | 5,1 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 2a) | Over 10 000 km | 0,0 | 7,2 | 9,3 | 0,3 |
 | Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 3a) | 1–500 km | 0,0 | 0,3 | 3,4 | 0,3 |
-| 500–2 500 km | 0,0 | 0,3 | 3,3 | 0,3 |  |
-| 2 500–10 000 km | 0,0 | 0,3 | 5,1 | 0,3 |  |
-| Over 10 000 km | 0,0 | 0,3 | 9,3 | 0,3 |  |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 3a) | 500–2 500 km | 0,0 | 0,3 | 3,3 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 3a) | 2 500–10 000 km | 0,0 | 0,3 | 5,1 | 0,3 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 3a) | Over 10 000 km | 0,0 | 0,3 | 9,3 | 0,3 |
 
 *Jordbruksprosesser*
 
@@ -1519,18 +1519,18 @@ Med hensyn til beregningen nevnt i nr. 3, når det gjelder fast og gassformig bi
 | --- | --- | --- | --- | --- | --- |
 |  |  | *Dyrking* | *Foredling* | *Transport og distribusjon* | *Andre utslipp enn CO2 fra bruk av brenslet* |
 | Rester fra jordbruk med tetthet < 0,2 t/m3 | 1–500 km | 0,0 | 1,1 | 3,1 | 0,3 |
-| 500–2 500 km | 0,0 | 1,1 | 7,8 | 0,3 |  |
-| 2 500–10 000 km | 0,0 | 1,1 | 17,0 | 0,3 |  |
-| Over 10 000 km | 0,0 | 1,1 | 34,0 | 0,3 |  |
+| 〃 Rester fra jordbruk med tetthet < 0,2 t/m3 | 500–2 500 km | 0,0 | 1,1 | 7,8 | 0,3 |
+| 〃 Rester fra jordbruk med tetthet < 0,2 t/m3 | 2 500–10 000 km | 0,0 | 1,1 | 17,0 | 0,3 |
+| 〃 Rester fra jordbruk med tetthet < 0,2 t/m3 | Over 10 000 km | 0,0 | 1,1 | 34,0 | 0,3 |
 | Rester fra jordbruk med tetthet > 0,2 t/m3 | 1–500 km | 0,0 | 1,1 | 3,1 | 0,3 |
-| 500–2 500 km | 0,0 | 1,1 | 4,4 | 0,3 |  |
-| 2 500–10 000 km | 0,0 | 1,1 | 8,5 | 0,3 |  |
-| Over 10 000 km | 0,0 | 1,1 | 16,3 | 0,3 |  |
+| 〃 Rester fra jordbruk med tetthet > 0,2 t/m3 | 500–2 500 km | 0,0 | 1,1 | 4,4 | 0,3 |
+| 〃 Rester fra jordbruk med tetthet > 0,2 t/m3 | 2 500–10 000 km | 0,0 | 1,1 | 8,5 | 0,3 |
+| 〃 Rester fra jordbruk med tetthet > 0,2 t/m3 | Over 10 000 km | 0,0 | 1,1 | 16,3 | 0,3 |
 | Halmpellets | 1–500 km | 0,0 | 6,0 | 3,6 | 0,3 |
-| 500–10 000 km | 0,0 | 6,0 | 5,5 | 0,3 |  |
-| Over 10 000 km | 0,0 | 6,0 | 10,0 | 0,3 |  |
+| 〃 Halmpellets | 500–10 000 km | 0,0 | 6,0 | 5,5 | 0,3 |
+| 〃 Halmpellets | Over 10 000 km | 0,0 | 6,0 | 10,0 | 0,3 |
 | Bagassebriketter | 500–10 000 km | 0,0 | 0,4 | 5,2 | 0,5 |
-| Over 10 000 km | 0,0 | 0,4 | 9,5 | 0,5 |  |
+| 〃 Bagassebriketter | Over 10 000 km | 0,0 | 0,4 | 9,5 | 0,5 |
 | Palmekjernemel | Over 10 000 km | 21,6 | 25,4 | 13,5 | 0,3 |
 | Palmekjernemel (uten CH4 utslipp fra oljemøllen) | Over 10 000 km | 21,6 | 4,2 | 13,5 | 0,3 |
 
@@ -1538,25 +1538,25 @@ Med hensyn til beregningen nevnt i nr. 3, når det gjelder fast og gassformig bi
 
 | *System for produksjon av biomassebrensel* |  | *Teknologi* | *Standardverdi [g CO2eq/MJ]* |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Dyrking* | *Foredling* | *Andre utslipp enn CO2 fra bruk av brenslet* | *Transport* | *Gjødselverdi* |  |  |  |
+| 〃 *System for produksjon av biomassebrensel* |  | 〃 *Teknologi* | *Dyrking* | *Foredling* | *Andre utslipp enn CO2 fra bruk av brenslet* | *Transport* | *Gjødselverdi* |
 | Bløtgjødsel[^1] | Tilfelle 1 | Åpen lagring av biorester | 0,0 | 97,4 | 12,5 | 0,8 | – 107,3 |
-| Lukket lagring av biorester | 0,0 | 0,0 | 12,5 | 0,8 | – 97,6 |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 0,0 | 103,7 | 12,5 | 0,8 | – 107,3 |  |
-| Lukket lagring av biorester | 0,0 | 5,9 | 12,5 | 0,8 | – 97,6 |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 0,0 | 116,4 | 12,5 | 0,9 | – 120,7 |  |
-| Lukket lagring av biorester | 0,0 | 6,4 | 12,5 | 0,8 | – 108,5 |  |  |
+| 〃 Bløtgjødsel[^1] | 〃 Tilfelle 1 | Lukket lagring av biorester | 0,0 | 0,0 | 12,5 | 0,8 | – 97,6 |
+| 〃 Bløtgjødsel[^1] | Tilfelle 2 | Åpen lagring av biorester | 0,0 | 103,7 | 12,5 | 0,8 | – 107,3 |
+| 〃 Bløtgjødsel[^1] | 〃 Tilfelle 2 | Lukket lagring av biorester | 0,0 | 5,9 | 12,5 | 0,8 | – 97,6 |
+| 〃 Bløtgjødsel[^1] | Tilfelle 3 | Åpen lagring av biorester | 0,0 | 116,4 | 12,5 | 0,9 | – 120,7 |
+| 〃 Bløtgjødsel[^1] | 〃 Tilfelle 3 | Lukket lagring av biorester | 0,0 | 6,4 | 12,5 | 0,8 | – 108,5 |
 | Mais, hele planten[^2] | Tilfelle 1 | Åpen lagring av biorester | 15,6 | 18,9 | 12,5 | 0,0 | – |
-| Lukket lagring av biorester | 15,2 | 0,0 | 12,5 | 0,0 | – |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 15,6 | 26,3 | 12,5 | 0,0 | – |  |
-| Lukket lagring av biorester | 15,2 | 7,2 | 12,5 | 0,0 | – |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 17,5 | 29,3 | 12,5 | 0,0 | – |  |
-| Lukket lagring av biorester | 17,1 | 7,9 | 12,5 | 0,0 | – |  |  |
+| 〃 Mais, hele planten[^2] | 〃 Tilfelle 1 | Lukket lagring av biorester | 15,2 | 0,0 | 12,5 | 0,0 | – |
+| 〃 Mais, hele planten[^2] | Tilfelle 2 | Åpen lagring av biorester | 15,6 | 26,3 | 12,5 | 0,0 | – |
+| 〃 Mais, hele planten[^2] | 〃 Tilfelle 2 | Lukket lagring av biorester | 15,2 | 7,2 | 12,5 | 0,0 | – |
+| 〃 Mais, hele planten[^2] | Tilfelle 3 | Åpen lagring av biorester | 17,5 | 29,3 | 12,5 | 0,0 | – |
+| 〃 Mais, hele planten[^2] | 〃 Tilfelle 3 | Lukket lagring av biorester | 17,1 | 7,9 | 12,5 | 0,0 | – |
 | Bioavfall | Tilfelle 1 | Åpen lagring av biorester | 0,0 | 30,6 | 12,5 | 0,5 | – |
-| Lukket lagring av biorester | 0,0 | 0,0 | 12,5 | 0,5 | – |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 0,0 | 39,0 | 12,5 | 0,5 | – |  |
-| Lukket lagring av biorester | 0,0 | 8,3 | 12,5 | 0,5 | – |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 0,0 | 43,7 | 12,5 | 0,5 | – |  |
-| Lukket lagring av biorester | 0,0 | 9,1 | 12,5 | 0,5 | – |  |  |
+| 〃 Bioavfall | 〃 Tilfelle 1 | Lukket lagring av biorester | 0,0 | 0,0 | 12,5 | 0,5 | – |
+| 〃 Bioavfall | Tilfelle 2 | Åpen lagring av biorester | 0,0 | 39,0 | 12,5 | 0,5 | – |
+| 〃 Bioavfall | 〃 Tilfelle 2 | Lukket lagring av biorester | 0,0 | 8,3 | 12,5 | 0,5 | – |
+| 〃 Bioavfall | Tilfelle 3 | Åpen lagring av biorester | 0,0 | 43,7 | 12,5 | 0,5 | – |
+| 〃 Bioavfall | 〃 Tilfelle 3 | Lukket lagring av biorester | 0,0 | 9,1 | 12,5 | 0,5 | – |
 
 1 Verdiene for produksjon av biogass fra husdyrgjødsel omfatter negative utslipp for de reduserte utslippene som følge av håndtering av ubearbeidet gjødsel. Verdien for esca er lik – 45 g CO2eq/MJ husdyrgjødsel brukt i anaerob nedbryting.
 
@@ -1566,102 +1566,102 @@ Med hensyn til beregningen nevnt i nr. 3, når det gjelder fast og gassformig bi
 
 | *System for produksjon av biometan* | *Teknologiske muligheter* |  | *STANDARDVERDI [g CO2eq/MJ]* |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Dyrking* | *Foredling* | *Oppgradering* | *Transport* | *Kompresjon på fyllestasjonen* | *Gjødselverdi* |  |  |  |
+| 〃 *System for produksjon av biometan* | 〃 *Teknologiske muligheter* |  | *Dyrking* | *Foredling* | *Oppgradering* | *Transport* | *Kompresjon på fyllestasjonen* | *Gjødselverdi* |
 | Bløt gjødsel | Åpen lagring av biorester | Ingen forbrenning av avgasser | 0,0 | 117,9 | 27,3 | 1,0 | 4,6 | – 124,4 |
-| Forbrenning av avgasser | 0,0 | 117,9 | 6,3 | 1,0 | 4,6 | – 124,4 |  |  |
-| Lukket lagring av biorester | Ingen forbrenning av avgasser | 0,0 | 4,4 | 27,3 | 0,9 | 4,6 | – 111,9 |  |
-| Forbrenning av avgasser | 0,0 | 4,4 | 6,3 | 0,9 | 4,6 | – 111,9 |  |  |
+| 〃 Bløt gjødsel | 〃 Åpen lagring av biorester | Forbrenning av avgasser | 0,0 | 117,9 | 6,3 | 1,0 | 4,6 | – 124,4 |
+| 〃 Bløt gjødsel | Lukket lagring av biorester | Ingen forbrenning av avgasser | 0,0 | 4,4 | 27,3 | 0,9 | 4,6 | – 111,9 |
+| 〃 Bløt gjødsel | 〃 Lukket lagring av biorester | Forbrenning av avgasser | 0,0 | 4,4 | 6,3 | 0,9 | 4,6 | – 111,9 |
 | Mais, hele planten | Åpen lagring av biorester | Ingen forbrenning av avgasser | 18,1 | 28,1 | 27,3 | 0,0 | 4,6 | – |
-| Forbrenning av avgasser | 18,1 | 28,1 | 6,3 | 0,0 | 4,6 | – |  |  |
-| Lukket lagring av biorester | Ingen forbrenning av avgasser | 17,6 | 6,0 | 27,3 | 0,0 | 4,6 | – |  |
-| Forbrenning av avgasser | 17,6 | 6,0 | 6,3 | 0,0 | 4,6 | – |  |  |
+| 〃 Mais, hele planten | 〃 Åpen lagring av biorester | Forbrenning av avgasser | 18,1 | 28,1 | 6,3 | 0,0 | 4,6 | – |
+| 〃 Mais, hele planten | Lukket lagring av biorester | Ingen forbrenning av avgasser | 17,6 | 6,0 | 27,3 | 0,0 | 4,6 | – |
+| 〃 Mais, hele planten | 〃 Lukket lagring av biorester | Forbrenning av avgasser | 17,6 | 6,0 | 6,3 | 0,0 | 4,6 | – |
 | Bioavfall | Åpen lagring av biorester | Ingen forbrenning av avgasser | 0,0 | 42,8 | 27,3 | 0,6 | 4,6 | – |
-| Forbrenning av avgasser | 0,0 | 42,8 | 6,3 | 0,6 | 4,6 | – |  |  |
-| Lukket lagring av biorester | Ingen forbrenning av avgasser | 0,0 | 7,2 | 27,3 | 0,5 | 4,6 | – |  |
-| Forbrenning av avgasser | 0,0 | 7,2 | 6,3 | 0,5 | 4,6 | – |  |  |
+| 〃 Bioavfall | 〃 Åpen lagring av biorester | Forbrenning av avgasser | 0,0 | 42,8 | 6,3 | 0,6 | 4,6 | – |
+| 〃 Bioavfall | Lukket lagring av biorester | Ingen forbrenning av avgasser | 0,0 | 7,2 | 27,3 | 0,5 | 4,6 | – |
+| 〃 Bioavfall | 〃 Lukket lagring av biorester | Forbrenning av avgasser | 0,0 | 7,2 | 6,3 | 0,5 | 4,6 | – |
 
 ### D. Samlede standardverdier for prosesser for biomassebrensel
 
 | *System for produksjon av biomassebrensel* | *Transportavstand* | *Klimagassutslipp – standardverdi (g CO2eq/MJ)* |
 | --- | --- | --- |
 | Treflis fra rester fra skogbruk | 1–500 km | 6 |
-| 500–2 500 km | 9 |  |
-| 2 500–10 000 km | 15 |  |
-| Over 10 000 km | 27 |  |
+| 〃 Treflis fra rester fra skogbruk | 500–2 500 km | 9 |
+| 〃 Treflis fra rester fra skogbruk | 2 500–10 000 km | 15 |
+| 〃 Treflis fra rester fra skogbruk | Over 10 000 km | 27 |
 | Treflis fra skog med kort omløpstid (eukalyptus) | 2 500–10 000 km | 18 |
 | Treflis fra skog med kort omløpstid (poppel – med gjødsel) | 1–500 km | 9 |
-| 500–2 500 km | 11 |  |
-| 2 500–10 000 km | 18 |  |
-| Over 10 000 km | 30 |  |
+| 〃 Treflis fra skog med kort omløpstid (poppel – med gjødsel) | 500–2 500 km | 11 |
+| 〃 Treflis fra skog med kort omløpstid (poppel – med gjødsel) | 2 500–10 000 km | 18 |
+| 〃 Treflis fra skog med kort omløpstid (poppel – med gjødsel) | Over 10 000 km | 30 |
 | Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | 1–500 km | 7 |
-| 500–2 500 km | 10 |  |
-| 2 500–10 000 km | 16 |  |
-| Over 10 000 km | 28 |  |
+| 〃 Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | 500–2 500 km | 10 |
+| 〃 Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | 2 500–10 000 km | 16 |
+| 〃 Treflis fra skog med kort omløpstid (poppel – uten gjødsel) | Over 10 000 km | 28 |
 | Treflis fra stammeved | 1–500 km | 6 |
-| 500–2 500 km | 8 |  |
-| 2 500–10 000 km | 15 |  |
-| Over 10 000 km | 27 |  |
+| 〃 Treflis fra stammeved | 500–2 500 km | 8 |
+| 〃 Treflis fra stammeved | 2 500–10 000 km | 15 |
+| 〃 Treflis fra stammeved | Over 10 000 km | 27 |
 | Treflis fra rester fra treforedlingsindustri | 1–500 km | 5 |
-| 500–2 500 km | 7 |  |
-| 2 500–10 000 km | 13 |  |
-| Over 10 000 km | 25 |  |
+| 〃 Treflis fra rester fra treforedlingsindustri | 500–2 500 km | 7 |
+| 〃 Treflis fra rester fra treforedlingsindustri | 2 500–10 000 km | 13 |
+| 〃 Treflis fra rester fra treforedlingsindustri | Over 10 000 km | 25 |
 | Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 1) | 1–500 km | 35 |
-| 500–2 500 km | 35 |  |
-| 2 500–10 000 km | 36 |  |
-| Over 10 000 km | 41 |  |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 1) | 500–2 500 km | 35 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 1) | 2 500–10 000 km | 36 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 1) | Over 10 000 km | 41 |
 | Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 2a) | 1–500 km | 19 |
-| 500–2 500 km | 19 |  |
-| 2 500–10 000 km | 21 |  |
-| Over 10 000 km | 25 |  |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 2a) | 500–2 500 km | 19 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 2a) | 2 500–10 000 km | 21 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 2a) | Over 10 000 km | 25 |
 | Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 3a) | 1–500 km | 7 |
-| 500–2 500 km | 7 |  |
-| 2 500–10 000 km | 8 |  |
-| Over 10 000 km | 13 |  |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 3a) | 500–2 500 km | 7 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 3a) | 2 500–10 000 km | 8 |
+| 〃 Trebriketter eller trepellets fra rester fra skogbruk (tilfelle 3a) | Over 10 000 km | 13 |
 | Trebriketter eller trepellets fra skog med kort omløpstid (eukalyptus – tilfelle 1) | 2 500–10 000 km | 39 |
 | Trebriketter eller trepellets fra skog med kort omløpstid (eukalyptus – tilfelle 2a) | 2 500–10 000 km | 23 |
 | Trebriketter eller trepellets fra skog med kort omløpstid (eukalyptus – tilfelle 3a) | 2 500–10 000 km | 11 |
 | Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 1) | 1–500 km | 37 |
-| 500–10 000 km | 38 |  |
-| Over 10 000 km | 43 |  |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 1) | 500–10 000 km | 38 |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 1) | Over 10 000 km | 43 |
 | Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 2a) | 1–500 km | 21 |
-| 500–10 000 km | 23 |  |
-| Over 10 000 km | 27 |  |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 2a) | 500–10 000 km | 23 |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 2a) | Over 10 000 km | 27 |
 | Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 3a) | 1–500 km | 9 |
-| 500–10 000 km | 11 |  |
-| Over 10 000 km | 15 |  |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 3a) | 500–10 000 km | 11 |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – med gjødsel – tilfelle 3a) | Over 10 000 km | 15 |
 | Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 1) | 1–500 km | 35 |
-| 500–10 000 km | 37 |  |
-| Over 10 000 km | 41 |  |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 1) | 500–10 000 km | 37 |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 1) | Over 10 000 km | 41 |
 | Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 2a) | 1–500 km | 19 |
-| 500–10 000 km | 21 |  |
-| Over 10 000 km | 25 |  |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 2a) | 500–10 000 km | 21 |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 2a) | Over 10 000 km | 25 |
 | Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 3a) | 1–500 km | 7 |
-| 500–10 000 km | 9 |  |
-| Over 10 000 km | 13 |  |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 3a) | 500–10 000 km | 9 |
+| 〃 Trebriketter eller trepellets fra skog med kort omløpstid (poppel – uten gjødsel – tilfelle 3a) | Over 10 000 km | 13 |
 | Trebriketter eller trepellets fra stamme ved (tilfelle 1) | 1–500 km | 35 |
-| 500–2 500 km | 34 |  |
-| 2 500–10 000 km | 36 |  |
-| Over 10 000 km | 41 |  |
+| 〃 Trebriketter eller trepellets fra stamme ved (tilfelle 1) | 500–2 500 km | 34 |
+| 〃 Trebriketter eller trepellets fra stamme ved (tilfelle 1) | 2 500–10 000 km | 36 |
+| 〃 Trebriketter eller trepellets fra stamme ved (tilfelle 1) | Over 10 000 km | 41 |
 | Trebriketter eller trepellets fra stammeved (tilfelle 2a) | 1–500 km | 18 |
-| 500–2 500 km | 18 |  |
-| 2 500–10 000 km | 20 |  |
-| Over 10 000 km | 25 |  |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 2a) | 500–2 500 km | 18 |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 2a) | 2 500–10 000 km | 20 |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 2a) | Over 10 000 km | 25 |
 | Trebriketter eller trepellets fra stammeved (tilfelle 3a) | 1–500 km | 6 |
-| 500–2 500 km | 6 |  |
-| 2 500–10 000 km | 8 |  |
-| Over 10 000 km | 12 |  |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 3a) | 500–2 500 km | 6 |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 3a) | 2 500–10 000 km | 8 |
+| 〃 Trebriketter eller trepellets fra stammeved (tilfelle 3a) | Over 10 000 km | 12 |
 | Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 1) | 1–500 km | 21 |
-| 500–2 500 km | 21 |  |
-| 2 500–10 000 km | 23 |  |
-| Over 10 000 km | 27 |  |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 1) | 500–2 500 km | 21 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 1) | 2 500–10 000 km | 23 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 1) | Over 10 000 km | 27 |
 | Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 2a) | 1–500 km | 11 |
-| 500–2 500 km | 11 |  |
-| 2 500–10 000 km | 13 |  |
-| Over 10 000 km | 17 |  |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 2a) | 500–2 500 km | 11 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 2a) | 2 500–10 000 km | 13 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 2a) | Over 10 000 km | 17 |
 | Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 3a) | 1–500 km | 4 |
-| 500–2 500 km | 4 |  |
-| 2 500–10 000 | 6 |  |
-| Over 10 000 km | 10 |  |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 3a) | 500–2 500 km | 4 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 3a) | 2 500–10 000 | 6 |
+| 〃 Trebriketter eller trepellets fra rester fra treforedlingsindustri (tilfelle 3a) | Over 10 000 km | 10 |
 
 Tilfelle 1 viser til prosesser der en naturgasskjel brukes til å levere prosessvarme til pelletspressen. Prosesselektrisitet kjøpes fra strømnettet.
 
@@ -1674,18 +1674,18 @@ Tilfelle 3a viser til prosesser der et kogenereringsanlegg fyrt med treflis bruk
 | *System for produksjon av biomassebrensel* | *Transportavstand* | *Klimagassutslipp – standardverdi (g CO2eq/MJ)* |
 | --- | --- | --- |
 | Rester fra jordbruk med tetthet < 0,2 t/m3 [^1] | 1–500 km | 4 |
-| 500–2 500 km | 9 |  |
-| 2 500–10 000 km | 18 |  |
-| Over 10 000 km | 35 |  |
+| 〃 Rester fra jordbruk med tetthet < 0,2 t/m3 [^1] | 500–2 500 km | 9 |
+| 〃 Rester fra jordbruk med tetthet < 0,2 t/m3 [^1] | 2 500–10 000 km | 18 |
+| 〃 Rester fra jordbruk med tetthet < 0,2 t/m3 [^1] | Over 10 000 km | 35 |
 | Rester fra jordbruk med tetthet > 0,2 t/m3 [^2] | 1–500 km | 4 |
-| 500–2 500 km | 6 |  |
-| 2 500–10 000 km | 10 |  |
-| Over 10 000 km | 18 |  |
+| 〃 Rester fra jordbruk med tetthet > 0,2 t/m3 [^2] | 500–2 500 km | 6 |
+| 〃 Rester fra jordbruk med tetthet > 0,2 t/m3 [^2] | 2 500–10 000 km | 10 |
+| 〃 Rester fra jordbruk med tetthet > 0,2 t/m3 [^2] | Over 10 000 km | 18 |
 | Halmpellets | 1–500 km | 10 |
-| 500–10 000 km | 12 |  |
-| Over 10 000 km | 16 |  |
+| 〃 Halmpellets | 500–10 000 km | 12 |
+| 〃 Halmpellets | Over 10 000 km | 16 |
 | Bagassebriketter | 500–10 000 km | 6 |
-| Over 10 000 km | 10 |  |
+| 〃 Bagassebriketter | Over 10 000 km | 10 |
 | Palmekjernemel | Over 10 000 km | 61 |
 | Palmekjernemel (uten CH4-utslipp fra olje møllen) | Over 10 000 km | 40 |
 
@@ -1698,23 +1698,23 @@ Tilfelle 3a viser til prosesser der et kogenereringsanlegg fyrt med treflis bruk
 | *System for produksjon av biogass* | *Teknologiske muligheter* |  | *Klimagassutslipp – standardverdi (g CO2eq/MJ)* |
 | --- | --- | --- | --- |
 | Biogass til elektrisitet fra bløtgjødsel | Tilfelle 1 | Åpen lagring av biorester[^1] | 3 |
-| Lukket lagring av biorester[^2] | – 84 |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 10 |  |
-| Lukket lagring av biorester | – 78 |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 9 |  |
-| Lukket lagring av biorester | – 89 |  |  |
+| 〃 Biogass til elektrisitet fra bløtgjødsel | 〃 Tilfelle 1 | Lukket lagring av biorester[^2] | – 84 |
+| 〃 Biogass til elektrisitet fra bløtgjødsel | Tilfelle 2 | Åpen lagring av biorester | 10 |
+| 〃 Biogass til elektrisitet fra bløtgjødsel | 〃 Tilfelle 2 | Lukket lagring av biorester | – 78 |
+| 〃 Biogass til elektrisitet fra bløtgjødsel | Tilfelle 3 | Åpen lagring av biorester | 9 |
+| 〃 Biogass til elektrisitet fra bløtgjødsel | 〃 Tilfelle 3 | Lukket lagring av biorester | – 89 |
 | Biogass til elektrisitet fra mais, hele planten | Tilfelle 1 | Åpen lagring av biorester | 47 |
-| Lukket lagring av biorester | 28 |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 54 |  |
-| Lukket lagring av biorester | 35 |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 59 |  |
-| Lukket lagring av biorester | 38 |  |  |
+| 〃 Biogass til elektrisitet fra mais, hele planten | 〃 Tilfelle 1 | Lukket lagring av biorester | 28 |
+| 〃 Biogass til elektrisitet fra mais, hele planten | Tilfelle 2 | Åpen lagring av biorester | 54 |
+| 〃 Biogass til elektrisitet fra mais, hele planten | 〃 Tilfelle 2 | Lukket lagring av biorester | 35 |
+| 〃 Biogass til elektrisitet fra mais, hele planten | Tilfelle 3 | Åpen lagring av biorester | 59 |
+| 〃 Biogass til elektrisitet fra mais, hele planten | 〃 Tilfelle 3 | Lukket lagring av biorester | 38 |
 | Biogass til elektrisitet fra bioavfall | Tilfelle 1 | Åpen lagring av biorester | 44 |
-| Lukket lagring av biorester | 13 |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 52 |  |
-| Lukket lagring av biorester | 21 |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 57 |  |
-| Lukket lagring av biorester | 22 |  |  |
+| 〃 Biogass til elektrisitet fra bioavfall | 〃 Tilfelle 1 | Lukket lagring av biorester | 13 |
+| 〃 Biogass til elektrisitet fra bioavfall | Tilfelle 2 | Åpen lagring av biorester | 52 |
+| 〃 Biogass til elektrisitet fra bioavfall | 〃 Tilfelle 2 | Lukket lagring av biorester | 21 |
+| 〃 Biogass til elektrisitet fra bioavfall | Tilfelle 3 | Åpen lagring av biorester | 57 |
+| 〃 Biogass til elektrisitet fra bioavfall | 〃 Tilfelle 3 | Lukket lagring av biorester | 22 |
 
 1 Åpen lagring av biorester står for ytterligere utslipp av metan som varierer etter været, substratet og nedbrytningseffektiviteten. I disse beregningene skal mengdene antas å være 0,05 MJ CH4/MJ biogass for husdyrgjødsel, 0,035 MJ CH4/MJ biogass for mais og 0,01 MJ CH4/MJ biogass for bioavfall.
 
@@ -1725,17 +1725,17 @@ Tilfelle 3a viser til prosesser der et kogenereringsanlegg fyrt med treflis bruk
 | *System for produksjon av biometan* | *Teknologiske muligheter* | *Klimagassutslipp – standardverdi (g CO2eq/MJ)* |
 | --- | --- | --- |
 | Biometan fra bløtgjødsel | Åpen lagring av biorester, ingen forbrenning av avgasser[^1] | 22 |
-| Åpen lagring av biorester, forbrenning av avgasser[^2] | 1 |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | – 79 |  |
-| Lukket lagring av biorester, forbrenning av avgasser | – 100 |  |
+| 〃 Biometan fra bløtgjødsel | Åpen lagring av biorester, forbrenning av avgasser[^2] | 1 |
+| 〃 Biometan fra bløtgjødsel | Lukket lagring av biorester, ingen forbrenning av avgasser | – 79 |
+| 〃 Biometan fra bløtgjødsel | Lukket lagring av biorester, forbrenning av avgasser | – 100 |
 | Biometan fra mais, hele planten | Åpen lagring av biorester, ingen forbrenning av avgasser | 73 |
-| Åpen lagring av biorester, forbrenning av avgasser | 52 |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 51 |  |
-| Lukket lagring av biorester, forbrenning av avgasser | 30 |  |
+| 〃 Biometan fra mais, hele planten | Åpen lagring av biorester, forbrenning av avgasser | 52 |
+| 〃 Biometan fra mais, hele planten | Lukket lagring av biorester, ingen forbrenning av avgasser | 51 |
+| 〃 Biometan fra mais, hele planten | Lukket lagring av biorester, forbrenning av avgasser | 30 |
 | Biometan fra bioavfall | Åpen lagring av biorester, ingen forbrenning av avgasser | 71 |
-| Åpen lagring av biorester, forbrenning av avgasser | 50 |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 35 |  |
-| Lukket lagring av biorester, forbrenning av avgasser | 14 |  |
+| 〃 Biometan fra bioavfall | Åpen lagring av biorester, forbrenning av avgasser | 50 |
+| 〃 Biometan fra bioavfall | Lukket lagring av biorester, ingen forbrenning av avgasser | 35 |
+| 〃 Biometan fra bioavfall | Lukket lagring av biorester, forbrenning av avgasser | 14 |
 
 1 Denne kategorien omfatter følgende kategorier av teknologi for oppgradering av biogass til biometan: PSA (Pressure Swing Adsorption), PWS (Pressure Water Scrubbing), membraner, kryogen separasjon og OPS (Organic Physical Scrubbing). Det omfatter et utslipp på 0,03 MJ CH4/MJ biometan som følge av utslippet av metan i avgassene.
 
@@ -1746,23 +1746,23 @@ Tilfelle 3a viser til prosesser der et kogenereringsanlegg fyrt med treflis bruk
 | *System for produksjon av biogass* |  | *Teknologiske muligheter* | *Klimagassutslipp – standardverdi (g CO2eq/MJ)* |
 | --- | --- | --- | --- |
 | Husdyrgjødsel – mais<br>80 %–20 % | Tilfelle 1 | Åpen lagring av biorester | 33 |
-| Lukket lagring av biorester | – 9 |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 40 |  |
-| Lukket lagring av biorester | – 2 |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 43 |  |
-| Lukket lagring av biorester | – 4 |  |  |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | 〃 Tilfelle 1 | Lukket lagring av biorester | – 9 |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | Tilfelle 2 | Åpen lagring av biorester | 40 |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | 〃 Tilfelle 2 | Lukket lagring av biorester | – 2 |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | Tilfelle 3 | Åpen lagring av biorester | 43 |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | 〃 Tilfelle 3 | Lukket lagring av biorester | – 4 |
 | Husdyrgjødsel – mais<br>70 %–30 % | Tilfelle 1 | Åpen lagring av biorester | 37 |
-| Lukket lagring av biorester | 3 |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 45 |  |
-| Lukket lagring av biorester | 10 |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 48 |  |
-| Lukket lagring av biorester | 10 |  |  |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | 〃 Tilfelle 1 | Lukket lagring av biorester | 3 |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | Tilfelle 2 | Åpen lagring av biorester | 45 |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | 〃 Tilfelle 2 | Lukket lagring av biorester | 10 |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | Tilfelle 3 | Åpen lagring av biorester | 48 |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | 〃 Tilfelle 3 | Lukket lagring av biorester | 10 |
 | Husdyrgjødsel – mais<br>60 %–40 % | Tilfelle 1 | Åpen lagring av biorester | 40 |
-| Lukket lagring av biorester | 11 |  |  |
-| Tilfelle 2 | Åpen lagring av biorester | 47 |  |
-| Lukket lagring av biorester | 18 |  |  |
-| Tilfelle 3 | Åpen lagring av biorester | 52 |  |
-| Lukket lagring av biorester | 18 |  |  |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | 〃 Tilfelle 1 | Lukket lagring av biorester | 11 |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | Tilfelle 2 | Åpen lagring av biorester | 47 |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | 〃 Tilfelle 2 | Lukket lagring av biorester | 18 |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | Tilfelle 3 | Åpen lagring av biorester | 52 |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | 〃 Tilfelle 3 | Lukket lagring av biorester | 18 |
 
 Merknader
 
@@ -1777,17 +1777,17 @@ Tilfelle 3 viser til prosesser der elektrisiteten som kreves i prosessen, tas fr
 | *System for produksjon av biometan* | *Teknologiske muligheter* | *Klimagassutslipp – standardverdi (g CO2eq/MJ)* |
 | --- | --- | --- |
 | Husdyrgjødsel – mais<br>80 %–20 % | Åpen lagring av biorester, ingen forbrenning av avgasser | 57 |
-| Åpen lagring av biorester, forbrenning av avgasser | 36 |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 9 |  |
-| Lukket lagring av biorester, forbrenning av avgasser | – 12 |  |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | Åpen lagring av biorester, forbrenning av avgasser | 36 |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | Lukket lagring av biorester, ingen forbrenning av avgasser | 9 |
+| 〃 Husdyrgjødsel – mais<br>80 %–20 % | Lukket lagring av biorester, forbrenning av avgasser | – 12 |
 | Husdyrgjødsel – mais<br>70 %–30 % | Åpen lagring av biorester, ingen forbrenning av avgasser | 62 |
-| Åpen lagring av biorester, forbrenning av avgasser | 41 |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 22 |  |
-| Lukket lagring av biorester, forbrenning av avgasser | 1 |  |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | Åpen lagring av biorester, forbrenning av avgasser | 41 |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | Lukket lagring av biorester, ingen forbrenning av avgasser | 22 |
+| 〃 Husdyrgjødsel – mais<br>70 %–30 % | Lukket lagring av biorester, forbrenning av avgasser | 1 |
 | Husdyrgjødsel – mais<br>60 %–40 % | Åpen lagring av biorester, ingen forbrenning av avgasser | 66 |
-| Åpen lagring av biorester, forbrenning av avgasser | 45 |  |
-| Lukket lagring av biorester, ingen forbrenning av avgasser | 31 |  |
-| Lukket lagring av biorester, forbrenning av avgasser | 10 |  |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | Åpen lagring av biorester, forbrenning av avgasser | 45 |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | Lukket lagring av biorester, ingen forbrenning av avgasser | 31 |
+| 〃 Husdyrgjødsel – mais<br>60 %–40 % | Lukket lagring av biorester, forbrenning av avgasser | 10 |
 
 Dersom biometan brukes som drivstoff i form av komprimert biometan, må en verdi på 3,3 g CO2eq/MJ biometan legges til de typiske verdiene og en verdi på 4,6 g CO2eq/MJ biometan til standardverdiene.
 

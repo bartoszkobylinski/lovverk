@@ -2543,8 +2543,8 @@ Tabell: Forbud mot aktiviteter som gjelder dyr av listeførte arter og produkter
 | Forflytning av melkeprodukter og råmelkbaserte produkter fra anlegg i restriksjonssonen |  | X | X | X | NP | NP | NP | X | NP | NA | NA | NP | NA | NA | NA |
 | Forflytning av egg beregnet på konsum fra anlegg i restriksjonssonen |  | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | NA | X | X |
 | Forflytning av animalske biprodukter fra holdte dyr av listeførte arter fra anlegg i restriksjonssonen, unntatt hele kropper eller deler av døde dyr | Husdyrgjødsel, herunder nytt og brukt strø | X | X | X | X | NP | X | X | NP | X | X | NP | NA | X | X |
-| Huder, skinn, ull, bust og fjør | X | X | NP | X | NP | X | X | NP | X | X | NP | NA | X | X |  |
-| Animalske biprodukter unntatt husdyrgjødsel, herunder nytt og brukt strø, og unntatt huder, skinn, ull, bust og fjør | X | X | X | X | X | X | X | X | X | X | NP | NA | X | X |  |
+| 〃 Forflytning av animalske biprodukter fra holdte dyr av listeførte arter fra anlegg i restriksjonssonen, unntatt hele kropper eller deler av døde dyr | Huder, skinn, ull, bust og fjør | X | X | NP | X | NP | X | X | NP | X | X | NP | NA | X | X |
+| 〃 Forflytning av animalske biprodukter fra holdte dyr av listeførte arter fra anlegg i restriksjonssonen, unntatt hele kropper eller deler av døde dyr | Animalske biprodukter unntatt husdyrgjødsel, herunder nytt og brukt strø, og unntatt huder, skinn, ull, bust og fjør | X | X | X | X | X | X | X | X | X | X | NP | NA | X | X |
 | Forflytning av fôrmidler av vegetabilsk opprinnelse og strå fra restriksjonssonen |  | X | X | NP | NP | NP | NP | NP | NP | NP | NP | NP | NA | NP | NP |
 
 1 Forkortelser for kategori A-sykdommer i samsvar med vedlegg II.
@@ -3058,7 +3058,7 @@ Særlig ordning for overvåking som omfatter helsebesøk og prøvetaking i anleg
 
 | *Type anlegg* | *Antall helsebesøk per år* | *Antall prøvetakinger per år* | *Antall fisk i prøven* |  |
 | --- | --- | --- | --- | --- |
-| Antall fisk i vekst | Antall stamfisk[^1] |  |  |  |
+| 〃 *Type anlegg* | 〃 *Antall helsebesøk per år* | 〃 *Antall prøvetakinger per år* | Antall fisk i vekst | Antall stamfisk[^1] |
 | a. Anlegg med stamfisk | 2 | 2 | 150 (første og andre besøk) | 150 (første eller andre besøk) |
 | b. Anlegg med utelukkende stamfisk | 2 | 1 | 0 | 150 (første eller andre besøk) |
 | c. Anlegg uten stamfisk | 2 | 2 | 150 (første og andre besøk) | 0 |
@@ -4281,11 +4281,11 @@ Når vaksinasjonen er påbegynt, skal følgende aktive overvåking utføres mins
       | *Arter* | *% av vaksinerte anlegg der det skal tas prøver* | *Prøvetakingshyppighet*<br>*(dager)* |
       | --- | --- | --- |
       | Verpehøner | 100 | 30 |
-      | 25 | 7 |  |
+      | 〃 Verpehøner | 25 | 7 |
       | Ender | 100 | 30 |
-      | 50 | 7 |  |
+      | 〃 Ender | 50 | 7 |
       | Kalkuner | 100 | 30 |
-      | 25 | 7 |  |
+      | 〃 Kalkuner | 25 | 7 |
 
    eller
 

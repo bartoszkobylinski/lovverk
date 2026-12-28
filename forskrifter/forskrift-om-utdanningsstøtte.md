@@ -604,7 +604,7 @@ Inntekten til forsørgeren økes med 61 359 kr for studieåret 2026–2027 ders
 
 | *Antall barn:* | *Satser:* |  |  |
 | --- | --- | --- | --- |
-| *Kr 4071* | *Kr 2714* | *Kr 1356* |  |
+| 〃 *Antall barn:* | *Kr 4071* | *Kr 2714* | *Kr 1356* |
 | 1 | 0–341 033 kr | 341 034–413 564 kr | 413 565–486 095 kr |
 | 2 | 0–420 961 kr | 420 962–493 492 kr | 493 493–566 023 kr |
 | 3 | 0–500 889 kr | 500 890–573 420 kr | 573 421–645 951 kr |
@@ -614,7 +614,7 @@ Inntekten til forsørgeren økes med 61 359 kr for studieåret 2026–2027 ders
 
 | *Antall barn:* | *Satser:* |  |  |
 | --- | --- | --- | --- |
-| *Kr 4071* | *Kr 2714* | *Kr 1356* |  |
+| 〃 *Antall barn:* | *Kr 4071* | *Kr 2714* | *Kr 1356* |
 | 1 | 0–511 551 kr | 511 552–584 082 kr | 584 083–656 613 kr |
 | 2 | 0–591 479 kr | 591 480–664 010 kr | 664 011–736 541 kr |
 | 3 | 0–671 407 kr | 671 408–743 938 kr | 743 939–816 469 kr |

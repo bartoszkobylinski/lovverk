@@ -1452,8 +1452,8 @@ Driftsansvarlige for næringsmiddelforetak skal sikre at lagring og transport av
           | *Art* | *Overflate­temperatur*[^1] | *Maksimal tid til å kjøle til overflate­temperatur*[^2] | *Maksimal lufttemperatur ved transport*[^3] | *Maksimal daglig middelverdi for aerobe kimtall på skrotter*[^4] |
           | --- | --- | --- | --- | --- |
           | Sauer og geiter | 7 °C | 8 timer | 6 °C | log10 3,5 cfu/cm[^2] |
-          | Storfe | 20 timer | log10 3,5 cfu/cm[^2] |  |  |
-          | Svin | 16 timer | log10 4 cfu/cm[^2] |  |  |
+          | Storfe | 〃 7 °C | 20 timer | 〃 6 °C | log10 3,5 cfu/cm[^2] |
+          | Svin | 〃 7 °C | 16 timer | 〃 6 °C | log10 4 cfu/cm[^2] |
 
           1 Maksimal tillatt overflatetemperatur ved lasting og deretter målinger på den tykkeste delen av de hele, halve eller kvarte skrottene eller de halve skrottene oppdelt i tre stykker for engrossalg.
 
@@ -1469,7 +1469,7 @@ Driftsansvarlige for næringsmiddelforetak skal sikre at lagring og transport av
           | *Art* | *Overflate­temperatur*[^1] | *Maksimal tid til å kjøle til overflate­temperatur*[^2] | *Kjerne­temperatur*[^3] | *Maksimal luft­temperatur ved transport*[^4] | *Maksimal daglig middelverdi for aerobe kimtall på skrotter*[^5] |
           | --- | --- | --- | --- | --- | --- |
           | Sauer og geiter | 4 °C | 12 timer | 15 °C | 3 °C | log10 3 cfu/cm[^2] |
-          | Storfe | 24 timer |  |  |  |  |
+          | Storfe | 〃 4 °C | 24 timer | 〃 15 °C | 〃 3 °C | 〃 log10 3 cfu/cm[^2] |
 
           1 Maksimal tillatt overflatetemperatur ved lasting og deretter målinger på den tykkeste delen av de hele, halve eller kvarte skrottene eller de halve skrottene oppdelt i tre stykker for engrossalg.
 

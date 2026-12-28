@@ -5613,7 +5613,7 @@ Unionsliste over tilsetningsstoffer, herunder bærere, som kan brukes i tilsetni
 | E 1202 | Polyvinylpolypyrrolidon |  |  |
 | ►**M121** E 1202 | Polyvinylpolypyrrolidon | *quantum satis* | Fargetabletter for dekorasjonsmaling av fjørfeeggeskall ◄**M121** |
 | ►**M118**<br>E 322 | Lecitiner | *quantum satis* | Overflatebehandlingsmidler til kassava ◄**M118** |
-| E 570 | Fettsyrer |  |  |
+| E 570 | Fettsyrer | 〃 *quantum satis* | 〃 Overflatebehandlingsmidler til kassava ◄**M118** |
 | E 322 | Lecitiner | *quantum satis* | Overflatebehandlingsmiddel for frukt |
 | E 432 – E 436 | Polysorbater |  |  |
 | E 470a | Natrium-, kalium- og kalsiumsalter av fettsyrer |  |  |
@@ -5895,11 +5895,11 @@ Unionsliste over tilsetningsstoffer, herunder bærere, som kan brukes i tilsetni
 | E 900 | Dimetylpolysiloksan | Alle aromaer | 10 mg/kg i aromaer |
 | E 901 | Bivoks | Aromaer i alkoholfrie aromatiserte drikker | 200 mg/l i aromatiserte drikker |
 | ►**M124** E 999 | Kvillajaekstrakt | Alle aromaer som brukes i følgende kategorier: |  |
-| 05.2: Andre sukkervarer, herunder svært små pastiller for frisk pust | 4 mg/kg i det endelige næringsmidlet (uttrykt som saponiner) |  |  |
-| 05.3: Tyggegummi | 2 mg/kg i det endelige næringsmidlet (uttrykt som saponiner) |  |  |
-| 12.5: Supper og buljonger | 2 mg/l i det endelige næringsmidlet (uttrykt som saponiner) |  |  |
-| 14.1.5: Kaffe, te, urtete og fruktte, sikori; ekstrakter av te, urtete, fruktte og sikori; bearbeidede produkter av te, urter, frukt og korn til uttrekk, samt blandinger og lettløselige pulverpreparater av disse produktene | 1,2 mg/l i det endelige næringsmidlet (uttrykt som saponiner) |  |  |
-| 15.1: Snacks basert på poteter, korn, mel eller stivelse | 0,2 mg/kg i det endelige næringsmidlet (uttrykt som saponiner) ◄**M124** |  |  |
+| 〃 ►**M124** E 999 | 〃 Kvillajaekstrakt | 05.2: Andre sukkervarer, herunder svært små pastiller for frisk pust | 4 mg/kg i det endelige næringsmidlet (uttrykt som saponiner) |
+| 〃 ►**M124** E 999 | 〃 Kvillajaekstrakt | 05.3: Tyggegummi | 2 mg/kg i det endelige næringsmidlet (uttrykt som saponiner) |
+| 〃 ►**M124** E 999 | 〃 Kvillajaekstrakt | 12.5: Supper og buljonger | 2 mg/l i det endelige næringsmidlet (uttrykt som saponiner) |
+| 〃 ►**M124** E 999 | 〃 Kvillajaekstrakt | 14.1.5: Kaffe, te, urtete og fruktte, sikori; ekstrakter av te, urtete, fruktte og sikori; bearbeidede produkter av te, urter, frukt og korn til uttrekk, samt blandinger og lettløselige pulverpreparater av disse produktene | 1,2 mg/l i det endelige næringsmidlet (uttrykt som saponiner) |
+| 〃 ►**M124** E 999 | 〃 Kvillajaekstrakt | 15.1: Snacks basert på poteter, korn, mel eller stivelse | 0,2 mg/kg i det endelige næringsmidlet (uttrykt som saponiner) ◄**M124** |
 | E 1505 | Trietylsitrat | Alle aromaer | 3 000 mg/kg fra alle kilder i næringsmidler som er klare til bruk eller rekonstituert etter produsentens anvisninger; hver for seg eller samlet. I drikker, unntatt i fløtelikører, skal grenseverdien for E 1520 være 1 000 mg/l fra alle kilder. |
 | E 1517 | Glyseryldiacetat (diacetin) |  |  |
 | E 1518 | Glyseryltriacetat (triacetin) |  |  |
@@ -6063,8 +6063,8 @@ Unionsliste over tilsetningsstoffer, herunder bærere, som kan brukes i tilsetni
 | ►M122 *Tilsetnings­stoffets E-nummer* | *Tilsetningsstoffets navn* | *Grenseverdi* | *Næringsstoff som tilsetningsstoffet kan tilsettes i* | *Nærings­middel­kategori* |
 | --- | --- | --- | --- | --- |
 | E 301 | Natriumaskorbat | 100 000 mg/kg i vitamin D-preparater og<br>høyst 1 mg/l overføring i det ferdige næringsmiddelet | Vitamin D-preparater | Morsmelkerstatninger og tilskuddsblandinger som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |
-| 50 000 mg/kg i mikroinnkapslede vitamin A-preparater og<br>høyst 1 mg/l overføring i det ferdige næringsmiddelet | Mikroinnkapslede vitamin A-preparater | Morsmelkerstatninger og tilskuddsblandinger som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |  |  |
-| Samlet overføring 75 mg/l | Overtrekk til preparater av næringsstoffer som inneholder flerumettede fettsyrer | Næringsmidler til spedbarn og småbarn og næringsmidler nevnt i del E nr. 01.10 i vedlegg II |  |  |
+| 〃 E 301 | 〃 Natriumaskorbat | 50 000 mg/kg i mikroinnkapslede vitamin A-preparater og<br>høyst 1 mg/l overføring i det ferdige næringsmiddelet | Mikroinnkapslede vitamin A-preparater | Morsmelkerstatninger og tilskuddsblandinger som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |
+| 〃 E 301 | 〃 Natriumaskorbat | Samlet overføring 75 mg/l | Overtrekk til preparater av næringsstoffer som inneholder flerumettede fettsyrer | Næringsmidler til spedbarn og småbarn og næringsmidler nevnt i del E nr. 01.10 i vedlegg II |
 | E 304(i) | Askorbylpalmitat | Til bruk i næringsstoffpreparater under forutsetning av at grenseverdien i næringsmidlene som er nevnt i del E nr. 01.10 og 13.1 i vedlegg II, ikke overskrides | Alle næringsstoffer | Næringsmidler til spedbarn og småbarn og næringsmidler nevnt i del E nr. 01.10 i vedlegg II |
 | E 306<br>E 307<br>E 308<br>E 309 | Tokoferolrikt ekstrakt<br>Alfa-tokoferol<br>Gamma-tokoferol<br>Delta-tokoferol | Til bruk i næringsstoffpreparater under forutsetning av at grenseverdien i næringsmidlene som er nevnt i del E nr. 01.10 og 13.1 i vedlegg II, ikke overskrides | Alle næringsstoffer | Næringsmidler til spedbarn og småbarn og næringsmidler nevnt i del E nr. 01.10 i vedlegg II |
 | E 322 | Lecitiner | Til bruk i næringsstoffpreparater under forutsetning av at grenseverdien i næringsmidlene som er nevnt i del E nr. 01.10 og 13.1 i vedlegg II, ikke overskrides | Alle næringsstoffer | Næringsmidler til spedbarn og småbarn og næringsmidler nevnt i del E nr. 01.10 i vedlegg II |
@@ -6073,7 +6073,7 @@ Unionsliste over tilsetningsstoffer, herunder bærere, som kan brukes i tilsetni
 | E 332 | Kaliumsitrater | Til bruk i næringsstoffpreparater under forutsetning av at grenseverdien i næringsmidlene som er nevnt i del E nr. 01.10 og 13.1 i vedlegg II, ikke overskrides, og at bruksvilkårene som er angitt samme sted, overholdes | Alle næringsstoffer | Næringsmidler til spedbarn og småbarn og næringsmidler nevnt i del E nr. 01.10 i vedlegg II |
 | E 333 | Kalsiumsitrater | Samlet overføring 0,1 mg/kg uttrykt som kalsium og innenfor grenseverdien for kalsium og kalsium/fosfor-forholdet som fastsatt for næringsmiddelkategorien | Alle næringsstoffer | Næringsmidler til spedbarn og småbarn og næringsmidler nevnt i del E nr. 01.10 i vedlegg II |
 | E 341(iii) | Trikalsiumfosfat | Overføring på høyst 150 mg/kg uttrykt som P2O5 og innenfor grenseverdien for kalsium, fosfor og kalsium/fosfor-forholdet som fastsatt i delegert forordning [(EU) 2016/127](eu/32016r0127) | Alle næringsstoffer | Morsmelkerstatninger og tilskuddsblandinger som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |
-| Grenseverdien på 1 000 mg/kg uttrykt som P2O5 fra all bruk i ferdige næringsmidler nevnt i del E nr. 13.1.3 i vedlegg II overholdes | Alle næringsstoffer | Bearbeidede kornbaserte næringsmidler og barnemat til spedbarn og småbarn som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |  |  |
+| 〃 E 341(iii) | 〃 Trikalsiumfosfat | Grenseverdien på 1 000 mg/kg uttrykt som P2O5 fra all bruk i ferdige næringsmidler nevnt i del E nr. 13.1.3 i vedlegg II overholdes | Alle næringsstoffer | Bearbeidede kornbaserte næringsmidler og barnemat til spedbarn og småbarn som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |
 | E 401 | Natriumalginat | Til bruk i næringsstoffpreparater under forutsetning av at grenseverdien i næringsmidlene som er nevnt i nr. 13.1.3 i del E i vedlegg II, ikke overskrides | Alle næringsstoffer | Bearbeidede kornbaserte næringsmidler og barnemat til spedbarn og småbarn som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |
 | E 402 | Kaliumalginat | Til bruk i næringsstoffpreparater under forutsetning av at grenseverdien i næringsmidlene som er nevnt i del E nr. 01.10 og 13.1.3 i vedlegg II, ikke overskrides | Alle næringsstoffer | Bearbeidede kornbaserte næringsmidler og barnemat til spedbarn og småbarn som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |
 | E 404 | Kalsiumalginat | Til bruk i næringsstoffpreparater under forutsetning av at grenseverdien i næringsmidlene som er nevnt i nr. 13.1.3 i del E i vedlegg II, ikke overskrides | Alle næringsstoffer | Bearbeidede kornbaserte næringsmidler og barnemat til spedbarn og småbarn som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |
@@ -6087,7 +6087,7 @@ Unionsliste over tilsetningsstoffer, herunder bærere, som kan brukes i tilsetni
 | E 551 | Silisiumdioksid | 10 000 mg/kg i næringsstoffpreparater | Tørrpulverpreparater av næringsstoffer | Næringsmidler til spedbarn og småbarn og næringsmidler nevnt i del E nr. 01.10 i vedlegg II |
 | E 1420 | Acetylert stivelse | Til bruk i næringsstoffpreparater under forutsetning av at grenseverdien i næringsmidlene som er nevnt i nr. 13.1.3 i del E i vedlegg II, ikke overskrides | Alle næringsstoffer | Bearbeidede kornbaserte næringsmidler og barnemat til spedbarn og småbarn som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |
 | E 1450 | Natriumoktenylsuksinatstivelse | Overføring 100 mg/kg | Vitaminpreparater | Næringsmidler til spedbarn og småbarn og næringsmidler nevnt i del E nr. 01.10 i vedlegg II |
-| Overføring 1 000 mg/kg | Preparater av flerumettede fettsyrer |  |  |  |
+| 〃 E 1450 | 〃 Natriumoktenylsuksinatstivelse | Overføring 1 000 mg/kg | Preparater av flerumettede fettsyrer | 〃 Næringsmidler til spedbarn og småbarn og næringsmidler nevnt i del E nr. 01.10 i vedlegg II |
 | E 1451 | Acetylert oksidert stivelse | Til bruk i næringsstoffpreparater under forutsetning av at grenseverdien i næringsmidlene som er nevnt i nr. 13.1.3 i del E i vedlegg II, ikke overskrides | Alle næringsstoffer | Bearbeidede kornbaserte næringsmidler og barnemat til spedbarn og småbarn som definert i forordning [(EU) nr. 609/2013](eu/32013r0609) |
 
 1 EUT L, 2025/666, 7.4.2025, ELI: http://data.europa.eu/eli/reg/2025/666/oj ◄**M122**
@@ -16236,14 +16236,14 @@ E 330 SITRONSYRE
 | Kjemisk betegnelse | Rebaudiosid A: 13-[(2-*O*-β-D-glukopyranosyl-3-*O*-β-D-glukopyranosyl-β-D-glukopyranosyl)oksy]kaur-16-en-18-syre, β-D-glukopyranosylester<br>Rebaudiosid B: 13-[(2-*O*-β-D-glukopyranosyl-3-*O*-β-D-glukopyranosyl-β-D-glukopyranosyl)oksy]kaur-16-en-18-syre<br>Rebaudiosid D: 13-[(2-*O*-β-D-glukopyranosyl-3-*O*-β-D-glukopyranosyl-β-D-glukopyranosyl)oksy]kaur-16-en-18-syre, 2-*O*-β-D-glukopyranosyl-β-D-glukopyranosylester<br>Rebaudiosid M: 13-[(2-*O*-β-D-glukopyranosyl-3-*O*-β-D-glukopyranosyl-β-D-glukopyranosyl)oksy]kaur-16-en-18-syre, 2-*O*-β-D-glukopyranosyl-3-*O*-β-D-glukopyranosyl-β-D-glukopyranosylester |  |  |
 | Molekylformel | **Trivialnavn** | **Formel** | **Omregningsfaktor** |
 |  | Rebaudiosid A | C44H70O23 | 0,33 |
-| Rebaudiosid B | C38H60O18 | 0,40 |  |
-| Rebaudiosid D | C50H80O28 | 0,29 |  |
-| Rebaudiosid M | C56H90O33 | 0,25 |  |
+|  | Rebaudiosid B | C38H60O18 | 0,40 |
+|  | Rebaudiosid D | C50H80O28 | 0,29 |
+|  | Rebaudiosid M | C56H90O33 | 0,25 |
 | Molekylvekt og CAS-nr. | **Trivialnavn** | **CAS-nummer** | **Molekylvekt (g/mol)** |
-| Rebaudiosid A | 58543-16-1 | 967,01 |  |
-| Rebaudiosid B | 58543-17-2 | 804,88 |  |
-| Rebaudiosid D | 63279-13-0 | 1 129,15 |  |
-| Rebaudiosid M | 1220616-44-3 | 1 291,30 |  |
+| 〃 Molekylvekt og CAS-nr. | Rebaudiosid A | 58543-16-1 | 967,01 |
+| 〃 Molekylvekt og CAS-nr. | Rebaudiosid B | 58543-17-2 | 804,88 |
+| 〃 Molekylvekt og CAS-nr. | Rebaudiosid D | 63279-13-0 | 1 129,15 |
+| 〃 Molekylvekt og CAS-nr. | Rebaudiosid M | 1220616-44-3 | 1 291,30 |
 | Innhold | Minst 95 % rebaudiosid M, rebaudiosid D, rebaudiosid A og rebaudiosid B på tørrstoffbasis. |  |  |
 | Partikkelstørrelse | Høyst 0,5 % partikler på under 300 nm (etter STEM-metoden) |  |  |
 | **Beskrivelse** | Hvitt til lysegult pulver, ca. 200–350 ganger søtere enn sukrose (ved 5 % sukroseekvivalens). |  |  |

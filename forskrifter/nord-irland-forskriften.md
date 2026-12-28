@@ -842,11 +842,11 @@ Drift av midlertidige SPS-kontrollanlegg
 | *Minstekrav til SPS-kontrollanlegg* | *Tidsplan* |
 | --- | --- |
 | Et tilstrekkelig antall medarbeidere med egnede kvalifikasjoner i samsvar med artikkel 64 nr. 3 bokstav a) i forordning [(EU) 2017/625](eu/32017r0625). | Innen 1. oktober 2023 |
-| Egnet infrastruktur for å kunne gjennomføre offentlig kontroll i samsvar med artikkel 3 nr. 1–6, 11, 12 og 13 i Kommisjonens gjennomføringsforordning [(EU) 2019/1014](eu/32019r1014)[^1]. |  |
-| Egnet utstyr for å kunne gjennomføre offentlig kontroll i samsvar med artikkel 4 nr. 1 bokstav c) og d) og artikkel 4 nr. 2 og 3 i gjennomføringsforordning [(EU) 2019/1014](eu/32019r1014). |  |
-| Den teknologien og det utstyret som er nødvendig for å sikre effektiv drift av Traces og, alt etter hva som er relevant, av andre databaserte informasjonsstyringssystemer som er nødvendige for å håndtere og utveksle data og informasjon, i samsvar med artikkel 64 nr. 3 bokstav f) i forordning [(EU) 2017/625](eu/32017r0625). |  |
-| Det foretas offentlig kontroll, herunder identitetskontroll og fysisk kontroll. |  |
-| SPS-kontrollanleggene er operasjonelle med henblikk på offentlig kontroll av kjæledyr i samsvar med artikkel 34 i forordning [(EU) nr. 576/2013](eu/32013r0576) og av kjæledyr som ikke oppfyller kravene, som fastsatt i artikkel 12 nr. 1 bokstav f) i denne forordningen. |  |
+| Egnet infrastruktur for å kunne gjennomføre offentlig kontroll i samsvar med artikkel 3 nr. 1–6, 11, 12 og 13 i Kommisjonens gjennomføringsforordning [(EU) 2019/1014](eu/32019r1014)[^1]. | 〃 Innen 1. oktober 2023 |
+| Egnet utstyr for å kunne gjennomføre offentlig kontroll i samsvar med artikkel 4 nr. 1 bokstav c) og d) og artikkel 4 nr. 2 og 3 i gjennomføringsforordning [(EU) 2019/1014](eu/32019r1014). | 〃 Innen 1. oktober 2023 |
+| Den teknologien og det utstyret som er nødvendig for å sikre effektiv drift av Traces og, alt etter hva som er relevant, av andre databaserte informasjonsstyringssystemer som er nødvendige for å håndtere og utveksle data og informasjon, i samsvar med artikkel 64 nr. 3 bokstav f) i forordning [(EU) 2017/625](eu/32017r0625). | 〃 Innen 1. oktober 2023 |
+| Det foretas offentlig kontroll, herunder identitetskontroll og fysisk kontroll. | 〃 Innen 1. oktober 2023 |
+| SPS-kontrollanleggene er operasjonelle med henblikk på offentlig kontroll av kjæledyr i samsvar med artikkel 34 i forordning [(EU) nr. 576/2013](eu/32013r0576) og av kjæledyr som ikke oppfyller kravene, som fastsatt i artikkel 12 nr. 1 bokstav f) i denne forordningen. | 〃 Innen 1. oktober 2023 |
 
 1 Kommisjonens gjennomføringsforordning [(EU) 2019/1014](eu/32019r1014) av 12. juni 2019 om fastsettelse av nærmere regler for minstekrav til grensekontrollstasjoner, herunder kontrollsentre, og til format, kategorier og forkortelser som skal brukes i lister over grensekontrollstasjoner og kontrollsteder (EUT L 165 av 21.6.2019, s. 10).
 
@@ -857,7 +857,7 @@ Etablering av endelige SPS-kontrollanlegg
 | *Minstekrav til SPS-kontrollanlegg* | *Tidsplan* |
 | --- | --- |
 | Samsvar med kravene fastsatt i artikkel 64 i forordning [(EU) 2017/625](eu/32017r0625). | Innen 1. juli 2025 |
-| Offentlig kontroll, herunder identitetskontroll og fysisk kontroll, foretas på SPS-kontrollanlegg i samsvar med forordning [(EU) 2017/625](eu/32017r0625). |  |
+| Offentlig kontroll, herunder identitetskontroll og fysisk kontroll, foretas på SPS-kontrollanlegg i samsvar med forordning [(EU) 2017/625](eu/32017r0625). | 〃 Innen 1. juli 2025 |
 
 Det forente kongerike skal framlegge en framdriftsrapport om ferdigstillingen av SPS-kontrollanleggene for Kommisjonen senest 31. juli 2024 og deretter hver tredje måned fram til kravene i dette vedlegget er oppfylt.
 

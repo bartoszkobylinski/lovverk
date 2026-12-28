@@ -1372,14 +1372,14 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav a](forskrift
 |  | 3,00 og større | 3,00 og større | 39 | 32 | 32 | 32 | 24 |
 | 3 | 3,00 og større for minst én avstand | 3,00 og større | 47 | 38 | 38 | 32 | 27 |
 | 3 eller flere | Mindre enn 3,00 for alle avstander | 3,00–3,39 | 37 | 35 | 35 | 28 | 23 |
-| 3,40–3,69 | 38 | 35 | 35 | 28,6 | 24 |  |  |
-| 3,70–3,99 | 39 | 35 | 35 | 29 | 24 |  |  |
-| 4,00–4,29 | 40 | 35 | 35 | 29,4 | 24 |  |  |
-| 4,30–4,59 | 41 | 35 | 35 | 29,8 | 24 |  |  |
-| 4,60–4,89 | 42 | 35 | 35 | 30,3 | 24 |  |  |
-| 4,90–5,29 | 43 | 35 | 35 | 30,7 | 24 |  |  |
-| 5,30–5,69 | 46 | 35 | 35 | 31,4 | 24 |  |  |
-| 5,70 og større | 46 | 35 | 35 | 32 | 24 |  |  |
+| 〃 3 eller flere | 〃 Mindre enn 3,00 for alle avstander | 3,40–3,69 | 38 | 35 | 35 | 28,6 | 24 |
+| 〃 3 eller flere | 〃 Mindre enn 3,00 for alle avstander | 3,70–3,99 | 39 | 35 | 35 | 29 | 24 |
+| 〃 3 eller flere | 〃 Mindre enn 3,00 for alle avstander | 4,00–4,29 | 40 | 35 | 35 | 29,4 | 24 |
+| 〃 3 eller flere | 〃 Mindre enn 3,00 for alle avstander | 4,30–4,59 | 41 | 35 | 35 | 29,8 | 24 |
+| 〃 3 eller flere | 〃 Mindre enn 3,00 for alle avstander | 4,60–4,89 | 42 | 35 | 35 | 30,3 | 24 |
+| 〃 3 eller flere | 〃 Mindre enn 3,00 for alle avstander | 4,90–5,29 | 43 | 35 | 35 | 30,7 | 24 |
+| 〃 3 eller flere | 〃 Mindre enn 3,00 for alle avstander | 5,30–5,69 | 46 | 35 | 35 | 31,4 | 24 |
+| 〃 3 eller flere | 〃 Mindre enn 3,00 for alle avstander | 5,70 og større | 46 | 35 | 35 | 32 | 24 |
 | 4 eller flere | 3,00 og større for minst én avstand | 3,00 og større | 47 | 40 | 40 | 32 | 28 |
 
 ### Tabell 2.12 Tillatt totalvekt for vogntog bestående av motorvogn med 3 aksler og slepvogn eller dolly med semitrailer
@@ -1389,20 +1389,20 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav b](forskrift
 | *Antall aksler på slepvogn eller dolly med semitrailer* | *Avstand mellom aksler på slepvogn eller dolly med semitrailer* | *Minsteavstand* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8* | *Bk6* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 eller flere | Alle | Mindre enn 3,00 | 26 | 22 | 22 | 20 | 15 |
-| Mindre enn 3,00 for alle avstander | 3,00–3,29 | 41 | 41 | 39 | 30 | 25 |  |
-| 3,30–3,59 | 42 | 41 | 39,3 | 30,4 | 25,5 |  |  |
-| 3,60–3,89 | 43 | 41 | 39,7 | 30,8 | 26 |  |  |
-| 3,90–4,19 | 44 | 41 | 40 | 31,2 | 26,5 |  |  |
-| 4,20–4,49 | 45 | 41 | 40 | 31,6 | 27 |  |  |
-| 4,50–4,79 | 46 | 41 | 40 | 32 | 27 |  |  |
-| 4,80–5,09 | 47 | 41 | 40 | 32 | 27 |  |  |
-| 5,10–5,39 | 48 | 41 | 40 | 32 | 27 |  |  |
-| 5,40–5,69 | 49 | 41 | 40 | 32 | 27 |  |  |
-| 5,70 og større | 50 | 41 | 40 | 32 | 27 |  |  |
+| 〃 2 eller flere | Mindre enn 3,00 for alle avstander | 3,00–3,29 | 41 | 41 | 39 | 30 | 25 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 3,30–3,59 | 42 | 41 | 39,3 | 30,4 | 25,5 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 3,60–3,89 | 43 | 41 | 39,7 | 30,8 | 26 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 3,90–4,19 | 44 | 41 | 40 | 31,2 | 26,5 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 4,20–4,49 | 45 | 41 | 40 | 31,6 | 27 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 4,50–4,79 | 46 | 41 | 40 | 32 | 27 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 4,80–5,09 | 47 | 41 | 40 | 32 | 27 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 5,10–5,39 | 48 | 41 | 40 | 32 | 27 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 5,40–5,69 | 49 | 41 | 40 | 32 | 27 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 5,70 og større | 50 | 41 | 40 | 32 | 27 |
 | 2 | 3,00 og større | 3,00–3,69 | 40 | 38 | 38 | 30 | 24 |
-| 3,70 og større | 46 | 38 | 38 | 32 | 27 |  |  |
+| 〃 2 | 〃 3,00 og større | 3,70 og større | 46 | 38 | 38 | 32 | 27 |
 | 3 | 3,00 og større for minst én avstand | 3,00–3,69 | 47 | 44 | 40 | 32 | 28 |
-| 3,70 og større | 50 | 44 | 40 | 32 | 28 |  |  |
+| 〃 3 | 〃 3,00 og større for minst én avstand | 3,70 og større | 50 | 44 | 40 | 32 | 28 |
 | 4 eller flere | 3,00 og større for minst én avstand | 3,00 og større | 50 | 50 | 40 | 32 | 28 |
 
 ### Tabell 2.13 Tillatt totalvekt for vogntog bestående av motorvogn med 4 eller flere aksler og slepvogn eller dolly med semitrailer
@@ -1412,12 +1412,12 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 første ledd bokstav c](forskrift
 | *Antall aksler på slepvogn eller dolly med semitrailer* | *Avstand mellom aksler på slepvogn eller dolly med semitrailer* | *Minsteavstand* | *Bk10/50* | *BkT8/50* | *BkT8/40* | *Bk8/32* | *Bk6/28* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 eller flere | Alle | Mindre enn 3,00 | 32 | 28 | 28 | 24 | 18 |
-| Mindre enn 3,00 for alle avstander | 3,00–3,39 | 46 | 46 | 40 | 31 | 27 |  |
-| 3,40–3,79 | 48 | 47 | 40 | 32 | 27,5 |  |  |
-| 3,80–4,19 | 49 | 47 | 40 | 32 | 28 |  |  |
-| 4,20 og større | 50 | 47 | 40 | 32 | 28 |  |  |
+| 〃 2 eller flere | Mindre enn 3,00 for alle avstander | 3,00–3,39 | 46 | 46 | 40 | 31 | 27 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 3,40–3,79 | 48 | 47 | 40 | 32 | 27,5 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 3,80–4,19 | 49 | 47 | 40 | 32 | 28 |
+| 〃 2 eller flere | 〃 Mindre enn 3,00 for alle avstander | 4,20 og større | 50 | 47 | 40 | 32 | 28 |
 | 2 | 3,00 eller større | 3,00–3,69 | 47 | 43 | 40 | 32 | 28 |
-| 3,70 og større | 50 | 43 | 40 | 32 | 28 |  |  |
+| 〃 2 | 〃 3,00 eller større | 3,70 og større | 50 | 43 | 40 | 32 | 28 |
 | 3 eller flere | 3,00 eller større for minst én avstand | 3,00 og større | 50 | 50 | 40 | 32 | 28 |
 
 ### Tabell 2.14 Tillatt totalvekt for vogntog bestående av motorvogn med 2 aksler og påhengsvogn eller semitrailer
@@ -1429,21 +1429,21 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav a](forskrift/2
 | 1 eller flere | Alle | Mindre enn 3,00 | 19 | 16 | 16 | 16 | 12 |
 | 1 | Alle | 3,00 eller større | 29 | 24 | 24 | 24 | 18 |
 | 2 | Mindre enn 1,80 | 3,00–3,19 | 34 | 30 | 30 | 26 | 21 |
-| 3,20–3,39 | 35 | 30 | 30 | 27,1 | 21 |  |  |
-| 3,40–3,69 | 36 | 30 | 30 | 28 | 21 |  |  |
-| 3,70 eller større | 37 | 30 | 30 | 28 | 21 |  |  |
-| 1,80 eller større | 3,00–3,39 | 37 | 32 | 32 | 28 | 23 |  |
-| 3,40–3,69 | 38 | 32 | 32 | 28,6 | 24 |  |  |
-| 3,70 eller større | 39 | 32 | 32 | 29 | 24 |  |  |
+| 〃 2 | 〃 Mindre enn 1,80 | 3,20–3,39 | 35 | 30 | 30 | 27,1 | 21 |
+| 〃 2 | 〃 Mindre enn 1,80 | 3,40–3,69 | 36 | 30 | 30 | 28 | 21 |
+| 〃 2 | 〃 Mindre enn 1,80 | 3,70 eller større | 37 | 30 | 30 | 28 | 21 |
+| 〃 2 | 1,80 eller større | 3,00–3,39 | 37 | 32 | 32 | 28 | 23 |
+| 〃 2 | 〃 1,80 eller større | 3,40–3,69 | 38 | 32 | 32 | 28,6 | 24 |
+| 〃 2 | 〃 1,80 eller større | 3,70 eller større | 39 | 32 | 32 | 29 | 24 |
 | 3 eller flere | Alle | 3,00–3,39 | 37 | 35 | 35 | 28 | 23 |
-| 3,40–3,69 | 38 | 35 | 35 | 28,6 | 24 |  |  |
-| 3,70–3,99 | 39 | 35 | 35 | 29 | 24 |  |  |
-| 4,00–4,29 | 40 | 35 | 35 | 29,4 | 24 |  |  |
-| 4,30–4,59 | 41 | 35 | 35 | 29,8 | 24 |  |  |
-| 4,60–4,89 | 42 | 35 | 35 | 30,3 | 24 |  |  |
-| 4,90–5,29 | 43 | 35 | 35 | 30,7 | 24 |  |  |
-| 5,30–5,69 | 46 | 35 | 35 | 31,4 | 24 |  |  |
-| 5,70 eller større | 46 | 35 | 35 | 32 | 24 |  |  |
+| 〃 3 eller flere | 〃 Alle | 3,40–3,69 | 38 | 35 | 35 | 28,6 | 24 |
+| 〃 3 eller flere | 〃 Alle | 3,70–3,99 | 39 | 35 | 35 | 29 | 24 |
+| 〃 3 eller flere | 〃 Alle | 4,00–4,29 | 40 | 35 | 35 | 29,4 | 24 |
+| 〃 3 eller flere | 〃 Alle | 4,30–4,59 | 41 | 35 | 35 | 29,8 | 24 |
+| 〃 3 eller flere | 〃 Alle | 4,60–4,89 | 42 | 35 | 35 | 30,3 | 24 |
+| 〃 3 eller flere | 〃 Alle | 4,90–5,29 | 43 | 35 | 35 | 30,7 | 24 |
+| 〃 3 eller flere | 〃 Alle | 5,30–5,69 | 46 | 35 | 35 | 31,4 | 24 |
+| 〃 3 eller flere | 〃 Alle | 5,70 eller større | 46 | 35 | 35 | 32 | 24 |
 
 ### Tabell 2.15 Tillatt totalvekt for vogntog bestående av motorvogn med 3 aksler og påhengsvogn eller semitrailer
 
@@ -1453,35 +1453,35 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav b](forskrift/2
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 eller flere | Alle | Mindre enn 3,00 | 26 | 22 | 22 | 20 | 15 |
 | 1 | Alle | 3,00–3,19 | 33 | 30 | 30 | 26 | 21 |
-| 3,20–3,59 | 34 | 30 | 30 | 26,7 | 21 |  |  |
-| 3,60–3,99 | 35 | 30 | 30 | 27,4 | 21 |  |  |
-| 4,00–4,39 | 36 | 30 | 30 | 28 | 21 |  |  |
+| 〃 1 | 〃 Alle | 3,20–3,59 | 34 | 30 | 30 | 26,7 | 21 |
+| 〃 1 | 〃 Alle | 3,60–3,99 | 35 | 30 | 30 | 27,4 | 21 |
+| 〃 1 | 〃 Alle | 4,00–4,39 | 36 | 30 | 30 | 28 | 21 |
 | 2 | Mindre enn 1,80 | 3,00–3,29 | 37 | 36 | 36 | 28 | 24 |
-| 3,30–3,59 | 38 | 36 | 36 | 28,4 | 24 |  |  |
-| 3,60–3,89 | 39 | 36 | 36 | 28,9 | 24 |  |  |
-| 3,90–4,09 | 40 | 36 | 36 | 29,3 | 24 |  |  |
-| 4,10–4,29 | 41 | 36 | 36 | 29,6 | 24 |  |  |
-| 4,30–4,49 | 42 | 36 | 36 | 29,9 | 24 |  |  |
-| 4,50–4,69 | 43 | 36 | 36 | 30,2 | 24 |  |  |
-| 4,70–5,19 | 44 | 36 | 36 | 30,5 | 24 |  |  |
-| 5,20–5,69 | 44 | 36 | 36 | 31,3 | 24 |  |  |
-| 5,70 og større | 44 | 36 | 36 | 32 | 24 |  |  |
-| 1,80 eller større | 3,00–3,29 | 41 | 38 | 38 | 30 | 25 |  |
-| 3,30–3,59 | 42 | 38 | 38 | 30,4 | 25,5 |  |  |
-| 3,60–3,89 | 43 | 38 | 38 | 30,8 | 26 |  |  |
-| 3,90–4,19 | 44 | 38 | 38 | 31,2 | 26,5 |  |  |
-| 4,20–4,49 | 45 | 38 | 38 | 31,6 | 27 |  |  |
-| 4,50 og større | 46 | 38 | 38 | 32 | 27 |  |  |
+| 〃 2 | 〃 Mindre enn 1,80 | 3,30–3,59 | 38 | 36 | 36 | 28,4 | 24 |
+| 〃 2 | 〃 Mindre enn 1,80 | 3,60–3,89 | 39 | 36 | 36 | 28,9 | 24 |
+| 〃 2 | 〃 Mindre enn 1,80 | 3,90–4,09 | 40 | 36 | 36 | 29,3 | 24 |
+| 〃 2 | 〃 Mindre enn 1,80 | 4,10–4,29 | 41 | 36 | 36 | 29,6 | 24 |
+| 〃 2 | 〃 Mindre enn 1,80 | 4,30–4,49 | 42 | 36 | 36 | 29,9 | 24 |
+| 〃 2 | 〃 Mindre enn 1,80 | 4,50–4,69 | 43 | 36 | 36 | 30,2 | 24 |
+| 〃 2 | 〃 Mindre enn 1,80 | 4,70–5,19 | 44 | 36 | 36 | 30,5 | 24 |
+| 〃 2 | 〃 Mindre enn 1,80 | 5,20–5,69 | 44 | 36 | 36 | 31,3 | 24 |
+| 〃 2 | 〃 Mindre enn 1,80 | 5,70 og større | 44 | 36 | 36 | 32 | 24 |
+| 〃 2 | 1,80 eller større | 3,00–3,29 | 41 | 38 | 38 | 30 | 25 |
+| 〃 2 | 〃 1,80 eller større | 3,30–3,59 | 42 | 38 | 38 | 30,4 | 25,5 |
+| 〃 2 | 〃 1,80 eller større | 3,60–3,89 | 43 | 38 | 38 | 30,8 | 26 |
+| 〃 2 | 〃 1,80 eller større | 3,90–4,19 | 44 | 38 | 38 | 31,2 | 26,5 |
+| 〃 2 | 〃 1,80 eller større | 4,20–4,49 | 45 | 38 | 38 | 31,6 | 27 |
+| 〃 2 | 〃 1,80 eller større | 4,50 og større | 46 | 38 | 38 | 32 | 27 |
 | 3 eller flere | Alle | 3,00–3,29 | 41 | 41 | 39 | 30 | 25 |
-| 3,30–3,59 | 42 | 41 | 39,3 | 30,4 | 25,5 |  |  |
-| 3,60–3,89 | 43 | 41 | 39,7 | 30,8 | 26 |  |  |
-| 3,90–4,19 | 44 | 41 | 40 | 31,2 | 26,5 |  |  |
-| 4,20–4,49 | 45 | 41 | 40 | 31,6 | 27 |  |  |
-| 4,50–4,79 | 46 | 41 | 40 | 32 | 27 |  |  |
-| 4,80–5,09 | 47 | 41 | 40 | 32 | 27 |  |  |
-| 5,10–5,39 | 48 | 41 | 40 | 32 | 27 |  |  |
-| 5,40–5,69 | 49 | 41 | 40 | 32 | 27 |  |  |
-| 5,70 og større | 50 | 41 | 40 | 32 | 27 |  |  |
+| 〃 3 eller flere | 〃 Alle | 3,30–3,59 | 42 | 41 | 39,3 | 30,4 | 25,5 |
+| 〃 3 eller flere | 〃 Alle | 3,60–3,89 | 43 | 41 | 39,7 | 30,8 | 26 |
+| 〃 3 eller flere | 〃 Alle | 3,90–4,19 | 44 | 41 | 40 | 31,2 | 26,5 |
+| 〃 3 eller flere | 〃 Alle | 4,20–4,49 | 45 | 41 | 40 | 31,6 | 27 |
+| 〃 3 eller flere | 〃 Alle | 4,50–4,79 | 46 | 41 | 40 | 32 | 27 |
+| 〃 3 eller flere | 〃 Alle | 4,80–5,09 | 47 | 41 | 40 | 32 | 27 |
+| 〃 3 eller flere | 〃 Alle | 5,10–5,39 | 48 | 41 | 40 | 32 | 27 |
+| 〃 3 eller flere | 〃 Alle | 5,40–5,69 | 49 | 41 | 40 | 32 | 27 |
+| 〃 3 eller flere | 〃 Alle | 5,70 og større | 50 | 41 | 40 | 32 | 27 |
 
 ### Tabell 2.16 Tillatt totalvekt for vogntog bestående av motorvogn med 4 eller flere aksler og påhengsvogn eller semitrailer
 
@@ -1491,30 +1491,30 @@ Tabellen angir tillatt totalvekt etter [§ 2-8 annet ledd bokstav c](forskrift/2
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 eller flere | Alle | Mindre enn 3,00 | 32 | 28 | 28 | 24 | 18 |
 | 1 | Alle | 3,00–3,29 | 38 | 36 | 36 | 28 | 23 |
-| 3,30–3,59 | 39 | 36 | 36 | 28,4 | 23,5 |  |  |
-| 3,60–3,89 | 40 | 36 | 36 | 28,9 | 24 |  |  |
-| 3,90–4,19 | 41 | 36 | 36 | 29,3 | 24 |  |  |
-| 4,20–4,69 | 42 | 36 | 36 | 29,8 | 24 |  |  |
-| 4,70–5,19 | 42 | 36 | 36 | 30,5 | 24 |  |  |
-| 5,20–5,69 | 42 | 36 | 36 | 31,3 | 24 |  |  |
-| 5,70 og større | 42 | 36 | 36 | 32 | 24 |  |  |
+| 〃 1 | 〃 Alle | 3,30–3,59 | 39 | 36 | 36 | 28,4 | 23,5 |
+| 〃 1 | 〃 Alle | 3,60–3,89 | 40 | 36 | 36 | 28,9 | 24 |
+| 〃 1 | 〃 Alle | 3,90–4,19 | 41 | 36 | 36 | 29,3 | 24 |
+| 〃 1 | 〃 Alle | 4,20–4,69 | 42 | 36 | 36 | 29,8 | 24 |
+| 〃 1 | 〃 Alle | 4,70–5,19 | 42 | 36 | 36 | 30,5 | 24 |
+| 〃 1 | 〃 Alle | 5,20–5,69 | 42 | 36 | 36 | 31,3 | 24 |
+| 〃 1 | 〃 Alle | 5,70 og større | 42 | 36 | 36 | 32 | 24 |
 | 2 | Mindre enn 1,80 | 3,00–3,39 | 42 | 42 | 38 | 29 | 25 |
-| 3,40–3,79 | 43 | 42 | 38,7 | 29,7 | 25,6 |  |  |
-| 3,80–4,09 | 44 | 42 | 39,4 | 30,4 | 26,1 |  |  |
-| 4,10–4,39 | 45 | 42 | 40 | 30,9 | 26,6 |  |  |
-| 4,40–4,69 | 46 | 42 | 40 | 31,5 | 27 |  |  |
-| 4,70–4,99 | 47 | 42 | 40 | 32 | 27 |  |  |
-| 5,00–5,29 | 48 | 42 | 40 | 32 | 27 |  |  |
-| 5,30–5,59 | 49 | 42 | 40 | 32 | 27 |  |  |
-| 5,60 og større | 50 | 42 | 40 | 32 | 27 |  |  |
+| 〃 2 | 〃 Mindre enn 1,80 | 3,40–3,79 | 43 | 42 | 38,7 | 29,7 | 25,6 |
+| 〃 2 | 〃 Mindre enn 1,80 | 3,80–4,09 | 44 | 42 | 39,4 | 30,4 | 26,1 |
+| 〃 2 | 〃 Mindre enn 1,80 | 4,10–4,39 | 45 | 42 | 40 | 30,9 | 26,6 |
+| 〃 2 | 〃 Mindre enn 1,80 | 4,40–4,69 | 46 | 42 | 40 | 31,5 | 27 |
+| 〃 2 | 〃 Mindre enn 1,80 | 4,70–4,99 | 47 | 42 | 40 | 32 | 27 |
+| 〃 2 | 〃 Mindre enn 1,80 | 5,00–5,29 | 48 | 42 | 40 | 32 | 27 |
+| 〃 2 | 〃 Mindre enn 1,80 | 5,30–5,59 | 49 | 42 | 40 | 32 | 27 |
+| 〃 2 | 〃 Mindre enn 1,80 | 5,60 og større | 50 | 42 | 40 | 32 | 27 |
 | 2 | 1,80 eller større | 3,00–3,39 | 46 | 46 | 40 | 31 | 27 |
-| 3,40–3,79 | 48 | 47 | 40 | 32 | 27,5 |  |  |
-| 3,80–4,19 | 49 | 47 | 40 | 32 | 28 |  |  |
-| 4,20 og større | 50 | 47 | 40 | 32 | 28 |  |  |
+| 〃 2 | 〃 1,80 eller større | 3,40–3,79 | 48 | 47 | 40 | 32 | 27,5 |
+| 〃 2 | 〃 1,80 eller større | 3,80–4,19 | 49 | 47 | 40 | 32 | 28 |
+| 〃 2 | 〃 1,80 eller større | 4,20 og større | 50 | 47 | 40 | 32 | 28 |
 | 3 eller flere | Alle | 3,00–3,39 | 46 | 46 | 40 | 31 | 27 |
-| 3,40–3,79 | 48 | 47 | 40 | 32 | 27,5 |  |  |
-| 3,80–4,19 | 49 | 47 | 40 | 32 | 28 |  |  |
-| 4,20 og større | 50 | 47 | 40 | 32 | 28 |  |  |
+| 〃 3 eller flere | 〃 Alle | 3,40–3,79 | 48 | 47 | 40 | 32 | 27,5 |
+| 〃 3 eller flere | 〃 Alle | 3,80–4,19 | 49 | 47 | 40 | 32 | 28 |
+| 〃 3 eller flere | 〃 Alle | 4,20 og større | 50 | 47 | 40 | 32 | 28 |
 
 ### Tabell 2.17 Tillatt totalvekt for vogntog bestående av motorvogn med slepvogn på vegstrekninger i Bk10/60
 
@@ -1522,7 +1522,7 @@ Tabellen angir tillatte totalvekter for vogntog som oppfyller vilkårene i [§ 2
 
 | *Avstand fra første til siste aksel i meter* | *Vogntog med* |  | *Vogntog hvor motorvognen bruker biogass med* |  | *Vogntog hvor motorvognen er nullutslippskjøretøy med* |
 | --- | --- | --- | --- | --- | --- |
-| *6 aksler* | *7 aksler* | *6 aksler* | *7 aksler* | *6 eller 7 aksler* |  |
+| 〃 *Avstand fra første til siste aksel i meter* | *6 aksler* | *7 aksler* | *6 aksler* | *7 aksler* | *6 eller 7 aksler* |
 | 15,60 eller mindre | 50 | 50 | 50 | 50 | 50 |
 | 15,61–16,00 | 51 | 51 | 51 | 51 | 51 |
 | 16,01–16,20 | 52 | 52 | 52 | 52 | 52 |
@@ -1580,9 +1580,9 @@ Tabellen angir tillatte totalvekter på vegstrekninger i BkT8/60 for tømmertran
 | *Vogntog med* | *Slepvogn med* | *Totalvekt* |
 | --- | --- | --- |
 | 3 aksler | 4 aksler | 52 |
-| 5 aksler | 55 |  |
+| 〃 3 aksler | 5 aksler | 55 |
 | 4 aksler | 4 aksler | 58 |
-| 5 aksler | 60 |  |
+| 〃 4 aksler | 5 aksler | 60 |
 
 ### Tabell 4.3 Tillatt totalvekt for slepvogn og dolly med semitrailer for tømmertransport, modulvogntog og 24-metersvogntog
 
@@ -1591,14 +1591,14 @@ Tabellen angir tillatt totalvekt for slepvogn og dolly med semitrailer for tømm
 | *Antall aksler* | *Avstand fra første til siste aksel i meter* | *Bk10/60* | *BkT8/60* |
 | --- | --- | --- | --- |
 | 4 eller flere | Mindre enn 5,80 | 30 | 28 |
-| 5,80–6,35 | 32 | 29 |  |
-| 6,36–6,90 | 33 | 30 |  |
-| 6,91–7,45 | 34 | 30 |  |
-| 7,46–8,00 | 35 | 30 |  |
-| 8,01 eller større | 36 | 30 |  |
+| 〃 4 eller flere | 5,80–6,35 | 32 | 29 |
+| 〃 4 eller flere | 6,36–6,90 | 33 | 30 |
+| 〃 4 eller flere | 6,91–7,45 | 34 | 30 |
+| 〃 4 eller flere | 7,46–8,00 | 35 | 30 |
+| 〃 4 eller flere | 8,01 eller større | 36 | 30 |
 | 5 eller flere | 6,91–7,45 | 34 | 31 |
-| 7,46–8,00 | 35 | 32 |  |
-| 8,01 eller større | 36 | 33 |  |
+| 〃 5 eller flere | 7,46–8,00 | 35 | 32 |
+| 〃 5 eller flere | 8,01 eller større | 36 | 33 |
 
 ### Tabeller til [kapittel 6](forskrift/2026-11-30-2619/kap6), [7](forskrift/2026-11-30-2619/kap7) og [8](forskrift/2026-11-30-2619/kap8)
 
@@ -1612,7 +1612,7 @@ Tabellen angir øvre grenser i tonn for last fra hver aksel og tillatt last fra 
 
    | *Last fra* | *Akselavstand i meter* | *Veggruppe A* |  |  | *Veggruppe B* |  |  |
    | --- | --- | --- | --- | --- | --- | --- | --- |
-   | *Bk10* | *BkT8* | *Bk8* | *Bk10* | *BkT8* | *Bk8* |  |  |
+   | 〃 *Last fra* | 〃 *Akselavstand i meter* | *Bk10* | *BkT8* | *Bk8* | *Bk10* | *BkT8* | *Bk8* |
    | 1 aksel | Alle | 11 | 9 | 9 | 11 | 9 | 9 |
    | 2 aksler (boggi) | 1,30–1,79 | 21 | 16 | 16 | 20 | 14 | 14 |
    | 2 aksler (boggi) | 1,20–1,29 | 20 | 16 | 16 | 19 | 14 | 14 |
@@ -1662,7 +1662,7 @@ Tabellen angir tillatt last i tonn fra hver aksel og fra akselkombinasjoner på 
 
    | *Stort vogntog for spesialtransport med* | *Uten gods* |  | *Én udelbar lastenhet* |  | *Flere udelbare lastenheter som er lenger enn tillatt for vegstrekningen* |  | *Flere udelbare lastenheter som er bredere enn tillatt for vegen* |  |
    | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-   | *Lengde* | *Bredde* | *Lengde* | *Bredde* | *Lengde* | *Bredde* | *Lengde* | *Bredde* |  |
+   | 〃 *Stort vogntog for spesialtransport med* | *Lengde* | *Bredde* | *Lengde* | *Bredde* | *Lengde* | *Bredde* | *Lengde* | *Bredde* |
    | tilhenger med 5 eller flere aksler med lik avstand mellom akslene spesielt innrettet for transport av udelbart gods | 22,00 | 3,00 | 22,00 | 3,25 | 22,00 | 2,55 | *L* | 3,25 |
    | semitrailer med styrbar aksel | 22,00 | 3,00 | 22,00 | 3,25 | 22,00 | 2,55 | *L* | 3,25 |
    | semitrailer uten styrbar aksel | 17,50 | 3,00 | 20,00 | 3,25 | 20,00 | 2,55 | *L* | 3,25 |
@@ -1684,13 +1684,13 @@ Tabellen angir tillatt last i tonn fra hver aksel og fra akselkombinasjoner på 
 
    | *Type kjøretøy og vogntog* | *Tomt vogntog ved en forutgående eller etterfølgende transport av udelbart gods* |  | *Én udelbar lastenhet* |  | *Flere udelbare lastenheter som er lenger enn tillatt for vegstrekningen* |  | *Flere udelbare lastenheter som er bredere enn tillatt for vegen* |  |
    | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-   | *Lengde* | *Bredde* | *Lengde* | *Bredde* | *Lengde* | *Bredde* | *Lengde* | *Bredde* |  |
+   | 〃 *Type kjøretøy og vogntog* | *Lengde* | *Bredde* | *Lengde* | *Bredde* | *Lengde* | *Bredde* | *Lengde* | *Bredde* |
    | Lite vogntog for spesialtransport med semitrailer | 17,50 | 2,55 | 20,00 | 3,25 | 20,00 | 2,55 | *L* | 3,25 |
    | Lite vogntog for spesialtransport med uttrekkbar semitrailer beregnet på transport av langt og smalt udelbart gods, som ikke er egnet for transport med bredde over 2,55 meter | 17,50 | 2,55 | 20,00 | 2,55 | 20,00 | 2,55 | *Ikke tillatt* |  |
-   | Lite vogntog for spesialtransport med uttrekkbar slep- eller påhengsvogn beregnet på transport av langt og smalt udelbart gods, som ikke er egnet for transport med bredde over 2,55 meter | 19,50 | 2,55 | 20,00 | 2,55 | 20,00 | 2,55 |  |  |
+   | Lite vogntog for spesialtransport med uttrekkbar slep- eller påhengsvogn beregnet på transport av langt og smalt udelbart gods, som ikke er egnet for transport med bredde over 2,55 meter | 19,50 | 2,55 | 20,00 | 2,55 | 20,00 | 2,55 | 〃 *Ikke tillatt* |  |
    | Ordinært vogntog med semitrailer | 17,50 | 2,55 | 20,00 | 3,25 | 20,00 | 2,55 | *L* | 3,25 |
    | Ordinært vogntog med slep- eller påhengsvogn | 19,50 | 2,55 | 19,50 | 3,25 | *Ikke tillatt* |  | *L* | 3,25 |
-   | Motorvogn N2 eller N3 | 12,00 | 2,55 | 12,00 | 3,25 | 12,00 | 3,25 |  |  |
+   | Motorvogn N2 eller N3 | 12,00 | 2,55 | 12,00 | 3,25 | 〃 *Ikke tillatt* |  | 12,00 | 3,25 |
 
 ### Tabell 8.3 Tillatte lengder og bredder ved samlast med vogntog for spesialtransport, ordinært vogntog og motorvogn
 
@@ -1700,7 +1700,7 @@ Tabellen angir tillatt last i tonn fra hver aksel og fra akselkombinasjoner på 
 
 | *Type ordinært vogntog eller motorvogn* | *19,50-veg* |  | *12,40 og 15,00-veg* |  |
 | --- | --- | --- | --- | --- |
-| *Lengde* | *Bredde* | *Lengde* | *Bredde* |  |
+| 〃 *Type ordinært vogntog eller motorvogn* | *Lengde* | *Bredde* | *Lengde* | *Bredde* |
 | Vogntog med semitrailer | *L* | 2,55 | *Ikke tillatt* |  |
 | Vogntog med slep- eller påhengsvogn | 19,50 | 2,55 | Kun på motorvogn | 2,55 |
 | Motorvogn N2 eller N3 | 12,00 | 2,55 | 12,00 | 2,55 |
@@ -1711,7 +1711,7 @@ Tabellen angir øvre grenser for last fra hver aksel og last fra akselkombinasjo
 
 | *Last fra* | *Akselavstand i meter* | *Veggruppe A* |  |  | *Veggruppe B* |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Bk10* | *BkT8* | *Bk8* | *Bk10* | *BkT8* | *Bk8* |  |  |
+| 〃 *Last fra* | 〃 *Akselavstand i meter* | *Bk10* | *BkT8* | *Bk8* | *Bk10* | *BkT8* | *Bk8* |
 | 1 aksel | Alle | 11 | 9 | 9 | 11 | 9 | 9 |
 | 2 aksler (boggi) | 1,30–1,79 | 21 | 16 | 16 | 20 | 14 | 14 |
 | 2 aksler (boggi) | 1,20–1,29 | 20 | 16 | 16 | 19 | 14 | 14 |
@@ -1725,7 +1725,7 @@ Tabellen angir øvre grenser for last fra hver aksel og tillatt last fra akselko
 
 | *Last fra* | *Akselavstand i meter* | *Veggruppe A* |  |  | *Veggruppe B* |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Bk10* | *BkT8* | *Bk8* | *Bk10* | *BkT8* | *Bk8* |  |  |
+| 〃 *Last fra* | 〃 *Akselavstand i meter* | *Bk10* | *BkT8* | *Bk8* | *Bk10* | *BkT8* | *Bk8* |
 | 1 aksel | Alle | 12 | 10 | 10 | 12 | 10 | 10 |
 | 2 aksler (boggi) | 1,30–1,79 | 21 | 16 | 16 | 21 | 16 | 16 |
 | 2 aksler (boggi) | 1,20–1,29 | 20 | 16 | 16 | 20 | 16 | 16 |
@@ -1834,7 +1834,7 @@ Tabellen angir tillatt last fra hver aksel og last fra akselkombinasjoner i tonn
 
    | *Last fra* | *På veg inkludert bru* |  |  |  | *Ved brupassering i maksimalt 15 km/t* |  |  |  |
    | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-   | *Bk10* | *BkT8* | *Bk8* | *Bk6* | *Bk10* | *BkT8* | *Bk8* | *Bk6* |  |
+   | 〃 *Last fra* | *Bk10* | *BkT8* | *Bk8* | *Bk6* | *Bk10* | *BkT8* | *Bk8* | *Bk6* |
    | 1 aksel | 16 | 11 | 11 | 8 | 19 | 13 | 13 | 10 |
    | 2 aksler (boggi) | 24 | 18 | 16 | 12 | 27 | 20 | 18 | 14 |
    | 3 aksler (trippelboggi) | 30 | 24 | 21 | 16 | 33 | 26 | 23 | 18 |
@@ -1847,7 +1847,7 @@ Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last 
 
 | *Last fra* | *Last teleløsning* |  |  |
 | --- | --- | --- | --- |
-| *8* | *7* | *6* |  |
+| 〃 *Last fra* | *8* | *7* | *6* |
 | 1 aksel | 8 | 7 | 6 |
 | 2 aksler (boggi) | 12 | 10,5 | 9 |
 | 2 aksler (boggi), der minst én har tvillingmonterte hjul | 14 | 12 | 10 |
@@ -1860,7 +1860,7 @@ Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last 
 
 | *Last fra* | *Aksellast teleløsning* |  |
 | --- | --- | --- |
-| *7* | *6* |  |
+| 〃 *Last fra* | *7* | *6* |
 | 1 aksel | 7 | 6 |
 | 2 aksler (boggi) | 10,5 | 9 |
 | 2 aksler (boggi), der minst én har tvillingmonterte hjul | 12 | 10 |
@@ -1873,7 +1873,7 @@ Tabellen angir hvilke restriksjoner som kan gis for last fra hver aksel og last 
 
 | *Last fra* | *Aksellast teleløsning* |  |
 | --- | --- | --- |
-| *7* | *6* |  |
+| 〃 *Last fra* | *7* | *6* |
 | Hver aksel | 7 | 6 |
 | 2 aksler (boggi) | 10,5 | 9 |
 | 2 aksler (boggi), der minst én har tvillingmonterte hjul | 12 | 10 |

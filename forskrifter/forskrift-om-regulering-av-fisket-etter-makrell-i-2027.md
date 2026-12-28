@@ -144,15 +144,15 @@ Fartøy med adgang til å delta i lukket gruppe kan fiske og lande følgende kva
 | *Hjemmelslengde* | *Deltakeradgang* | *Kvotefaktor* | *Fartøykvote (garantert) for alle fartøy (tonn)* |
 | --- | --- | --- | --- |
 | 0–9,99 | Garn og snøre | 1,3544 | 15,819 |
-| Not | 1,4246 | 16,638 |  |
+| 〃 0–9,99 | Not | 1,4246 | 16,638 |
 | 10–12,99 | Garn og snøre | 2,3701 | 27,681 |
-| Not | 1,8129 | 21,174 |  |
+| 〃 10–12,99 | Not | 1,8129 | 21,174 |
 | 13–14,99 | Garn og snøre | 2,3701 | 27,681 |
-| Not | 4,9777 | 58,137 |  |
+| 〃 13–14,99 | Not | 4,9777 | 58,137 |
 | 15–17,99 | Garn og snøre | 2,8847 | 33,692 |
-| Not | 7,0565 | 82,416 |  |
+| 〃 15–17,99 | Not | 7,0565 | 82,416 |
 | 18–21,35 | Garn og snøre | 2,8847 | 33,692 |
-| Not | 11,0682 | 129,270 |  |
+| 〃 18–21,35 | Not | 11,0682 | 129,270 |
 
 Kvoten til det enkelte fartøy beregnes ved å multiplisere fartøyets kvotefaktorer med en kvoteenhet. Kvoteenheten for beregning av fartøykvoten er 11,6794 tonn. Av den totale fartøykvoten kan en maksimalkvote beregnet på grunnlag av en delkvoteenhet på 8,5274 tonn fiskes i Storbritannias økonomiske sone.
 

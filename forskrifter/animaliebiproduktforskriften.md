@@ -6463,7 +6463,7 @@ Import av fotografisk gelatin
 | *Opprinnelses­tredjeland* | *Opprinnelses­anlegg* | *Bestemmelses­medlemsstat* | *Grensekontroll­stasjon der varen først føres inn i Unionen* | *Godkjent fotovirksomhet* |
 | --- | --- | --- | --- | --- |
 | Japan | Nitta Gelatin Inc., 2-22 Futamata Yao-City, Osaka 581-0024 Japan<br>Jellice Co., Ltd. 4-1, Sakae 4-Chome, Tagajo-City, Miyagi 985-0833 Japan | Nederland | Rotterdam<br>Schiphol lufthavn – Amsterdam | Fujifilm Manufacturing Europe B.V., Oudenstaart 1, 5047 TK Tilburg, Nederland |
-| Nitta Gelatin Inc., 2-22 Futamata Yao-City, Osaka 581-0024 Japan | Tsjekkia | Hamburg | FOMA Bohemia, spol. SRO Jana Krušinky 1604 501 04 Hradec Králové, Tsjekkia |  |
+| 〃 Japan | Nitta Gelatin Inc., 2-22 Futamata Yao-City, Osaka 581-0024 Japan | Tsjekkia | Hamburg | FOMA Bohemia, spol. SRO Jana Krušinky 1604 501 04 Hradec Králové, Tsjekkia |
 | De forente stater | Eastman Gelatine Corporation, 227 Washington Street, Peabody, MA, 01960 USA<br>Gelita North America, 2445 Port Neal Industrial Road Sergeant Bluff, Iowa, 51054 USA | Tsjekkia | Hamburg | FOMA Bohemia, spol. SRO Jana Krušinky 1604 501 04 Hradec Králové, Tsjekkia |
 
 ◄**M36**

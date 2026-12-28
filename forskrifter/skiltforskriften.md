@@ -86,7 +86,7 @@ Unntak fra bestemmelsene i nummeret her kan være fastsatt for enkelte skilt ell
 | 142 |  |  | 142 Barn<br>Skiltet varsler om sted på eller langs veg hvor barn ofte ferdes eller oppholder seg i forbindelse med skole, barnehage, lekeplass e.l. |
 | 144 |  |  | 144 Syklende<br>Skiltet varsler om sted hvor syklende ofte krysser eller kjører ut på vegen, eller om syklende i tunnel. |
 | 146.1 | 146.2 | 146.3 | 146 Dyr<br>Skiltet varsler at dyr ofte ferdes over eller langs vegen. |
-| 146.4 | 146.5 |  |  |
+| 146.4 | 146.5 |  | 〃 146 Dyr<br>Skiltet varsler at dyr ofte ferdes over eller langs vegen. |
 | 148 |  |  | 148 Møtende trafikk<br>Skiltet varsler at kjørebanen har kjørende trafikk i begge retninger. |
 | 149 |  |  | 149 Kø |
 | 150 |  |  | 150 Fly<br>Skiltet varsler at fly kan fly lavt over eller nær vegen. |
@@ -415,7 +415,7 @@ Symboler på vegruteskilt kan vises på andre vegvisningsskilt. Vegruteskilt som
 | 723.41 |  |  | 723.41 Omkjøringsrute for store kjøretøy |
 | 723.51 |  |  | 723.51 Rute for transport av farlig gods |
 | 723.61 | 723.62 | 723.63 | 723.61-66 Andre omkjøringsruter |
-| 723.64 | 723.65 | 723.66 |  |
+| 723.64 | 723.65 | 723.66 | 〃 723.61-66 Andre omkjøringsruter |
 | 723.71 | 723.72 |  | 723.71-72 Kryssnummer på flerfeltsveg |
 | 723.73 |  |  | 723.73 Kryssnummer på tofeltsveg |
 | 725 (Eksempler) |  |  | 725 Avstandsskilt<br>Skiltet viser avstanden i km til angitte mål eller til nærmeste kryss eller avkjøringsmulighet. |

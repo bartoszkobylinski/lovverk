@@ -3488,7 +3488,7 @@ EU-liste over BPA og andre farlige bisfenoler og farlige bisfenolderivater som e
   | --- | --- | --- | --- | --- | --- |
   | *FCM-stoffnr.* | *CAS-nr.* | *Stoffnavn* | *Type materiale* | *Særlig anvendelse* | *Andre begrensninger* |
   | 151 | 80-05-7 | 4,4’-isopropylidendifenol( bisfenol A) | Lakker og belegg. | Til bruk som monomer eller utgangsstoff ved framstilling av flytende epoksyharpikser til anvendelse på selvbærende materialer eller gjenstander med en kapasitet på over 1 000 liter som kommer i kontakt med næringsmidler. | Migrasjon til næringsmidler skal ikke kunne påvises.<br>Ferdige gjenstander som kommer i kontakt med næringsmidler, skal rengjøres og skylles før første kontakt med næringsmidler |
-  | Plast | Til bruk som monomer eller utgangsstoff ved framstilling av enheter av polysulfon for membranfiltrering | Migrasjon til næringsmidler skal ikke kunne påvises.<br>Ferdige gjenstander som kommer i kontakt med næringsmidler, skal rengjøres og skylles før første kontakt med næringsmidler |  |  |  |
+  | 〃 151 | 〃 80-05-7 | 〃 4,4’-isopropylidendifenol( bisfenol A) | Plast | Til bruk som monomer eller utgangsstoff ved framstilling av enheter av polysulfon for membranfiltrering | Migrasjon til næringsmidler skal ikke kunne påvises.<br>Ferdige gjenstander som kommer i kontakt med næringsmidler, skal rengjøres og skylles før første kontakt med næringsmidler |
 
 ### VEDLEGG III
 
@@ -4710,13 +4710,13 @@ Samsvarserklæring som skal brukes av omdanningsforetak dersom det omdannede pla
 | Avsnitt 3: Anvisninger og informasjon til brukere av produktet |  |  |  |  |
 | 3.2 | Anvisninger til brukere nedover i forsyningskjeden, inkludert sluttbrukere |  |  |  |
 | 3.2.1 | Produktet som er angitt i avsnitt 1.2, er: (kryss av det som er relevant, begge ruter kan krysses av) | A) Materialgjenvunnet plast for ytterligere omdanningstrinn |  | ☐ |
-| B) Et ferdig plastmateriale eller en ferdig plastgjenstand som er egnet for kontakt med næringsmidler uten ytterligere bearbeiding. |  | ☐ |  |  |
+| 〃 3.2.1 | 〃 Produktet som er angitt i avsnitt 1.2, er: (kryss av det som er relevant, begge ruter kan krysses av) | B) Et ferdig plastmateriale eller en ferdig plastgjenstand som er egnet for kontakt med næringsmidler uten ytterligere bearbeiding. |  | ☐ |
 | 3.2.2 | Næringsmiddeltype(r) som materialet eller gjenstanden er beregnet på å komme i kontakt med |  |  |  |
 | 3.2.3 | Varighet og temperatur for behandling og lagring i kontakt med næringsmiddelet |  |  |  |
 | 3.2.4 | Det største forholdet mellom overflate som kommer i kontakt med næringsmiddelet, og mengden næringsmiddel som samsvar er kontrollert for |  |  |  |
 | 3.2.5 | Liste over tilsatte stoffer med migrasjonsgrenser; rader legges til ved behov.<br>(Merknad: FCM-nummer og spesifikk migrasjonsgrense (SML) foreligger kanskje ikke for visse stoffer) | FCM-nr.\* | Annen betegnelse (CAS-nr., kjemisk betegnelse) | SMG\* (mg/kg næringsmiddel) |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| 〃 3.2.5 | 〃 Liste over tilsatte stoffer med migrasjonsgrenser; rader legges til ved behov.<br>(Merknad: FCM-nummer og spesifikk migrasjonsgrense (SML) foreligger kanskje ikke for visse stoffer) |  |  |  |
+| 〃 3.2.5 | 〃 Liste over tilsatte stoffer med migrasjonsgrenser; rader legges til ved behov.<br>(Merknad: FCM-nummer og spesifikk migrasjonsgrense (SML) foreligger kanskje ikke for visse stoffer) |  |  |  |
 | 3.2.6 | Andre relevante opplysninger og anvisninger, inkludert i samsvar med nr. 7 og 9 i vedlegg IV til kommisjonsforordning [(EU) nr. 10/2011](eu/32011r0010)[^1] |  |  |  |
 | 3.2.7 | Den materialgjenvunne plasten som omfattes av denne erklæringen, er innelukket i et lag i flerlags materialer eller gjenstander som omfattes av henholdsvis artikkel 13 eller 14 i forordning [(EU) nr. 10/2011](eu/32011r0010), og som inneholder plast framstilt i samsvar med nevnte forordning i ett eller flere andre lag. Det foreligger en separat samsvarserklæring i samsvar med artikkel 15 i den forordningen for det eller de lagene, som må tas i betraktning. |  |  | ☐ |
 

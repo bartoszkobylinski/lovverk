@@ -466,29 +466,29 @@ Samtidig oppheves følgende forskrifter:
 | *Tjeneste* | *Beskrivelse* | *Gebyr* |
 | --- | --- | --- |
 | Godkjenning av aktivt stoff, beskyttende middel eller synergist | Søknad er sendt inn av flere søkere som samarbeider om nødvendig dokumentasjon | 8 625 400 |
-| Søknad er sendt inn av én søker | 5 750 270 |  |
-| Søknad om endring i godkjenning | 255 570 |  |
+| 〃 Godkjenning av aktivt stoff, beskyttende middel eller synergist | Søknad er sendt inn av én søker | 5 750 270 |
+| 〃 Godkjenning av aktivt stoff, beskyttende middel eller synergist | Søknad om endring i godkjenning | 255 570 |
 | Medrapportør aktivt stoff, beskyttende middel eller synergist<br><br>(Maksimale satser, må avregnes ift. arbeidsfordeling mellom rapportør og medrapportør) | Søknad er sendt inn av flere søkere som samarbeider om nødvendig dokumentasjon | 4 312 695 |
-| Søknad er sendt inn av én søker | 2 875 135 |  |
-| Medrapportering som påbegynnes etter at rapporterende lands vurdering er oversendt EFSA | 4 422 245 |  |
+| 〃 Medrapportør aktivt stoff, beskyttende middel eller synergist<br><br>(Maksimale satser, må avregnes ift. arbeidsfordeling mellom rapportør og medrapportør) | Søknad er sendt inn av én søker | 2 875 135 |
+| 〃 Medrapportør aktivt stoff, beskyttende middel eller synergist<br><br>(Maksimale satser, må avregnes ift. arbeidsfordeling mellom rapportør og medrapportør) | Medrapportering som påbegynnes etter at rapporterende lands vurdering er oversendt EFSA | 4 422 245 |
 
 ### Del B: Preparater
 
 | *Tjeneste* | *Beskrivelse* | *Gebyr* | *Redusert gebyr [§ 2-2](forskrift/2026-04-27-745/§2-2) bokstav* |  |
 | --- | --- | --- | --- | --- |
-| *a.* | *b.* |  |  |  |
+| 〃 *Tjeneste* | 〃 *Beskrivelse* | 〃 *Gebyr* | *a.* | *b.* |
 | Godkjenning av preparater<br>(Førstegangs­vurderinger og revurderinger) | Norge er saksbehandlende land i sonen | 498 345 |  |  |
-| Tillegg for flere aktive stoffer | 63 895 |  |  |  |
-| Tillegg for ekvivalensbedømming | 15 335 |  |  |  |
-| Tillegg for preparat som inneholder GM-mikroorganismer | 76 675 |  |  |  |
+| 〃 Godkjenning av preparater<br>(Førstegangs­vurderinger og revurderinger) | Tillegg for flere aktive stoffer | 63 895 |  |  |
+| 〃 Godkjenning av preparater<br>(Førstegangs­vurderinger og revurderinger) | Tillegg for ekvivalensbedømming | 15 335 |  |  |
+| 〃 Godkjenning av preparater<br>(Førstegangs­vurderinger og revurderinger) | Tillegg for preparat som inneholder GM-mikroorganismer | 76 675 |  |  |
 |  | Norge er berørt land i sonen – saken behandles av annet land<br>(Nasjonal godkjenning) | 230 005 |  |  |
-| Tillegg for preparat som inneholder GM-mikroorganismer | 76 675 |  |  |  |
+|  | Tillegg for preparat som inneholder GM-mikroorganismer | 76 675 |  |  |
 |  | Norge er saksbehandlende land for preparat som vurderes for hele EØS-området (preparater for bruk i veksthus, beisemiddel m.m.) | 562 250 |  |  |
-| Tillegg for flere aktive stoffer | 63 895 |  |  |  |
-| Tillegg for ekvivalensbedømming | 15 335 |  |  |  |
+|  | Tillegg for flere aktive stoffer | 63 895 |  |  |
+|  | Tillegg for ekvivalensbedømming | 15 335 |  |  |
 |  | Norge er saksbehandlende land for lavrisikopreparat | 74 110 |  |  |
-| Tillegg for flere aktive stoffer | 63 895 |  |  |  |
-| Tillegg for ekvivalensbedømming | 15 335 |  |  |  |
+|  | Tillegg for flere aktive stoffer | 63 895 |  |  |
+|  | Tillegg for ekvivalensbedømming | 15 335 |  |  |
 |  | Nasjonal godkjenning av hjelpestoff (adjuvant) | 74 110 |  |  |
 |  | Nasjonal godkjenning av lavrisikopreparat (Norge er berørt land) | 10 855 |  |  |
 |  | Norge er saksbehandlende land når dyrkingsareal er under 30 000 dekar i sonen | 74 110 |  |  |
@@ -508,7 +508,7 @@ Samtidig oppheves følgende forskrifter:
 |  | Endring av preparatsammensetning som medfører merarbeid for Norge | 25 560 |  |  |
 |  | Andre endringer av administrativ art (f.eks. produktnavn) som medfører merarbeid for Norge | 10 215 |  |  |
 | Dispensasjoner | Nødssituasjon som gjelder plantehelse | 2 550 |  |  |
-| Forskning og utvikling | 2 550 |  |  |  |
+| 〃 Dispensasjoner | Forskning og utvikling | 2 550 |  |  |
 | Godkjenning av parallellhandel | Preparatet er godkjent i et annet land i EØS-området og er identisk med et som alt er på markedet i Norge | 25 560 |  |  |
 | Utvidet preparatgodkjenning | Utvidelse av allerede godkjent preparat til bruk på vekst som dyrkes på lite areal eller til bruk ved et eksepsjonelt behov i vekst som dyrkes i større omfang. | 10 855 |  |  |
 | Endring av pågående søknad | Tillegg for endring av en pågående søknad, når endringen krever ny vurdering av de ensartede prinsippene (f.eks. bruksutvidelse, endret dose eller påføringsmetode). | 63 895 |  |  |

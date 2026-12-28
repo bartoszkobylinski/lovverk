@@ -172,10 +172,10 @@ Målinger av mengder produsert petroleum, petroleum som brennes, og gass som sli
 | *Type måling:* | *Målestørrelse* | *Usikkerhetsgrense* |
 | --- | --- | --- |
 | Leverings-måling | Netto mengde (standard volum eller masse) olje i en leveranse eller i en måleperiode på en måned | 0,30 % |
-| Mengde (standard volum, masse eller energi) gass i en måleperiode på en måned | 1,0 % |  |
-| Mengde (masse eller energi) LNG i en leveranse | 0,5 % |  |
+| 〃 Leverings-måling | Mengde (standard volum, masse eller energi) gass i en måleperiode på en måned | 1,0 % |
+| 〃 Leverings-måling | Mengde (masse eller energi) LNG i en leveranse | 0,5 % |
 | Allokerings-måling | Netto mengde (standard volum eller masse) olje i en måleperiode på inntil en måned | 0,5 % |
-| Mengde (standard volum eller masse) gass i en måleperiode på inntil en måned | 1,5 % |  |
+| 〃 Allokerings-måling | Mengde (standard volum eller masse) gass i en måleperiode på inntil en måned | 1,5 % |
 
 (2) Målinger av mengder petroleum som brennes, naturgass som slippes til luft og CO2 som utskilles fra petroleum og slippes til luft, skal oppfylle kravene til målestørrelser og usikkerhetsgrenser i tabell 2. Når særlige grunner tilsier det, kan Sokkeldirektoratet etter søknad dispensere fra kravet til usikkerhetsgrense i tabell 2 for faklet petroleum og naturgass sluppet til luft.
 
@@ -184,10 +184,10 @@ Målinger av mengder produsert petroleum, petroleum som brennes, og gass som sli
 | *Type måling:* | *Målestørrelse* | *Usikkerhetsgrense* |
 | --- | --- | --- |
 | CO2-avgiftsmåling | Mengde (standard volum) naturgass brukt som brensel til kraft- og varmeproduksjon i en måleperiode på en måned | 1,5 % |
-| Mengde (volum) diesel og annen petroleum i væskeform brukt som brensel til kraft- og varmeproduksjon i en måleperiode på en måned | Angis av rettighetshaver |  |
-| Mengde (standard volum) petroleum faklet i en måleperiode på en måned | 7,5 % |  |
-| Mengde (standard volum) naturgass sluppet til luft i en måleperiode på en måned | 7,5 % |  |
-| Mengde (standard volum) CO2 utskilt fra petroleum og sluppet til luft i en måleperiode på en måned | 7,5 % |  |
+| 〃 CO2-avgiftsmåling | Mengde (volum) diesel og annen petroleum i væskeform brukt som brensel til kraft- og varmeproduksjon i en måleperiode på en måned | Angis av rettighetshaver |
+| 〃 CO2-avgiftsmåling | Mengde (standard volum) petroleum faklet i en måleperiode på en måned | 7,5 % |
+| 〃 CO2-avgiftsmåling | Mengde (standard volum) naturgass sluppet til luft i en måleperiode på en måned | 7,5 % |
+| 〃 CO2-avgiftsmåling | Mengde (standard volum) CO2 utskilt fra petroleum og sluppet til luft i en måleperiode på en måned | 7,5 % |
 
 > Endret ved forskrifter [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [17 des 2024 nr. 3200](forskrift/2024-12-17-3200) (i kraft 1 jan 2025).
 
@@ -286,10 +286,10 @@ Kjemiske analyser av olje- og gassprøver skal oppfylle kravene til målestørre
 | *Type analyse:* | *Målestørrelse* | *Usikkerhetsgrense* |
 | --- | --- | --- |
 | Fysiske egenskaper til oljeprøve | Spormengde av vann (masse- eller volumprosent) i en oljeprøve | Angis av rettighetshaver |
-| Densitet (masse pr. standard volum) til en oljeprøve | 1,0 kg/Sm3 |  |
+| 〃 Fysiske egenskaper til oljeprøve | Densitet (masse pr. standard volum) til en oljeprøve | 1,0 kg/Sm3 |
 | Fysiske egenskaper til gassprøve | Molar masse (masse pr. mol) til en gassprøve | 0,20 % |
-| Densitet (masse pr. standard volum) til en gassprøve | 0,3 % |  |
-| Brennverdi (energi pr. standard volum og energi pr. masse) til en gassprøve | 0,3 % |  |
+| 〃 Fysiske egenskaper til gassprøve | Densitet (masse pr. standard volum) til en gassprøve | 0,3 % |
+| 〃 Fysiske egenskaper til gassprøve | Brennverdi (energi pr. standard volum og energi pr. masse) til en gassprøve | 0,3 % |
 
 > Endret ved [forskrift 17 des 2024 nr. 3200](forskrift/2024-12-17-3200) (i kraft 1 jan 2025).
 

@@ -208,15 +208,15 @@ Kvoteenhet etter hjemmelslengde og største lengde er som følger:
 | *Hjemmelslengde* | *Største lengde* | *Kvoteenhet (fartøykvote)* |
 | --- | --- | --- |
 | Under 11 m | Under 11 m | 8,4172 |
-| 11–12,99 m | 8,4172 |  |
-| 13–14,99 m | 8,4172 |  |
-| På eller over 15 m | 8,4172 |  |
+| 〃 Under 11 m | 11–12,99 m | 8,4172 |
+| 〃 Under 11 m | 13–14,99 m | 8,4172 |
+| 〃 Under 11 m | På eller over 15 m | 8,4172 |
 | 11–14,99 m | Under 11 m | 7,2662 |
-| På eller over 11 m | 7,2662 |  |
+| 〃 11–14,99 m | På eller over 11 m | 7,2662 |
 | 15–20,99 m | Under 11 m | 6,9986 |
-| På eller over 11 m | 6,9986 |  |
+| 〃 15–20,99 m | På eller over 11 m | 6,9986 |
 | 21–27,99 m | Under 11 m | 6,9982 |
-| På eller over 11 m | 6,9982 |  |
+| 〃 21–27,99 m | På eller over 11 m | 6,9982 |
 
 Fartøy med adgang til å delta kan fiske og lande følgende kvanta torsk (tonn):
 
@@ -272,13 +272,13 @@ Kvoteenhet etter hjemmelslengde og største lengde er som følger:
 | *Hjemmelslengde* | *Største lengde* | *Kvoteenhet (garantert kvote)* | *Kvoteenhet (maksimalkvote)* |
 | --- | --- | --- | --- |
 | Under 11 m | Under 11 m | 4,1231 | Ubegrenset |
-| På eller over 11 m |  |  |  |
+| 〃 Under 11 m | På eller over 11 m | 〃 4,1231 |  |
 | 11–14,99 m | Under 11 m | 4,0883 | Ubegrenset |
-| På eller over 11 m |  |  |  |
+| 〃 11–14,99 m | På eller over 11 m | 〃 4,0883 |  |
 | 15–20,99 m | Under 11 m | 3,8903 | Ubegrenset |
-| På eller over 11 m |  |  |  |
+| 〃 15–20,99 m | På eller over 11 m | 〃 3,8903 |  |
 | 21–27,99 m | Under 11 m | 3,7563 | Ubegrenset |
-| På eller over 11 m |  |  |  |
+| 〃 21–27,99 m | På eller over 11 m | 〃 3,7563 |  |
 
 Fartøy med adgang til å delta kan fiske og lande følgende kvanta hyse (tonn):
 
@@ -311,12 +311,12 @@ Kvoteenhet etter hjemmelslengde og største lengde er som følger:
 | *Hjemmelslengde* | *Største lengde* | *Kvoteenhet (garantert kvote)* | *Kvoteenhet (maksimalkvote)* |
 | --- | --- | --- | --- |
 | Under 11 m | Under 11 m | 4,4722 | 138,6368 |
-|  | 11–14,99 m | 71,5545 |  |
-|  | På eller over 15 m | 38,0133 |  |
+|  | 11–14,99 m | 〃 4,4722 | 71,5545 |
+|  | På eller over 15 m | 〃 4,4722 | 38,0133 |
 | 11–14,99 m | Under 15 m | 4,4454 | 13,3361 |
-|  | På eller over 15 m | 8,8907 |  |
+|  | På eller over 15 m | 〃 4,4454 | 8,8907 |
 | 15–20,99 m | Under 21 m | 4,4535 | 8,9070 |
-|  | På eller over 21 m | 6,6802 |  |
+|  | På eller over 21 m | 〃 4,4535 | 6,6802 |
 | 21–27,99 m |  | 4,4537 | 5,3444 |
 
 Fartøy med adgang til å delta kan fiske følgende kvanta sei (tonn):

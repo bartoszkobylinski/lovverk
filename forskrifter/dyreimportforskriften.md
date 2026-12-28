@@ -5059,18 +5059,18 @@ Følgende behandlinger er hensiktsmessige til inaktivering av høypatogen aviær
 
 | *Eggprodukt* | *Varmebehandling (der produktets kjernetemperaturer når minst den angitte verdien i minst den angitte tiden)* |  |
 | --- | --- | --- |
-| *Kjernetemperatur*<br>*(i grader Celsius (°C))* | *Behandlingens varighet*<br>*(i sekunder (s) eller timer (t))* |  |
+| 〃 *Eggprodukt* | *Kjernetemperatur*<br>*(i grader Celsius (°C))* | *Behandlingens varighet*<br>*(i sekunder (s) eller timer (t))* |
 | Flytende eggehvite | 55,6 °C | 870 s |
-| 56,7 °C | 232 s |  |
+| 〃 Flytende eggehvite | 56,7 °C | 232 s |
 | 10 % saltet eggeplomme | 62,2 °C | 138 s |
 | Ren eggeplomme | 60 °C | 288 s |
 | Tørket eggehvite | 67 °C | 20 t |
-| 54,4 °C | 513 t |  |
+| 〃 Tørket eggehvite | 54,4 °C | 513 t |
 | Hele egg | 60 °C | 188 s |
-| Gjennomkokt |  |  |
+| 〃 Hele egg | Gjennomkokt |  |
 | Heleggmasse | 60 °C | 188 s |
-| 61,1 °C | 94 s |  |
-| Gjennomkokt |  |  |
+| 〃 Heleggmasse | 61,1 °C | 94 s |
+| 〃 Heleggmasse | Gjennomkokt |  |
 
 ### 2. BEHANDLING AV EGGPRODUKTER MED SIKTE PÅ INAKTIVERING AV INFEKSJON MED NEWCASTLE DISEASE-VIRUS
 
@@ -5078,22 +5078,22 @@ Følgende behandlinger er hensiktsmessige til inaktivering av infeksjon med Newc
 
 | *Eggprodukt* | *Varmebehandling (der produktets kjernetemperaturer når minst den angitte verdien i minst den angitte tiden)* |  |
 | --- | --- | --- |
-| *Kjernetemperatur*<br>*(i grader Celsius (°C))* | *Behandlingens varighet*<br>*(i sekunder (s) eller timer (t))* |  |
+| 〃 *Eggprodukt* | *Kjernetemperatur*<br>*(i grader Celsius (°C))* | *Behandlingens varighet*<br>*(i sekunder (s) eller timer (t))* |
 | Flytende eggehvite | 55 °C | 2 278 s |
-| 57 °C | 986 s |  |
-| 59 °C | 301 s |  |
+| 〃 Flytende eggehvite | 57 °C | 986 s |
+| 〃 Flytende eggehvite | 59 °C | 301 s |
 | 10 % saltet eggeplomme | 55 °C | 176 s |
 | Ren eggeplomme | 61,1 °C | 3 min og 30 s |
-| 60 °C | 6 min og 12 s |  |
+| 〃 Ren eggeplomme | 60 °C | 6 min og 12 s |
 | Tørket eggehvite | 57 °C | 50 t og 24 min |
 | Beriket egg | 62,2 °C | 3 min og 30 s |
-| 61,1 °C | 6 min og 12 s |  |
+| 〃 Beriket egg | 61,1 °C | 6 min og 12 s |
 | Sukret/saltet egg | 63,3 °C | 3 min og 30 s |
-| 62,2 °C | 6 min og 12 s |  |
+| 〃 Sukret/saltet egg | 62,2 °C | 6 min og 12 s |
 | Hele egg | 55 °C | 2 521 s |
-| 57 °C | 1 596 s |  |
-| 59 °C | 674 s |  |
-| Gjennomkokt |  |  |
+| 〃 Hele egg | 57 °C | 1 596 s |
+| 〃 Hele egg | 59 °C | 674 s |
+| 〃 Hele egg | Gjennomkokt |  |
 
 ### VEDLEGG XXIX
 

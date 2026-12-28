@@ -1883,7 +1883,7 @@ Middelverdi i g/kg
 
 | *Referansematerialer* | *Aminosyre* |  |  |  |
 | --- | --- | --- | --- | --- |
-| *Treonin* | *Cyst(e)in* | *Metionin* | *Lysin* |  |
+| 〃 *Referansematerialer* | *Treonin* | *Cyst(e)in* | *Metionin* | *Lysin* |
 | Svinefôrblanding | 6,94<br>n = 15 | 3,01<br>n = 17 | 3,27<br>n = 17 | 9,55<br>n = 13 |
 | Broilerfôrblanding | 9,31<br>n = 16 | 3,92<br>n = 18 | 5,08<br>n = 18 | 13,93<br>n = 16 |
 | Proteinkonsentrat | 22,32<br>n = 16 | 5,06<br>n = 17 | 12,01<br>n = 17 | 47,74<br>n = 15 |
@@ -1901,7 +1901,7 @@ Variasjonskoeffisient (%) for repeterbarhet (CVr)
 
 | *Referansematerialer* | *Aminosyre* |  |  |  |
 | --- | --- | --- | --- | --- |
-| *Treonin* | *Cyst(e)in* | *Metionin* | *Lysin* |  |
+| 〃 *Referansematerialer* | *Treonin* | *Cyst(e)in* | *Metionin* | *Lysin* |
 | Svinefôrblanding | 1,9<br>n = 15 | 3,3<br>n = 17 | 3,4<br>n = 17 | 2,8<br>n = 13 |
 | Broilerfôrblanding | 2,1<br>n = 16 | 2,8<br>n = 18 | 3,1<br>n = 18 | 2,1<br>n = 16 |
 | Proteinkonsentrat | 2,7<br>n = 16 | 2,6<br>n = 17 | 2,2<br>n = 17 | 2,4<br>n = 15 |
@@ -1919,7 +1919,7 @@ Variasjonskoeffisient (%) for reproduserbarhet (CVR)
 
 | *Referansematerialer* | *Aminosyre* |  |  |  |
 | --- | --- | --- | --- | --- |
-| *Treonin* | *Cyst(e)in* | *Metionin* | *Lysin* |  |
+| 〃 *Referansematerialer* | *Treonin* | *Cyst(e)in* | *Metionin* | *Lysin* |
 | Svinefôrblanding | 4,1<br>n = 15 | 9,9<br>n = 17 | 7,0<br>n = 17 | 3,2<br>n = 13 |
 | Broilerfôrblanding | 5,2<br>n = 16 | 8,8<br>n = 18 | 10,9<br>n = 18 | 5,4<br>n = 16 |
 | Proteinkonsentrat | 3,8<br>n = 16 | 12,3<br>n = 17 | 13,0<br>n = 17 | 3,0<br>n = 15 |

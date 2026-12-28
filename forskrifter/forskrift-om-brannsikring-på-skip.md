@@ -4358,23 +4358,23 @@ Der det står X i tabell 19.1, betyr det at dette kravet får anvendelse på all
 
 | *Regel 19 nr. 2.2* | *Værdekk*<br>*(.1 til og med .5)* | .1<br>*Ikke spesifikt utformet* | .2 *Lasterom for container* | .3 |  | .4<br>*Fast, farlig last i bulk* | .5<br>*Lektere om bord på skip* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Regel 19* | *Lukkede roro-rom[^5]* | *Åpne roro-rom* |  |  |  |  |  |
+| *Regel 19* | 〃 *Værdekk*<br>*(.1 til og med .5)* | 〃 .1<br>*Ikke spesifikt utformet* | 〃 .2 *Lasterom for container* | *Lukkede roro-rom[^5]* | *Åpne roro-rom* | 〃 .4<br>*Fast, farlig last i bulk* | 〃 .5<br>*Lektere om bord på skip* |
 | 3.1.1 | X | X | X | X | X | For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | X |
-| 3.1.2 | X | X | X | X | X | – |  |
-| 3.1.3 | – | X | X | X | X | X |  |
-| 3.1.4 | – | X | X | X | X | X |  |
-| 3.2 | – | X | X | X | X | X[^4] |  |
-| 3.3 | – | X | X | X | – | X[^4] |  |
-| 3.4.1 | – | X | X[^1] | X | – | X[^4] |  |
-| 3.4.2 | – | X | X[^1] | X | – | X[^4] |  |
-| 3.5 | – | X | X | X | – | – |  |
-| 3.6.1 | X | X | X | X | X | – |  |
-| 3.6.2 | X | X | X | X | X | – |  |
-| 3.7 | X | X | – | – | X | – |  |
-| 3.8 | X | X | X[^2] | X | X | – |  |
-| 3.9 | – | – | – | X[^3] | X | – |  |
-| 3.10.1 | – | – | – | X | – | – |  |
-| 3.10.2 | – | – | – | X | – | – |  |
+| 3.1.2 | X | X | X | X | X | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | – |
+| 3.1.3 | – | X | X | X | X | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | X |
+| 3.1.4 | – | X | X | X | X | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | X |
+| 3.2 | – | X | X | X | X | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | X[^4] |
+| 3.3 | – | X | X | X | – | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | X[^4] |
+| 3.4.1 | – | X | X[^1] | X | – | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | X[^4] |
+| 3.4.2 | – | X | X[^1] | X | – | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | X[^4] |
+| 3.5 | – | X | X | X | – | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | – |
+| 3.6.1 | X | X | X | X | X | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | – |
+| 3.6.2 | X | X | X | X | X | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | – |
+| 3.7 | X | X | – | – | X | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | – |
+| 3.8 | X | X | X[^2] | X | X | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | – |
+| 3.9 | – | – | – | X[^3] | X | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | – |
+| 3.10.1 | – | – | – | X | – | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | – |
+| 3.10.2 | – | – | – | X | – | 〃 For anvendelse av krav i regel 19 på forskjellige klasser av farlig last, se tabell 19.2 | – |
 
 *Merknader*
 
@@ -4392,7 +4392,7 @@ Der det står X i tabell 19.1, betyr det at dette kravet får anvendelse på all
 
 | *Klasse* | *4.1* | *4.2* | *4.3 [^6]* | *5.1* | *6.1* | *8* | *9* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Regel 19 |  |  |  |  |  |  |  |
+| Regel 19 | 〃 *4.1* | 〃 *4.2* | 〃 *4.3 [^6]* | 〃 *5.1* | 〃 *6.1* | 〃 *8* | 〃 *9* |
 | 3.1.1 | X | X | – | X | – | – | X |
 | 3.1.2 | X | X | – | X | – | – | X |
 | 3.2 | X | X[^7] | X | X[^8] | – | – | X[^8] |
@@ -4418,7 +4418,7 @@ Der det står X i tabell 19.1, betyr det at dette kravet får anvendelse på all
 
 | *Klasse* | *1.1 til 1-6* | *1.4S* | *2.1* | *2.2* | *2.3 Brannfarlig[^20]* | *2.3 Ikke-brannfarlig* | *3 FP[^15] < 23 °C* | *3 FP[^15] ≥ 23 °C til ≤ 60 °C* | *4.1* | *4.2* | *4.3 væsker[^21]* | *4.3 faste stoffer* | *5.1* | *5.2[^16]* | *6.1 væsker FP[^15] < 23 °C* | *6.1 væsker FP[^15] ≥ 23 °C til ≤ 60 °C* | *6.1 væsker* | *6.1 faste stoffer* | *8 væsker FP[^15] < 23 °C* | *8 væsker FP[^15] ≥ 23 °C til ≤ 60 °C* | *8 væsker* | *8 faste stoffer* | *9* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Regel 19* |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| *Regel 19* | 〃 *1.1 til 1-6* | 〃 *1.4S* | 〃 *2.1* | 〃 *2.2* | 〃 *2.3 Brannfarlig[^20]* | 〃 *2.3 Ikke-brannfarlig* | 〃 *3 FP[^15] < 23 °C* | 〃 *3 FP[^15] ≥ 23 °C til ≤ 60 °C* | 〃 *4.1* | 〃 *4.2* | 〃 *4.3 væsker[^21]* | 〃 *4.3 faste stoffer* | 〃 *5.1* | 〃 *5.2[^16]* | 〃 *6.1 væsker FP[^15] < 23 °C* | 〃 *6.1 væsker FP[^15] ≥ 23 °C til ≤ 60 °C* | 〃 *6.1 væsker* | 〃 *6.1 faste stoffer* | 〃 *8 væsker FP[^15] < 23 °C* | 〃 *8 væsker FP[^15] ≥ 23 °C til ≤ 60 °C* | 〃 *8 væsker* | 〃 *8 faste stoffer* | 〃 *9* |
 | 3.1.1 | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x |
 | 3.1.2 | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | x | – |
 | 3.1.3 | x | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – | – |

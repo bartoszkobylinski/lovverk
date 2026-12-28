@@ -260,11 +260,11 @@ Muntlig og/eller skriftlig eksamen som beskrevet i studieplanen for fagskoleutda
    | *Nivå* | *Symbol* | *Generell, ikke fagspesifikk beskrivelse av vurderingskriterier* |
    | --- | --- | --- |
    | Over middels grad av måloppnåelse | A | Fremragende prestasjon som klart utmerker seg. Studenten har svært gode kunnskaper, ferdigheter og generell kompetanse. |
-   | B | Meget god prestasjon. Studenten har meget gode kunnskaper, ferdigheter og generell kompetanse. |  |
+   | 〃 Over middels grad av måloppnåelse | B | Meget god prestasjon. Studenten har meget gode kunnskaper, ferdigheter og generell kompetanse. |
    | Middels grad av måloppnåelse | C | Jevnt god prestasjon som er tilfredsstillende på de fleste områder. Studenten har gode kunnskaper, ferdigheter og generell kompetanse. |
-   | D | En akseptabel prestasjon med noen vesentlige mangler. Studenten har nokså gode kunnskaper, ferdigheter og generell kompetanse. |  |
+   | 〃 Middels grad av måloppnåelse | D | En akseptabel prestasjon med noen vesentlige mangler. Studenten har nokså gode kunnskaper, ferdigheter og generell kompetanse. |
    | Under middels grad av måloppnåelse | E | Prestasjonen tilfredsstiller minimumskravene, men heller ikke mer. Studenten har oppfylt minimumskravene som stilles til kunnskaper, ferdigheter og generell kompetanse. |
-   | F | Prestasjon som ikke tilfredsstiller de faglige minimumskravene. Studenten har ikke bestått på grunn av vesentlige mangler når det gjelder kunnskaper, ferdigheter eller generell kompetanse. |  |
+   | 〃 Under middels grad av måloppnåelse | F | Prestasjon som ikke tilfredsstiller de faglige minimumskravene. Studenten har ikke bestått på grunn av vesentlige mangler når det gjelder kunnskaper, ferdigheter eller generell kompetanse. |
 
 ### § 4-3. Adgang til å avlegge avsluttende eksamen
 

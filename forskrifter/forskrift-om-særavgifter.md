@@ -208,9 +208,9 @@ Ved overtredelse av vilkårene for avgiftsfritak kan skattekontoret nekte fritak
 | *Vare* | *Mengde* | *Sats* |
 | --- | --- | --- |
 | Røyketobakk | Til sammen 500 gram | 397 kr per 100 gram |
-| Snus | 124 kr per 100 gram |  |
-| Skråtobakk | 165 kr per 100 gram |  |
-| Sigarer og sigarillos | 397 kr per 100 gram |  |
+| Snus | 〃 Til sammen 500 gram | 124 kr per 100 gram |
+| Skråtobakk | 〃 Til sammen 500 gram | 165 kr per 100 gram |
+| Sigarer og sigarillos | 〃 Til sammen 500 gram | 397 kr per 100 gram |
 | Sigaretter | Inntil 400 stk. | 397 kr per 100 stk. |
 | Sigarettpapir og -hylser | Inntil 400 stk. | 7,32 kr per 100 blad/hylser |
 | E-væske med nikotin | Inntil 40 milliliter | 6,78 kr per milliliter |
@@ -257,8 +257,8 @@ Skattekontoret kan fatte enkeltvedtak om avgiftsplikt for varer som nevnt i [§ 
 | *Vare* | *Mengde* | *Sats* |  |
 | --- | --- | --- | --- |
 | Øl over 2,5 volumprosent og annen drikk med alkoholstyrke over 2,5 til og med 4,7 volumprosent | Til sammen 27 liter | 26 kr per liter | 7,86 kr per 0,33 liter |
-| Drikk med alkoholstyrke over 4,7 og under 15 volumprosent | 71 kroner per liter | 54 kr per 1/1 flaske |  |
-| Drikk med alkoholstyrke fra og med 15 til og med 22 volumprosent | 136 kr per liter | 99 kr per 1/1 flaske |  |
+| Drikk med alkoholstyrke over 4,7 og under 15 volumprosent | 〃 Til sammen 27 liter | 71 kroner per liter | 54 kr per 1/1 flaske |
+| Drikk med alkoholstyrke fra og med 15 til og med 22 volumprosent | 〃 Til sammen 27 liter | 136 kr per liter | 99 kr per 1/1 flaske |
 | Drikk med alkoholstyrke fra og med 22 til og med 60 volumprosent | 4 liter | 432 kr per liter | 296 kr per 1/1 flaske |
 
 > Endret ved [forskrifter 12 des 2003 nr. 1533](forskrift/2003-12-12-1533) (i kraft 1 jan 2004), [13 des 2005 nr. 1455](forskrift/2005-12-13-1455) (i kraft 1 jan 2006), [15 des 2009 nr. 1524](forskrift/2009-12-15-1524) (i kraft 1 jan 2010), [23 april 2024 nr. 774](forskrift/2024-04-23-774) (i kraft 1 juni 2024), [17 des 2024 nr. 3310](forskrift/2024-12-17-3310) (i kraft 1 jan 2025), [19 des 2025 nr. 2783](forskrift/2025-12-19-2783) (i kraft 1 jan 2026).

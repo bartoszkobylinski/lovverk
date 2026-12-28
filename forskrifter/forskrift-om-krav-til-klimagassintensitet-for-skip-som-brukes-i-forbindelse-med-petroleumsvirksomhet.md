@@ -176,29 +176,29 @@ Ek er elektrisitet levert fra alle tilknytningspunkt k. For elektrisitet og driv
 | Fossil | LFO ISO 8217 RMA til RMD | 0,041 | 13,2 | Alle forbrenningsmotorer | 3,151 | 0,00005 | 0,00018 | – |
 | Fossil | MDO, MGO ISO 8217 DMX til DMB | 0,0427 | 14,4 | Alle forbrenningsmotorer | 3,206 | 0,00005 | 0,00018 | – |
 | Fossil | Flytende naturgass (LNG) | 0,0491 | 18,5 | LNG Otto DF MS | 2,75 | 0 | 0,00011 | 3,1 |
-| LNG Otto DF SS | 1,7 |  |  |  |  |  |  |  |
-| LNG Diesel DF SS | 0,2 |  |  |  |  |  |  |  |
-| LBSI-motor | 2,6 |  |  |  |  |  |  |  |
+| 〃 Fossil | 〃 Flytende naturgass (LNG) | 〃 0,0491 | 〃 18,5 | LNG Otto DF SS | 〃 2,75 | 〃 0 | 〃 0,00011 | 1,7 |
+| 〃 Fossil | 〃 Flytende naturgass (LNG) | 〃 0,0491 | 〃 18,5 | LNG Diesel DF SS | 〃 2,75 | 〃 0 | 〃 0,00011 | 0,2 |
+| 〃 Fossil | 〃 Flytende naturgass (LNG) | 〃 0,0491 | 〃 18,5 | LBSI-motor | 〃 2,75 | 〃 0 | 〃 0,00011 | 2,6 |
 | Fossil | Flytende petroleumsgass (LPG) | 0,046 | 7,8 | Alle forbrenningsmotorer | 3,03 (butan)<br>3,0 (propan) | SM | SM | N/A |
 | Fossil | Hydrogen (fra naturgass) | 0,12 | 132 | Brenselcelle | 0 | 0 | – | – |
-| Forbrenningsmotor | 0 | 0 | SM |  |  |  |  |  |
+| 〃 Fossil | 〃 Hydrogen (fra naturgass) | 〃 0,12 | 〃 132 | Forbrenningsmotor | 0 | 0 | SM | 〃 – |
 | Fossil | Ammoniakk (fra naturgass) | 0,0186 | 121 | Brenselcelle | 0 | N/A | SM | – |
-| Forbrenningsmotor | 0 | N/A | SM | N/A |  |  |  |  |
+| 〃 Fossil | 〃 Ammoniakk (fra naturgass) | 〃 0,0186 | 〃 121 | Forbrenningsmotor | 0 | N/A | SM | N/A |
 | Fossil | Metanol (fra naturgass) | 0,0199 | 31,3 | Alle forbrenningsmotorer | 1,375 | SM | SM | – |
 | Biodrivstoff | Biogass | Verdi som fastsatt i [vedlegg III](forskrift/2026-05-12-793/vedleggIII) til direktiv [(EU) 2018/2001](eu/32018l2001) | E –<br>CfCO2/NBV | LNG Otto DF MS | 2,75 | 0 | 0,00011 | 3,1 |
-| LNG Otto DF SS | 1,7 |  |  |  |  |  |  |  |
-| LNG Diesel DF SS | 0,2 |  |  |  |  |  |  |  |
-| LBSI-motor | 2,6 |  |  |  |  |  |  |  |
+| 〃 Biodrivstoff | 〃 Biogass | 〃 Verdi som fastsatt i [vedlegg III](forskrift/2026-05-12-793/vedleggIII) til direktiv [(EU) 2018/2001](eu/32018l2001) | 〃 E –<br>CfCO2/NBV | LNG Otto DF SS | 〃 2,75 | 〃 0 | 〃 0,00011 | 1,7 |
+| 〃 Biodrivstoff | 〃 Biogass | 〃 Verdi som fastsatt i [vedlegg III](forskrift/2026-05-12-793/vedleggIII) til direktiv [(EU) 2018/2001](eu/32018l2001) | 〃 E –<br>CfCO2/NBV | LNG Diesel DF SS | 〃 2,75 | 〃 0 | 〃 0,00011 | 0,2 |
+| 〃 Biodrivstoff | 〃 Biogass | 〃 Verdi som fastsatt i [vedlegg III](forskrift/2026-05-12-793/vedleggIII) til direktiv [(EU) 2018/2001](eu/32018l2001) | 〃 E –<br>CfCO2/NBV | LBSI-motor | 〃 2,75 | 〃 0 | 〃 0,00011 | 2,6 |
 | Fornybare drivstoff av ikke-biologisk opprinnelse | e-diesel | 0,0427 | Etter metode i delegert rettsakt nevnt i 28 nr. 5 i direktiv [(EU) 2018/2001](eu/32018l2001) | Alle forbrenningsmotorer | 3,206 | 0,00005 | 0,00018 | – |
-| e-metanol | 0,0199 | Alle forbrenningsmotorer | 1,35 | SM | SM | – |  |  |
-| e-LNG | 0,0491 | LNG Otto DF MS | 2,75 | 0 | 0,00011 | 3,1 |  |  |
-| LNG Otto DF SS | 1,7 |  |  |  |  |  |  |  |
-| LNG Diesel DF SS | 0,2 |  |  |  |  |  |  |  |
-| LBSI-motor | 2,6 |  |  |  |  |  |  |  |
-| e-hydrogen | 0,12 | Brenselcelle | 0 | 0 | 0 | – |  |  |
-| Forbrenningsmotor | 0 | 0 | SM | – |  |  |  |  |
-| e-ammoniakk | 0,0186 | Brenselcelle | 0 | N/A | SM | N/A |  |  |
-| Forbrenningsmotor | 0 | N/A | SM | N/A |  |  |  |  |
+| 〃 Fornybare drivstoff av ikke-biologisk opprinnelse | e-metanol | 0,0199 | 〃 Etter metode i delegert rettsakt nevnt i 28 nr. 5 i direktiv [(EU) 2018/2001](eu/32018l2001) | Alle forbrenningsmotorer | 1,35 | SM | SM | – |
+| 〃 Fornybare drivstoff av ikke-biologisk opprinnelse | e-LNG | 0,0491 | 〃 Etter metode i delegert rettsakt nevnt i 28 nr. 5 i direktiv [(EU) 2018/2001](eu/32018l2001) | LNG Otto DF MS | 2,75 | 0 | 0,00011 | 3,1 |
+| 〃 Fornybare drivstoff av ikke-biologisk opprinnelse | 〃 e-LNG | 〃 0,0491 | 〃 Etter metode i delegert rettsakt nevnt i 28 nr. 5 i direktiv [(EU) 2018/2001](eu/32018l2001) | LNG Otto DF SS | 〃 2,75 | 〃 0 | 〃 0,00011 | 1,7 |
+| 〃 Fornybare drivstoff av ikke-biologisk opprinnelse | 〃 e-LNG | 〃 0,0491 | 〃 Etter metode i delegert rettsakt nevnt i 28 nr. 5 i direktiv [(EU) 2018/2001](eu/32018l2001) | LNG Diesel DF SS | 〃 2,75 | 〃 0 | 〃 0,00011 | 0,2 |
+| 〃 Fornybare drivstoff av ikke-biologisk opprinnelse | 〃 e-LNG | 〃 0,0491 | 〃 Etter metode i delegert rettsakt nevnt i 28 nr. 5 i direktiv [(EU) 2018/2001](eu/32018l2001) | LBSI-motor | 〃 2,75 | 〃 0 | 〃 0,00011 | 2,6 |
+| 〃 Fornybare drivstoff av ikke-biologisk opprinnelse | e-hydrogen | 0,12 | 〃 Etter metode i delegert rettsakt nevnt i 28 nr. 5 i direktiv [(EU) 2018/2001](eu/32018l2001) | Brenselcelle | 0 | 0 | 0 | – |
+| 〃 Fornybare drivstoff av ikke-biologisk opprinnelse | 〃 e-hydrogen | 〃 0,12 | 〃 Etter metode i delegert rettsakt nevnt i 28 nr. 5 i direktiv [(EU) 2018/2001](eu/32018l2001) | Forbrenningsmotor | 0 | 0 | SM | – |
+| 〃 Fornybare drivstoff av ikke-biologisk opprinnelse | e-ammoniakk | 0,0186 | 〃 Etter metode i delegert rettsakt nevnt i 28 nr. 5 i direktiv [(EU) 2018/2001](eu/32018l2001) | Brenselcelle | 0 | N/A | SM | N/A |
+| 〃 Fornybare drivstoff av ikke-biologisk opprinnelse | 〃 e-ammoniakk | 〃 0,0186 | 〃 Etter metode i delegert rettsakt nevnt i 28 nr. 5 i direktiv [(EU) 2018/2001](eu/32018l2001) | Forbrenningsmotor | 0 | N/A | SM | N/A |
 | Strøm | Strøm | – | 0 | Tilknytning til strømnett eller annen utslippsfri energikilde | – | – | – | – |
 
 I tabellen over gjelder:

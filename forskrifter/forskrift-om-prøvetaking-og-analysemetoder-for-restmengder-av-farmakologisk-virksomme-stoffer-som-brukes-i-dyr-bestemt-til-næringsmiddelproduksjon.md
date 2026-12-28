@@ -507,12 +507,12 @@ Klassifisering av analysemetoder etter ytelsesegenskapene som skal bestemmes
 | Identifikasjon i samsvar med 1.2 | x | x |  |  |  |
 | CCα | x | x |  |  |  |
 | CCβ | - |  | x | x | x |
-| Riktighet | x |  |  | x |  |
-| Presisjon | x |  | (x) | x |  |
-| Relativ matrisevirkning/absolutt gjenfinning(\*) | x |  |  | x |  |
-| Selektivitet/spesifisitet | x | x | x | x |  |
-| Stabilitet(#) | x | x | x | x |  |
-| Robusthet | x | x | x | x |  |
+| Riktighet | 〃 - | x |  |  | x |
+| Presisjon | 〃 - | x |  | (x) | x |
+| Relativ matrisevirkning/absolutt gjenfinning(\*) | 〃 - | x |  |  | x |
+| Selektivitet/spesifisitet | 〃 - | x | x | x | x |
+| Stabilitet(#) | 〃 - | x | x | x | x |
+| Robusthet | 〃 - | x | x | x | x |
 | x: Gjennom valideringen skal det bevises at kravene til ytelsesegenskapene er oppfylt.<br>(x): Presisjonskravene i kapittel 1.2.2.2 behøver ikke oppfylles for semikvantitative screeningmetoder. Presisjonen skal imidlertid bestemmes for å vise at metoden er egnet for å unngå falske negative analyseresultater.<br>A: forbudte eller ikke-tillatte stoffer<br>B: tillatte stoffer<br>(+):En semikvantitativ screeningmetode er en screeningmetode som gir kvantitative resultater, men som ikke oppfyller presisjonskravene i tabell 2 i vedlegg I til denne forordningen.<br>(\*): Det er relevant for MS-metoder at valideringen viser at kravene til prestasjonsegenskapene er oppfylt. Metodens relative matrisevirkning skal bestemmes dersom denne virkningen ikke ble vurdert under valideringen. Den absolutte gjenfinningen ved metoden skal bestemmes når det ikke brukes noen intern standard eller en matrisetilsatt kalibrering.<br>(#): Dersom det foreligger stabilitetsdata for analytter i en matrise i vitenskapelig litteratur eller fra et annet laboratorium, er det ikke nødvendig at det berørte laboratoriet fastsetter dem igjen. En henvisning til tilgjengelige stabilitetsdata for analytter i løsninger er imidlertid bare akseptabel dersom betingelsene er identiske. ◄**M2** |  |  |  |  |  |
 
 2.2.**Riktighet, repeterbarhet og intern reproduserbarhet**

@@ -1129,12 +1129,12 @@ Kjemiske betegnelser på enkelte substanser er oppgitt etter tabellen.
 | Tenocyclidin (TCP) | P I | Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  | 21500-98-1 |
 | Tetrahydrocannabinol | P II | Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  | 1972-08-3 |
 | Tetrahydrocannabinol – følgende regioisomere: | P I | Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  |  |
-| delta-6a(7)-THC | 59042-44-3 |  |  |  |
-| delta-6a(10a)-THC | 7663-50-5 |  |  |  |
-| delta-7-THC | 42793-13-5 |  |  |  |
-| delta-8-THC | 5957-75-5 |  |  |  |
-| delta-9(11)-THC | 27179-28-8 |  |  |  |
-| delta-10-THC | 7663-51-6 |  |  |  |
+| delta-6a(7)-THC | 〃 P I | 〃 Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  | 59042-44-3 |
+| delta-6a(10a)-THC | 〃 P I | 〃 Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  | 7663-50-5 |
+| delta-7-THC | 〃 P I | 〃 Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  | 42793-13-5 |
+| delta-8-THC | 〃 P I | 〃 Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  | 5957-75-5 |
+| delta-9(11)-THC | 〃 P I | 〃 Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  | 27179-28-8 |
+| delta-10-THC | 〃 P I | 〃 Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  | 7663-51-6 |
 | Tetrahydrofuranylfentanyl | N I | Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  | 2142571-01-3 |
 | Tetrametylsyklopropanfentanyl (TMCPF) |  | Forbudt etter [§ 5](forskrift/2013-02-14-199/§5) |  | – |
 | Tetrazepam | P IV |  |  | 10379-14-3 |

@@ -231,9 +231,9 @@ Det skal beregnes avgift for urtesigaretter og vannpipemelasse av urter.
 | *Vare* | *Mengde* | *Sats* |
 | --- | --- | --- |
 | Røyketobakk | Til sammen 500 gram | 397 kr per 100 gram |
-| Snus | 124 kr per 100 gram |  |
-| Skråtobakk | 165 kr per 100 gram |  |
-| Sigarer og sigarillos | 397 kr per 100 gram |  |
+| Snus | 〃 Til sammen 500 gram | 124 kr per 100 gram |
+| Skråtobakk | 〃 Til sammen 500 gram | 165 kr per 100 gram |
+| Sigarer og sigarillos | 〃 Til sammen 500 gram | 397 kr per 100 gram |
 | Sigaretter | Inntil 400 stk. | 397 kr per 100 stk. |
 | Sigarettpapir og -hylser | Inntil 400 stk. | 7,32 kr per 100 blad/hylser |
 | E-væske med nikotin | Inntil 40 milliliter | 6,78 kr per milliliter |
@@ -323,8 +323,8 @@ Det skal beregnes avgift for urtesigaretter og vannpipemelasse av urter.
 | *Vare* | *Mengde* | *Sats* |  |
 | --- | --- | --- | --- |
 | Øl over 2,5 volumprosent og annen drikk med alkoholstyrke over 2,5 til og med 4,7 volumprosent | Til sammen 27 liter | 26 kr per liter | 7,86 kr per 0,33 liter |
-| Drikk med alkoholstyrke over 4,7 og under 15 volumprosent | 71 kroner per liter | 54 kr per 1/1 flaske |  |
-| Drikk med alkoholstyrke fra og med 15 til og med 22 volumprosent | 136 kr per liter | 99 kr per 1/1 flaske |  |
+| Drikk med alkoholstyrke over 4,7 og under 15 volumprosent | 〃 Til sammen 27 liter | 71 kroner per liter | 54 kr per 1/1 flaske |
+| Drikk med alkoholstyrke fra og med 15 til og med 22 volumprosent | 〃 Til sammen 27 liter | 136 kr per liter | 99 kr per 1/1 flaske |
 | Drikk med alkoholstyrke fra og med 22 til og med 60 volumprosent | 4 liter | 432 kr per liter | 296 kr per 1/1 flaske |
 
 (2) [Vareførselsforskriften § 4-1-7 andre ledd](forskrift/2022-10-27-1901/§4-1-7/ledd/2) gjelder tilsvarende.

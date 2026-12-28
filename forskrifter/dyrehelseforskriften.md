@@ -7911,7 +7911,7 @@ TABELL NEVNT I ARTIKKEL 2
 
 | *Navn på listeført sykdom* | *Kategori av listeført sykdom* | *Listeførte arter* |  |
 | --- | --- | --- | --- |
-| *Arter og grupper av arter* | *Vektorarter* |  |  |
+| 〃 *Navn på listeført sykdom* | 〃 *Kategori av listeført sykdom* | *Arter og grupper av arter* | *Vektorarter* |
 | Munn- og klovsyke | A+D+E | Artiodactyla, Proboscidea |  |
 | Infeksjon med kvegpestvirus | A+D+E | Artiodactyla |  |
 | Infeksjon med Rift Valley Fever-virus | A+D+E | Perissodactyla, Antilocapridae, Bovidae, Camelidae, Cervidae, Giraffidae, Hippopotamidae, Moschidae, Proboscidea | Culicidae |

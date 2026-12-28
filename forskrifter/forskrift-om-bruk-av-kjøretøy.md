@@ -1135,9 +1135,9 @@ I tillegg til de definisjoner som følger av [§ 1-2](forskrift/1990-01-25-92/§
    | Buss med 2 aksler |  | 19,5 | 16 | 16 | 16 | 12 |
    | Motorvogn med 3 aksler |  | 26[^6] | 22 | 22 | 20 | 15 |
    | Motorvogn med 4 aksler og flere[^1],[^2],[^3], og fra første til siste aksel | Mindre enn 5,40 m | 26 | 22 | 22 | 20 | 15 |
-   | 5,40 m–5,59 m | 30 | 26 | 26 | 22 | 16 |  |
-   | 5,60 m–5,79 m | 31 | 27 | 27 | 23 | 17 |  |
-   | 5,80 m eller større | 32 | 28 | 28 | 24 | 18 |  |
+   | 〃 Motorvogn med 4 aksler og flere[^1],[^2],[^3], og fra første til siste aksel | 5,40 m–5,59 m | 30 | 26 | 26 | 22 | 16 |
+   | 〃 Motorvogn med 4 aksler og flere[^1],[^2],[^3], og fra første til siste aksel | 5,60 m–5,79 m | 31 | 27 | 27 | 23 | 17 |
+   | 〃 Motorvogn med 4 aksler og flere[^1],[^2],[^3], og fra første til siste aksel | 5,80 m eller større | 32 | 28 | 28 | 24 | 18 |
    | Leddbuss |  | 28[^7] | 24 | 24 | 24 | 18 |
    | Slepvogn og dolly med semitrailer med 2 aksler |  | 20 | 16 | 16 | 16 | 12 |
    | Slepvogn og dolly med semitrailer med 3 aksler |  | 28 | 22 | 22 | 19 | 15 |
@@ -1423,18 +1423,18 @@ I tillegg til de definisjoner som følger av [§ 1-2](forskrift/1990-01-25-92/§
       | *Minsteavstand* | *Avstand fra første til siste aksel i meter* | *Totalvekt i tonn* |
       | --- | --- | --- |
       | 3,00–3,69 m | Mindre enn 16,00 | Som for Bk10/50 |
-      | 16,00 eller større | 50 |  |
+      | 〃 3,00–3,69 m | 16,00 eller større | 50 |
       | Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 15,60 eller mindre | 50 |
-      | 15,61–16,00 | 51 |  |
-      | 16,01–16,20 | 52 |  |
-      | 16,21–16,60 | 53 |  |
-      | 16,61–17,00 | 54 |  |
-      | 17,01–17,40 | 55 |  |
-      | 17,41–17,80 | 56 |  |
-      | 17,81–18,20 | 57 |  |
-      | 18,21–18,60 | 58 |  |
-      | 18,61–18,99 | 59 |  |
-      | 19,00 eller større | 60 |  |
+      | 〃 Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 15,61–16,00 | 51 |
+      | 〃 Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 16,01–16,20 | 52 |
+      | 〃 Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 16,21–16,60 | 53 |
+      | 〃 Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 16,61–17,00 | 54 |
+      | 〃 Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 17,01–17,40 | 55 |
+      | 〃 Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 17,41–17,80 | 56 |
+      | 〃 Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 17,81–18,20 | 57 |
+      | 〃 Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 18,21–18,60 | 58 |
+      | 〃 Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 18,61–18,99 | 59 |
+      | 〃 Vogntog bestående av lastebil med slepvogn og modulvogntog bestående av motorvogn med dolly og semitrailer, og øvrige modulvogntog uavhengig av minsteavstander | 19,00 eller større | 60 |
    2. Tillatt totalvekt på Bk10 for enkeltkjøretøy som inngår i vogntog som angitt i nr. 1, 2 og 7
 
       |  | *Avstand fra første til siste aksel* | *Totalvekt i tonn* |

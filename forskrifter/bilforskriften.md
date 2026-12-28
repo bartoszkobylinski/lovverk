@@ -2429,59 +2429,59 @@ De endringsrettsakter til listen over rettsakter i forordning [(EU) 2018/858](eu
 | *Punkt* | *Emne* | *Basisrettsakt* | *M1* | *M2* | *M3* | *N1* | *N2* | *N3* | *O1* | *O2* | *O3* | *O4* | *Separat teknisk enhet* | *Komponent* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A1 | Innvendig utforming | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 21 | X |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 〃 A1 | 〃 Innvendig utforming | FN-reg. 21 | X |  |  |  |  |  |  |  |  |  |  |  |
 | A2 | Seter og hodestøtter | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 17 | X | X | X | X | X | X | X | X | X | X |  |  |  |  |
+| 〃 A2 | 〃 Seter og hodestøtter | FN-reg. 17 | X | X | X | X | X | X | X | X | X | X |  |  |
 | A3 | Buss-seter | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 80 |  | X | X |  |  |  |  |  |  |  |  | X |  |  |
+| 〃 A3 | 〃 Buss-seter | FN-reg. 80 |  | X | X |  |  |  |  |  |  |  |  | X |
 | A4 | Bilbeltefester | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 14 | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 A4 | 〃 Bilbeltefester | FN-reg. 14 | X | X | X | X | X | X |  |  |  |  |  |  |
 | A5 | Bilbelter og sikringsutstyr | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 16 | X | X | X | X | X | X | X | X | X | X | X | X |  |  |
+| 〃 A5 | 〃 Bilbelter og sikringsutstyr | FN-reg. 16 | X | X | X | X | X | X | X | X | X | X | X | X |
 | A6 | Bilbeltevarslere | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 16 | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 A6 | 〃 Bilbeltevarslere | FN-reg. 16 | X | X | X | X | X | X |  |  |  |  |  |  |
 | A7 | Skillevegg for M1 | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 126 |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+| 〃 A7 | 〃 Skillevegg for M1 | FN-reg. 126 |  |  |  |  |  |  |  |  |  |  | X |  |
 | A8 | Barnesikringsfester | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 145 | X | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  |  |  |  |
+| 〃 A8 | 〃 Barnesikringsfester | FN-reg. 145 | X | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  |  |
 | A9 | Barnesikringsutstyr | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 44 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  | X | X |  |  |
+| 〃 A9 | 〃 Barnesikringsutstyr | FN-reg. 44 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  | X | X |
 | A10 | Forbedret barnesikringsutstyr | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 129 | X | X | X | X | X | X |  |  |  |  | X | X |  |  |
+| 〃 A10 | 〃 Forbedret barnesikringsutstyr | FN-reg. 129 | X | X | X | X | X | X |  |  |  |  | X | X |
 | A11 | Underkjøringshinder foran | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 93 |  |  |  |  | X | X |  |  |  |  | X | X |  |  |
+| 〃 A11 | 〃 Underkjøringshinder foran | FN-reg. 93 |  |  |  |  | X | X |  |  |  |  | X | X |
 | A12 | Underkjøringshinder bak | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 58 | X | X | X | X | X | X | X | X | X | X | X | X |  |  |
+| 〃 A12 | 〃 Underkjøringshinder bak | FN-reg. 58 | X | X | X | X | X | X | X | X | X | X | X | X |
 | A13 | Sidevern | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 73 |  |  |  |  | X | X |  |  | X | X |  |  |  |  |
+| 〃 A13 | 〃 Sidevern | FN-reg. 73 |  |  |  |  | X | X |  |  | X | X |  |  |
 | A14 | Drivstofftankers sikkerhet | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 34 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |
+| 〃 A14 | 〃 Drivstofftankers sikkerhet | FN-reg. 34 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |
 | A15 | LPG-sikkerhet 2 | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 67 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X[^1] |  |  |
+| 〃 A15 | 〃 LPG-sikkerhet 2 | FN-reg. 67 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X[^1] |
 | A16 | CNG- og LNG-sikkerhet | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 110 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X[^1] |  |  |
+| 〃 A16 | 〃 CNG- og LNG-sikkerhet | FN-reg. 110 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X[^1] |
 | A17 | Hydrogensikkerhet | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 134 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X[^1] |  |  |
+| 〃 A17 | 〃 Hydrogensikkerhet | FN-reg. 134 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X[^1] |
 | A18 | Hydrogensystem materialsikkerhet | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [EU 2021/535](eu/32021r0535), XIV | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X[^1] |  |  |
+| 〃 A18 | 〃 Hydrogensystem materialsikkerhet | [EU 2021/535](eu/32021r0535), XIV | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X[^1] |
 | A19 | El-sikkerhet under bruk | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 100 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X[^1] |  |  |
+| 〃 A19 | 〃 El-sikkerhet under bruk | FN-reg. 100 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X[^1] |
 | A20 | Frontkollisjon, delvis | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 94 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 A20 | 〃 Frontkollisjon, delvis | FN-reg. 94 | X |  |  | X |  |  |  |  |  |  |  |  |
 | A21 | Frontkollisjon, fullbredde | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 137 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 A21 | 〃 Frontkollisjon, fullbredde | FN-reg. 137 | X |  |  | X |  |  |  |  |  |  |  |  |
 | A22 | Kollisjonssikret styreinnretning | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 12 | X |  |  | X |  |  |  |  |  |  | X |  |  |  |
+| 〃 A22 | 〃 Kollisjonssikret styreinnretning | FN-reg. 12 | X |  |  | X |  |  |  |  |  |  | X |  |
 | A23 | Erstatningsairbag | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 114 | X |  |  | X |  |  |  |  |  |  | X |  |  |  |
+| 〃 A23 | 〃 Erstatningsairbag | FN-reg. 114 | X |  |  | X |  |  |  |  |  |  | X |  |
 | A24 | Førerhusets styrke | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 29 |  |  |  | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 A24 | 〃 Førerhusets styrke | FN-reg. 29 |  |  |  | X | X | X |  |  |  |  |  |  |
 | A25 | Sidekollisjon | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 95 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 A25 | 〃 Sidekollisjon | FN-reg. 95 | X |  |  | X |  |  |  |  |  |  |  |  |
 | A26 | Sidekollisjon mot stolper | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 135 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 A26 | 〃 Sidekollisjon mot stolper | FN-reg. 135 | X |  |  | X |  |  |  |  |  |  |  |  |
 | A27 | Kollisjon bakfra | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg 153 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 A27 | 〃 Kollisjon bakfra | FN-reg 153 | X |  |  | X |  |  |  |  |  |  |  |  |
 | A28 | eCall system | Forordning [(EU) 2015/758](eu/32015r0758) | X |  |  | X |  |  |  |  |  |  | X | X |
 
 ### B – Myke trafikanter, synsfelt og sikt
@@ -2489,31 +2489,31 @@ De endringsrettsakter til listen over rettsakter i forordning [(EU) 2018/858](eu
 | *Punkt* | *Emne* | *Basisrettsakt* | *M1* | *M2* | *M3* | *N1* | *N2* | *N3* | *O1* | *O2* | *O3* | *O4* | *Separat teknisk enhet* | *Komponent* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | B1 | Beskyttelse av fotgjengerens bein og hode | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 127 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 B1 | 〃 Beskyttelse av fotgjengerens bein og hode | FN-reg. 127 | X |  |  | X |  |  |  |  |  |  |  |  |
 | B2 | Utvidet beskyttelses-område for hodestøt | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 127 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 B2 | 〃 Utvidet beskyttelses-område for hodestøt | FN-reg. 127 | X |  |  | X |  |  |  |  |  |  |  |  |
 | B3 | Fontalbeskyttelsessystem | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), XII | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 B3 | 〃 Fontalbeskyttelsessystem | [(EU) 2021/535](eu/32021r0535), XII | X |  |  | X |  |  |  |  |  |  |  |  |
 | B4 | Avansert nødbremsing for fotgjengere og syklister | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 152 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 B4 | 〃 Avansert nødbremsing for fotgjengere og syklister | FN-reg. 152 | X |  |  | X |  |  |  |  |  |  |  |  |
 | B5 | Advarsel om kollisjon med fotgjengere og syklister | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 159 |  | X | X |  | X | X |  |  |  |  | X |  |  |  |
+| 〃 B5 | 〃 Advarsel om kollisjon med fotgjengere og syklister | FN-reg. 159 |  | X | X |  | X | X |  |  |  |  | X |  |
 | B6 | System for informasjon om blindsoner | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 151 |  | X | X |  | X | X |  |  |  |  | X |  |  |  |
+| 〃 B6 | 〃 System for informasjon om blindsoner | FN-reg. 151 |  | X | X |  | X | X |  |  |  |  | X |  |
 | B7 | Ryggeassistent | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 158 | X | X | X | X | X | X |  |  |  |  | X |  |  |  |
+| 〃 B7 | 〃 Ryggeassistent | FN-reg. 158 | X | X | X | X | X | X |  |  |  |  | X |  |
 | B8 | Synsfelt forover for lette kjøretøy | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 125 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 B8 | 〃 Synsfelt forover for lette kjøretøy | FN-reg. 125 | X |  |  | X |  |  |  |  |  |  |  |  |
 | B9 | Direkte sikt for tunge kjøretøy | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 167 |  | X | X |  | X | X |  |  |  |  |  |  |  |  |
+| 〃 B9 | 〃 Direkte sikt for tunge kjøretøy | FN-reg. 167 |  | X | X |  | X | X |  |  |  |  |  |  |
 | B10 | Sikkerhetsglass | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 43 | X | X | X | X | X | X | X | X | X | X |  | X |  |  |
+| 〃 B10 | 〃 Sikkerhetsglass | FN-reg. 43 | X | X | X | X | X | X | X | X | X | X |  | X |
 | B11 | Avising/avdugging | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), VI | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 B11 | 〃 Avising/avdugging | [(EU) 2021/535](eu/32021r0535), VI | X | X | X | X | X | X |  |  |  |  |  |  |
 | B12 | Vindusvisker/ vindusspyler | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), IV | X | X | X | X | X | X |  |  |  |  | X |  |  |  |
+| 〃 B12 | 〃 Vindusvisker/ vindusspyler | [(EU) 2021/535](eu/32021r0535), IV | X | X | X | X | X | X |  |  |  |  | X |  |
 | B13 | Innretninger for indirekte sikt | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 46 | X | X | X | X | X | X |  |  |  |  |  | X |  |  |
+| 〃 B13 | 〃 Innretninger for indirekte sikt | FN-reg. 46 | X | X | X | X | X | X |  |  |  |  |  | X |
 | B14 | Akustisk kjøretøyvarslingssystem (AVAS) | Forordning [(EU) nr. 540/2014](eu/32014r0540) | X | X | X | X | X | X |  |  |  |  |  |  |
 
 ### CO2 – Chassis, bremser, dekk og styring
@@ -2521,143 +2521,143 @@ De endringsrettsakter til listen over rettsakter i forordning [(EU) 2018/858](eu
 | *Punkt* | *Emne* | *Basisrettsakt* | *M1* | *M2* | *M3* | *N1* | *N2* | *N3* | *O1* | *O2* | *O3* | *O4* | *Separat teknisk enhet* | *Komponent* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | C1 | Styreinnretning | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 79 | X | X | X | X | X | X | X | X | X | X |  |  |  |  |
+| 〃 C1 | 〃 Styreinnretning | FN-reg. 79 | X | X | X | X | X | X | X | X | X | X |  |  |
 | C2 | Kjørefeltvarsler (LDWS) | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 130 |  | X | X |  | X | X |  |  |  |  |  |  |  |  |
+| 〃 C2 | 〃 Kjørefeltvarsler (LDWS) | FN-reg. 130 |  | X | X |  | X | X |  |  |  |  |  |  |
 | C3 | Kjørefeltassistent for nødstilfeller (ELKS) | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [EU 2021/646](eu/32021r0646) | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 C3 | 〃 Kjørefeltassistent for nødstilfeller (ELKS) | [EU 2021/646](eu/32021r0646) | X |  |  | X |  |  |  |  |  |  |  |  |
 | C4 | Bremser | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 13, 13H | X | X | X | X | X | X | X | X | X | X |  |  |  |  |
+| 〃 C4 | 〃 Bremser | FN-reg. 13, 13H | X | X | X | X | X | X | X | X | X | X |  |  |
 | C5 | Utskiftning av bremsedeler | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 90 |  |  |  |  |  |  |  |  |  |  | X |  |  |  |
+| 〃 C5 | 〃 Utskiftning av bremsedeler | FN-reg. 90 |  |  |  |  |  |  |  |  |  |  | X |  |
 | C6 | Bremseassistering | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 139 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 C6 | 〃 Bremseassistering | FN-reg. 139 | X |  |  | X |  |  |  |  |  |  |  |  |
 | C7 | Stabilitetskontroll | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 13, 140 | X | X | X | X | X | X | X | X | X | X |  |  |  |  |
+| 〃 C7 | 〃 Stabilitetskontroll | FN-reg. 13, 140 | X | X | X | X | X | X | X | X | X | X |  |  |
 | C8 | Avansert nødbremsesystem i tunge kjøretøy (AEBS) | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 131 |  | X | X |  | X | X |  |  |  |  |  |  |  |  |
+| 〃 C8 | 〃 Avansert nødbremsesystem i tunge kjøretøy (AEBS) | FN-reg. 131 |  | X | X |  | X | X |  |  |  |  |  |  |
 | C9 | Avansert nødbremsesystem i lette kjøretøy | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 152 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 C9 | 〃 Avansert nødbremsesystem i lette kjøretøy | FN-reg. 152 | X |  |  | X |  |  |  |  |  |  |  |  |
 | C10 | Dekk, sikkerhet og miljøprestasjon | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 30, 54, 117 | X | X | X | X | X | X | X | X | X | X |  | X |  |  |
+| 〃 C10 | 〃 Dekk, sikkerhet og miljøprestasjon | FN-reg. 30, 54, 117 | X | X | X | X | X | X | X | X | X | X |  | X |
 | C11 | Reservehjul og systemer for sikkerhetsdekk | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 64 | X[^1] |  |  | X[^1] |  |  |  |  |  |  |  |  |  |  |
+| 〃 C11 | 〃 Reservehjul og systemer for sikkerhetsdekk | FN-reg. 64 | X[^1] |  |  | X[^1] |  |  |  |  |  |  |  |  |
 | C12 | Regummierte dekk | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 108 og 109 |  |  |  |  |  |  |  |  |  |  |  | X |  |  |
+| 〃 C12 | 〃 Regummierte dekk | FN-reg. 108 og 109 |  |  |  |  |  |  |  |  |  |  |  | X |
 | C13 | Overvåking av dekktrykk i lette kjøretøy | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 141 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 C13 | 〃 Overvåking av dekktrykk i lette kjøretøy | FN-reg. 141 | X |  |  | X |  |  |  |  |  |  |  |  |
 | C14 | Overvåking av dekktrykk i tunge kjøretøy | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 141 |  | X | X |  | X | X |  |  | X | X |  |  |  |  |
+| 〃 C14 | 〃 Overvåking av dekktrykk i tunge kjøretøy | FN-reg. 141 |  | X | X |  | X | X |  |  | X | X |  |  |
 | C15 | Dekkmontering | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 142 | X | X | X | X | X | X | X | X | X | X |  |  |  |  |
+| 〃 C15 | 〃 Dekkmontering | FN-reg. 142 | X | X | X | X | X | X | X | X | X | X |  |  |
 | C16 | Erstatningsfelger | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 124 |  |  |  |  |  |  |  |  |  |  |  | X |  |  |
+| 〃 C16 | 〃 Erstatningsfelger | FN-reg. 124 |  |  |  |  |  |  |  |  |  |  |  | X |
 
 ### D – Instrumentering, elektrisk system, belysning, og beskyttelse mot uatorisert bruk, inkludert cyberangrep
 
 | *Punkt* | *Emne* | *Basisrettsakt* | *M1* | *M2* | *M3* | *N1* | *N2* | *N3* | *O1* | *O2* | *O3* | *O4* | *Separat teknisk enhet* | *Komponent* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | D1 | Signalhorn | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 28 | X | X | X | X | X | X |  |  |  |  |  | X |  |  |
+| 〃 D1 | 〃 Signalhorn | FN-reg. 28 | X | X | X | X | X | X |  |  |  |  |  | X |
 | D2 | Radiostøy (elektromagnetisk kompatibilitet) | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 10 | X | X | X | X | X | X | X | X | X | X | X | X |  |  |
+| 〃 D2 | 〃 Radiostøy (elektromagnetisk kompatibilitet) | FN-reg. 10 | X | X | X | X | X | X | X | X | X | X | X | X |
 | D3 | Beskyttelse mot uautorisert bruk, startsperre og alarmsystemer | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 18, 97, 116, 161, 162, 163 | X | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  | X | X |  |  |
+| 〃 D3 | 〃 Beskyttelse mot uautorisert bruk, startsperre og alarmsystemer | FN-reg. 18, 97, 116, 161, 162, 163 | X | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  | X | X |
 | D4 | Beskyttelse av kjøretøyer mot cyberangrep | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 155 | X | X | X | X | X | X |  |  |  |  | X | X |  |  |
+| 〃 D4 | 〃 Beskyttelse av kjøretøyer mot cyberangrep | FN-reg. 155 | X | X | X | X | X | X |  |  |  |  | X | X |
 | D5 | Hastighetsmåler | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 39 | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 D5 | 〃 Hastighetsmåler | FN-reg. 39 | X | X | X | X | X | X |  |  |  |  |  |  |
 | D6 | Kilometerteller | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 39 | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 D6 | 〃 Kilometerteller | FN-reg. 39 | X | X | X | X | X | X |  |  |  |  |  |  |
 | D7 | Hastighetsbegrensere | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 89 |  | X | X |  | X | X |  |  |  |  |  | X |  |  |
+| 〃 D7 | 〃 Hastighetsbegrensere | FN-reg. 89 |  | X | X |  | X | X |  |  |  |  |  | X |
 | D8 | Intelligente fartstilpasningssystemer (ISA) | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/1958](eu/32021r1958) | X | X | X | X | X | X |  |  |  |  | X |  |  |  |
+| 〃 D8 | 〃 Intelligente fartstilpasningssystemer (ISA) | [(EU) 2021/1958](eu/32021r1958) | X | X | X | X | X | X |  |  |  |  | X |  |
 | D9 | Merking av betjeningsinnretninger, kontrollinnretninger og indikatorer | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 121 | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 D9 | 〃 Merking av betjeningsinnretninger, kontrollinnretninger og indikatorer | FN-reg. 121 | X | X | X | X | X | X |  |  |  |  |  |  |
 | D10 | Varmeanlegg | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 122 | X | X | X | X | X | X | X | X | X | X |  | X |  |  |
+| 〃 D10 | 〃 Varmeanlegg | FN-reg. 122 | X | X | X | X | X | X | X | X | X | X |  | X |
 | D11 | Lyssignalinnretninger | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 4,6, 7, 19, 23, 38, 77, 87, 91, 148 |  |  |  |  |  |  |  |  |  |  |  | X |  |  |
+| 〃 D11 | 〃 Lyssignalinnretninger | FN-reg. 4,6, 7, 19, 23, 38, 77, 87, 91, 148 |  |  |  |  |  |  |  |  |  |  |  | X |
 | D12 | Innretninger for belysning av veien | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 31, 98, 112, 119, 123, 149 |  |  |  |  |  |  |  |  |  |  |  | X |  |  |
+| 〃 D12 | 〃 Innretninger for belysning av veien | FN-reg. 31, 98, 112, 119, 123, 149 |  |  |  |  |  |  |  |  |  |  |  | X |
 | D13 | Lysreflekterende innretninger | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg 3, 104, 150 |  |  |  |  |  |  |  |  |  |  |  | X |  |  |
+| 〃 D13 | 〃 Lysreflekterende innretninger | FN-reg 3, 104, 150 |  |  |  |  |  |  |  |  |  |  |  | X |
 | D14 | Lyskilder | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 37, 99, 128 |  |  |  |  |  |  |  |  |  |  |  | X |  |  |
+| 〃 D14 | 〃 Lyskilder | FN-reg. 37, 99, 128 |  |  |  |  |  |  |  |  |  |  |  | X |
 | D15 | Montering av lyssignalinnretninger, innretninger for belysning av veien og lysreflekterende innretninger | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 48 | X | X | X | X | X | X | X | X | X | X |  |  |  |  |
+| 〃 D15 | 〃 Montering av lyssignalinnretninger, innretninger for belysning av veien og lysreflekterende innretninger | FN-reg. 48 | X | X | X | X | X | X | X | X | X | X |  |  |
 | D16 | Nødbremsesignal | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 48 | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 D16 | 〃 Nødbremsesignal | FN-reg. 48 | X | X | X | X | X | X |  |  |  |  |  |  |
 | D17 | Innretning for rengjøring av frontlykter | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 45 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X |  |  |
+| 〃 D17 | 〃 Innretning for rengjøring av frontlykter | FN-reg. 45 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |  | X |
 | D18 | Gearskiftindikator | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), IX | X |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 〃 D18 | 〃 Gearskiftindikator | [(EU) 2021/535](eu/32021r0535), IX | X |  |  |  |  |  |  |  |  |  |  |  |
 
 ### E – Fører- og systemfunksjon
 
 | *Punkt* | *Emne* | *Basisrettsakt* | *M1* | *M2* | *M3* | *N1* | *N2* | *N3* | *O1* | *O2* | *O3* | *O4* | *Separat teknisk enhet* | *Komponent* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | E1 | Grensesnitt for ettermontering av alkolås | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/1243](eu/32021r1243) | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 E1 | 〃 Grensesnitt for ettermontering av alkolås | [(EU) 2021/1243](eu/32021r1243) | X | X | X | X | X | X |  |  |  |  |  |  |
 | E2 | Tretthets- og oppmerksomhetsvarsel | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/1341](eu/32021r1341) | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 E2 | 〃 Tretthets- og oppmerksomhetsvarsel | [(EU) 2021/1341](eu/32021r1341) | X | X | X | X | X | X |  |  |  |  |  |  |
 | E3 | Avansert distraksjonsvarsel | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ennå ikke vedtatt teknisk regelverk | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 E3 | 〃 Avansert distraksjonsvarsel | Ennå ikke vedtatt teknisk regelverk | X | X | X | X | X | X |  |  |  |  |  |  |
 | E4 | System for overvåkning av førertilgjengelighet | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 157 | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 E4 | 〃 System for overvåkning av førertilgjengelighet | FN-reg. 157 | X | X | X | X | X | X |  |  |  |  |  |  |
 | E5 | Hendelses­datalogger (kollisjons­dataopptaker) | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2022/545](eu/32022r0545) og FN-reg. 160 | X |  |  | X |  |  |  |  |  |  | X |  |  |  |
-| [(EU) 2024/2220](eu/32024r2220) og FN-reg. 169 |  | X | X |  | X | X |  |  |  |  | X |  |  |  |
+| 〃 E5 | 〃 Hendelses­datalogger (kollisjons­dataopptaker) | [(EU) 2022/545](eu/32022r0545) og FN-reg. 160 | X |  |  | X |  |  |  |  |  |  | X |  |
+| 〃 E5 | 〃 Hendelses­datalogger (kollisjons­dataopptaker) | [(EU) 2024/2220](eu/32024r2220) og FN-reg. 169 |  | X | X |  | X | X |  |  |  |  | X |  |
 | E6 | Systemer, som overtar førerens kontroll | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 157<br><br>Forordning [(EU) 2022/1426](eu/32022r1426) (for helautomatiserte kjøretøy) | X^2 | X^2 | X^2 | X^2 | X^2 | X^2 |  |  |  |  |  |  |  |  |
+| 〃 E6 | 〃 Systemer, som overtar førerens kontroll | FN-reg. 157<br><br>Forordning [(EU) 2022/1426](eu/32022r1426) (for helautomatiserte kjøretøy) | X^2 | X^2 | X^2 | X^2 | X^2 | X^2 |  |  |  |  |  |  |
 | E7 | Systemer som gir kjøretøyet informasjon om kjøretøyets tilstand og området rundt | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 157<br><br>Forordning [(EU) 2022/1426](eu/32022r1426) (for helautomatiserte kjøretøy) | X^2 | X^2 | X^2 | X^2 | X^2 | X^2 |  |  |  |  |  |  |  |  |
+| 〃 E7 | 〃 Systemer som gir kjøretøyet informasjon om kjøretøyets tilstand og området rundt | FN-reg. 157<br><br>Forordning [(EU) 2022/1426](eu/32022r1426) (for helautomatiserte kjøretøy) | X^2 | X^2 | X^2 | X^2 | X^2 | X^2 |  |  |  |  |  |  |
 | E8 | Automatisert kolonnekjøring (Platooning) | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ennå ikke vedtatt teknisk regelverk |  | X[^1] | X[^1] |  | X[^1] | X[^1] |  |  |  |  |  |  |  |  |
+| 〃 E8 | 〃 Automatisert kolonnekjøring (Platooning) | Ennå ikke vedtatt teknisk regelverk |  | X[^1] | X[^1] |  | X[^1] | X[^1] |  |  |  |  |  |  |
 | E9 | Systemer som gir sikkerhetsinformasjon til andre trafikanter | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ennå ikke vedtatt teknisk regelverk | X[^2] | X[^2] | X[^2] | X[^2] | X[^2] | X[^2] |  |  |  |  |  |  |  |  |
+| 〃 E9 | 〃 Systemer som gir sikkerhetsinformasjon til andre trafikanter | Ennå ikke vedtatt teknisk regelverk | X[^2] | X[^2] | X[^2] | X[^2] | X[^2] | X[^2] |  |  |  |  |  |  |
 | E10 | Systemer for å assistere fører i å utføre dynamisk kontroll | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 171 |  | IF | IF | IF | IF | IF | IF |  |  |  |  |  |  |  |
+| 〃 E10 | 〃 Systemer for å assistere fører i å utføre dynamisk kontroll | FN-reg. 171 |  | IF | IF | IF | IF | IF | IF |  |  |  |  |  |
 | E11 | Automatisk parkering | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| Forordning [(EU) 2022/1426](eu/32022r1426), V, som endret ved forordning [(EU) 2026/481](eu/32026r0481) | IF | IF | IF | IF | IF | IF |  |  |  |  |  |  |  |  |
+| 〃 E11 | 〃 Automatisk parkering | Forordning [(EU) 2022/1426](eu/32022r1426), V, som endret ved forordning [(EU) 2026/481](eu/32026r0481) | IF | IF | IF | IF | IF | IF |  |  |  |  |  |  |
 
 ### Forordning (EU) nr. – Generell kjøretøykonstruksjon og -egenskaper
 
 | *Punkt* | *Emne* | *Basisrettsakt* | *M1* | *M2* | *M3* | *N1* | *N2* | *N3* | *O1* | *O2* | *O3* | *O4* | *Separat teknisk enhet* | *Komponent* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | F1 | Monteringssted for kjennemerker | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), III | X | X | X | X | X | X | X | X | X | X |  |  |  |  |
+| 〃 F1 | 〃 Monteringssted for kjennemerker | [(EU) 2021/535](eu/32021r0535), III | X | X | X | X | X | X | X | X | X | X |  |  |
 | F2 | Ryggefunksjon | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), XI | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 F2 | 〃 Ryggefunksjon | [(EU) 2021/535](eu/32021r0535), XI | X | X | X | X | X | X |  |  |  |  |  |  |
 | F3 | Dørlåser og dørhengsler | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 11 | X |  |  | X |  |  |  |  |  |  |  |  |  |  |
+| 〃 F3 | 〃 Dørlåser og dørhengsler | FN-reg. 11 | X |  |  | X |  |  |  |  |  |  |  |  |
 | F4 | Innstigningstrinn, håndtak og stigbrett | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), X | X |  |  | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 F4 | 〃 Innstigningstrinn, håndtak og stigbrett | [(EU) 2021/535](eu/32021r0535), X | X |  |  | X | X | X |  |  |  |  |  |  |
 | F5 | Utvendig utstikkende deler | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 26 | X |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 〃 F5 | 〃 Utvendig utstikkende deler | FN-reg. 26 | X |  |  |  |  |  |  |  |  |  |  |  |
 | F6 | Utvendig utstikkende deler på førerhus i nyttekjøretøy | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 61 |  |  |  | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 F6 | 〃 Utvendig utstikkende deler på førerhus i nyttekjøretøy | FN-reg. 61 |  |  |  | X | X | X |  |  |  |  |  |  |
 | F7 | Understellsnummer og fabrikasjonsplate | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), II | X | X | X | X | X | X | X | X | X | X |  |  |  |  |
+| 〃 F7 | 〃 Understellsnummer og fabrikasjonsplate | [(EU) 2021/535](eu/32021r0535), II | X | X | X | X | X | X | X | X | X | X |  |  |
 | F8 | Slepeinnretninger | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), VII | X | X | X | X | X | X |  |  |  |  |  |  |  |  |
+| 〃 F8 | 〃 Slepeinnretninger | [(EU) 2021/535](eu/32021r0535), VII | X | X | X | X | X | X |  |  |  |  |  |  |
 | F9 | Hjulavskjerming | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), V | X |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 〃 F9 | 〃 Hjulavskjerming | [(EU) 2021/535](eu/32021r0535), V | X |  |  |  |  |  |  |  |  |  |  |  |
 | F10 | Innretninger mot vannsprut | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), VIII |  |  |  | X | X | X | X | X | X | X | X |  |  |  |
+| 〃 F10 | 〃 Innretninger mot vannsprut | [(EU) 2021/535](eu/32021r0535), VIII |  |  |  | X | X | X | X | X | X | X | X |  |
 | F11 | Masser og dimensioner | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| [(EU) 2021/535](eu/32021r0535), XIII | X | X | X | X | X | X | X | X | X | X |  |  |  |  |
+| 〃 F11 | 〃 Masser og dimensioner | [(EU) 2021/535](eu/32021r0535), XIII | X | X | X | X | X | X | X | X | X | X |  |  |
 | F12 | Mekaniske koblingsdeler | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 55, 102 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X | X | X | X | X | X |  |  |
+| 〃 F12 | 〃 Mekaniske koblingsdeler | FN-reg. 55, 102 | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X | X | X | X | X | X |
 | F13 | Kjøretøy beregnet på transport av farlig gods 2 | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 105 |  |  |  | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |  |  |
+| 〃 F13 | 〃 Kjøretøy beregnet på transport av farlig gods 2 | FN-reg. 105 |  |  |  | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] | X[^1] |  |  |
 | F14 | Generell busskonstruksjon | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 107 |  | X | X |  |  |  |  |  |  |  |  |  |  |  |
+| 〃 F14 | 〃 Generell busskonstruksjon | FN-reg. 107 |  | X | X |  |  |  |  |  |  |  |  |  |
 | F15 | Overbygningens styrke på busser | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 66 |  | X | X |  |  |  |  |  |  |  |  |  |  |  |
+| 〃 F15 | 〃 Overbygningens styrke på busser | FN-reg. 66 |  | X | X |  |  |  |  |  |  |  |  |  |
 | F16 | Brannegenskaper innvendig i busser | Forordning [(EU) 2019/2144](eu/32019r2144) |  |  |  |  |  |  |  |  |  |  |  |  |
-| FN-reg. 118 |  |  | X |  |  |  |  |  |  |  |  | X |  |  |
+| 〃 F16 | 〃 Brannegenskaper innvendig i busser | FN-reg. 118 |  |  | X |  |  |  |  |  |  |  |  | X |
 
 ### G – Miljøegenskaper og utslipp
 
