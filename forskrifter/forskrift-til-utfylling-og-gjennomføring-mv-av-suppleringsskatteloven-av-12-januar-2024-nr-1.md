@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2024-03-26"
 last_change_in_force: "2026-12-21"
 last_updated: "2024-10-07"
-xml_hash: "4c9cea0561dc0002fa3e2237ff5efd35fe73db21a559dacef601c3554815cefd"
+xml_hash: "d1fd2c96d4a1782af07271bc02c6455e607dadf433a0e57367acd331db6a6497"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-28T12:52:10.816443+00:00"
+retrieved_at: "2026-12-29T12:03:56.822859+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1021,7 +1021,7 @@ Et gjensidig forsikringsforetak som har eierinteresser i en investeringsenhet el
 
 ### § 8-1. Safe Harbour-regler
 
-Bruken av Safe Harbour er nærmere regulert i §§ 8-10 til 8-20.
+Bruken av Safe Harbour er nærmere regulert i [§§ 8-10](forskrift/2024-03-26-541/§8-10) til [8-20](forskrift/2024-03-26-541/§8-20).
 
 > Tilføyd ved forskrift [21 des 2026 nr. 3194](forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).
 
@@ -1041,7 +1041,7 @@ Bruken av Safe Harbour er nærmere regulert i §§ 8-10 til 8-20.
 
 (3) Rapporterende konsernenhet kan gjøre et ettårsvalg om at konsernenheter som ikke er minoritetseide, og investeringsenheter og forsikringsinvesteringsenheter som er lokalisert i samme jurisdiksjon etter [§ 1-5-2](forskrift/2024-03-26-541/§1-5-2), skal anses å inngå i samme testede jurisdiksjon. Dette gjelder kun dersom
 
-1. hver testede jurisdiksjon, jf. [§ 1-5-1 første ledd bokstav u](forskrift/2024-03-26-541/§1-5-1/ledd/1/bokstav/u), er berettiget til å velge forenklet effektiv skattesats Safe Harbour etter § 8-10-18, og
+1. hver testede jurisdiksjon, jf. [§ 1-5-1 første ledd bokstav u](forskrift/2024-03-26-541/§1-5-1/ledd/1/bokstav/u), er berettiget til å velge forenklet effektiv skattesats Safe Harbour etter [§ 8-10-18](forskrift/2024-03-26-541/§8-10-18), og
 2. investeringsenhetene og forsikringsinvesteringsenhetene og alle deres eiere er lokalisert i samme jurisdiksjon, og ingen av eierne har gjort et valg etter [suppleringsskatteloven § 7-5](lov/2024-01-12-1/§7-5) eller [§ 7-6](lov/2024-01-12-1/§7-6).
 
 (4) Beregning av forenklet resultat og forenklet skatt kan baseres på aggregerte data for en testet jurisdiksjon. Dette gjelder så langt konsernets system for innhenting av data gir konsernet mulighet til å fordele resultat og skatt til testede jurisdiksjoner slik at det gir samme utfall som ved beregning etter prinsippene i [§ 1-5-1 andre ledd bokstav i](forskrift/2024-03-26-541/§1-5-1/ledd/2/bokstav/i) og [suppleringsskatteloven § 3-1 andre ledd](lov/2024-01-12-1/§3-1/ledd/2). Gir beregning basert på aggregerte data et annet utfall, skal konsernet justere informasjonen som hentes fra systemet for datainnhenting, slik at utfallet blir det samme.
@@ -1119,7 +1119,7 @@ Den testede jurisdiksjonens resultat før skatt skal justeres for:
 
 (2) Gjøres det valg etter [suppleringsskatteloven § 3-2 sjette ledd](lov/2024-01-12-1/§3-2/ledd/6), og forenklet effektiv skattesats Safe Harbour var valgt for noen av de foregående årene, må det gjøres nye beregninger for disse årene. Dersom de nye beregningene gir en forenklet effektiv skattesats som er under 15 prosent, må det beregnes effektiv skattesats og eventuell etterberegnet suppleringsskatt etter henholdsvis [suppleringsskatteloven § 5-2](lov/2024-01-12-1/§5-2) og [§ 5-4](lov/2024-01-12-1/§5-4).
 
-(3) Forenklingen for uvesentlige konsernenheter, jf. § 8-15-2, kan benyttes under forenklet effektiv skattesats Safe Harbour.
+(3) Forenklingen for uvesentlige konsernenheter, jf. [§ 8-15-2](forskrift/2024-03-26-541/§8-15-2), kan benyttes under forenklet effektiv skattesats Safe Harbour.
 
 (4) Det skal justeres for forholdene nevnt i a og b, med mindre den rapporterende konsernenheten gjør et femårsvalg om å ikke gjøre justeringene. Valget gjelder inntil det oppheves, uavhengig av om det for det enkelte året etter valgåret er valgt forenklet effektiv skattesats Safe Harbour. Valget gjelder justering for:
 
@@ -1445,7 +1445,7 @@ Den rapporterende konsernenheten kan velge at suppleringsskatten for en testet j
 
 ### § 8-15-2. Særlig om uvesentlige konsernenheter
 
-(1) Ved vurderingen av om vilkårene i § 8-15-1 er oppfylt, kan det gjøres forenklede beregninger for uvesentlige konsernenheter. Som uvesentlige konsernenheter regnes enheter, herunder faste driftssteder, som er del av et konsern i samsvar med [§ 1-5-1 første ledd bokstav a nr. 1](forskrift/2024-03-26-541/§1-5-1/ledd/1/bokstav/a/nummer/1), men som er utelatt fra konsernregnskapet utelukkende på grunn av størrelse eller vesentlighetsgrunner. Et fast driftssted er kun uvesentlig dersom hovedenheten er en uvesentlig konsernenhet. Konsernregnskapet må være gjenstand for ekstern revisjon, og oppfylle kravene i [§ 1-5-1 andre ledd bokstav d nr. 1](forskrift/2024-03-26-541/§1-5-1/ledd/2/bokstav/d/nummer/1) eller [3](forskrift/2024-03-26-541/§1-5-1/ledd/2/bokstav/d/nummer/3). For enheter som har en samlet inntekt på mer enn 50 millioner euro, kreves det i tillegg at enhetens regnskap er utarbeidet etter et akseptert eller autorisert regnskapsspråk.
+(1) Ved vurderingen av om vilkårene i [§ 8-15-1](forskrift/2024-03-26-541/§8-15-1) er oppfylt, kan det gjøres forenklede beregninger for uvesentlige konsernenheter. Som uvesentlige konsernenheter regnes enheter, herunder faste driftssteder, som er del av et konsern i samsvar med [§ 1-5-1 første ledd bokstav a nr. 1](forskrift/2024-03-26-541/§1-5-1/ledd/1/bokstav/a/nummer/1), men som er utelatt fra konsernregnskapet utelukkende på grunn av størrelse eller vesentlighetsgrunner. Et fast driftssted er kun uvesentlig dersom hovedenheten er en uvesentlig konsernenhet. Konsernregnskapet må være gjenstand for ekstern revisjon, og oppfylle kravene i [§ 1-5-1 andre ledd bokstav d nr. 1](forskrift/2024-03-26-541/§1-5-1/ledd/2/bokstav/d/nummer/1) eller [3](forskrift/2024-03-26-541/§1-5-1/ledd/2/bokstav/d/nummer/3). For enheter som har en samlet inntekt på mer enn 50 millioner euro, kreves det i tillegg at enhetens regnskap er utarbeidet etter et akseptert eller autorisert regnskapsspråk.
 
 (2) De forenklede beregningene innebærer at de uvesentlige konsernenhetenes justerte overskudd, samlede inntekt og samlede resultat skal utgjøre den totale inntekten beregnet i samsvar med det aktuelle land-for-land-rapporteringsregelverket. De uvesentlige konsernenhetenes justerte skatter skal tilsvare påløpt inntektsskatt beregnet i samsvar med det aktuelle land-for-land-rapporteringsregelverket.
 
@@ -1601,7 +1601,7 @@ Følgende konsernenheter, konsern og jurisdiksjoner er ikke omfattet av reglene 
 
 ### § 8-20-9. Konsern som ikke har plikt til å levere land-for-land-rapport
 
-Konsern som omfattes av [suppleringsskatteloven](lov/2024-01-12-1), men ikke plikter å levere land-for-land-rapport, kan benytte seg av reglene i § 8-20-1 til § 8-20-8 ved å gi relevante opplysninger på samme vilkår i sin melding for suppleringsskatt. Med samme vilkår menes beløp som ville ha vært rapportert i en kvalifisert land-for-land-rapport dersom konsernet hadde vært forpliktet til å levere land-for-land-rapport i samsvar med kravene i det øverste morselskapets jurisdiksjon. Dersom det øverste morselskapets jurisdiksjon ikke har regler om land-for-land-rapportering, skal beløpene beregnes basert på kravene som følger av den endelige rapporten om BEPS-handlingsplanens tiltak 13.
+Konsern som omfattes av [suppleringsskatteloven](lov/2024-01-12-1), men ikke plikter å levere land-for-land-rapport, kan benytte seg av reglene i [§ 8-20-1](forskrift/2024-03-26-541/§8-20-1) til [§ 8-20-8](forskrift/2024-03-26-541/§8-20-8) ved å gi relevante opplysninger på samme vilkår i sin melding for suppleringsskatt. Med samme vilkår menes beløp som ville ha vært rapportert i en kvalifisert land-for-land-rapport dersom konsernet hadde vært forpliktet til å levere land-for-land-rapport i samsvar med kravene i det øverste morselskapets jurisdiksjon. Dersom det øverste morselskapets jurisdiksjon ikke har regler om land-for-land-rapportering, skal beløpene beregnes basert på kravene som følger av den endelige rapporten om BEPS-handlingsplanens tiltak 13.
 
 > Tilføyd ved forskrift [21 des 2026 nr. 3194](forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31 des 2025).
 
