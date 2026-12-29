@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Landbruks- og matdepartementet"
 date_in_force: "2003-07-09"
-last_change_in_force: "2016-06-01"
+last_change_in_force: "2026-12-17"
 last_updated: null
-xml_hash: "e967a1f72f29d0901cbe6f6244b4258572b6134eb498291e623cb028b0b28f19"
+xml_hash: "8cf7f87e833dc624a1af3d817e29fdbb74b56e3cbd6f91f43f20891cd20b3181"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-04-29T11:20:30.048320+00:00"
+retrieved_at: "2026-12-29T12:03:56.822859+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -38,9 +38,9 @@ Det er forbudt å innføre præriehunder fra eller med opprinnelse i USA, samt i
 
 ## § 4. Dispensasjon
 
-Mattilsynet kan dispensere fra forbudet i § 3 i denne forskrift, dersom dyrene kommer fra og skal til godkjente organer, institutter eller stasjoner som definert i [forskrift 20. februar 2004 nr. 464](forskrift/2004-02-20-464) om dyrehelsemessige betingelser for import og eksport av levende dyr, sæd, egg og embryo [§ 3](forskrift/2003-07-09-945/§3) nr. 1.
+Mattilsynet kan dispensere fra forbudet i [§ 3](forskrift/2003-07-09-945/§3) i denne forskrift, dersom dyrene kommer fra og skal til et avgrenset anlegg som definert i [dyrehelseforskrift § 4](forskrift/2022-04-06-631/§4), jf. dyrehelseforordning artikkel 4 nr. 48.
 
-> Endret ved [forskrifter 15 jan 2004 nr. 337](forskrift/2004-01-15-337), [19 mai 2016 nr. 543](forskrift/2016-05-19-543) (i kraft 1 juni 2016).
+> Endret ved [forskrifter 15 jan 2004 nr. 337](forskrift/2004-01-15-337), [19 mai 2016 nr. 543](forskrift/2016-05-19-543) (i kraft 1 juni 2016), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ## § 5. Straff
 
