@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Landbruks- og matdepartementet"
 date_in_force: "2022-04-28"
-last_change_in_force: "2024-09-22"
+last_change_in_force: "2026-12-17"
 last_updated: "2022-06-21"
-xml_hash: "c040d99b76cf7e44769cd11851ae2d7a014f0ea1904331d6352617f6cf043116"
+xml_hash: "b5b7f6e17dd332be9049e29097025102f2a51825ea2546e2ce2e2e732db4c63a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2026-12-29T12:03:56.822859+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -50,27 +50,33 @@ Definisjonene av «bigård», «bikubemateriell» og «anlegg med næringsrettet
 
 ### § 4. Krav til registrering, godkjenning, registre, journalføring og sporbarhet
 
-[EØS-avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13g (forordning [(EU) 2019/2035](eu/32019r2035) som endret ved forordning [(EU) 2020/1625](eu/32020r1625) og forordning [(EU) 2021/2168](eu/32021r2168)) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2019/2035](eu/32019r2035) om utfylling av forordning [(EU) 2016/429](eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg, som inntatt i [EØS-avtalens vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13g, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
 
-[EØS-avtalens vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13x (forordning [(EU) 2022/1345](eu/32022r1345)) om fastsettelse av regler for gjennomføring av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) når det gjelder registrering og godkjenning av anlegg som holder landdyr og samler inn, produserer, bearbeider eller oppbevarer avlsmateriale gjelder som forskrift med de tilpasninger som følger av [vedlegg I](avtale/avt-1992-05-02-1-v1/kapI) kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+- forordning [(EU) 2020/1625](eu/32020r1625)
+- forordning [(EU) 2021/2168](eu/32021r2168)
+- forordning [(EU) 2026/132](eu/32026r0132).
 
-> Endret ved forskrifter [16 juni 2022 nr. 1150](forskrift/2022-06-16-1150), [5 feb 2024 nr. 207](forskrift/2024-02-05-207).
+Forordning [(EU) 2022/1345](eu/32022r1345) om fastsettelse av regler for gjennomføring av forordning [(EU) 2016/429](eu/32016r0429) når det gjelder registrering og godkjenning av anlegg som holder landdyr og samler inn, produserer, bearbeider eller oppbevarer avlsmateriale, som inntatt i [EØS-avtalens vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13x, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig.
+
+> Endret ved forskrifter [16 juni 2022 nr. 1150](forskrift/2022-06-16-1150), [5 feb 2024 nr. 207](forskrift/2024-02-05-207), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ### § 5. Krav til identifikasjon og registrering av storfe, svin, sauer, geiter, dyr av kamelfamilien, hjortedyr og fugler av papegøyefamilien
 
-[EØS avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) kapittel I del 1.1 nr. 13q (forordning [(EU) 2021/520](eu/32021r0520) som endret ved forordning [(EU) 2021/1064](eu/32021r1064)) om fastsettelse av regler for anvendelse av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til sporing av visse holdte landdyr gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2021/520](eu/32021r0520) om fastsettelse av regler for anvendelse av forordning [(EU) 2016/429](eu/32016r0429) med hensyn til sporing av visse holdte landdyr, som inntatt i [EØS-avtalens vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13q, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2021/1064](eu/32021r1064).
 
-> Endret ved forskrift [5 mai 2022 nr. 848](forskrift/2022-05-05-848).
+> Endret ved forskrifter [5 mai 2022 nr. 848](forskrift/2022-05-05-848), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ### § 6. Krav til identifikasjon og registrering av hestedyr
 
-[EØS avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) [kapittel I](avtale/avt-1992-05-02-1-v1) del 4.1. nr. 3b (forordning [(EU) 2021/963](eu/32021r0963)) om fastsettelse av regler for anvendelsen av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429), [(EU) 2016/1012](eu/32016r1012) og (EU) 2019/6 med hensyn til identifikasjon og registrering av hestedyr og om fastsettelse av maler for identifikasjonsdokumenter for disse dyrene gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2021/963](eu/32021r0963) om fastsettelse av regler for anvendelsen av forordningene [(EU) 2016/429](eu/32016r0429), [(EU) 2016/1012](eu/32016r1012) og (EU) 2019/6 med hensyn til identifikasjon og registrering av hestedyr og om fastsettelse av maler for identifikasjonsdokumenter for disse dyrene, som inntatt i [EØS avtalens vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 4.1. nr. 3b, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig.
+
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ### § 6a. Krav til innhold og format av opplysninger om visse typer medisinering i identifikasjonsdokumentet til hestedyr
 
-[EØS avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) kapittel 1.1 del 4.1 nr. 3c (forordning [(EU) 2021/577](eu/32021r0577) som endret ved forordning [(EU) 2022/524](eu/32022r0524)) om utfylling av europaparlaments- og rådsforordning [(EU) 2019/6](eu/32019r0006) med hensyn til innholdet i og formatet på informasjonen som er nødvendig for å anvende artikkel 112 nr. 4 og artikkel 115 nr. 5, og som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, nevnt i artikkel 8 nr. 4 i den forordningen gjelder som forskrift med de tilpasninger som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2021/577](eu/32021r0577) om utfylling av forordning [(EU) 2019/6](eu/32019r0006) med hensyn til innholdet i og formatet på informasjonen som er nødvendig for å anvende artikkel 112 nr. 4 og artikkel 115 nr. 5, og som skal inngå i identifikasjonsdokumentet som er gyldig i hele dyrets levetid, nevnt i artikkel 8 nr. 4 i den forordningen, som inntatt i [EØS-avtalens vedlegg I kapittel 1.1](avtale/avt-1992-05-02-1-v1/kap1.1) del 4.1 nr. 3c, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2022/524](eu/32022r0524).
 
-> Tilføyd ved forskrift [30 aug 2022 nr. 1509](forskrift/2022-08-30-1509) (i kraft 16 sep 2022).
+> Tilføyd ved forskrift [30 aug 2022 nr. 1509](forskrift/2022-08-30-1509) (i kraft 16 sep 2022), endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ## Kapittel II. Utfyllende nasjonale bestemmelser om registrering og sertifisering av anlegg
 
@@ -205,15 +211,17 @@ Driftsansvarlige for anlegg som holder storfe eller svin er unntatt fra kravet o
 
 > Endret ved forskrift [1 juli 2022 nr. 1300](forskrift/2022-07-01-1300).
 
-## Kapittel IV. Utfyllende nasjonale bestemmelser om identifikasjon og merking av storfe, sauer, geiter, svin, dyr av kamelfamilien, hjortedyr, hunder, katter, ildere, fugler av papegøyefamilien og honningbier
+## Kapittel IV. Utfyllende nasjonale bestemmelser om identifikasjon og merking av storfe, sauer, geiter, svin, dyr av kamelfamilien, hjortedyr og honningbier
+
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ### § 18. Godkjenning og bestilling av identifikasjonsmerker
 
-Produsenter eller leverandører av identifikasjonsmerker til storfe, sauer, geiter, svin, dyr av kamelfamilien eller hjortedyr, skal søke Mattilsynet om godkjenning av merkene i samsvar med de framgangsmåter Mattilsynet fastsetter. Det samme gjelder produsenter eller leverandører av injiserbare signalgivere til fugler av papegøyefamilien.
-
-Injiserbare signalgivere til hunder, katter eller ildere, anses som godkjent dersom de oppfyller de tekniske kravene til signalgivere i del 2 nr. 2 i vedlegg II til forordning [(EU) 2021/520](eu/32021r0520), som er gjennomført i [§ 5](forskrift/2022-04-07-637/§5).
+Produsenter eller leverandører av identifikasjonsmerker til storfe, sauer, geiter, svin, dyr av kamelfamilien eller hjortedyr, skal søke Mattilsynet om godkjenning av merkene i samsvar med de framgangsmåter Mattilsynet fastsetter.
 
 Driftsansvarlige for storfe, sauer, geiter, svin eller dyr av kamelfamilien eller hjortedyr, skal bestille identifikasjonsmerker til sine anlegg i samsvar med de framgangsmåter Mattilsynet fastsetter.
+
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ### § 19. Oppbygging av norske identifikasjonskoder
 
@@ -455,13 +463,67 @@ Dersom hestedyret ugjenkallelig blir erklært til ikke å være beregnet til kon
 
 Den driftsansvarlige for hestedyret er unntatt fra å fremlegge dyrets identifikasjonsdokument for vedkommende myndighet eller organ med delegerte oppgaver, eller selv å ajourføre det nasjonale hesteregisteret, når den behandlende veterinæren handler i samsvar med første ledd.
 
-## Kapittel VIII. Administrative bestemmelser
+## Kapittel VIII. Utfyllende nasjonale bestemmelser om sporbarhet av hunder, katter, ildere og fugler av papegøyefamilien
 
-### § 49. Tiltak, tilsyn og vedtak
+> Kapittel tilføyd ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
+
+### § 49. Autoriserte veterinærer som kan identifisere og utstede pass til hunder, katter og ildere
+
+Implantering av injiserbare signalgivere i hunder, katter og ildere og utstedelse av pass til dyr av disse artene i henhold til [§ 4 første ledd](forskrift/2022-04-07-637/§4/ledd/1), jf. forordning [(EU) 2019/2035](eu/32019r2035) artikkel 70 bokstav b og artikkel 71a, skal i Norge utføres av autoriserte veterinærer.
+
+Fysiske personer som er autorisert som veterinær av Mattilsynet og veterinærer som har lisens fra Mattilsynet i henhold til [lov 15. juni 2001 nr. 75 om veterinærer og dyrehelsepersonell § 9](lov/2001-06-15-75/§9) jf. [§ 4](forskrift/2022-04-07-637/§4) og [§ 5 annet](forskrift/2022-04-07-637/§5/ledd/2) og [tredje ledd](forskrift/2022-04-07-637/§5/ledd/3) er å anse som autoriserte veterinærer med ansvar og myndighet til å implantere injiserbare signalgivere, utstede pass, journalføre opplysninger og håndtere blanke pass etter [§ 4 første ledd](forskrift/2022-04-07-637/§4/ledd/1), jf. forordning [(EU) 2019/2035](eu/32019r2035) artikkel 70 bokstav b, artikkel 71a og artikkel 71b nr. 2 og 3.
+
+Delegeringen av oppgaver etter annet ledd gjelder med vilkår om at de autoriserte veterinærene opptrer upartisk og ikke har interessekonflikter knyttet til utførelse av oppgavene.
+
+> Tilføyd ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
+
+### § 50. Godkjenning av injiserbare signalgivere til bruk på hunder, katter og ildere
+
+Injiserbare signalgivere er godkjent til bruk på hunder, katter og ildere dersom signalgiverne er sertifisert av International Committee for Animal Recording (ICAR) på grunnlag av at de oppfyller de tekniske kravene i [§ 4 første ledd](forskrift/2022-04-07-637/§4/ledd/1), jf. forordning [(EU) 2019/2035](eu/32019r2035) artikkel 70a bokstav a og vedlegg IV, samt at ICAR har tildelt produsenten av signalgiveren en udelt produsentkode som fremgår av det unike serienummeret som skal vises av signalgiverne. Fra 1. januar 2028 må det unike serienummeret i tillegg starte med Norges landskode etter ISO-standard 3166.
+
+Produsenter og leverandører av injiserbare signalgivere skal bare bruke Norges landskode i identifikasjonskoden som vises av signalgiverne dersom Mattilsynet har gitt dem tillatelse til det. Slike tillatelser kan gis for et avgrenset tidsrom eller på nærmere bestemte vilkår, herunder at landskoden kun skal brukes i identifikasjonskoder av bestemte nummerserier.
+
+> Tilføyd ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
+
+### § 51. Godkjenning av injiserbare signalgivere til bruk på fugler av papegøyefamilien
+
+Injiserbare signalgivere er godkjent til bruk på fugler av papegøyefamilien dersom signalgiverne er sertifisert av International Committee for Animal Recording (ICAR) på grunnlag av at de oppfyller de tekniske kravene i [§ 5](forskrift/2022-04-07-637/§5), jf. forordning [(EU) 2021/520](eu/32021r0520) vedlegg II del 2 nr. 2.
+
+> Tilføyd ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
+
+### § 52. Tidsrom for oppbevaring av opplysninger som skal journalføres ved utstedelse av pass til hunder, katter og ildere
+
+Opplysningene som skal journalføres ved utstedelse av pass til hunder, katter og ildere skal oppbevares av den autoriserte veterinæren i minst 10 år.
+
+> Tilføyd ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
+
+### § 53. Produksjon, distribusjon, omfordeling og retur av blanke pass til hunder, katter og ildere
+
+Blanke pass kan bare produseres av den som har avtale med Mattilsynet om det.
+
+Passprodusenten skal bare distribuere de blanke passene til autoriserte veterinærer.
+
+Distribusjon av blanke pass fra passprodusenten til de autoriserte veterinærene kan likevel skje via distributører. I slike tilfeller skal passprodusenten registrere og deretter oppbevare opplysninger om hver enkelt distributørs navn og kontaktinformasjon, sammen med numrene på passene som er levert til vedkommende, i minst 10 år. Distributørene skal bare distribuere de blanke passene videre til autoriserte veterinærer.
+
+Den som distribuerer blanke pass til autoriserte veterinærer, skal rapportere opplysninger om hver enkelt veterinærs navn og kontaktinformasjon, sammen med numrene på de blanke passene som er distribuert til vedkommende, til Mattilsynet. Opplysningene skal rapporteres til Mattilsynet innen 48 timer etter at de blanke passene er distribuert.
+
+Autoriserte veterinærer kan inngå avtale med den som har distribuert de blanke passene til dem om å omfordele passene til andre autoriserte veterinærer. De skal i så fall sende distributøren opplysninger om det unike nummeret på passene som skal omfordeles, navn og kontakt informasjon til avgivende og mottakende veterinær og en skriftlig aksept fra mottakende veterinær. Distributøren som omfordeler de blanke passene skal rapportere opplysninger om avgivende og mottakende veterinærs navn og kontaktinformasjon, sammen med numrene på de omfordelte blanke passene, til Mattilsynet. Opplysningene skal rapporteres til Mattilsynet innen 48 timer etter at de blanke passene er omfordelt.
+
+Ved retur av blanke pass etter [§ 4 første ledd](forskrift/2022-04-07-637/§4/ledd/1), jf. forordning [(EU) 2019/2035](eu/32019r2035) artikkel 71b nr. 3, skal den autoriserte veterinæren returnere de blanke passene til returadressen Mattilsynet offentliggjør på sine nettsider.
+
+> Tilføyd ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
+
+## Kapittel IX. Administrative bestemmelser
+
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere kapittel VIII).
+
+### § 54. Tiltak, tilsyn og vedtak
 
 Mattilsynet gjennomfører tiltak, fører tilsyn og fatter nødvendige vedtak for å oppnå etterlevelse av bestemmelser gitt i eller i medhold av denne forskriften.
 
-### § 50. Organer med delegerte oppgaver
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 49).
+
+### § 55. Organer med delegerte oppgaver
 
 Norsk hestesenter, Norsk Varmblod og Norsk ponniavlsforening tillegges ansvar og myndighet som organer med delegerte oppgaver etter følgende bestemmelser i [§ 6](forskrift/2022-04-07-637/§6), jf. forordning [(EU) 2021/963](eu/32021r0963):
 
@@ -481,13 +543,17 @@ Norsk hestesenter, Norsk Varmblod og Norsk ponniavlsforening tillegges ansvar og
 
 Norske avlslag delegeres myndighet til å utlevere identifikasjonsdokumentene de selv utsteder etter [§ 6](forskrift/2022-04-07-637/§6), jf. forordning [(EU) 2021/963](eu/32021r0963) artikkel 22 nr. 2. Avlslagene tillegges i tillegg ansvar og myndighet som organer med delegerte oppgaver etter bestemmelsene i første ledd bokstavene b, c, d, g, h, i, j, k, l og m.
 
-### § 51. Kontaktopplysninger til organer med delegerte oppgaver
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 50).
+
+### § 56. Kontaktopplysninger til organer med delegerte oppgaver
 
 Organer med delegerte oppgaver skal rapportere følgende opplysninger til Mattilsynet for offentliggjøring på Mattilsynets internettsider: organets navn, postadresse, telefonnummer og e-postadresse, samt navnet, adressen og den 6-sifrede UELN-kompatible identifikasjonskoden til organets database.
 
 Opplysningene skal rapporteres innen 3 uker etter at denne forskriften trer i kraft. Senere endringer av opplysningene skal rapporteres fortløpende.
 
-### § 52. Maksimalsatser for identifikasjon og registrering av hestedyr
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 51).
+
+### § 57. Maksimalsatser for identifikasjon og registrering av hestedyr
 
 For utstedelse og utlevering av et identifikasjonsdokument, et duplikat av identifikasjonsdokumentet eller en erstatning av identifikasjonsdokumentet, med registrering av identifikasjonsopplysninger om hestedyret i det nasjonale hesteregisteret, kan organet med delegerte oppgaver kreve en godtgjørelse på maksimum kr 1595.
 
@@ -495,19 +561,27 @@ For registrering av identifikasjonsopplysninger om hestedyret i det nasjonale he
 
 Godtgjørelsen omhandlet i første ledd skal inkludere porto for forsendelser fra organet, signalgiveren dyret om nødvendig skal injiseres med, eventuelle midlertidige identifikasjonsdokumenter til dyret, samt oppdatering av identifikasjonsdokumentet og identifikasjonsopplysninger om hestedyret i det nasjonale hesteregisteret i hele dyrets levetid.
 
-### § 53. Klage på vedtak fattet av organ med delegerte oppgaver
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 52).
+
+### § 58. Klage på vedtak fattet av organ med delegerte oppgaver
 
 Enkeltvedtak fattet av organ med delegerte oppgaver kan påklages til Mattilsynet ved Hovedkontoret, jf. [lov 10. februar 1967 om behandlingsmåten i forvaltningssaker (forvaltningsloven) kapittel VI](lov/1967-02-10/kapvi). Klagen sendes til det organet som fattet vedtaket. Dersom vedtaksorganet ønsker å opprettholde vedtaket, oversendes klagen med en begrunnet innstilling til klageinstansen.
 
-### § 54. Straff
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 53).
+
+### § 59. Straff
 
 Overtredelse av bestemmelser gitt i denne forskriften eller enkeltvedtak gitt i medhold av forskriften, er straffbart i henhold til [husdyravlsloven § 7](lov/1992-12-04-130/§7), [dyrehelsepersonelloven § 37](lov/2001-06-15-75/§37) og [matloven § 28](lov/2003-12-19-124/§28) og [dyrevelferdsloven § 37](lov/2009-06-19-97/§37).
 
-### § 55. Dispensasjon
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 54).
+
+### § 60. Dispensasjon
 
 Mattilsynet kan i særskilte tilfelle dispensere fra bestemmelsene i denne forskriften, forutsatt at det ikke vil stride mot Norges internasjonale forpliktelser, herunder [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
-### § 56. Overgangsbestemmelser
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 55).
+
+### § 61. Overgangsbestemmelser
 
 Rugerier og anlegg for hold av fjørfe, som er sertifisert etter [forskrift 18. november 1994 nr. 1020 om sertifisering av fjørfevirksomheter](forskrift/1994-11-18-1020), regnes som registrert og sertifisert etter [dyrehelseforskriften](forskrift/2022-04-06-631) og denne forskriften.
 
@@ -517,9 +591,13 @@ Identifikasjonsmerker som er godkjent etter [forskrift 9. juli 2010 nr. 1131 om 
 
 Identitetskort for værer og bukker, som er utstedt etter [forskrift 30. november 2005 nr. 1356 om merking, registrering og rapportering av småfe](forskrift/2005-11-30-1356), regnes som utstedt etter denne forskriften.
 
-### § 57. Ikrafttredelse
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 56).
+
+### § 62. Ikrafttredelse
 
 Denne forskriften trer i kraft fra den blir kunngjort i Norsk Lovtidend.
+
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 57).
 
 ## Vedlegg I. Program for overvåkning av Newcastle disease i anlegg som holder fjørfe, som nevnt i § 9
 
@@ -553,9 +631,9 @@ For å gjøre det lett å finne frem til ordlyden i de forordningene som blir gj
 
 ### Konsolidert forordning [(EU) 2019/2035](eu/32019r2035) om krav til registrering, godkjenning, registre, journalføring og sporbarhet
 
-> Endret ved forskrift [16 juni 2022 nr. 1150](forskrift/2022-06-16-1150).
+> Endret ved forskrifter [16 juni 2022 nr. 1150](forskrift/2022-06-16-1150), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
-Nedenfor gjengis til informasjon norsk oversettelse av grunnrettsakten, forordning [(EU) 2019/2035](eu/32019r2035). Grunnrettsakten er endret ved forordning [(EU) 2020/1625](eu/32020r1625) og forordning [(EU) 2021/2168](eu/32021r2168). Alle endringer av grunnrettsakten er innarbeidet i nedenfor.
+Nedenfor gjengis til informasjon norsk oversettelse av grunnrettsakten, forordning [(EU) 2019/2035](eu/32019r2035). Grunnrettsakten er endret ved forordning [(EU) 2020/1625](eu/32020r1625), forordning [(EU) 2021/2168](eu/32021r2168) og forordning [(EU) 2026/132](eu/32026r0132). Alle endringer av grunnrettsakten er innarbeidet i nedenfor.
 
 ►**B** Forordning [(EU) 2019/2035](eu/32019r2035) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til regler for anlegg for landdyr og rugerier, samt sporing av visse holdte landdyr og rugeegg
 
@@ -566,6 +644,8 @@ som endret ved:
 ►**M1** Delegert Kommisjonsforordning [(EU) 2020/1625](eu/32020r1625) av 25. august 2020
 
 ►**M2** Forordning [(EU) 2021/2168](eu/32021r2168)
+
+►**M3** Forordning [(EU) 2026/132](eu/32026r0132) av 20. januar 2026
 
 ### Delegert kommisjonsforordning [(EU) 2019/2035](eu/32019r2035)
 
@@ -1902,25 +1982,104 @@ Sporing av holdte hunder, katter og ildrer
 
 Identifikasjonsmerker
 
+►**M3**
+
 ###### Artikkel 70
 
 Plikter for driftsansvarlige som holder hunder, katter og ildrer, med hensyn til identifikasjonsmerker og -metoder for disse dyrene og deres påsetting og bruk
 
-Driftsansvarlige som holder hunder, katter og ildrer, skal sikre at
+Driftsansvarlige som holder hunder, katter og ildrer, skal, når disse dyrene forflyttes til en annen medlemsstat, sikre at
 
-1. disse dyrene kan identifiseres individuelt med en injiserbar signalgiver som angitt i bokstav e) i vedlegg III dersom de flyttes til en annen medlemsstat,
-2. den injiserbare signalgiveren som er beregnet på å implanteres i dyret, er godkjent av vedkommende myndighet,
-3. de stiller til rådighet for vedkommende myndighet, og ved behov for andre driftsansvarlige, den leserenheten som til enhver tid gjør det mulig å kontrollere dyrets individuelle identifikasjon, dersom den implanterte injiserbare signalgiveren ikke er godkjent av vedkommende myndighet.
+1. dyrene identifiseres individuelt ved hjelp av en implantert injiserbar signalgiver som oppført i bokstav e) i vedlegg III,
+2. implanteringen av den injiserbare signalgiveren nevnt i bokstav a) i denne artikkelen, utføres av enten
+
+   1. en offentlig veterinær eller en godkjent veterinær, som definert i artikkel 2 nr. 1 i delegert kommisjonsforordning [(EU) 2026/131](eu/32026r0131)[^\*], som besluttet av vedkommende myndighet, eller
+   2. en fysisk eller juridisk person som er godkjent i samsvar med artikkel 14 nr. 2 i forordning [(EU) 2016/429](eu/32016r0429), der en medlemsstat tilbyr dette.
+
+\* Delegert kommisjonsforordning [(EU) 2026/131](eu/32026r0131) av 20. januar 2026 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til krav til dyrehelse ved ikke-kommersiell forflytning av kjæledyr (EUT L 2026/131 av 27. mars 2026, ELI: http://data.europa.eu/eli/reg_del/2026/131/oj).◄**M3**
+
+►**M3**
+
+###### Artikkel 70a
+
+Midler for identifikasjon av holdte hunder, katter og ildrer
+
+De injiserbare signalgiverne som brukes til å identifisere holdte hunder, katter og ildrer, som fastsatt i artikkel 70 bokstav a), skal
+
+1. oppfylle de tekniske kravene fastsatt i vedlegg IV,
+2. vise en individuell identifikasjonskode som ikke kan gjentas eller omprogrammeres, og
+
+   1. som inneholder et unikt serienummer, og
+   2. som fra 1. januar 2028 begynner med koden, i samsvar med ISO-standard 3166, til landet der de holdte hundene, kattene og ildrene først ble identifisert.
+3. være godkjent av vedkommende myndighet i den medlemsstaten der de holdte hundene, kattene og ildrene først ble identifisert. ◄**M3**
 
 ###### Avsnitt 2
 
 Identifikasjonsdokument
 
+►**M3**
+
 ###### Artikkel 71
 
 Identifikasjonsdokument for holdte hunder, katter og ildrer
 
-Driftsansvarlige som holder hunder, katter og ildrer, skal sikre at hvert av disse dyrene ved forflytning til en annen medlemsstat ledsages av et identifikasjonsdokument nevnt i artikkel 6 bokstav d) i forordning (EU) nr. 576/2013 som er behørig utfylt og utstedt i samsvar med artikkel 22 i nevnte forordning.
+1\. Driftsansvarlige som holder hunder, katter og ildrer, skal sikre at hvert av disse dyrene ved forflytning til en annen medlemsstat ledsages av et identifikasjonsdokument i form av et pass, som fastsatt i vedlegg I til Kommisjonens gjennomføringsforordning [(EU) 2026/705](eu/32026r0705)[^\*], som er behørig utfylt og utstedt i samsvar med artikkel 71a.
+
+2\. Passet nevnt i nr. 1 skal inneholde poster for innsetting av opplysningene fastsatt i vedlegg V.
+
+3\. Passet omhandlet i nr. 1 skal ha et nummer som består av utstedelsesstatens ISO-kode i samsvar med ISO 3166-standarden, etterfulgt av en entydig alfanumerisk kode.
+
+4\. Den driftsansvarlige for det aktuelle dyret skal anses å overholde denne artikkelen dersom et pass som ikke er i samsvar med disse kravene, ble
+
+1. utarbeidet i samsvar med standardpasset fastsatt ved kommisjonsvedtak [2003/803/EF](eu/32003d0803)[^\*\*] og utstedt før 29. desember 2014, eller
+2. utarbeidet i samsvar med standardpasset angitt i del 1 i vedlegg III til Kommisjonens gjennomføringsforordning [(EU) nr. 577/2013](eu/32013r0577)[^\*\*\*] og utstedt før 22. april 2026.
+
+\* Kommisjonens gjennomføringsforordning [(EU) 2026/705](eu/32026r0705) av 20. mars 2026 om fastsettelse av maler for identifikasjonsdokumenter og erklæringer for ikke-kommersielle forflytninger av kjæledyr (EUT L 2026/705 av 27.3.2026, ELI: http://data.europa.eu/eli/reg_impl/2026/705/oj).
+
+\*\* Kommisjonsvedtak [2003/803/EF](eu/32003d0803) av 26. november 2003 om opprettelse av et standardpass for forflytning av hunder, katter og ildrer innenfor Fellesskapet (EUT L 312 av 27.11.2003, s. 1, ELI: http://data.europa.eu/eli/dec/2003/803/oj).
+
+\*\*\* Kommisjonens gjennomføringsforordning [(EU) nr. 577/2013](eu/32013r0577) av 28. juni 2013 om modellen for identifikasjonsdokumentene for ikke-kommersiell forflytning av hunder, katter og ildrer, om fastsettelse av lister over territorier og tredjestater og om krav til formatet til, utformingen av og språket i erklæringene som godtgjør samsvar med visse vilkår fastsatt i europaparlaments- og rådsforordning [(EU) nr. 576/2013](eu/32013r0576) (EUT L 178 av 28.6.2013, s. 109, ELI: http://data.europa.eu/eli/reg_impl/2013/577/oj).◄**M3**
+
+►**M3**
+
+###### Artikkel 71a
+
+Utstedelse og utfylling av passet
+
+1\. Bare offentlige veterinærer eller godkjente veterinærer, som definert i artikkel 2 nr. 1 i delegert forordning [(EU) 2026/131](eu/32026r0131), som fastsatt av vedkommende myndighet, skal utstede passet nevnt i artikkel 71 nr. 1.
+
+2\. Veterinærene nevnt i nr. 1 skal bare utstede et pass etter at
+
+1. de har kontrollert at den holdte hunden, katten eller ilderen er behørig identifisert i samsvar med artikkel 70,
+2. de relevante postene i passet er behørig utfylt med opplysningene oppført i vedlegg V bokstav a) til g),
+3. den driftsansvarlige har signert passet,
+4. de har fylt ut de relevante postene i passet med opplysningene nevnt i bokstav j) til n) i vedlegg V til denne forordningen, og slik bekreftet at vilkårene fastsatt i artikkel 53 bokstav c) og d) i delegert kommisjonsforordning [(EU) 2020/688](eu/32020r0688)[^\*] er oppfylt, dersom det er relevant,
+5. de har signert passet og fylt inn utstedelsesdatoen nevnt i vedlegg V bokstav i).
+
+Posten med opplysningene nevnt i vedlegg V bokstav l) kan også fylles ut og bekreftes av en annen veterinær enn veterinærene nevnt i nr. 1 i denne artikkelen.
+
+3\. Ved utstedelse av passet nevnt i artikkel 71 nr. 1 skal veterinærene nevnt i nr. 1 føre journal over opplysningene nevnt i artikkel 71 nr. 3 og i bokstav a) til f) i vedlegg V i en minsteperiode som skal fastsettes av vedkommende myndighet, men som skal være på minst tre år.
+
+\* Delegert kommisjonsforordning [(EU) 2020/688](eu/32020r0688) av 17. desember 2019 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til krav til dyrehelse ved forflytning av landdyr og rugeegg innenfor Unionen (EUT L 174 av 3.6.2020, s. 140, ELI: http://data.europa.eu/eli/reg_del/2020/688/oj).
+
+###### Artikkel 71b
+
+Blankopass
+
+1\. Vedkommende myndighet skal bare gjøre blankopass i papirform tilgjengelig for offentlige veterinærer eller godkjente veterinærer som definert i artikkel 2 nr. 1 i delegert forordning [(EU) 2026/131](eu/32026r0131).
+
+2\. De godkjente veterinærene som har tilgang til blankopass som nevnt i nr. 1, skal ikke videredistribuere disse blankopassene.
+
+3\. De godkjente veterinærene skal returnere alle tilgjengelige blankopass til vedkommende myndighet når
+
+1. de ikke lenger har godkjenning fra vedkommende myndighet til å utstede pass, eller
+2. den aktuelle passmodellen ikke lenger kan brukes i samsvar med gjeldende lovgivning.
+
+Når en passmodell nevnt i bokstav b) ikke lenger kan brukes, skal blankopass tilintetgjøres av eller under tilsyn av vedkommende myndighet.
+
+4\. Vedkommende myndighet skal føre journal over navnene og kontaktopplysningene til de godkjente veterinærene som de har tilgjengeliggjort blankopass for, med henvisning til nummeret nevnt i artikkel 71 nr. 3, samt over navnene og kontaktopplysningene til de godkjente veterinærene som har returnert blankopass i samsvar med nr. 3 i denne artikkelen.
+
+5\. Opplysningene nevnt i nr. 4 skal oppbevares i en minsteperiode som skal fastsettes av vedkommende myndighet, men som skal være på minst tre år.◄**M3**
 
 ###### Avsnitt 3
 
@@ -2642,6 +2801,38 @@ Identifikasjonsmerkene for holdte landdyr er følgende:
 6. Elektronisk fotmerke.
 7. Tatovering.
 8. Fotring.
+
+►**M3**
+
+### VEDLEGG IV
+
+TEKNISKE KRAV TIL SIGNALGIVERE SOM BRUKES TIL Å IDENTIFISERE HUNDER, KATTER OG ILDRER
+
+Signalgivere som brukes til individuell identifikasjon av hunder, katter og ildrer, skal
+
+1. overholde kodestrukturen og de tekniske spesifikasjonene for radiofrekvensidentifikasjon, som definert i ISO-standard 11784 og 11785,
+2. vurderes i samsvar med ISO-standard 24631-1 for å sikre overholdelse av ISO-standard 11784 og 11785.
+
+### VEDLEGG V
+
+OPPLYSNINGER SOM PASS FOR HUNDER, KATTER OG ILDRER SKAL INNEHOLDE
+
+Pass for hunder, katter og ildrer skal inneholde følgende opplysninger:
+
+1. Signalgiverens plassering eller, dersom det er relevant, tatoveringens plassering.
+2. Dato for påsetting, eller dersom det er relevant, dato for avlesing av signalgiveren eller tatoveringen.
+3. Den individuelle identifikasjonskoden som vises av signalgiveren eller, dersom det er relevant, tatoveringen.
+4. Navn og fødselsdato oppgitt av driftsansvarlig eller, dersom det er relevant, kjæledyreieren.
+5. Art, rase, kjønn, farge og alle viktige eller framtredende trekk ved eller egenskaper hos kjæledyret.
+6. Navn og kontaktopplysninger til driftsansvarlig eller, dersom det er relevant, kjæledyreieren.
+7. Navn, kontaktopplysninger og underskrift til veterinæren som utsteder eller fyller ut passet.
+8. Underskriften til driftsansvarlig eller, dersom det er relevant, kjæledyreieren.
+9. Utstedelsesdato for passet.
+10. Opplysninger om rabiesvaksinasjonen.
+11. Dato for blodprøvetaking i forbindelse med test med rabies-antistofftitrering.
+12. Opplysninger om behandling mot infestasjon med *Echinococcus multilocularis*.
+13. Overholdelse av eventuelle risikoreduserende tiltak for andre sykdommer enn infeksjon med rabiesvirus og infestasjon med *Echinococcus multilocularis*.
+14. Andre relevante opplysninger om kjæledyrets helsetilstand.◄**M3**
 
 ### Forordning [(EU) 2022/1345](eu/32022r1345) om tilleggsopplysninger som kreves ved registrering eller godkjenning av rugerier og anlegg som holder landdyr
 
