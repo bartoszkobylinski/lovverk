@@ -10,13 +10,13 @@ ministry:
   - "Landbruks- og matdepartementet"
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2022-04-28"
-last_change_in_force: "2026-12-11"
+last_change_in_force: "2026-12-17"
 last_updated: "2022-08-11"
-xml_hash: "0dfe89bc82419cc87dcb8f241b24f2d88250c963a701b57fc68d776d0f3a8c59"
+xml_hash: "18548b34798db71b59da24e97625292f31102cd7d51dde3c34851bfab7ac2b5d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2026-12-29T12:03:56.822859+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -35,7 +35,7 @@ Forskriften utfyller bestemmelsene i [forskrift 6. april 2022 nr. 631 om dyrehel
 4. Melding og rapportering av listeførte sykdommer til Unionen, utforming av skjema og framgangsmåten for søknader og rapportering av resultater fra overvåknings- og utryddelsesprogram, samt godkjenning av sykdomsfri status, og Unionens datainformasjonssystem.
 5. Godkjenning av nasjonale tiltak i henhold til dyrehelseforordningens artikkel 226 (3).
 
-> Endret ved forskrift [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
+> Endret ved forskrifter [11 des 2026 nr. 2785](forskrift/2026-12-11-2785), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ### § 2. Stedlig virkeområde
 
@@ -43,9 +43,13 @@ Forskriften gjelder for norsk land- og sjøterritorium, på norske luft- og sjø
 
 ### § 3. Overvåkning, utryddelsesprogrammer og sykdomsfri status
 
-Forordning [(EU) 2020/689](eu/32020r0689) om utfylling av forordning [(EU) 2016/429](eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer, som inntatt i [EØS-avtalen vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13h, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2021/881](eu/32021r0881) og forordning [(EU) 2023/1798](eu/32023r1798).
+Forordning [(EU) 2020/689](eu/32020r0689) om utfylling av forordning [(EU) 2016/429](eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer, som inntatt i [EØS-avtalen vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13h, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
 
-> Endret ved forskrifter [15 feb 2024 nr. 278](forskrift/2024-02-15-278), [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
+- forordning [(EU) 2021/881](eu/32021r0881)
+- forordning [(EU) 2023/1798](eu/32023r1798)
+- forordning [(EU) 2026/134](eu/32026r0134).
+
+> Endret ved forskrifter [15 feb 2024 nr. 278](forskrift/2024-02-15-278), [11 des 2026 nr. 2785](forskrift/2026-12-11-2785), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ### § 4. EØS-overvåkningsprogrammer og segmenter
 
@@ -222,11 +226,11 @@ Områder i Norge med utryddelsesprogram for noen sykdommer som gjelder akvatiske
 
 For å gjøre det lett å finne frem til ordlyden i de forordningene som blir gjennomført, gjengir vi dem i dette avsnittet. Teksten nedenfor er kun til informasjon, og er ikke en del av forskriften.
 
-### Konsolidert forordning (EU) 2020/689 om overvåkning, utryddelsesprogrammer og sykdomsfri status
+### Konsolidert forordning [(EU) 2020/689](eu/32020r0689) om overvåkning, utryddelsesprogrammer og sykdomsfri status
 
-> Endret ved forskrift [15 feb 2024 nr. 278](forskrift/2024-02-15-278).
+> Endret ved forskrifter [15 feb 2024 nr. 278](forskrift/2024-02-15-278), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
-Nedenfor gjengis til informasjon norsk konsolidert oversettelse av forordning [(EU) 2020/689](eu/32020r0689). Grunnrettsakten er endret ved forordning [(EU) 2021/881](eu/32021r0881) og [(EU) 2023/1798](eu/32023r1798). Alle endringer av grunnrettsakten er innarbeidet nedenfor.
+Nedenfor gjengis til informasjon norsk konsolidert oversettelse av forordning [(EU) 2020/689](eu/32020r0689). Grunnrettsakten er endret ved forordning [(EU) 2021/881](eu/32021r0881), forordning [(EU) 2023/1798](eu/32023r1798) og forordning [(EU) 2026/134](eu/32026r0134). Alle endringer av grunnrettsakten er innarbeidet nedenfor.
 
 ►**B** Forordning [(EU) 2020/689](eu/32020r0689) om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til overvåkingsregler, utryddelsesprogrammer og sykdomsfri status for visse listeførte og nye sykdommer
 
@@ -234,6 +238,7 @@ Som endret ved:
 
 - ►**M1** Forordning [(EU) 2021/881](eu/32021r0881) av 23. mars 2021
 - ►**M3** Forordning [(EU) 2023/1798](eu/32023r1798)
+- ►**M4** Forordning [(EU) 2026/134](eu/32026r0134) av 20. januar 2026
 
 ### DELEGERT KOMMISJONSFORORDNING (EU) 2020/689
 
@@ -552,13 +557,16 @@ Diagnostiske metoder
 4. avsnitt 4 i vedlegg III for infeksiøs bovin rhinotrakeitt/infeksiøs pustuløs vulvovaginitt (IBR/IPV),
 5. avsnitt 5 i vedlegg III for infeksjon med pseudorabiesvirus (ADV),
 6. avsnitt 6 i vedlegg III for bovin virusdiaré (BVD),
-7. del II kapittel 1 avsnitt 5 nr. 2 i vedlegg VI for hemoragisk virusseptikemi (VHS),
-8. del II kapittel 1 avsnitt 5 nr. 2 i vedlegg VI for infeksiøs hematopoietisk nekrose (IHN),
-9. del II kapittel 2 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med HPR-deletert infeksiøs lakseanemi-virus (HPR-deletert ILAV),
-10. del II kapittel 3 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Marteilia refringens*,
-11. del II kapittel 4 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Bonamia exitiosa*,
-12. del II kapittel 5 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Bonamia ostreae*,
-13. del II kapittel 6 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med hvitflekksyndromvirus (WSSV).
+
+   ►**M4**
+7. avsnitt 7 i vedlegg III for infestasjon med *Echinococcus multilocularis*,◄**M4**
+8. del II kapittel 1 avsnitt 5 nr. 2 i vedlegg VI for hemoragisk virusseptikemi (VHS),
+9. del II kapittel 1 avsnitt 5 nr. 2 i vedlegg VI for infeksiøs hematopoietisk nekrose (IHN),
+10. del II kapittel 2 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med HPR-deletert infeksiøs lakseanemi-virus (HPR-deletert ILAV),
+11. del II kapittel 3 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Marteilia refringens*,
+12. del II kapittel 4 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Bonamia exitiosa*,
+13. del II kapittel 5 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med *Bonamia ostreae*,
+14. del II kapittel 6 avsnitt 5 nr. 2 i vedlegg VI for infeksjon med hvitflekksyndromvirus (WSSV).
 
 21 [https://www.oie.int/en/standard-setting/terrestrial-manual/access-online](https://www.oie.int/en/standard-setting/terrestrial-manual/access-online/)
 
@@ -1764,13 +1772,16 @@ Sykdomsspesifikke krav for tildeling av sykdomsfri status til en medlemsstat ell
 8. del II kapittel 4 avsnitt 1 i vedlegg V for status som fri for infeksjon med BTV.
 9. del III avsnitt 1 i vedlegg V for status som fri for infestasjon med *Varroa* spp.,
 10. del IV avsnitt 1 i vedlegg V for status som fri for infeksjon med Newcastle disease-virus uten vaksinasjon,
-11. del II kapittel 1 avsnitt 2 i vedlegg VI for status som fri for VHS,
-12. del II kapittel 1 avsnitt 2 i vedlegg VI for status som fri for IHN,
-13. del II kapittel 2 avsnitt 2 i vedlegg VI for status som fri for infeksjon med HPR-deletert ILAV,
-14. del II kapittel 3 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Marteilia refringens*,
-15. del II kapittel 4 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Bonamia exitiosa*,
-16. del II kapittel 5 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Bonamia ostreae*,
-17. del II kapittel 6 avsnitt 2 i vedlegg VI for status som fri for infeksjon med WSSV.
+
+    ►**M4**
+11. del V avsnitt 2 i vedlegg V for status som fri for infestasjon med *Echinococcus multilocularis*,◄**M4**
+12. del II kapittel 1 avsnitt 2 i vedlegg VI for status som fri for VHS,
+13. del II kapittel 1 avsnitt 2 i vedlegg VI for status som fri for IHN,
+14. del II kapittel 2 avsnitt 2 i vedlegg VI for status som fri for infeksjon med HPR-deletert ILAV,
+15. del II kapittel 3 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Marteilia refringens*,
+16. del II kapittel 4 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Bonamia exitiosa*,
+17. del II kapittel 5 avsnitt 2 i vedlegg VI for status som fri for infeksjon med *Bonamia ostreae*,
+18. del II kapittel 6 avsnitt 2 i vedlegg VI for status som fri for infeksjon med WSSV.
 
 ###### Avsnitt 2
 
@@ -1967,13 +1978,16 @@ For sykdomsfrie soner eller segmenter i medlemsstater som ikke er erklært sykdo
 8. del II kapittel 4 avsnitt 2 i vedlegg V for status som fri for infeksjon med BTV,
 9. del III avsnitt 2 i vedlegg V for status som fri for infestasjon med *Varroa spp.*,
 10. del IV avsnitt 2 i vedlegg V for status som fri for infeksjon med Newcastle disease-virus uten vaksinasjon,
-11. del II kapittel 1 avsnitt 4 i vedlegg VI for status som fri for VHS,
-12. del II kapittel 1 avsnitt 4 i vedlegg VI for status som fri for IHN,
-13. del II kapittel 2 avsnitt 4 i vedlegg VI for status som fri for infeksjon med HPR-deletert ILAV,
-14. del II kapittel 3 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Marteilia refringens*,
-15. del II kapittel 4 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Bonamia exitiosa*,
-16. del II kapittel 5 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Bonamia ostreae*,
-17. del II kapittel 6 avsnitt 4 i vedlegg VI for status som fri for infeksjon med WSSV.
+
+    ►**M4**
+11. del V avsnitt 3 i vedlegg V for status som fri for infestasjon med *Echinococcus multilocularis*,◄**M4**
+12. del II kapittel 1 avsnitt 4 i vedlegg VI for status som fri for VHS,
+13. del II kapittel 1 avsnitt 4 i vedlegg VI for status som fri for IHN,
+14. del II kapittel 2 avsnitt 4 i vedlegg VI for status som fri for infeksjon med HPR-deletert ILAV,
+15. del II kapittel 3 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Marteilia refringens*,
+16. del II kapittel 4 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Bonamia exitiosa*,
+17. del II kapittel 5 avsnitt 4 i vedlegg VI for status som fri for infeksjon med *Bonamia ostreae*,
+18. del II kapittel 6 avsnitt 4 i vedlegg VI for status som fri for infeksjon med WSSV.
 
 ###### Artikkel 82
 
@@ -2042,9 +2056,12 @@ OVERGANGS- OG SLUTTBESTEMMELSER
 8. Fri for VHS dersom status som fri for VHS ble tildelt i samsvar med rådsdirektiv [2006/88/EF](eu/32006l0088)[^25].
 9. Fri for IHN dersom status som fri for IHN ble tildelt i samsvar med direktiv [2006/88/EF](eu/32006l0088).
 10. Fri for infeksjon med HPR-deletert ILAV dersom status som fri for infeksjon med HPR-deletert ILAV ble tildelt i samsvar med direktiv [2006/88/EF](eu/32006l0088).
-11. Fri for infeksjon med *Bonamia ostreae* dersom status som fri for infeksjon med *Bonamia ostreae* ble tildelt i samsvar med direktiv [2006/88/EF](eu/32006l0088).
-12. Fri for infeksjon med *Marteilia refringens* dersom status som fri for infeksjon med *Marteilia refringens* ble tildelt i samsvar med direktiv [2006/88/EF](eu/32006l0088).
-13. Fri for infeksjon med WSSV dersom status som fri for hvitflekksykdom ble tildelt i samsvar med direktiv [2006/88/EF](eu/32006l0088).
+
+    ►**M4**
+11. Fri for infestasjon med *Echinococcus multilocularis* dersom status som fri for *Echinococcus multilocularis* ble tildelt i samsvar med europaparlaments- og rådsforordning [(EU) nr. 576/2013](eu/32013r0576)[^\*].◄**M4**
+12. Fri for infeksjon med *Bonamia ostreae* dersom status som fri for infeksjon med *Bonamia ostreae* ble tildelt i samsvar med direktiv [2006/88/EF](eu/32006l0088).
+13. Fri for infeksjon med *Marteilia refringens* dersom status som fri for infeksjon med *Marteilia refringens* ble tildelt i samsvar med direktiv [2006/88/EF](eu/32006l0088).
+14. Fri for infeksjon med WSSV dersom status som fri for hvitflekksykdom ble tildelt i samsvar med direktiv [2006/88/EF](eu/32006l0088).
 
 2\. Segmentene i medlemsstatene med sykdomsfri status som er godkjent før denne forordningens anvendelsesdato, skal anses å ha en godkjent sykdomsfri status i samsvar med denne forordningen når det gjelder følgende statuser:
 
@@ -2063,6 +2080,8 @@ OVERGANGS- OG SLUTTBESTEMMELSER
 25 Rådsdirektiv [2006/88/EF](eu/32006l0088) av 24. oktober 2006 om krav til dyrehelse for akvakulturdyr og produkter av disse, og om forebygging og bekjempelse av visse sykdommer hos vanndyr (EUT L 328 av 24.11.2006, s. 14).
 
 26 Kommisjonsforordning [(EF) nr. 616/2009](eu/32009r0616) av 13. juli 2009 om gjennomføring av rådsdirektiv [2005/94/EF](eu/32005l0094) med hensyn til godkjenning av fjørfeseksjoner og seksjoner av andre fugler i fangenskap med hensyn til aviær influensa, samt utfyllende forebyggende biosikkerhetstiltak i slike seksjoner (EUT L 181 av 14.7.2009, s. 16).
+
+\* ►**M4**Europaparlaments- og rådsforordning [(EU) nr. 576/2013](eu/32013r0576) av 12. juni 2013 om ikke-kommersiell forflytning av kjæledyr og om oppheving av forordning [(EF) nr. 998/2003](eu/32003r0998) (EUT L 178 av 28.6.2013, s. 1, ELI: http://data.europa.eu/eli/reg/2013/576/oj).◄**M4**
 
 ### Artikkel 85. Overgangsbestemmelser om eksisterende utryddelses- eller overvåkingsprogrammer
 
@@ -2454,6 +2473,15 @@ Bovin virusdiaré (BVD)
 
    1. I-ELISA
    2. B-ELISA
+
+►**M4**
+
+### Avsnitt 7
+
+Infestasjon med *Echinococcus multilocularis*
+
+1. Sedimentering og telling (SCT) eller en metode med tilsvarende følsomhet og spesifisitet med henblikk på påvisning av parasitten *Echinococcus multilocularis* i tarminnhold.
+2. Polymerasekjedereaksjon (PCR) eller en metode med tilsvarende følsomhet og spesifisitet med henblikk på påvisning av artsspesifikk deoksyribonukleinsyre (DNA) fra vev eller egg av parasitten *Echinococcus multilocularis* i tarminnhold eller avføring.◄**M4**
 
 ### VEDLEGG IV
 
@@ -3695,6 +3723,49 @@ Opprettholdelse av status
 ◄**M3**
 
 1. Status som fri for infeksjon med NDV uten vaksinasjon som tildeles en medlemsstat eller en sone, påvirkes ikke av bekreftelse av infeksjon i en annen fuglepopulasjon, forutsatt at vedkommende myndighet, idet det tas hensyn til gjennomføringen av alle nødvendige tiltak for å hindre overføring av infeksjon med NDV til fjørfe og fugler i fangenskap av arter i ordenen *Galliformes*, har vurdert at statusen ikke ble satt i fare.
+
+►**M4**
+
+### DEL V
+
+INFESTASJON MED *ECHINOCOCCUS MULTILOCULARIS*
+
+###### Avsnitt 1
+
+Overvåking for å påvise fravær av infestasjon med *Echinococcus multilocularis* i populasjonen av ville hovedverter
+
+For å påvise fravær av infestasjon med *Echinococcus multilocularis* i populasjonen av ville hovedverter skal overvåkingen
+
+1. inneholde en beskrivelse av målpopulasjonen av ville hovedverter av hundefamilien, herunder tetthet, aldersstruktur og geografisk og kjønnsmessig fordeling, idet det tas hensyn til den relative risikoen for infestasjon med *Echinococcus multilocularis* hos forskjellige arter og delpopulasjoner av målpopulasjonen av ville hovedverter av hundefamilien,
+2. bestå av løpende innsamling i hver overvåkingsperiode på tolv måneder av prøver fra ville hovedverter av hundefamilien som har testet negativt med en av metodene nevnt i avsnitt 7 i vedlegg III,
+3. være utformet slik at den, med et egnet risikobasert eller representativt utvalg av ville hovedverter av hundefamilien, muliggjør påvisning av parasitten Echinococcus multilocularis dersom forekomsten i populasjonen av ville hovedverter i en epidemiologisk relevant geografisk enhet i medlemsstaten eller en sone i denne er høyst 1 % med et konfidensnivå på minst 95 %.
+
+###### Avsnitt 2
+
+Tildeling av status som fri for infestasjon med *Echinococcus multilocularis* til en medlemsstat eller sone
+
+En medlemsstat eller en sone i denne kan bare tildeles status som fri for infestasjon med *Echinococcus multilocularis* dersom
+
+1. medlemsstaten i de siste tre sammenhengende tolvmånedersperiodene har gjennomført en årlig overvåking som i samsvar med artikkel 67 har vist at infestasjon med *Echinococcus multilocularis* ikke er etablert på grunn av fravær av rødrev, som ville hovedverter, på hele dens territorium,
+2. et av følgende vilkår er oppfylt dersom det forekommer populasjoner av ville hovedverter av hundefamilien, og forutsatt at det ikke har forekommet bekreftede tilfeller av infestasjon med *Echinococcus multilocularis* hos disse dyrene:
+
+   1. Det har ikke vært bekreftede tilfeller av infestasjon med *Echinococcus multilocularis* hos ville hovedverter av hundefamilien i løpet av de siste 25 årene i samsvar med artikkel 70 nr. 1 bokstav a), og kravene i artikkel 70 nr. 2 bokstav b) og d) har vært oppfylt de siste ti årene.
+   2. I de siste tre sammenhengende tolvmånedersperiodene har et årlig overvåkingsprogram, som oppfyller kravene i avsnitt 1, vist fravær av infestasjon med *Echinococcus multilocularis* hos ville hovedverter av hundefamilien.
+
+###### Avsnitt 3
+
+Opprettholdelse av en medlemsstats eller sones status som fri for infestasjon med *Echinococcus multilocularis*
+
+Status som fri for infestasjon med *Echinococcus multilocularis* som er tildelt en medlemsstat eller sone i denne, kan bare opprettholdes dersom
+
+1. vedkommende myndighet i en medlemsstat eller sone i denne som er blitt tildelt status som fri for infestasjon med *Echinococcus multilocularis* i samsvar med avsnitt 2 nr. 1,
+
+   1. gjennomfører en årlig overvåking for å påvise forekomst av vill rødrev på sitt territorium,
+   2. umiddelbart underretter Kommisjonen og de andre medlemsstatene ved påvisning av vill rødrev,
+2. vedkommende myndighet i en medlemsstat eller sone i denne som er blitt tildelt status som fri for infestasjon med *Echinococcus multilocularis* i samsvar med avsnitt 2 nr. 2, gjennomfører en årlig overvåking som
+
+   1. viser at det ikke forekommer infestasjon med *Echinococcus multilocularis* hos ville hovedverter av hundefamilien i samsvar med kravene i avsnitt 1,
+   2. muliggjør tidlig påvisning av infestasjon med *Echinococcus multilocularis* hos ville hovedverter av hundefamilien.◄**M4**
 
 ### VEDLEGG VI
 
@@ -5873,7 +5944,7 @@ Opplysninger som skal inngå i programmer for utryddelse av kategori B- og C-syk
 
 6 Sykdomsfri, infisert eller ukjent.
 
-### Konsolidert forordning (EU) 2021/620 om godkjent sykdomsfri status og utryddelsesprogram i EU-stater
+### Konsolidert forordning [(EU) 2021/620](eu/32021r0620) om godkjent sykdomsfri status og utryddelsesprogram i EU-stater
 
 > Endret ved forskrifter [14 juni 2022 nr. 1054](forskrift/2022-06-14-1054), [11 juli 2022 nr. 1361](forskrift/2022-07-11-1361), [21 mars 2023 nr. 406](forskrift/2023-03-21-406), [26 sep 2023 nr. 1517](forskrift/2023-09-26-1517), [30 okt 2023 nr. 1731](forskrift/2023-10-30-1731), [11 des 2023 nr. 1992](forskrift/2023-12-11-1992), [8 juli 2024 nr. 1722](forskrift/2024-07-08-1722), [28 okt 2024 nr. 2599](forskrift/2024-10-28-2599), [10 feb 2025 nr. 169](forskrift/2025-02-10-169), [17 mars 2025 nr. 468](forskrift/2025-03-17-468), [16 juni 2025 nr. 1046](forskrift/2025-06-16-1046), [27 okt 2025 nr. 2132](forskrift/2025-10-27-2132), [4 mai 2026 nr. 740](forskrift/2026-05-04-740), [11 des 2026 nr. 2785](forskrift/2026-12-11-2785).
 
