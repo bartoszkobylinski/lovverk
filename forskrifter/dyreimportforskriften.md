@@ -12,11 +12,11 @@ ministry:
 date_in_force: "2022-04-28"
 last_change_in_force: "2026-12-22"
 last_updated: "2022-11-16"
-xml_hash: "270894abfc65d4d337954a40c420bb900eddb3c2466caf3ca03b480eaaad9eae"
+xml_hash: "59cee7c162134c92d3bc83e67840b47444be20392d2339d1bd71229415fb9a41"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-27T10:59:41.645716+00:00"
+retrieved_at: "2026-12-29T12:03:56.822859+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -27,9 +27,11 @@ eu_basis: []
 
 ### § 1. Saklig virkeområde
 
-Forskriften utfyller bestemmelsene i [dyrehelseforskriften 6. april 2022 nr. 631](forskrift/2022-04-06-631) som gjennomfører forordning [(EU) 2016/429](eu/32016r0429) ved å gi utfyllende bestemmelser om import fra tredjestater av visse landdyr, avlsmateriale fra landdyr, alle livsstadier av akvatiske dyr og animalske produkter. Den omfatter også bestemmelser om håndtering etter import og transport av nevnte forsendelser.
+Forskriften utfyller bestemmelsene i [forskrift 6. april 2022 nr. 631 om dyrehelse](forskrift/2022-04-06-631), som gjennomfører forordning [(EU) 2016/429](eu/32016r0429) ved å gi utfyllende bestemmelser om import fra tredjestater av visse landdyr, avlsmateriale fra landdyr, alle livsstadier av akvatiske dyr og animalske produkter. Den omfatter også bestemmelser om håndtering etter import og transport av nevnte forsendelser.
 
 Forskriften gjelder også for sjøpattedyr, reptiler og amfibier når det gjelder de utfyllende nasjonale bestemmelsene.
+
+> Endret ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ### § 2. Stedlig virkeområde
 
@@ -37,19 +39,20 @@ Forskriften gjelder for norsk land- og sjøterritorium, på norske luft- og sjø
 
 ### § 3. Import fra tredjestater
 
-Forordning [(EU) 2020/692](eu/32020r0692) om utfylling av forordning [(EU) 2016/429](eu/32016r0429) med hensyn til regler for import til Unionen og forflytning og håndtering etter import av forsendelser av visse dyr, avlsmateriale og produkter av animalsk opprinnelse som inntatt i [EØS-avtalens vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13f gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av vedlegg I kapittel I, protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
+Forordning [(EU) 2020/692](eu/32020r0692) om utfylling av forordning [(EU) 2016/429](eu/32016r0429) med hensyn til regler for import til Unionen og forflytning og håndtering etter import av forsendelser av visse dyr, avlsmateriale og produkter av animalsk opprinnelse som inntatt i [EØS-avtalens vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI) del 1.1 nr. 13f gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg I kapittel I](avtale/avt-1992-05-02-1-v1/kapI), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av
 
 - forordning [(EU) 2021/1703](eu/32021r1703)
 - forordning [(EU) 2021/1705](eu/32021r1705)
 - forordning [(EU) 2022/54](eu/32022r0054)
 - forordning [(EU) 2023/119](eu/32023r0119)
-- forordning [(EU) 2026/1052](eu/32026r1052).
+- forordning [(EU) 2026/1052](eu/32026r1052)
+- forordning [(EU) 2026/135](eu/32026r0135).
 
-> Endret ved forskrifter [29 juni 2022 nr. 1358](forskrift/2022-06-29-1358), [26 sep 2023 nr. 1517](forskrift/2023-09-26-1517), [10 des 2026 nr. 2784](forskrift/2026-12-10-2784).
+> Endret ved forskrifter [29 juni 2022 nr. 1358](forskrift/2022-06-29-1358), [26 sep 2023 nr. 1517](forskrift/2023-09-26-1517), [10 des 2026 nr. 2784](forskrift/2026-12-10-2784), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
 ### § 4. Lister over tredjestater godkjent for import
 
-[EØS-avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) kapittel I innledende del nr. 7 (forordning [(EU) 2021/404](eu/32021r0404) sist endret ved forordning [(EU) 2026/2861](eu/32026r2861)) om fastsettelse av lister over tredjeland, territorier eller soner av disse som det er tillatt å innføre dyr, avlsmateriale og produkter av animalsk opprinnelse fra til Unionen i samsvar med europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429), gjelder som forskrift med de tilpasninger som følger av protokoll 1 til avtalen og avtalen for øvrig.
+[EØS-avtalens vedlegg I](avtale/avt-1992-05-02-1-v1) kapittel I innledende del nr. 7 (forordning [(EU) 2021/404](eu/32021r0404) sist endret ved forordning (EU) 2026/2861) om fastsettelse av lister over tredjeland, territorier eller soner av disse som det er tillatt å innføre dyr, avlsmateriale og produkter av animalsk opprinnelse fra til Unionen i samsvar med europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429), gjelder som forskrift med de tilpasninger som følger av protokoll 1 til avtalen og avtalen for øvrig.
 
 > Endret ved forskrifter [2 mai 2022 nr. 740](forskrift/2022-05-02-740), [16 mai 2022 nr. 866](forskrift/2022-05-16-866) (i kraft 17 mai 2022), [20 mai 2022 nr. 895](forskrift/2022-05-20-895) (i kraft 21 mai 2022), [3 juni 2022 nr. 968](forskrift/2022-06-03-968), [29 juni 2022 nr. 1358](forskrift/2022-06-29-1358), [19 juli 2022 nr. 1377](forskrift/2022-07-19-1377), [10 aug 2022 nr. 1415](forskrift/2022-08-10-1415), [29 aug 2022 nr. 1508](forskrift/2022-08-29-1508), [7 sep 2022 nr. 1550](forskrift/2022-09-07-1550), [21 sep 2022 nr. 1617](forskrift/2022-09-21-1617), [3 okt 2022 nr. 1707](forskrift/2022-10-03-1707), [19 okt 2022 nr. 1774](forskrift/2022-10-19-1774), [28 okt 2022 nr. 1887](forskrift/2022-10-28-1887), [9 nov 2022 nr. 1936](forskrift/2022-11-09-1936) (i kraft 10 nov 2022), [29 nov 2022 nr. 2043](forskrift/2022-11-29-2043) (i kraft 30 nov 2022), [7 des 2022 nr. 2104](forskrift/2022-12-07-2104), [19 des 2022 nr. 2339](forskrift/2022-12-19-2339) (i kraft 20 des 2022), [20 jan 2023 nr. 63](forskrift/2023-01-20-63) (i kraft 21 jan 2023), [10 feb 2023 nr. 184](forskrift/2023-02-10-184), [7 mars 2023 nr. 308](forskrift/2023-03-07-308), [15 mars 2023 nr. 344](forskrift/2023-03-15-344), [10 mars 2023 nr. 330](forskrift/2023-03-10-330) (i kraft 29 mars 2023), [3 april 2023 nr. 467](forskrift/2023-04-03-467) (i kraft 4 april 2023), [20 april 2023 nr. 524](forskrift/2023-04-20-524) (i kraft 21 april 2023), [28 april 2023 nr. 630](forskrift/2023-04-28-630) (i kraft 29 april 2023), [19 mai 2023 nr. 712](forskrift/2023-05-19-712), [22 mai 2023 nr. 721](forskrift/2023-05-22-721), [1 juni 2023 nr. 786](forskrift/2023-06-01-786) (i kraft 2 juni 2023), [12 juni 2023 nr. 842](forskrift/2023-06-12-842), [13 juni 2023 nr. 848](forskrift/2023-06-13-848) (i kraft 14 juni 2023), [26 juni 2023 nr. 1107](forskrift/2023-06-26-1107) (i kraft 27 juni 2023), [8 aug 2023 nr. 1314](forskrift/2023-08-08-1314), [21 aug 2023 nr. 1347](forskrift/2023-08-21-1347) (i kraft 22 aug 2023), [29 aug 2023 nr. 1369](forskrift/2023-08-29-1369) (i kraft 30 aug 2023), [7 sep 2023 nr. 1402](forskrift/2023-09-07-1402) (i kraft 8 sep 2023), [20 sep 2023 nr. 1463](forskrift/2023-09-20-1463), [29 sep 2023 nr. 1532](forskrift/2023-09-29-1532) (i kraft 30 sep 2023), [27 okt 2023 nr. 1712](forskrift/2023-10-27-1712), [31 okt 2023 nr. 1746](forskrift/2023-10-31-1746) (i kraft 1 nov 2023), [15 nov 2023 nr. 1850](forskrift/2023-11-15-1850) (i kraft 16 nov 2023), [22 nov 2023 nr. 1891](forskrift/2023-11-22-1891) (i kraft 23 nov 2023), [28 nov 2023 nr. 1923](forskrift/2023-11-28-1923) (i kraft 29 nov 2023), [6 des 2023 nr. 1958](forskrift/2023-12-06-1958) (i kraft 7 des 2023), [13 des 2023 nr. 2021](forskrift/2023-12-13-2021) (i kraft 14 des 2023), [22 des 2023 nr. 2291](forskrift/2023-12-22-2291) (i kraft 23 des 2023), [21 jan 2024 nr. 92](forskrift/2024-01-21-92), [23 jan 2024 nr. 101](forskrift/2024-01-23-101), [29 jan 2024 nr. 133](forskrift/2024-01-29-133) (i kraft 30 jan 2024), [2 feb 2024 nr. 186](forskrift/2024-02-02-186) (i kraft 3 feb 2024), [13 feb 2024 nr. 255](forskrift/2024-02-13-255), [26 feb 2024 nr. 319](forskrift/2024-02-26-319), [7 mars 2024 nr. 406](forskrift/2024-03-07-406) (i kraft 8 mars 2024), [15 mars 2024 nr. 450](forskrift/2024-03-15-450) (i kraft 16 mars 2024), [3 april 2024 nr. 557](forskrift/2024-04-03-557), [15 april 2024 nr. 620](forskrift/2024-04-15-620), [25 april 2024 nr. 675](forskrift/2024-04-25-675) (i kraft 26 april 2024), [6 mai 2024 nr. 737](forskrift/2024-05-06-737) (i kraft 20 mai 2024), [21 mai 2024 nr. 790](forskrift/2024-05-21-790) (i kraft 22 mai 2024), [4 juni 2024 nr. 912](forskrift/2024-06-04-912), [14 juni 2024 nr. 1005](forskrift/2024-06-14-1005), [28 juni 2024 nr. 1387](forskrift/2024-06-28-1387) (i kraft 29 juni 2024), [6 aug 2024 nr. 1907](forskrift/2024-08-06-1907), [21 aug 2024 nr. 1996](forskrift/2024-08-21-1996) (i kraft 22 aug 2024), [2 sep 2024 nr. 2060](forskrift/2024-09-02-2060) (i kraft 3 sep 2024), [3 okt 2024 nr. 2391](forskrift/2024-10-03-2391), [11 okt 2024 nr. 2479](forskrift/2024-10-11-2479), [23 okt 2024 nr. 2538](forskrift/2024-10-23-2538), [31 okt 2024 nr. 2603](forskrift/2024-10-31-2603) (i kraft 1 nov 2024), [13 nov 2024 nr. 2754](forskrift/2024-11-13-2754), [21 nov 2024 nr. 2824](forskrift/2024-11-21-2824) (i kraft 22 nov 2024), [9 des 2024 nr. 2994](forskrift/2024-12-09-2994) (i kraft 10 des 2024), [13 des 2024 nr. 3119](forskrift/2024-12-13-3119), [23 des 2024 nr. 3440](forskrift/2024-12-23-3440) (i kraft 24 des 2024), [19 des 2024 nr. 3538](forskrift/2024-12-19-3538) (i kraft 8 jan 2025), [16 jan 2025 nr. 45](forskrift/2025-01-16-45), [22 jan 2025 nr. 63](forskrift/2025-01-22-63), [31 jan 2025 nr. 108](forskrift/2025-01-31-108), [8 feb 2025 nr. 161](forskrift/2025-02-08-161), [12 feb 2025 nr. 195](forskrift/2025-02-12-195) (i kraft 13 feb 2025), [18 feb 2025 nr. 230](forskrift/2025-02-18-230) (i kraft 19 feb 2025), [3 mars 2025 nr. 336](forskrift/2025-03-03-336) (i kraft 4 mars 2025), [14 mars 2025 nr. 444](forskrift/2025-03-14-444), [27 mars 2025 nr. 546](forskrift/2025-03-27-546), [4 april 2025 nr. 617](forskrift/2025-04-04-617), [10 april 2025 nr. 655](forskrift/2025-04-10-655) (i kraft 11 april 2025), [6 mai 2025 nr. 748](forskrift/2025-05-06-748), [15 mai 2025 nr. 811](forskrift/2025-05-15-811), [26 mai 2025 nr. 865](forskrift/2025-05-26-865) (i kraft 27 mai 2025), [9 juni 2025 nr. 984](forskrift/2025-06-09-984), [13 juni 2025 nr. 1018](forskrift/2025-06-13-1018) (i kraft 14 juni 2025), [1 juli 2025 nr. 1398](forskrift/2025-07-01-1398) (i kraft 2 juli 2025), [23 juli 2025 nr. 1553](forskrift/2025-07-23-1553) (i kraft 24 juli 2025), [4 aug 2025 nr. 1585](forskrift/2025-08-04-1585) (i kraft 5 aug 2025), [13 aug 2025 nr. 1641](forskrift/2025-08-13-1641) (i kraft 14 aug 2025), [26 aug 2025 nr. 1716](forskrift/2025-08-26-1716), [3 sep 2025 nr. 1771](forskrift/2025-09-03-1771), [22 sep 2025 nr. 1911](forskrift/2025-09-22-1911) (i kraft 23 sep 2025), [2 okt 2025 nr. 1983](forskrift/2025-10-02-1983) (i kraft 3 okt 2025), [19 okt 2025 nr. 2057](forskrift/2025-10-19-2057) (i kraft 20 okt 2025), [26 okt 2025 nr. 2097](forskrift/2025-10-26-2097) (i kraft 27 okt 2025), [4 nov 2025 nr. 2196](forskrift/2025-11-04-2196) (i kraft 5 nov 2025), [7 nov 2025 nr. 2232](forskrift/2025-11-07-2232) (i kraft 10 nov 2025), [19 nov 2025 nr. 2296](forskrift/2025-11-19-2296), [26 nov 2025 nr. 2330](forskrift/2025-11-26-2330) (i kraft 27 nov 2025), [10 des 2025 nr. 2505](forskrift/2025-12-10-2505), [22 des 2025 nr. 2847](forskrift/2025-12-22-2847) (i kraft 23 des 2025), [30 des 2025 nr. 2923](forskrift/2025-12-30-2923), [14 jan 2026 nr. 34](forskrift/2026-01-14-34) (i kraft 15 jan 2026), [21 jan 2026 nr. 63](forskrift/2026-01-21-63) (i kraft 22 jan 2026), [27 jan 2026 nr. 104](forskrift/2026-01-27-104) (i kraft 28 jan 2026), [3 feb 2026 nr. 139](forskrift/2026-02-03-139) (i kraft 4 feb 2026), [9 feb 2026 nr. 171](forskrift/2026-02-09-171) (i kraft 10 feb 2026), [12 feb 2026 nr. 195](forskrift/2026-02-12-195), [20 feb 2026 nr. 243](forskrift/2026-02-20-243) (i kraft 21 feb 2026), [25 feb 2026 nr. 275](forskrift/2026-02-25-275), [6 mars 2026 nr. 344](forskrift/2026-03-06-344), [16 mars 2026 nr. 417](forskrift/2026-03-16-417) (i kraft 17 mars 2026), [24 mars 2026 nr. 458](forskrift/2026-03-24-458) (i kraft 25 mars 2026), [25 mars 2026 nr. 477](forskrift/2026-03-25-477) (i kraft 26 mars 2026), [30 mars 2026 nr. 515](forskrift/2026-03-30-515) (i kraft 31 mars 2026), [7 april 2026 nr. 556](forskrift/2026-04-07-556) (i kraft 8 april 2026), [13 april 2026 nr. 583](forskrift/2026-04-13-583) (i kraft 14 april 2026), [24 april 2026 nr. 650](forskrift/2026-04-24-650), [27 april 2026 nr. 674](forskrift/2026-04-27-674) (i kraft 28 april 2026), [15 mai 2026 nr. 815](forskrift/2026-05-15-815), [21 mai 2026 nr. 868](forskrift/2026-05-21-868) (i kraft 22 mai 2026), [3 juni 2026 nr. 995](forskrift/2026-06-03-995) (i kraft 4 juni 2026), [12 juni 2026 nr. 1073](forskrift/2026-06-12-1073) (i kraft 13 juni 2026), [17 juni 2026 nr. 1113](forskrift/2026-06-17-1113) (i kraft 19 juni 2026), [24 juni 2026 nr. 1258](forskrift/2026-06-24-1258) (i kraft 25 juni 2026), [10 juni 2026 nr. 1437](forskrift/2026-06-10-1437) (i kraft 30 juni 2026), [3 juli 2026 nr. 1509](forskrift/2026-07-03-1509) (i kraft 4 juli 2026), [30 juli 2026 nr. 1594](forskrift/2026-07-30-1594), [17 aug 2026 nr. 1637](forskrift/2026-08-17-1637), [24 aug 2026 nr. 1666](forskrift/2026-08-24-1666) (i kraft 25 aug 2026), [7 sep 2026 nr. 1743](forskrift/2026-09-07-1743) (i kraft 8 sep 2026), [21 sep 2026 nr. 1851](forskrift/2026-09-21-1851), [22 sep 2026 nr. 1860](forskrift/2026-09-22-1860) (i kraft 23 sep 2026), [6 okt 2026 nr. 2006](forskrift/2026-10-06-2006), [8 okt 2026 nr. 2027](forskrift/2026-10-08-2027) (i kraft 9 okt 2026), [19 okt 2026 nr. 2084](forskrift/2026-10-19-2084) (i kraft 20 okt 2026), [29 okt 2026 nr. 2204](forskrift/2026-10-29-2204) (i kraft 30 okt 2026), [11 nov 2026 nr. 2333](forskrift/2026-11-11-2333), [24 nov 2026 nr. 2475](forskrift/2026-11-24-2475) (i kraft 25 nov 2026), [1 des 2026 nr. 2614](forskrift/2026-12-01-2614) (i kraft 2 des 2026), [15 nov 2026 nr. 2361](forskrift/2026-11-15-2361) (i kraft 3 des 2026), [11 des 2026 nr. 2786](forskrift/2026-12-11-2786) (i kraft 12 des 2026), [18 des 2026 nr. 3072](forskrift/2026-12-18-3072) (i kraft 21 des 2026), [21 des 2026 nr. 3114](forskrift/2026-12-21-3114) (i kraft 22 des 2026).
 
@@ -141,33 +144,61 @@ Dersom hunden aborterer, skal importør straks melde fra om dette til Mattilsyne
 
 > Tilføyd ved forskrift [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675).
 
-## Kapittel IV. Administrative bestemmelser
+## Kapittel IV. Nasjonale bestemmelser – Forflytning av hunder, katter og ildere med ukjent bakgrunn herunder dyr av disse artene som tidligere har vært eierløse eller viltlevende
 
-> Endret ved forskrift [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675) (tidligere kapittel III).
+> Kapittel tilføyd ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
-### § 14. Tiltak, tilsyn og vedtak
+### § 14. Forflytning av hunder, katter og ildre med ukjent bakgrunn herunder dyr av disse artene som tidligere har vært eierløse eller til Norge
+
+Hunder, katter eller ildre med ukjent bakgrunn, herunder dyr av disse artene som tidligere har vært eierløse eller viltlevende, som forflyttes til Norge, inklusivt dyr som kommer fra listeoppførte tredjeland, skal i tillegg til vilkårene i denne forskriften, [dyrehelseforskriften](forskrift/2022-04-06-631) og [landdyrsporbarhetsforskriften](forskrift/2022-04-07-637);
+
+1. ha vært holdt i anlegget på avsenderstedet de siste 6 måneder før forflytting, uten å ha vært i kontakt med andre dyr av dårligere helsestatus eller dyr som er kommet inn i anlegget i løpet av den perioden eller,
+2. ha gyldig test for rabiesantistoffer i henhold til [dyreimportforskrift § 3](forskrift/2022-04-06-633/§3), jf forordning [(EU) 2020/692](eu/32020r0692) vedlegg XXI punkt 1.
+
+Første ledd gjelder ikke for slike hunder, katter og ildere som flyttes til anlegg i Norge som på forhånd er godkjent av Mattilsynet som dyremottak i henhold til [landdyrsporbarhetsforskrift § 4](forskrift/2022-04-07-637/§4), jf. forordning [(EU) 2019/2035](eu/32019r2035) artikkel 11.
+
+> Tilføyd ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
+
+### § 15. Hold av hunder, katter eller ildre med ukjent bakgrunn, herunder dyr av disse artene som tidligere har vært eierløse eller viltlevende, i godkjente anlegg i Norge
+
+Driftsansvarlig på anlegg som nevnt i [§ 14 annet ledd](forskrift/2022-04-06-633/§14/ledd/2) skal sørge for at dyrene holdes i isolasjon eller kun i fellesskap med dyr av samme helsestatus på sted som på forhånd er godkjent av Mattilsynet. Isolasjonsstedet skal være utformet og plassert slik at smitte ikke spres.
+
+Den driftsansvarlige i anlegget skal melde fra til Mattilsynet ved ethvert tegn på sykdom hos dyret i isolasjonsperioden.
+
+Dyret må ikke fjernes fra isolasjon, herunder flyttes til annet sted, med mindre det ikke viser tegn til klinisk sykdom og;
+
+1. dyrets helsestatus har vært kjent de siste 6 måneder og dyret i perioden ikke har vært i kontakt med andre holdte dyr av dårligere helsestatus eller dyr som er kommet inn i anlegget i løpet av denne perioden eller
+2. dyret har gyldig test for rabiesantistoffer i henhold til [dyreimportforskrift § 3](forskrift/2022-04-06-633/§3), jf. forordning [(EU) 2020/692](eu/32020r0692) vedlegg XXI punkt 1.
+
+> Tilføyd ved forskrift [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
+
+## Kapittel V. Administrative bestemmelser
+
+> Endret ved forskrifter [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675) (tidligere kapittel III), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere kapittel IV).
+
+### § 16. Tiltak, tilsyn og vedtak
 
 Mattilsynet gjennomfører tiltak, fører tilsyn og kan fatte nødvendige vedtak for å oppnå etterlevelse av bestemmelser gitt i eller i medhold av denne forskriften.
 
-> Endret ved forskrift [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675) (tidligere § 6).
+> Endret ved forskrifter [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675) (tidligere § 6), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 14).
 
-### § 15. Straff
+### § 17. Straff
 
 Overtredelse av bestemmelser gitt i denne forskriften eller enkeltvedtak gitt i medhold av forskriften, er straffbart i henhold til [matloven § 28](lov/2003-12-19-124/§28).
 
-> Endret ved forskrift [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675) (tidligere § 7).
+> Endret ved forskrifter [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675) (tidligere § 7), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 15).
 
-### § 16. Dispensasjon
+### § 18. Dispensasjon
 
 Mattilsynet kan i særskilte tilfelle dispensere fra bestemmelsene i denne forskriften, forutsatt at det ikke vil stride mot Norges internasjonale forpliktelser, herunder [EØS-avtalen](lov/1992-11-27-109/eøsl).
 
-> Endret ved forskrift [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675) (tidligere § 8).
+> Endret ved forskrifter [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675) (tidligere § 8), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 16).
 
-### § 17. Ikrafttredelse
+### § 19. Ikrafttredelse
 
 Denne forskriften trer i kraft fra den blir kunngjort i Norsk Lovtidend.
 
-> Endret ved forskrift [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675) (tidligere § 9).
+> Endret ved forskrifter [19 okt 2023 nr. 1675](forskrift/2023-10-19-1675) (tidligere § 9), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159) (tidligere § 17).
 
 ## Vedlegg A
 
@@ -181,9 +212,9 @@ For å gjøre det lett å finne frem til ordlyden i de forordningene som blir gj
 
 ### Konsolidert forordning [(EU) 2020/692](eu/32020r0692) om import fra tredjestater
 
-> Endret ved forskrifter [29 juni 2022 nr. 1358](forskrift/2022-06-29-1358), [15 mars 2023 nr. 344](forskrift/2023-03-15-344), [26 sep 2023 nr. 1517](forskrift/2023-09-26-1517), [10 des 2026 nr. 2784](forskrift/2026-12-10-2784).
+> Endret ved forskrifter [29 juni 2022 nr. 1358](forskrift/2022-06-29-1358), [15 mars 2023 nr. 344](forskrift/2023-03-15-344), [26 sep 2023 nr. 1517](forskrift/2023-09-26-1517), [10 des 2026 nr. 2784](forskrift/2026-12-10-2784), [17 des 2026 nr. 3159](forskrift/2026-12-17-3159).
 
-Nedenfor gjengis til informasjon norsk oversettelse forordning [(EU) 2020/692](eu/32020r0692). Dette er grunnrettsakten. Grunnrettsakten er endret ved forordning [(EU) 2021/1703](eu/32021r1703), forordning [(EU) 2021/1705](eu/32021r1705), forordning [(EU) 2022/54](eu/32022r0054), forordning [(EU) 2023/119](eu/32023r0119) og forordning [(EU) 2026/1052](eu/32026r1052). Alle endringene av grunnrettsakten er innarbeidet nedenfor.
+Nedenfor gjengis til informasjon norsk oversettelse forordning [(EU) 2020/692](eu/32020r0692). Dette er grunnrettsakten. Grunnrettsakten er endret ved forordning [(EU) 2021/1703](eu/32021r1703), forordning [(EU) 2021/1705](eu/32021r1705), forordning [(EU) 2022/54](eu/32022r0054), forordning [(EU) 2023/119](eu/32023r0119) og forordning [(EU) 2026/135](eu/32026r0135). Alle endringene av grunnrettsakten er innarbeidet nedenfor.
 
 ►**B** Forordning [(EU) 2020/692](eu/32020r0692) av 30. januar 2020 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til regler for innførsel til Unionen og forflytning og håndtering etter innførsel av forsendelser av visse dyr, avlsmateriale og produkter av animalsk opprinnelse
 
@@ -194,6 +225,7 @@ som endret ved:
 - ►**M3** Forordning [(EU) 2022/54](eu/32022r0054) av 21. oktober 2021
 - ►**M4** Forordning [(EU) 2023/119](eu/32023r0119) av 9. november 2022
 - ►**M5** Forordning [(EU) 2026/1052](eu/32026r1052) av 12. mai 2026
+- ►**M5** forordning [(EU) 2026/135](eu/32026r0135) av 20. januar 2026
 
 ### DELEGERT KOMMISJONSFORORDNING [(EU) 2020/692](eu/32020r0692)
 
@@ -1956,11 +1988,11 @@ Avsendelse av hunder, katter og ildrer til Unionen
 
 Identifikasjon av hunder, katter og ildrer
 
-►**M2**
+►**M5**
 
-1\. Forsendelser av hunder, katter og ildrer skal bare tillates innført til Unionen dersom hvert dyr i forsendelsen er identifisert individuelt ved hjelp av en injiserbar signalgiver som oppført i bokstav e) i vedlegg III til delegert forordning [(EU) 2019/2035](eu/32019r2035), som er implantert av en veterinær og oppfyller de tekniske kravene nevnt i vedlegg II til forordning (EU) nr. 576/2013.
+1\. Forsendelser av hunder, katter og ildrer skal bare tillates innført til Unionen dersom dyrene i forsendelsen er identifisert individuelt ved hjelp av en injiserbar signalgiver som er implantert av en veterinær som nevnt i artikkel 70 bokstav b) punkt i) i delegert forordning [(EU) 2019/2035](eu/32019r2035), som oppfyller kravene fastsatt i artikkel 70 bokstav a) og artikkel 70a bokstav a) og b) i nevnte delegerte forordning.
 
-◄**M2**
+◄**M5**
 
 2\. Dersom den implanterte injiserbare signalgiveren nevnt i nr. 1 ikke oppfyller de tekniske spesifikasjonene nevnt i det nummeret, skal den driftsansvarlige som er ansvarlig for innførsel av forsendelsen til Unionen, framskaffe den leserenheten som til enhver tid gjør det mulig å kontrollere dyrets individuelle identifikasjon.
 
@@ -1976,21 +2008,46 @@ Hunder, katter og ildrer
 
 1\. Forsendelser av hunder, katter og ildrer skal bare tillates innført til Unionen dersom dyrene i forsendelsen oppfyller følgende krav:
 
-1. De har fått en vaksine mot infeksjon med rabiesvirus i samsvar med følgende krav:
+►**M5**
 
-   1. Dyrene skal være minst tolv uker gamle når de vaksineres.
-   2. Vaksinen skal oppfylle kravene fastsatt i vedlegg III til europaparlaments- og rådsforordning [(EU) nr. 576/2013](eu/32013r0576)[^21].
+1. De er blitt vaksinert mot infeksjon med rabiesvirus av en offentlig veterinær eller av en godkjent veterinær, som definert i artikkel 2 nr. 1 i delegert kommisjonsforordning [(EU) 2026/131](eu/32026r0131)[^\*], og vaksinasjonen oppfyller følgende vilkår:
+
+   1. Dyrene skal være minst tolv uker gamle på tidspunktet for grunnvaksinasjonen.
+   2. Vaksinen skal oppfylle kravene fastsatt i del 1 nr. 1 i vedlegg VII til delegert forordning [(EU) 2020/688](eu/32020r0688).
    3. Den dagen forsendelsen sendes til Unionen, skal det ha gått minst 21 dager siden grunnvaksinasjonen mot infeksjon med rabiesvirus var gjennomført.
-   4. En bekreftet kopi av vaksinasjonsopplysningene skal være vedlagt helsesertifikatet nevnt i artikkel 3 nr. 1 bokstav c) i).
-2. De skal ha gjennomgått en gyldig test med rabies-antistofftitrering i samsvar med nr. 1 i vedlegg XXI.
+   4. Enhver etterfølgende vaksinasjon mot infeksjon med rabiesvirus skal være foretatt i løpet av den foregående vaksinasjonens gyldighetstid, og skal anses som grunnvaksinasjon dersom den ikke ble foretatt i løpet av denne gyldighetstiden.
+   5. Vaksinasjonsdatoene og gyldighetstidene for de relevante vaksinasjonene er angitt i helsesertifikatet nevnt i artikkel 3 bokstav c) punkt i), og vaksinasjonsdatoen er ikke før datoen for identifikasjon av dyrene. En bekreftet kopi av vaksinasjonsopplysningene skal vedlegges dette sertifikatet.
+2. De har gjennomgått en gyldig test med rabies-antistofftitrering som oppfyller følgende vilkår:
 
-2\. Som unntak fra nr. 1 bokstav b) skal hunder, katter og ildrer som kommer fra tredjeland eller territorier eller en sone i disse som er oppført på listen angitt i Kommisjonens gjennomføringsforordning [(EU) nr. 577/2013](eu/32013r0577)[^22], tillates innført til Unionen uten å ha gjennomgått test med rabies-antistofftitrering.
+   1. Testen er utført i samsvar med nr. 1 i vedlegg XXI.
+   2. Datoen for blodprøven er angitt i helsesertifikatet nevnt i artikkel 3 bokstav c) punkt i), og en offisiell rapport fra det utpekte laboratoriet som bekrefter testresultatene, skal være vedlagt sertifikatet. ◄**M5**
 
-3\. Forsendelser av hunder skal tillates innført til en medlemsstat med sykdomsfri status for *Echinococcus multilocularis* eller et godkjent utryddelsesprogram mot infestasjon med denne sykdommen, dersom dyrene i forsendelsen er behandlet mot slik infestasjon i samsvar med del 2 i vedlegg XXI.
+►**M5**
+
+2\. Som unntak fra nr. 1 bokstav b) skal hunder, katter og ildrer som kommer fra, eller som kommer fra og føres i transitt gjennom, tredjeland eller territorier eller soner i disse som er oppført på listen i del 1 i vedlegg VIII til Kommisjonens gjennomføringsforordning [(EU) 2021/404](eu/32021r0404)[^\*], og som det ikke er angitt særlige vilkår for i kolonne 5 i tabellen, tillates innført til Unionen uten å ha gjennomgått test med rabies-antistofftitrering. ◄**M5**
+
+►**M5**
+
+3\. Forsendelser av hunder skal bare tillates innført til en medlemsstat eller sone i denne med sykdomsfri status for *Echinococcus multilocularis* dersom dyrene i forsendelsen oppfyller følgende krav:
+
+1. De er blitt behandlet av en veterinær mot denne infestasjonen i samsvar med nr. 2 i vedlegg XXI innen fristen fastsatt i det nummeret.
+2. Følgende opplysninger om behandlingen skal attesteres av den behandlende veterinæren i helsesertifikatet nevnt i artikkel 3 bokstav c) punkt i) som ledsager dyrene til Unionen:
+
+   1. Signalgiverens alfanumeriske kode for hunden.
+   2. Navnet på middelet som er gitt mot infestasjon med *Echinococcus multilocularis*.
+   3. Navnet på produsenten av middelet.
+   4. Dato og tidspunkt for behandlingen.
+   5. Den behandlende veterinærens navn, stempel og underskrift.
+
+◄**M5**
 
 21 Europaparlaments- og rådsforordning [(EU) nr. 576/2013](eu/32013r0576) av 12. juni 2013 om ikke-kommersiell forflytning av kjæledyr og om oppheving av forordning [(EF) nr. 998/2003](eu/32003r0998) (EUT L 178 av 28.6.2013, s. 1).
 
 22 Kommisjonens gjennomføringsforordning [(EU) nr. 577/2013](eu/32013r0577) av 28. juni 2013 om modellen for identifikasjonsdokumentene for ikke-kommersiell forflytning av hunder, katter og ildrer, om fastsettelse av lister over territorier og tredjestater og om krav til formatet til, utformingen av og språket i erklæringene som godtgjør samsvar med visse vilkår fastsatt i europaparlaments- og rådsforordning [(EU) nr. 576/2013](eu/32013r0576) (EUT L 178 av 28.6.2013, s. 109).
+
+\* Delegert kommisjonsforordning [(EU) 2026/131](eu/32026r0131) av 20. januar 2026 om utfylling av europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) med hensyn til krav til dyrehelse ved ikke-kommersiell forflytning av kjæledyr (EUT L, 2026/131, 27.3.2026, ELI: [http://data.europa.eu/eli/reg_del/2026/131/oj](http://data.europa.eu/eli/reg_del/2026/131/oj)).
+
+\* Kommisjonens gjennomføringsforordning [(EU) 2021/404](eu/32021r0404) av 24. mars 2021 om fastsettelse av lister over tredjeland, territorier eller soner av disse som det er tillatt å innføre dyr, avlsmateriale og produkter av animalsk opprinnelse fra til Unionen i samsvar med europaparlaments- og rådsforordning [(EU) 2016/429](eu/32016r0429) (EUT L 114 av 31.3.2021, s. 1, ELI: [http://data.europa.eu/eli/reg_impl/2021/404/oj](http://data.europa.eu/eli/reg_impl/2021/404/oj)).
 
 ###### Artikkel 77
 
@@ -4836,41 +4893,35 @@ FRAMGANGSMÅTER FOR UNDERSØKELSE, PRØVETAKING OG TESTING MED HENSYN TIL HØYPA
 
 Avføringsmateriale skal samles atskilt fra andre organ- og vevsprøver.
 
+►**M5**
+
 ### VEDLEGG XXI
 
-SÆRLIGE KRAV SOM GJELDER HUNDER, KATTER OG ILDRER BEREGNET PÅ INNFØRSEL TIL UNIONEN
+SÆRLIGE KRAV SOM GJELDER HUNDER, KATTER OG ILDRE BEREGNET PÅ INNFØRSEL TIL UNIONEN
 
 ### 1. KRAV TIL TEST MED RABIES-ANTISTOFFTITRERING
 
-1. Testen skal foretas på en prøve tatt av en veterinær som er godkjent av vedkommende myndighet, i løpet av perioden som starter minst 30 dager etter datoen for grunnvaksinasjonen i en eksisterende gyldig vaksinasjonsserie, og som slutter tre måneder før datoen for utstedelse av sertifikatet.
-2. Testen skal påvise en titer av rabiesvirus-nøytraliserende antistoffer på minst 0,5 IU/ml.
-3. Testen skal attesteres i en offisiell rapport fra det offisielle laboratoriet med hensyn til resultatet, og en kopi av denne rapporten skal være vedlagt helsesertifikatet som ledsager dyrene til Unionen.
-4. Testen behøver ikke å gjentas på et dyr som etter testen med rabies-antistofftitrering med tilfredsstillende resultater er blitt revaksinert mot rabies innenfor gyldighetstiden for grunnvaksinasjonen nevnt i bokstav a) og alle etterfølgende gyldige vaksinasjoner i serien.
+Testen med rabies-antistofftitrering skal
 
-### 2. BEHANDLING MOT INFESTASJON MED *ECHINOCCOCUS MULTILOCULARIS*
+1. foretas uten ugrunnet opphold etter prøvetaking på en prøve tatt av en offentlig veterinær eller en godkjent veterinær som definert i artikkel 2 nr. 1 i delegert forordning [(EU) 2026/131](eu/32026r0131) minst 30 dager etter datoen for grunnvaksinasjonen, eller innenfor en gjeldende gyldig vaksinasjonsserie, og minst 90 dager før datoen for utstedelse av helsesertifikatet som ledsager forsendelsen av dyr til Unionen,
+2. påvise en titer av rabiesvirus-nøytraliserende antistoffer på minst 0,5 IE/ml og foretas med en metode som foreskrives i den relevante delen av kapittelet om rabies i Verdens dyrehelseorganisasjons (WOAH) landdyrhåndbok (*Manual of Diagnostic Tests and Vaccines for Terrestrial Animals*),
+3. foretas av
 
-Før innførsel til Unionen skal hunder behandles mot infestasjon med *Echinococcus multilocularis* på følgende måte:
+   1. et offisielt laboratorium som er utpekt i samsvar med artikkel 37 i forordning [(EU) 2017/625](eu/32017r0625) til å foreta testen med rabies-antistofftitrering, og hvis navn og kontaktopplysninger vedkommende myndighet har gitt Kommisjonen, eller
+   2. et laboratorium i et tredjeland eller territorium oppført i vedlegg VIII til gjennomføringsforordning [(EU) 2021/404](eu/32021r0404) som er utpekt av vedkommende myndigheter i tredjelandet, og som oppfyller kravene i artikkel 37 nr. 4 og 5 i forordning [(EU) 2017/625](eu/32017r0625), til å foreta testen med rabies-antistofftitrering, og hvis navn og kontaktopplysninger vedkommende myndighet har gitt Kommisjonen,
+4. være attestert ved en offisiell rapport fra det utpekte laboratoriet nevnt i bokstav c) med hensyn til resultatene av testen med rabies-antistofftitrering.
 
-1. Behandlingen skal bestå av et godkjent veterinærpreparat som inneholder en tilstrekkelig dose praziquantel eller farmakologisk virksomme stoffer som alene eller i kombinasjon har vist seg å redusere angrepet av kjønnsmodne og ikke kjønnsmodne, tarmlevende former av *Echinococcus multilocularis* hos den berørte vertsarten.
+   En rapport utstedt etter 1. januar 2028 skal ha en sikkerhetsfunksjon i form av en kode som gjør det mulig å verifisere rapportens ekthet på det utpekte laboratoriets dedikerte internettbaserte sider, og skal være vedlagt helsesertifikatet nevnt i bokstav a),
+5. ikke måtte gjentas på et dyr som etter testen med rabies-antistofftitrering med tilfredsstillende resultater er blitt revaksinert mot rabies innenfor gyldighetstiden for grunnvaksinasjonen nevnt i bokstav a) og alle etterfølgende gyldige vaksinasjoner i serien.
 
-►**M4**
+### 2. BEHANDLING MOT INFESTASJON MED ECHINOCCOCUS MULTILOCULARIS
 
-1. Preparatet skal gis av en veterinær tidligst 48 timer og senest 24 timer før tidspunktet for avsendelse til Unionen.
+Før innførsel til en medlemsstat eller sone i denne med sykdomsfri status for *Echinococcus multilocularis* skal hunder behandles mot infestasjon med *Echinococcus multilocularis* på følgende måte:
 
-◄**M4**
+1. Behandlingen skal bestå av et godkjent legemiddel til dyr som inneholder en egnet dose praziquantel eller andre farmakologisk virksomme stoffer som alene eller i kombinasjon har vist seg å redusere byrden av kjønnsmodne og ikke kjønnsmodne tarmlevende former av *Echinococcus multilocularis* hos hunder minst like effektivt som praziquantel.
+2. Middelet skal gis av en veterinær tidligst 120 timer og senest 24 timer før tidspunktet for innførsel til den aktuelle medlemsstaten eller sonen.
 
-1. Følgende opplysninger om behandlingen skal attesteres av den behandlende veterinæren i helsesertifikatet nevnt i artikkel 3 nr. 1 bokstav c) i):
-
-   ►**M5**
-
-   1. det individuelle identifikasjonsnummeret som vises på den elektroniske signalgiveren eller tatoveringen av hunden, katten eller ilderen.
-
-   ◄**M5**
-
-   1. Navnet på preparatet som er gitt mot infestasjon med *Echinococcus multilocularis*.
-   2. Navnet på produsenten av preparatet.
-   3. Dato og tidspunkt for behandlingen.
-   4. Den behandlende veterinærens navn, stempel og underskrift.
+◄**M5**
 
 ### VEDLEGG XXII
 
@@ -5137,7 +5188,7 @@ Nedenfor gjengis til informasjon dansk konsolidert versjon av grunnrettsakten, f
 
 Endringer av grunnrettsakten ved forordning [(EU) 2021/634](eu/32021r0634), forordning [(EU) 2021/1178](eu/32021r1178), forordning [(EU) 2021/1329](eu/32021r1329), forordning [(EU) 2021/1469](eu/32021r1469), forordning [(EU) 2021/1692](eu/32021r1692), forordning [(EU) 2021/1727](eu/32021r1727), forordning [(EU) 2021/1937](eu/32021r1937), forordning [(EU) 2021/1977](eu/32021r1977), forordning [(EU) 2021/2031](eu/32021r2031), forordning [(EU) 2021/2107](eu/32021r2107), forordning [(EU) 2021/2143](eu/32021r2143), forordning [(EU) 2021/2172](eu/32021r2172), forordning [(EU) 2021/2240](eu/32021r2240), forordning [(EU) 2021/2291](eu/32021r2291), forordning [(EU) 2022/35](eu/32022r0035), forordning [(EU) 2022/38](eu/32022r0038), forordning [(EU) 2022/55](eu/32022r0055), forordning [(EU) 2022/80](eu/32022r0080), forordning [(EU) 2022/104](eu/32022r0104), forordning [(EU) 2022/194](eu/32022r0194), forordning [(EU) 2022/215](eu/32022r0215), forordning [(EU) 2022/249](eu/32022r0249), forordning [(EU) 2022/250](eu/32022r0250), forordning [(EU) 2022/305](eu/32022r0305), forordning [(EU) 2022/364](eu/32022r0364), forordning [(EU) 2022/416](eu/32022r0416), forordning [(EU) 2022/424](eu/32022r0424), forordning [(EU) 2022/441](eu/32022r0441), forordning [(EU) 2022/479](eu/32022r0479), forordning [(EU) 2022/528](eu/32022r0528), forordning [(EU) 2022/588](eu/32022r0588), forordning [(EU) 2022/649](eu/32022r0649), forordning [(EU) 2022/678](eu/32022r0678), forordning [(EU) 2022/704](eu/32022r0704), forordning [(EU) 2022/742](eu/32022r0742), forordning [(EU) 2022/792](eu/32022r0792), forordning [(EU) 2022/845](eu/32022r0845), forordning [(EU) 2022/914](eu/32022r0914), forordning [(EU) 2022/928](eu/32022r0928), forordning [(EU) 2022/976](eu/32022r0976), forordning [(EU) 2022/1040](eu/32022r1040), forordning [(EU) 2022/1197](eu/32022r1197), forordning [(EU) 2022/1306](eu/32022r1306), forordning [(EU) 2022/1385](eu/32022r1385), forordning [(EU) 2022/1429](eu/32022r1429), forordning [(EU) 2022/1454](eu/32022r1454), forordning [(EU) 2022/1618](eu/32022r1618), forordning [(EU) 2022/1619](eu/32022r1619), forordning [(EU) 2022/1676](eu/32022r1676), forordning [(EU) 2022/1961](eu/32022r1961), forordning [(EU) 2022/2061](eu/32022r2061), forordning [(EU) 2022/2183](eu/32022r2183), forordning [(EU) 2022/2316](eu/32022r2316), forordning [(EU) 2022/2329](eu/32022r2329), forordning [(EU) 2022/2361](eu/32022r2361), forordning [(EU) 2022/2487](eu/32022r2487), forordning [(EU) 2023/139](eu/32023r0139), forordning [(EU) 2023/268](eu/32023r0268), forordning [(EU) 2023/462](eu/32023r0462), forordning [(EU) 2023/513](eu/32023r0513), forordning [(EU) 2023/573](eu/32023r0573), forordning [(EU) 2023/725](eu/32023r0725), forordning [(EU) 2023/824](eu/32023r0824), forordning [(EU) 2023/868](eu/32023r0868), forordning [(EU) 2023/954](eu/32023r0954), forordning [(EU) 2023/973](eu/32023r0973), forordning [(EU) 2023/1058](eu/32023r1058), forordning [(EU) 2023/1125](eu/32023r1125), forordning [(EU) 2023/1153](eu/32023r1153), forordning [(EU) 2023/1226](eu/32023r1226), forordning [(EU) 2023/1466](eu/32023r1466), forordning [(EU) 2023/1603](eu/32023r1603), forordning [(EU) 2023/1644](eu/32023r1644), forordning [(EU) 2023/1664](eu/32023r1664), forordning [(EU) 2023/1700](eu/32023r1700), forordning [(EU) 2023/1788](eu/32023r1788), forordning [(EU) 2023/2084](eu/32023r2084), forordning [(EU) 2023/2437](eu/32023r2437), forordning [(EU) 2023/2457](eu/32023r2457), forordning [(EU) 2023/2580](eu/32023r2580), forordning [(EU) 2023/2437](eu/32023r2437), forordning [(EU) 2023/2457](eu/32023r2457), forordning [(EU) 2023/2580](eu/32023r2580), forordning [(EU) 2023/2629](eu/32023r2629), forordning [(EU) 2023/2688](eu/32023r2688), forordning [(EU) 2023/2755](eu/32023r2755), forordning [(EU) 2023/2612](eu/32023r2612), forordning [(EU) 2023/2809](eu/32023r2809), forordning [(EU) 2023/2886](eu/32023r2886), forordning [(EU) 2024/359](eu/32024r0359), forordning [(EU) 2024/387](eu/32024r0387), forordning [(EU) 2024/393](eu/32024r0393), forordning [(EU) 2024/452](eu/32024r0452), forordning [(EU) 2024/579](eu/32024r0579), forordning [(EU) 2024/748](eu/32024r0748), forordning [(EU) 2024/834](eu/32024r0834), forordning [(EU) 2024/880](eu/32024r0880), forordning [(EU) 2024/1020](eu/32024r1020), forordning [(EU) 2024/1086](eu/32024r1086), forordning [(EU) 2024/1219](eu/32024r1219), forordning [(EU) 2024/1170](eu/32024r1170), forordning [(EU) 2024/1453](eu/32024r1453), forordning [(EU) 2024/1621](eu/32024r1621), forordning [(EU) 2024/1694](eu/32024r1694), forordning [(EU) 2024/1845](eu/32024r1845), forordning [(EU) 2024/1893](eu/32024r1893), forordning [(EU) 2024/2028](eu/32024r2028), forordning [(EU) 2024/2111](eu/32024r2111), forordning [(EU) 2024/2171](eu/32024r2171), forordning [(EU) 2024/2213](eu/32024r2213), forordning [(EU) 2024/2610](eu/32024r2610), forordning [(EU) 2024/2677](eu/32024r2677) forordning [(EU) 2024/2744](eu/32024r2744), forordning [(EU) 2024/2817](eu/32024r2817), forordning [(EU) 2024/2882](eu/32024r2882), forordning [(EU) 2024/2922](eu/32024r2922), forordning [(EU) 2024/3108](eu/32024r3108), forordning [(EU) 2024/3141](eu/32024r3141), forordning [(EU) 2024/3145](eu/32024r3145), forordning [(EU) 2024/3239](eu/32024r3239), forordning [(EU) 2025/80](eu/32025r0080), forordning [(EU) 2025/125](eu/32025r0125), forordning [(EU) 2025/203](eu/32025r0203), forordning [(EU) 2025/259](eu/32025r0259), forordning [(EU) 2025/267](eu/32025r0267), forordning [(EU) 2025/320](eu/32025r0320), forordning [(EU) 2025/361](eu/32025r0361), forordning [(EU) 2025/446](eu/32025r0446), forordning [(EU) 2025/499](eu/32025r0499), forordning [(EU) 2025/641](eu/32025r0641), forordning [(EU) 2025/678](eu/32025r0678), forordning [(EU) 2025/728](eu/32025r0728), forordning [(EU) 2025/830](eu/32025r0830), forordning [(EU) 2025/899](eu/32025r0899), forordning [(EU) 2025/900](eu/32025r0900), forordning [(EU) 2025/1085](eu/32025r1085), forordning [(EU) 2025/1200](eu/32025r1200), forordning [(EU) 2025/1323](eu/32025r1323), forordning [(EU) 2025/1510](eu/32025r1510), forordning [(EU) 2025/1721](eu/32025r1721), forordning [(EU) 2025/1749](eu/32025r1749), forordning [(EU) 2025/1758](eu/32025r1758), forordning [(EU) 2025/1772](eu/32025r1772), forordning [(EU) 2025/1923](eu/32025r1923), forordning [(EU) 2025/1934](eu/32025r1934), forordning [(EU) 2025/2011](eu/32025r2011), forordning [(EU) 2025/2085](eu/32025r2085), forordning [(EU) 2025/2174](eu/32025r2174), forordning [(EU) 2025/2220](eu/32025r2220), forordning [(EU) 2025/2265](eu/32025r2265), forordning [(EU) 2025/2332](eu/32025r2332), forordning [(EU) 2025/2410](eu/32025r2410), forordning [(EU) 2025/2515](eu/32025r2515), forordning [(EU) 2025/2639](eu/32025r2639), forordning [(EU) 2025/2658](eu/32025r2658), forordning [(EU) 2026/111](eu/32026r0111), forordning [(EU) 2026/173](eu/32026r0173), forordning [(EU) 2026/227](eu/32026r0227), forordning [(EU) 2026/281](eu/32026r0281), forordning [(EU) 2026/278](eu/32026r0278), forordning [(EU) 2026/279](eu/32026r0279), forordning [(EU) 2026/342](eu/32026r0342), forordning [(EU) 2026/425](eu/32026r0425) og forordning [(EU) 2026/451](eu/32026r0451), forordning [(EU) 2026/486](eu/32026r0486), forordning [(EU) 2026/491](eu/32026r0491), forordning [(EU) 2026/515](eu/32026r0515), forordning [(EU) 2026/520](eu/32026r0520), forordning [(EU) 2026/591](eu/32026r0591), forordning [(EU) 2026/737](eu/32026r0737), forordning [(EU) 2026/772](eu/32026r0772), forordning [(EU) 2026/814](eu/32026r0814), forordning [(EU) 2026/853](eu/32026r0853), forordning [(EU) 2026/914](eu/32026r0914), forordning [(EU) 2026/981](eu/32026r0981), forordning [(EU) 2026/1088](eu/32026r1088), forordning [(EU) 2026/1140](eu/32026r1140), forordning [(EU) 2026/1207](eu/32026r1207), forordning [(EU) 2026/1169](eu/32026r1169), forordning [(EU) 2026/1220](eu/32026r1220), forordning [(EU) 2026/1344](eu/32026r1344), forordning [(EU) 2026/1404](eu/32026r1404), forordning [(EU) 2026/1550](eu/32026r1550), forordning [(EU) 2026/1820](eu/32026r1820), forordning [(EU) 2026/1813](eu/32026r1813), forordning [(EU) 2026/1889](eu/32026r1889), forordning [(EU) 2026/1959](eu/32026r1959), forordning [(EU) 2026/2020](eu/32026r2020), forordning [(EU) 2026/2104](eu/32026r2104), forordning [(EU) 2026/2149](eu/32026r2149), forordning [(EU) 2026/2188](eu/32026r2188), forordning [(EU) 2026/2227](eu/32026r2227), forordning [(EU) 2026/2238](eu/32026r2238), forordning [(EU) 2026/2268](eu/32026r2268) og forordning [(EU) 2026/2328](eu/32026r2328) er innarbeidet nedenfor.
 
-Senere endringer av grunnrettsakten ved forordning [(EU) 2026/2466](eu/32026r2466), forordning [(EU) 2026/2523](eu/32026r2523), forordning [(EU) 2026/2624](eu/32026r2624), forordning [(EU) 2026/2658](eu/32026r2658), forordning [(EU) 2026/2503](eu/32026r2503), forordning [(EU) 2026/2779](eu/32026r2779), forordning [(EU) 2026/2629](eu/32026r2629) og forordning [(EU) 2026/2861](eu/32026r2861) er ikke innarbeidet i grunnrettsakten og gjengis derfor fortløpende nedenfor.
+Senere endringer av grunnrettsakten ved forordning [(EU) 2026/2466](eu/32026r2466), forordning [(EU) 2026/2523](eu/32026r2523), forordning [(EU) 2026/2624](eu/32026r2624), forordning [(EU) 2026/2658](eu/32026r2658), forordning [(EU) 2026/2503](eu/32026r2503), forordning [(EU) 2026/2779](eu/32026r2779), forordning [(EU) 2026/2629](eu/32026r2629) og forordning (EU) 2026/2861 er ikke innarbeidet i grunnrettsakten og gjengis derfor fortløpende nedenfor.
 
 - Forordning (EU) 2021/404: [pdf-fil](static/SF/32021r0404d-k-32.pdf).
 
@@ -5201,6 +5252,6 @@ Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversette
 
 Nedenfor gjengis til informasjon dansk versjon av rettsakten, da norsk oversettelse ikke foreligger per dags dato.
 
-- Forordning [(EU) 2026/2861](eu/32026r2861): [pdf-fil](static/SF/32026r2861d-01.pdf).
+- Forordning (EU) 2026/2861: [pdf-fil](static/SF/32026r2861d-01.pdf).
 
 > Tilføyd ved forskrift [21 des 2026 nr. 3114](forskrift/2026-12-21-3114) (i kraft 22 des 2026).
