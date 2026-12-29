@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-12-21"
 last_change_in_force: null
 last_updated: null
-xml_hash: "207898c3dce30dfa79e5f2c2b42d5c772b617a9036182d4cbffe8a4ec1d53c1e"
+xml_hash: "bbfba1014ecbfd6e30dde66ad49f0fc48b491cfd2b7316bc2b884b4880861c10"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-28T12:52:10.816443+00:00"
+retrieved_at: "2026-12-29T12:03:56.822859+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -44,7 +44,7 @@ I [forskrift 26. mars 2024 nr. 541 til utfylling og gjennomføring mv. av supple
 
 Endringene under I trer i kraft straks med virkning fra og med inntektsåret 2026, for regnskapsår som begynner etter 31. desember 2025.
 
-§§ 8-10-1 til 8-10-19 samt endringene i [§ 5-3-2](forskrift/2024-03-26-541/§5-3-2) trer likevel i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31. desember 2026.
+[§§ 8-10-1](forskrift/2024-03-26-541/§8-10-1) til [8-10-19](forskrift/2024-03-26-541/§8-10-19) samt endringene i [§ 5-3-2](forskrift/2024-03-26-541/§5-3-2) trer likevel i kraft straks med virkning fra og med inntektsåret 2027, for regnskapsår som begynner etter 31. desember 2026.
 
 For regnskapsår som begynner 31. desember 2025 eller senere kan en rapporterende konsernenhet velge forenklet effektiv skattesats Safe Harbour for en testet jurisdiksjon dersom:
 
