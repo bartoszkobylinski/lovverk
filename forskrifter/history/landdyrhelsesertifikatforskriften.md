@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # landdyrhelsesertifikatforskriften — Change history
 
-_5 events; doc_id `sf-20220406-0627`._
+_6 events; doc_id `sf-20220406-0627`._
+
+## 2026-12-29 — Content updated
+Lines: +18 -10.
+Subject: `update(forskrift): landdyrhelsesertifikatforskriften`
+Commit: `994f93c`.
 
 ## 2026-11-05 — Content updated
 Lines: +16 -8.

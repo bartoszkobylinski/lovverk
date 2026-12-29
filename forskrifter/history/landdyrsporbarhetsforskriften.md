@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # landdyrsporbarhetsforskriften — Change history
 
-_6 events; doc_id `sf-20220407-0637`._
+_7 events; doc_id `sf-20220407-0637`._
+
+## 2026-12-29 — Content updated
+Lines: +223 -32.
+Subject: `update(forskrift): landdyrsporbarhetsforskriften`
+Commit: `3852d22`.
 
 ## 2026-11-05 — Content updated
 Lines: +3 -3.

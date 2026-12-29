@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # dyrehelseovervåkningsforskriften — Change history
 
-_10 events; doc_id `sf-20220406-0632`._
+_11 events; doc_id `sf-20220406-0632`._
+
+## 2026-12-29 — Content updated
+Lines: +105 -34.
+Subject: `update(forskrift): dyrehelseovervåkningsforskriften`
+Commit: `fce23e1`.
 
 ## 2026-12-17 — Content updated
 Lines: +82 -19.

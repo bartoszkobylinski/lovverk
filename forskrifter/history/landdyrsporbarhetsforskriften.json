@@ -2,6 +2,16 @@
   "doc_id": "sf-20220407-0637",
   "events": [
     {
+      "commit": "3852d22",
+      "date": "2026-12-29",
+      "from_path": null,
+      "lines_added": 223,
+      "lines_removed": 32,
+      "subject": "update(forskrift): landdyrsporbarhetsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "aeaf2ad",
       "date": "2026-11-05",
       "from_path": null,

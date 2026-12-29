@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # landdyrforflytningsforskriften — Change history
 
-_4 events; doc_id `sf-20220407-0636`._
+_5 events; doc_id `sf-20220407-0636`._
+
+## 2026-12-29 — Content updated
+Lines: +138 -47.
+Subject: `update(forskrift): landdyrforflytningsforskriften`
+Commit: `e41cfaf`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

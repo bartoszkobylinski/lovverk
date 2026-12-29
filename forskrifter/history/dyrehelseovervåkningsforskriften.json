@@ -2,6 +2,16 @@
   "doc_id": "sf-20220406-0632",
   "events": [
     {
+      "commit": "fce23e1",
+      "date": "2026-12-29",
+      "from_path": null,
+      "lines_added": 105,
+      "lines_removed": 34,
+      "subject": "update(forskrift): dyrehelseovervåkningsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "c3a3d43",
       "date": "2026-12-17",
       "from_path": null,

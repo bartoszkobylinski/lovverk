@@ -2,6 +2,17 @@
   "doc_id": "sf-20220407-0636",
   "events": [
     {
+      "commit": "e41cfaf",
+      "date": "2026-12-29",
+      "from_path": null,
+      "lines_added": 138,
+      "lines_removed": 47,
+      "path": "forskrifter/landdyrforflytningsforskriften.md",
+      "subject": "update(forskrift): landdyrforflytningsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "ec4c5cc",
       "date": "2026-09-09",
       "from_path": null,

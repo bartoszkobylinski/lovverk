@@ -7,7 +7,7 @@ source_license: "NLOD 2.0"
 
 # Sentrale forskrifter
 
-_5382 current documents_
+_5381 current documents_
 
 - [12-pax-forskriften](12-pax-forskriften.md) — Forskrift om fartøy under 24 meter som fører 12 eller færre passasjerer
 - [a-kriminformasjonsforskriften](a-kriminformasjonsforskriften.md) — Forskrift om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet (a-kriminformasjonsforskriften)
@@ -2573,7 +2573,6 @@ _5382 current documents_
 - [forskrift-om-immunitet-og-privilegier-weao](forskrift-om-immunitet-og-privilegier-weao.md) — Forskrift om immunitet og privilegier for Western European Armaments Organisation (WEAO), dens stab og nasjonale representanter.
 - [forskrift-om-import-av-akvakulturprodukter-fra-india](forskrift-om-import-av-akvakulturprodukter-fra-india.md) — Forskrift om særskilte beskyttelsestiltak ved import av akvakulturprodukter fra India til konsum
 - [forskrift-om-import-av-animalske-produkter](forskrift-om-import-av-animalske-produkter.md) — Forskrift om gjennomføring av forordning (EF) nr. 745/2004 om fastsettelse av tiltak med hensyn til import av produkter av animalsk opprinnelse beregnet på eget forbruk.
-- [forskrift-om-import-av-burfugl](forskrift-om-import-av-burfugl.md) — Forskrift om særskilte beskyttelsestiltak i forbindelse med aviær influensa ved import av burfugl i privat eie fra visse tredjeland
 - [forskrift-om-import-av-matpoteter-fra-egypt](forskrift-om-import-av-matpoteter-fra-egypt.md) — Forskrift om import av matpoteter fra Egypt
 - [forskrift-om-importforbud-nederlandsk-potet](forskrift-om-importforbud-nederlandsk-potet.md) — Forskrift om tiltak mot mørk ringråte i potet.
 - [forskrift-om-imøtegåelse-av-uberettiget-geoblokkering-mv-på-grunnlag-av-kundenes-nasjonalitet-bopel-eller-hjemsted-i-det-indre-marked](forskrift-om-imøtegåelse-av-uberettiget-geoblokkering-mv-på-grunnlag-av-kundenes-nasjonalitet-bopel-eller-hjemsted-i-det-indre-marked.md) — Forskrift om imøtegåelse av uberettiget geoblokkering og andre former for forskjellsbehandling på grunnlag av kundenes nasjonalitet, bopel eller hjemsted i det indre marked
