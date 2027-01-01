@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2019-01-01"
-last_change_in_force: "2025-06-20"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "9c378ee3b08f710193638883418fca25be1ef8453d4240b12a9e705949a984b7"
+xml_hash: "1cb9b52701c5aca8fd059ec1cc47e6038e7c0358643569e4474dbab65dd661f5"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-25T20:11:20.947123+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -24,17 +24,17 @@ eu_basis: []
 
 ## Kapittel 1. Generelle bestemmelser om sikkerhetsklarering og adgangsklarering
 
-### § 1. Klareringsmyndighet
+### § 1. Forvaltningsorganer med klareringsmyndighet
 
-Forsvaret klarerer nødvendige personer i forsvarssektoren. Sivil klareringsmyndighet klarerer nødvendige personer i sivil sektor. Etterretningstjenesten og Politiets sikkerhetstjeneste klarerer personer i eller tilknyttet egen virksomhet.
+Det sentrale klareringsdirektoratet klarerer nødvendige personer i forsvarssektoren og i sivile sektorer. Etterretningstjenesten og Politiets sikkerhetstjeneste klarerer personer i eller tilknyttet egen virksomhet.
 
 Klareringsmyndighetene kan avtale hvem av dem som skal være klareringsmyndighet i enkeltsaker og for grupper av personer.
 
-Er det tvil om hvem som er rett klareringsmyndighet, fastsetter Nasjonal sikkerhetsmyndighet hvilken klareringsmyndighet som skal behandle saken.
+Er det tvil om hvem som er rett klareringsmyndighet, fastsetter det sentrale klareringsdirektoratet hvilken klareringsmyndighet som skal behandle saken.
 
-De som utøver klareringsmyndighet, skal ha klarering for det høyeste klareringsnivået vedkommende kan klarere for.
+Personer som utøver klareringsmyndighet, skal minst ha klarering på samme nivå som klareringsanmodningene de behandler.
 
-> Endret ved forskrift [20 juni 2025 nr. 1133](forskrift/2025-06-20-1133). **Endres** ved forskrift [16 okt 2026 nr. 2069](forskrift/2026-10-16-2069) (i kraft 1 jan 2027).
+> Endret ved forskrifter [20 juni 2025 nr. 1133](forskrift/2025-06-20-1133), [16 okt 2026 nr. 2069](forskrift/2026-10-16-2069) (i kraft 1 jan 2027).
 
 ### § 2. Definisjoner
 
