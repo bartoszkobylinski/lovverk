@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Kommunal- og distriktsdepartementet"
 date_in_force: "2020-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2019-10-30"
-xml_hash: "97f2f48cdba9c4296e7679ca57d892b3b852e781692a3c5cb6d532d8eee273af"
+xml_hash: "87a23f2e586346a56a3fabd29a2036d5260a2851da318e95ce09266ec13cfb8a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-29T10:43:20.895400+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -184,11 +184,13 @@ Rapporteringen for 2019 skal foretas i tråd med reglene i [forskrift 15. desemb
 - Art 810 Andre statlige overføringer
 - Art 830 Overføring fra fylkeskommuner
 - Art 850 Overføring fra kommuner
+- Art 867 Eiendomsskatt næringseiendom m.m.
+- Art 868 Eiendomsskatt kraftnett
+- Art 869 Eiendomsskatt oppdrettsanlegg i sjø
 - Art 870 Skatt på inntekt og formue
 - Art 871 Eiendomsskatt vannkraftanlegg
 - Art 872 Eiendomsskatt vindkraftverk
 - Art 873 Eiendomsskatt petroleumsanlegg
-- Art 876 Eiendomsskatt kraftnett og næringseiendom m.m.
 - Art 877 Andre direkte og indirekte skatter
 - Art 878 Eiendomsskatt boliger
 - Art 879 Eiendomsskatt fritidsboliger
@@ -212,7 +214,7 @@ Rapporteringen for 2019 skal foretas i tråd med reglene i [forskrift 15. desemb
 - Art 989 Rapportkontroll (negativt avvik)
 - Art 990 Motpost avskrivninger
 
-> Endret ved forskrifter [5 nov 2020 nr. 2940](forskrift/2020-11-05-2940) (i kraft 1 jan 2021), [5 nov 2021 nr. 3475](forskrift/2021-11-05-3475) (i kraft 1 jan 2022), [4 nov 2022 nr. 2211](forskrift/2022-11-04-2211) (i kraft 1 jan 2023), [14 okt 2024 nr. 2624](forskrift/2024-10-14-2624) (i kraft 1 jan 2025), [29 okt 2025 nr. 2134](forskrift/2025-10-29-2134) (i kraft 1 jan 2026). **Endres** ved forskrift [27 okt 2026 nr. 2154](forskrift/2026-10-27-2154) (i kraft 1 jan 2027).
+> Endret ved forskrifter [5 nov 2020 nr. 2940](forskrift/2020-11-05-2940) (i kraft 1 jan 2021), [5 nov 2021 nr. 3475](forskrift/2021-11-05-3475) (i kraft 1 jan 2022), [4 nov 2022 nr. 2211](forskrift/2022-11-04-2211) (i kraft 1 jan 2023), [14 okt 2024 nr. 2624](forskrift/2024-10-14-2624) (i kraft 1 jan 2025), [29 okt 2025 nr. 2134](forskrift/2025-10-29-2134) (i kraft 1 jan 2026), [27 okt 2026 nr. 2154](forskrift/2026-10-27-2154) (i kraft 1 jan 2027).
 
 ## Vedlegg 2. Funksjonskontoer for kommuner og kommunale foretak mv.
 
@@ -242,8 +244,8 @@ Rapporteringen for 2019 skal foretas i tråd med reglene i [forskrift 15. desemb
 - Funksjon 242 Råd, veiledning og sosialt forebyggende arbeid
 - Funksjon 243 Tilbud til personer med rusproblemer
 - Funksjon 244 Barnevernstjeneste
-- Funksjon 251 Barnevernstiltak når barnet ikke er plassert av barnevernet
-- Funksjon 252 Barnevernstiltak når barnet er plassert av barnevernet
+- Funksjon 251 Hjelpetiltak når barn og unge ikke har opphold i fosterhjem, botiltak eller institusjon som barnevernstiltak
+- Funksjon 252 Barnevernstiltak for barn og unge med opphold i fosterhjem, botiltak eller institusjon
 - Funksjon 253 Helse- og omsorgstjenester i institusjon
 - Funksjon 256 Øyeblikkelig hjelp døgntilbud
 - Funksjon 257 Hjemmetjenester – personellbase knyttet til bofellesskap/samlokaliserte omsorgsboliger
@@ -289,11 +291,11 @@ Rapporteringen for 2019 skal foretas i tråd med reglene i [forskrift 15. desemb
 - Funksjon 385 Andre kulturaktiviteter og tilskudd til andres kulturbygg
 - Funksjon 386 Kommunale kulturbygg
 - Funksjon 390 Den norske kirke
-- Funksjon 392 Tilskudd til tros- og livssynssamfunn
 - Funksjon 393 Gravplasser og krematorier
 - Funksjon 800 Skatt på inntekt og formue
 - Funksjon 840 Rammetilskudd og øvrige generelle statstilskudd
 - Funksjon 841 Kompensasjon for merverdiavgift i investeringsregnskapet
+- Funksjon 842 Lokale skatter
 - Funksjon 850 Statstilskudd for bosetting og integrering av flyktninger og drift av asylmottak
 - Funksjon 860 Motpost avskrivninger
 - Funksjon 870 Renter, utbytte og lån
@@ -301,7 +303,7 @@ Rapporteringen for 2019 skal foretas i tråd med reglene i [forskrift 15. desemb
 - Funksjon 899 Merforbruk og udekket beløp fremført til inndekning i senere år
 - Funksjon 899 Avvikspost/rapportkontroll
 
-> Endret ved forskrifter [5 nov 2020 nr. 2940](forskrift/2020-11-05-2940) (i kraft 1 jan 2021), [5 nov 2021 nr. 3475](forskrift/2021-11-05-3475) (i kraft 1 jan 2022), [4 nov 2023 nr. 1859](forskrift/2023-11-04-1859) (i kraft 1 jan 2024), [29 okt 2025 nr. 2134](forskrift/2025-10-29-2134) (i kraft 1 jan 2026). **Endres** ved forskrift [27 okt 2026 nr. 2154](forskrift/2026-10-27-2154) (i kraft 1 jan 2027).
+> Endret ved forskrifter [5 nov 2020 nr. 2940](forskrift/2020-11-05-2940) (i kraft 1 jan 2021), [5 nov 2021 nr. 3475](forskrift/2021-11-05-3475) (i kraft 1 jan 2022), [4 nov 2023 nr. 1859](forskrift/2023-11-04-1859) (i kraft 1 jan 2024), [29 okt 2025 nr. 2134](forskrift/2025-10-29-2134) (i kraft 1 jan 2026), [27 okt 2026 nr. 2154](forskrift/2026-10-27-2154) (i kraft 1 jan 2027).
 
 ## Vedlegg 3. Funksjonskontoer for fylkeskommuner og fylkeskommunale foretak mv.
 
