@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kultur- og likestillingsdepartementet"
 date_in_force: "2018-01-01"
-last_change_in_force: "2024-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2025-03-12"
-xml_hash: "e2574a9d5933085728bd04c86ebf375c2553ebb61eace034d8fdfb34b57cb96e"
+xml_hash: "8515bfc731b1be0f215b97a4ab9086c9ddeba7c59c22a7c32dd63982c21ef5b7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "31992L0085"
@@ -309,17 +309,15 @@ Kongen kan gi forskrift om standardisering av redegjørelsesplikten på likestil
 
 Virksomhetens ansatte og deres representanter, Diskrimineringsnemnda, Likestillings- og diskrimineringsombudet og forskere har rett til innsyn i dokumentasjon om likestillingsarbeid. Dersom dokumentasjonen som det gis innsyn i innebærer opplysninger, som kan knyttes til enkeltansattes lønn, etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet eller kjønnsuttrykk, skal den som mottar opplysninger pålegges taushetsplikt og underskrive en taushetserklæring. Dette gjelder ikke opplysninger som er offentlige etter offentleglova.
 
-Opplysningene kan bare gis i den utstrekning de er nødvendige for å undersøke om arbeidsgiver har overholdt sin aktivitets- og dokumentasjonsplikt etter [likestillings- og diskrimineringsloven § 26](lov/2017-06-16-51/§26).
+Opplysningene kan bare gis i den utstrekning de er nødvendige for å undersøke om arbeidsgiver har overholdt sin aktivitets- og dokumentasjonsplikt etter [§ 26](lov/2017-06-16-51/§26).
 
-> Tilføyd ved [lov 21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776), endring endret ved [lov 20 des 2019 nr. 110](lov/2019-12-20-110)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
+> Tilføyd ved [lov 21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776), endring endret ved [lov 20 des 2019 nr. 110](lov/2019-12-20-110)), endret ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 26 c. Forankring i selskapers styre
 
-Styret i aksjeselskaper og allmennaksjeselskaper skal sørge for at plikten til aktivt likestillingsarbeid og plikten til å redegjøre for dette oppfylles i samsvar med [likestillings- og diskrimineringsloven §§ 26](lov/2017-06-16-51/§26) og [26 a](lov/2017-06-16-51/§26a) og [regnskapsloven § 3-3 c](lov/1998-07-17-56/§3-3c).[^1]
+Styret i aksjeselskaper og allmennaksjeselskaper skal sørge for at plikten til aktivt likestillingsarbeid og plikten til å redegjøre for dette oppfylles i samsvar med [§§ 26](lov/2017-06-16-51/§26) og [26 a](lov/2017-06-16-51/§26a).
 
-> Tilføyd ved [lov 21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
-
-1 Inkurie: Regnskapsloven § 3-3 c om redegjørelse om samfunnsansvar ble opphevet 1. november 2024.
+> Tilføyd ved [lov 21 juni 2019 nr. 57](lov/2019-06-21-57) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 776](forskrift/2019-06-21-776)), endret ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 27. Innhold i læremidler og undervisning
 
