@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2002-07-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2023-02-08"
-xml_hash: "4309c00a585c00c5ae89799fa0bb8dda08d419584781e7c36d21b5343c974401"
+xml_hash: "a9ce68290e7c428d7e8daa48a55e693c2bde67ef794cd35d9c885206358c983d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32012L0018"
@@ -414,7 +414,7 @@ Om renteplikt ved for sen betaling av avgift eller gebyr ilagt i medhold av fors
 
 Krav på avgift eller gebyr etter paragrafen her er tvangsgrunnlag for utlegg.
 
-> Endret ved lover [30 apr 2003 nr. 27](lov/2003-04-30-27) (ikr. 30 apr 2003 iflg. [res. 30 apr 2003 nr. 517](forskrift/2003-04-30-517)), [19 juni 2009 nr. 84](lov/2009-06-19-84), [11 jan 2013 nr. 3](lov/2013-01-11-3) (ikr. 1 juni 2013 iflg. [res. 24 mai 2013 nr. 533](forskrift/2013-05-24-533)), [20 des 2019 nr. 95](lov/2019-12-20-95) (ikr. 1 nov 2020 iflg. [res. 30 okt 2020 nr. 2181](forskrift/2020-10-30-2181)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med unntak i saker om utlegg, se [ikrafttredelsesvedtaket](forskrift/2025-06-10-967) bokstav a).
+> Endret ved lover [30 apr 2003 nr. 27](lov/2003-04-30-27) (ikr. 30 apr 2003 iflg. [res. 30 apr 2003 nr. 517](forskrift/2003-04-30-517)), [19 juni 2009 nr. 84](lov/2009-06-19-84), [11 jan 2013 nr. 3](lov/2013-01-11-3) (ikr. 1 juni 2013 iflg. [res. 24 mai 2013 nr. 533](forskrift/2013-05-24-533)), [20 des 2019 nr. 95](lov/2019-12-20-95) (ikr. 1 nov 2020 iflg. [res. 30 okt 2020 nr. 2181](forskrift/2020-10-30-2181)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med gradvis anvendelse i saker om utlegg).
 
 ### § 29. Erstatning for deltakelse i brannvesenets rednings- og slokkearbeid
 
