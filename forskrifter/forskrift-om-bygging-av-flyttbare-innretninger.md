@@ -1,21 +1,21 @@
 ---
 id: "sf-19870904-0856"
-slug: "forskrift-om-flyttbare-innretninger"
+slug: "forskrift-om-bygging-av-flyttbare-innretninger"
 type: "forskrift"
 ref_id: "forskrift/1987-09-04-856"
 title: "Forskrift om bygging av flyttbare innretninger"
-short_title: "Forskrift om flyttbare innretninger"
+short_title: null
 language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1987-11-01"
-last_change_in_force: "2025-06-26"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "c4d4fb890521cc0e932eb4f8a3b718cfd32c89582a0498f5817751d10830c9c1"
+xml_hash: "c8c718478f2aea10c90fe401bee293006bfd8f5b88f20e628096f8fd1102a095"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -32,18 +32,11 @@ I denne forskrift betyr:
 
 2\.
 
-*Anerkjent klasseinstitusjon:* Klasseinstitusjon som departementet har inngått avtale med i medhold av [skipssikkerhetsloven § 41](lov/2007-02-16-9/§41):
-
-1. American Bureau of Shipping (ABS)
-2. Bureau Veritas (BV)
-3. DNV
-4. Lloyd's Register of Shipping (LR)
-5. Nippon Kaiji Kyoaki (Class NK)
-6. Rina Services S.p.A (RINA).
+*Anerkjent klasseselskap:* Klasseselskap som departementet har inngått avtale med i samsvar med [skipssikkerhetsloven § 41](lov/2007-02-16-9/§41).
 
 3\.
 
-*MOU-klasseinstitusjon:* Anerkjent klasseinstitusjon som det er inngått tilleggsavtale med om å utføre kontroll og besiktelse mv. av flyttbare innretninger. Disse institusjonene er:
+*MOU-klasseselskap:* Anerkjent klasseselskap som det er inngått tilleggsavtale med om å føre tilsyn med flyttbare innretninger. Disse klasseselskapene er
 
 1. American Bureau of Shipping (ABS)
 2. DNV
@@ -51,48 +44,64 @@ I denne forskrift betyr:
 
 4\.
 
-*Funksjonsbelastninger:* Konstant statiske belastninger (vekter av strukturen samt vekter av alt fast montert utstyr). Flyttbare statiske belastninger (vekter av utstyr o.l.). Variable statiske belastninger (vekter av forsyninger, ballast o.l.). Dynamiske belastninger (belastninger fra kraner o.l.).
+*Funksjonslaster:* Konstante statiske laster (vekten av strukturen samt vekten av alt fastmontert utstyr), flyttbare statiske laster (vekten av utstyr o.l.), variable statiske laster (vekten av forsyninger, ballast o.l.) og dynamiske laster (laster fra kraner o.l.).
 
 5\.
 
-*Stedlig belastning:* Bølger, vind, strøm, tidevann, begroing, omgivelsestemperatur, grunnforhold.
+*Miljølaster:* Bølger, vind, strøm og vannstand.
 
 6\.
 
-*Vannstand:* Dybde som angitt i kartene.
+*Rederiet:* Definisjonen av rederiet i [skipssikkerhetsloven § 4](lov/2007-02-16-9/§4) gjelder tilsvarende.
 
 7\.
 
-*Rederiet:* Definisjonen av rederiet i [skipssikkerhetsloven § 4](lov/2007-02-16-9/§4) gjelder tilsvarende.
+*Sikkerhetsstyringssystem:* Alle systematiske tiltak som rederiet skal iverksette for å sikre at virksomheten planlegges, organiseres, utøves og vedlikeholdes i samsvar med krav fastsatt i eller i medhold av [lov 16. februar 2007 nr. 9](lov/2007-02-16-9) om skipssikkerhet
 
 8\.
 
-*Sikkerhetsstyringssystem:* Alle systematiske tiltak som rederiet skal iverksette for å sikre at virksomheten planlegges, organiseres, utøves og vedlikeholdes i samsvar med krav fastsatt i eller i medhold av [lov 16. februar 2007 nr. 9](lov/2007-02-16-9) om skipssikkerhet
+*Spesialcontainere:* Containere som skal benyttes til andre formål enn transport og/eller lagring av varer (så som test-container, verkstedscontainer, diesel-generatorcontainer etc.).
 
 9\.
 
-*Spesialcontainere:* Containere som skal benyttes til andre formål enn transport og/eller lagring av varer (så som test-container, verkstedscontainer, diesel-generatorcontainer etc.).
-
-10\.
-
 *Brannresistent kabel:* Brannresistent i samsvar med International Electrotechnical Commision – 331 (IEC-331).
 
-11.*Sertifisert:*
+10.*Sertifisert:*
 
-1. Vedrørende utstyr og materialer: Utstyr som tilfredsstiller angitte krav, eller materialer som er i henhold til anerkjent standard, og som er sertifisert, godkjent eller typegodkjent av:
+1. Vedrørende utstyr og materialer: Utstyr som tilfredsstiller angitte krav, eller materialer som er i henhold til anerkjent standard, og som er sertifisert, godkjent eller typegodkjent av
 
    - teknisk kontrollorgan
    - akkreditert sertifiseringsorgan
-   - anerkjent klasseinstitusjon
+   - anerkjent klasseselskap
    - annen offentlig eller privat institusjon som anerkjennes av Sjøfartsdirektoratet, eller
-   - administrasjonen i et land som har ratifisert Sjøsikkerhetskonvensjonen (SOLAS)
-2. Vedrørende arbeidsutførelse: Personell som i henhold til regelkrav skal ha spesielle kvalifikasjoner for å utføre bestemte arbeidsoppgaver, og som er sertifisert av:
+   - administrasjonen i et land som har ratifisert sjøsikkerhetskonvensjonen [(SOLAS)](traktat/1974-11-01-1)
+2. Vedrørende arbeidsutførelse: Personell som i henhold til regelkrav skal ha spesielle kvalifikasjoner for å utføre bestemte arbeidsoppgaver, og som er sertifisert av
 
-   - anerkjent klasseinstitusjon
+   - anerkjent klasseselskap
    - akkreditert sertifiseringsorgan, eller
    - annen offentlig eller privat institusjon som anerkjennes av Sjøfartsdirektoratet.
 
-> Endret ved [forskrifter 29 des 1998 nr. 1467](forskrift/1998-12-29-1467) (i kraft 1 jan 1999), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [14 mars 2008 nr. 305](forskrift/2008-03-14-305) (i kraft 24 mars 2008), [12 des 2008 nr. 1325](forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [18 jan 2011 nr. 56](forskrift/2011-01-18-56), [5 juli 2016 nr. 897](forskrift/2016-07-05-897), [27 mars 2023 nr. 459](forskrift/2023-03-27-459). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+11\.
+
+*Litium-ion-batteri:* Kabinetter som inneholder litium-ion-celler inkludert nødvendige varmevekslere og rørsystemer for kjøling, interne elektriske kretser og elektronikk.
+
+12\.
+
+*Batterisystem:* Batterisystemet i sin helhet inkludert litium-ion-batterier, omformer som kontrollerer lading og utlading av batterisystemet, og vanntanker og pumper til vannkjølesystemer.
+
+13\.
+
+*Batteristyringssystem (BMS):* System som overvåker og styrer batterienes ytelse for å sikre trygg og effektiv drift. Celleovervåking, balansering, estimering av ladetilstand (SoC) og batterihelse (SoH), temperaturstyring, kommunikasjon, feildeteksjon, diagnostikk og ladestyring er eksempler på funksjoner som utføres av et batteristyringssystem.
+
+14\.
+
+*SCH 160:* Refererer til Schedule 160, som er en standardisert betegnelse for rørtykkelse i henhold til standardene ASME B36.10M og ASME B36.19M.
+
+15\.
+
+*Inertgass:* Gass som ikke reagerer kjemisk med andre stoffer og som ikke støtter forbrenning. Inertgass brukes for å redusere oksygenkonsentrasjonen i et område slik at brann reduseres og eksplosjon ikke kan oppstå.
+
+> Endret ved [forskrifter 29 des 1998 nr. 1467](forskrift/1998-12-29-1467) (i kraft 1 jan 1999), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [14 mars 2008 nr. 305](forskrift/2008-03-14-305) (i kraft 24 mars 2008), [12 des 2008 nr. 1325](forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [18 jan 2011 nr. 56](forskrift/2011-01-18-56), [5 juli 2016 nr. 897](forskrift/2016-07-05-897), [27 mars 2023 nr. 459](forskrift/2023-03-27-459), [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ## § 2. Virkeområde
 
@@ -102,7 +111,7 @@ Denne forskrift gjelder for innretninger som er registrert eller skal registrere
 
 2\.
 
-Innretninger som er registrert i norsk skipsregister, kan, frem til neste sertifikatutstedelse, følge de krav som gjaldt ved siste sertifikatutstedelse.
+Innretninger som er registrert i norsk skipsregister, kan frem til neste sertifikatutstedelse følge de kravene som gjaldt ved siste sertifikatutstedelse. Kravene i § 6c gjelder likevel fra 1. januar 2027.
 
 3\.
 
@@ -112,7 +121,7 @@ For innretninger som for en lengre periode skal anvendes i eller bygges spesielt
 
 Rederiet skal foreta en samlet sikkerhetsvurdering og dokumentere at alternative løsninger som nevnt i nr. 3 ovenfor gir tilfredsstillende sikkerhet.
 
-> Endret ved [forskrifter 28 feb 1994 nr. 153](forskrift/1994-02-28-153), [11 okt 1996 nr. 980](forskrift/1996-10-11-980) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](forskrift/2004-06-28-1042). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 28 feb 1994 nr. 153](forskrift/1994-02-28-153), [11 okt 1996 nr. 980](forskrift/1996-10-11-980) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](forskrift/2004-06-28-1042), [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ## § 3. Plikter
 
@@ -128,17 +137,17 @@ Rederiet skal kunne dokumentere at forskriftens krav er oppfylt. På forespørse
 
 2\.
 
-For innretninger som bygges til klasse i en MOU-klasseinstitusjon, skal tegninger, spesifikasjoner, opplysninger mv. vedrørende de forhold (kontrollområder) som er delegert, innsendes til vedkommende MOU-klasseinstitusjon. Klasseinstitusjonen skal rapportere til Sjøfartsdirektoratet i samsvar med den overenskomst som er inngått.
+For innretninger som bygges til klasse i et MOU-klasseselskap, skal tegninger, spesifikasjoner, opplysninger mv. vedrørende de forhold (kontrollområder) som er delegert, innsendes til vedkommende MOU-klasseselskap. MOU-klasseselskapet skal rapportere til Sjøfartsdirektoratet i samsvar med den overenskomst som er inngått.
 
 3\.
 
-For innretninger som ikke har klasse i en MOU-klasseinstitusjon, skal rederiet kunne dokumentere en tilsvarende sikkerhetsstandard som for innretninger med slik klasse.
+For innretninger som ikke har klasse i et MOU-klasseselskap, skal rederiet kunne dokumentere en tilsvarende sikkerhetsstandard som for innretninger med slik klasse.
 
 4\.
 
 Rederiet skal kunne dokumentere at elektriske anlegg og områdeklassifisering (eksplosjonsfarlige områder) oppfyller gjeldene forskrifter om maritime elektriske anlegg fastsatt av Direktoratet for samfunnssikkerhet og beredskap.[^1] Dokumentasjonsinnholdet, omfanget, typen og tidspunktet for oversendelse bestemmes av Direktoratet for samfunnssikkerhet og beredskap som på forespørsel skal få direkte tilsendt den ønskede dokumentasjon.
 
-> Endret ved [forskrifter 18 feb 1997 nr. 142](forskrift/1997-02-18-142) (i kraft 1 jan 1998), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 18 feb 1997 nr. 142](forskrift/1997-02-18-142) (i kraft 1 jan 1998), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 1 Forskriften gjennomfører direktiv [89/336/EØF](eu/31989l0336) (EMC-direktiv) av 3. mai 1989 med endringsdirektiv [92/21/EØF](eu/31992*0021). EMC-direktivet gjelder for alle apparater på flyttbare innretninger som kan fremkalle elektromagnetiske forstyrrelser eller hvis funksjon kan bli påvirket av slike forstyrrelser. EMC-direktivet krever bl.a. CE-merking av alt slikt utstyr.
 
@@ -226,11 +235,25 @@ Generelt.
 
 1.1.
 
-Innretningen skal være slik konstruert at den kan tåle de vær- og vindforhold som kan forventes i de områder som innretningen skal operere. Innretningen skal være sterk nok til å motstå den ugunstigste kombinasjon som kan forekomme samtidig av maksimale stedlige miljøbelastninger og funksjonsbelastninger.
+Innretningen skal være slik konstruert at den kan tåle miljølastene som kan forventes i områdene der innretningen skal operere. Innretningen skal være sterk nok til å motstå den minst gunstige kombinasjonen som kan forekomme samtidig av maksimale miljø- og funksjonslaster.
 
 1.2.
 
-Ved dimensjonering av bærende konstruksjoner skal det som minimum benyttes samtidige miljølaster med årlig sannsynlighet på 10^-2 for bølger og vind og årlig sannsynlighet på 10^-1 for strøm. Som alternativ til lastkombinasjon med gitt sannsynlighet kan det brukes respons med samme sannsynlighet.
+Ved dimensjonering av bærende konstruksjoner skal det som minimum benyttes samtidige miljølaster med årlig sannsynlighet på 10^-2 for bølger og vind og årlig sannsynlighet på 10^-1 for strøm. Som alternativ til lastkombinasjon med gitt sannsynlighet kan det brukes respons med samme sannsynlighet. For oppjekkbare innretninger skal det i tillegg utføres beregninger for ulykkesgrensetilstander der miljølaster med årlig sannsynlighet for overskridelse skal kombineres i samsvar med tabellen under, men der last- og materialfaktorene er redusert til 1,0:
+
+| *Ulykkesgrensetilstander* |  | *Vind (a)* | *Bølger (b)* | *Strøm (c)* | *Vannstand (d)* |
+| --- | --- | --- | --- | --- | --- |
+|  | 1 | 10^-4 | 10^-2 | 10^-1 | MWL+S10^-4 |
+|  | 2 | 10^-2 | 10^-4 | 10^-1 | MWL+S10^-4 |
+| (a) Vind kan estimeres ved å tilpasse en treparametrisk Weibull-modell til én times hindcast-data fra ti meter over havflaten. Metoden beskrevet i NORSOK N-003 kan benyttes som veiledning.<br>(b) Dersom konturlinjetilnærming brukes, skal verste kombinasjon av signifikant bølgehøyde (Hs) og peakperiode (Tp) for gitt sannsynlighet brukes.<br>(c) For strøm skal én times middelverdi brukes.<br>(d) MWL = middelvannstand; MWL+S = middelvannstand, inkludert effekten fra stormflo med gitt sannsynlighet. |  |  |  |  |  |
+
+Materialfaktor for knekking av skallkonstruksjoner skal ta høyde for redusert slankhet, gitt av følgende tabell:
+
+| *Materialfaktor for knekking av skallkonstruksjoner for laster i henhold til grensetilstand 1 og 2.* |  |  |  |
+| --- | --- | --- | --- |
+| Konstruksjonstype | λ ≤ 0,5 | 0,5 < λ < 1,0 | λ ≥ 1,0 |
+| Skall med enkel kurvatur | 1,00 | (0,85 + 0,60 λ)/1,15 | 1,26 |
+| λ = redusert slankhetsparameter gitt av roten av (fy/fE)<br>fy = spesifisert minimum flytespenning<br>fE = spesifisert elastisk knekkspenning for aktuell knekkingsmodus |  |  |  |
 
 2\.
 
@@ -240,13 +263,13 @@ Beregninger.
 
 Det skal foretas en beregning av innretningen, herunder skrog, dekk, legger, opplagring for legger, løfte- og låsemekanisme for legger, dekkshus og andre hovedstyrkedeler.
 
-2.2.
+2.2
 
-Beregningene skal utføres etter de til enhver tid gjeldende designkriterier og beregningsmetoder fastsatt i reglene til MOU-klasseinstitusjon. Beregningene skal ivareta følgende:
+Beregningene skal utføres etter de til enhver tid gjeldende designkriterier og beregningsmetoder fastsatt i reglene til MOU-klasseselskap. Beregningene skal ivareta følgende:
 
 2.2.1.
 
-Beregningene skal utføres for aktuelle lastetilstander med den minst gunstige kombinasjonen av maksimale stedlige miljøbelastninger og funksjonsbelastninger.
+Beregningene skal utføres for aktuelle lastetilstander.
 
 2.2.2.
 
@@ -258,15 +281,15 @@ Løftemaskineriet for oppjekkbar innretning skal være slik dimensjonert at det 
 
 2.2.4.
 
-For nedsenkbar og oppjekkbar innretning skal det foretas en beregning som viser at innretningen har en sikkerhet på 1,5 mot kantring (forholdet mellom stabiliserende/kantrende moment). Ved beregning av det kantrende moment skal det tas hensyn til den mest ugunstige kombinasjon av stedlige miljøbelastninger og funksjonsbelastninger. Momentene skal beregnes om den høyest belastede kant av leggenes fundament.
+Oppjekkbare innretninger skal ha en sikkerhet på 1,5 mot kantring (forholdet mellom stabiliserende og kantrende moment) og i tillegg ha en sikkerhet på 1,0 mot kantring ved ulykkesgrensetilstander. Ved beregning av det kantrende moment skal det tas hensyn til den minst gunstige kombinasjon av miljølaster gitt i nr. 1.2 og funksjonslaster. Momentene skal beregnes om den høyest belastede kant av leggenes fundament.
 
-2.2.5.
+2.2.5
 
-Ved valg av stålmaterialer til skrog og legger skal det hvor nødvendig tas hensyn til de temperaturforhold som kan forekomme. I konstruksjoner utsatt for særlig påkjenning (f.eks. legger o.l.) skal det benyttes stål som har god motstandsdyktighet mot sprøbrudd og som er sertifisert av anerkjent klasseinstitusjon.
+Ved valg av stålmaterialer til skrog og legger skal det tas hensyn til de temperaturforhold som kan forekomme. I konstruksjoner utsatt for særlig påkjenning (f.eks. legger o.l.) skal det benyttes stål som har god motstandsdyktighet mot sprøbrudd og som er sertifisert av anerkjent klasseselskap.
 
 2.2.6.
 
-Hvor utmatning kan forekomme på grunn av varierende belastning skal dette tas hensyn til ved konstruksjon og beregningene.
+Hvor utmatting kan forekomme på grunn av varierende last, skal dette tas hensyn til ved konstruksjon og beregninger.
 
 2.2.7.
 
@@ -276,15 +299,15 @@ Vibrasjon forårsaket av vind, bølger, fremdriftsmaskineri o.l. og som kan før
 
 Innretningen skal være beregnet for de krefter som kan påregnes fra fendere og andre fortøyningspunkter.
 
-2.2.9.
+2.2.9
 
-Det skal foretas beregninger over den maksimums bølgehøyde og tilhørende bølgeperiode eller tilsvarende kriterier som innretningen er beregnet til å kunne tåle under nedjekking, korte (under 12 timer mellom steder hvor det er mulig og trygt å jekke opp innretningen) og lange slep, og under hvilke maksimumsforhold oppjekking senest må ta til for å unngå skade på innretningen. Det skal foretas tilsvarende beregninger for nedsenkbare og halvt nedsenkbare innretninger for å fastsette de maksimumsforhold innretningen kan slepes/forseiles under før nedsenking må foretas.
+Det skal gjennomføres beregninger av maksimal bølgehøyde og tilhørende bølgeperiode eller tilsvarende kriterier som innretningen er beregnet til å kunne tåle under nedjekking, korte (under 12 timer mellom steder hvor det er mulig og trygt å jekke opp innretningen) og lange slep, og under hvilke maksimumsforhold oppjekking senest må ta til for å unngå skade på innretningen. Det skal foretas tilsvarende beregninger for halvt nedsenkbare innretninger for å fastsette de maksimumsforhold innretningen kan slepes/forseiles under, før nedsenking må foretas.
 
-Praktiske opplysninger om de begrensninger disse beregninger fastsetter skal inntas i driftsinstruksen for bruk om bord. Hvor det er mulig i praksis å iverksette tiltak for å redusere fare for skade på innretningen under slep/forseiling, f.eks. ved å forandre hastigheten og/eller kurs, senking av legger o.l., skal praktiske opplysninger i denne forbindelse inntas i driftsinstruksen.
+Praktiske opplysninger om de begrensninger beregningene fastsetter, skal inntas i driftsinstruksen for bruk om bord. Hvor det er mulig i praksis å iverksette tiltak for å redusere fare for skade på innretningen under slep/forseiling, f.eks. ved å forandre hastigheten og/eller kurs, senking av legger o.l., skal praktiske opplysninger i denne forbindelse inntas i driftsinstruksen.
 
 2.2.10.
 
-Alle dekk for last skal beregnes for en bestemt maksimum dekksbelastning i tonn pr. m2 i tillegg til belastninger fra konstant statiske belastninger. Driftsinstruksen skal inneholde praktiske opplysninger om de maksimale tillatte dekksbelastninger.
+Alle dekk for last skal beregnes for en bestemt maksimal dekkslast i tonn per m2 i tillegg til laster fra konstante statiske laster. Driftsinstruksen skal inneholde praktiske opplysninger om maksimalt tillatte dekkslaster.
 
 3\.
 
@@ -338,13 +361,17 @@ Løftearrangement for oppjekkbare innretninger.
 
 5.1.
 
-Løftearrangementet på oppjekkbare innretninger skal være slik konstruert at den relative posisjon mellom legger og innretning kan kontrolleres selv ved brudd på krafttilførselen til jekkesystemet eller en av løfteinnretningene på en legg.
+Løftearrangementet skal arrangeres slik at en feil i hvilken som helst komponent ikke kan føre til utilsiktet nedsenking av innretningen.
 
 5.2.
 
-Løftearrangementet skal være slik dimensjonert at det er mulig å forhåndsbelaste (preload) hver av leggene med en belastning som er større enn den som vil opptre under alle vær- og driftsforhold i oppjekket tilstand.
+Løftearrangementet skal konstrueres slik at den relative posisjonen mellom legger og innretning kan opprettholdes på en sikker måte ved brudd på krafttilførselen til jekkesystemet (som for eksempel elektrisk, hydraulisk eller pneumatisk).
 
-5.3
+5.3.
+
+Løftearrangementet skal være slik dimensjonert at det er mulig å forhåndslaste (preload) hver av leggene med en last som er større enn den som vil opptre under alle vær- og driftsforhold i oppjekket tilstand.
+
+5.4
 
 Oppjekkbare innretninger skal ha spudcans som er passende for bunnforholdene på lokasjonen.
 
@@ -366,7 +393,7 @@ Innretningens overbygg og fastmonterte utstyr skal være konstruert og festet sl
 
 Innretningen skal være slik konstruert at alt utstyr som kan blokkere rømningsveier, eller bety fare for de ombordværende ved forskyving eller krengning, kan sikres på en forsvarlig måte for å tåle minimum ovennevnte krengevinkel.
 
-> Endret ved [forskrifter 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018), [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 1 Se [forskrift av 20. desember 1991 nr. 878](forskrift/1991-12-20-878) om stabilitet, vanntett oppdeling og vanntette/værtette lukningsmidler på flyttbare innretninger.
 
@@ -384,24 +411,125 @@ Elektriske anlegg og utstyr skal være i samsvar med gjeldende forskrifter for m
 
 1\.
 
-Maskineri, tilhørende systemer og enkeltkomponenter skal være i samsvar med MOU-klasseinstitusjonens regler for flyttbare innretninger. Dette omfatter:
+Maskineri, tilhørende systemer og enkeltkomponenter skal være i samsvar med et MOU-klasseselskaps regler for flyttbare innretninger. Dette omfatter
 
-- Maskiner, tilhørende systemer og enkeltkomponenter generelt.
-- Hoved- og hjelpemaskineri.
-- Framdriftsmaskineri og styrearrangement.
-- Kjeler, trykkbeholdere, oljefyrte installasjoner og forbrenningsovner.
-- Pumper og rørinstallasjoner i forbindelse med innretningens maskinsystemer og skrog.
-- Ventilasjon av maskinrom med forbrenningsmotorer.
+- maskiner, tilhørende systemer og enkeltkomponenter generelt
+- hoved- og hjelpemaskineri
+- framdriftsmaskineri og styrearrangement
+- kjeler, trykkbeholdere, oljefyrte installasjoner og forbrenningsovner
+- pumper og rørinstallasjoner i forbindelse med innretningens maskinsystemer og skrog
+- ventilasjon av maskinrom med forbrenningsmotorer.
 
 2\.
 
-Installasjon av maskineri i eksplosjonsfarlig område skal være i samsvar med avsnitt 6.7 i MODU-koden (1989).
+Installasjon av maskineri i eksplosjonsfarlig område skal være i samsvar med avsnitt 6.7 i MODU-koden (2009).
 
-> Tilføyd ved [forskrift 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+3\.
+
+Kravene i denne paragrafen gjelder ikke for batterisystemer og elektrokjemiske kondensatorsystemer med 20 kWh eller mer per rom.
+
+> Tilføyd ved [forskrift 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), endret ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ## § 6c. Batterisystemer og elektrokjemiske kondensatorsystemer
 
-> **Tilføyes** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+1\.
+
+Batterisystemer og elektrokjemiske kondensatorsystemer med 20 kWh eller mer per rom skal være utformet, konstruert, sertifisert, installert og testet i samsvar med et MOU-klasseselskaps regler for batterisystem. I tillegg må de oppfylle kravene i punktene 2 til 12 i denne paragrafen og [§ 6a](forskrift/1987-09-04-856/§6a). For flyttbare innretninger som har installert batterisystemer eller elektrokjemiske kondensatorsystemer før 1. januar 2027, gjelder kravene i denne paragrafen ved installasjon av nytt system eller ved vesentlig ombygging eller endring av eksisterende system. Utskifting av celler, moduler eller tilsvarende komponenter som del av ordinært eller planlagt vedlikehold, herunder utskifting ved endt levetid, utløser ikke krav om full oppgradering etter denne paragrafen når systemets funksjon, kapasitet, batterikjemi og grunnleggende sikkerhetsdesign ikke endres vesentlig.
+
+2\.
+
+Litium-ion-celler skal lagres i lukkede moduler eller kabinetter med integrert avgasskanal som hindrer at flammer og detekterbare gasser sprer seg til batterirommet dersom feil oppstår internt i én celle med tilhørende konsekvens i henhold til design. Avgasskanalen skal
+
+1. være utformet slik at vann i kanalene ikke skader batteriene
+2. være utformet slik at hydrokarbongass fra eksterne utslipp ikke kommer i kontakt med tennkilder i batteriene
+3. ha gasstette stålkanaler med minst 3 mm tykkelse fra batterirommet til plassering av utløp og innløp. Tykkelsen på stålkanalene kan reduseres dersom disse plasseres i batterirommets utløpsventilasjon. I gjennomføringen fra batterirommet skal det installeres et gasstett tilbakeslagsspjeld.
+4. ikke føres gjennom boligkvarter, arbeidsrom eller kontrollstasjoner
+5. lede avgass til områder hvor personell ikke eksponeres for giftige gasser og være i sikker avstand fra andre ventilasjonsinntak
+6. ha utløp, og eventuelt innløp, som er plassert over grenser for krav til værtette lukningsmidler, jf. [forskrift 20. desember 1991 nr. 878 om stabilitet, vanntett oppdeling og vanntette/værtette lukningsmidler på flyttbare innretninger § 18 tredje ledd bokstav b](forskrift/1991-12-20-878/§18/ledd/3/bokstav/b)
+7. hvis systemet har innløp, være utstyrt med gasstette tilbakeslagsspjeld som skiller kanalene fra utløpsdelen. Innløpet skal ikke plasseres i eksplosjonsfarlig område
+8. ha rist med åpninger på 13 mm eller mindre på innløp og utløp.
+
+3\.
+
+Litium-ion-batteri skal installeres i egne dedikerte batterirom. BMS kan også installeres i batterirommet. Batterirom skal
+
+1. være plassert og utformet slik at konsekvensene av en ulykkeshendelse i batteriene eller tilstøtende rom er innenfor akseptkriteriene i [forskrift 22. desember 1993 nr. 1239 om risikoanalyse for flyttbare innretninger](forskrift/1993-12-22-1239). Rommet skal ikke være plassert
+
+   1. i skadeområdet, jf. [stabilitetsforskriften §§ 25](forskrift/1991-12-20-878/§25), [26](forskrift/1991-12-20-878/§26) og [27](forskrift/1991-12-20-878/§27)
+   2. inntil det ytre skallet av oppdriftsgivende volum, med mindre den vanntette integriteten er dimensjonert for å tåle det maksimale eksplosjonstrykket
+2. ha skott, dekk og dører dimensjonert med minimum statisk designtrykk på 20 kPa og være gasstette mot tilstøtende rom. Dimensjoneringen skal baseres på trykk inne i batterirommet
+3. ha selvlukkende dører som utløser alarm i kontinuerlig bemannet kontrollrom dersom faller ikke har fått inngrep i sluttstykket på dørkarmen innen 120 sekunder. Døren skal ikke ha en gasslekkasjerate over 0,5 [m3/(m2·t)] ved 50 Pa differansetrykk. Det skal ikke være direkte adkomst til batterirom fra rom i boligkvarter, arbeidsrom eller kontrollstasjoner
+4. være brannisolert med brannklasse A-60 i skott og dekk. I tilfeller hvor batterirom grenser mot tomrom, kofferdam eller vanntanker som utgjør en del av innretningens konstruksjon, kan brannisoleringen reduseres til brannklasse A-0 på disse grenseflatene.
+5. ha et dedikert dreneringssystem utformet for eksplosjonsfarlige områder, med avløp i alle hjørner som tar unna vann fra slokkesystemet. Dersom relevant ut fra arrangementet på dreneringssystemet skal det kunne styres fra kontinuerlig bemannet kontrollrom og lokalt i nærheten av aktiveringsventiler for faste ferskvannsbaserte brannslukkingssystem. Utstyr nærmere enn 1,5 meter fra dreneringstankens avlufting skal være sertifisert for eksplosjonsfarlig område sone 2. Temperaturklasse og gassgruppe for utstyret skal minimum være T2 og IIC. Dreneringstankens avlufting skal være slik plassert at personell ikke utsettes for giftige gasser
+6. ikke ha rørsystemer installert som ikke tilhører batterisystemet. Drenering fra rom rett over batterirom er tillatt hvis drenering og tilhørende rør er helsveist, korrosjonsbeskyttet, selvdrenerende og i samsvar med SCH160
+7. ikke ha brannhydranter
+8. ikke inneholde gjennomgående ventilasjonskanaler til andre rom
+9. være tilrettelagt for sikker utlufting av brennbar gass ved hjelp av inertgass etter ulykkeshendelser som omfatter batterisystemet.
+
+4\.
+
+Batterirommet skal ha et gassdeteksjonssystem som oppdager farlige gasser fra litium-ion-batterier. Det skal i tillegg installeres detektorer i avtrekkskanaler fra batterirom. Gassdeteksjonssystemet skal være utformet i samsvar med [forskrift 31. januar 1984 nr. 227 om sikringstiltak mot brann og eksplosjon på flyttbare innretninger § 25](forskrift/1984-01-31-227/§25), men tilpasset relevante gasser fra et litium-ion-batteri. Som minimum skal karbonmonoksid (CO) og hydrogen (H2) kunne overvåkes.
+
+5\.
+
+Alt utstyr i den øvre delen av batterirommet fra taket og ned til 0,4 meter under den nederste isolerte del av taket skal være sertifisert for bruk i eksplosjonsfarlig område sone 2. Temperaturklasse og gassgruppe for utstyret skal som minimum være T2 og IIC. Alt utstyr i resten av rommet, med unntak av litium-ion-batteri og BMS, skal enten være tilsvarende eksplosjonssikret eller automatisk kobles ut ved gassdeteksjon i batterirommet, forutsatt at utstyret ikke er sikkerhetskritisk.
+
+6\.
+
+Batterirom skal være utstyrt med et IR-kamerasystem (CCTV) som dekker hele rommet. Kamerasystemet skal kunne overvåkes fra kontinuerlig bemannet kontrollrom. Kamerasystemet skal automatisk vise bilde fra batterirommet ved feilalarmer fra BMS, høy romtemperatur, branndeteksjon eller gassdeteksjon. Kameraovervåkning skal varsles med skilting på utsiden av batterirommet.
+
+7\.
+
+Batterirommet skal være utstyrt med følgende brannslokkingsanlegg:
+
+1. fast ferskvannsbasert brannslokkingsanlegg
+
+   1. som oppfyller kravene i [forskrift 31. januar 1984 nr. 227 om sikringstiltak mot brann og eksplosjon på flyttbare innretninger § 10](forskrift/1984-01-31-227/§10)
+   2. som har tilstrekkelig med ferskvann tilgjengelig for minimum fem timers kontinuerlig drift. Dersom anlegget er avhengig av etterfylling fra en tank som også forsyner andre systemer, skal det installeres lavnivåalarm på tanken for å sikre vannreserver til minimum driftstid. Det skal arrangeres alarm i kontinuerlig bemannet kontrollrom før systemet kobles over på saltvann
+2. inertgasslokkingsanlegg
+
+   1. som oppfyller kravene i [forskrift 31. januar 1984 nr. 227 om sikringstiltak mot brann og eksplosjon på flyttbare innretninger § 10 nr. 2](forskrift/1984-01-31-227/§10/nummer/2)
+   2. som er arrangert til å kunne utløse to skudd med fullstendig designkapasitet i uavhengige flasker
+   3. hvor første skudd skal utløses automatisk ved brann- eller gassdeteksjon fra to detektorer
+   4. som er sikret mot oppbygging av statisk elektrisitet i dysene under utløsning
+   5. hvor automatisk utløsning skal kunne deaktiveres, og et tydelig varsellys i et kontinuerlig bemannet kontrollrom skal vise når systemet er deaktivert
+   6. der den sekundære utløsningen skal utløses manuelt ved bekreftet gass eller røykdannelse i rommet så snart rommet er bekreftet evakuert og dører stengt. Den sekundære utløsningen skal være arrangert for kontrollert etterfylling og kunne styres fra bemannet kontrollrom.
+
+8\.
+
+Ventilasjonsanlegg til batterirom skal
+
+1. være adskilt fra øvrige ventilasjonsanlegg og opprettholde miljøforhold som ikke er skadelige for batteriet
+2. være utformet slik at lokal akkumulering av gass forhindres
+3. være sertifisert for eksplosjonsfarlig område sone 2. Dette gjelder også for utstyr som plasseres inntil 4,0 meter utenfor utløp. Temperaturklasse og gassgruppe for utstyret skal minimum være T2 og IIC
+4. automatisk stenges gasstett ved deteksjon av gass eller røyk i ventilasjonsanlegget eller batterirom. Trykkoppbygning fra både utløsning av gasslokkeanlegg og gassproduksjon fra batterisystemet skal ledes i avtrekkskanaler gjennom trykkavlastningsspjeld, slik at overtrykket i rommet ikke overstiger 50 Pa
+5. kunne stenges manuelt utenfor batterirommet og fra bemannet kontrollrom
+6. ikke ha innløp i eksplosjonsfarlig område og lede avtrekksluft til områder hvor personell ikke kan eksponeres for giftige gasser
+7. ha innløp og utløp som er beskyttet mot vanninntrenging og som er plassert tilstrekkelig høyt til at det ikke blir krav om værtette lukningsmidler, jf. [§ 18 tredje ledd bokstav b i stabilitetsforskriften](forskrift/1991-12-20-878/§18/ledd/3/bokstav/b)
+8. ha gasstette ventilasjonskanaler
+
+   1. som ikke føres gjennom boligkvarteret, arbeidsrom og kontrollstasjoner
+   2. i stål, med tykkelse på minst 3 mm for kanaler med diameter eller vidde på inntil 300 mm og minst 5 mm for kanaler med diameter eller vidde som er 760 mm eller større. For kanalstørrelser på 300–760 mm skal tykkelsen interpoleres
+   3. som er arrangert slik at kondens eller vanninntrengning fra skade på kanalene ikke kan nå litium-ion-batteriet
+   4. med rist som har åpninger på 13 mm eller mindre på utvendige innløp og utløp.
+
+9\.
+
+Det skal være utarbeidet en prosedyre for sikker utlufting av batterirom ved bruk av inertgass etter ulykkeshendelser som omfatter batterisystemet.
+
+10\.
+
+Andre systemer enn litium-ion-batteri og BMS, som samlet inngår i batterisystemet, skal ikke plasseres i batterirommet.
+
+11\.
+
+Lys- og lydalarmer skal være installert i batterirom og i tilstøtende rom. Disse skal automatisk aktiveres ved brann- eller gassdeteksjon i batterirommet.
+
+12\.
+
+Fra et kontinuerlig bemannet kontrollrom skal det være mulig å overvåke romtemperatur, fuktighet og status for ventilasjonsanlegg til batterirom. Dersom det finnes ventilasjonsvifter for de integrerte avgasskanalene, skal også status for disse viftene kunne overvåkes. Det skal gis alarm i kontinuerlig bemannet kontrollrom ved høy temperatur i batterirom, ved feil i ventilasjonsanlegg til batterirom og ved feil i ventilasjonsvifter til de integrerte avgasskanalene. Overvåkings- og alarmsystemene skal være uavhengige av batterisystemet.
+
+> Tilføyd ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ## § 7. Operasjon i områder med temperaturer vesentlig lavere enn 0°C
 
@@ -478,11 +606,11 @@ Det skal utarbeides operasjonsinstrukser for tiltak som er nødvendige for forsv
 
 ## § 8. (Opphevet)
 
-> Opphevet ved [forskrift 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sep 1999.)
+> Opphevet ved [forskrift 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sep 1999).
 
 ## § 9. (Opphevet)
 
-> Opphevet ved [forskrift 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sep 1999.)
+> Opphevet ved [forskrift 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sep 1999).
 
 ## § 10. Dekkets avstand til vannflaten
 
@@ -506,19 +634,13 @@ Dersom innretningen er beregnet til å kunne pumpe ut ballast i dårlig vær for
 
 Det skal ved hjelp av modellforsøk eller beregninger bevises at innretningens neddykking og bevegelseskarakteristikk er sikker i alle aktuelle bølgespektra opp til bølgehøyde som er 10 % større enn den maksimum bølgehøyde innretningen styrkemessig er konstruert for. Dersom innretning med overbygg og dekkshus ikke er beregnet for påkjenninger av bølger, skal det være en klaring på 1,5 m mellom underkant av nederste dekk og høyeste bølgetopp.
 
-1.2
+1.2.
 
 Oppjekkbare innretninger.
 
-I oppjekket tilstand skal avstanden mellom underste dekk og høyeste bølgetopp være positiv ved høyeste bølge med en årlig sannsynlighet på 10^-4 med sesongjustering. Utregningen av høyeste beregningsbølge skal baseres på maksimal vannstand. Miljøeffektene skal kombineres i henhold til tabellen under:
+I oppjekket tilstand skal avstanden mellom underkant av skroget og høyeste bølgetopp være positiv ved miljøforhold gitt av ulykkesgrensetilstand 2, i tabellen i [§ 6 nr. 1.2](forskrift/1987-09-04-856/§6/nummer/1).
 
-|  | *Vind* | *Bølger* | *Strøm* | *Vannstand*[^\*] |
-| --- | --- | --- | --- | --- |
-| Kombinering av miljøeffekter iht. [§ 10](forskrift/1987-09-04-856/§10).1.2.<br>(Returperiode). | 10^-4 | 10^-4 | 10^-1 | 10^-2 |
-
-\* Maksimal vannstand (maks stormflo og høyeste astronomiske tidevann).
-
-> Endret ved [forskrifter 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018), [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 1 [Forskrift av 20. desember 1991 nr. 878](forskrift/1991-12-20-878) om stabilitet, vanntett oppdeling og vanntette/værtette lukningsmidler på flyttbare innretninger.
 
@@ -550,7 +672,7 @@ Nødkraftforsyningens kapasitet skal være tilstrekkelig for samtidig drift av f
 - Ett brannpumpesystem samt styring av fjernopererte ventiler.
 - En hvilken som helst av ballastpumpene med kontroll- og ventilsystem som kreves tilknyttet nødkraftkilde.
 - Dykkerutstyr, herunder heis for dykkerklokke som er avhengig av elektrisk kraft og som ikke har egen nødkraftkilde.
-- Kantbelysning av helikopterdekket.
+- Flombelysning, statuslys og kantbelysning av helikopterdekket, belysning av vindpølse og tilhørende hinderlys.
 - Ladeinnretninger for batteriinstallasjoner som tjener som nødkraftkilde.
 - Høytrykkskompressor for fylling av trykkluftflasker til røykdykkerutstyret.
 - Andre forbrukere enn nevnt ovenfor, dersom disse er ansett som nødvendige i en nødsituasjon.
@@ -609,17 +731,25 @@ Startarrangement.
 
 12\.
 
-Nødkraftkilder skal ved installasjon og senere hvert 2. år prøvekjøres i minst 4 timer ved den største belastning som kraftkilden kan få om bord.
+Dersom nødkraftkilden er en generator, skal denne kunne starte og koble seg automatisk til nødtavlen ved feil på den elektriske hovedkraftkilden. Dette skal skje så raskt og sikkert som mulig, senest innen 45 sekunder.
 
 13\.
 
-Det skal øves på start av nødgenerator hver sjette måned. Øvelsen skal omfatte belastning av forbrukere, jf. nr. 3. Belastningen skal tilpasses driften.
+Når generator brukes som nødkraftkilde, skal det være installert en overgangskilde for elektrisk kraft. Overgangskilden skal bestå av akkumulatorbatterier og kunne levere elektrisk kraft i minst 30 minutter uten opplading og uten at spenningen faller under forbrukernes nedre operasjonelle spenningsgrense. Rederiets risikoanalyser, beskrevet i [forskrift 22. desember 1993 nr. 1239 om risikoanalyse for flyttbare innretninger §§ 15](forskrift/1993-12-22-1239/§15) og [16](forskrift/1993-12-22-1239/§16), skal angi hvilke forbrukere som skal forsynes av overgangskilden.
 
 14\.
 
+Nødkraftkilder skal ved installasjon og senere hvert 2. år prøvekjøres i minst 4 timer ved den største belastning som kraftkilden kan få om bord.
+
+15\.
+
+Det skal øves på start av nødgenerator hver sjette måned. Øvelsen skal omfatte belastning av forbrukere, jf. nr. 3. Belastningen skal tilpasses driften.
+
+16\.
+
 Simulert autostart skal gjennomføres minst én gang hver måned.
 
-> Endret ved [forskrifter 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](forskrift/2004-06-28-1042), [19 jan 2016 nr. 37](forskrift/2016-01-19-37) (i kraft 1 feb 2016), [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1042](forskrift/2004-06-28-1042), [19 jan 2016 nr. 37](forskrift/2016-01-19-37) (i kraft 1 feb 2016), [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372), [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 1 [Forskrift av 20. desember 1991 nr. 878](forskrift/1991-12-20-878) om stabilitet, vanntett oppdeling og vanntette/værtette lukningsmidler på flyttbare innretninger.
 
@@ -669,7 +799,7 @@ Batteridrevne transportable lamper skal være plassert lett tilgjengelig i kontr
 
 1\.
 
-Innretningen skal merkes med innretningens og rettighetshaverens navn. Merkingen skal foretas på en slik måte at identifisering lett kan finne sted så vel fra fartøy som fra luftfartøy. Merkingen skal være lett synlig både i dagslys og i mørke. Bokstaver og tall skal være av minst 1 meters høyde.
+Innretningen skal merkes med innretningens navn. Merkingen skal gjøres slik at den enkelt kan identifiseres både fra fartøy og luftfartøy. Merkingen skal være lett synlig både i dagslys og i mørke. Bokstaver og tall skal være minst 1 meter høye.
 
 2\.
 
@@ -677,15 +807,11 @@ Innretningen skal være utstyrt med:
 
 2.1.
 
-En eller flere lanterner med hvitt lys plassert slik at minst en lanterne kan bli sett fra hvilken som helst retning. Lanternene skal ikke anbringes høyere enn 30 meter og minimum 12 meter over havflaten. Lanternene skal en mørk natt med god sikt være synlig minst 15 nautiske mil. Det skal være anordnet et reservesystem med en nominell lysvidde på minst 10 nautiske mil. Lanternene skal gi karakteren morsebokstaven U hvert 15 sekund. Linsene i lanternene må være konstruert slik at lyset, foruten å bli sett på den ovenfor nevnte avstand, også kan bli sett i nærheten av innretningen.
+Én eller flere lanterner med hvitt lys plassert slik at minst én er synlig fra alle retninger. Lanternene skal være plassert mellom 6 og 30 meter over havflaten. Hvis dette ikke er mulig, kan de plasseres høyere, men så nært 30 meter som mulig. Lanternene skal en mørk natt med god sikt være synlige på minst 15 nautiske mil. Det skal også være et reservesystem med en nominell lysvidde på minst 10 nautiske mil. Lanternene skal gi morsebokstaven U hvert 15. sekund. Linsene i lanternene skal være konstruert slik at lyset, foruten å bli sett fra nevnte avstand, også er synlig i nærheten av innretningen.
 
 2.2.
 
-Ett eller flere synkroniserte apparater for lydsignaler, konstruert og anbrakt slik at lyden kan høres i alle retninger. Apparatene skal i stille vær kunne høres minst 2 nautiske mil. Karakteren av tåkesignalet skal være morsebokstaven U hvert 30 sekund. Lydsignalet skal være i drift når sikten er mindre enn 2 nautiske mil.
-
-2.3.
-
-Egen batterikraftkilde med kontinuerlig oppladning med kapasitet for 4 døgns kontinuerlig drift av reserve U-lys og lydsystemet slik nevnt i nr. 2.1 og 2.2. Omkopling av batterikraftkilden skal skje automatisk. De nevnte lys- og lydsystemer skal være av en slik beskaffenhet at de fungerer uten tilsyn i tilfelle av at innretningen evakueres.
+Egen batterikraftkilde som lades kontinuerlig og kan drive reserve-U-lyssystemet som nevnt i nr. 2.1 i minst fire døgn. Omkobling av batterikraftkilden skal skje automatisk. De nevnte lyssystemene skal fungere uten tilsyn hvis innretningen evakueres.
 
 3\.
 
@@ -693,9 +819,9 @@ Innretningen skal være utstyrt med lanterner i samsvar med de internasjonale sj
 
 4\.
 
-Utstyr som er nevnt i nr. 2.1 og 2.2, skal være sertifisert. Utstyr som nevnt i nr. 3 skal være typegodkjent av teknisk kontrollorgan og merket i henhold til [forskrift 30. august 2016 nr. 1042](forskrift/2016-08-30-1042) om skipsutstyr.
+Utstyr som er nevnt i nr. 2.1, skal være sertifisert. Utstyr som er nevnt i nr. 3, skal være typegodkjent av teknisk kontrollorgan og merket i henhold til [forskrift 30. august 2016 nr. 1042 om skipsutstyr](forskrift/2016-08-30-1042).
 
-> Endret ved [forskrifter 11 okt 1996 nr. 980](forskrift/1996-10-11-980) (i kraft 1 juli 1997), [28 jan 1997 nr. 122](forskrift/1997-01-28-122) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [12 des 2008 nr. 1325](forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [5 sep 2014 nr. 1158](forskrift/2014-09-05-1158) (i kraft 15 sep 2014), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018), [20 des 2017 nr. 2379](forskrift/2017-12-20-2379) (i kraft 1 jan 2018). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 11 okt 1996 nr. 980](forskrift/1996-10-11-980) (i kraft 1 juli 1997), [28 jan 1997 nr. 122](forskrift/1997-01-28-122) (i kraft 1 juli 1997), [2 mars 1999 nr. 402](forskrift/1999-03-02-402) (i kraft 1 sept 1999), [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [12 des 2008 nr. 1325](forskrift/2008-12-12-1325) (i kraft 1 jan 2009), [5 sep 2014 nr. 1158](forskrift/2014-09-05-1158) (i kraft 15 sep 2014), [19 des 2017 nr. 2322](forskrift/2017-12-19-2322) (i kraft 1 jan 2018), [20 des 2017 nr. 2379](forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ## § 14. Faste atkomstmidler, leidere, trapper, rekkverk etc. utenfor innredning
 
@@ -967,9 +1093,9 @@ Bærbart elektrisk utstyr (lykter, VHF-utstyr og lignende) som skal brukes utenf
 
 Spesialcontainere (se § 1) som tas om bord skal minst oppfylle følgende krav:
 
-1.1.
+1.1
 
-De skal være bygget av stål eller annnet likeverdig materiale m.h.t. styrke og brannmotstand. Containere med løftearrangement skal være styrkemessig beregnet for belastninger som kan oppstå ved håndtering offshore. De dynamiske tilleggsbelastninger kan alternativt tas hensyn til ved å benytte standard containere med tilsvarende redusert arbeidsbelastning (redusert lasteutnyttelse).
+De skal være bygget av stål eller annet likeverdig materiale mht. styrke og brannmotstand. Containere med løftearrangement skal være styrkemessig beregnet for laster som kan oppstå ved håndtering offshore. De dynamiske tilleggslastene kan alternativt tas hensyn til ved å benytte standardcontainere med tilsvarende redusert arbeidsbelastning (redusert lasteutnyttelse).
 
 1.2.
 
@@ -1019,7 +1145,7 @@ Containere med lengde over 6.5 m, skal ha minst 2 utganger hvorav den ene kan v�
 
 For containere hvor personer normalt ikke oppholder seg, gjelder bestemmelsene nevnt ovenfor under nr. 1.1, 1.2, 1.3. (hva angår automatisk brannoppdagelsessystem), 1.5, 1.8, 1.9, 1.10 og 1.11.
 
-> Endret ved [forskrift 11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+> Endret ved forskrifter [11 april 2003 nr. 496](forskrift/2003-04-11-496) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046), [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 1 Jf. forskrift av 31. januar 1984 nr. 227 om sikringstiltak mot brann og eksplosjon på flyttbare innretninger, kapittel IV.
 
