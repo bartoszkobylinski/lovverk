@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Barne- og familiedepartementet"
 date_in_force: "2022-07-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-25"
-xml_hash: "9b103fd9d8e4f7a267ac72b9f455b55b3ad237d4f6a256fb4c9f8dcffe587212"
+xml_hash: "6b648635d839dabc44e23a5a261cc495e0f214a102eca6e90d776bef3c8035b7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -91,9 +91,9 @@ Kredittopplysninger kan innhentes fra følgende kilder:
 7. den registrerte selv,
 8. register over kredittsperrer, jf. [§ 16](lov/2019-12-20-109/§16).
 
-Opplysninger om konkurs, akkord og gjeldsforhandlinger kan bare hentes fra Brønnøysundregistrene og Norsk lysingsblad.
+Opplysninger om konkurs, rekonstruksjonsforhandling og gjeldsforhandlinger kan bare hentes fra Brønnøysundregistrene og Norsk lysingsblad.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 10. Inkassoopplysninger
 
