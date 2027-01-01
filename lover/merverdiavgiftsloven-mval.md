@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2010-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-07-01"
-xml_hash: "33c48911f33fb766afa374b2751459abd7bc1ded9b11c3c55647afe3c2bb76dd"
+xml_hash: "95d1169f60d1ddfdd2bfc5fc87687fbb11070ab51c264aff0de73d7320308ef9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -414,7 +414,7 @@ Uttak av varer og tjenester fra offentlige virksomheter som hver for seg eller i
 
 (4) Skjer leveringen av elektroniske kommunikasjonstjenester gjennom en fast terminal i merverdiavgiftsområdet, skal det beregnes merverdiavgift selv om mottakeren ikke er hjemmehørende i merverdiavgiftsområdet. Skjer leveringen gjennom fast terminal utenfor merverdiavgiftsområdet, skal det ikke beregnes merverdiavgift selv om mottakeren er hjemmehørende i merverdiavgiftsområdet.
 
-> Endret ved lover [10 des 2010 nr. 71](lov/2010-12-10-71) (ikr. 1 juli 2011) som endret ved [lov 24 juni 2011 nr. 27](lov/2011-06-24-27), [20 des 2022 nr. 108](lov/2022-12-20-108) (i kraft 1 jan 2023), [22 des 2025 nr. 121](lov/2025-12-22-121) (i kraft 1 juli 2026, endring endret ved lov [23 juni 2026 nr. 70](lov/2026-06-23-70)).
+> Endret ved lover [10 des 2010 nr. 71](lov/2010-12-10-71) (ikr. 1 juli 2011, endring endret ved [lov 24 juni 2011 nr. 27](lov/2011-06-24-27)), [20 des 2022 nr. 108](lov/2022-12-20-108) (i kraft 1 jan 2023), [22 des 2025 nr. 121](lov/2025-12-22-121) (i kraft 1 juli 2026, endring endret ved lov [23 juni 2026 nr. 70](lov/2026-06-23-70)).
 
 ### IV Dispensasjon
 
@@ -696,21 +696,21 @@ Det skal beregnes merverdiavgift med redusert sats ved omsetning, uttak og formi
 
 ### § 6-7. Kjøretøy som omfattes av Stortingets vedtak om omregistreringsavgift
 
-(1) Omsetning av kjøretøy som omfattes av Stortingets vedtak om omregistreringsavgift, er fritatt for merverdiavgift dersom kjøretøyet har vært registrert her i landet. Fritaket omfatter også kjøretøy som nevnt i vedtaket § 1 avgiftsgruppe c og som har tillatt totalvekt på 7 500 kg eller mer.
+(1) Omsetning av kjøretøy som omfattes av Stortingets vedtak om omregistreringsavgift, er fritatt for merverdiavgift dersom kjøretøyet har vært registrert her i landet. Fritaket omfatter også lastebiler, trekkbiler, varebiler, kombinerte biler, campingbiler, beltebiler og busser som har tillatt totalvekt på 7 500 kg eller mer.
 
 (2) Departementet kan gi forskrift om at fritaket i første ledd omfatter andre varer enn selve kjøretøyet og arbeid som utføres på kjøretøyet.
 
-> Endret ved lover [20 juni 2014 nr. 36](lov/2014-06-20-36), [13 des 2013 nr. 128](lov/2013-12-13-128) (ikr. 1 juli 2015 iflg. [res. 12 juni 2015 nr. 648](forskrift/2015-06-12-648)), [18 des 2015 nr. 118](lov/2015-12-18-118) (ikr. 1 mars 2016 iflg. [res. 19 feb 2016 nr. 164](forskrift/2016-02-19-164), tidligere § 6-6), [23 juni 2020 nr. 107](lov/2020-06-23-107), [20 des 2022 nr. 108](lov/2022-12-20-108) (i kraft 1 jan 2023, se endringsloven [del II](lov/2022-12-20-108/kapII) for overgangsregler). **Endres** ved lov [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
+> Endret ved lover [20 juni 2014 nr. 36](lov/2014-06-20-36), [13 des 2013 nr. 128](lov/2013-12-13-128) (ikr. 1 juli 2015 iflg. [res. 12 juni 2015 nr. 648](forskrift/2015-06-12-648)), [18 des 2015 nr. 118](lov/2015-12-18-118) (ikr. 1 mars 2016 iflg. [res. 19 feb 2016 nr. 164](forskrift/2016-02-19-164), tidligere § 6-6), [23 juni 2020 nr. 107](lov/2020-06-23-107), [20 des 2022 nr. 108](lov/2022-12-20-108) (i kraft 1 jan 2023, se endringsloven [del II](lov/2022-12-20-108/kapII) for overgangsregler), [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
 
 ### § 6-8. Kjøretøy som bare bruker elektrisitet til framdrift
 
-(1) Omsetning av personkjøretøy som bare bruker elektrisitet til framdrift, og hvor elektrisiteten leveres fra batteripakke som kan lades fra ekstern strømkilde, er fritatt for merverdiavgift for vederlag til og med 300 000 kroner.
+(1) Omsetning av personkjøretøy som bare bruker elektrisitet til framdrift, og hvor elektrisiteten leveres fra batteripakke som kan lades fra ekstern strømkilde, er fritatt for merverdiavgift for vederlag til og med 150 000 kroner.
 
-(2) Leasing av personkjøretøy som bare bruker elektrisitet til framdrift, og hvor elektrisiteten leveres fra batteripakke som kan lades fra ekstern strømkilde, er fritatt for merverdiavgift dersom leasingvirksomhetens kostpris for det leasede personkjøretøyet er 300 000 kroner eller lavere. Dersom kostprisen er høyere, skal det beregnes merverdiavgift av leien multiplisert med kostpris som overstiger 300 000 kroner dividert med kostpris. Med leasing menes utleie av personkjøretøy hvor leieperioden etter skriftlig avtale er minst 30 dager.
+(2) Leasing av personkjøretøy som bare bruker elektrisitet til framdrift, og hvor elektrisiteten leveres fra batteripakke som kan lades fra ekstern strømkilde, er fritatt for merverdiavgift dersom leasingvirksomhetens kostpris for det leasede personkjøretøyet er 150 000 kroner eller lavere. Dersom kostprisen er høyere, skal det beregnes merverdiavgift av leien multiplisert med kostpris som overstiger 150 000 kroner dividert med kostpris. Med leasing menes utleie av personkjøretøy hvor leieperioden etter skriftlig avtale er minst 30 dager.
 
 (3) Departementet kan gi forskrift om hvilke kjøretøy som omfattes av første og andre ledd.
 
-> Opphevet ved [lov 7 des 2012 nr. 78](lov/2012-12-07-78) (ikr. 1 jan 2013), tilføyd ved lov [20 des 2022 nr. 108](lov/2022-12-20-108) (i kraft 1 jan 2023, se endringsloven [del II](lov/2022-12-20-108/kapII) for overgangsregler), endret ved lover [20 des 2023 nr. 100](lov/2023-12-20-100) (i kraft 1 jan 2024, se endringsloven for overgangsregel), [22 des 2025 nr. 121](lov/2025-12-22-121) (i kraft 1 jan 2026, se endringsloven [del III](lov/2025-12-22-121/kapiii) for overgangsregel). **Endres** ved lov [21 des 2026 nr. 99](lov/2026-12-21-99) (i kraft 1 jan 2027, se [endringslovens del II](lov/2026-12-21-99/k2) for overgangsregel).
+> Opphevet ved [lov 7 des 2012 nr. 78](lov/2012-12-07-78) (ikr. 1 jan 2013), tilføyd ved lov [20 des 2022 nr. 108](lov/2022-12-20-108) (i kraft 1 jan 2023, se endringsloven [del II](lov/2022-12-20-108/kapII) for overgangsregler), endret ved lover [20 des 2023 nr. 100](lov/2023-12-20-100) (i kraft 1 jan 2024, se endringsloven for overgangsregel), [22 des 2025 nr. 121](lov/2025-12-22-121) (i kraft 1 jan 2026, se endringsloven [del III](lov/2025-12-22-121/kapiii) for overgangsregel), [21 des 2026 nr. 99](lov/2026-12-21-99) (i kraft 1 jan 2027, se [endringslovens del II](lov/2026-12-21-99/k2) for overgangsregel).
 
 ### § 6-9. Fartøy mv.
 
@@ -873,11 +873,11 @@ Omsetning av varer til et registrert avgiftssubjekt, er fritatt for merverdiavgi
 
 (5) For varetransport gjelder fritaket bare for tjenester som ytes før varen stilles til mottakerens disposisjon på avtalt bestemmelsessted.
 
-(6) Fritaket gjelder ikke for Posten Norge AS' transport av brev fra merverdiavgiftsområdet, med mindre det gjelder masseforsendelser av slike brev.
+(6) Fritaket gjelder ikke for transport av postsendinger fra merverdiavgiftsområdet som er frankert med frankeringsmidler påført «Norge» eller «Noreg», med mindre det gjelder masseforsendelser.
 
 (7) Departementet kan gi forskrift om vilkår for fritak.
 
-> **Endres** ved lov [21 des 2026 nr. 99](lov/2026-12-21-99) (i kraft 1 jan 2027).
+> Endret ved lov [21 des 2026 nr. 99](lov/2026-12-21-99) (i kraft 1 jan 2027).
 
 ### § 6-29. Formidlingstjenester
 
@@ -1117,7 +1117,7 @@ Selv om fradragsretten er begrenset etter [§§ 8-2](lov/2009-06-19-58/§8-2) ti
 
 (4) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf, herunder nærmere bestemmelser om at andre betalingsmåter skal likestilles med betaling via bank, gjøre unntak fra kravet om betaling via bank i særlige tilfeller, anvendelse av beløpsgrensen og om krav til dokumentasjon.
 
-> Tilføyd ved [lov 11 des 2009 nr. 129](lov/2009-12-11-129) (ikr. 1 jan 2011) som endret ved [lov 25 juni 2010 nr. 44](lov/2010-06-25-44).
+> Tilføyd ved [lov 11 des 2009 nr. 129](lov/2009-12-11-129) (ikr. 1 jan 2011, endring endret ved [lov 25 juni 2010 nr. 44](lov/2010-06-25-44)).
 
 ### § 8-9. Fjernleverbare tjenester som er til bruk utenfor merverdiavgiftsområdet
 
@@ -1209,12 +1209,12 @@ Selv om fradragsretten er begrenset etter [§§ 8-2](lov/2009-06-19-58/§8-2) ti
 (4) Inngående merverdiavgift skal ikke tilbakeføres dersom salget eller omdisponeringen skyldes at
 
 1. kjøretøyet blir kondemnert
-2. eierens bo tas under konkursbehandling eller offentlig gjeldsforhandling
+2. eierens bo tas under konkursbehandling eller rekonstruksjonsforhandling
 3. eieren dør
 
 (5) Skattekontoret kan treffe enkeltvedtak om at tilbakeføring kan unnlates dersom salget eller omdisponeringen skyldes forhold avgiftssubjektet ikke har hatt kontroll over eller en tilbakeføring av andre grunner vil virke særlig urimelig. Et vedtak om unnlatt tilbakeføring gis virkning fra det tidspunktet personkjøretøyet selges eller på annen måte omdisponeres til bruk som ikke ville gitt fradragsrett.
 
-> Endret ved lover [19 des 2014 nr. 84](lov/2014-12-19-84) (ikr. 1 jan 2015, se endringslovens VIII), [25 juni 2024 nr. 64](lov/2024-06-25-64) (i kraft 1 juli 2024, se endringslov for overgangsregel). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [19 des 2014 nr. 84](lov/2014-12-19-84) (ikr. 1 jan 2015, se endringslovens VIII), [25 juni 2024 nr. 64](lov/2024-06-25-64) (i kraft 1 juli 2024, se endringslov for overgangsregel), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 9-7. Salg mv. av fast eiendom før fullføring
 
@@ -1606,7 +1606,7 @@ Tilbyder i forenklet registreringsordning har ikke rett til fradrag for inngåen
 
 ### § 16-2. (Opphevet)
 
-> Endret ved lover [24 juni 2011 nr. 27](lov/2011-06-24-27) (ikr. 1 juli 2011), [26 apr 2013 nr. 16](lov/2013-04-26-16) (ikr. 1 juli 2013 iflg. [res. 26 apr 2013 nr. 413](forskrift/2013-04-26-413)) som endret ved [lov 21 juni 2013 nr. 73](lov/2013-06-21-73), [19 des 2014 nr. 84](lov/2014-12-19-84), opphevet ved [lov 27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)).
+> Endret ved lover [24 juni 2011 nr. 27](lov/2011-06-24-27) (ikr. 1 juli 2011), [26 apr 2013 nr. 16](lov/2013-04-26-16) (ikr. 1 juli 2013 iflg. [res. 26 apr 2013 nr. 413](forskrift/2013-04-26-413), endring endret ved [lov 21 juni 2013 nr. 73](lov/2013-06-21-73)), [19 des 2014 nr. 84](lov/2014-12-19-84), opphevet ved [lov 27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)).
 
 ### § 16-3. (Opphevet)
 
