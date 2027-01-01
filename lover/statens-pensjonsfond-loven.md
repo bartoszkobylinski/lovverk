@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2006-01-01"
-last_change_in_force: "2020-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-06-22"
-xml_hash: "f01bb792a20a9c32e51e0cf8f76dba66b5d7d0c352bb3234fc1695063f6275df"
+xml_hash: "37e98f8ca50f6dc63a7c7d42fb7f18570a60cc7944993693293eab177402b2aa"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -52,8 +52,8 @@ Målet med investeringene i Statens pensjonsfond skal være å oppnå høyest mu
 
 (3) Følgende bruttoinntekter inngår i kontantstrømmen fra petroleumsvirksomheten:
 
-1. de samlede skatte- og avgiftsinntekter som innkreves ifølge [lov 13. juni 1975 nr. 35](lov/1975-06-13-35) om skattlegging av undersjøiske petroleumsforekomster m.v. og [lov 29. november 1996 nr. 72](lov/1996-11-29-72) om petroleumsvirksomhet
-2. avgifter som innkreves etter [lov 21. desember 1990 nr. 72](lov/1990-12-21-72) om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen
+1. de samlede skatte- og avgiftsinntekter som innkreves ifølge [lov 26. mars 1999 nr. 14 om skatt av formue og inntekt kapittel 20](lov/1999-03-26-14/kap20) og [lov 29. november 1996 nr. 72 om petroleumsvirksomhet](lov/1996-11-29-72)
+2. avgiftsinntekter ved utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen
 3. avgiftsinntekter ved utslipp av NOx i petroleumsvirksomhet på kontinentalsokkelen
 4. driftsinntekter og andre inntekter fra statens direkte økonomiske engasjement i petroleumsvirksomheten
 5. statlige inntekter på nettooverskuddsavtaler i enkelte utvinningstillatelser
@@ -70,7 +70,7 @@ Målet med investeringene i Statens pensjonsfond skal være å oppnå høyest mu
 
 (5) Netto finanstransaksjoner knyttet til petroleumsvirksomheten utgjør summen av brutto inntekter ved statlig salg av aksjer i Equinor ASA, fratrukket statlig kjøp av aksjer i Equinor ASA definert som markedsprisen staten betaler for aksjene og fratrukket statlig kapitalinnskudd i Equinor ASA og selskap som ivaretar statens interesser i petroleumsvirksomheten, samt finanstransaksjoner knyttet til selskaper i petroleumsvirksomheten hvor staten har eierinteresser.
 
-> Endret ved [lover 15 des 2006 nr. 86](lov/2006-12-15-86) (ikr. 1 jan 2007), [21 des 2007 nr. 120](lov/2007-12-21-120) (ikr. 1 jan 2008 iflg. [res. 21 des 2007 nr. 1617](forskrift/2007-12-21-1617)), [9 mai 2008 nr. 27](lov/2008-05-09-27), [18 des 2009 nr. 135](lov/2009-12-18-135), [17 des 2010 nr. 82](lov/2010-12-17-82) (ikr. 31 des 2010), [21 juni 2019 nr. 31](lov/2019-06-21-31) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 804](forskrift/2019-06-21-804), tidligere § 3). **Endres** ved lov [20 des 2023 nr. 104](lov/2023-12-20-104) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3084](forskrift/2026-12-21-3084)). **Endres** ved lov [18 des 2026 nr. 86](lov/2026-12-18-86) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2986](forskrift/2026-12-18-2986)).
+> Endret ved [lover 15 des 2006 nr. 86](lov/2006-12-15-86) (ikr. 1 jan 2007), [21 des 2007 nr. 120](lov/2007-12-21-120) (ikr. 1 jan 2008 iflg. [res. 21 des 2007 nr. 1617](forskrift/2007-12-21-1617)), [9 mai 2008 nr. 27](lov/2008-05-09-27), [18 des 2009 nr. 135](lov/2009-12-18-135), [17 des 2010 nr. 82](lov/2010-12-17-82) (ikr. 31 des 2010), [21 juni 2019 nr. 31](lov/2019-06-21-31) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 804](forskrift/2019-06-21-804), tidligere § 3), [20 des 2023 nr. 104](lov/2023-12-20-104) (i kraft 1 jan 2027 iflg. [res. 21 des 2026 nr. 3084](forskrift/2026-12-21-3084)), [18 des 2026 nr. 86](lov/2026-12-18-86) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2986](forskrift/2026-12-18-2986)).
 
 ## § 5.
 
