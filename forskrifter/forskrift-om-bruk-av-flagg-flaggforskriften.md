@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Utenriksdepartementet"
 date_in_force: "1927-10-21"
-last_change_in_force: "2005-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2003-12-10"
-xml_hash: "100653b103c12953875ba46ef9d07da69130bfa7341d901e3786291bc1b31e1f"
+xml_hash: "f541db40a5582fd8b9141262795e2a03243f9f64c83027c46285277f56810994"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -38,7 +38,7 @@ Videre er det bestemt at samme flagg med splitt og tunge benyttes på statens of
 
 ## § 3.
 
-I henhold til [lovens § 2](lov/1898-12-10-1/§2) bør anvendelsen av flagg med splitt og tunge, forsåvidt bygninger angår, være innskrenket til kun å gjelde de av statens offentlige institusjoner benyttede bygninger der enten er statens (statskirkens) eiendom eller som er leiet av staten og for den vesentligste del benyttes av vedkommende statsinstitusjoner.
+I henhold til lovens [§ 2](lov/1898-12-10-1/§2) bør anvendelsen av flagg med splitt og tunge, forsåvidt bygninger angår, være innskrenket til kun å gjelde de av statens offentlige institusjoner benyttede bygninger der enten er statens eiendom eller som er leiet av staten og for den vesentligste del benyttes av vedkommende statsinstitusjoner.
 
 Denne innskrenkning gjelder dog ikke forsåvidt angår Norges utenrikske stasjoner. Derimot er der ikke adgang til å anvende splittflagg på hus som er statseiendom, når bygningen helt eller for den vesentligste del er bortleiet til private.
 
@@ -48,7 +48,7 @@ Postførende fartøier kan bruke postflagg bare når skibet er norsk og rederiet
 
 Ved utstillinger, dyrskuer, fester o.lign., som ikke arrangeres av staten, må statsflagg ikke benyttes.
 
-> **Endres** ved forskrift [11 des 2026 nr. 2731](forskrift/2026-12-11-2731) (i kraft 1 jan 2027).
+> Endret ved forskrift [11 des 2026 nr. 2731](forskrift/2026-12-11-2731) (i kraft 1 jan 2027).
 
 ## § 4.
 
@@ -59,17 +59,16 @@ De offisielle flaggdager er:
 |  |  |
 | --- | --- |
 | 1. januar | 1. nyttårsdag |
-| 21. januar | H.K.H. Prinsesse Ingrid Alexandras fødselsdag |
+| 21. januar | H.K.H. Kronprinsesse Ingrid Alexandras fødselsdag |
 | 6. februar | Samefolkets dag |
-| 21. februar | H.M. Kong Harald Vs fødselsdag |
 | 1. mai | Offentlig høytidsdag |
-| 8. mai | Frigjøringsdagen 1945 |
+| 8. mai | Frigjørings- og veterandagen |
 | 17. mai | Grunnlovsdagen |
 | 7. juni | Unionsoppløsningen 1905 |
-| 4. juli | H.M. Dronning Sonjas fødselsdag |
-| 20. juli | H.K.H. Kronprins Haakon Magnus' fødselsdag |
+| 4. juli | Dronning Sonjas fødselsdag |
+| 20. juli | H.M. Kong Haakon VIIIs fødselsdag |
 | 29. juli | Olsokdagen |
-| 19. august | H.K.H. Kronprinsesse Mette-Marits fødselsdag |
+| 19. august | H.M. Dronning Mette-Marits fødselsdag |
 | 25. desember | 1. juledag |
 | *Bevegelig* | 1. påskedag |
 | *Bevegelig* | 1. pinsedag |
@@ -79,7 +78,7 @@ Dessuten kan der også flagges med statsflagg ved andre høytidelige og festlige
 
 Derimot må statsflagget ikke heises ved høytideligheter av helt privat karakter uten i forbindelse med vedkommende statsinstitusjons utøvende virksomhet.
 
-> Endret ved [forskrift 3 des 2004 nr. 1542](forskrift/2004-12-03-1542) (i kraft 1 jan 2005). **Endres** ved forskrift [11 des 2026 nr. 2731](forskrift/2026-12-11-2731) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 3 des 2004 nr. 1542](forskrift/2004-12-03-1542) (i kraft 1 jan 2005), [11 des 2026 nr. 2731](forskrift/2026-12-11-2731) (i kraft 1 jan 2027).
 
 ## § 5.
 
