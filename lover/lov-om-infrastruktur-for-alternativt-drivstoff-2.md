@@ -11,21 +11,17 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "d7a9d5e5a647870edd4c69a98aded244ce0e5488f56754230f0a2e7a9952187a"
+xml_hash: "597cd9110c13926d4d52593a6d22f6ef51388ecf6aa6dfa9a0cab435b63a4f26"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32023R1804"
 ---
 
 # Lov om infrastruktur for alternativt drivstoff
-
-Følgende lov oppheves:
-
-- [Lov 19. juni 2020 nr. 95 om infrastruktur for alternativt drivstoff](lov/2020-06-19-95).
 
 ## § 1. Gjennomføring av forordning om utbygging av infrastruktur for alternativt drivstoff
 
