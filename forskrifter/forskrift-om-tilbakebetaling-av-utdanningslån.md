@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2023-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-10-01"
-xml_hash: "b6fbbc314511b47e0d3453d42f4a17ec8b9dfe44e430ec9bf11e0a6b87a9673d"
+xml_hash: "1a2b5b243aa81111be9d723fe12fc348a721d0cf3238b5ef1c0d0967465702cd"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-02T10:26:49.535588+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -185,13 +185,13 @@ Det blir ikkje rekna rentetap eller rentegevinst.
 
 Den lengste nedbetalingstida er 20 år frå lånet blir gjort renteberande siste gong. Når ein låntakar får utsett betalinga for ein periode, blir nedbetalingstida til vanleg gjord tilsvarande lengre. Den lengste nedbetalingstida er 30 år.
 
-Utdanningslånet skal betalast etter annuitetsprinsippet. Terminbeløpa blir fastsette på grunnlag av 20 års nedbetalingstid for lån over 318 000 kr. I særlege tilfelle kan Lånekassen fastsetje terminbeløpa på ein annan måte.
+Utdanningslånet skal betalast etter annuitetsprinsippet. Terminbeløpa blir fastsette på grunnlag av 20 års nedbetalingstid for lån over 330 000 kr. I særlege tilfelle kan Lånekassen fastsetje terminbeløpa på ein annan måte.
 
 Lånet skal vere nedbetalt innan låntakaren fyller 70 år. For låntakarar over 50 år blir terminbeløpa auka slik at nedbetalingstida blir maksimalt 20 år.
 
 Terminbeløpet blir justert når rentesatsen blir endra.
 
-> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026).
+> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026), [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ### § 16. Betalingsplan
 
@@ -342,50 +342,54 @@ Renter blir sletta for ei viss tid dersom låntakaren i den same perioden har in
 
 Fulltidsutdanning kan også gi rett til sletting av renter. Sjå [§ 40](forskrift/2022-12-15-2259/§40).
 
+Avbrot i trafikkflygarutdanning på grunn av at lærestaden har gått konkurs, kan også gi rett til sletting av renter. Sjå [§ 38a](forskrift/2022-12-15-2259/§38a).
+
 Renter blir sletta på etterskott og for heile månader. Med månad er meint ein periode på 30 dagar.
+
+> Endra ved forskrift [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ### § 36. Krav til eiga inntekt
 
-Ein låntakar som har hatt ei brutto person- og kapitalinntekt per år som er under ei grense i tabellen nedanfor, kan få sletta rentene for så mange månader som er knytte til inntektsgrensa i tabellen, dersom minst eitt av vilkåra i § 38 eller § 39 var oppfylt desse månadene.
+Ein låntakar som har hatt ei brutto person- og kapitalinntekt per år som er under ei grense i tabellen nedanfor, kan få sletta rentene for så mange månader som er knytte til inntektsgrensa i tabellen, dersom minst eitt av vilkåra i [§ 38](forskrift/2022-12-15-2259/§38) eller [§ 39](forskrift/2022-12-15-2259/§39) var oppfylt desse månadene.
 
 | *Tal på månader med rett til sletting av renter* | *Brutto person- og kapitalinntekt per år* |  |  |  |
 | --- | --- | --- | --- | --- |
-|  | *2023* | *2024* | *2025* | *2026* |
-| 1 | 384 921 kr | 403 782 kr | 421 952 kr | 438 830 kr |
-| 2 | 378 566 kr | 397 116 kr | 414 986 kr | 431 585 kr |
-| 3 | 372 209 kr | 390 447 kr | 408 017 kr | 424 338 kr |
-| 4 | 365 850 kr | 383 777 kr | 401 047 kr | 417 089 kr |
-| 5 | 359 494 kr | 377 109 kr | 394 079 kr | 409 842 kr |
-| 6 | 353 135 kr | 370 439 kr | 387 109 kr | 402 593 kr |
-| 7 | 346 780 kr | 363 772 kr | 380 142 kr | 395 348 kr |
-| 8 | 340 423 kr | 357 104 kr | 373 174 kr | 388 101 kr |
-| 9 | 334 064 kr | 350 433 kr | 366 202 kr | 380 850 kr |
-| 10 | 327 707 kr | 343 765 kr | 359 234 kr | 373 603 kr |
-| 11 | 321 348 kr | 337 094 kr | 352 263 kr | 366 354 kr |
-| 12 | 314 993 kr | 330 428 kr | 345 297 kr | 359 109 kr |
+|  | *2024* | *2025* | *2026* | *2027* |
+| 1 | 403 782 | 421 952 | 438 830 | 456 383 |
+| 2 | 397 116 | 414 986 | 431 585 | 448 848 |
+| 3 | 390 447 | 408 017 | 424 338 | 441 312 |
+| 4 | 383 777 | 401 047 | 417 089 | 433 773 |
+| 5 | 377 109 | 394 079 | 409 842 | 426 236 |
+| 6 | 370 439 | 387 109 | 402 593 | 418 697 |
+| 7 | 363 772 | 380 142 | 395 348 | 411 162 |
+| 8 | 357 104 | 373 174 | 388 101 | 403 625 |
+| 9 | 350 433 | 366 202 | 380 850 | 396 084 |
+| 10 | 343 765 | 359 234 | 373 603 | 388 547 |
+| 11 | 337 094 | 352 263 | 366 354 | 381 008 |
+| 12 | 330 428 | 345 297 | 359 109 | 373 473 |
 
-Inntektsgrensene i tabellen blir heva med eit fast beløp for kvart barn som låntakaren har forsørgd, til og med det året barnet fyller 16 år. For 2026 blir inntektsgrensa heva med 19 458 kr for kvart barn. For 2025 blir inntektsgrensa heva med 18 710 kr for kvart barn. For 2024 blir inntektsgrensa heva med 17 904 kr for kvart barn. For 2023 blir inntektsgrensa heva med 17 068 kr for kvart barn.
+Inntektsgrensene i tabellen blir heva med eit fast beløp for kvart barn som låntakaren har forsørgd, til og med det året barnet fyller 16 år. For 2027 blir inntektsgrensa heva med 20 236 kr for kvart barn. For 2026 blir inntektsgrensa heva med 19 458 kr for kvart barn. For 2025 blir inntektsgrensa heva med 18 710 kr for kvart barn. For 2024 blir inntektsgrensa heva med 17 904 kr for kvart barn.
 
 Avkasting av formuen til barn av låntakaren dersom formuen blir forvalta av statsforvaltaren, blir ikkje rekna med.
 
-> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026).
+> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026), [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ### § 37. Krav til samla inntekt for låntakar og ektefelle, partnar eller sambuar
 
-Låntakarar som har fått eller adoptert barn, har hatt omsorgsarbeid, har sona i fengsel eller sikringsanstalt eller har vært i fulltidsarbeid med låg inntekt, kan ha rett til sletting av renter dersom dei i tillegg har hatt låg samla hushaldsinntekt. Den samla brutto person- og kapitalinntekta per år for låntakaren og ektefellen, partnaren eller sambuaren med felles barn skal ha vore under grensene i tabellen nedanfor.
+Låntakarar som har fått eller adoptert barn, har hatt omsorgsarbeid, har sona i fengsel eller sikringsanstalt eller har vore i fulltidsarbeid med låg inntekt, kan ha rett til sletting av renter dersom dei i tillegg har hatt låg samla hushaldsinntekt. Den samla brutto person- og kapitalinntekta per år for låntakaren og ektefellen, partnaren eller sambuaren med felles barn skal ha vore under grensene i tabellen nedanfor.
 
 |  | *Samla brutto person- og kapitalinntekt per år* |  |  |  |
 | --- | --- | --- | --- | --- |
-| *Talet på barn* | *2023* | *2024* | *2025* | *2026* |
-| 0 | 630 103 | 660 978 | 690 722 | 718 351 |
-| 1 | 664 265 | 696 814 | 728 171 | 757 298 |
-| 2 | 698 427 | 732 650 | 765 620 | 796 245 |
-| 3 | 732 589 | 768 486 | 803 069 | 835 192 |
-| 4 eller fleire | 766 751 | 804 322 | 840 518 | 874 139 |
+| *Talet på barn* | *2024* | *2025* | *2026* | *2027* |
+| 0 | 660 978 | 690 722 | 718 351 | 747 085 |
+| 1 | 696 814 | 728 171 | 757 298 | 787 590 |
+| 2 | 732 650 | 765 620 | 796 245 | 828 095 |
+| 3 | 768 486 | 803 069 | 835 192 | 868 600 |
+| 4 eller fleire | 804 322 | 840 518 | 874 139 | 909 105 |
 
-Inntektsgrensene i tabellen blir heva med eit fast beløp per år for kvart barn som låntakaren har forsørgd, til og med det året barnet fyller 16 år. For 2026 blir inntektsgrensa heva med 38 947 kr for kvart barn. For 2025 blir inntektsgrensa heva med 37 449 kr for kvart barn. For 2024 blir inntektsgrensa heva med 35 836 kr for kvart barn. For 2023 blir inntektsgrensa heva med 34 162 kr for kvart barn.
+Inntektsgrensene i tabellen blir heva med eit fast beløp per år for kvart barn som låntakaren har forsørgd, til og med det året barnet fyller 16 år. For 2027 blir inntektsgrensa heva med 40 505 kr for kvart barn. For 2026 blir inntektsgrensa heva med 38 947 kr for kvart barn. For 2025 blir inntektsgrensa heva med 37 449 kr for kvart barn. For 2024 blir inntektsgrensa heva med 35 836 kr for kvart barn.
 
-> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026).
+> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026), [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ### § 38. Andre sosiale og økonomiske vilkår
 
@@ -408,12 +412,18 @@ Ein låntakar som har hatt ei brutto person- og kapitalinntekt per år under gre
    Låntakaren hadde i over 3 månader i strekk ikkje anna inntekt enn økonomisk stønad etter [sosialtenestelova § 18](lov/2009-12-18-131/§18). I slike tilfelle kan renter bli sletta for opp til 36 månader til saman.
 6. *Fulltidsarbeid med låg brutto inntekt*
 
-   Låntakaren hadde i minst 12 månader i strekk fulltidsarbeid og samtidig låg gjennomsnittleg brutto månadsinntekt. Inntektsgrensa for 2026 er 21 306 kr, for 2025 20 487 kr, for 2024 19 605 kr og for 2023 18 689 kr. Låntakaren kan få sletta renter for opp til 36 månader til saman. Frivillig ulønt arbeid gir ikkje rett til sletting av renter.
+   Låntakaren hadde i minst 12 månader i strekk fulltidsarbeid og samtidig låg gjennomsnittleg brutto månadsinntekt. Inntektsgrensa for 2027 er 22 158 kr, for 2026 21 306 kr, for 2025 20 487 kr og for 2024 19 605 kr. Låntakaren kan få sletta renter for opp til 36 månader til saman. Frivillig ulønt arbeid gir ikkje rett til sletting av renter.
 7. *Soning*
 
-   Låntakaren sona i fengsel eller sikringsanstalt i minst 12 månader i strekk og hadde samtidig låg gjennomsnittleg brutto månadsinntekt. Inntektsgrensa for 2026 er 21 306 kr, for 2025 20 487 kr, for 2024 19 605 kr og for 2023 18 689 kr.
+   Låntakaren sona i fengsel eller sikringsanstalt i minst 12 månader i strekk og hadde samtidig låg gjennomsnittleg brutto månadsinntekt. Inntektsgrensa for 2027 er 22 158 kr, for 2026 21 306 kr, for 2025 20 487 kr og for 2024 19 605 kr.
 
-> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026).
+> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026), [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
+
+### § 38a. Sletting av renter for studentar ved konkursramma trafikkflygarutdanningar
+
+Ein låntakar som har avbrote ei trafikkflygarutdanning på grunn av at lærestaden har gått konkurs, har rett til sletting av renter i 12 månader frå oppbodstidspunktet. Det er ein føresetnad at låntakaren har motteke lån til trafikkflygarutdanninga etter [forskrift om utdanningsstøtte § 86 andre ledd](forskrift/2020-04-15-798/§86/ledd/2) i løpet av utdanninga. Sletting av renter etter denne føresegna blir ikkje behovsprøvd mot inntekt etter [§ 36](forskrift/2022-12-15-2259/§36) og [§ 37](forskrift/2022-12-15-2259/§37).
+
+> Tilføyd ved forskrift [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ### § 39. Vilkår som gjeld deltidsutdanning, tillitsverv, permisjon frå studiet eller deltaking i Erasmus+
 
@@ -440,11 +450,11 @@ Dersom låntakaren dokumenterer at ei trygde- eller pensjonsyting er opptent i e
 
 ### § 42. Søknadsfrist
 
-I 2026 er det mogleg å søkje om sletting av renter for perioden frå og med 1. januar 2023. Krav om sletting av renter som gjeld forhold før 1. januar 2023, vil ikkje bli behandla. Det kan gjerast unntak frå søknadsfristen i særlege tilfelle.
+I 2027 er det mogleg å søkje om sletting av renter for perioden frå og med 1. januar 2024. Krav om sletting av renter som gjeld forhold før 1. januar 2024, vil ikkje bli behandla. Det kan gjerast unntak frå søknadsfristen i særlege tilfelle.
 
 Låntakarar som tek utdanning, må søkje om sletting av renter seinast 3 år etter at utdanninga etter normert tid skulle ha vore ferdig.
 
-> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026).
+> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026), [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ## Del 3. Sletting av gjeld
 
@@ -477,13 +487,13 @@ Frå 1. januar 2025 kan ikkje låntakarar begynne å tene opp rett til gjeldssle
 
 ### § 44a. Sletting av gjeld for låntakarar i utvalde distriktskommunar
 
-Låntakarar kan få sletta inntil 25 000 kr per år av lånesummen ved avslutta utdanning dersom dei har vore busette i ein kommune i sone 5 og 6 i sentralitetsindeksen til SSB i ein oppteningsperiode på 12 månader. Låntakaren skal i tillegg ha vore yrkesaktive i same perioden. Berre gjeld som er knytt til utdanning som er teken kan slettast. Gjeld som er urettmessig motteken skal ikkje slettast, jf. [§ 76 første ledd](forskrift/2022-12-15-2259/§76/ledd/1).
+Låntakarar kan få sletta inntil 25 000 kr per år av lånesummen ved avslutta utdanning dersom dei har vore busette i ein kommune i sone 5 og 6 i sentralitetsindeksen til SSB i ein oppteningsperiode på 12 månader. Låntakaren skal i tillegg ha vore yrkesaktiv i same perioden. Berre gjeld som er knytt til utdanning som er teken kan slettast. Gjeld som er urettmessig motteken skal ikkje slettast, jf. [§ 76 første ledd](forskrift/2022-12-15-2259/§76/ledd/1).
 
 Oppteningsperioden startar tidlegast frå og med 1. januar 2025.
 
 Opptening og sletting etter denne føresegna kan ikkje kombinerast med opptening og sletting av gjeld etter [§ 43](forskrift/2022-12-15-2259/§43), [§ 44](forskrift/2022-12-15-2259/§44) eller [§ 50](forskrift/2022-12-15-2259/§50).
 
-> Tilføyd ved forskrift [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026), endra ved forskrift [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ### § 45. Gjeldsgrunnlag for sletting av gjeld
 
@@ -497,7 +507,7 @@ Som yrkesaktiv i oppteningsperioden reknar ein den som gjennom oppteningsperiode
 
 1. hadde arbeid tilsvarande minst 50 prosent av fulltidsarbeid
 2. hadde fulltidsarbeid i minst 6 månader og var registrert som arbeidssøkjar til fulltidsarbeid i resten av perioden
-3. hadde omsorg for barn født i 2016 eller seinare eller hadde særleg tyngjande omsorgsplikter i den nærmaste familien
+3. hadde omsorg for barn født i 2017 eller seinare eller hadde særleg tyngjande omsorgsplikter i den nærmaste familien
 4. hadde studiepermisjon med lønn eller stipend tilsvarande minst 50 prosent av full stilling. Sletting av gjeld etter [§ 43](forskrift/2022-12-15-2259/§43) og [§ 50](forskrift/2022-12-15-2259/§50) føreset at lønna blei betalt av ein arbeidsgivar i Finnmark og Nord-Troms.
 5. var tilsett i transportsektoren, på skip, på oljeleitingsfartøy eller på faste installasjonar på kontinentalsokkelen og samtidig blei rekna som busett etter [§ 48](forskrift/2022-12-15-2259/§48)
 6. arbeidde frå heimekontor uavhengig av den geografiske plasseringa av arbeidsgivar si verksemd.
@@ -506,7 +516,7 @@ Den tida ein låntakar er sjukmeld, blir rekna med i oppteningsperioden.
 
 I særlege tilfelle kan låntakarar som i ei kort tid har hatt arbeid ein annan stad under opptening av rett til sletting av gjeld etter [§ 43](forskrift/2022-12-15-2259/§43) og [§ 50](forskrift/2022-12-15-2259/§50), bli rekna som yrkesaktive.
 
-> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026).
+> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026), [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ### § 47. Låntakarar som ikkje blir rekna som yrkesaktive
 
@@ -515,9 +525,9 @@ Låntakaren blir ikkje rekna som yrkesaktiv i den aktuelle perioden dersom lånt
 1. fekk eller kunne fått lån eller stipend frå Lånekassen til fulltidsutdanning, har vore i førstegongsteneste eller i utdanning ved ein militær skole
 2. fekk arbeidsavklaringspengar, med mindre låntakaren samtidig har oppfylt vilkår for yrkesaktivitet etter [§ 46](forskrift/2022-12-15-2259/§46).
 
-Låntakaren blir ikkje rekna som yrkesaktiv etter [§ 43](forskrift/2022-12-15-2259/§43) eller [§ 50](forskrift/2022-12-15-2259/§50) dersom låntakaren var meir enn 50 prosent yrkesaktiv utanfor Finnmark og Nord-Troms og samstundes hadde omsorg for barn født i 2016 eller seinare eller hadde særleg tyngjande omsorgsplikter i den nærmaste familien.
+Låntakaren blir ikkje rekna som yrkesaktiv etter [§ 43](forskrift/2022-12-15-2259/§43) eller [§ 50](forskrift/2022-12-15-2259/§50) dersom låntakaren var meir enn 50 prosent yrkesaktiv utanfor Finnmark og Nord-Troms og samstundes hadde omsorg for barn født i 2017 eller seinare eller hadde særleg tyngjande omsorgsplikter i den nærmaste familien.
 
-> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026).
+> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024), [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026), [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ### § 48. Vilkår for å bli rekna som busett
 
@@ -555,9 +565,9 @@ Reglane i kapittelet her gjeld så langt dei passar.
 
 Låntakarar som får sletta gjeld etter [§ 43](forskrift/2022-12-15-2259/§43), skal ikkje betale avdrag på lånet etter den første oppteningsperioden. Har låntakaren betalt avdrag på lånet etter den første oppteningsperioden, refunderer Lånekassen beløpet berre dersom låntakaren set fram krav om refusjon innan 3 år etter at avdraget er betalt.
 
-Alle renter og gebyr skal betalast og blir ikkje sletta etter dette kapitlet.
+Alle renter og gebyr skal betalast og blir ikkje sletta etter dette kapittelet.
 
-> Endra ved forskrift [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026).
+> Endra ved forskrifter [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026), [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ### § 52. Sletting av gjeld ved misleghalden betalingsplikt
 
@@ -682,29 +692,29 @@ Låntakaren kan søke om sletting av gjelda når vilkåra i [§ 65](forskrift/20
 
 ### § 68. Rett til sletting av gjeld for låntakarar som får uføretrygd
 
-Ein låntakar som har minst 50 prosent varig nedsett inntektsevne og får uføretrygd eller ei tilsvarande yting frå ei utanlandsk trygdeordning, kan ha rett til å få sletta gjelda heilt eller delvis dersom brutto person- og kapitalinntekt i 2026 er 595 960 kr eller lågare.
+Ein låntakar som har minst 50 prosent varig nedsett inntektsevne og får uføretrygd eller ei tilsvarande yting frå ei utanlandsk trygdeordning, kan ha rett til å få sletta gjelda heilt eller delvis dersom brutto person- og kapitalinntekt i 2027 er 619 798 kr eller lågare.
 
 Kravet til varig nedsett inntektsevne er berre 40 prosent dersom låntakaren fekk arbeidsavklaringspengar heilt fram til vedtaket om uføretrygd.
 
 Låntakaren har rett til å få sletta gjeld etter tabellen nedanfor.
 
-Tabell for 2026 over inntektsgrenser, ny gjeld og nytt terminbeløp etter sletting av gjeld
+Tabell for 2027 over inntektsgrenser, ny gjeld og nytt terminbeløp etter sletting av gjeld
 
 | *Brutto person- og kapitalinntekt per år* | *Ny gjeld* | *Nytt terminbeløp* |
 | --- | --- | --- |
-| 0–413 313 kr | 0 kr | 0 kr |
-| 413 314–458 838 kr | 83 531 kr | 892 kr |
-| 458 839–502 941 kr | 97 413 kr | 1 070 kr |
-| 502 942–549 481 kr | 111 498 kr | 1 262 kr |
-| 549 482–595 960 kr | 125 381 kr | 1 438 kr |
+| 0–429 846 kr | 0 kr | 0 kr |
+| 429 847–477 192 kr | 86 872 kr | 928 kr |
+| 477 193–523 059 kr | 101 310 kr | 1 113 kr |
+| 523 060–571 460 kr | 115 958 kr | 1 312 kr |
+| 571 461–619 798 kr | 130 396 kr | 1 496 kr |
 
-Inntektsgrensene i tabellen blir heva med 19 458 kr per år for kvart barn som låntakaren forsørgjer, til og med det året barnet fyller 16 år. Avkasting av formuen til barn av låntakaren dersom formuen blir forvalta av statsforvaltaren, blir ikkje rekna med.
+Inntektsgrensene i tabellen blir heva med 20 236 kr per år for kvart barn som låntakaren forsørgjer, til og med det året barnet fyller 16 år. Avkasting av formuen til barn av låntakaren dersom formuen blir forvalta av statsforvaltaren, blir ikkje rekna med.
 
 Søknaden om sletting av gjeld blir behandla etter vilkåra som gjeld i det året Lånekassen får søknaden. Dette gjeld også dersom vedtaket om uføretrygd er frå før søknadsåret.
 
 Lånekassen hentar inn inntektsopplysningar frå Skatteetaten.
 
-> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024). [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026).
+> Endra ved forskrifter [19 des 2023 nr. 2177](forskrift/2023-12-19-2177) (i kraft 1 jan 2024). [19 des 2024 nr. 3321](forskrift/2024-12-19-3321) (i kraft 1 jan 2025), [28 des 2025 nr. 2898](forskrift/2025-12-28-2898) (i kraft 1 jan 2026), [21 des 2026 nr. 3302](forskrift/2026-12-21-3302) (i kraft 1 jan 2027).
 
 ### § 69. Oppheving av vedtak om sletting av gjeld når låntakaren får lån eller stipend
 
