@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-12-21"
 last_change_in_force: null
 last_updated: null
-xml_hash: "9586ab4ee186416e2a839eead2319618408d10a5885ec4039eb99e12b5421467"
+xml_hash: "e3ee375d5592375df5b28f36c0028f1a77bead27d529ce254acd06b33c8c4845"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -32,17 +32,9 @@ Endringar i følgjande lover:
 
 I [lov 28. februar 1997 nr. 19 om folketrygd](lov/1997-02-28-19) skal desse endringane gjerast:
 
-[§ 7-3 tredje ledd](lov/1997-02-28-19/§7-3/ledd/3) skal lyde:
-
-Stønaden skal dekke de nødvendige utgiftene med fradrag av en egenandel på 20 prosent av full gravferdsstønad.
-
 – – –
 
 [§ 8-50](lov/1997-02-28-19/§8-50) skal lyde:
-
-[§ 9-5 tredje ledd](lov/1997-02-28-19/§9-5/ledd/3) skal lyde:
-
-Retten til omsorgspenger gjelder til og med det kalenderåret barnet fyller 12 år. Dersom barnet er kronisk eller langvarig sykt eller funksjonshemmet, og vilkårene for utvidet rett til omsorgspenger etter [§ 9-6 andre ledd](lov/1997-02-28-19/§9-6/ledd/2) er oppfylt, gjelder retten til og med det kalenderåret barnet fyller 18 år. Vedtak om utvidet rett til omsorgspenger kan begrenses i tid dersom vilkårene for å gi utvidet rett ikke forventes å være oppfylt til og med det kalenderåret barnet fyller 18 år.
 
 – – –
 
