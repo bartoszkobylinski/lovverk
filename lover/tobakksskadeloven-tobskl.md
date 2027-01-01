@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "1975-07-01"
-last_change_in_force: "2026-03-30"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-03-15"
-xml_hash: "52f555ce6ac9b1239d037a410513bd4a1fb2d79753c246bcb6b9687099db5a69"
+xml_hash: "d56eb41103bbf8568005fc894e39241e57f9e6aa2c21ee63214445d37c9198f1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-12T19:21:19.291181+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32014L0040"
@@ -38,39 +38,28 @@ Formålet med denne lov er å begrense de helseskader som bruk av tobakksvarer m
 
 ### § 2. Definisjoner
 
-Med tobakk forstås i denne lov tobakksblader og andre naturlige, bearbeidede eller ubearbeidede deler av tobakksplanten, herunder ekspandert og rekonstituert tobakk.
+I denne loven gjelder følgende definisjoner:
 
-Med tobakksvarer forstås i denne lov varer som kan røykes, innsnuses, suges eller tygges såfremt de helt eller delvis består av tobakk.
+1. *tobakk:* tobakksblader og andre naturlige, bearbeidede eller ubearbeidede deler av tobakksplanten, herunder ekspandert og rekonstituert tobakk
+2. *tobakksvarer:* varer som kan brukes, og som helt eller delvis består av tobakk, uavhengig av om varen er genmodifisert eller ikke
+3. *tobakksutstyr:* varer som etter sitt formål hovedsakelig benyttes i forbindelse med tobakksvarer og tobakkssurrogater
+4. *tobakkssurrogat:* produkt som etter sin bruksmåte tilsvarer tobakksvarer, men som ikke inneholder tobakk
+5. *sigarett:* sammenrullet tobakk som kan brukes via forbrenning, og som er nærmere definert i artikkel 2 nr. 10 i Europaparlaments- og rådsdirektiv [2014/40/EU](eu/32014l0040)
+6. *elektronisk sigarett:* tobakkssurrogater til engangsbruk eller for gjenoppfylling som kan brukes til inntak av damp gjennom et munnstykke, eller deler av et slikt produkt, herunder en patron, en tank og utstyret uten patron eller tank
+7. *gjenoppfyllingsbeholder:* en beholder som inneholder væske som kan brukes til gjenoppfylling av en elektronisk sigarett
+8. *urtebasert røykeprodukt:* tobakkssurrogat basert på planter, urter eller frukter, som kan forbrukes gjennom en forbrenningsprosess
+9. *tobakksimitasjon:* produkter som etter sin utforming har en nær likhet med tobakksvarer eller tobakksutstyr, men som ikke inneholder tobakk eller tobakkssurrogat
+10. *nikotinprodukter:* ethvert produkt som inneholder nikotin, og som er beregnet for konsum ved inhalasjon, tygging, absorpsjon eller i oppløsninger, eller som inntas på annen måte, med unntak av tobakksvarer
+11. *tobakk til bruk i munnen:* tobakksvarer beregnet på bruk i munnen på annen måte enn å bli inhalert eller tygget, og som helt eller delvis er framstilt av tobakk, i form av pulver, fine partikler eller enhver kombinasjon av disse formene, særlig i porsjonsposer eller porøse poser
+12. *salg:* overdragelse av tobakksvarer til forbruker mot vederlag
+13. *engrossalg:* overdragelse av tobakksvarer mot vederlag som ikke omfattes av bokstav l
+14. *grensekryssende fjernsalg:* salg der forbrukeren på tidspunktet for bestilling av varen fra et detaljsalgssted er i et annet land enn der detaljsalgsstedet er etablert
+15. *spesialforretning:* fysisk utsalgssted som hovedsakelig selger tobakksvarer, tobakkssurrogater eller tobakksutstyr
+16. *karakteristisk aroma:* en fremtredende lukt eller smak av annet enn tobakk, som følge av et tilsetningsstoff eller en kombinasjon av tilsetningsstoffer, for eksempel frukt, krydder, urter, alkohol, sukkertøy, mentol eller vanilje, og som er merkbar før eller mens tobakksvaren brukes
 
-Med tobakksutstyr forstås i denne lov varer som etter sitt formål hovedsakelig benyttes i forbindelse med tobakksvarer og tobakkssurrogater.
+Departementet kan gi forskrift om hvilke produkter som skal regnes som tobakksvarer, tobakkssurrogater, tobakksimitasjoner, tobakksutstyr, elektroniske sigaretter og gjenoppfyllingsbeholdere, og nærmere kriterier for hva som menes med spesialforretning. I tvilstilfeller kan departementet avgjøre spørsmålene med bindende virkning.
 
-Med tobakkssurrogat forstås i denne lov produkt som etter sin bruksmåte tilsvarer tobakksvarer, men som ikke inneholder tobakk.
-
-Med sigarett forstås i denne lov sammenrullet tobakk som kan brukes via forbrenning, og som er nærmere definert i artikkel 2 nr. 10 i Europaparlaments- og rådsdirektiv [2014/40/EU](eu/32014l0040).
-
-Med elektronisk sigarett forstås i denne lov tobakkssurrogater som kan brukes til inntak av damp gjennom et munnstykke, eller deler av et slikt produkt, herunder en patron, en tank og utstyret uten patron eller tank. Elektroniske sigaretter kan være til engangsbruk eller for gjenoppfylling.
-
-Med gjenoppfyllingsbeholder forstås i denne lov en beholder som inneholder væske som kan brukes til gjenoppfylling av en elektronisk sigarett.
-
-Med urtebasert røykeprodukt forstås i denne lov tobakkssurrogat basert på planter, urter eller frukter, som kan forbrukes gjennom en forbrenningsprosess.
-
-Med tobakksimitasjon forstås i denne lov produkter som etter sin utforming har en nær likhet med tobakksvarer eller tobakksutstyr, men som ikke inneholder tobakk eller tobakkssurrogat.
-
-Med nikotinprodukter forstås i denne lov ethvert produkt som inneholder nikotin, og som er beregnet for konsum ved inhalasjon, tygging, absorpsjon eller i oppløsninger, eller som inntas på annen måte, med unntak av tobakksvarer, jf. annet ledd.
-
-Med salg forstås i denne lov overdragelse av tobakksvarer til forbruker mot vederlag.
-
-Med engrossalg forstås i denne lov overdragelse av tobakksvarer mot vederlag som ikke omfattes av åttende ledd.
-
-Med grensekryssende fjernsalg forstås i denne lov salg der forbrukeren på tidspunktet for bestilling av varen fra et detaljsalgssted er i et annet land enn der detaljsalgsstedet er etablert.
-
-Med spesialforretning forstås i denne lov fysisk utsalgssted som hovedsakelig selger tobakksvarer, tobakkssurrogater eller tobakksutstyr.
-
-Med karakteristisk aroma menes en fremtredende lukt eller smak av annet enn tobakk, som følge av et tilsetningsstoff eller en kombinasjon av tilsetningsstoffer, for eksempel frukt, krydder, urter, alkohol, sukkertøy, mentol eller vanilje, og som er merkbar før eller mens tobakksvaren brukes.
-
-Departementet kan gi forskrifter om hvilke produkter som skal regnes som tobakksvarer, tobakkssurrogater, tobakksimitasjoner, tobakksutstyr, elektroniske sigaretter og gjenoppfyllingsbeholdere, og nærmere kriterier for hva som menes med spesialforretning. I tvilstilfeller kan departementet avgjøre spørsmålene med bindende virkning.
-
-> Endret ved lover [15 apr 1977 nr. 29](lov/1977-04-15-29), [17 feb 1995 nr. 10](lov/1995-02-17-10) (ikr. 1 jan 1996), [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515)), [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
+> Endret ved lover [15 apr 1977 nr. 29](lov/1977-04-15-29), [17 feb 1995 nr. 10](lov/1995-02-17-10) (ikr. 1 jan 1996), [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515)), [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)), [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ### § 3. Virkeområde
 
@@ -598,15 +587,15 @@ Enhver form for testing av tobakksvarer, tobakkssurrogater og gjenoppfyllingsbeh
 
 ### § 34 d. Godkjenningsordning for nye tobakks- og nikotinprodukter
 
-Det er forbudt å føre inn i Norge, selge eller overlate til andre nye tobakks- eller nikotinprodukter uten at produktet er godkjent av direktoratet.
+Det er forbudt å innføre, selge eller overlate til andre nye tobakks- eller nikotinprodukter uten at produktet er godkjent av Helsedirektoratet.
 
-Med nye tobakks- og nikotinprodukter forstås produkter som er brakt i omsetning etter 19. mai 2014 og som ikke faller inn under følgende kategorier: sigaretter, rulletobakk, pipetobakk, vannpipetobakk, sigarer, sigarillos, tyggetobakk, nesetobakk eller snus.
+Med nye tobakks- og nikotinprodukter forstås produkter som er brakt i omsetning etter 19. mai 2014, og som ikke faller inn under følgende kategorier: sigaretter, rulletobakk, pipetobakk, vannpipetobakk, sigarer, sigarillos, tyggetobakk, nesetobakk eller tobakk til bruk i munnen.
 
 Helsedirektoratet skal ta stilling til en søknad om godkjenning av et nytt produkt senest innen seks måneder. Produktet anses ikke for godkjent selv om saksbehandlingstiden er utløpt.
 
-Departementet kan i forskrift fastsette nærmere bestemmelser om vilkår for godkjenning, nødvendig dokumentasjon, krav om undersøkelser, rapporteringsplikter og gebyrer for godkjenning.
+Departementet kan gi forskrift om vilkår for godkjenning, nødvendig dokumentasjon, krav om undersøkelser, rapporteringsplikter, gebyrer for godkjenning og tilsynsavgift.
 
-> Tilføyd ved lov [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 juli 2021 iflg. [res. 23. juni 2021 nr. 2065](forskrift/2021-06-23-2065)), endret ved lover [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
+> Tilføyd ved lov [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 juli 2021 iflg. [res. 23. juni 2021 nr. 2065](forskrift/2021-06-23-2065)), endret ved lover [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)), [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ## Kapittel 8. Tilsyn og reaksjoner på regelbrudd
 
@@ -729,9 +718,7 @@ Helsedirektoratet kan selv iverksette slike undersøkelser, og kan pålegge tilv
 
 Departementet kan i forskrift gi nærmere bestemmelser om gjennomføringen av rapporteringsplikten i annet og tredje ledd, herunder plikt til å utføre studier og utarbeide rapporter, og gjøre unntak fra rapporteringsplikten.
 
-Departementet kan i forskrift pålegge produsenter og importører å betale gebyrer og avgifter for myndighetenes arbeid med mottak, lagring, håndtering, analyse og offentliggjøring av opplysningene som er omtalt i annet, tredje og sjette ledd.
-
-> Tilføyd ved lov [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), endret ved lover [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515), tidligere § 15), [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), [22 juni 2018 nr. 77](lov/2018-06-22-77) (ikr. 1 nov 2020 iflg. [res. 23 okt 2020 nr. 2122](forskrift/2020-10-23-2122)), [17 juni 2022 nr. 52](lov/2022-06-17-52) (i kraft 1 juli 2022 iflg. [res. 17 juni 2022 nr. 1065](forskrift/2022-06-17-1065)), [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [10 feb 2017 nr. 5](lov/2017-02-10-5) (i kraft 30 mars 2026 iflg. [res. 27 mars 2026 nr. 498](forskrift/2026-03-27-498), gjelder tredje ledd). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
+> Tilføyd ved lov [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), endret ved lover [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515), tidligere § 15), [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), [22 juni 2018 nr. 77](lov/2018-06-22-77) (ikr. 1 nov 2020 iflg. [res. 23 okt 2020 nr. 2122](forskrift/2020-10-23-2122)), [17 juni 2022 nr. 52](lov/2022-06-17-52) (i kraft 1 juli 2022 iflg. [res. 17 juni 2022 nr. 1065](forskrift/2022-06-17-1065)), [20 des 2023 nr. 107](lov/2023-12-20-107) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2137](forskrift/2023-12-20-2137)), [10 feb 2017 nr. 5](lov/2017-02-10-5) (i kraft 30 mars 2026 iflg. [res. 27 mars 2026 nr. 498](forskrift/2026-03-27-498), gjelder tredje ledd), [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ### § 38 a. Forholdet til taushetsplikten som følger av lov, pålegg eller avtale
 
@@ -775,21 +762,21 @@ Kongen kan ikke instruere Helsedirektoratet om behandlingen av enkeltsaker etter
 
 > Overskriften tilføyd ved lov [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515)). Kapitlet endret ved lov [22 juni 2018 nr. 77](lov/2018-06-22-77) (ikr. 1 nov 2020 iflg. [res. 23 okt 2020 nr. 2122](forskrift/2020-10-23-2122), tidligere kap 9).
 
-### § 41. Forbud mot eksport av snus
+### § 41. Forbud mot eksport av tobakk til bruk i munnen
 
-Det er forbudt å eksportere snus til land som er medlem av det Europeiske Økonomiske Samarbeidsområde, og som har utferdiget forbud mot omsetning av snus.
+Det er forbudt å eksportere tobakk til bruk i munnen til land som er medlem av det Europeiske Økonomiske Samarbeidsområde, og som har forbud mot omsetning av tobakk til bruk i munnen.
 
-Eksportforbudet gjelder ikke for snus som tas med av en reisende til dennes personlige bruk eller til gave for personlig bruk.
+Eksportforbudet gjelder ikke for tobakk til bruk i munnen som tas med av en reisende til dennes personlige bruk eller til gave for personlig bruk.
 
-Med snus menes i denne bestemmelse tobakksvarer beregnet på oral bruk, laget helt eller delvis av tobakk, med unntak av de tobakksvarer som er beregnet på å røykes eller tygges.
-
-> Tilføyd ved lov [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), endret ved lov [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515), tidligere § 18). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
+> Tilføyd ved lov [3 apr 2009 nr. 18](lov/2009-04-03-18) (ikr. 1 juli 2009 iflg. [res. 3 apr 2009 nr. 395](forskrift/2009-04-03-395)), endret ved lover [24 mai 2013 nr. 17](lov/2013-05-24-17) (ikr. 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515), tidligere § 18), [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ### § 42. Forbud mot enkelte produktkategorier
 
 Departementet kan forby innførsel og salg av bestemte produktkategorier på bakgrunn av særlige forhold dersom dette anses nødvendig for å beskytte folkehelsen.
 
-> Tilføyd ved lov [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
+Departementet kan også forby produksjon av produktkategorier som er forbudt å innføre og selge i medhold av første ledd.
+
+> Tilføyd ved lov [10 feb 2017 nr. 5](lov/2017-02-10-5) (ikr. 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415)), endret ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ### § 43. Beslag og destruksjon av ulovlige varer
 
@@ -809,13 +796,15 @@ Kongen kan i forskrift gjøre unntak fra klagerett over vedtak fattet i medhold 
 
 ### § 44. Straff
 
-Den som forsettlig eller uaktsomt overtrer forbud eller påbud gitt i eller i medhold av denne lov straffes med bøter. Forsøk straffes på samme måte.
+Den som forsettlig eller uaktsomt overtrer forbud eller påbud gitt i eller i medhold av denne lov, straffes med bøter eller fengsel inntil seks måneder. Forsøk straffes på samme måte.
+
+Dersom overtredelsen er særlig grov, er straffen bøter eller fengsel inntil 2 år. Ved avgjørelsen skal det legges vekt på om overtredelsen har stort omfang, eller om det foreligger andre omstendigheter av særlig skjerpende art.
 
 Denne bestemmelse får ikke anvendelse på [§ 28 første ledd](lov/1973-03-09-14/§28/ledd/1).
 
 Departementet kan ved forskrift bestemme at straff for uaktsom overtredelse ikke skal anvendes uten etter advarsel fra politiet.
 
-> Tilføyd ved lov [24 mai 2013 nr. 17](lov/2013-05-24-17) (i kraft 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515)), endret ved lover [19 juni 2015 nr. 65](lov/2015-06-19-65) (i kraft 1 okt 2015), [10 feb 2017 nr. 5](lov/2017-02-10-5) (i kraft 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415), tidligere § 42), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)). **Endres** ved lov [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
+> Tilføyd ved lov [24 mai 2013 nr. 17](lov/2013-05-24-17) (i kraft 1 juli 2013 iflg. [res. 24 mai 2013 nr. 515](forskrift/2013-05-24-515)), endret ved lover [19 juni 2015 nr. 65](lov/2015-06-19-65) (i kraft 1 okt 2015), [10 feb 2017 nr. 5](lov/2017-02-10-5) (i kraft 1 apr 2017 iflg. [res. 31 mars 2017 nr. 415](forskrift/2017-03-31-415), tidligere § 42), [20 juni 2025 nr. 70](lov/2025-06-20-70) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1142](forskrift/2025-06-20-1142)), [11 des 2026 nr. 78](lov/2026-12-11-78) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2730](forskrift/2026-12-11-2730)).
 
 ### § 44 a. Gebyr for røyking i private kjøretøy med barn til stede
 
