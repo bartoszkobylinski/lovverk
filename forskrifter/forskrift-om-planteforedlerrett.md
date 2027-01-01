@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Landbruks- og matdepartementet"
 date_in_force: "1993-09-15"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "7b690b8a0f013936348810d550a36b99a456daaecc70862cabb799eb18815f38"
+xml_hash: "44ca13b39a9dee0b0f8aeabc92d7d314056e456d0f08169e169cb8fccbbda14a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -292,27 +292,27 @@ Sekretariatet for Plantesortsnemnda legges til Mattilsynet.
 
 ### § 18
 
-For virksomhet utført i forbindelse med gjennomføring av [lov om planteforedlerrett](lov/1993-03-12-32) skal følgende avgifter og gebyrer betales:
+For virksomhet utført i forbindelse med gjennomføring av lov
 
-- Søknadsgebyr kr 1 795
-- Årsavgift for beskyttet sort kr 2 150
-- Tilleggsavgift for ny betalingsfrist for årsavgift kr 595
-- Klagegebyr kr 1 555
-- Gjenopptakelsesgebyr kr 595
-- Gebyr for begjæring om oppreisning kr 1 200
-- Trykkingsavgift pr. side kr 241
-- Gebyr for merknader i registeret om overdragelse eller navneendring kr 241
-- Gebyr for merknader i registeret om endring i fullmektig forhold kr 241
-- Gebyr for merknader i registeret om pantsettelse kr 595
-- Gebyr for utskrifter fra registeret kr 241
+- Søknadsgebyr kr 1 850
+- Årsavgift for beskyttet sort kr 2 215
+- Tilleggsavgift for ny betalingsfrist for årsavgift kr 615
+- Klagegebyr kr 1 600
+- Gjenopptakelsesgebyr kr 615
+- Gebyr for begjæring om oppreisning kr 1 235
+- Trykkingsavgift pr. side kr 248
+- Gebyr for merknader i registeret om overdragelse eller navneendring kr 248
+- Gebyr for merknader i registeret om endring i fullmektig forhold kr 248
+- Gebyr for merknader i registeret om pantsettelse kr 615
+- Gebyr for utskrifter fra registeret kr 248
 
-Dersom et krav om anmerkning omfatter panteretter i flere planteforedlerretter m.m. som skal sikre samme pantekrav, betales et gebyr på kr 585 for den første anmerkningen med tillegg av kr 100 for hver ytterligere anmerkning i registeret.
+Dersom et krav om anmerkning omfatter panteretter i flere planteforedlerretter m.m. som skal sikre samme pantekrav, betales et gebyr på kr 605 for den første anmerkningen med tillegg av kr 100 for hver ytterligere anmerkning i registeret.
 
 I tillegg skal det betales gebyr for nyhetsprøving. Plantesortsnemnda fastsetter prøvegebyret etter en vurdering av hvert enkelt tilfelle med utgangspunkt i prøveinstitusjonens takster. Det skal ikke betales årsavgift for det året da planteforedlerretten ble meddelt.
 
 Plantesortsnemnda kan i særlige tilfeller gi tillatelse til utsatt frist for betaling av årsavgift.
 
-> Endret ved [forskrifter 6 feb 1995 nr. 262](forskrift/1995-02-06-262), [17 april 2008 nr. 371](forskrift/2008-04-17-371), [16 juni 2015 nr. 718](forskrift/2015-06-16-718) (i kraft 1 juli 2015), [12 des 2018 nr. 2027](forskrift/2018-12-12-2027) (i kraft 1 jan 2019), [19 des 2019 nr. 2078](forskrift/2019-12-19-2078) (i kraft 1 jan 2020), [23 des 2020 nr. 3173](forskrift/2020-12-23-3173) (i kraft 1 jan 2021), [21 des 2021 nr. 3934](forskrift/2021-12-21-3934) (i kraft 1 jan 2022), [20 des 2022 nr. 2372](forskrift/2022-12-20-2372) (i kraft 1 jan 2023), [18 des 2023 nr. 2174](forskrift/2023-12-18-2174) (i kraft 1 jan 2024), [19 des 2024 nr. 3318](forskrift/2024-12-19-3318) (i kraft 1 jan 2025), [19 des 2025 nr. 2824](forskrift/2025-12-19-2824) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 6 feb 1995 nr. 262](forskrift/1995-02-06-262), [17 april 2008 nr. 371](forskrift/2008-04-17-371), [16 juni 2015 nr. 718](forskrift/2015-06-16-718) (i kraft 1 juli 2015), [12 des 2018 nr. 2027](forskrift/2018-12-12-2027) (i kraft 1 jan 2019), [19 des 2019 nr. 2078](forskrift/2019-12-19-2078) (i kraft 1 jan 2020), [23 des 2020 nr. 3173](forskrift/2020-12-23-3173) (i kraft 1 jan 2021), [21 des 2021 nr. 3934](forskrift/2021-12-21-3934) (i kraft 1 jan 2022), [20 des 2022 nr. 2372](forskrift/2022-12-20-2372) (i kraft 1 jan 2023), [18 des 2023 nr. 2174](forskrift/2023-12-18-2174) (i kraft 1 jan 2024), [19 des 2024 nr. 3318](forskrift/2024-12-19-3318) (i kraft 1 jan 2025), [19 des 2025 nr. 2824](forskrift/2025-12-19-2824) (i kraft 1 jan 2026), [17 des 2026 nr. 3161](forskrift/2026-12-17-3161) (i kraft 1 jan 2027).
 
 ### Frister for betaling av avgift
 
