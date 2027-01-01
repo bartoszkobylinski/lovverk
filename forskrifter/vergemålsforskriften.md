@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2013-02-15"
-last_change_in_force: "2025-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "535992976e69d3c333712dd55d9e6e165969bc8858916228b705701b95d44dff"
+xml_hash: "034693070a684cd6da3c72c6fd3ea83c1b33137f3d257bce82d432f0b9748355"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -152,11 +152,11 @@ I politiattesten for oppnevnte verger skal det anmerkes om personen er siktet, t
 
 Innenfor rammene av lov, forskrift, vedtak eller instruks inngår statsforvalteren en avtale med vergen om de nærmere forhold knyttet til vergeoppdraget.
 
-For vergeoppdraget ytes det etter søknad en fast årlig godtgjøring på kr 5 000 til alminnelige verger og kr 10 000 til faste verger. Dersom statsforvalteren kommer til at vergeoppdraget er særskilt krevende, ytes det i stedet en fast årlig godtgjøring på kr 7 500 til alminnelige verger og kr 15 000 til faste verger.
+For vergeoppdraget ytes det etter søknad en fast årlig godtgjøring på kr 5 185 til alminnelige verger og kr 10 370 til faste verger. Dersom statsforvalteren kommer til at vergeoppdraget er særskilt krevende, ytes det i stedet en fast årlig godtgjøring på kr 7 778 til alminnelige verger og kr 15 555 til faste verger.
 
-Dersom omfanget av oppdraget tilsier det, kan det unntaksvis gis godtgjøring time for time etter en timesats på inntil kr 200 for alminnelige verger og inntil kr 400 for faste verger. Advokater som oppnevnes som verge, lønnes etter den offentlige salærsats, jf. [forskrift 3. desember 1997 nr. 1441 om salær fra det offentlige til advokater m.v. § 2](forskrift/1997-12-03-1441/§2). Vergen må godtgjøre at en fast årlig sats ikke gir en rimelig dekning, og dokumentere timeforbruk for vergearbeidet. Statsforvalteren bør i det enkelte tilfelle sette en grense for hvor mange timer som kan brukes til oppdraget.
+Dersom omfanget av oppdraget tilsier det, kan det unntaksvis gis godtgjøring time for time etter en timesats på inntil kr 207 for alminnelige verger og inntil kr 415 for faste verger. Advokater som oppnevnes som verge, lønnes etter den offentlige salærsats, jf. [forskrift 3. desember 1997 nr. 1441 om salær fra det offentlige til advokater m.v. § 2](forskrift/1997-12-03-1441/§2). Vergen må godtgjøre at en fast årlig sats ikke gir en rimelig dekning, og dokumentere timeforbruk for vergearbeidet. Statsforvalteren bør i det enkelte tilfelle sette en grense for hvor mange timer som kan brukes til oppdraget.
 
-> Endret ved forskrifter [12 mai 2021 nr. 1711](forskrift/2021-05-12-1711) (i kraft 1 juni 2021), [18 des 2024 nr. 3314](forskrift/2024-12-18-3314) (i kraft 1 jan 2025).
+> Endret ved forskrifter [12 mai 2021 nr. 1711](forskrift/2021-05-12-1711) (i kraft 1 juni 2021), [18 des 2024 nr. 3314](forskrift/2024-12-18-3314) (i kraft 1 jan 2025), [18 des 2026 nr. 3098](forskrift/2026-12-18-3098) (i kraft 1 jan 2027).
 
 ### § 17. Godtgjøring til nærstående
 
