@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Digitaliserings- og forvaltningsdepartementet"
 date_in_force: "2004-07-01"
-last_change_in_force: "2022-12-20"
+last_change_in_force: "2027-01-01"
 last_updated: "2024-01-02"
-xml_hash: "06cb0f0f2afe76f3cd7e3ddb792aad7d8c4d59d96036fb75c17a010b5eb4a5da"
+xml_hash: "63bbffb4401bfe42e0d36e255f111cf34058ed69465763340aa0e1a605ca6de2"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-08T15:15:13.254033+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -301,11 +301,11 @@ Ved mottak av melding som er underlagt krav om bruk av avansert elektronisk sign
 1. at signaturen lar seg verifisere, herunder at meldingen ikke er endret,
 2. at tilknyttet sertifikat fortsatt er gyldig og ikke suspendert eller trukket tilbake, eller det dokumenteres at sertifikatet var gyldig på signeringstidspunktet,
 3. at sertifikatet er egnet for den aktuelle anvendelse, herunder sertifikatets sikkerhetsnivå og eventuelle begrensninger i sertifikatets anvendelsesområde,
-4. at sertifikatet er utstedt av en sertifikatutsteder som anbefales eller er anerkjent av koordineringsorganet, jf. [§ 36](forskrift/2004-06-25-988/§36), eller som forvaltningsorganet kan akseptere i henhold til sin sikkerhetsstrategi.
+4. at sertifikatet er utstedt av en sertifikatutsteder som anbefales eller er anerkjent av koordineringsorganet, jf. [§ 38](forskrift/2004-06-25-988/§38), eller som forvaltningsorganet kan akseptere i henhold til sin sikkerhetsstrategi.
 
 Hvis en melding som er signert med avansert elektronisk signatur ikke tilfredsstiller kontrollene i første ledd, og dette har betydning for behandling av meldingen i forvaltningsorganet, skal det sendes melding til avsender i henhold til reglene i [§ 7](forskrift/2004-06-25-988/§7).
 
-> **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+> Endret ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
 
 ### § 28. Arkivering av avansert elektronisk signatur mv.
 
@@ -365,11 +365,40 @@ Bestemmelsene i [lov 15. juni 2018 nr. 38 om behandling av personopplysninger (p
 
 > Endret ved forskrift [20 des 2022 nr. 2304](forskrift/2022-12-20-2304).
 
-## Kapittel 8. Diverse bestemmelser
+## Kapittel 8. Digitale fellesløsninger forvaltet av Digitaliseringsdirektoratet
 
-> **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
 
-### § 36. Koordinerende organ
+### § 36. Digitale fellesløsninger
+
+Digitaliseringsdirektoratet skal drifte, forvalte eller stille til rådighet digitale fellesløsninger til bruk i offentlig oppgaveløsning, som kan dekke følgende:
+
+1. Plattformfunksjonalitet
+2. Funksjonalitet for tjenesteproduksjon
+3. Funksjonalitet for å sikre fysiske og juridiske personer tilgang til offentlige tjenester gjennom innlogging, tilgangsstyring og mulighet til å opptre på vegne av andre
+4. Samtykkefunksjonalitet
+5. Funksjonalitet for varsling
+6. Funksjonalitet for hendelsesdistribusjon og datadeling, inkludert meldings- og dialogtjenester
+7. Funksjonalitet for signering
+8. Funksjonalitet for tilgjengeliggjøring av informasjon til sluttbruker
+9. Funksjonalitet for brukerstøtte
+10. Funksjonalitet for oppslag i offentlige registre
+
+> Tilføyd ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+
+### § 37. Behandling av personopplysninger
+
+Digitaliseringsdirektoratet kan behandle personopplysninger, herunder opplysninger som nevnt i [personvernforordningen artiklene 9](lov/2018-06-15-38/gdpr/a9) og [10](lov/2018-06-15-38/gdpr/a10), når dette er nødvendig for å drifte, forvalte eller stille til rådighet funksjoner som nevnt i § 36.
+
+Offentlige skoler kan dele personopplysninger med Digitaliseringsdirektoratet når dette er nødvendig for å utstede elektronisk ID til elever ved skolen.
+
+> Tilføyd ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+
+## Kapittel 9. Diverse bestemmelser
+
+> Endret ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027, tidligere kapittel 8).
+
+### § 38. Koordinerende organ
 
 Kongen kan utpeke et organ som har koordineringsansvar for forvaltningens bruk av sikkerhetstjenester og -produkter ved elektronisk kommunikasjon med og i forvaltningen.
 
@@ -379,9 +408,9 @@ Koordineringsorganet kan bestemme at det under tjeneste for forvaltningsorganer 
 
 Koordineringsorganet kan bestemme at det ved elektronisk kommunikasjon med og i forvaltningen bare skal benyttes sertifikater som er oppført på liste publisert i henhold til [forskrift 21. november 2019 nr. 1578 om selvdeklarasjon av ordninger for elektronisk identifikasjon (selvdeklarasjonsforskriften) § 13](forskrift/2019-11-21-1578/§13) første ledd.
 
-> Endret ved forskrift [20 des 2022 nr. 2304](forskrift/2022-12-20-2304). **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+> Endret ved forskrifter [20 des 2022 nr. 2304](forskrift/2022-12-20-2304), [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027, tidligere § 36).
 
-### § 37. Overgangsbestemmelse – kobling mot register over digital kontaktinformasjon og reservasjon – bruk av samtykker og varslingsadresser
+### § 39. Overgangsbestemmelse – kobling mot register over digital kontaktinformasjon og reservasjon – bruk av samtykker og varslingsadresser
 
 Forvaltningsorganer som kobler seg til register over digital kontaktinformasjon og reservasjon, må bruke den kontaktinformasjonen som er registrert om vedkommende i registeret for å sende varsel etter [§ 8](forskrift/2004-06-25-988/§8) tredje ledd annet punktum fra de er koblet opp. Alle forvaltningsorganer skal benytte den kontaktinformasjonen som er registrert i register over digital kontaktinformasjon og reservasjon til å sende varsel etter [§ 8](forskrift/2004-06-25-988/§8) tredje ledd annet punktum senest fra 1. januar 2016.
 
@@ -391,18 +420,18 @@ Med mindre et avgitt samtykke er tidsbegrenset, gjelder samtykke til elektronisk
 
 Denne bestemmelsen gjelder ikke utover 1. januar 2016.
 
-> **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+> Endret ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027, tidligere § 37).
 
-### § 38. Gjenbruk av personopplysninger i kontaktregisteret tilknyttet ID-porten
+### § 40. Gjenbruk av personopplysninger i kontaktregisteret tilknyttet ID-porten
 
 Personopplysninger som er registrert om den enkelte i kontaktregisteret som er tilknyttet ID-porten kan utleveres til og gjenbrukes i register over digital kontaktinformasjon og reservasjon.
 
 Den enkelte skal informeres om utleveringen og om adgangen til å oppdatere opplysningene, samt om adgangen til å reservere seg mot elektronisk kommunikasjon, jf. [§ 9](forskrift/2004-06-25-988/§9), og om adgang til å slette kontaktopplysningene.
 
-> **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+> Endret ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027, tidligere § 38).
 
-### § 39. Ikrafttredelse
+### § 41. Ikrafttredelse
 
 Forskriften trer i kraft 1. juli 2004.
 
-> Forskriften endret i sin helhet ved [forskrift 7 feb 2014 nr. 102](forskrift/2014-02-07-102) (i kraft straks og 1 juli 2014). **Endres** ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027).
+> Forskriften endret i sin helhet ved [forskrift 7 feb 2014 nr. 102](forskrift/2014-02-07-102) (i kraft straks og 1 juli 2014), endret ved forskrift [4 des 2026 nr. 2641](forskrift/2026-12-04-2641) (i kraft 1 jan 2027, tidligere § 39).
