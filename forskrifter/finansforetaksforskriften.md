@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-12-04"
+last_change_in_force: "2027-01-01"
 last_updated: "2025-09-22"
-xml_hash: "41ea9a85981538459173912c6313543579784723c957eb6f1daf2caf06b6b378"
+xml_hash: "4ae22849bb95bd66d24f49075254645fa2f07d6db607ed98b79a5b2833549ae8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -52,11 +52,11 @@ Kraftleverandører som felles fakturerer nettjenester og elektrisk energi i henh
 
 Finansieringsvirksomhet etter første ledd skal være begrenset til å yte kreditt til foretakets kunder for betaling av nettleie. Foretaket skal ikke låne penger fra annet enn selskaper i samme konsern og finansforetak.
 
-Foretak som driver finansieringsvirksomhet etter første ledd, pålegges opplysningsplikt ovenfor Finanstilsynet tilsvarende den som følger av [lov 7. desember 1956 nr. 1](lov/1956-12-07-1) om tilsynet med finansforetak mv. [§ 3](lov/1956-12-07-1/§3) annet ledd annet punktum og tredje ledd.
+Foretak som driver finansieringsvirksomhet etter første ledd, pålegges opplysningsplikt overfor Finanstilsynet tilsvarende den som følger av [lov 21. juni 2024 nr. 41 om Finanstilsynet § 3-1](lov/2024-06-21-41/§3-1).
 
 [Finansforetaksloven § 3-7](lov/2015-04-10-17/§3-7) gjelder så langt den passer for foretak som driver finansieringsvirksomhet etter første ledd.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 1-6. Unntak for AutoPASS-utstedere
 
@@ -64,11 +64,11 @@ AutoPASS-utstedere i henhold til [forskrift om utstedervirksomhet for bompenger 
 
 Finansieringsvirksomheten etter første ledd skal være begrenset til å yte kreditt til AutoPASS-utsteders kunder for avtalepasseringer i henhold til [forskrift om utstedervirksomhet for bompenger og ferjebilletter § 6](forskrift/2018-12-14-1917/§6).
 
-Foretak som driver finansieringsvirksomhet etter første ledd, pålegges opplysningsplikt overfor Finanstilsynet tilsvarende den som følger av [lov 7. desember 1956 nr. 1](lov/1956-12-07-1) om tilsynet med finansforetak mv. [§ 3](lov/1956-12-07-1/§3) annet ledd annet punktum og tredje ledd.
+Foretak som driver finansieringsvirksomhet etter første ledd, pålegges opplysningsplikt overfor Finanstilsynet tilsvarende den som følger av [lov 21. juni 2024 nr. 41 om Finanstilsynet § 3-1](lov/2024-06-21-41/§3-1).
 
 [Finansforetaksloven § 3-7](lov/2015-04-10-17/§3-7) gjelder så langt den passer for AutoPASS-utstedere som driver finansieringsvirksomhet etter første ledd
 
-> Tilføyd ved forskrift [7 mai 2019 nr. 568](forskrift/2019-05-07-568). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [7 mai 2019 nr. 568](forskrift/2019-05-07-568), endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 1-7. Unntak for visse typer betalingstjenester
 
@@ -129,9 +129,11 @@ E-pengetoken som definert i forordning [(EU) 2023/1114](eu/32023r1114) om marked
 
 ### § 2-1. Unntak fra lovens bestemmelser for betalingsforetak
 
-[Finansforetaksloven § 6-2](lov/2015-04-10-17/§6-2) tredje ledd, § 6-4 fjerde ledd, § 12-10, § 13-5 annet ledd og § 13-6 annet til syvende ledd, samt § 6-1 siste ledd i forskriften her gjelder ikke for betalingsforetak.
+[Finansforetaksloven § 6-4 femte ledd](lov/2015-04-10-17/§6-4/ledd/5), [§ 8-16](lov/2015-04-10-17/§8-16), [§ 12-10](lov/2015-04-10-17/§12-10), [§ 13-6](lov/2015-04-10-17/§13-6) annet til syvende ledd samt [§ 6-2](forskrift/2016-12-09-1502/§6-2) i forskriften her gjelder ikke for betalingsforetak.
 
-> Endret ved forskrift [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+Finanstilsynet kan bestemme at [finansforetakslovens § 8-16](lov/2015-04-10-17/§8-16) likevel skal gjelde for betalingsforetak, dersom virksomhetens art, omfang og kompleksitet tilsier det.
+
+> Endret ved forskrifter [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 2-1a. Krav til ansvarsforsikring for betalingsfullmektiger
 
@@ -181,9 +183,11 @@ Betalingsforetak som driver andre forretningsaktiviteter enn betalingstjenester 
 
 ### § 2-7. Unntak for lovens bestemmelser for e-pengeforetak
 
-[Finansforetaksloven § 12-10](lov/2015-04-10-17/§12-10), [§ 13-5](lov/2015-04-10-17/§13-5) annet ledd og [§ 13-6](lov/2015-04-10-17/§13-6) annet til syvende ledd gjelder ikke for e-pengeforetak.
+[Finansforetaksloven § 6-4 femte ledd](lov/2015-04-10-17/§6-4/ledd/5), [§ 8-16](lov/2015-04-10-17/§8-16), [§ 12-10](lov/2015-04-10-17/§12-10) og [§ 13-6 annet](lov/2015-04-10-17/§13-6/ledd/2) til [syvende ledd](lov/2015-04-10-17/§13-6/ledd/7) samt [§ 6-2](forskrift/2016-12-09-1502/§6-2) i forskriften her gjelder ikke for e-pengeforetak.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+Finanstilsynet kan bestemme at [finansforetakslovens § 8-16](lov/2015-04-10-17/§8-16) likevel skal gjelde for e-pengeforetak, dersom virksomhetens art, omfang og kompleksitet tilsier det.
+
+> Endret ved forskrift[18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 2-8. Bruk av agenter
 
@@ -387,17 +391,7 @@ Opplysningsfullmektigen skal uten ugrunnet opphold gi Finanstilsynet skriftlig m
 
 ## Kapittel 3. Konsesjonsbehandling
 
-### § 3-1. Egnethet
-
-Ved søknad om konsesjon skal bare leder for nøkkelfunksjoner godkjennes av departementet.
-
-Finansforetaket skal gi Finanstilsynet melding ved skifte av leder for nøkkelfunksjoner. Slik melding skal så vidt mulig gis på forhånd. [Finansforetaksloven § 8-9](lov/2015-04-10-17/§8-9) annet og tredje ledd gjelder ved slike meldinger.
-
-Finansforetak skal gi melding til Finanstilsynet når personer som nevnt i [finansforetaksloven § 3-1](lov/2015-04-10-17/§3-1) fjerde ledd er skiftet ut fordi de ikke lenger oppfyller egnethetskravene.
-
-> **Oppheves** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
-
-### § 3-2. Tilleggskrav til søknad om tillatelse som betalingsforetak og e-pengeforetak
+### § 3-1. Tilleggskrav til søknad om tillatelse som betalingsforetak og e-pengeforetak
 
 Søknad om tillatelse til å drive virksomhet som betalingsforetak, e-pengeforetak eller opplysningsfullmektig skal i tillegg til kravene i [finansforetaksloven § 3-1](lov/2015-04-10-17/§3-1) også inneholde følgende dokumentasjon:
 
@@ -410,15 +404,15 @@ Søknad om tillatelse til å drive virksomhet som betalingsforetak, e-pengeforet
 
 Denne bestemmelsen gjelder ikke for søknad om begrenset tillatelse som betalingsforetak.
 
-> Tilføyd ved forskrift [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019, se endringen for overgangsregler), endret ved forskrift [20 aug 2026 nr. 1657](forskrift/2026-08-20-1657) (i kraft 1 sep 2026). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019, se endringen for overgangsregler), endret ved forskrifter [20 aug 2026 nr. 1657](forskrift/2026-08-20-1657) (i kraft 1 sep 2026), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 3-2).
 
-### § 3-3. Gjennomføring av forordning
+### § 3-2. Gjennomføring av forordning
 
 [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2019/410](eu/32019r0410) om supplerende regler til europaparlamentets- og rådsdirektiv [(EU) 2015/2366](eu/32015l2366) hva gjelder tekniske reguleringsstandarder som presiserer detaljene for og strukturen i opplysningene som skal meldes på området betalingstjenester av vedkommende myndigheter til Den europeiske banktilsynsmyndighet gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
 [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2019/411](eu/32019r0411) om supplerende regler til europaparlamentets- og rådsdirektiv [(EU) 2015/2366](eu/32015l2366) hva gjelder tekniske reguleringsstandarder som fastsetter tekniske krav til utvikling, drift og vedlikehold av det elektroniske sentrale registeret og om adgang til informasjon fra dette gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
-> Tilføyd ved forskrift [19 april 2023 nr. 514](forskrift/2023-04-19-514) (i kraft 20 april 2023), endret ved forskrift [19 april 2023 nr. 516](forskrift/2023-04-19-516) (i kraft 20 april 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [19 april 2023 nr. 514](forskrift/2023-04-19-514) (i kraft 20 april 2023), endret ved forskrifter [19 april 2023 nr. 516](forskrift/2023-04-19-516) (i kraft 20 april 2023), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 3-3).
 
 ## Kapittel 4. Norske finansforetaks virksomhet i annen EØS-stat
 
@@ -512,7 +506,9 @@ Distribusjon og innløsning av elektroniske penger kan skje gjennom fysiske elle
 
 ## Kapittel 5. Utenlandske foretaks virksomhet her i riket
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+### Del I. Utenlandske forsikringsforetak og pensjonsforetak
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 5-1. Gjenforsikringsvirksomhet
 
@@ -548,33 +544,206 @@ Pensjonsforetak som nevnt i første ledd kan starte forvaltningen av pensjonsord
 
 > Endret ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023).
 
-### § 5-8. Filial, agent og grensekryssende virksomhet for e-pengeforetak og betalingsforetak
-
-Melding om filialer av betalingsforetak og e-pengeforetak skal inneholde opplysningene i [finansforetaksloven § 5-2](lov/2015-04-10-17/§5-2) første ledd med unntak av bokstav f. Det kreves ikke bekreftelse fra hjemstaten på at personer som nevnt i [§ 5-2](forskrift/2016-12-09-1502/§5-2) første ledd bokstav d og e oppfyller egnethetskravene. Melding skal inneholde filialens rutiner for internkontroll og filialens virksomhetsplan med budsjetter for hvert av de tre første driftsårene. Meldingen skal også angi om foretaket planlegger å utkontraktere deler av virksomheten i Norge.
-
-Finanstilsynet skal svare hjemstaten innen én måned etter mottak av melding. Filialen kan starte sin virksomhet i Norge når den er registrert i hjemstatens nasjonale register.
-
-Melding om betalingsforetak eller e-pengeforetak som skal drive grensekryssende virksomhet skal inneholde opplysninger som nevnt i [§ 5-2](forskrift/2016-12-09-1502/§5-2) første ledd bokstav b og h, jf. [§ 5-5](forskrift/2016-12-09-1502/§5-5) første ledd tredje punktum. Den grensekryssende virksomheten kan starte når hjemstatens tilsynsmyndigheter har bekreftet overfor foretaket at slik virksomhet kan startes. Meldingen skal også angi om foretaket planlegger å utkontraktere deler av virksomheten i Norge.
-
-Melding om agent for betalingsforetak eller e-pengeforetak skal inneholde informasjon som angitt i [finansforetaksforskriften § 4-5](forskrift/2016-12-09-1502/§4-5). Internkontrollordning som angitt i [§ 4-5](forskrift/2016-12-09-1502/§4-5) annet ledd bokstav b skal oppdateres fortløpende, og det skal uten ugrunnet opphold gis melding til Finanstilsynet ved vesentlige endringer. Dersom Finanstilsynet har innvendinger mot foretakets bruk av agenten, kan Finanstilsynet melde fra til hjemstaten om dette. Agenten kan starte opp virksomhet når den er registrert i hjemstatens nasjonale register.
-
-> Endret ved forskrift [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019). **Oppheves** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
-
-### § 5-9. Gjennomføring av forordning
-
-[EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) forordning [(EU) 2020/1423](eu/32020r1423) om supplerende regler til europaparlamentets- og rådsdirektiv [(EU) 2015/2366](eu/32015l2366) hva gjelder tekniske reguleringsstandarder som presiserer kriteriene for å utpeke sentrale kontaktpunkter på området betalingstjenester og om funksjonene til disse sentrale kontaktpunktene gjelder som forskrift med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
-
-Første ledd er ikke til hinder for at Finanstilsynet kan kreve at det utpekes sentralt kontaktpunkt etter [hvitvaskingsforskriften § 7-2](forskrift/2018-09-14-1324/§7-2).
-
-> Tilføyd ved forskrift [27 april 2023 nr. 626](forskrift/2023-04-27-626) (i kraft 28 april 2023). **Oppheves** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
-
 ### Del II. Utenlandske kredittinstitusjoner mv.
 
-> **Tilføyes** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-8. Filialer av kredittinstitusjoner mv. med hovedsete utenfor EØS (tredjelandsfilialer)
+
+Med tredjelandsfilial menes i dette kapittelet
+
+1. en filial etablert i Norge av et foretak med hovedsete i et land utenfor EØS som skal ta imot innskudd, drive utlånsvirksomhet eller stille garantier, og
+2. en filial etablert i Norge av en kredittinstitusjon med hovedsete i et land utenfor EØS.
+
+Med hovedforetak menes et foretak som har etablert tredjelandsfilial, samt, når det er relevant, alle foretak som etter norsk rett ville blitt ansett som morforetak til hovedforetaket.
+
+Foretak med hovedsete utenfor EØS kan bare ta imot innskudd eller andre tilbakebetalingspliktige midler i Norge gjennom filial i Norge.
+
+Foretak med hovedsete utenfor EØS som, dersom foretaket hadde vært etablert innenfor EØS, ville være å anse som en kredittinstitusjon eller ville oppfylle kriteriene i kapitalkravsforordningen artikkel 4 nr. 1 punkt 1 bokstav a og bokstav b, kan bare drive utlånsvirksomhet eller stille garantier for egen regning i Norge gjennom filial i Norge.
+
+Foretak som nevnt i tredje og fjerde ledd, må ha tillatelse før det kan etablere filial og drive virksomhet i Norge som nevnt gjennom filialen. Søknad om tillatelse skal inneholde en virksomhetsplan. Filialen kan bare yte de tjenestene tillatelsen omfatter, og kan ikke yte tjenester grensekryssende i andre EØS-stater.
+
+Finanstilsynet skal forelegge søknad om tillatelse til å etablere tredjelandsfilial for tilsynsmyndigheten i landet der foretaket har sitt hovedsete. Tillatelse skal ikke gis dersom foretaket ikke oppfyller kravene som gjelder i hjemlandet, eller det er rimelig grunn til å anta at foretaket vil overtre eller ikke oppfylle disse kravene i løpet av de neste 12 månedene. Virksomheten det søkes om tillatelse til å drive gjennom filial må være omfattet av foretakets tillatelse og tilsyn i hjemlandet. Finanstilsynet må ha tilgang til alle nødvendige opplysninger fra tilsynsmyndigheten i foretakets hjemland.
+
+Filialen må oppfylle kravene i [finansforetaksloven § 5-6](lov/2015-04-10-17/§5-6), kravene i [bokføringsloven](lov/2004-11-19-73) og forskrifter gitt i medhold av [bokføringsloven](lov/2004-11-19-73), samt kravene i § 5-11 om risikostyring og internkontroll mv., § 5-12 om kapital og § 5-13 om likviditet.
+
+Krav om tjenesteyting gjennom filial påvirker ikke kundenes etablerte rettigheter etter avtaler som er inngått før denne bestemmelsen trådte i kraft.
+
+Vilkår som angitt i direktiv [2013/36/EU](eu/32013l0036) artikkel 48c nr. 4 bokstav d skal fremgå av tillatelsen.
+
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-9. Unntak for krav til tillatelse for tredjelandsfilialer
+
+Krav om tillatelse etter [§ 5-8](forskrift/2016-12-09-1502/§5-8), jf. [finansforetaksloven § 5-6](lov/2015-04-10-17/§5-6), gjelder ikke der det ytes tjenester som nevnt i [§ 5-8](forskrift/2016-12-09-1502/§5-8) direkte fra forretningssted utenfor EØS til en kunde eller motpart i Norge som er
+
+1. et foretak som inngår i samme konsern
+2. en kredittinstitusjon, eller
+3. en ikke-profesjonell kunde, en kvalifisert motpart eller en profesjonell kunde som utelukkende på eget initiativ henvender seg til foretaket for å motta produkter eller tjenester som nevnt i [§ 5-8](forskrift/2016-12-09-1502/§5-8).
+
+Et initiativ fra en kunde eller motpart som nevnt i første ledd bokstav c, gir ikke rett til å markedsføre andre kategorier produkter eller tjenester overfor den berørte kunden eller motparten uten filial, bortsett fra produkter eller tjenester som er nødvendige eller nært knyttet til tjenesten eller produktet som kunden eller motparten opprinnelig tok initiativ til.
+
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-10. Ulike kategorier tredjelandsfilialer
+
+Finanstilsynet skal klassifisere en filial som en klasse 1-tredjelandsfilial dersom filialen oppfyller minst ett av følgende vilkår:
+
+1. den totale verdien av eiendeler som er bokført eller har oppstått i filialen i Norge utgjør et beløp i norske kroner som tilsvarer 5 milliarder euro eller mer,
+2. filialen har tillatelse til å motta innskudd eller andre tilbakebetalingspliktige midler fra ikke-profesjonelle kunder, og summen av slike innskudd og tilbakebetalingspliktige midler utgjør 5 prosent eller mer av filialens totale forpliktelser, eller overstiger et beløp i norske kroner som tilsvarer 50 millioner euro,
+3. filialen skal ikke anses som en kvalifisert tredjelandsfilial, jf. tredje ledd.
+
+Hvis filialen ikke oppfyller ett eller flere av vilkårene i første ledd, skal Finanstilsynet klassifisere filialen som en klasse 2-tredjelandsfilial.
+
+En tredjelandsfilial skal anses som en kvalifisert tredjelandsfilial hvis EU har besluttet at vilkårene for dette er oppfylt og vedkommende tredjeland er registrert i EBAs register, jf. reglene i direktiv [2013/36/EU](eu/32013l0036) artikkel 48b.
+
+Hvis en klasse 1-tredjelandsfilial ikke lenger oppfyller i første ledd, skal Finanstilsynet umiddelbart omklassifisere den til en klasse 2-tredjelandsfilial. Hvis en filial som har blitt klassifisert som en klasse 2-tredjelandsfilial oppfyller minst ett av vilkårene i første ledd, skal Finanstilsynet omklassifisere den til en klasse 1-tredjelandsfilial med virkning fra fire måneder etter at den oppfylte minst ett av vilkårene i første ledd.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-11. Krav til ledelsen av filialen, risikostyring og internkontroll i tredjelandsfilialer
+
+En tredjelandsfilial skal ha minst to personer i Norge som ivaretar den faktiske ledelsen av filialen. De skal sette av tilstrekkelig tid til å utføre sine oppgaver i filialen.
+
+[Finansforetaksloven §§ 8-16](lov/2015-04-10-17/§8-16) og [13-5 første](lov/2015-04-10-17/§13-5/ledd/1) og [tredje ledd](lov/2015-04-10-17/§13-5/ledd/3) om risikostyring og internkontroll med videre, [DORA-loven](lov/2025-05-27-18) samt [CRR/CRD-forskriften §§ 42](forskrift/2014-08-22-1097/§42) til [44](forskrift/2014-08-22-1097/§44) om uavhengige kontrollfunksjoner, gjelder tilsvarende for tredjelandsfilialer.
+
+Filialens retningslinjer og rutiner for styring og kontroll av risiko skal omfatte utkontrakterte oppgaver. Reglene i CRR/CRD-forskriften § 40d om utkontraktering gjelder tilsvarende.
+
+Filialens retningslinjer og rutiner skal omfatte bokføring av eiendeler og forpliktelser og beskrive hvordan de er i samsvar med filialens forretningsstrategi.
+
+Filialens retningslinjer og rutiner skal godkjennes og regelmessig gjennomgås av hovedvirksomhetens ledelsesorgan. Filialen skal rapportere direkte til hovedvirksomhetens ledelsesorgan om risikoer og systemer for risikostyring, herunder om endringer i disse.
+
+Filialer som gjennomfører «back-to-back» eller konserninterne transaksjoner skal ha tilstrekkelige ressurser til å identifisere og håndtere motpartens kredittrisiko på en forsvarlig måte når vesentlige risikoer knyttet til eiendeler som er bokført hos tredjelandsfilialen overføres til motparten.
+
+Hvis kritiske eller viktige oppgaver i filialen ivaretas av hovedvirksomheten, skal disse oppgavene ivaretas i tråd med interne ordninger eller konserninterne avtaler.
+
+Reglene i [kapittel 15 del I](forskrift/2016-12-09-1502/KAPITTEL_15-1) om godtgjørelsesordninger og plikten til å offentliggjøre opplysninger om disse etter kapitalkravsforordningen artikkel 450 nr. 1 bokstav g, h, i og k gjelder tilsvarende for tredjelandsfilialer.
+
+Filialen skal sørge for at en uavhengig tredjepart regelmessig utarbeider en rapport med vurderinger av filialens etterlevelse av kravene som gjelder for filialen etter [finansforetaksloven](lov/2015-04-10-17), [bokføringsloven](lov/2004-11-19-73) og forskrifter som er gitt i medhold av nevnte lover. Rapporten med funn og konklusjoner skal sendes Finanstilsynet.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-12. Krav til kapital som skal deponeres i Norge av tredjelandsfilialer
+
+Kapitalen som deponeres i Norge, jf. [finansforetaksloven § 5-6 tredje ledd](lov/2015-04-10-17/§5-6/ledd/3), skal for foretak som har vært i drift minst tre år, minst utgjøre 2,5 prosent av gjennomsnittet av filialens forpliktelser de tre siste regnskapsår for klasse 1-tredjelandsfilialer, og minst 0,5 prosent av gjennomsnittet av filialens forpliktelser de tre siste regnskapsår for klasse 2-tredjelandsfilialer.
+
+For klasse 1-tredjelandsfilialer som har vært i drift i kortere tid enn tre regnskapsår, skal kapitalen som deponeres i Norge minst utgjøre 2,5 prosent av forpliktelsene på tidspunktet da filialen fikk tillatelse, men ikke mindre enn et beløp i norske kroner som tilsvarer 10 millioner euro. For klasse 2-tredjelandsfilialer som har vært i drift i kortere tid enn tre regnskapsår, skal kapitalen som deponeres minst utgjøre 0,5 prosent av forpliktelsene på tidspunktet da filialen fikk tillatelse, men ikke mindre enn et beløp i norske kroner som tilsvarer 5 millioner euro.
+
+Kravene i første og annet ledd kan oppfylles med:
+
+1. kontanter eller kontantlignende instrumenter som definert i kapitalkravsforordningen artikkel 4 nr. 1 punkt 60,
+2. statsobligasjoner utstedt av en sentralregjering eller en sentralbank i EØS, eller
+3. andre instrumenter som kan anvendes til å dekke risiko eller tap straks og uten begrensinger.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-13. Krav til likviditet i tredjelandsfilialer
+
+Tredjelandsfilialer skal ha en likviditetsreserve som dekker minst 100 prosent av netto likviditetsutgang i en periode på minst 30 dager. Klasse 1-tredjelandsfilialer skal i tillegg oppfylle kravene til likviditetsreserve i kapitalkravsforordningen sjette del avdeling 1 og kravene i forordning [(EU) 2015/61](eu/32015r0061) om utfylling av forordning [(EU) nr. 575/2013](eu/32013r0575) med hensyn til krav til likviditetsreserve for kredittinstitusjoner, jf. [CRR/CRD-forskriften § 2 annet ledd nr. 2](forskrift/2014-08-22-1097/§2/ledd/2/nummer/2).
+
+Likvide midler som oppfyller kravene i første ledd, skal plasseres i Norge hos en bank som ikke er en del av samme konsern som tredjelandsfilialen.
+
+Finanstilsynet kan ved enkeltvedtak unnta kvalifiserte tredjelandsfilialer fra krav til likviditet.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-14. Rapportering fra tredjelandsfilialer
+
+Tredjelandsfilialer skal straks underrette Finanstilsynet dersom hovedvirksomheten ikke oppfyller kravene etter lovgivningen i hjemstaten, eller det er grunn til å anta at det vil skje i løpet av de neste tolv månedene.
+
+Tredjelandsfilialer skal regelmessig rapportere minst følgende opplysninger til Finanstilsynet:
+
+1. eiendeler og forpliktelser som er bokført hos eller som har sin opprinnelse i filialen, jf. [forskrift 16. desember 1998 nr. 1240 om årsregnskap for banker, kredittforetak og finansieringsforetak](forskrift/1998-12-16-1240), og som særskilt angir:
+
+   1. de største eiendelene og forpliktelsene klassifisert etter sektor og type motpart, herunder eksponeringer i finansiell sektor
+   2. vesentlig eksponering og konsentrasjon av finansieringskilder til spesifiserte typer motparter
+   3. vesentlige interne transaksjoner med hovedvirksomheten og med foretak i konsernet.
+2. filialens etterlevelse av kravene som gjelder for den etter [finansforetaksloven](lov/2015-04-10-17), [bokføringsloven](lov/2004-11-19-73) og forskrifter gitt i medhold av nevnte lover
+3. aggregerte opplysninger om eiendeler og forpliktelser som holdes eller er bokført hos datterforetak og andre tredjelandsfilialer i konsernet i EØS-området
+4. hovedvirksomhetens etterlevelse av kravene som gjelder for virksomheten på individuell og konsolidert basis
+5. hovedvirksomhetens gjenopprettingsplaner og de særlige tiltak som kan iverksettes for filialene, herunder endringer i planene
+6. hovedvirksomhetens forretningsstrategi for filialen, herunder endringer i denne
+7. tjenester som hovedvirksomheten yter til kunder i EØS på kundens eget initiativ.
+
+Klasse 1-filialer skal rapportere etter annet ledd minst to ganger i året og klasse 2-filialer minst en gang i året. Finanstilsynet kan ved enkeltvedtak unnta en kvalifisert tredjelandsfilial fra rapporteringskravene i paragrafen her for opplysninger om hovedvirksomheten, forutsatt at Finanstilsynet kan innhente opplysningene direkte fra hovedvirksomhetens tilsynsmyndigheter.
+
+Finanstilsynet kan kreve hyppigere rapportering og ytterligere opplysninger enn nevnt i paragrafen her, jf. [finanstilsynsloven § 3-4](lov/2024-06-21-41/§3-4), herunder opplysninger om innskuddsgarantiordningene som gjelder for filialens kunder, om hovedvirksomhetens vesentlige vurderinger av risiko og kapitalbehov og om avgjørelser fattet av hovedvirksomhetens tilsynsmyndigheter.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-15. Tilsynsmessig oppfølging, retting og pålegg mv.
+
+Finanstilsynet skal føre tilsyn med tredjelandsfilialers overholdelse av reglene som gjelder for filialen etter [finansforetaksloven § 5-6](lov/2015-04-10-17/§5-6), [bokføringsloven](lov/2004-11-19-73) og forskriften her, jf. [finanstilsynsloven § 1-2 tredje ledd](lov/2024-06-21-41/§1-2/ledd/3).
+
+Finanstilsynet skal se til at tredjelandsfilialer har hensiktsmessige og klare retningslinjer, rutiner og strategier for å overholde kravene som gjelder for filialen etter [finansforetaksloven](lov/2015-04-10-17) og tilhørende forskrifter.
+
+Bestemmelsene i [finansforetaksloven § 14-6 første](lov/2015-04-10-17/§14-6/ledd/1), [annet](lov/2015-04-10-17/§14-6/ledd/2) og [tredje ledd første punktum](lov/2015-04-10-17/§14-6/ledd/3/setning/1) om vurdering av risiko og kapitalbehov og tilsynsmessig oppfølging med videre, gjelder tilsvarende for tredjelandsfilialer.
+
+Dersom det er, eller det er grunn til å anta at det i nær framtid vil være manglende etterlevelse av krav som gjelder for filialen etter lov eller etter bestemmelser i medhold av lov eller filialen vurderes å utgjøre en unødig risiko for finansiell stabilitet i Norge eller i EØS, kan Finanstilsynet pålegge filialen:
+
+1. å deponere ytterligere kapital i Norge utover kravene i [finansforetaksloven § 5-6 tredje ledd](lov/2015-04-10-17/§5-6/ledd/3), jf. denne forskriften § 5-12
+2. å oppfylle krav til likviditet utover kravene i § 5-13
+3. å endre organiseringen, styringen og kontrollen av filialen og de strategier, prosesser, retningslinjer og rutiner som virksomheten drives etter
+4. å endre eller begrense virksomheten.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-16. Pålegg om å etablere datterforetak eller redusere systemrisiko
+
+Finanstilsynet kan pålegge en tredjelandsfilial å søke tillatelse som datterforetak dersom en tredjelandsfilial
+
+1. har ytt tjenester som krever tillatelse som tredjelandsfilial etter kapittelet her til kunder eller motparter i en annen EØS-stat, eller
+2. er vurdert som systemviktig og utgjør en vesentlig risiko for finansiell stabilitet i Norge eller EØS, eller
+3. har eiendeler i Norge som utgjør et beløp i norske kroner som tilsvarer minst 10 milliarder euro eller sammen med andre tredjelandsfilialer i EØS som tilhører samme konsern, har eiendeler som utgjør et beløp i norske kroner som tilsvarer minst 40 milliarder euro.
+
+I vurderingen etter første ledd bokstav b skal Finanstilsynet særlig ta hensyn til
+
+1. filialens størrelse
+2. kompleksiteten til filialens struktur, organisering og forretningsmodell
+3. sammenkoblingen med det finansielle systemet i Norge og EØS
+4. om det er andre som kan erstatte tjenestene eller den finansielle infrastrukturen som filialen tilbyr
+5. filialens markedsandel i Norge og i EØS
+6. konsekvensene for likviditeten i det finansielle systemet eller for finansiell infrastruktur i Norge og EØS dersom filialens virksomhet opphører permanent eller midlertidig
+7. filialens betydning for tredjelandskonsernets virksomhet i Norge og EØS
+8. filialens betydning i forbindelse med avvikling eller krisehåndtering på bakgrunn av informasjon fra krisehåndteringsmyndighetene
+9. forholdet mellom virksomhet i konsernet som drives gjennom tredjelandsfilialer og virksomhet som drives gjennom datterforetak i EØS.
+
+Finanstilsynet skal pålegge en tredjelandsfilial å søke om tillatelse som datterforetak dersom det er klart at tiltak som nevnt i § 5-15 fjerde ledd er utilstrekkelige til å ivareta de hensyn [finansforetaksloven](lov/2015-04-10-17) er ment å ivareta, jf. [finansforetaksloven § 5-1](lov/2015-04-10-17/§5-1) og [§ 5-6 syvende ledd](lov/2015-04-10-17/§5-6/ledd/7).
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-17. Tilbakekall av tillatelsen til en tredjelandsfilial
+
+Finanstilsynet kan kalle tilbake tillatelsen til en tredjelandsfilial dersom vilkårene i foretaksloven [§ 3-7 første ledd](lov/2015-04-10-17/§3-7/ledd/1), jf. [§ 5-6 første ledd annet punktum](lov/2015-04-10-17/§5-6/ledd/1/setning/2), er oppfylt. Finanstilsynet kan også helt eller delvis tilbakekalle, endre eller sette nye vilkår for en tillatelse til å drive virksomhet som tredjelandsfilial dersom
+
+1. hovedvirksomheten eller konsernet som virksomheten er en del av, ikke oppfyller krav etter lovgivningen i hjemstaten eller vilkår som ble stilt for tillatelsen, eller det er grunn til å anta at det vil skje i løpet av en periode på tolv måneder eller
+2. det er økt risiko for, eller grunn til å anta, at det foregår eller blir gjort forsøk på å benytte filialen, hovedvirksomheten eller konsernet til hvitvasking av penger eller finansiering av terrorvirksomhet.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### Del III. Betalingsforetak og e-pengeforetak
 
-> **Tilføyes** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-18. Filial, agent og grensekryssende virksomhet for e-pengeforetak og betalingsforetak
+
+Melding om filialer av betalingsforetak og e-pengeforetak skal inneholde opplysninger som nevnt i [finansforetaksloven § 5-2 første ledd](lov/2015-04-10-17/§5-2/ledd/1) med unntak av bokstav f. Meldingen skal inneholde filialens rutiner for internkontroll og filialens virksomhetsplan med budsjetter for hvert av de tre første driftsårene. Meldingen skal også angi om foretaket planlegger å utkontraktere deler av virksomheten i Norge.
+
+Finanstilsynet skal svare hjemstaten innen én måned etter mottak av melding. Filialen kan starte sin virksomhet i Norge når den er registrert i hjemstatens nasjonale register.
+
+Melding om betalingsforetak eller e-pengeforetak som skal drive grensekryssende virksomhet skal inneholde opplysninger som nevnt i [finansforetaksloven § 5-2 første ledd bokstav b](lov/2015-04-10-17/§5-2/ledd/1/bokstav/b) og [h](lov/2015-04-10-17/§5-2/ledd/1/bokstav/h), jf. [finansforetaksloven § 5-5 første ledd tredje punktum](lov/2015-04-10-17/§5-5/ledd/1/setning/3). Den grensekryssende virksomheten kan starte når hjemstatens tilsynsmyndigheter har bekreftet overfor foretaket at slik virksomhet kan startes. Meldingen skal også angi om foretaket planlegger å utkontraktere deler av virksomheten i Norge.
+
+Melding om agent for betalingsforetak eller e-pengeforetak skal inneholde informasjon som angitt i [finansforetaksforskriften § 4-5](forskrift/2016-12-09-1502/§4-5). Internkontrollordning som angitt i [§ 4-5 annet ledd bokstav b](forskrift/2016-12-09-1502/§4-5/ledd/2/bokstav/b) skal oppdateres fortløpende, og det skal uten ugrunnet opphold gis melding til Finanstilsynet ved vesentlige endringer. Dersom Finanstilsynet har innvendinger mot foretakets bruk av agenten, kan Finanstilsynet melde fra til hjemstaten om dette. Agenten kan starte opp virksomhet når den er registrert i hjemstatens nasjonale register.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 5-19. Gjennomføring av forordning
+
+Forordning [(EU) 2020/1423](eu/32020r1423) om supplerende regler til europaparlamentets- og rådsdirektiv [(EU) 2015/2366](eu/32015l2366) hva gjelder tekniske reguleringsstandarder som presiserer kriteriene for å utpeke sentrale kontaktpunkter på området betalingstjenester og om funksjonene til disse sentrale kontaktpunktene, som inntatt i [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) del II nr. 16 ee, gjelder som forskrift med de tilpasninger som følger av [vedlegg IX](avtale/avt-1992-05-02-1-v9), protokoll 1 til avtalen og avtalen for øvrig.
+
+Første ledd er ikke til hinder for at Finanstilsynet kan kreve at det utpekes sentralt kontaktpunkt etter [hvitvaskingsforskriften § 7-2](forskrift/2018-09-14-1324/§7-2).
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Kapittel 6. Kontroll med eiere av kvalifiserte eierandeler i finansforetak
 
@@ -590,7 +759,7 @@ Melding om erverv av kvalifisert eierandel skal inneholde følgende opplysninger
 6. Erververens eierinteresser i andre finansforetak
 7. Andre innehavere av eierandel i finansforetaket som erververen skal konsolideres med
 8. Formål med ervervet. Medfører ervervet at finansforetaket blir erververens datterforetak, skal det gis opplysninger om organiseringen og virksomheten i det konsern foretaket vil inngå i
-9. Om erververen i løpet av de siste ti år har vært begjært konkurs eller underlagt konkurs- eller gjeldsbehandling i Norge eller i utlandet
+9. Om erververen i løpet av de siste ti år har vært begjært konkurs eller underlagt konkursbehandling eller rekonstruksjonsforhandling i Norge eller i utlandet
 10. Om erververen i løpet av de siste ti år har vært dømt for et straffbart forhold, herunder ilagt bot eller inndragning for et straffbart forhold, i Norge eller i utlandet
 11. Om erververen er tiltalt eller siktet for et straffbart forhold i Norge eller utlandet
 12. Om erververen i løpet av de siste ti år har vært skjønnsliknet eller ilagt tilleggsskatt eller tilsvarende i Norge eller utlandet
@@ -601,25 +770,35 @@ Melding om erverv av kvalifisert eierandel skal inneholde følgende opplysninger
 
 Dersom erververen er et foretak, skal det i tillegg gis opplysninger som nevnt i første ledd nr. 1, 3, 5, 6, 9, 10, 11, 12, 13, 14, 15 og 16 om personer i foretakets styre, daglig ledelse og om eiere med en kvalifisert eierandel i foretaket. Dersom noen av disse eierne er en juridisk person, kan Finanstilsynet kreve å få oppgitt tilsvarende opplysninger om personer i dette foretakets styre, daglig ledelse og eiere med kvalifisert eierandel i dette foretaket og dets eventuelle morselskap.
 
-Finanstilsynet skal omgående skriftlig bekrefte at melding om erverv av kvalifisert eierandel er mottatt.
+> Endret ved forskrifter [7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
-I saker som skal avgjøres av Finansdepartementet, skal Finanstilsynet ha avgitt sin tilrådning innen førti arbeidsdager etter at Finanstilsynet har bekreftet å ha mottatt melding som nevnt i første ledd, med mindre annet bestemmes av departementet.
+### § 6-2. Saksbehandling, frister mv.
 
-> **Endres** ved forskrift [7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+Finanstilsynet skal omgående og senest innen to dager regnet fra tidspunktet Finanstilsynet mottar meldingen, skriftlig bekrefte at meldingen er mottatt. Kravet til bekreftelse gjelder også ved mottak av ytterligere opplysninger etter tredje ledd.
 
-### § 6-2. Erverver fra annen stat i Det europeisk økonomiske samarbeidsområde
+Bekreftelsen etter første ledd skal inneholde opplysninger om når saksbehandlingsperioden utløper.
+
+Søknad om tillatelse etter [finansforetaksloven § 6-1 annet ledd](lov/2015-04-10-17/§6-1/ledd/2), skal avgjøres innen en periode på 60 arbeidsdager, regnet fra det tidspunkt Finanstilsynet har bekreftet å ha mottatt meldingen. Har Finanstilsynet før det er gått 50 arbeidsdager framsatt skriftlig krav om ytterligere opplysninger, suspenderes dagene mellom datoen det er bedt om ytterligere opplysninger og datoen svaret fra erververen er mottatt, slik at saksbehandlingsperioden forlenges tilsvarende, men ikke i mer enn 20 arbeidsdager hvis erververen er undergitt tilsyn i eller er hjemmehørende i en EØS-stat eller i mer enn 30 arbeidsdager for andre erververe. Dersom det samtidig med ervervet søkes om tillatelse til å etablere holdingforetak i finanskonsern etter [finansforetaksloven § 17-3](lov/2015-04-10-17/§17-3) eller om å få unntak fra kravet til slik tillatelse etter [finansforetaksloven § 17-3a](lov/2015-04-10-17/§17-3a), avbrytes fristen etter første punktum inntil denne søknaden er avgjort.
+
+Beregningen av saksbehandlingstid i saker etter denne forskriften § 13-8 gjelder tilsvarende for erverv som er omfattet av både [finansforetaksloven kapittel 6](lov/2015-04-10-17/kap6) og [finansforetaksloven § 13-11a](lov/2015-04-10-17/§13-11a).
+
+Har to eller flere erververe gitt melding om erverv av eierandeler i samme foretak, skal det ikke skje ubegrunnet forskjellsbehandling.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 6-3. Erverver fra annen stat i Det europeisk økonomiske samarbeidsområde
 
 Dersom erververen er en bank, et kredittforetak, forsikringsforetak, verdipapirforetak, forvaltningsselskap for verdipapirfond eller forvalter av alternative investeringsfond med tillatelse i en annen EØS-stat, skal Finanstilsynet konsultere myndighetene i foretakets hjemstat. Det samme gjelder dersom erververen er morselskap for slikt foretak med tillatelse i en annen EØS-stat eller en fysisk eller juridisk person som kontrollerer et foretak med tillatelse i en annen EØS-stat.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 6-2).
 
-### § 6-3. Avhendelse av kvalifiserte eierandeler
+### § 6-4. Avhendelse av kvalifiserte eierandeler
 
 I melding om avhendelse av kvalifisert eierandel på annen måte enn over børs, skal avhender oppgi erververs navn, adresse og organisasjons- eller fødselsnummer.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 6-3).
 
-### § 6-4. Meldeplikt for finansforetak om nye eiere mv.
+### § 6-5. Meldeplikt for finansforetak om nye eiere mv.
 
 Finansforetak skal snarest gi Finanstilsynet melding om erverv som innebærer at noen er blitt eier av kvalifiserte eierandeler i finansforetak. Det samme gjelder erverv som innebærer at en eierandel vil utgjøre eller overstige prosentgrensene angitt i [finansforetaksloven § 6-1](lov/2015-04-10-17/§6-1) første ledd. Slik meldeplikt gjelder også ved avhendelse av kvalifiserte eierandeler eller avhendelse som innebærer at prosentgrensene angitt i [finansforetaksloven § 6-1](lov/2015-04-10-17/§6-1) første ledd nås eller passeres.
 
@@ -627,13 +806,13 @@ Finansforetak som har aksjer eller egenkapitalbevis notert på et regulert marke
 
 Oversikten etter første og andre ledd skal inneholde eiernes navn, adresse og organisasjons- eller fødselsnummer. Eierandelens størrelse skal framgå av oversikten.
 
-> Endret ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrifter [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 6-4).
 
-### § 6-5. Meldeplikt for foretak som eier kvalifiserte eierandeler i finansforetak
+### § 6-6. Meldeplikt for foretak som eier kvalifiserte eierandeler i finansforetak
 
 Foretak som eier kvalifiserte eierandeler i et finansforetak, skal snarest gi Finanstilsynet melding om endringer i foretakets styre eller daglig ledelse og om nye eiere av kvalifiserte eierandeler i foretaket som foretaket kjenner. Endringen skal inneholde de aktuelle personenes fulle navn, adresse og organisasjons- eller fødselsnummer.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 6-5).
 
 ## Kapittel 7. Etablering av finansforetak
 
@@ -709,33 +888,93 @@ Leder av foretakets øverste myndighet fastsetter tid og sted for valget. I fore
 
 hvor valgkomiteens forslag er lagt frem til gjennomsyn.
 
-### § 8-3. Unntak fra krav om internrevisjon
+### § 8-3. Krav til styremedlemmers og ledelsens tilgjengelighet og kapasitet
 
-[Finansforetaksloven § 8-16](lov/2015-04-10-17/§8-16) gjelder ikke finansforetak som i mer enn 12 måneder har hatt en samlet forvaltningskapital lavere enn 10 milliarder kroner eller inngår i finanskonsern med samlet forvaltningskapital lavere enn 10 milliarder kroner. Første punktum gjelder ikke forsikringsforetak og pensjonsforetak.
+Ved vurderingen av om et styremedlem og daglig leder har tilstrekkelig tid til å ivareta vervet eller stillingen i finansforetaket, herunder av hvor mange verv og stillinger et styremedlem og daglig leder kan ha i tillegg til vervet eller stillingen, skal det tas hensyn til individuelle forhold og finansforetakets virksomhet.
+
+Styremedlemmer i finansforetak som i mer enn 12 måneder har hatt en samlet forvaltningskapital høyere enn 200 milliarder kroner beregnet etter reglene i [CRR/CRD-forskriften § 30 fjerde ledd](forskrift/2014-08-22-1097/§30/ledd/4), eller i finansforetak som har tillatelse til å benytte IRB-metode, kan kun inneha én av følgende kombinasjoner av stillinger og verv samtidig:
+
+1. lederstilling i et annet foretak og to verv som styremedlem eller varamedlem,
+2. fire verv som styremedlem eller varamedlem.
+
+Ved beregningen av lederstillinger og styreverv etter annet ledd skal følgende regnes som én lederstilling eller ett styreverv:
+
+1. Lederstillinger eller styreverv i foretak innenfor samme konsern
+2. Lederstillinger eller styreverv i
+
+   1. foretak som er medlemmer av samme institusjonelle beskyttelsesordning, forutsatt at vilkårene i kapitalkravsforordningen artikkel 113 nr. 7 er oppfylt, eller foretak der sikringsordningen eier en kvalifisert eierandel,
+   2. foretak der finansforetaket eier en kvalifisert eierandel.
+
+Med konsern i bokstav a skal forstås en gruppe av foretak, som er innbyrdes forbundet som beskrevet i artikkel 22 i [direktiv 2013/34/EU](eu/32013l0034), eller et konsern med foretak som er datterforetak av samme holdingforetak.
+
+Lederstilling eller styreverv i organisasjoner som ikke hovedsakelig driver kommersiell virksomhet skal ikke medregnes etter annet ledd. Annet ledd gjelder ikke for personer som representerer den norske stat.
+
+Finanstilsynet kan ved enkeltvedtak tillate at styremedlemmer kan inneha inntil ett ekstra verv som styremedlem.
+
+> Endret ved forskrifter [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 8-4. Krav til interne retningslinjer, opplæring mv.
+
+Finansforetak skal ha retningslinjer og systemer for å oppfylle kravene i [finansforetaksloven §§ 8-9](lov/2015-04-10-17/§8-9), [8-14](lov/2015-04-10-17/§8-14) og [8-14a](lov/2015-04-10-17/§8-14a).
+
+Finansforetak skal sette av tilstrekkelige ressurser til opplæring, herunder til introduksjons- og etterutdannelseskurs, for styret, daglig leder og andre personer i den faktiske ledelsen av virksomheten eller deler av denne, blant annet om ulike typer risiko virksomheten er utsatt for.
+
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 8-5. Foretakets vurdering av egnethet
+
+Foretakets vurdering av egnethet etter [finansforetaksloven § 3-5 første ledd bokstav a](lov/2015-04-10-17/§3-5/ledd/1/bokstav/a) og [§§ 8-9](lov/2015-04-10-17/§8-9), [8-14](lov/2015-04-10-17/§8-14) og [8-14a](lov/2015-04-10-17/§8-14a) skal være konkret med hensyn til at personen har nødvendige kvalifikasjoner og yrkeserfaring for den virksomheten foretaket driver og for stillingen eller vervet personen skal ivareta. Vurderingen skal også omfatte oppfyllelse av kravene i [finansforetaksloven § 3-5 første ledd bokstav b](lov/2015-04-10-17/§3-5/ledd/1/bokstav/b) og [c](lov/2015-04-10-17/§3-5/ledd/1/bokstav/c), [§§ 9-1](lov/2015-04-10-17/§9-1) til [9-3](lov/2015-04-10-17/§9-3) og denne forskriften [§ 8-3](forskrift/2016-12-09-1502/§8-3).
+
+I vurderingen av mulige nye styremedlemmer skal det gjøres en konkret vurdering av om styrets samlede kompetanse og erfaring oppfyller kravene i [finansforetaksloven § 8-4 første ledd](lov/2015-04-10-17/§8-4/ledd/1). Vurderingen skal baseres på de behov for kunnskap og kompetanse samt andre ferdigheter som på forhånd er identifisert.
+
+Foretaket skal påse at opplysningene om enkeltpersoners egnethet oppdateres løpende. Finansforetaket skal framlegge opplysningene på forespørsel fra Finanstilsynet.
+
+Hvis det framkommer nye opplysninger eller oppstår andre omstendigheter som kan påvirke egnetheten, skal foretaket så snart som mulig gjøre en fornyet vurdering og snarest underrette Finanstilsynet om denne.
+
+> Endret ved forskrifter [16 des 2016 nr. 1662](forskrift/2016-12-16-1662) (i kraft 1 jan 2017), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 8-6. Krav til meldingen til Finanstilsynet
+
+Ved melding til Finanstilsynet etter [finansforetaksloven §§ 8-9](lov/2015-04-10-17/§8-9), [8-14](lov/2015-04-10-17/§8-14) og [8-14a](lov/2015-04-10-17/§8-14a) skal finansforetaket benytte skjema som fastsatt av Finanstilsynet. Foretaket skal samtidig minst oversende følgende opplysninger og dokumentasjon:
+
+1. oversikt over utdanning, kvalifikasjoner og yrkeserfaring
+2. ordinær politiattest etter [politiregisterloven § 40](lov/2010-05-28-16/§40)
+3. foretakets interne egnethetsvurdering som nevnt i [§ 8-5](forskrift/2016-12-09-1502/§8-5) og
+4. angivelse av utnevnelsesdato og dato for når arbeidsoppgavene eller vervet påbegynnes (faktisk tiltredelse).
+
+> Tilføyd ved forskrift [24 feb 2021 nr. 539](forskrift/2021-02-24-539) (i kraft 1 mars 2021), endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 8-7. Særlige krav til kredittinstitusjoner som er store foretak
+
+Kredittinstitusjoner som anses som stort foretak, skal sende melding til Finanstilsynet som nevnt i [finansforetaksloven §§ 8-9](lov/2015-04-10-17/§8-9), [8-14](lov/2015-04-10-17/§8-14) og [8-14a](lov/2015-04-10-17/§8-14a) så raskt som mulig og så snart det er en klar hensikt om å utnevne ny styreleder, daglig leder eller andre personer i den faktiske ledelsen av virksomheten, men ikke senere enn 30 arbeidsdager før vedkommende tiltrer stillingen eller vervet.
+
+Første punktum gjelder også for finansdirektøren, hvis vedkommende ikke er en del av den faktiske ledelsen av virksomheten, og ved skifte av leder for de interne kontrollfunksjonene, jf. [finansforetaksloven § 8-16](lov/2015-04-10-17/§8-16).
+
+Som stort foretak etter første ledd regnes foretak som oppfyller vilkårene i kapitalkravsforordningen artikkel 4 nr. 1 punkt 146, jf. [CRR/CRD-forskriften § 2a første ledd](forskrift/2014-08-22-1097/§2a/ledd/1).
+
+Hvis Finanstilsynet ikke har tilstrekkelig grunnlag til å ta stilling til egnetheten på bakgrunn av mottatte opplysninger, kan Finanstilsynet gi pålegg om at personen ikke tiltrer stillingen eller vervet før slik informasjon er mottatt.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 8-8. Unntak fra krav til internrevisjon
+
+[Finansforetaksloven § 8-16](lov/2015-04-10-17/§8-16) om krav til internrevisjon gjelder ikke finansieringsforetak som har en samlet forvaltningskapital lavere enn 10 milliarder kroner. Plikten til å opprette internrevisjon inntrer når foretaket har hatt en forvaltningskapital over 10 milliarder kroner i 12 måneder.
 
 I foretak som ikke har internrevisjon, skal revisor gi en årlig bekreftelse til styret om risikostyringen og internkontrollen.
 
-> Endret ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
-### § 8-4. Unntak fra adgang til å vedtektsfeste at det samlede styret i foretaket skal fungere som foretakets revisjonsutvalg
+### § 8-9. Unntak fra adgang til å vedtektsfeste at det samlede styret i foretaket skal fungere som foretakets revisjonsutvalg
 
-Finansforetak som i mer enn 12 måneder har hatt en samlet forvaltningskapital høyere enn 20 milliarder kroner, kan ikke fastsette i vedtektene at det samlede styret i foretaket skal fungere som foretakets revisjonsutvalg, med mindre unntakene i [finansforetaksloven § 8-18](lov/2015-04-10-17/§8-18) annet ledd kommer til anvendelse.
+Finansforetak som i mer enn 12 måneder har hatt en samlet forvaltningskapital høyere enn 20 milliarder kroner, kan ikke fastsette i vedtektene at det samlede styret i foretaket skal fungere som foretakets revisjonsutvalg, med mindre unntakene i [finansforetaksloven § 8-18 annet ledd](lov/2015-04-10-17/§8-18/ledd/2) kommer til anvendelse.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
-### § 8-5. Valgkomité
+### § 8-10. Valgkomité
 
-Finansforetak som i mer enn 12 måneder har hatt en samlet forvaltningskapital høyere enn 20 milliarder kroner, skal ha en valgkomité, jf. [finansforetaksloven § 8-4](lov/2015-04-10-17/§8-4) annet ledd.
+Finansforetak som i mer enn 12 måneder har hatt en samlet forvaltningskapital høyere enn 20 milliarder kroner, skal ha en valgkomité, jf. [finansforetaksloven § 8-4 tredje ledd](lov/2015-04-10-17/§8-4/ledd/3).
 
-Første ledd gjelder ikke finansforetak som er datterforetak i finanskonsern.
-
-> Endret ved forskrift [16 des 2016 nr. 1662](forskrift/2016-12-16-1662) (i kraft 1 jan 2017).
-
-### § 8-6. Beslutning om utbytte i finansforetak som ikke er organisert som aksjeselskap eller allmennaksjeselskap
-
-[Allmennaksjeloven § 8-2](lov/1997-06-13-45/§8-2) annet ledd gjelder tilsvarende for finansforetak som ikke er organisert som aksjeselskap eller allmennaksjeselskap.
-
-> Tilføyd ved forskrift [24 feb 2021 nr. 539](forskrift/2021-02-24-539) (i kraft 1 mars 2021). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Kapittel 9. Tillitsvalgte og ansatte
 
@@ -743,22 +982,9 @@ Første ledd gjelder ikke finansforetak som er datterforetak i finanskonsern.
 
 Dersom det i henhold til et finansforetaks vedtekter skal være utpekt en leder av generalforsamlingen, skal [finansforetaksloven § 9-1](lov/2015-04-10-17/§9-1) første ledd gjelde tilsvarende for lederen. Det samme gjelder for eventuell nestleder i generalforsamlingen.
 
-### § 9-2. Krav til ledelsen av foretaket
+### § 9-2. (Opphevet)
 
-Styremedlemmer, daglig leder og andre som deltar i ledelsen i finansforetak skal sette av tilstrekkelig tid til å utføre sine oppgaver i finansforetaket. Ved vurderingen av hvor mange verv og stillinger en person kan ha i tillegg til vervet eller stillingen i finansforetaket, skal det tas hensyn til individuelle forhold og finansforetakets virksomhet.
-
-Styremedlemmer i finansforetak som i mer enn 12 måneder har hatt en samlet forvaltningskapital høyere enn 200 milliarder kroner beregnet etter reglene i [CRR/CRD IV-forskriften § 30](forskrift/2014-08-22-1097/§30) fjerde ledd, eller i finansforetak som har tillatelse til å benytte IRB-metode, kan ikke inneha flere styreverv enn én av følgende kombinasjoner
-
-1. lederstilling i et annet foretak og to verv som styremedlem eller varamedlem
-2. fire verv som styremedlem eller varamedlem.
-
-Ved beregning av verv etter annet ledd, skal verv i flere foretak innen samme finansielle gruppe regnes som ett verv. Verv i organisasjoner som ikke hovedsakelig driver kommersiell virksomhet skal ikke medregnes.
-
-Finanstilsynet kan ved enkeltvedtak tillate at styremedlemmer kan inneha inntil et ekstra verv som styremedlem.
-
-Foretakets styre skal inneha tilstrekkelig kunnskap og erfaring til å kunne forstå foretakets virksomhet, herunder risikofaktorer forbundet med virksomheten. Styremedlemmer skal kunne vurdere, utfordre og føre tilsyn med de beslutningene som treffes av foretakets daglige ledelse.
-
-> Endret ved forskrifter [5 mai 2017 nr. 544](forskrift/2017-05-05-544), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Oppheves** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrifter [5 mai 2017 nr. 544](forskrift/2017-05-05-544), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse), opphevet ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Kapittel 10. Egenkapital
 
@@ -788,7 +1014,11 @@ Eventuelle goodwillposter skal trekkes fra i beregningen av bokført verdi per e
 
 ### § 10-3. Beslutning om utbytte i finansforetak som ikke er organisert som aksjeselskap eller allmennaksjeselskap
 
-> **Tilføyes** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+[Allmennaksjeloven § 8-2 annet ledd](lov/1997-06-13-45/§8-2/ledd/2) gjelder tilsvarende for finansforetak som ikke er organisert som aksjeselskap eller allmennaksjeselskap.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+## Kapittel 11. Fremmedkapital mv.
 
 ### Del I. Obligasjoner med fortrinnsrett
 
@@ -1045,7 +1275,18 @@ Følgende utfyllende forordninger gjelder som norsk forskrift med de tilpasninge
 
 ## Kapittel 12. Foretaksendringer, avvikling og omdanning
 
-### § 12-1. Overdragelse av forsikringsportefølje fra norsk forsikringsforetak
+### § 12-1. Behandling av søknad om sammenslåing og deling
+
+Finanstilsynet skal omgående og senest innen ti arbeidsdager regnet fra mottaket av søknad etter [finansforetaksloven § 12-1](lov/2015-04-10-17/§12-1) bekrefte at meldingen er mottatt og oppgi forventet saksbehandlingstid eller frist som følger av annet ledd.
+
+Hvis søknaden gjelder sammenslåing eller deling som skjer mellom foretak i samme konsern, skal spørsmålet om det skal gis tillatelse avgjøres innen en periode på 60 arbeidsdager (saksbehandlingsperioden), regnet fra datoen Finanstilsynet har bekreftet å ha mottatt meldingen. Har Finanstilsynet før det er gått 50 arbeidsdager framsatt skriftlig krav om ytterligere opplysninger, suspenderes dagene mellom datoen det er bedt om ytterligere opplysninger og datoen svaret fra erververen er mottatt slik at saksbehandlingsperioden forlenges. Saksbehandlingsperioden kan ikke forlenges med mer enn 20 arbeidsdager. Saksbehandlingsperioden kan likevel forlenges i inntil 30 arbeidsdager når:
+
+1. et av foretakene som inngår i sammenslåingen eller delingen er underlagt regulering i et tredjeland, eller
+2. det er nødvendig å utveksle opplysninger med tilsynsmyndighet for antihvitvasking for foretakene som inngår i sammenslåingen eller delingen.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+### § 12-2. Overdragelse av forsikringsportefølje fra norsk forsikringsforetak
 
 Avtale om overdragelse av forsikringsportefølje som er tegnet etter reglene om etableringsadgang eller adgang til å yte tjenester som følger av EØS-avtalen krever godkjennelse av departementet også der overdragelsen ikke er av vesentlig omfang.
 
@@ -1055,9 +1296,9 @@ Finanstilsynet skal innhente samtykke til overdragelsen fra tilsynsmyndigheten i
 
 Ved overdragelse til forsikringsforetak etablert utenfor EØS-området skal Finanstilsynet innhente bekreftelse fra tilsynsmyndigheten til overtakende foretak om at overdragelsen ikke er i strid med lovgivningen i denne staten, samt at tilsynsmyndigheten samtykker i overdragelsen.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 12-1).
 
-### § 12-2. Plikter overfor forsikringstakere i porteføljen som overdras
+### § 12-3. Plikter overfor forsikringstakere i porteføljen som overdras
 
 Ved overdragelse av forsikringsportefølje mellom forsikringsforetak i EØS, skal overdragende foretak informere de forsikringstakere som omfattes av overdragelsen senest fire uker før overdragelsen gjennomføres. Hvis det ikke er mulig å få kontakt med en forsikringstaker, skal foretaket offentliggjøre tillatelsen til overdragelsen i en avis som er alminnelig lest der risikoen eller forpliktelsen består.
 
@@ -1065,9 +1306,9 @@ Forsikringstakerne har rett til å si opp forsikringsavtalen innen fire uker ett
 
 Dersom informasjonsplikten ikke oppfylles, eller blir oppfylt senere enn fire uker før overdragelsen skal gjennomføres, har forsikringstaker oppsigelsesrett i fire uker etter vedkommende burde kjent til overdragelsen og adgangen til å si opp avtalen.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 12-2).
 
-### § 12-3. Overdragelse av pensjonsordning fra pensjonsforetak i annen EØS-stat til norsk pensjonsforetak
+### § 12-4. Overdragelse av pensjonsordning fra pensjonsforetak i annen EØS-stat til norsk pensjonsforetak
 
 Pensjonsforetak kan bare overta pensjonsordning med tilhørende eiendeler og forpliktelser fra pensjonsforetak hjemmehørende i en annen EØS-stat etter tillatelse fra Finanstilsynet.
 
@@ -1085,9 +1326,9 @@ Finanstilsynet skal treffe vedtak innen tre måneder etter at det har mottatt fu
 
 Ved overdragelse av pensjonsordning som er underlagt lovgivningen i en annen EØS-stat, kan virksomheten starte syv uker etter at tillatelsen er gitt, eller på et tidligere tidspunkt hvis pensjonsforetaket har mottatt opplysninger om lovgivningen som gjelder for pensjonsordningen.
 
-> Tilføyd ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023), endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 12-3).
 
-### § 12-4. Krav til søknad
+### § 12-5. Krav til søknad
 
 Søknad etter [§ 12-3](forskrift/2016-12-09-1502/§12-3) skal inneholde
 
@@ -1099,9 +1340,9 @@ Søknad etter [§ 12-3](forskrift/2016-12-09-1502/§12-3) skal inneholde
 6. dokumentasjon fra pensjonsforetaket som pensjonsordningen overdras fra om at arbeidsgiverforetaket og et flertall av medlemmene har gitt forhåndsgodkjennelse til overdragelsen etter lovgivningen som gjelder for pensjonsordningen,
 7. opplysninger om relevant lovgivning som gjelder for pensjonsordningen.
 
-> Tilføyd ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023), endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 12-4).
 
-### § 12-5. Overdragelse av pensjonsordning fra norsk pensjonsforetak til pensjonsforetak i annen EØS-stat
+### § 12-6. Overdragelse av pensjonsordning fra norsk pensjonsforetak til pensjonsforetak i annen EØS-stat
 
 Avtale om overdragelse av pensjonsordning hvor forpliktelsen består i Norge, kan bare inngås hvis arbeidsgiverforetaket og et flertall av medlemmene og et flertall av de forsikrede godkjenner avtalen. Som godkjennelse fra et flertall av medlemmene regnes også godkjennelse fra arbeidstakerrepresentanter som representerer et flertall av medlemmene. Avtale om overdragelse av pensjonsordning hvor forpliktelsen består i annen EØS-stat, skal følge regler om godkjenning der forpliktelsene består.
 
@@ -1111,17 +1352,13 @@ Etter anmodning fra tilsynsmyndigheten i hjemstaten til det overtakende pensjons
 2. medlemmenes eller de forsikredes individuelle rettigheter ikke er de samme etter overdragelsen,
 3. eiendelene som skal overdras ikke er tilstrekkelige og hensiktsmessige til å dekke forpliktelsene som overdras.
 
-> Tilføyd ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
-
-### § 12-6. Overdragelser av porteføljer av individuelle kontrakter
-
-Bestemmelsene i § 12-3 til § 12-5 gjelder tilsvarende for overdragelse av portefølje av individuelle kontrakter utgått fra kollektive pensjonsordninger tegnet etter reglene i [foretakspensjonsloven](lov/2000-03-24-16), [innskuddspensjonsloven](lov/2000-11-24-81) eller [tjenestepensjonsloven](lov/2013-12-13-106) og porteføljer av kontrakter som omfattes av pensjonsforetakets konsesjon.
-
-> Tilføyd ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023), endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 12-5).
 
 ### § 12-7. Overdragelse av porteføljer av individuelle kontrakter
 
-> **Tilføyes** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+Bestemmelsene i [§ 12-4](forskrift/2016-12-09-1502/§12-4) til [§ 12-6](forskrift/2016-12-09-1502/§12-6) gjelder tilsvarende for overdragelse av portefølje av individuelle kontrakter utgått fra kollektive pensjonsordninger tegnet etter reglene i [foretakspensjonsloven](lov/2000-03-24-16), [innskuddspensjonsloven](lov/2000-11-24-81) eller [tjenestepensjonsloven](lov/2013-12-13-106) og porteføljer av kontrakter som omfattes av pensjonsforetakets konsesjon.
+
+> Tilføyd ved forskrift [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023), endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 12-6).
 
 ## Kapittel 13. Krav til virksomheten i finansforetak
 
@@ -1135,7 +1372,9 @@ Med mindre Finanstilsynet bestemmer noe annet gjelder krav om risikoutvalg ikke 
 2. kredittforetak som utsteder obligasjoner med fortrinnsrett
 3. finansieringsforetak som ikke har aksjer eller egenkapitalbevis notert på regulert marked, eller utestående obligasjoner eller sertifikater med samlet pålydende på 100 millioner euro eller mer.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+Heleid datterforetak av utenlandsk finansforetak hjemmehørende i EØS, omfattes av unntaket i annet ledd bokstav a.
+
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 13-2. Risikoutvalgets oppgaver
 
@@ -1143,11 +1382,12 @@ Risikoutvalget skal:
 
 1. forberede styrets vurdering av risiko og samlet kapitalbehov,
 2. ha jevnlig kontakt med risikokontrollfunksjonen og motta relevant rapportering fra foretakets kontrollfunksjoner,
-3. minst årlig gjennomgå foretakets risikopolicyer,
+3. minst hvert annet år gjennomgå foretakets risikopolicyer,
 4. overvåke at foretakets risikopolicyer følges,
-5. vurdere om prisingen av foretakets produkter tar hensyn til foretakets forretningsmodell og risikostrategi.
+5. vurdere om prisingen av foretakets produkter tar hensyn til foretakets forretningsmodell og risikostrategi,
+6. undersøke at godtgjørelsesordningene hensyntar risikoene i foretaket.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 13-3. Sikring av betalingsmidler i betalingsforetak og e-pengeforetak
 
@@ -1206,7 +1446,18 @@ Pensjonsforetak kan inkludere informasjon etter [finansforetaksloven § 13-23](l
 
 ### § 13-8. Behandling av meldinger om erverv som omfattes av finansforetaksloven § 13-11a
 
-> **Tilføyes** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+Finanstilsynet skal omgående og senest innen ti dager regnet fra datoen Finanstilsynet mottar melding etter [finansforetaksloven § 13-11b](lov/2015-04-10-17/§13-11b), skriftlig bekrefte at meldingen er mottatt. Bekreftelsen skal inneholde opplysninger om når saksbehandlingsperioden utløper. Første og andre punktum gjelder tilsvarende ved mottak av utfyllende opplysninger.
+
+Finanstilsynet må innen 60 arbeidsdager (saksbehandlingsperioden), regnet fra datoen Finanstilsynet har bekreftet å ha mottatt meldingen, gi meddelelse til foretaket dersom Finanstilsynet vil nekte ervervet. Har Finanstilsynet før det er gått 50 arbeidsdager framsatt skriftlig krav om ytterligere opplysninger, suspenderes dagene mellom datoen det er bedt om ytterligere opplysninger og datoen svaret fra erververen er mottatt, slik at saksbehandlingsperioden forlenges tilsvarende. Saksbehandlingsperioden kan ikke forlenges med mer enn 20 arbeidsdager. Saksbehandlingsperioden kan likevel forlenges inntil 30 arbeidsdager når:
+
+1. foretaket som er målselskap for ervervet ligger i et tredjeland eller er underlagt regulering i et tredjeland, eller
+2. det er nødvendig å utveksle opplysninger med erververs tilsynsmyndighet for antihvitvasking.
+
+Dersom det samtidig med ervervet søkes om tillatelse til å etablere holdingforetak i finanskonsern etter [finansforetaksloven § 17-3](lov/2015-04-10-17/§17-3) eller om å få unntak fra slik tillatelse etter [finansforetaksloven § 17-3a](lov/2015-04-10-17/§17-3a) og det i forbindelse med denne søknaden skal skje en samordning mellom Finanstilsynet og konsolidert tilsynsmyndighet i en annen EØS-stat, avbrytes saksbehandlingsperioden etter annet ledd til søknaden er avgjort.
+
+Hvis meldingen gjelder erverv i kredittinstitusjon eller finansieringsforetak og ervervet også er meldepliktig etter regler om kvalifiserte eierandeler i [finansforetaksloven kapittel 6](lov/2015-04-10-17/kap6) eller tilsvarende bestemmelser i annen EØS-stat, vil saksbehandlingsperioden som utløper sist, gjelde for begge meldingene.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Kapittel 14. Kapital- og soliditetskrav
 
@@ -1214,13 +1465,11 @@ Pensjonsforetak kan inkludere informasjon etter [finansforetaksloven § 13-23](l
 
 ### § 14-1. Kapitalkrav for holdingforetak i forsikringskonsern
 
-Holdingforetak i forsikringskonsern skal oppfylle et minstekapitalkrav som tilsvarer 45 prosent av kravet beregnet etter [finansforetaksloven § 14-10](lov/2015-04-10-17/§14-10). [Finansforetaksloven § 14-1](lov/2015-04-10-17/§14-1) til [§ 14-6](lov/2015-04-10-17/§14-6) gjelder ikke for holdingforetak i forsikringskonsern.
+Holdingforetak i finanskonsern som utelukkende består av forsikringsforetak, skal regnes som forsikringsforetak etter [finansforetaksloven](lov/2015-04-10-17) og oppfylle et minstekapitalkrav som tilsvarer 45 prosent av kravet beregnet etter [finansforetaksloven § 14-10](lov/2015-04-10-17/§14-10).
 
 Holdingforetak i forsikringskonsern skal innen 15. februar hvert år rapportere status for oppfyllelse av kapitalkrav ved utgangen av foregående år til Finanstilsynet. Finanstilsynet kan fastsette nærmere krav til innhold og format for rapporteringen.
 
-Finanstilsynet kan bestemme at første og annet ledd også skal gjelde holdingforetak i finanskonsern som er unntatt fra kapitalkravsregler for banker mv. etter CRR artikkel 15.
-
-> Endret ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrifter [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### Del II. Kapitalkrav for betalingsforetak og e-pengeforetak
 
@@ -1293,21 +1542,23 @@ Faktoren k som skal benyttes etter første ledd bokstav b og c, skal være
 1. 0,5 i de tilfeller der foretaket bare yter de betalingstjenestene som er oppført i [finansavtaleloven § 11](lov/1999-06-25-46/§11) første ledd bokstav d,
 2. 1,0 i de tilfeller der foretaket yter de betalingstjenestene som er oppført i [finansavtaleloven § 11](lov/1999-06-25-46/§11) første ledd bokstav a-c.
 
-> Endret ved forskrift [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+Finanstilsynet kan på grunnlag av en vurdering av betalingsforetakets eller e-pengeforetakets system for styring og kontroll og informasjon om tapsrisiko, kreve at betalingsforetakets eller e-pengeforetakets ansvarlige kapital er inntil 20 prosent større eller lavere enn det beløp som vil følge av valgt metode etter første ledd.
+
+> Endret ved forskrifter [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Kapittel 15. Godtgjørelsesordninger i finansforetak
 
-### Del I. Godtgjørelsesordninger for kredittinstitusjoner og verdipapirforetak
+### Del I. Godtgjørelsesordninger for kredittinstitusjoner
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 15-1. Virkeområde og generelle krav til godtgjørelsesordninger
 
-Holdingforetak i finanskonsern, banker, kredittforetak, finansieringsforetak og verdipapirforetak skal ha en godtgjørelsesordning for alle ansatte som er tilpasset foretakets størrelse og organisering og virksomhetens art, omfang og kompleksitet. Godtgjørelsesordningen skal ha særlige regler for ansatte med vesentlig innvirkning på foretakets risikoprofil. Foretaket skal vurdere å la de særlige reglene gjelde for alle ansatte i foretaket.
+Holdingforetak i finanskonsern, banker, kredittforetak og finansieringsforetak skal ha en godtgjørelsesordning for alle ansatte og tillitsvalgte i foretaket og i datterforetak som er tilpasset foretakets størrelse og organisering og virksomhetens art, omfang og kompleksitet. Godtgjørelsesordningen skal ha særlige regler for ansatte med vesentlig innvirkning på foretakets risikoprofil. Foretaket skal vurdere å la de særlige reglene gjelde for alle ansatte i foretaket og i datterforetak.
 
 Foretaket skal offentliggjøre på sine hjemmesider hvordan det oppfyller kravene til godtgjørelsesordning etter [finansforetaksloven kapittel 15](lov/2015-04-10-17/kap15) og forskriften her.
 
-Godtgjørelse omfatter alle godtgjørelser og fordeler til en ansatt, herunder lønn og andre kontantgodtgjørelser, naturalytelser, godtgjørelse i form av aksjer eller andre egenkapitalinstrumenter, tegningsretter og opsjoner og andre former for godtgjørelse som er knyttet til aksjer eller utviklingen av aksjekursen i foretaket eller i andre foretak innenfor samme konsern. pensjonsordninger og sluttvederlag.
+Godtgjørelse omfatter alle godtgjørelser og fordeler til en ansatt, herunder lønn og kontantytelser, naturalytelser, godtgjørelse i form av aksjer eller andre egenkapitalinstrumenter, tegningsretter og opsjoner og andre former for godtgjørelse som er knyttet til aksjer eller utviklingen av aksjekursen i foretaket eller i andre foretak innenfor samme konsern samt pensjonsordninger og sluttvederlag.
 
 Godtgjørelsesordninger skal oppfylle følgende generelle krav:
 
@@ -1315,41 +1566,41 @@ Godtgjørelsesordninger skal oppfylle følgende generelle krav:
 2. godtgjørelsesordningen skal være i samsvar med foretakets forretningsstrategi, mål og langsiktige interesser, og bidra til å unngå interessekonflikter
 3. styret skal fastsette og regelmessig evaluere prinsippene for godtgjørelsesordningen, og ha ansvar for å overvåke praktiseringen av den
 4. minst én gang i året skal det gjennomføres en uavhengig intern kontroll av om praktiseringen av godtgjørelsesordningen er i tråd med styrets fastsatte prinsipper og retningslinjer
-5. ansatte som utfører kontrollfunksjoner, skal være uavhengig av forretningsområdene de kontrollerer, ha tilstrekkelig myndighet til å utføre sine oppgaver, og godtgjøres i samsvar med måloppnåelse knyttet til deres funksjoner uavhengig av resultatet i forretningsområdet de kontrollerer
-6. godtgjørelsen til øverste ledelse i risikostyrings- og etterlevelsesfunksjonene skal være underlagt direkte tilsyn av godtgjørelsesutvalget, eller av styret dersom et godtgjørelsesutvalg ikke er opprettet
+5. ansatte i interne kontrollfunksjoner skal godtgjøres i samsvar med måloppnåelse knyttet til deres funksjoner uavhengig av resultatet i forretningsområdene de kontrollerer
+6. godtgjørelsen til øverste leder av en intern kontrollfunksjon skal være underlagt direkte tilsyn av godtgjørelsesutvalget, eller av styret dersom et godtgjørelsesutvalg ikke er opprettet
 7. godtgjørelsesordningen skal skille klart mellom kriteriene for å fastsette henholdsvis fast og variabel godtgjørelse, slik at
 
    1. den faste godtgjørelsen primært fastsettes på bakgrunn av relevant erfaring og avtalte arbeids- og ansvarsoppgaver, og
    2. den variable godtgjørelsen gjenspeiler bærekraftige og risikotilpassede prestasjoner, samt prestasjoner utover det som kreves for å oppfylle avtalte arbeids- og ansvarsoppgaver.
 
-> Endret ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrifter [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 15-2. Ansatte med vesentlig innvirkning på foretakets risikoprofil
 
 Som ansatte med vesentlig innvirkning på foretakets risikoprofil regnes:
 
 1. medlemmer av styret og daglig ledelse
-2. ansatte med lederansvar for foretakets kontrollfunksjoner eller vesentlige forretningsenheter,
+2. ledere av interne kontrollfunksjoner eller vesentlige forretningsenheter,
 3. ansatte som har rett til en betydelig godtgjørelse i det forutgående regnskapsåret, forutsatt at
 
    1. samlet godtgjørelse til den ansatte er lik eller høyere enn 500 000 euro, og er lik eller høyere enn gjennomsnittlig godtgjørelse til personer som nevnt i bokstav a, og
    2. den ansatte utfører arbeid i en vesentlig forretningsenhet og arbeidets art har vesentlig innflytelse på forretningsenhetens risikoprofil.
 
-> Endret ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrifter [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 15-3. Godtgjørelsesutvalg
 
 Foretak som ikke er mindre og ikke-komplekse etter [CRR/CRD IV-forskriften § 2a](forskrift/2014-08-22-1097/§2a) annet ledd, skal ha et eget godtgjørelsesutvalg. Godtgjørelsesutvalget skal være sammensatt på en slik måte at det skal kunne foreta en sakkyndig og uavhengig vurdering av godtgjørelsesordningene, praktiseringen av disse og incentivene for styring av risiko, kapital og likviditet slike ordninger medfører.
 
-Godtgjørelsesutvalget skal forberede alle beslutninger om godtgjørelse som skal treffes av styret. Leder og medlemmer av godtgjørelsesutvalget skal bestå av medlemmer av styret som ikke deltar i den daglige ledelsen av det aktuelle foretaket. I foretak der ansatte inngår i styret etter [finansforetaksloven § 8-4](lov/2015-04-10-17/§8-4), skal godtgjørelsesutvalget ha én eller flere representanter for de ansatte. Godtgjørelsesutvalget skal ved saksforberedelsen ta hensyn til de langsiktige interessene til aksje- eller egenkapitalbeviseiere, investorer og andre interessenter i foretaket, og til allmenhetens interesser. Finanstilsynet kan tillate ett felles godtgjørelsesutvalg for foretak i samme konsern.
+Godtgjørelsesutvalget skal forberede alle beslutninger om godtgjørelse som skal treffes av styret. Leder og medlemmer av godtgjørelsesutvalget skal bestå av medlemmer av styret som ikke deltar i den daglige ledelsen av det aktuelle foretaket. I foretak der ansatte inngår i styret etter [finansforetaksloven § 8-4a](lov/2015-04-10-17/§8-4a), skal godtgjørelsesutvalget ha én eller flere representanter for de ansatte. Godtgjørelsesutvalget skal ved saksforberedelsen ta hensyn til de langsiktige interessene til aksje- eller egenkapitalbeviseiere, investorer og andre interessenter i foretaket, og til allmenhetens interesser. Finanstilsynet kan tillate ett felles godtgjørelsesutvalg for foretak i samme konsern.
 
-> Endret ved forskrifter [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrifter [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 15-4. Krav til variabel godtgjørelse
 
 For variabel godtgjørelse til ansatte med vesentlig innvirkning på foretakets risikoprofil gjelder bestemmelsene i paragrafen her i tillegg til og på samme vilkår som de generelle kravene til godtgjørelsesordninger som følger av [§ 15-1](lov/2015-04-10-17/§15-1) fjerde ledd.
 
-For godtgjørelse som er resultatavhengig, skal den totale godtgjørelsen baseres på en kombinert vurdering av personens finansielle og ikke-finansielle resultater og resultatene for den aktuelle forretningsenheten, samt foretakets totale resultater.
+For godtgjørelse som er resultatavhengig, skal den totale godtgjørelsen baseres på en kombinert vurdering av personens finansielle og ikke-finansielle resultater og resultatene for den aktuelle forretningsenheten, herunder håndteringen av risiko som nevnt i CRR/CRD-forskriften § 40g, samt foretakets totale resultater.
 
 Resultatvurderingen etter annet ledd skal baseres på en flerårsperiode som sikrer at vurderingen skjer på grunnlag av resultater over tid, og at faktisk utbetaling av resultatbaserte godtgjørelseselementer fordeles over en periode som tar hensyn til foretakets underliggende konjunktursyklus og forretningsrisikoer.
 
@@ -1390,23 +1641,28 @@ Ansatte med vesentlig innvirkning på foretakets risikoprofil skal ikke ha avtal
 
 Variabel godtgjørelse skal ikke utbetales gjennom eierandeler i tilknyttede selskaper (indre selskap), eller gjennom andre finansielle ordninger eller metoder som innebærer en omgåelse av reglene om godtgjørelse i [finansforetaksloven kapittel 15](lov/2015-04-10-17/kap15) og forskriften her eller av CRR, jf. [CRR/CRD IV-forskriften § 2](forskrift/2014-08-22-1097/§2) første ledd.
 
-> Endret ved forskrifter [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrifter [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 15-5. Delvis unntak fra § 15-4 for visse foretak og grupper av ansatte
 
-Bestemmelsene i [§ 15-4](forskrift/2016-12-09-1502/§15-4) syvende ledd annet og tredje punktum gjelder ikke for verdipapirforetak som kun har tillatelse til å yte investeringstjenester som nevnt i [verdipapirhandelloven § 2-1](lov/2007-06-29-75/§2-1) (1) nr. 1, nr. 2, nr. 4, nr. 5, eller en kombinasjon av disse, ikke besitter kundemidler og ikke kan yte den tilknyttede tjenesten oppbevaring og forvaltning av finansielle instrumenter, og holdingselskap som kun eier slike verdipapirforetak.
+For foretak som ikke er et stort foretak etter [CRR/CRD-forskriften § 2a første ledd](forskrift/2014-08-22-1097/§2a/ledd/1) og som over en fireårsperiode forut for inneværende regnskapsår på ikke-konsolidert grunnlag har en gjennomsnittlig forvaltningskapital på 5 milliarder euro eller mindre, gjelder ikke [§ 15-4 trettende](forskrift/2016-12-09-1502/§15-4/ledd/13) og [fjortende ledd](forskrift/2016-12-09-1502/§15-4/ledd/14), og [sekstende ledd annet](forskrift/2016-12-09-1502/§15-4/ledd/16/setning/2) og [tredje punktum](forskrift/2016-12-09-1502/§15-4/ledd/16/setning/3).
 
-For foretak som ikke er et stort foretak etter [CRR/CRD IV-forskriften § 2a](forskrift/2014-08-22-1097/§2a) første ledd og som over en fireårsperiode forut for inneværende regnskapsår på ikke-konsolidert grunnlag har en gjennomsnittlig forvaltningskapital på 5 milliarder euro eller mindre, gjelder ikke [§ 15-4](forskrift/2016-12-09-1502/§15-4) trettende og fjortende ledd, og sekstende ledd annet og tredje punktum.
+Finanstilsynet kan i enkeltvedtak senke terskelverdien på 5 milliarder euro som nevnt i første ledd hvis foretaket ikke er et stort foretak etter [CRR/CRD-forskriften § 2a første ledd](forskrift/2014-08-22-1097/§2a/ledd/1), og det anses som hensiktsmessig ut fra arten, omfanget og kompleksiteten i foretakets virksomhet, interne organisasjon eller forhold ved konsernet foretaket er en del av.
 
-Finanstilsynet kan i enkeltvedtak senke terskelverdien på 5 milliarder euro som nevnt i annet ledd hvis foretaket ikke er et stort foretak etter [CRR/CRD IV-forskriften § 2a](forskrift/2014-08-22-1097/§2a) første ledd, og det anses som hensiktsmessig ut fra arten, omfanget og kompleksiteten i foretakets virksomhet, interne organisasjon eller forhold ved konsernet foretaket er en del av.
+For ansatte med vesentlig innvirkning foretakets risikoprofil med en årlig variabel godtgjørelse på inntil 20 000 euro og som ikke utgjør mer enn en tredjedel av den ansattes samlede årlige godtgjørelse, gjelder ikke [§ 15-4 trettende](forskrift/2016-12-09-1502/§15-4/ledd/13) og [fjortende ledd](forskrift/2016-12-09-1502/§15-4/ledd/14), og [sekstende ledd annet](forskrift/2016-12-09-1502/§15-4/ledd/16/setning/2) og [tredje punktum](forskrift/2016-12-09-1502/§15-4/ledd/16/setning/3).
 
-For ansatte med vesentlig innvirkning foretakets risikoprofil med en årlig variabel godtgjørelse på inntil 20 000 euro og som ikke utgjør mer enn en tredjedel av den ansattes samlede årlige godtgjørelse, gjelder ikke [§ 15-4](forskrift/2016-12-09-1502/§15-4) trettende og fjortende ledd, og sekstende ledd annet og tredje punktum.
-
-> Endret ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrifter [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022, se endringsforskriften III for overgangsbestemmelse), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 15-5a. Unntak for enkelte datterforetak
 
-> **Tilføyes** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+Kravene til godtgjørelsesordning i [finansforetaksloven § 15-1](lov/2015-04-10-17/§15-1) og bestemmelsene i denne forskriften [§§ 15-1](forskrift/2016-12-09-1502/§15-1) til [15-8](forskrift/2016-12-09-1502/§15-8) gjelder ikke for følgende datterforetak:
+
+1. datterforetak hjemmehørende i en EØS-stat, når det er underlagt særlige godtgjørelsesregler etter andre EØS-regler, eller
+2. datterforetak etablert i et tredjeland som ville ha vært underlagt særlige godtgjørelsesregler etter andre EØS-regler dersom foretaket var etablert i en EØS-stat.
+
+Første ledd gjelder ikke for ansatte i datterforetak som ikke er kredittinstitusjon dersom datterforetaket er fondsforvaltningsselskap eller en AIF-forvalter eller et verdipapirforetak som yter investeringstjenester som nevnt i [verdipapirhandelloven § 2-1 første ledd nr. 2](lov/2007-06-29-75/§2-1/ledd/1/nummer/2), [3](lov/2007-06-29-75/§2-1/ledd/1/nummer/3), [4](lov/2007-06-29-75/§2-1/ledd/1/nummer/4), [6](lov/2007-06-29-75/§2-1/ledd/1/nummer/6) og [7](lov/2007-06-29-75/§2-1/ledd/1/nummer/7), og den ansatte har i oppdrag å utføre arbeidsoppgaver som har direkte vesentlig innvirkning på risikoprofilen eller virksomheten til kredittinstitusjoner i konsernet.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 15-6. Særregler for foretak som mottar statlig støtte
 
@@ -1705,13 +1961,9 @@ Finansforetak kan behandle opplysninger etter [finansforetaksloven § 16-2 fjerd
 
 ### § 17-1. Holdingforetak i forsikringskonsern
 
-Holdingforetak i forsikringskonsern skal regnes som forsikringsforetak etter finansforetaksloven.
+Holdingforetak i finanskonsern som utelukkende består av forsikringsforetak (forsikringskonsern), skal regnes som forsikringsforetak etter [finansforetaksloven](lov/2015-04-10-17).
 
-Med forsikringskonsern menes et finanskonsern som utelukkende består av forsikringsforetak.
-
-Finanstilsynet kan bestemme at første ledd også skal gjelde holdingforetak i finanskonsern som er unntatt fra kapitalkravsregler for banker mv. etter CRR artikkel 15.
-
-> Endret ved forskrift [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrifter [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 17-2. Eierforetak som morselskap til et finansforetak
 
@@ -2113,7 +2365,7 @@ En kopi av styrets endelige vedtak om å yte støtte skal oversendes til Finanst
 
 ### § 20-4. Minstekrav til summen av ansvarlig kapital og konvertibel gjeld
 
-Minstekravet til summen av ansvarlig kapital og konvertibel gjeld som nevnt i [finansforetaksloven § 20-9](lov/2015-04-10-17/§20-9) skal beregnes etter en risikovektet og en uvektet metode. Det risikovektede minstekravet skal være summen av tapsabsorberingsbeløp og rekapitaliseringsbeløp etter risikovektet metode. Det uvektede minstekravet skal være summen av tapsabsorberingsbeløp og rekapitaliseringsbeløp etter uvektet metode. Minstekravet skal være oppfylt etter både risikovektet og uvektet metode.
+Minstekravet til summen av ansvarlig kapital og konvertibel gjeld som nevnt i [finansforetaksloven § 20-9](lov/2015-04-10-17/§20-9) skal beregnes etter en risikovektet og en uvektet metode. Det risikovektede minstekravet skal være summen av tapsabsorberingsbeløp og rekapitaliseringsbeløp etter risikovektet metode. Det uvektede minstekravet skal være summen av tapsabsorberingsbeløp og rekapitaliseringsbeløp etter uvektet metode. Minstekravet skal være oppfylt etter både risikovektet og uvektet metode. Foretak skal ikke benytte ren kjernekapital som benyttes til oppfyllelse av det kombinerte bufferkravet til oppfyllelse av minstekravet beregnet etter risikovektet metode som nevnt i annet punktum.
 
 En krisehåndteringsenhet som er del av et konsern med forvaltningskapital høyere enn 100 milliarder euro (europeiske systemkritiske krisehåndteringsenheter), skal minst ha et risikovektet minstekrav på 13,5 prosent, og et uvektet minstekrav på fem prosent.
 
@@ -2121,7 +2373,7 @@ Finanstilsynet kan bestemme at krav etter annet ledd også skal gjelde for krise
 
 Finanstilsynet skal som hovedregel ikke fastsette et minstekrav utover tapsabsorberingsbeløpet etter [§ 20-5](forskrift/2016-12-09-1502/§20-5) for et foretak som etter krisetiltaksplanen skal avvikles (avviklingsforetak). Finanstilsynet kan i enkelttilfeller likevel fastsette minstekrav utover tapsabsorberingsbeløpet etter [§ 20-5](forskrift/2016-12-09-1502/§20-5), og skal i vurderingen av om et slikt krav kan rettferdiggjøres ta hensyn til virkningen på finansiell stabilitet, herunder hensynet til innskuddsgarantiordningens finansielle kapasitet og risikoen for smitte til det øvrige finansielle systemet.
 
-> Tilføyd ved forskrift [19 des 2018 nr. 2144](forskrift/2018-12-19-2144) (i kraft 1 jan 2019), endret ved forskrifter [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), [30 nov 2026 nr. 2588](forskrift/2026-11-30-2588) (i kraft 1 des 2026). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [19 des 2018 nr. 2144](forskrift/2018-12-19-2144) (i kraft 1 jan 2019), endret ved forskrifter [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), [30 nov 2026 nr. 2588](forskrift/2026-11-30-2588) (i kraft 1 des 2026), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 20-5. Tapsabsorberingsbeløp
 
@@ -2189,7 +2441,7 @@ Før Finanstilsynet fastsetter høyere krav for øvrige foretak eller for mer en
 
 ### § 20-7a. Konvertibel gjeld
 
-Konvertibel gjeld som skal dekke minstekravet etter [§ 20-9](forskrift/2016-12-09-1502/§20-9) første ledd skal oppfylle vilkårene angitt i CRR artikkel 72a, 72b med unntak av nr. 2 bokstav d og artikkel 72c.
+Konvertibel gjeld som skal dekke minstekravet etter [finansforetaksloven § 20-9 første ledd](lov/2015-04-10-17/§20-9/ledd/1), skal oppfylle vilkårene angitt i kapitalkravsforordningen artikkel 72a, 72b med unntak av nr. 2 bokstav d og artikkel 72c.
 
 Finanstilsynet kan gi tillatelse til at gjeld som oppfyller vilkårene i CRR artikkel 72b nr. 3 og nr. 4, kan kvalifisere som konvertibel gjeld.
 
@@ -2208,14 +2460,14 @@ Gjeld som utstedes av datterforetak til aksjeeier som ikke er en del av krisehå
    1. summen av gjeld utstedt av foretak innen samme krisehåndteringskonsern og ansvarlig kapital utstedt etter [finansforetaksloven § 20-25](lov/2015-04-10-17/§20-25) bokstav a og b fratrukket
    2. beløp fastsatt i samsvar med [finansforetaksforskriften § 20-9](forskrift/2016-12-09-1502/§20-9) andre ledd.
 
-> Tilføyd ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), endret ved forskrift [29 aug 2025 nr. 1755](forskrift/2025-08-29-1755). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), endret ved forskrifter [29 aug 2025 nr. 1755](forskrift/2025-08-29-1755), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 20-7b. Konvertibel gjeld for datterforetak
 
 Datterforetak kan oppfylle minstekrav etter [finansforetaksloven § 20-25a](lov/2015-04-10-17/§20-25a), jf. [finansforetaksloven § 20-9](lov/2015-04-10-17/§20-9), med gjeld som:
 
 1. er utstedt til og kjøpt av konsernets krisehåndteringsenhet direkte eller indirekte via andre enheter i samme konsern, eller som er utstedt til og ervervet av en eksisterende aksjonær som ikke er del av konsernet, forutsatt at intern oppkapitalisering ikke vil påvirke krisehåndteringsenhetens kontroll over datterforetaket,
-2. oppfyller kravene som angitt i kapitalkravsforordningen artikkel 72a, unntatt artikkel 72a nr. 2 bokstav b, c, k, l og m og artikkel 72b nr. 3 til 5,
+2. oppfyller kravene som angitt i kapitalkravsforordningen artikkel 72b, unntatt artikkel 72b nr. 2 bokstav b, c, k, l og m og artikkel 72b nr. 3 til 5,
 3. har prioritet som angitt i [finansforetaksloven § 20-32](lov/2015-04-10-17/§20-32) første ledd nr. 4,
 4. kan være gjenstand for intern oppkapitalisering i samsvar med krisehåndteringsstrategien for konsernet,
 5. er ervervet uten direkte eller indirekte finansiering fra det relevante datterforetaket,
@@ -2223,7 +2475,7 @@ Datterforetak kan oppfylle minstekrav etter [finansforetaksloven § 20-25a](lov/
 7. etter avtalevilkårene ikke gir innehaver rett til å kreve førtidig betaling av renter eller hovedstol, annet enn som ledd i insolvensbehandling eller oppløsning av datterforetaket, og
 8. er gjenstand for renteberegning som ikke påvirkes av datterforetakets eller morforetakets kredittvurdering.
 
-> Tilføyd ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 20-7c. Minstekrav til summen av ansvarlig kapital og konvertibel gjeld for datterforetak som ikke er krisehåndteringsenhet
 
@@ -2550,14 +2802,15 @@ Garantiordningen dekker ikke:
 2. livsforsikringer som kan tilbys av skadeforsikringsforetak etter tillatelse fra Finanstilsynet,
 3. energiforsikringer,
 4. luftfartsforsikringer,
-5. sjøforsikring, unntatt når forsikringen gjelder skip som ikke er registreringspliktige jf. [lov 24. juni 1994 nr. 39](lov/1994-06-24-39) om sjøfarten (sjøloven) [§ 11](lov/1994-06-24-39/§11) annet ledd, eller fiskefartøyer opp til og med 50 bruttotonn som er registrert i Skipsregisteret, jf. [sjøloven § 11](lov/1994-06-24-39/§11) første ledd første punktum,
+5. sjøforsikring, unntatt når forsikringen gjelder skip som ikke er registreringspliktige jf. [lov 24. juni 1994 nr. 39 om sjøfarten (sjøloven) § 11 annet ledd](lov/1994-06-24-39/§11/ledd/2), eller fiskefartøyer opp til og med 50 bruttotonn som er registrert i Skipsregisteret, jf. [sjøloven § 11 første ledd første punktum](lov/1994-06-24-39/§11/ledd/1/setning/1),
 6. næringslivsforsikringer, når forsikringen gjelder foretak som ved avtaleinngåelsen eller senere fornyelser oppfyller minst to av følgende vilkår
 
    - har flere enn 250 ansatte,
-   - har en omsetning på minst 100 millioner kroner i følge siste årsoppgjør, eller
-   - har eiendeler i følge siste balanse på minst 50 millioner kroner,
-7. forsikringskrav som er reassurert i forsikringsforetak som har tillatelse som egenforsikringsforetak etter [finansforetaksloven § 2-12](lov/2015-04-10-17/§2-12) tredje ledd når forsikringsavtalen er inngått av en som tilhører den krets som egenforsikringsforetaket er opprettet for,
-8. forsikringskrav fra offentlige organer.
+   - har en omsetning på minst 100 millioner kroner ifølge siste årsoppgjør, eller
+   - har eiendeler ifølge siste balanse på minst 50 millioner kroner,
+7. forsikringskrav som er reassurert i forsikringsforetak som har tillatelse som egenforsikringsforetak etter [finansforetaksloven § 2-12 tredje ledd](lov/2015-04-10-17/§2-12/ledd/3) når forsikringsavtalen er inngått av en som tilhører den krets som egenforsikringsforetaket er opprettet for,
+8. forsikringskrav fra offentlige organer,
+9. trafikkforsikringskrav etter [bilansvarslova § 10a](lov/1961-02-03/§10a).
 
 Garantiordningen dekker likevel ansvarsforsikring tegnet for å oppfylle pålegg gitt i eller i medhold av lov (tvungen ansvarsforsikring).
 
@@ -2565,7 +2818,7 @@ Garantiordningen skal ikke dekke mer enn 90 prosent av hvert enkelt krav. Krav e
 
 Garantiordningen skal ikke dekke forsikringskrav utover 20 millioner kroner for hvert krav for hver sikret for hvert skadetilfelle, jf. [lov 16. juni 1989 nr. 69](lov/1989-06-16-69) om forsikringsavtaler [§ 1-2](lov/1989-06-16-69/§1-2) bokstav c første punktum.
 
-> Endret ved forskrifter [19 des 2018 nr. 2144](forskrift/2018-12-19-2144) (i kraft 1 jan 2019, tidligere § 20-1), [15 des 2021 nr. 3607](forskrift/2021-12-15-3607) (i kraft 1 jan 2022). **Endres** ved forskrift [30 nov 2026 nr. 2590](forskrift/2026-11-30-2590) (i kraft 1 jan 2027).
+> Endret ved forskrifter [19 des 2018 nr. 2144](forskrift/2018-12-19-2144) (i kraft 1 jan 2019, tidligere § 20-1), [15 des 2021 nr. 3607](forskrift/2021-12-15-3607) (i kraft 1 jan 2022), [30 nov 2026 nr. 2590](forskrift/2026-11-30-2590) (i kraft 1 jan 2027. Endringsforskriftens leddangivelse tolket til å være "tredje ledd", Lovdatas anm.).
 
 ### § 20A-2. Medlemskap i garantiordningen for skadeforsikring
 
@@ -2833,13 +3086,32 @@ Virkningene av reorganiserings- eller avviklingstiltak for en pågående rettssa
 
 > Tilføyd ved forskrift [19 des 2019 nr. 2002](forskrift/2019-12-19-2002) (i kraft 1 jan 2020), endret ved forskrift [22 nov 2022 nr. 2008](forskrift/2022-11-22-2008) (i kraft 1 jan 2023).
 
-## Kapittel 22. Straff. Sanksjoner
+## Kapittel 22. Tilsyn, forvaltningstiltak, administrative sanksjoner og straff
 
-> **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 22-1. Øvre grense for tvangsmulkt og beregning av samlet årsomsetning
 
-> **Tilføyes** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+Den daglige tvangsmulkten etter [finansforetaksloven § 22-2](lov/2015-04-10-17/§22-2) kan settes til inntil 600 000 kroner for fysiske personer og inntil 5 prosent av gjennomsnittlig daglig omsetning for foretak. Gjennomsnittlig daglig omsetning beregnes ved å dele samlet årsomsetning etter annet ledd på 365.
+
+Med samlet årsomsetning etter [finansforetaksloven § 22-5 niende ledd](lov/2015-04-10-17/§22-5/ledd/9) og første ledd her menes summen av følgende poster, fastsatt i samsvar med vedlegg III og IV til forordning [(EU) 2021/451](eu/32021r0451), slik den er gjennomført i [CRR/CRD-forskriften § 2 annet ledd](forskrift/2014-08-22-1097/§2/ledd/2) nr. 57:
+
+1. renteinntekter
+2. renteutgifter
+3. utgifter til aksjekapital som kan kreves tilbakebetalt på forespørsel
+4. utbytteinntekter
+5. gebyr- og provisjonsinntekter
+6. gebyr- og provisjonskostnader
+7. netto gevinst eller tap på finansielle eiendeler og forpliktelser som holdes til handelsformål
+8. netto gevinst eller tap på finansielle eiendeler og forpliktelser som klassifiseres til virkelig verdi over resultatet
+9. netto gevinst eller tap ved regnskapsmessig sikring
+10. netto valutakursdifferanser
+11. andre driftsinntekter
+12. andre driftskostnader.
+
+Grunnlaget for beregningen etter annet ledd skal være den siste årlige rapporteringen til tilsynsmyndighetene der summen av postene er positiv. For foretak som ikke er omfattet av forordning [(EU) 2021/451](eu/32021r0451), skal den relevante samlede årsomsetningen være den samlede årsomsetningen, eller tilsvarende inntekt, etter relevante regnskapsdirektiver. For et morselskap eller et datterselskap av et morselskap som skal utarbeide konsernregnskap, skal den relevante samlede årsomsetningen være den samlede årsomsetningen etter siste godkjente konsernregnskap.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Kapittel 23. Ikrafttredelse og overgangsbestemmelser
 
@@ -2849,6 +3121,8 @@ Virkningene av reorganiserings- eller avviklingstiltak for en pågående rettssa
 
 Forskriften trer i kraft 1. januar 2017.
 
-### § 23-2. (Opphevet)
+### § 23-2. Overgangsregler
 
-> Tilføyd ved forskrift [16 des 2016 nr. 1662](forskrift/2016-12-16-1662) (i kraft 1 jan 2017), opphevet ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022). **Tilføyes** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+Kredittinstitusjoner som frem til 31. desember 2026 var unntatt krav til internrevisjon etter regler i [finansforetaksforskriften § 8-3](forskrift/2016-12-09-1502/§8-3), må oppfylle kravet til internrevisjon i [finansforetaksloven § 8-16](lov/2015-04-10-17/§8-16) innen 30. juni 2027.
+
+> Tilføyd ved forskrift [16 des 2016 nr. 1662](forskrift/2016-12-16-1662) (i kraft 1 jan 2017), opphevet ved forskrift [31 mai 2022 nr. 1009](forskrift/2022-05-31-1009) (i kraft 1 juni 2022), tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
