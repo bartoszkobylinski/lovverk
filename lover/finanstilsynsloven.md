@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2025-04-01"
-last_change_in_force: "2026-08-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "fb0e7078f5eb92ba16558b553c6854f7056ed5d42d9a7b94b8faf83fe21bfe06"
+xml_hash: "fa77f00c7a70e7d4ce6845509ff546b0723db0240757f31b307a6f4744286141"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32009L0138"
@@ -326,7 +326,20 @@ Departementet kan i forskrift gi regler om Finanstilsynets behandling av saker s
 
 ### § 6-5. Offentliggjøring av vedtak om administrative sanksjoner mv.
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+(1) Finanstilsynet skal i den utstrekning dette ikke vil være i strid med lovbestemt taushetsplikt, offentliggjøre vedtak om forvaltningstiltak eller administrative sanksjoner når det følger av EØS-retten at slik offentliggjøring skal skje.
+
+(2) Offentliggjøringen skal inneholde opplysninger om
+
+1. hvilken bestemmelse som er overtrådt
+2. arten av overtredelsen
+3. type sanksjon eller tiltak som er ilagt
+4. identiteten til den fysiske eller juridiske personen som er ilagt sanksjonen eller tiltaket.
+
+(3) Offentliggjorte vedtak skal være tilgjengelige på Finanstilsynets nettsted i minst fem år. Dersom offentliggjøringen skjer anonymisert, kan informasjonen beholdes lenger dersom det er nødvendig og forholdsmessig.
+
+(4) Departementet kan i forskrift gi nærmere regler om offentliggjøring etter denne paragrafen.
+
+> Tilføyd ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## Kapittel 7 Ikrafttreden og overgangsbestemmelser. Endringer i andre lover
 
