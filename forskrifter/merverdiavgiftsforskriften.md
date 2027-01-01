@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2010-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-07-05"
-xml_hash: "93082c980540f72d24f4acfa8dd5dc3725764c157bb7df17983880182e5eb825"
+xml_hash: "1e76b0e05e371a203915911b04fd6075cc34e3ecbfdd6534e10c96a80d0d72fd"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -313,11 +313,11 @@ Ved bilforhandleres omsetning av nye motorkjøretøy der det foreligger et inter
 
 ### § 4-7-2. Tap på fordring mot nærstående
 
-(1) Tidsperioden i [merverdiavgiftsloven § 4-7 første ledd annet punktum](lov/2009-06-19-58/§4-7/ledd/1/setning/2) starter å løpe når merverdiavgiften ble fakturert eller skulle vært fakturert, etter bestemmelsene fastsatt i eller i medhold av [bokføringsloven](lov/2004-11-19-73). Tidsperioden forlenges mens debitor er i offentlige gjeldsforhandlinger, under bobehandling etter konkursåpning eller under rekonstruksjonsforhandlinger.
+(1) Tidsperioden i [merverdiavgiftsloven § 4-7 første ledd annet punktum](lov/2009-06-19-58/§4-7/ledd/1/setning/2) starter å løpe når merverdiavgiften ble fakturert eller skulle vært fakturert, etter bestemmelsene fastsatt i eller i medhold av [bokføringsloven](lov/2004-11-19-73). Beregningsgrunnlaget kan korrigeres dersom en utestående fordring som det tidligere er beregnet utgående merverdiavgift av, på grunn av skyldnerens manglende betalingsevne anses endelig konstatert tapt. Tidsperioden forlenges mens debitor er under konkursbehandling eller rekonstruksjonsforhandling etter [konkursloven](lov/1984-06-08-58).
 
 (2) Fordringen anses å gjelde nærstående i [merverdiavgiftsloven § 4-7 første ledd annet punktum](lov/2009-06-19-58/§4-7/ledd/1/setning/2) når kreditor på noe tidspunkt i fordringens levetid har eid 90 prosent eller mer av aksjene eller selskapsandelene i debitorselskapet, eller omvendt. Det samme gjelder ved indirekte eie der kravet til eierandel er oppfylt i hvert ledd i eierkjeden. Kreditor- og debitorselskap anses også som nærstående når selskapene sammen med ett eller flere andre nærstående selskap oppfyller kravet til eierandel i kreditor- eller debitorselskapet. Kreditor- og debitorselskap som begge eies av et selskap med eierandel som nevnt i første eller annet punktum, anses som nærstående.
 
-> Tilføyd ved forskrift [22 des 2025 nr. 2848](forskrift/2025-12-22-2848) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2860](forskrift/2026-12-15-2860) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 des 2025 nr. 2848](forskrift/2025-12-22-2848) (i kraft 1 jan 2026), endret ved forskrift [15 des 2026 nr. 2860](forskrift/2026-12-15-2860) (i kraft 1 jan 2027).
 
 ### § 4-8. (Opphevet)
 
@@ -360,13 +360,13 @@ Ved uttak av varer til kiosk- eller serveringsvirksomhet som er unntatt etter [m
 
 ### § 5-1-1. Reisegods – avgiftsberegning
 
-(1) Når reisende innfører alkoholholdige drikkevarer, tobakksvarer, e-væske og andre nikotinvarer utover avgiftsfri kvote, inngår merverdiavgiften i satsene etter [særavgiftsforskriften § 3-1-2 syvende ledd](forskrift/2001-12-11-1451/§3-1-2/ledd/7) og [§ 3-2-2 femte ledd](forskrift/2001-12-11-1451/§3-2-2/ledd/5).
+(1) Når reisende innfører alkoholholdige drikkevarer, tobakksvarer, e-væske og andre nikotinvarer utover avgiftsfri kvote, inngår merverdiavgiften i satsene etter [særavgiftsforskriften § 3-1-4 første ledd](forskrift/2026-11-30-2613/§3-1-4/ledd/1) og [§ 4-1-4 første ledd](forskrift/2026-11-30-2613/§4-1-4/ledd/1).
 
 (2) Når reisende innfører andre varer enn de som er nevnt i første ledd med en samlet verdi til og med 20 000 kroner, og varene kan deklareres etter [vareførselsforskriften § 4-1-7 første ledd bokstav c](forskrift/2022-10-27-1901/§4-1-7/ledd/1/bokstav/c), beregnes merverdiavgiften med alminnelig sats av varens verdi.
 
 (3) Første og andre ledd gjelder for varer som reisende innfører utover avgiftsfri kvote og som er til personlig bruk. Første og andre ledd gjelder ikke for varer som innføres for videresalg eller annet ervervsmessig formål og heller ikke for varer som er kjøpt ved ankomst i tollavgiftsfritt utsalg (taxfree) på lufthavn.
 
-> Tilføyd ved forskrift [24 mai 2024 nr. 826](forskrift/2024-05-24-826) (i kraft 1 juni 2024). **Endres** ved forskrifter [16 nov 2026 nr. 2362](forskrift/2026-11-16-2362) (i kraft 1 jan 2027), [19 nov 2026 nr. 2431](forskrift/2026-11-19-2431) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [24 mai 2024 nr. 826](forskrift/2024-05-24-826) (i kraft 1 juni 2024), endret ved forskrifter [16 nov 2026 nr. 2362](forskrift/2026-11-16-2362) (i kraft 1 jan 2027), [19 nov 2026 nr. 2431](forskrift/2026-11-19-2431) (i kraft 1 jan 2027).
 
 ### § 5-2. Næringsmidler
 
