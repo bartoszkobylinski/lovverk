@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2008-01-01"
-last_change_in_force: "2025-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2020-10-21"
-xml_hash: "5623530a08e9df62ec0b38fd2fed51c2d09d9decbfd1b8828fdf9432d10d6b73"
+xml_hash: "8bce68b6845f8da34d71dad614bbf63b9b071ec519c406c0989a2acfce12727b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -26,15 +26,11 @@ eu_basis: []
 
 ### § 1. Virkeområde
 
-Forskriften fastsetter hvilke krav som skal gjelde for elektrisitetsmålere som måler aktiv energi eller en kombinasjon av aktiv og reaktiv energi når de selges eller tilbys for salg og når de brukes i distribusjonsnett med lavspenning som grunnlag for beregning av økonomisk oppgjør, jf. [forskrift 20. desember 2007 nr. 1723 om målenheter og måling § 3-1](forskrift/2007-12-20-1723/§3-1).
+Denne forskriften stiller krav til elektrisitetsmålere når de selges eller tilbys for salg og når de brukes i distribusjonsnett med lavspenning som grunnlag for beregning av økonomisk oppgjør, jf. [forskrift 20. desember 2007 nr. 1723 om målenheter og måling § 3-1](forskrift/2007-12-20-1723/§3-1).
 
-Elektrisitetsmålere som selges eller tilbys for salg skal minimum oppfylle de grunnleggende kravene fastsatt i [kapittel 2](forskrift/2007-12-28-1753/kap2). Kravene til elektrisitetsmålere under bruk er fastsatt i [kapittel 3](forskrift/2007-12-28-1753/kap3).
+Bestemmelsene i kapittel 4 om kontroll av elektrisitetsmålere omfatter også forhold ved installasjon og tilkobling som kan påvirke måleresultatet.
 
-Kontrollordninger for elektrisitetsmålere under bruk reguleres i kapittel 4 i forskriften her, mens kontroll og godkjenningsordninger for elektrisitetsmålere som selges eller tilbys for salg reguleres i forskrift om målenheter og måling [kapittel 4](forskrift/2007-12-28-1753/kap4).
-
-Forskriften setter ikke krav til elektromagnetisk stråling som avgis av måleinstrumentet.
-
-> Endret ved forskrifter [23 okt 2017 nr. 1682](forskrift/2017-10-23-1682), [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023), [1 des 2023 nr. 1989](forskrift/2023-12-01-1989) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Endret ved forskrifter [23 okt 2017 nr. 1682](forskrift/2017-10-23-1682), [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023), [1 des 2023 nr. 1989](forskrift/2023-12-01-1989) (i kraft 1 jan 2024), [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
 ### § 2. Definisjoner
 
@@ -51,8 +47,12 @@ I denne forskriften menes med
 9. *klimatisk miljø:* omgivelser der elektrisitetsmålere kan benyttes. Det er definert en rekke temperaturgrenser for å ta høyde for klimaforskjeller mellom EØS-statene;
 10. *forsyningsvirksomhet:* en leverandør av elektrisitet, gass, varme eller vann;
 11. *bruker:* den som er ansvarlig for målingen.
+12. *internmåler:* en elektrisitetsmåler som registrerer energiforbruk i en del av et elektrisk anlegg for intern fordeling av kostnader eller for energiovervåkning;
+13. *test:* måling av elektrisitetsmålerens eller målingens nøyaktighet mot et referanseinstrument, med tilhørende estimert måleusikkerhet;
+14. *kontroll:* aktivitet som gjennomføres for å avdekke avvik som kan påvirke målingen også utover elektrisitetsmålerens nøyaktighet, herunder systemkontroller basert på måleverdier og annen informasjon fra elektrisitetsmåleren, og fysiske kontroller av måleutstyrets installasjon og tilkoblinger;
+15. *målepunkt:* den samlede måleinstallasjonen som benyttes til måling av elektrisk energi, herunder elektrisitetsmåler, tilkoblinger og andre komponenter som kan påvirke måleresultatet.
 
-> Endret ved forskrifter [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Endret ved forskrifter [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023), [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
 ## Kapittel 2 – Krav til elektrisitetsmålere som selges eller tilbys for salg
 
@@ -276,18 +276,23 @@ En elektrisitetsmåler skal være konstruert slik at det lett kan vurderes om de
 
 Elektrisitetsmålere skal ha klasseindeksene A, B eller C. Produsenten skal angi målerens klasseindeks.
 
-### § 26. Bruksområder for elektrisitetsmålere
+### § 26. Målerklasser og bruksområder for elektrisitetsmålere
+
+Elektrisitetsmålere skal ha den målerklassen som er angitt i tabell 4 for det aktuelle bruksområdet. Nøyaktighetskrav og temperaturgrenser for drift følger av [§ 28](forskrift/2007-12-28-1753/§28).
+
+Målerklasse B kan også benyttes der tabellen angir målerklasse A, og målerklasse C kan også benyttes der tabellen angir målerklasse A eller B.
 
 *Tabell 4*
 
-|  |  |
+| *Målerklasse* | *Bruksområder* |
 | --- | --- |
-| Målerklasse A<br>i temperaturområde + 5 °C ... + 30 °C | Benyttes for målere for innendørs installasjon for bruk i husholdninger, herunder utleieformål, private hybler og hybelhus. |
-| Målerklasse B<br>i temperaturområde – 25 °C ... + 55 °C | Benyttes for målere for utendørs installasjon for bruk i husholdninger, herunder hytte/fritidseiendom. |
-| Målerklasse B<br>i temperaturområde + 5 °C ... + 30 °C | Benyttes for<br>– ikke-transformatorkoblede målere for innendørs installasjon for bruk i næringsvirksomhet/lett industri, herunder fellesmålere i butikksentre<br>– direktekoblede målere for bruk til belysning /oppvarming av offentlig vei |
-| Målerklasse C med valgfritt i temperaturområde | Kan benyttes for alle bruksområder. Må benyttes for<br>– transformatorkoblede målere for bruk i næringsvirksomhet/lett industri, herunder fellesmålere i butikksentre<br>– fellesmålere i borettslag med etterfølgende målere i serie<br>– transformatorkoblede målere for belysning /oppvarming av offentlig vei |
+| A | • målere i boliger, inkludert utleieboliger, private hybler og hybelhus, når måleren er installert i oppvarmet rom |
+| B | • målere i boliger som er installert utendørs eller i uoppvarmet rom<br>• målere i hytter og fritidseiendommer<br>• fellesmålere for flere boenheter, som i borettslag og eierseksjonssameier, både direktekoblede og transformatorkoblede<br>• målere i ladestasjoner for elektriske kjøretøy<br>• direktekoblede målere i næringsvirksomhet og lett industri, inkludert fellesmålere i butikksentre<br>• direktekoblede målere til belysning og oppvarming av offentlig vei |
+| C | • transformatorkoblede målere i næringsvirksomhet og lett industri, inkludert fellesmålere i butikksentre<br>• transformatorkoblede fellesmålere som i vesentlig grad også måler forbruk i næringsvirksomhet<br>• transformatorkoblede målere til belysning og oppvarming av offentlig vei |
 
-> Endret ved forskrift [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+Med oppvarmet rom menes et rom der temperaturen normalt holdes mellom +5 °C og +30 °C.
+
+> Endret ved forskrifter [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023), [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
 ### § 27. Angitte driftsbetingelser
 
@@ -322,7 +327,7 @@ Effektfaktorområdet er minst fra cosφ = 0,5 induktiv til cosφ = 0,8 kapasitiv
 
 Påvirkningen av de forskjellige målestørrelser og påvirkende størrelser (x1, x2, x3 ...) vurderes hver for seg, alle andre målestørrelser og påvirkende størrelser holdes konstant på sine referanseverdier. Målefeilen, som ikke skal overstige maksimal tillatte målefeil angitt i tabell 6, beregnes som målefeil \\(= \\sqrt{(x_1^2 + x_2^2 + \\text{...} + x_n^2)}\\).
 
-Dersom måleren arbeider under varierende strømbelastninger, skal prosentvise feil ikke overstige grensene gitt i tabell 6.
+Dersom måleren arbeider under varierende strømbelastninger, skal prosentvise feil ikke overstige grensene gitt i Tabell 6.
 
 | *Maksimal tillatt målefeil i prosent ved angitte driftsbetingelser og definerte strømbelastningsnivåer og driftstemperaturer* |  |  |  |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -340,7 +345,7 @@ Dersom en måler arbeider ved forskjellige temperaturområder, gjelder de releva
 
 En elektrisitetsmåler skal ikke reguleres slik at den systematisk måler i favør av en part.
 
-> Endret ved forskrifter [9 sep 2011 nr. 921](forskrift/2011-09-09-921), [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Endret ved forskrifter [9 sep 2011 nr. 921](forskrift/2011-09-09-921), [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023), [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
 ### § 29. Tillatt påvirkning av forstyrrelser
 
@@ -417,62 +422,19 @@ Bestemmelsene i [kapittel 3](forskrift/2007-12-28-1753/kap3) retter seg mot bruk
 
 Elektrisitetsmålere som er samsvarsvurdert i henhold til bestemmelsene i [kapittel 2](forskrift/2007-12-28-1753/kap2), heretter kalt MID samsvarsvurdering, skal benyttes med den målerklassen som er bestemt for det bruksområdet der måleren benyttes, jf. [§ 26](forskrift/2007-12-28-1753/§26).
 
-For elektrisitetsmålere med MID samsvarsvurdering gjelder tilsvarende maksimal tillatt målefeil under bruk som ved salg, jf. [§ 28](forskrift/2007-12-28-1753/§28).
+For elektrisitetsmålere med MID samsvarsvurdering gjelder tilsvarende maksimal tillatt målefeil under bruk som ved salg, jf. [§ 28](forskrift/2007-12-28-1753/§28). Dette gjelder ikke for elektrisitetsmålere med MID samsvarsvurdering som måler strømleveranse til elektriske kjøretøy, hvor maksimal tillatt målefeil under bruk er 4,5 %.
 
-> Endret ved forskrifter [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Endret ved forskrifter [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023), [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
-### § 38. Krav til elektrisitetsmålere med nasjonal samsvarsvurdering
+### § 38. (Opphevet)
 
-Elektrisitetsmålere som er samsvarsvurdert i henhold til [forskrift 25. juli 2002 nr. 972](forskrift/2002-07-25-972) om krav til elektrisitetsmålere som selges, heretter kalt nasjonal samsvarsvurdering skal benyttes med nøyaktighetsnivå 1 i miljøklasse «utendørs» og nøyaktighetsnivå 1 eller 2 i miljøklasse «innendørs».
-
-For elektrisitetsmålere med nasjonal samsvarsvurdering gjelder maksimal tillatt målefeil under bruk som fastsatt i tabell 8 og 9.
-
-*Tabell 8*
-
-| *Maksimal tillatt målefeil for enfase- og trefasemålere med symmetrisk belastning* |  |  |  |
-| --- | --- | --- | --- |
-| *Strømverdi* | *PF cos(φ)* | *Maksimal tillatte målefeil i %* |  |
-|  |  | *Nøyaktighetsnivå 1* | *Nøyaktighetsnivå 2* |
-| Itr ≤ I ≤ Imaks. eller 0,1Ib < I < Imaks. | 1 | 1,5 | 3 |
-| 2Itr ≤ I ≤ Imaks. eller 0,2Ib < I < Imaks. | ≠ 1 | 1,5 | 3 |
-| Imin ≤ I ≤ Itr eller 0,05Ib < I < 0,1Ib | 1 | 2,25 | 3,75 |
-| 2Imin ≤ I ≤ 2Itr eller 0,1Ib < I < 0,2Ib | ≠ 1 | 2,25 | 3,75 |
-
-*Tabell 9*
-
-| *Maksimal tillatt målefeil for trefasemålere med kun enfasebelastning og symmetrisk spenning* |  |  |  |
-| --- | --- | --- | --- |
-| *Strømverdi* | *PF cos(φ)* | *Maksimal tillatte målefeil i %* |  |
-|  |  | *Nøyaktighetsnivå* 1 | *Nøyaktighetsnivå 2* |
-| Itr ≤ I ≤ Imaks. eller 0,1Ib < I < Imaks. | 1 | 3 | 4,5 |
-| 2Itr ≤ I ≤ Imaks. eller 0,2Ib < I < Imaks. | ≠ 1 | 3 | 4,5 |
-
-> Endret ved forskrifter [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Oppheves** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Endret ved forskrifter [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023), opphevet ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
 ### § 39. Krav til elektrisitetsmålere uten samsvarsvurdering
 
-Elektrisitetsmålere som er solgt før 1. januar 2003 og elektrisitetsmålere som måler strømleveranse til elektriske kjøretøy og er solgt før 1. januar 2025, kan brukes uten at det foreligger samsvarsvurdering.
+Elektrisitetsmålere som måler strømleveranse til elektriske kjøretøy og er solgt før 1. januar 2025, kan brukes uten at det foreligger samsvarsvurdering. Maksimal tillatt målefeil under bruk er 4,5 %.
 
-For elektrisitetsmålere som ikke har samsvarsvurdering, gjelder maksimal tillatt målefeil under bruk som fastsatt i tabell 10 og 11. Dersom slike målere ikke har spesifisert en nøyaktighetsklasse, skal de ha maksimalt 3,5 % målefeil.
-
-*Tabell 10*
-
-| *Maksimal tillatt målefeil for enfase- og trefasemålere med symmetrisk belastning* |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| *Strømverdi* |  | *PF/cos(φ)* | *Maksimal tillatt målefeil i %* |  |  |
-| *For direkte koblet* | *For transformator koblet* | *1* | *Klasse 0,*5 | *Klasse 1* | *Klasse 2* |
-| 0,1 Ib ≤ I < Imax | 0,1 In ≤ I < Imax | 1 | ± 1 | ± 2 | ± 3,5 |
-| Ib | In | 0,5 induktive | ± 1,6 | ± 2 | ± 3,5 |
-
-*Tabell 11*
-
-| *Maksimal tillatt målefeil for trefasemålere med kun enfasebelastning og symmetrisk spenning* |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| *Strømverdi* |  | *PF/cos(φ)* | *Maksimal tillatt målefeil i %* |  |  |
-| *For direkte koblet* | *For transformator koblet* | *1* | *Klasse 0,*5 | *Klasse 1* | *Klasse 2* |
-| 0,1 Ib ≤ I < Imax | 0,1 In ≤ I < Imax | 1 | ± 2,5 | ± 3 | ± 4,5 |
-
-> Endret ved forskrifter [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Endret ved forskrifter [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023), [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
 ### § 40. Øvrige krav til elektrisitetsmålere under bruk
 
@@ -490,27 +452,41 @@ Elektrisitetsmålere som ikke tilfredsstiller kravene i [kapittel 3](forskrift/2
 
 ### § 41a. Unntak fra meldingsplikt ved plombebrudd
 
-For elektrisitetsmålere gjøres det unntak fra plikten til å melde om plombebrudd i henhold til [forskrift om målenheter og måling § 5-5 andre](forskrift/2007-12-20-1723/§5-5/ledd/2) og [fjerde ledd](forskrift/2007-12-20-1723/§5-5/ledd/4).
+For elektrisitetsmålere gjelder ikke plikten til å melde til Justervesenet om brudd på plomberingen av måleredskapet i henhold til [forskrift om målenheter og måling § 5-5 andre](forskrift/2007-12-20-1723/§5-5/ledd/2) og [fjerde ledd](forskrift/2007-12-20-1723/§5-5/ledd/4).
 
-> Tilføyd ved forskrift [12 des 2024 nr. 3135](forskrift/2024-12-12-3135) (i kraft 1 jan 2025). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [12 des 2024 nr. 3135](forskrift/2024-12-12-3135) (i kraft 1 jan 2025), endret ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
 ## Kapittel 4 – Kontrollordninger for elektrisitetsmålere under bruk
 
 ### § 41b. Midlertidig overgangsordning for kontroll av målepunkt
 
-> **Tilføyes** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027), **oppheves** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2028).
+I perioden 1. januar 2027 til 31. desember 2027 kan virksomheten velge å gjennomføre kontroll av målepunkt etter
+
+1. [§§ 43](forskrift/2007-12-28-1753/§43) til [54](forskrift/2007-12-28-1753/§54) (alternativ 1), eller
+2. [§§ 55](forskrift/2007-12-28-1753/§55) til [58](forskrift/2007-12-28-1753/§58) (alternativ 2).
+
+For den enkelte kontrollrunde skal virksomheten benytte én av kontrollordningene i sin helhet. Virksomheten skal kunne dokumentere hvilken kontrollordning som er benyttet.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027). **Oppheves** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2028).
 
 ### § 42. Hvem som er ansvarlig
 
-Bestemmelsene i [kapittel 4](forskrift/2007-12-28-1753/kap4) retter seg mot bruker, jf. [§ 2](forskrift/2007-12-28-1753/§2).
+Bruker, jf. [§ 2](forskrift/2007-12-28-1753/§2), skal oppfylle kravene i dette kapitlet.
 
-> Tilføyd ved [forskrift 20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018), endret ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
 ### § 42a. Virkeområde
 
-[Kapittel 4](forskrift/2007-12-28-1753/kap4) gjelder ikke for elektrisitetsmålere som måler strømleveranse til elektriske kjøretøy.
+[Kapittel 4](forskrift/2007-12-28-1753/kap4) gjelder ikke for
 
-> Tilføyd ved forskrift [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+1. elektrisitetsmålere som måler strømleveranse fra ladestasjoner til elektriske kjøretøy
+2. elektrisitetsmålere som brukes til intern fordeling av elektrisk energi mellom underenheter, med mindre annet er fastsatt i enkeltvedtak.
+
+> Tilføyd ved forskrift [21 des 2022 nr. 2508](forskrift/2022-12-21-2508) (i kraft 1 jan 2023), endret ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+
+### Avsnitt I – Kontrollordning etter tidligere regler
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
 ### § 43. Krav til kontroll av elektrisitetsmålere
 
@@ -658,28 +634,97 @@ Laboratorier som skal gjennomføre kontroll av elektrisitetsmålere etter denne 
 
 > Endret ved [forskrift 20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 51). **Oppheves** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2028).
 
-### § 55. Krav til internt kontrollsystem
+### Avsnitt II – Kontrollordning etter nye regler
 
-Bruker av elektrisitetsmålere skal ha et internt kontrollsystem som oppfyller kravene i [forskrift 20. desember 2016 nr. 1753](forskrift/2016-12-20-1753) om krav til internkontrollsystem for måleredskaper og målinger.
+> Tilføyd ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
 
-> Endret ved [forskrift 20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 52).
+### § 55. Kontroll av målepunkt med elektrisitetsmåler
 
-### § 56. Rapportering til Justervesenet
+Den ansvarlige skal årlig kontrollere et antall elektrisitetsmålere som minst tilsvarer det som fremgår av tabell 12.
+
+*Tabell 12*
+
+| *Antall installerte målere (N)* | *Multiplikasjonsfaktor (k)* | *Minimum antall kontrollerte målere* |
+| --- | --- | --- |
+| ≤ 20 000 | 0,0024 | 6 |
+| 20 001–100 000 | 0,0012 | 48 |
+| > 100 000 | 0,0006 | 120 |
+
+Merknad: Antall målere som skal kontrolleres rundes opp til nærmeste heltall. Målere til kontroll = N x k
+
+Den ansvarlige skal utarbeide en plan for utplukk av elektrisitetsmålere til kontroll. Planen skal være basert på en risikovurdering, der det legges vekt på faktorer som produksjonsår, resultater fra tidligere kontroller, kundeklager og andre relevante forhold. Risikovurderingen skal dokumenteres.
+
+Av det totale antallet målere som skal kontrolleres, skal én tredjedel kontrolleres ved laboratorietesting, én tredjedel ved felttesting og én tredjedel ved en valgfri kontrollmetode. Den valgfrie metoden kan være enten laboratorietesting, felttesting eller en annen dokumentert og egnet kontrollmetode.
+
+Kontrollen skal utføres med en metode som er egnet til å avdekke feil i målingen. Metode og resultat av kontrollen skal dokumenteres.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+
+### § 56. Retting av feil
+
+Ved avdekking av feil skal ansvarlig bruker utarbeide en plan for retting.
+
+Justervesenet kan ved enkeltvedtak fastsette en plan for retting, krav til kontrollmetode og krav til kompetanse.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+
+### § 57. Testprogram i laboratorium
+
+Testprogrammet skal benyttes ved test i stasjonært laboratorium. Testprogrammet kan også benyttes i felt, og vil da være likestilt med test i laboratorium dersom man har strøm- og spenningskilde slik at testprogrammet under kan følges.
+
+Måleren skal være koblet opp og belastet med strøm en tid før testen starter, slik at normal driftstemperatur er oppnådd (jf. fabrikantens spesifikasjoner). Målere som testes i felt vil ha normal driftstemperatur.
+
+Testprogrammet består av testpunktene i tabell 12. For 3-fasemålere skal det i tillegg til testpunktene i tabell 12 utføres en test med belastning på 10 × Itr ved cos(φ) = 1 i direktekoblede målere og på In ved cos(φ) = 1 i transformatorkoblede målere under følgende forhold:
+
+1. En eller to av fasene skal være avbrutt i 3-fase, 4-wiresystem.
+2. En av fasene skal være avbrutt i 3-fase, 3-wiresystem
+
+   Med fasevinkel menes lastens fasevinkel.
+
+   *Tabell 12*
+
+   | *Måler med MID samsvarsvurdering* | *Måler som ikke har MID samsvarsvurdering* |
+   | --- | --- |
+   | Imin ved cos(φ) = 1 | Imin ved cos(φ) = 1 |
+   | Itr ved cos(φ) = 1 | 10 % av Ib ved cos(φ) = 1 |
+   | 10 × Itr ved cos(φ) = 1 | Ib ved cos(φ) = 1 |
+   | 10 × Itr ved cos(φ) = 0,5 induktiv | Ib ved cos(φ) = 0,5 induktiv |
+   | Minimum 0,6 x Imax ved cos(φ)= 1 | Minimum 0,6 x Imax ved cos(φ) = 1 |
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+
+### § 58. Krav til laboratorier
+
+Dersom kontroll etter denne forskriften utføres ved testing av elektrisitetsmålere i laboratorium, skal laboratoriet være akkreditert etter NS EN ISO/IEC 17025. Justervesenet kan gi dispensasjon fra kravet om akkreditering for bedriftsinterne laboratorier som omfattes av internkontrollsystemet.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+
+### Avsnitt III – Felles bestemmelser
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+
+### § 59. Krav til internt kontrollsystem
+
+Bruker av elektrisitetsmålere skal ha et internt kontrollsystem som oppfyller kravene i [forskrift 12. mars 2026 nr. 399 om krav til internkontrollsystem for måleredskaper og målinger](forskrift/2026-03-12-399).
+
+> Endret ved forskrifter [20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 52), [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027, endring endret ved forskrift [28 des 2026 nr. 3223](forskrift/2026-12-28-3223), tidligere § 55).
+
+### § 60. Rapportering til Justervesenet
 
 På Justervesenets forespørsel skal brukere og andre som er involvert i å gjennomføre kontrollen i henhold til [kapittel 4](forskrift/2007-12-28-1753/kap4), rapportere om dette til Justervesenet. Det skal rapporteres om kontrollen som er gjennomført, resultatene av kontrollen og de beslutninger som er tatt som følge av kontrollen. Opplysningene skal gis i det nødvendige omfanget som blir etterspurt for å dokumentere at forskriften er etterlevd, og i et standard digitalt format.
 
-> Endret ved [forskrift 20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 53). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 53), [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027, tidligere § 56).
 
 ## Kapittel 5 – Avsluttende bestemmelser
 
-### § 57. Overtredelsesgebyr
+### § 61. Overtredelsesgebyr
 
 Overtredelse av bestemmelsene i denne forskriften kan medføre pålegg av overtredelsesgebyr utmålt etter bestemmelsene i forskrift om målenheter og måling kapittel 7.
 
-> Endret ved [forskrift 20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 54). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 54), [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027, tidligere § 57).
 
-### § 58. Ikrafttredelse
+### § 62. Ikrafttredelse
 
 Denne forskriften trer i kraft 1. januar 2008. Fra samme tid oppheves [forskrift 22. oktober 2004 nr. 1398](forskrift/2004-10-22-1398) om krav til elektrisitetsmålere under bruk.
 
-> Endret ved [forskrift 20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 55). **Endres** ved forskrift [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 20 des 2017 nr. 2295](forskrift/2017-12-20-2295) (i kraft 1 jan 2018, tidligere § 55), [18 des 2026 nr. 3092](forskrift/2026-12-18-3092) (i kraft 1 jan 2027, tidligere § 58).
