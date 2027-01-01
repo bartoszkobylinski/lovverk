@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1992-08-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "1dccbe7d5cea91e0ca18f81ea5b9f78bd08c5229b8bc4000bcbbb30521c772c3"
+xml_hash: "bedafd33d6b7ef73c0a70ca556a545e061e4af70178f40b067d2c76400431855"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -78,38 +78,38 @@ Det skal betales gebyr med følgende satser:
 
 - *Nyregistreringer:*
 
-  - Nyregistrering NOR registreringspliktig, bareboatregistrering og bygg kr 4 408
-  - Nyregistrering NOR ikke registreringspliktig (under 15 m) kr 4 408
-  - Nyregistrering NOR ikke registreringspliktig (under 15 m) som må dokumenteres av Sjøfartsdirektoratet kr 3 101
+  - Nyregistrering NOR registreringspliktig, bareboatregistrering og bygg kr 4 540
+  - Nyregistrering NOR ikke registreringspliktig (under 15 m) kr 4 540
+  - Nyregistrering NOR ikke registreringspliktig (under 15 m) som må dokumenteres av Sjøfartsdirektoratet kr 3 194
 - *Årsgebyr:*
 
-  - Årsgebyr NOR fritidsfartøy fra 7 meter, men under 24 meter kr 237
+  - Årsgebyr NOR fritidsfartøy fra 7 meter, men under 24 meter kr 244
 - *Endringer felles for alle fartøy:*
 
-  - Endring av andre juridiske roller kr 1 329
-  - Endring av hjemsted kr 889
-  - Registrering av pant kr 3 101
-  - Registrering av flåtepant kr 3 101 pr. skip
-  - Samtykke/påtegning av pant kr 2 656
-  - Sletting av NOR-registreringspliktige fartøy og bareboatregistrering kr 2 656
-  - Bareboat-utflagging kr 2 656
-  - Pantattest/utskrift kr 796
-  - Hjemmels- og heftelsesattest kr 796
-  - Slettelsesattest kr 796
-  - Journalbekreftelse kr 796
-  - Kopi av dokument kr 308
-  - Skipsliste kr 796
+  - Endring av andre juridiske roller kr 1 369
+  - Endring av hjemsted kr 916
+  - Registrering av pant kr 3 194
+  - Registrering av flåtepant kr 3 194 pr. skip
+  - Samtykke / påtegning av pant kr 2 736
+  - Sletting av NOR-registreringspliktige fartøy og bareboatregistrering kr 2 736
+  - Bareboat-utflagging kr 2 736
+  - Pantattest/utskrift kr 819
+  - Hjemmels- og heftelsesattest kr 819
+  - Slettelsesattest kr 819
+  - Journalbekreftelse kr 819
+  - Kopi av dokument kr 317
+  - Skipsliste kr 819
 - *Endringer NOR pliktige (15 m og over) og bygg:*
 
-  - Registrering av endring eier kr 2 656
-  - Endring av skips navn kr 3 531
+  - Registrering av endring eier kr 2 736
+  - Endring av skips navn kr 3 637
 - *Endringer NOR ikke registreringspliktige (under 15 m):*
 
-  - Registrering av endring eier kr 2 124
-  - Endring av skips navn kr 889
-  - Registrering av samtidig eier/navn/hjemsted kr 2 124.
+  - Registrering av endring eier kr 2 188
+  - Endring av skips navn kr 916
+  - Registrering av samtidig eier/navn/hjemsted kr 2 188.
 
-> Endret ved [forskrifter 17 des 1999 nr. 1354](forskrift/1999-12-17-1354) (i kraft 1 jan 2000), [15 feb 2008 nr. 154](forskrift/2008-02-15-154) (i kraft 1 juli 2008), [11 juli 2008 nr. 806](forskrift/2008-07-11-806), [14 des 2009 nr. 1648](forskrift/2009-12-14-1648) (i kraft 1 jan 2010), [28 april 2010 nr. 633](forskrift/2010-04-28-633) (i kraft 1 juli 2010), [22 des 2010 nr. 1846](forskrift/2010-12-22-1846) (i kraft 1 jan 2011), [5 jan 2012 nr. 17](forskrift/2012-01-05-17), [25 april 2012 nr. 428](forskrift/2012-04-25-428), [11 jan 2013 nr. 30](forskrift/2013-01-11-30), [19 des 2013 nr. 1616](forskrift/2013-12-19-1616) (i kraft 1 jan 2014), [19 des 2014 nr. 1855](forskrift/2014-12-19-1855) (i kraft 1 jan 2015), [15 des 2015 nr. 1641](forskrift/2015-12-15-1641) (i kraft 1 jan 2016), [20 des 2016 nr. 1743](forskrift/2016-12-20-1743) (i kraft 1 jan 2017), [18 des 2017 nr. 2197](forskrift/2017-12-18-2197) (i kraft 1 jan 2018), [20 des 2018 nr. 2181](forskrift/2018-12-20-2181) (i kraft 1 jan 2019), [20 des 2019 nr. 2097](forskrift/2019-12-20-2097) (i kraft 1 jan 2020), [26 juni 2020 nr. 1403](forskrift/2020-06-26-1403) (i kraft 1 juli 2020), [27 juli 2020 nr. 1597](forskrift/2020-07-27-1597) (i kraft 1 aug 2020), [23 des 2020 nr. 3159](forskrift/2020-12-23-3159) (i kraft 1 jan 2021), [21 des 2021 nr. 3836](forskrift/2021-12-21-3836) (i kraft 1 jan 2022), [20 des 2022 nr. 2452](forskrift/2022-12-20-2452) (i kraft 1 jan 2023), [22 des 2023 nr. 2316](forskrift/2023-12-22-2316) (i kraft 1 jan 2024), [23 des 2024 nr. 3434](forskrift/2024-12-23-3434) (i kraft 1 jan 2025), [10 des 2025 nr. 2849](forskrift/2025-12-10-2849) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 17 des 1999 nr. 1354](forskrift/1999-12-17-1354) (i kraft 1 jan 2000), [15 feb 2008 nr. 154](forskrift/2008-02-15-154) (i kraft 1 juli 2008), [11 juli 2008 nr. 806](forskrift/2008-07-11-806), [14 des 2009 nr. 1648](forskrift/2009-12-14-1648) (i kraft 1 jan 2010), [28 april 2010 nr. 633](forskrift/2010-04-28-633) (i kraft 1 juli 2010), [22 des 2010 nr. 1846](forskrift/2010-12-22-1846) (i kraft 1 jan 2011), [5 jan 2012 nr. 17](forskrift/2012-01-05-17), [25 april 2012 nr. 428](forskrift/2012-04-25-428), [11 jan 2013 nr. 30](forskrift/2013-01-11-30), [19 des 2013 nr. 1616](forskrift/2013-12-19-1616) (i kraft 1 jan 2014), [19 des 2014 nr. 1855](forskrift/2014-12-19-1855) (i kraft 1 jan 2015), [15 des 2015 nr. 1641](forskrift/2015-12-15-1641) (i kraft 1 jan 2016), [20 des 2016 nr. 1743](forskrift/2016-12-20-1743) (i kraft 1 jan 2017), [18 des 2017 nr. 2197](forskrift/2017-12-18-2197) (i kraft 1 jan 2018), [20 des 2018 nr. 2181](forskrift/2018-12-20-2181) (i kraft 1 jan 2019), [20 des 2019 nr. 2097](forskrift/2019-12-20-2097) (i kraft 1 jan 2020), [26 juni 2020 nr. 1403](forskrift/2020-06-26-1403) (i kraft 1 juli 2020), [27 juli 2020 nr. 1597](forskrift/2020-07-27-1597) (i kraft 1 aug 2020), [23 des 2020 nr. 3159](forskrift/2020-12-23-3159) (i kraft 1 jan 2021), [21 des 2021 nr. 3836](forskrift/2021-12-21-3836) (i kraft 1 jan 2022), [20 des 2022 nr. 2452](forskrift/2022-12-20-2452) (i kraft 1 jan 2023), [22 des 2023 nr. 2316](forskrift/2023-12-22-2316) (i kraft 1 jan 2024), [23 des 2024 nr. 3434](forskrift/2024-12-23-3434) (i kraft 1 jan 2025), [10 des 2025 nr. 2849](forskrift/2025-12-10-2849) (i kraft 1 jan 2026), [19 des 2026 nr. 3192](forskrift/2026-12-19-3192) (i kraft 1 jan 2027).
 
 ## Kapittel 2. Fremgangsmåte mv. ved registrering.
 
