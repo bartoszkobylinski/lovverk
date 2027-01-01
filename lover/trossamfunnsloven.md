@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Barne- og familiedepartementet"
 date_in_force: "2021-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-03-10"
-xml_hash: "8e37faee94c6e1cfc8aaeaca4c2691077da04b82e1e592e144664d88cf249223"
+xml_hash: "6342c1131ec089ceebdb47f2c5be29efb1bf1e4ec6e6c499d7169b5df673ef44"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -167,11 +167,11 @@ Bestemmelsene i [§ 5 femte ledd bokstav b](lov/2020-04-24-31/§5/ledd/5/bokstav
 
 Regnskapsloven gjelder for regnskapet til rettssubjektet Den norske kirke og for regnskapet til soknet, med mindre departementet har fastsatt annet i forskrift.
 
-Et sokn kan ikke tas under konkursbehandling eller begjære åpning av gjeldsforhandlinger etter konkursloven.
+Et sokn kan ikke tas under konkursbehandling eller begjære åpning av rekonstruksjonsforhandling etter konkursloven.
 
 Eiendeler som Den norske kirke mottar fra Opplysningsvesenets fond, skal ikke gi Den norske kirke økonomisk gevinst til fordel for sin alminnelige virksomhet.
 
-> Endret ved lover [25 juni 2024 nr. 58](lov/2024-06-25-58), [14 mars 2025 nr. 3](lov/2025-03-14-3) (i kraft 1 jan 2026 iflg. [res. 27. mai 2025 nr. 853](forskrift/2025-05-27-853)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [25 juni 2024 nr. 58](lov/2024-06-25-58), [14 mars 2025 nr. 3](lov/2025-03-14-3) (i kraft 1 jan 2026 iflg. [res. 27. mai 2025 nr. 853](forskrift/2025-05-27-853)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 15. Kirkebygg
 
