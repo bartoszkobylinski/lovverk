@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1965-07-01"
 last_change_in_force: "2026-07-01"
 last_updated: "2021-07-02"
-xml_hash: "5301e6d9177baa3dfc06cdc6e015e7a9782eff0e3105952a0a8ab4d69f1953b5"
+xml_hash: "1f4b40ae4070ce4021dff358de283e9fcdea330691e6d5a3e19c2dcf21aae684"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32019R0621"
@@ -736,7 +736,7 @@ Forfalt gebyr etter [§ 31](lov/1965-06-18-4/§31), jfr. [§ 31 a](lov/1965-06-1
 
 Gebyr etter [§ 31](lov/1965-06-18-4/§31) er tvangsgrunnlag for utlegg hos den skyldige og hos den som på tiden for overtredelsen var registrert som eier av kjøretøyet, med mindre dette da var fravendt denne ved et lovbrudd. Gebyr etter [§ 36 a](lov/1965-06-18-4/§36a) er tvangsgrunnlag for utlegg hos den som på tiden for overlasting var eier eller registrert som eier av kjøretøyet. Krav som nevnt i paragrafen her som tilfaller staten, innkreves av Innkrevingsmyndigheten med mindre departementet bestemmer annet.
 
-> Endret ved lover [21 juni 1968 nr. 5](lov/1968-06-21-5), [19 juni 1970 nr. 65](lov/1970-06-19-65), [10 apr 1981 nr. 8](lov/1981-04-10-8), [4 juli 1991 nr. 49](lov/1991-07-04-49), [26 juni 1992 nr. 86](lov/1992-06-26-86), [8 jan 1993 nr. 20](lov/1993-01-08-20), [11 juni 1993 nr. 83](lov/1993-06-11-83), [17 juni 2005 nr. 67](lov/2005-06-17-67) (ikr. 1 jan 2009 iflg. [res. 21 des 2007 nr. 1616](forskrift/2007-12-21-1616)), [11 jan 2013 nr. 3](lov/2013-01-11-3) (ikr. 1 juni 2013 iflg. [res. 24 mai 2013 nr. 533](forskrift/2013-05-24-533)), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [4 sep 2015 nr. 90](lov/2015-09-04-90) (ikr. 1 jan 2017 iflg. [res. 25 nov 2016 nr. 1407](forskrift/2016-11-25-1407)), [20 des 2019 nr. 87](lov/2019-12-20-87) (ikr. 1 nov 2020 iflg. [res. 30 okt 2020 nr. 2181](forskrift/2020-10-30-2181)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med unntak i saker om utlegg, se [ikrafttredelsesvedtaket](forskrift/2025-06-10-967) bokstav a).
+> Endret ved lover [21 juni 1968 nr. 5](lov/1968-06-21-5), [19 juni 1970 nr. 65](lov/1970-06-19-65), [10 apr 1981 nr. 8](lov/1981-04-10-8), [4 juli 1991 nr. 49](lov/1991-07-04-49), [26 juni 1992 nr. 86](lov/1992-06-26-86), [8 jan 1993 nr. 20](lov/1993-01-08-20), [11 juni 1993 nr. 83](lov/1993-06-11-83), [17 juni 2005 nr. 67](lov/2005-06-17-67) (ikr. 1 jan 2009 iflg. [res. 21 des 2007 nr. 1616](forskrift/2007-12-21-1616)), [11 jan 2013 nr. 3](lov/2013-01-11-3) (ikr. 1 juni 2013 iflg. [res. 24 mai 2013 nr. 533](forskrift/2013-05-24-533)), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [4 sep 2015 nr. 90](lov/2015-09-04-90) (ikr. 1 jan 2017 iflg. [res. 25 nov 2016 nr. 1407](forskrift/2016-11-25-1407)), [20 des 2019 nr. 87](lov/2019-12-20-87) (ikr. 1 nov 2020 iflg. [res. 30 okt 2020 nr. 2181](forskrift/2020-10-30-2181)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med gradvis anvendelse i saker om utlegg).
 
 ## Kap. VI. Forskjellige bestemmelser.
 
