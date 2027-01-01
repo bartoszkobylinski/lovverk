@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2018-01-01"
-last_change_in_force: "2026-03-24"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "adfba63cea230205d419065c0d4392474601eb35eedeac9bc933fe479599edc0"
+xml_hash: "23ae597d6360e99c51bc3b713bf100fb3e2f81885c53a7c7f2da881ce7be80af"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -78,9 +78,9 @@ Dersom sykdommen eller skaden medfører at avbruddet i studiet vil være av leng
 
 ## § 8. Barnetillegg
 
-Til et medlem som forsørger barn ytes et barnetillegg på 38 kroner per dag for hvert barn fem dager i uka.
+Til et medlem som forsørger barn ytes et barnetillegg på 39 kroner per dag for hvert barn fem dager i uka.
 
-> Endret ved forskrifter [20 des 2022 nr. 2376](forskrift/2022-12-20-2376) (i kraft 1 feb 2023), [19 des 2023 nr. 2125](forskrift/2023-12-19-2125) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
+> Endret ved forskrifter [20 des 2022 nr. 2376](forskrift/2022-12-20-2376) (i kraft 1 feb 2023), [19 des 2023 nr. 2125](forskrift/2023-12-19-2125) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026), [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
 
 ## § 9. Unntak fra avkortning for fosterforeldre
 
