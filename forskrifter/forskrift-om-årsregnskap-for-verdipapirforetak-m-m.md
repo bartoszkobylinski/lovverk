@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "1999-11-01"
-last_change_in_force: "2024-11-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "81cd477b50232ad62f4d7034c10d10388a1b01b55503a8616fffccd5bb621bf5"
+xml_hash: "5c035cb2bc1ccba2c809b3f7a4545397fa0db66f5f91cc6ee772b3eaadcd1b53"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -28,25 +28,23 @@ eu_basis: []
 
 Forskriften gjelder
 
-1. verdipapirforetak, jf. [lov 29. juni 2007 nr. 75](lov/2007-06-29-75) om verdipapirhandel [§ 2-3](lov/2007-06-29-75/§2-3) første ledd, som ikke er kredittinstitusjon
+1. verdipapirforetak, jf. [lov 29. juni 2007 nr. 75 om verdipapirhandel § 2-7 første ledd](lov/2007-06-29-75/§2-7/ledd/1)
 2. forvaltningsselskap for verdipapirfond, jf. [lov 25. november 2011 nr. 44](lov/2011-11-25-44) om verdipapirfond [§ 1-2](lov/2011-11-25-44/§1-2) første ledd nr. 2
 3. forvaltere av alternative investeringsfond, jf. [lov 20. juni 2014 nr. 28](lov/2014-06-20-28) om forvaltning av alternative investeringsfond [§ 1-2](lov/2014-06-20-28/§1-2) første ledd bokstav b, som har tillatelse etter [samme lov § 2-2](forskrift/1999-08-23-957/§2-2)
 4. norske filialer av utenlandske verdipapirforetak
-5. morselskap til foretak nevnt i nr. 1-3, jf. [lov 29. juni 2007 nr. 75](lov/2007-06-29-75) om verdipapirhandel [§ 9-21](lov/2007-06-29-75/§9-21) første ledd nr. 3.
+5. morselskap til foretak nevnt i nr. 1.
 
 Regnskapslovens bestemmelser om små foretak gjelder ikke institusjoner som nevnt i første ledd.
 
-> Endret ved [forskrifter 23 feb 2004 nr. 432](forskrift/2004-02-23-432) (fom regnskapsår påbegynt i 2004), [20 des 2005 nr. 1600](forskrift/2005-12-20-1600) (fom regnskapsår som starter 1 jan 2005 eller senere), [21 feb 2006 nr. 245](forskrift/2006-02-21-245) (fom regnskapsår påbegynt 1 jan 2006 eller senere), [29 juni 2007 nr. 876](forskrift/2007-06-29-876) (i kraft 1 nov 2007), [18 des 2009 nr. 1689](forskrift/2009-12-18-1689) (fom regnskapsår påbegynt 1 jan 2009 eller senere), [13 des 2016 nr. 1574](forskrift/2016-12-13-1574) (i kraft 1 jan 2017). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 23 feb 2004 nr. 432](forskrift/2004-02-23-432) (fom regnskapsår påbegynt i 2004), [20 des 2005 nr. 1600](forskrift/2005-12-20-1600) (fom regnskapsår som starter 1 jan 2005 eller senere), [21 feb 2006 nr. 245](forskrift/2006-02-21-245) (fom regnskapsår påbegynt 1 jan 2006 eller senere), [29 juni 2007 nr. 876](forskrift/2007-06-29-876) (i kraft 1 nov 2007), [18 des 2009 nr. 1689](forskrift/2009-12-18-1689) (fom regnskapsår påbegynt 1 jan 2009 eller senere), [13 des 2016 nr. 1574](forskrift/2016-12-13-1574) (i kraft 1 jan 2017), [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ### § 1-2. (Opphevet)
 
 > Opphevet ved [forskrift 30 mars 2007 nr. 371](forskrift/2007-03-30-371) (fom regnskapsår påbegynt 1 jan 2007 eller senere).
 
-### § 1-3. Definisjoner
+### § 1-3. (Opphevet)
 
-Begrepet verdipapirforetak i denne forskrift skal også omfatte forvaltningsselskap for verdipapirfond med tillatelse etter [verdipapirfondloven § 2-1](lov/2011-11-25-44/§2-1) annet ledd, forvaltere av alternative investeringsfond med tillatelse etter [AIF-loven § 2-2](lov/2014-06-20-28/§2-2) tredje ledd, og morselskap som nevnt i [§ 1-1](lov/2014-06-20-28/§1-1) nr. 5.
-
-> Tilføyd ved [forskrift 21 feb 2006 nr. 245](forskrift/2006-02-21-245) (fom regnskapsår påbegynt 1 jan 2006 eller senere), endret ved [forskrift 13 des 2016 nr. 1574](forskrift/2016-12-13-1574) (i kraft 1 jan 2017). **Oppheves** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 21 feb 2006 nr. 245](forskrift/2006-02-21-245) (fom regnskapsår påbegynt 1 jan 2006 eller senere), endret ved [forskrift 13 des 2016 nr. 1574](forskrift/2016-12-13-1574) (i kraft 1 jan 2017), opphevet ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ### § 1-4. Innsending til Finanstilsynet
 
@@ -215,17 +213,15 @@ I tillegg til opplysninger som nevnt i [regnskapsloven §§ 7-19](lov/1998-07-17
 
 Det skal gis opplysninger om formålet med foretakets bruk av finansielle derivater.
 
-Det skal gis opplysninger om egenskaper ved, samt nominelt beløp og virkelig verdi per årsslutt for henholdsvis renterelaterte derivater, valutarelaterte derivater, egenkapitalrelaterte derivater samt andre finansielle derivater, herunder råvarederivater. Opplysningene skal omfatte vesentlige betingelser og forhold som kan påvirke beløpsstørrelse, tidfesting og usikkerhet ved fremtidige kontantstrømmer. Dersom nominelt beløp ikke er representativt for aktiviteten gjennom året skal gjennomsnittlig nominelt beløp for året oppgis. Opplysningene skal gis fordelt på finansielle derivater klassifisert som omløpsmidler i handelsporteføljen og andre finansielle derivater. Virkningen av motregning, jf. [verdipapirhandelloven kapittel 14](lov/2007-06-29-75/kap14), skal fremkomme. Det skal redegjøres for definisjon av nominelt beløp. [Regnskapsloven § 7-5](lov/1998-07-17-56/§7-5) første ledd og [§ 7-17](lov/1998-07-17-56/§7-17) annet ledd gjelder ikke.
+Det skal gis opplysninger om egenskaper ved, samt nominelt beløp og virkelig verdi per årsslutt for henholdsvis renterelaterte derivater, valutarelaterte derivater, egenkapitalrelaterte derivater samt andre finansielle derivater, herunder råvarederivater. Opplysningene skal omfatte vesentlige betingelser og forhold som kan påvirke beløpsstørrelse, tidfesting og usikkerhet ved fremtidige kontantstrømmer. Dersom nominelt beløp ikke er representativt for aktiviteten gjennom året skal gjennomsnittlig nominelt beløp for året oppgis. Opplysningene skal gis fordelt på finansielle derivater klassifisert som omløpsmidler i handelsporteføljen og andre finansielle derivater. Virkningen av motregning, jf. [verdipapirhandelloven kapittel 18](lov/2007-06-29-75/kap18), skal fremkomme. Det skal redegjøres for definisjon av nominelt beløp. [Regnskapsloven § 7-5](lov/1998-07-17-56/§7-5) første ledd og [§ 7-17](lov/1998-07-17-56/§7-17) annet ledd gjelder ikke.
 
-> Endret ved [forskrifter 23 feb 2004 nr. 432](forskrift/2004-02-23-432) (fom regnskapsår påbegynt i 2004), [29 juni 2007 nr. 876](forskrift/2007-06-29-876) (i kraft 1 nov 2007), [13 des 2016 nr. 1574](forskrift/2016-12-13-1574) (i kraft 1 jan 2017). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 23 feb 2004 nr. 432](forskrift/2004-02-23-432) (fom regnskapsår påbegynt i 2004), [29 juni 2007 nr. 876](forskrift/2007-06-29-876) (i kraft 1 nov 2007), [13 des 2016 nr. 1574](forskrift/2016-12-13-1574) (i kraft 1 jan 2017), [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
-### § 5-7. Salgsinntekter og land-for-land rapportering
+### § 5-7. Salgsinntekter
 
-Spesifikasjon av salgsinntekter på virksomhetsområder som nevnt i [regnskapsloven § 7-8](lov/1998-07-17-56/§7-8), skal minst foretas for hver type investeringstjeneste som nevnt i [verdipapirhandelloven § 2-1](lov/2007-06-29-75/§2-1) første ledd, samt samlet for tilknyttede tjenester som nevnt i [verdipapirhandelloven § 2-1](lov/2007-06-29-75/§2-1) annet ledd.
+Spesifikasjon av salgsinntekter på virksomhetsområder som nevnt i [regnskapsloven § 7-8](lov/1998-07-17-56/§7-8), skal minst foretas for hver type investeringstjeneste som nevnt i [verdipapirhandelloven § 2-1 første ledd](lov/2007-06-29-75/§2-1/ledd/1), samt samlet for tilknyttede tjenester som nevnt i [verdipapirhandelloven § 2-6 første ledd](lov/2007-06-29-75/§2-6/ledd/1).
 
-Virksomhetsnavn, virksomhetsområde, geografisk marked, inntekter, antall årsverk, resultat før skattekostnad, skattekostnad og mottatte offentlige subsidier skal spesifiseres på land på konsolidert grunnlag.
-
-> Endret ved [forskrifter 29 juni 2007 nr. 876](forskrift/2007-06-29-876) (i kraft 1 nov 2007), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 29 juni 2007 nr. 876](forskrift/2007-06-29-876) (i kraft 1 nov 2007), [19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ### § 5-8. Egne aksjer
 
@@ -274,17 +270,15 @@ For hver post under finansielle anleggsmidler skal det gis opplysninger om foret
 
 ### § 5-13. Kapitaldekning
 
-Det skal opplyses om foretakets kapitaldekning, herunder risikovektet beregningsgrunnlag, startkapitalkrav, netto ansvarlig kapital og kapitaldekningsprosenten. [Regnskapsloven § 6-6](lov/1998-07-17-56/§6-6) om sammenligningstall gjelder tilsvarende.
+Det skal opplyses om foretakets kapitaldekning. [Regnskapsloven § 6-6](lov/1998-07-17-56/§6-6) om sammenligningstall gjelder tilsvarende.
 
-Ansvarlig kapital skal spesifiseres på ren kjernekapital, kjernekapital og hver enkelt undergruppe av tilleggskapital, samt på fradrag. Forskjellen mellom ren kjernekapital og balanseført egenkapital skal spesifiseres og forklares.
+Ansvarlig kapital skal spesifiseres på ren kjernekapital, kjernekapital og hver enkelt undergruppe av tilleggskapital, samt på fradrag.
 
-Beregningsgrunnlaget skal spesifiseres på eiendeler som ikke inngår i handelsporteføljen, poster utenom balansen som ikke inngår i handelsporteføljen, poster som inngår i handelsporteføljen, samt beregningsgrunnlag fra valutarisiko.
+Det skal opplyses om beregningsgrunnlaget for kravet til ansvarlig kapital.
 
 Foretak som er omfattet av krav til ansvarlig kapital basert på faste kostnader, skal spesifisere beregningen av faste kostnader som utgjør grunnlaget for det påfølgende års kapitalkrav.
 
-Verdipapirforetak som benytter basismetoden ved beregning av beregningsgrunnlaget for operasjonell risiko, skal spesifisere beregningen fordelt på årstall, driftsinntekter, finansinntekter og eventuelle kostnader.
-
-> Endret ved [forskrift 13 des 2016 nr. 1574](forskrift/2016-12-13-1574) (i kraft 1 jan 2017). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
+> Endret ved forskrifter [13 des 2016 nr. 1574](forskrift/2016-12-13-1574) (i kraft 1 jan 2017), [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ### § 5-14. Gjeld
 
