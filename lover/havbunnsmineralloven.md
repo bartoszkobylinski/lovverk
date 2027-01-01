@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Energidepartementet"
 date_in_force: "2019-07-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2024-01-01"
-xml_hash: "e01babd2f55ea937b1589a5ca0ece998dc0085e9e3e0e76480f2c3d83e7fe671"
+xml_hash: "a3fcf21216d1b9bc0ed3141fd401e54837431b3059def7113df067fd76f51bf8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -435,9 +435,9 @@ Ved pantsettelse av en andel i en tillatelse etter [§ 7-2](lov/2019-03-22-7/§7
 
 Departementet skal gi en panthaver et skriftlig varsel om tilbakekall eller oppgivelse av en tillatelse eller av en andel i denne, med meddelelse om at panteretten bortfaller dersom det ikke begjæres tvangssalg uten unødig opphold. Er tvangssalg begjært i rett tid, kan det ikke meddeles en ny tillatelse i strid med panthaverens rett.
 
-En panterett som nevnt i første ledd kan ikke overdras eller pantsettes uten departementets samtykke. Den kan heller ikke uten et slikt samtykke være gjenstand for utlegg, arrest eller gjeldsforhandling eller inngå i panthaverens konkursbo.
+En panterett som nevnt i første ledd kan ikke overdras eller pantsettes uten departementets samtykke. Den kan heller ikke uten et slikt samtykke være gjenstand for utlegg, arrest eller rekonstruksjonsforhandling eller inngå i panthaverens konkursbo.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ## Kapittel 8. Særlige regler om erstatning til norske fiskere
 
@@ -553,7 +553,7 @@ Departementet kan oppheve, trekke tilbake, endre vilkårene i eller sette nye vi
 2. rettighetshaveren ikke etterkommer et pålegg om å rette eller stanse forhold som er i strid med bestemmelser gitt i eller i medhold av denne loven eller vedtak truffet etter denne loven
 3. tillatelsen er gitt på grunnlag av uriktige eller ufullstendige opplysninger om forhold av vesentlig betydning
 4. vesentlige forutsetninger som lå til grunn for å gi tillatelsen er bortfalt
-5. den sikkerheten som rettighetshaveren plikter å stille etter [§ 9-2](lov/2019-03-22-7/§9-2) er vesentlig svekket, eller selskapet eller sammenslutningen som innehar tillatelsen, oppløses eller tas under akkord- eller konkursbehandling.
+5. den sikkerheten som rettighetshaveren plikter å stille etter [§ 9-2](lov/2019-03-22-7/§9-2) er vesentlig svekket, selskapet eller sammenslutningen som innehar tillatelsen, oppløses, eller det åpnes rekonstruksjonsforhandling eller konkurs i selskapet eller sammenslutningen.
 
 En endring eller et tilbakekall av en tillatelse etter første ledd kan gjøres tidsbegrenset. Tidsbegrensede endringer eller tilbakekall kan gjøres betinget av at bestemte forhold utbedres eller endres.
 
@@ -561,7 +561,7 @@ Ved avgjørelser etter paragrafen her skal det tas hensyn til det økonomiske ta
 
 Departementet kan gi forskrift om endringer og tilbakekall av tillatelser.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 9-10. Følgene av tilbakekall, oppgivelse av rettigheter eller bortfall av andre grunner
 
