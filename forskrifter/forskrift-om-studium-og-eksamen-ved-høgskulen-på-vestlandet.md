@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2025-08-01"
-last_change_in_force: "2026-08-10"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "f70ff67bd2e2e2de93fcf6a8aa4ee7214562ae761b8e10e6f77808430c1f2c50"
+xml_hash: "cef46d4418fdadfc137d35024988bd3916b2b195dc910dadcf837596515d2ac6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -620,9 +620,9 @@ Studenten skal disponere eigen berbar datamaskin til undervisning, jf. [forskrif
 
 ### § 9-3. Justerande munnleg eksamen
 
-Justerande munnleg eksamen kan berre nyttast saman med eit føregåande bestått skriftleg eller utøvande arbeid. Justerande munnleg eksamen kan ikkje gjennomførast før karakter i det føregåande skriftlege eller utøvande arbeidet er protokollført. Studenten skal prøvast i tema som er behandla i det føregåande skriftlege eller utøvande arbeidet og karakteren kan maksimalt justerast med ein karakter opp eller ned i høve karakteren på det skriftlege eller utøvande arbeidet. Justerande munnleg eksamen kan justere karakteren på bestått resultat opp eller ned med maksimalt ein karakter. Ved klage på emne med justerande munnleg eksamen, gjeld eigne reglar, jf. [§ 13-13 (4)](forskrift/2025-06-12-1547/§13-13/ledd/4).
+Justerande munnleg eksamen kan berre nyttast saman med eit føregåande bestått skriftleg eller utøvande arbeid. Justerande munnleg eksamen kan ikkje gjennomførast før karakter i det føregåande skriftlege eller utøvande arbeidet er protokollført. Studenten skal prøvast i tema som er behandla i det føregåande skriftlege eller utøvande arbeidet og karakteren kan maksimalt justerast med to karakterer opp eller ned i høve karakteren på det skriftlege eller utøvande arbeidet. Ved klage på emne med justerande munnleg eksamen, gjeld eigne reglar, jf. [§ 13-13 (4)](forskrift/2025-06-12-1547/§13-13/ledd/4).
 
-> **Vert endra** ved forskrift [10 des 2026 nr. 2759](forskrift/2026-12-10-2759) (i kraft 1 jan 2027).
+> Endra ved forskrift [10 des 2026 nr. 2759](forskrift/2026-12-10-2759) (i kraft 1 jan 2027).
 
 ## Kapittel 10. Praksis
 
@@ -1125,11 +1125,11 @@ Dersom karakteren ved ny sensur etter klage på karakterfastsetting, avvik med t
 
 (6) For emne der endeleg karakter er slått saman av fleire deleksamenar, skal kvar enkelt deleksamen vere bestått for å oppnå bestått resultat i emnet. Dersom deleksamen og dermed endeleg karakter ikkje er bestått, skal det gå fram av emneplanen om alle delane må takast på nytt.
 
-(7) Etter justerande munnleg eksamen kan karakteren på det skriftlege eller utøvande arbeidet justerast opp eller ned med maksimalt éin karakter, jf. [§ 9-3](forskrift/2025-06-12-1547/§9-3).
+(7) Etter justerande munnleg eksamen kan karakteren på det skriftlege eller utøvande arbeidet justerast opp eller ned med maksimalt to karakterar, jf. [§ 9-3](forskrift/2025-06-12-1547/§9-3).
 
 (8) Når resultatet av fleire eksamenar eller deleksamenar går inn i ein samla karakter, blir følgjande omrekningsskala nytta: A = 5, B = 4, C = 3, D = 2 og E = 1. Vanlege matematiske opphøgingsreglar blir nytta.
 
-> **Vert endra** ved forskrift [10 des 2026 nr. 2759](forskrift/2026-12-10-2759) (i kraft 1 jan 2027).
+> Endra ved forskrift [10 des 2026 nr. 2759](forskrift/2026-12-10-2759) (i kraft 1 jan 2027).
 
 ### § 13-10. Kunngjering av eksamensresultat
 
