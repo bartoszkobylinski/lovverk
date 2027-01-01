@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2010-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "791bb8b09c2bae8f29dbd69c129958560d40516011a2eaaf48020d90f0a9f26a"
+xml_hash: "dc05be6e1c7069412579d1805e64318db2afb063817ea29c7f9f93bf635a00a9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -52,12 +52,12 @@ Dersom søknad om bevis, sertifikat eller påtegning ikke blir innvilget vil inn
 
 Gebyr for sertifikat og påtegning skal ha følgende satser:
 
-- Dekk- og maskinoffisersertifikater og kompetansesertifikat som utstedes av Sjøfartsdirektoratet kr 1 059,–
-- Påtegning/godkjenning av utenlandsk sertifikat kr 1 059,–
-- Tankskipsertifikat, bro- og maskinvaktsertifikater, MOB- og hurtiggående MOB-sertifikat, assessorsertifikater og ferdighetssertifikater kr 706,–
-- Duplikater kr 531,–.
+- Dekk- og maskinoffisersertifikater og kompetansesertifikat som utstedes av Sjøfartsdirektoratet kr 1 091,–
+- Påtegning/godkjenning av utenlandsk sertifikat kr 1 091,–
+- Tankskipsertifikat, bro- og maskinvaktsertifikater, MOB- og hurtiggående MOB-sertifikat, assessorsertifikater og ferdighetssertifikater kr 728,–
+- Duplikater kr 547,–.
 
-> Endret ved [forskrifter 26 jan 2010 nr. 67](forskrift/2010-01-26-67), [22 des 2010 nr. 1797](forskrift/2010-12-22-1797), [5 jan 2012 nr. 16](forskrift/2012-01-05-16), [11 jan 2013 nr. 31](forskrift/2013-01-11-31), [19 des 2013 nr. 1617](forskrift/2013-12-19-1617) (i kraft 1 jan 2014), [19 des 2014 nr. 1856](forskrift/2014-12-19-1856) (i kraft 1 jan 2015), [15 des 2015 nr. 1673](forskrift/2015-12-15-1673) (i kraft 1 jan 2016), [20 des 2016 nr. 1748](forskrift/2016-12-20-1748) (i kraft 1 jan 2017), [18 des 2017 nr. 2199](forskrift/2017-12-18-2199) (i kraft 1 jan 2018), [20 des 2018 nr. 2194](forskrift/2018-12-20-2194) (i kraft 1 jan 2019), [20 des 2019 nr. 2117](forskrift/2019-12-20-2117) (i kraft 1 jan 2020), [23 des 2020 nr. 3161](forskrift/2020-12-23-3161) (i kraft 1 jan 2021), [21 des 2021 nr. 3821](forskrift/2021-12-21-3821) (i kraft 1 jan 2022), [20 des 2022 nr. 2453](forskrift/2022-12-20-2453) (i kraft 1 jan 2023), [22 des 2023 nr. 2317](forskrift/2023-12-22-2317) (i kraft 1 jan 2024), [23 des 2024 nr. 3435](forskrift/2024-12-23-3435) (i kraft 1 jan 2025), [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 26 jan 2010 nr. 67](forskrift/2010-01-26-67), [22 des 2010 nr. 1797](forskrift/2010-12-22-1797), [5 jan 2012 nr. 16](forskrift/2012-01-05-16), [11 jan 2013 nr. 31](forskrift/2013-01-11-31), [19 des 2013 nr. 1617](forskrift/2013-12-19-1617) (i kraft 1 jan 2014), [19 des 2014 nr. 1856](forskrift/2014-12-19-1856) (i kraft 1 jan 2015), [15 des 2015 nr. 1673](forskrift/2015-12-15-1673) (i kraft 1 jan 2016), [20 des 2016 nr. 1748](forskrift/2016-12-20-1748) (i kraft 1 jan 2017), [18 des 2017 nr. 2199](forskrift/2017-12-18-2199) (i kraft 1 jan 2018), [20 des 2018 nr. 2194](forskrift/2018-12-20-2194) (i kraft 1 jan 2019), [20 des 2019 nr. 2117](forskrift/2019-12-20-2117) (i kraft 1 jan 2020), [23 des 2020 nr. 3161](forskrift/2020-12-23-3161) (i kraft 1 jan 2021), [21 des 2021 nr. 3821](forskrift/2021-12-21-3821) (i kraft 1 jan 2022), [20 des 2022 nr. 2453](forskrift/2022-12-20-2453) (i kraft 1 jan 2023), [22 des 2023 nr. 2317](forskrift/2023-12-22-2317) (i kraft 1 jan 2024), [23 des 2024 nr. 3435](forskrift/2024-12-23-3435) (i kraft 1 jan 2025), [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026), [19 des 2026 nr. 3293](forskrift/2026-12-19-3293) (i kraft 1 jan 2027).
 
 ## § 5. Betaling av gebyr for teoretisk båtførerprøve og utstedelse av båtførerbevis
 
@@ -75,28 +75,28 @@ Det kan bli avkrevd tillegg for avleggelse av teoretisk prøve og utstedelse av 
 
 Gebyr for teoretisk båtførerprøve og utstedelse av båtførerbevis skal ha følgende satser:
 
-- Teoretisk prøve, førstegangsutstedelse av båtførerbevis og internasjonalt båtførersertifikat, enkeltvis eller samlet kr 940,–
-- Tillegg for avleggelse av ny teoretisk båtførerprøve kr 495,–
-- Utstedelse av båtførerbevis eller internasjonalt båtførersertifikat ved erstatning, innbytte, uten avleggelse av teoretisk prøve og til person som innehar båtførerbevis kr 531,–.
+- Teoretisk prøve, førstegangsutstedelse av båtførerbevis og internasjonalt båtførersertifikat, enkeltvis eller samlet kr 968,–
+- Tillegg for avleggelse av ny teoretisk båtførerprøve kr 510,–
+- Utstedelse av båtførerbevis eller internasjonalt båtførersertifikat ved erstatning, innbytte, uten avleggelse av teoretisk prøve og til person som innehar båtførerbevis kr 547,–.
 
-Ved avleggelse av teoretisk prøve og utstedelse av båtførerbevis i utlandet, kan det bli avkrevd et tillegg på inntil kr 385,–.
+Ved avleggelse av teoretisk prøve og utstedelse av båtførerbevis i utlandet, kan det bli avkrevd et tillegg på inntil kr 397,–.
 
-> Tilføyd ved [forskrift 26 jan 2010 nr. 67](forskrift/2010-01-26-67), endret ved [forskrifter 22 des 2010 nr. 1797](forskrift/2010-12-22-1797), [5 jan 2012 nr. 16](forskrift/2012-01-05-16), [24 mai 2012 nr. 451](forskrift/2012-05-24-451), [11 jan 2013 nr. 31](forskrift/2013-01-11-31), [19 des 2013 nr. 1617](forskrift/2013-12-19-1617) (i kraft 1 jan 2014), [19 des 2014 nr. 1856](forskrift/2014-12-19-1856) (i kraft 1 jan 2015), [15 des 2015 nr. 1673](forskrift/2015-12-15-1673) (i kraft 1 jan 2016), [20 des 2016 nr. 1748](forskrift/2016-12-20-1748) (i kraft 1 jan 2017), [18 des 2017 nr. 2199](forskrift/2017-12-18-2199) (i kraft 1 jan 2018), [20 des 2018 nr. 2194](forskrift/2018-12-20-2194) (i kraft 1 jan 2019), [20 des 2019 nr. 2117](forskrift/2019-12-20-2117) (i kraft 1 jan 2020), [23 des 2020 nr. 3161](forskrift/2020-12-23-3161) (i kraft 1 jan 2021), [21 des 2021 nr. 3821](forskrift/2021-12-21-3821) (i kraft 1 jan 2022), [20 des 2022 nr. 2453](forskrift/2022-12-20-2453) (i kraft 1 jan 2023), [22 des 2023 nr. 2317](forskrift/2023-12-22-2317) (i kraft 1 jan 2024), [23 des 2024 nr. 3435](forskrift/2024-12-23-3435) (i kraft 1 jan 2025), [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026).
+> Tilføyd ved [forskrift 26 jan 2010 nr. 67](forskrift/2010-01-26-67), endret ved [forskrifter 22 des 2010 nr. 1797](forskrift/2010-12-22-1797), [5 jan 2012 nr. 16](forskrift/2012-01-05-16), [24 mai 2012 nr. 451](forskrift/2012-05-24-451), [11 jan 2013 nr. 31](forskrift/2013-01-11-31), [19 des 2013 nr. 1617](forskrift/2013-12-19-1617) (i kraft 1 jan 2014), [19 des 2014 nr. 1856](forskrift/2014-12-19-1856) (i kraft 1 jan 2015), [15 des 2015 nr. 1673](forskrift/2015-12-15-1673) (i kraft 1 jan 2016), [20 des 2016 nr. 1748](forskrift/2016-12-20-1748) (i kraft 1 jan 2017), [18 des 2017 nr. 2199](forskrift/2017-12-18-2199) (i kraft 1 jan 2018), [20 des 2018 nr. 2194](forskrift/2018-12-20-2194) (i kraft 1 jan 2019), [20 des 2019 nr. 2117](forskrift/2019-12-20-2117) (i kraft 1 jan 2020), [23 des 2020 nr. 3161](forskrift/2020-12-23-3161) (i kraft 1 jan 2021), [21 des 2021 nr. 3821](forskrift/2021-12-21-3821) (i kraft 1 jan 2022), [20 des 2022 nr. 2453](forskrift/2022-12-20-2453) (i kraft 1 jan 2023), [22 des 2023 nr. 2317](forskrift/2023-12-22-2317) (i kraft 1 jan 2024), [23 des 2024 nr. 3435](forskrift/2024-12-23-3435) (i kraft 1 jan 2025), [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026), [19 des 2026 nr. 3293](forskrift/2026-12-19-3293) (i kraft 1 jan 2027).
 
 ## § 7. Gebyrsatser for utstedelse av fritidsskippersertifikat
 
 Gebyr for utstedelse av fritidsskippersertifikat skal ha følgende satser:
 
-- Førstegangsutstedelse av fritidsskippersertifikat kr 1 059,–
-- Utstedelse av duplikat for fritidsskippersertifikat kr 531,–.
+- Førstegangsutstedelse av fritidsskippersertifikat kr 1 091,–
+- Utstedelse av duplikat for fritidsskippersertifikat kr 547,–.
 
-> Tilføyd ved [forskrift 24 mai 2012 nr. 451](forskrift/2012-05-24-451), endret ved [forskrifter 11 jan 2013 nr. 31](forskrift/2013-01-11-31), [19 des 2013 nr. 1617](forskrift/2013-12-19-1617) (i kraft 1 jan 2014), [19 des 2014 nr. 1856](forskrift/2014-12-19-1856) (i kraft 1 jan 2015), [15 des 2015 nr. 1673](forskrift/2015-12-15-1673) (i kraft 1 jan 2016), [20 des 2016 nr. 1748](forskrift/2016-12-20-1748) (i kraft 1 jan 2017), [18 des 2017 nr. 2199](forskrift/2017-12-18-2199) (i kraft 1 jan 2018), [20 des 2018 nr. 2194](forskrift/2018-12-20-2194) (i kraft 1 jan 2019), [20 des 2019 nr. 2117](forskrift/2019-12-20-2117) (i kraft 1 jan 2020), [23 des 2020 nr. 3161](forskrift/2020-12-23-3161) (i kraft 1 jan 2021), [21 des 2021 nr. 3821](forskrift/2021-12-21-3821) (i kraft 1 jan 2022), [20 des 2022 nr. 2453](forskrift/2022-12-20-2453) (i kraft 1 jan 2023), [22 des 2023 nr. 2317](forskrift/2023-12-22-2317) (i kraft 1 jan 2024), [23 des 2024 nr. 3435](forskrift/2024-12-23-3435) (i kraft 1 jan 2025), [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026).
+> Tilføyd ved [forskrift 24 mai 2012 nr. 451](forskrift/2012-05-24-451), endret ved [forskrifter 11 jan 2013 nr. 31](forskrift/2013-01-11-31), [19 des 2013 nr. 1617](forskrift/2013-12-19-1617) (i kraft 1 jan 2014), [19 des 2014 nr. 1856](forskrift/2014-12-19-1856) (i kraft 1 jan 2015), [15 des 2015 nr. 1673](forskrift/2015-12-15-1673) (i kraft 1 jan 2016), [20 des 2016 nr. 1748](forskrift/2016-12-20-1748) (i kraft 1 jan 2017), [18 des 2017 nr. 2199](forskrift/2017-12-18-2199) (i kraft 1 jan 2018), [20 des 2018 nr. 2194](forskrift/2018-12-20-2194) (i kraft 1 jan 2019), [20 des 2019 nr. 2117](forskrift/2019-12-20-2117) (i kraft 1 jan 2020), [23 des 2020 nr. 3161](forskrift/2020-12-23-3161) (i kraft 1 jan 2021), [21 des 2021 nr. 3821](forskrift/2021-12-21-3821) (i kraft 1 jan 2022), [20 des 2022 nr. 2453](forskrift/2022-12-20-2453) (i kraft 1 jan 2023), [22 des 2023 nr. 2317](forskrift/2023-12-22-2317) (i kraft 1 jan 2024), [23 des 2024 nr. 3435](forskrift/2024-12-23-3435) (i kraft 1 jan 2025), [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026), [19 des 2026 nr. 3293](forskrift/2026-12-19-3293) (i kraft 1 jan 2027).
 
 ## § 8. Gebyr for behandling av søknad om høyhastighetsbevis
 
-Gebyr for saksbehandling av søknad om høyhastighetsbevis kr 463,–.
+Gebyr for saksbehandling av søknad om høyhastighetsbevis kr 476,–.
 
-> Tilføyd ved forskrift [24 juni 2022 nr. 1202](forskrift/2022-06-24-1202) (i kraft 1 juli 2022), endret ved forskrifter [20 des 2022 nr. 2453](forskrift/2022-12-20-2453) (i kraft 1 jan 2023), [22 des 2023 nr. 2317](forskrift/2023-12-22-2317) (i kraft 1 jan 2024), [23 des 2024 nr. 3435](forskrift/2024-12-23-3435) (i kraft 1 jan 2025), [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [24 juni 2022 nr. 1202](forskrift/2022-06-24-1202) (i kraft 1 juli 2022), endret ved forskrifter [20 des 2022 nr. 2453](forskrift/2022-12-20-2453) (i kraft 1 jan 2023), [22 des 2023 nr. 2317](forskrift/2023-12-22-2317) (i kraft 1 jan 2024), [23 des 2024 nr. 3435](forskrift/2024-12-23-3435) (i kraft 1 jan 2025), [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026), [19 des 2026 nr. 3293](forskrift/2026-12-19-3293) (i kraft 1 jan 2027).
 
 ## § 9. Betaling av gebyr for sjøfartskort
 
@@ -106,16 +106,16 @@ Gebyr skal betales av den som søker om sjøfartskort og være innbetalt før do
 
 Innbetalt gebyr vil ikke bli tilbakebetalt dersom søknaden ikke blir innvilget.
 
-> Tilføyd ved forskrift [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026), endret ved forskrift [19 des 2026 nr. 3293](forskrift/2026-12-19-3293) (i kraft 1 jan 2027).
 
 ## § 10. Gebyrsatser for utstedelse av sjøfartskort
 
 Gebyr for utstedelse av sjøfartskort skal ha følgende satser:
 
-- Sjøfartskort: kr 700,–
-- Duplikat: kr 350,–.
+- Sjøfartskort: kr 721,–
+- Duplikat: kr 361,–.
 
-> Tilføyd ved forskrift [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [10 des 2025 nr. 2916](forskrift/2025-12-10-2916) (i kraft 1 jan 2026), endret ved forskrift [19 des 2026 nr. 3293](forskrift/2026-12-19-3293) (i kraft 1 jan 2027).
 
 ## § 11. Ikrafttredelse
 
