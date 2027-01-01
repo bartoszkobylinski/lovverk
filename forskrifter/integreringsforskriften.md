@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2021-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "fb1b0d48a834f4e8ad5613de0e948413b42416fda5b6d25d959876e8db41d26e"
+xml_hash: "baba74605c12c69ca944a5f071def4a8a4c743d6475f9b618bafea7e19227100"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-01T11:01:32.195391+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -86,7 +86,18 @@ Kurset skal tilbys av personer med undervisnings- eller veiledningskompetanse. P
 
 ### § 4a. Integreringserklæring
 
-> Tilføyes ved forskrift [30 okt 2026 nr. 2189](forskrift/2026-10-30-2189) (i kraft 1 jan 2027).
+Integreringserklæringen etter [integreringsloven § 16](lov/2020-11-06-127/§16) skal gi informasjon om
+
+1. deltagerens plikt til å følge opp målene og elementene som er fastsatt i deltagerens integreringsplan, jf. [integreringsloven § 15](lov/2020-11-06-127/§15)
+2. deltagerens plikt til å delta i opplæringen i norsk og samfunnskunnskap.
+3. forventningen om at deltageren skal jobbe aktivt for å bli selvforsørget, enten ved å finne arbeid eller ved å ta utdanning som gjør deltakeren i stand til å få arbeid
+4. likestilling og ikke-diskriminering
+5. at alle mennesker har en grunnleggende frihet til å bestemme over egne liv
+6. vernet i norsk lov mot trusler, tvang, vold og overgrep, herunder avvergingsplikten etter [straffeloven § 196](lov/2005-05-20-28/§196)
+7. foreldres ansvar og plikter etter norsk lov
+8. at brudd på norske lover kan få rettslige konsekvenser.
+
+> Tilføyd ved forskrift [30 okt 2026 nr. 2189](forskrift/2026-10-30-2189) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Fravær fra introduksjonsprogrammet
 
