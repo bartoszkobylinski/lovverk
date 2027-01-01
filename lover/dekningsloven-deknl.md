@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1986-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-04-22"
-xml_hash: "2e82e12574fa7ba50671ddd4be0ed637fbf6ec5bc684a308d9d1e3cb726ec9e5"
+xml_hash: "500dccb7a2d4e6921e0553ab09d2ee3c0d14823c6d57dac6d0bf3c0a85b0824a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -24,56 +24,54 @@ eu_basis: []
 
 ## Kapittel 1. Innledning.
 
-### § 1-1. Fristdagen ved gjeldsforhandling.
+### § 1-1. Fristdagen ved rekonstruksjonsforhandling.
 
-Fristdagen ved gjeldsforhandling er dagen da begjæringen om åpning av gjeldsforhandling kom inn til tingretten.
+Fristdagen ved rekonstruksjonsforhandling er dagen da begjæringen om åpning av rekonstruksjonsforhandling kom inn til tingretten.
 
-Blir behandlingen av en konkursbegjæring utsatt i henhold til [lov om gjeldsforhandling og konkurs § 16](lov/1984-06-08-58/§16) første ledd, er fristdagen likevel dagen da konkursbegjæringen kom inn til retten. Det samme gjelder hvor begjæring om åpning av gjeldsforhandling ble fremsatt senest tre uker etter at en begjæring om åpning av konkurs ble tilbakekalt eller rettskraftig avvist eller forkastet.
+Blir behandlingen av en konkursbegjæring utsatt etter [konkursloven § 16 første ledd](lov/1984-06-08-58/§16/ledd/1), er fristdagen ved rekonstruksjonsforhandlingen likevel dagen da konkursbegjæringen kom inn til retten. Det samme gjelder hvor begjæring om åpning av rekonstruksjonsforhandling ble fremsatt senest tre uker etter at en begjæring om åpning av konkurs ble tilbakekalt eller rettskraftig avvist eller forkastet.
 
-> Endret ved [lov 30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 1-2. Fristdagen ved konkurs.
 
 Fristdagen ved konkurs er dagen da den begjæring om åpning av konkurs som ble tatt til følge, kom inn til tingretten.
 
-Fristdagen er likevel dagen da begjæring om åpning av gjeldsforhandling kom inn til retten, såfremt
+Fristdagen er likevel dagen da begjæring om åpning av rekonstruksjonsforhandling kom inn til retten, såfremt
 
-1. konkurs er åpnet på grunnlag av en begjæring som kom inn til retten senest tre uker etter at en tidligere begjæring om gjeldsforhandling ble tilbakekalt eller rettskraftig avvist eller forkastet,
-2. gjeldsforhandlingen er gått over til konkurs i samsvar med [lov om gjeldsforhandling og konkurs § 57](lov/1984-06-08-58/§57),
-3. konkurs er åpnet på grunnlag av en begjæring som kom inn til retten senest tre uker etter at gjeldsforhandlingen ble rettskraftig innstilt eller avsluttet,
-4. skyldneren dør under gjeldsforhandlingen.
+1. konkurs er åpnet på grunnlag av en begjæring som kom inn til retten senest tre uker etter at en tidligere begjæring om rekonstruksjonsforhandling ble tilbakekalt eller rettskraftig avvist eller forkastet,
+2. rekonstruksjonsforhandlingen er gått over til konkurs i samsvar med [konkursloven § 55](lov/1984-06-08-58/§55),
+3. konkurs er åpnet på grunnlag av en begjæring som kom inn til retten senest tre uker etter at rekonstruksjonsforhandlingen ble rettskraftig innstilt eller avsluttet,
+4. skyldneren dør under rekonstruksjonsforhandlingen.
 
 Dagen for skyldnerens død er fristdagen når konkurs er åpnet i skyldnerens dødsbo, og det ikke er på det rene at skyldneren var solvent da han døde, med mindre reglene i annet eller fjerde ledd fører til at fristdagen kommer tidligere.
 
-Dagen da en tidligere begjæring om åpning av konkurs kom inn til retten, er fristdagen når konkurs er åpnet på grunnlag av en begjæring som kom inn til retten senest tre uker etter at den tidligere begjæring ble tilbakekalt eller rettskraftig avvist eller forkastet, med mindre reglene i annet ledd fører til at fristdagen kommer tidligere; disse regler gjelder tilsvarende hvor konkurs er åpnet i samsvar med [lov om gjeldsforhandling og konkurs § 57](lov/1984-06-08-58/§57).
+Dagen da en tidligere begjæring om åpning av konkurs kom inn til retten, er fristdagen når konkurs er åpnet på grunnlag av en begjæring som kom inn til retten senest tre uker etter at den tidligere begjæring ble tilbakekalt eller rettskraftig avvist eller forkastet, med mindre reglene i annet ledd fører til at fristdagen kommer tidligere; disse regler gjelder tilsvarende hvor konkurs er åpnet i samsvar med [konkursloven § 55](lov/1984-06-08-58/§55).
 
-> Endret ved [lov 30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 1-3. Fristdagen i andre tilfelle.
 
-Fristdagen ved offentlig skifte av insolvent dødsbo er dagen for skyldnerens død. Var det åpnet gjeldsforhandling, og skyldneren døde før gjeldsforhandlingen var innstilt eller avsluttet, får likevel reglene i [§ 1-1](lov/1984-06-08-59/§1-1) anvendelse.
+Fristdagen ved offentlig skifte av insolvent dødsbo er dagen for skyldnerens død. Var det åpnet rekonstruksjonsforhandling, og skyldneren døde før rekonstruksjonsforhandlingen var innstilt eller avsluttet, får likevel reglene i [§ 1-1](lov/1984-06-08-59/§1-1) anvendelse.
 
 Fristdagen ved tvangsoppløsning etter [konkurslovens](lov/1984-06-08-58) regler av aksjeselskaper i medhold av [aksjeloven § 16-15](lov/1997-06-13-44/§16-15), jf [§ 16-18](lov/1997-06-13-44/§16-18), og av allmennaksjeselskaper i medhold av [allmennaksjeloven § 16-15](lov/1997-06-13-45/§16-15), jf [§ 16-18](lov/1997-06-13-45/§16-18), er dagen da kunngjøring som nevnt i [aksjeloven § 16-16](lov/1997-06-13-44/§16-16) annet ledd eller [allmennaksjeloven § 16-16](lov/1997-06-13-45/§16-16) annet ledd for vedkommende selskap ble kunngjort i Brønnøysundregistrenes elektroniske kunngjøringspublikasjon. Det samme gjelder ved tvangsoppløsning av samvirkeforetak i medhold av [samvirkeloven § 141](lov/2007-06-29-81/§141), jf [§ 144](lov/2007-06-29-81/§144).
 
 Fristdagen ved avvikling etter [konkurslovens](lov/1984-06-08-58) og [dekningslovens](lov/1984-06-08-59) regler av aksjeselskaper i medhold av [aksjeloven § 16-14](lov/1997-06-13-44/§16-14), jf [§ 16-18](lov/1997-06-13-44/§16-18), og av allmennaksjeselskaper etter [allmennaksjeloven § 16-14](lov/1997-06-13-45/§16-14), jf [§ 16-18](lov/1997-06-13-45/§16-18), er dagen da tingretten traff kjennelse om å overta ansvaret for avviklingen. Det samme gjelder ved avvikling av samvirkeforetak i medhold av [samvirkeloven § 140](lov/2007-06-29-81/§140), jf [§ 144](lov/2007-06-29-81/§144).
 
-> Endret ved [lover 20 mars 1992 nr. 27](lov/1992-03-20-27), [13 juni 1997 nr. 44](lov/1997-06-13-44) (ikr. 1 jan 1999), [25 jan 2002 nr. 2](lov/2002-01-25-2) (ikr. 15 feb 2002 iflg. [res. 25 jan 2002 nr. 65](forskrift/2002-01-25-65)), [20 juni 2003 nr. 45](lov/2003-06-20-45) (ikr. 1 juli 2003 iflg. [res. 20 juni 2003 nr. 712](forskrift/2003-06-20-712)), [18 feb 2005 nr. 10](lov/2005-02-18-10) (ikr. 1 juli 2005 iflg. [res. 18 feb 2005 nr. 148](forskrift/2005-02-18-148)), [29 juni 2007 nr. 81](lov/2007-06-29-81) (ikr. 1 jan 2008 iflg. [res. 23 nov 2007 nr. 1287](forskrift/2007-11-23-1287)), [22 apr 2016 nr. 3](lov/2016-04-22-3) (ikr. 22 apr 2016 iflg. [res. 22 apr 2016 nr. 407](forskrift/2016-04-22-407)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved [lover 20 mars 1992 nr. 27](lov/1992-03-20-27), [13 juni 1997 nr. 44](lov/1997-06-13-44) (ikr. 1 jan 1999), [25 jan 2002 nr. 2](lov/2002-01-25-2) (ikr. 15 feb 2002 iflg. [res. 25 jan 2002 nr. 65](forskrift/2002-01-25-65)), [20 juni 2003 nr. 45](lov/2003-06-20-45) (ikr. 1 juli 2003 iflg. [res. 20 juni 2003 nr. 712](forskrift/2003-06-20-712)), [18 feb 2005 nr. 10](lov/2005-02-18-10) (ikr. 1 juli 2005 iflg. [res. 18 feb 2005 nr. 148](forskrift/2005-02-18-148)), [29 juni 2007 nr. 81](lov/2007-06-29-81) (ikr. 1 jan 2008 iflg. [res. 23 nov 2007 nr. 1287](forskrift/2007-11-23-1287)), [22 apr 2016 nr. 3](lov/2016-04-22-3) (ikr. 22 apr 2016 iflg. [res. 22 apr 2016 nr. 407](forskrift/2016-04-22-407)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
-### § 1-4. Tidspunktet for åpning av bobehandlingen m v.
+### § 1-4. Tidspunktet for åpning av bobehandlingen mv.
 
-Med tidspunktet for åpning av gjeldsforhandling forstås det tidspunkt da begjæring om åpning av gjeldsforhandling kom inn til tingretten.
+Med tidspunktet for åpning av rekonstruksjonsforhandling forstås det tidspunktet da begjæring om åpning av rekonstruksjonsforhandling kom inn til tingretten.
 
-Med tidspunktet for åpning av forhandling om tvangsakkord forstås det tidspunkt da begjæring om åpning av forhandling om tvangsakkord kom inn til tingretten.
-
-Med tidspunktet for konkursåpningen forstås det tidspunkt da kjennelse om åpning av konkurs ble avsagt.
+Med tidspunktet for konkursåpningen forstås det tidspunktet da kjennelse om åpning av konkurs ble avsagt.
 
 Med tidspunktet for åpning av offentlig skifte av insolvent dødsbo forstås tidspunktet for skyldnerens død.
 
-Med tidspunktet for åpning av bobehandlingen forstås for gjeldsforhandling det tidspunkt som er nevnt i første ledd, for forhandling om tvangsakkord det tidspunkt som er nevnt i annet ledd, for konkurs det tidspunkt som er nevnt i tredje ledd, og for offentlig skifte av insolvent dødsbo det tidspunkt som er nevnt i fjerde ledd.
+Med tidspunktet for åpning av bobehandlingen forstås for rekonstruksjonsforhandling det tidspunktet som er nevnt i første ledd, for konkurs det tidspunktet som er nevnt i annet ledd, og for offentlig skifte av insolvent dødsbo det tidspunktet som er nevnt i tredje ledd.
 
-Med en umiddelbart forutgående gjeldsforhandling forstås en gjeldsforhandling hvor fristdagen i en etterfølgende konkurs bestemmes av reglene i [§ 1-2](lov/1984-06-08-59/§1-2) annet ledd.
+Med en umiddelbart forutgående rekonstruksjonsforhandling forstås en rekonstruksjonsforhandling hvor fristdagen i en etterfølgende konkurs bestemmes av reglene i [§ 1-2 annet ledd](lov/1984-06-08-59/§1-2/ledd/2).
 
-> Endret ved [lov 30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 1-5. Skyldnerens nærstående.
 
@@ -85,13 +83,13 @@ Som innbyrdes nærstående anses i denne lov:
 
 ### § 1-6. Lovens virkeområde.
 
-Reglene i [kapitlene 3](lov/1984-06-08-59/kap3) og [4](lov/1984-06-08-59/kap4) gjelder kreditorbeslag så vel ved utlegg som ved gjeldsforhandling, konkurs og offentlig skifte av insolvent dødsbo, når ikke annet er bestemt.
+Reglene i [kapitlene 3](lov/1984-06-08-59/kap3) og [4](lov/1984-06-08-59/kap4) gjelder kreditorbeslag så vel ved utlegg som ved rekonstruksjonsforhandling, konkurs og offentlig skifte av insolvent dødsbo, når ikke annet er bestemt.
 
-Reglene i [kapitlene 6](lov/1984-06-08-59/kap6) til 8 gjelder under gjeldsforhandling og konkurs og ved offentlig skifte av insolvent dødsbo, når ikke annet er bestemt. Offentlig skifte av insolvent dødsbo følger reglene for konkursbehandling for så vidt gjelder [kapittel 7](lov/1984-06-08-59/kap7), likevel slik at [§ 7-11](lov/1984-06-08-59/§7-11) ikke gjelder ved offentlig skifte av insolvent dødsbo.
+Reglene i [kapitlene 6](lov/1984-06-08-59/kap6) til 8 gjelder under rekonstruksjonsforhandling og konkurs og ved offentlig skifte av insolvent dødsbo, når ikke annet er bestemt. Offentlig skifte av insolvent dødsbo følger reglene for konkursbehandling for så vidt gjelder [kapittel 7](lov/1984-06-08-59/kap7), likevel slik at [§ 7-11](lov/1984-06-08-59/§7-11) ikke gjelder ved offentlig skifte av insolvent dødsbo.
 
 Virkeområdet for [kapitlene 2](lov/1984-06-08-59/kap2), [5](lov/1984-06-08-59/kap5) og [9](lov/1984-06-08-59/kap9) fremgår av henholdsvis [§ 2-1](lov/1984-06-08-59/§2-1), [§ 5-1](lov/1984-06-08-59/§5-1) og [§ 9-1](lov/1984-06-08-59/§9-1).
 
-> Endret ved [lover 26 juni 1992 nr. 86](lov/1992-06-26-86), [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [26 juni 1992 nr. 86](lov/1992-06-26-86), [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ## Første del. Gjenstanden for fordringshavernes beslagsrett.
 
@@ -99,7 +97,7 @@ Virkeområdet for [kapitlene 2](lov/1984-06-08-59/kap2), [5](lov/1984-06-08-59/k
 
 ### § 2-1. Kapitlets virkeområde m m.
 
-Bestemmelsene i [§§ 2-2](lov/1984-06-08-59/§2-2), [2-3](lov/1984-06-08-59/§2-3), [2-4](lov/1984-06-08-59/§2-4) og [2-9](lov/1984-06-08-59/§2-9) gjelder ved kreditorbeslag så vel ved utlegg som ved gjeldsforhandling, konkurs og offentlig skifte av insolvent dødsbo.
+Bestemmelsene i [§§ 2-2](lov/1984-06-08-59/§2-2), [2-3](lov/1984-06-08-59/§2-3), [2-4](lov/1984-06-08-59/§2-4) og [2-9](lov/1984-06-08-59/§2-9) gjelder ved kreditorbeslag så vel ved utlegg som ved rekonstruksjonsforhandling, konkurs og offentlig skifte av insolvent dødsbo.
 
 Bestemmelsene i [§§ 2-5](lov/1984-06-08-59/§2-5) til [2-8](lov/1984-06-08-59/§2-8) gjelder ved utlegg. [§ 2-5](lov/1984-06-08-59/§2-5) gjelder også ved konkurs og offentlig skifte av insolvent dødsbo.
 
@@ -109,7 +107,7 @@ Bestemmelsene i [§§ 2-11](lov/1984-06-08-59/§2-11) til [2-14](lov/1984-06-08-
 
 For bolig og vanlig innbo kan unntaksretten også gjøres gjeldende av skyldnerens ektefelle og av barn som skyldneren forsørger. Er skyldneren død, kan disse personer også gjøre unntaksretten gjeldende for andre formuesgoder.
 
-> Endret ved [lover 26 juni 1992 nr. 86](lov/1992-06-26-86), [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [26 juni 1992 nr. 86](lov/1992-06-26-86), [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 2-2. Hovedregel om beslagsretten.
 
@@ -164,9 +162,9 @@ For krav på kjøpesummen for en ting eller for krav som er sikret ved pant elle
 
 Utlegg i bidrag som nevnt i [§ 2-4](lov/1984-06-08-59/§2-4) kan tas for gjeld som er pådratt til fremme av det formål bidraget er bevilget for.
 
-Utlegg i henhold til reglene i denne paragraf kan tas selv om det er åpnet gjeldsforhandling eller konkurs i skyldnerens bo.
+Utlegg i henhold til reglene i denne paragraf kan tas selv om det er åpnet rekonstruksjonsforhandling eller konkurs i skyldnerens bo.
 
-> Endret ved [lov 26 juni 1992 nr. 86](lov/1992-06-26-86) (tidligere § 2-8). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [26 juni 1992 nr. 86](lov/1992-06-26-86) (tidligere § 2-8), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 2-7. Utlegg i lønnskrav mv.
 
@@ -187,9 +185,7 @@ Ved utleggstrekk i godtgjørelse for arbeid eller oppdrag utført som ledd i sel
 
 Bortsett fra ved innfordring av krav som nevnt i [§ 2-8 første ledd bokstav a](lov/1984-06-08-59/§2-8/ledd/1/bokstav/a) til [d](lov/1984-06-08-59/§2-8/ledd/1/bokstav/d), kan utlegg i lønnskrav mv. ikke tas dersom skyldneren gjør hva denne evner for å betale sine fordringshavere og heller ikke utilbørlig begunstiger noen av dem.
 
-> Endret ved [lover 15 juni 1990 nr. 28](lov/1990-06-15-28), [26 juni 1992 nr. 86](lov/1992-06-26-86), [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [28 apr 2000 nr. 34](lov/2000-04-28-34) (ikr. 1 juli 2000 iflg. [res. 28 apr 2000 nr. 366](forskrift/2000-04-28-366)), [14 mai 2014 nr. 17](lov/2014-05-14-17) (ikr. 1 juli 2014 iflg. [res. 13 juni 2014 nr. 723](forskrift/2014-06-13-723)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [20 des 2023 nr. 111](lov/2023-12-20-111) (i kraft 8 april 2024 iflg. [res. 22 mars 2024 nr. 488](forskrift/2024-03-22-488)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med unntak i saker om utlegg, se [ikrafttredelsesvedtaket](forskrift/2025-06-10-967) bokstav a, endring endret ved lov [22 des 2025 nr. 124](lov/2025-12-22-124)).
-
-1 Lovdatas anmerkning: Paragrafen ble endret ved [innkrevingsloven](lov/2025-04-25-12) 1. januar 2026, men merk at lovendringene om utlegg kommer til gradvis anvendelse i saker om utlegg iflg. [res. 10. juni 2025 nr. 967](forskrift/2025-06-10-967) og [delegeringsvedtak 10 juni 2025 nr. 968](forskrift/2025-06-10-968). Se tidligere [historisk versjon datert 8. april 2024](HIST/lov/1984-06-08-59-20240408/§2-7) for paragrafen slik den lød før endringene.
+> Endret ved [lover 15 juni 1990 nr. 28](lov/1990-06-15-28), [26 juni 1992 nr. 86](lov/1992-06-26-86), [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [28 apr 2000 nr. 34](lov/2000-04-28-34) (ikr. 1 juli 2000 iflg. [res. 28 apr 2000 nr. 366](forskrift/2000-04-28-366)), [14 mai 2014 nr. 17](lov/2014-05-14-17) (ikr. 1 juli 2014 iflg. [res. 13 juni 2014 nr. 723](forskrift/2014-06-13-723)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [20 des 2023 nr. 111](lov/2023-12-20-111) (i kraft 8 april 2024 iflg. [res. 22 mars 2024 nr. 488](forskrift/2024-03-22-488)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med gradvis anvendelse i saker om utlegg, se tidligere [historisk versjon datert 8. april 2024](HIST/lov/1984-06-08-59-20240408/§2-7) for paragrafen slik den lød før endringene, endring endret ved lov [22 des 2025 nr. 124](lov/2025-12-22-124)).
 
 ### § 2-8. Prioriteten for krav i utleggstrekk
 
@@ -207,9 +203,7 @@ Dersom de krav som ikke kan dekkes samtidig er likt prioritert etter første og 
 
 For krav som nevnt i første ledd bokstav a, c og d og krav som nevnt i annet ledd som knytter seg til slike krav, kan Kongen ved forskrift fastsette en annen fordeling enn den som følger av tredje ledd.
 
-> Tilføyd ved [lov 26 juni 1992 nr. 86](lov/1992-06-26-86), endret ved lover [17 juni 2022 nr. 57](lov/2022-06-17-57) (i kraft 1 jan 2023 iflg. [res. 23 sep 2022 nr. 1635](forskrift/2022-09-23-1635)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med unntak i saker om utlegg, se [ikrafttredelsesvedtaket](forskrift/2025-06-10-967) bokstav a).
-
-1 Lovdatas anmerkning: Paragrafen ble endret ved [innkrevingsloven](lov/2025-04-25-12) 1. januar 2026, men merk at lovendringene om utlegg kommer til gradvis anvendelse i saker om utlegg iflg. [res. 10. juni 2025 nr. 967](forskrift/2025-06-10-967) og [delegeringsvedtak 10 juni 2025 nr. 968](forskrift/2025-06-10-968). Se tidligere [historisk versjon datert 8. april 2024](HIST/lov/1984-06-08-59-20240408/§2-8) for paragrafen slik den lød før endringene.
+> Tilføyd ved [lov 26 juni 1992 nr. 86](lov/1992-06-26-86), endret ved lover [17 juni 2022 nr. 57](lov/2022-06-17-57) (i kraft 1 jan 2023 iflg. [res. 23 sep 2022 nr. 1635](forskrift/2022-09-23-1635)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med gradvis anvendelse i saker om utlegg, se tidligere [historisk versjon datert 8. april 2024](HIST/lov/1984-06-08-59-20240408/§2-7) for paragrafen slik den lød før endringene).
 
 ### § 2-9. Avkall på beslagsfriheten
 
@@ -293,7 +287,7 @@ Tillitsmannen skal forvalte de beslagsfrie penger og verdipapirer som er overlev
 
 Kongen kan gi nærmere regler om statsforvalterens adgang og plikt til å være tillitsmann og om tillitsmannens forvaltning av beslagsfrie midler, derunder om den godtgjøring som tillitsmannen har krav på.
 
-> Endret ved [lover 21 des 2005 nr. 130](lov/2005-12-21-130) (ikr. 1 jan 2006 iflg. [res. 21 des 2005 nr. 1608](forskrift/2005-12-21-1608)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12), [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)).
+> Endret ved [lover 21 des 2005 nr. 130](lov/2005-12-21-130) (ikr. 1 jan 2006 iflg. [res. 21 des 2005 nr. 1608](forskrift/2005-12-21-1608)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12)), [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)).
 
 ### § 3-5. Omdannelse.
 
@@ -311,7 +305,7 @@ Når avkastningen ikke er tilstrekkelig til å dekke erververens nødvendige utg
 
 Beløp som utbetales erververen er bare beslagsfrie etter reglene i [§§ 2-5](lov/1984-06-08-59/§2-5) og [2-11](lov/1984-06-08-59/§2-11).
 
-> Endret ved [lover 23 apr 2004 nr. 18](lov/2004-04-23-18) (ikr. 1 jan 2005 iflg. [res. 17 des 2004 nr. 1665](forskrift/2004-12-17-1665)), [21 des 2005 nr. 130](lov/2005-12-21-130) (ikr. 1 jan 2006 iflg. [res. 21 des 2005 nr. 1608](forskrift/2005-12-21-1608)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12), [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)).
+> Endret ved [lover 23 apr 2004 nr. 18](lov/2004-04-23-18) (ikr. 1 jan 2005 iflg. [res. 17 des 2004 nr. 1665](forskrift/2004-12-17-1665)), [21 des 2005 nr. 130](lov/2005-12-21-130) (ikr. 1 jan 2006 iflg. [res. 21 des 2005 nr. 1608](forskrift/2005-12-21-1608)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12)), [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)).
 
 ### § 3-8. Forholdet til forvaltningsloven. Omgjøring.
 
@@ -319,7 +313,7 @@ Beløp som utbetales erververen er bare beslagsfrie etter reglene i [§§ 2-5](l
 
 [Forvaltningsloven](lov/1967-02-10) gjelder likevel for statsforvalteren som tillitsmann. For vedtak truffet av statsforvalteren er Stiftelsestilsynet klageinstans.
 
-> Endret ved [lover 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [21 des 2005 nr. 130](lov/2005-12-21-130) (ikr. 1 jan 2006 iflg. [res. 21 des 2005 nr. 1608](forskrift/2005-12-21-1608)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12), [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)).
+> Endret ved [lover 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [21 des 2005 nr. 130](lov/2005-12-21-130) (ikr. 1 jan 2006 iflg. [res. 21 des 2005 nr. 1608](forskrift/2005-12-21-1608)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12)), [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)).
 
 ### § 3-9. Sperring av erstatningsbeløp ol.
 
@@ -347,9 +341,9 @@ Reglene i dette kapittel gjelder ansvarlige selskaper og kommandittselskaper ett
 
 ### § 4-2. Fortrinnsrett til selskapsmidlene.
 
-Selskapets fordringshavere har fortrinnsrett til dekning av selskapsmidlene. Særskilt gjeldsforhandling og konkurs kan åpnes i selskapets bo.
+Selskapets fordringshavere har fortrinnsrett til dekning av selskapsmidlene. Særskilt rekonstruksjonsforhandling og konkurs kan åpnes i selskapets bo.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 4-3. De særlige fordringshaveres dekningsrett.
 
@@ -371,9 +365,9 @@ I medlemmenes særbo kan selskapets fordringshavere bare kreve dividende av sine
 
 ### § 5-1. I hvilke bo omstøtelse kan skje.
 
-Reglene i dette kapittel gjelder ved forhandling om tvangsakkord, ved konkurs og ved offentlig skifte av insolvent dødsbo.
+Reglene i dette kapittel gjelder ved rekonstruksjonsforhandling, ved konkurs og ved offentlig skifte av insolvent dødsbo.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 5-2. Gaver.
 
@@ -494,11 +488,11 @@ Har skyldneren betalt veksel eller sjekk, kan omstøtelse ikke skje overfor den 
 
 ### § 5-15. Frist for gjennomføring av omstøtelse.
 
-Boets rett til å kreve omstøtelse foreldes ett år fra åpning av konkurs eller forhandling om tvangsakkord. Fristen beregnes fra åpningen av forhandling om tvangsakkord også hvor forhandlingen er gått over til konkurs i samsvar med [konkursloven § 57](lov/1984-06-08-58/§57). Rett til omstøtelse foreldes likevel tidligst seks måneder fra det tidspunkt da boet eller gjeldsnemnda fikk eller burde ha fått kjennskap til de omstendigheter som ligger til grunn for kravet om omstøtelse, begrenset til 10 år fra åpning av konkurs eller forhandling om tvangsakkord. Medkontrahentens rett etter [§ 5-13](lov/1984-06-08-59/§5-13) første ledd foreldes seks måneder regnet fra det tidspunkt da medkontrahenten fikk kjennskap til at omstøtelse ville bli gjort gjeldende mot vedkommende.
+Boets rett til å kreve omstøtelse foreldes ett år fra åpning av konkurs eller rekonstruksjonsforhandling. Fristen beregnes fra åpningen av rekonstruksjonsforhandlingen også hvor forhandlingen er gått over til konkurs i samsvar med [konkursloven § 55](lov/1984-06-08-58/§55). Rett til omstøtelse foreldes likevel tidligst seks måneder fra det tidspunkt da boet, rekonstruksjonsutvalget eller gjeldsnemnda fikk eller burde ha fått kjennskap til de omstendigheter som ligger til grunn for kravet om omstøtelse, begrenset til 10 år fra åpning av konkurs eller rekonstruksjonsforhandling. Medkontrahentens rett etter [§ 5-13 første ledd](lov/1984-06-08-59/§5-13/ledd/1) foreldes seks måneder regnet fra det tidspunkt da medkontrahenten fikk kjennskap til at omstøtelse ville bli gjort gjeldende mot vedkommende.
 
 Reglene i første ledd gjelder ikke når boet gjør omstøtelse gjeldende som innsigelse mot anmeldt fordring eller annet krav mot boet.
 
-> Endret ved [lover 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [22 apr 2016 nr. 3](lov/2016-04-22-3) (ikr. 22 apr 2016 iflg. [res. 22 apr 2016 nr. 407](forskrift/2016-04-22-407)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved [lover 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [22 apr 2016 nr. 3](lov/2016-04-22-3) (ikr. 22 apr 2016 iflg. [res. 22 apr 2016 nr. 407](forskrift/2016-04-22-407)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ## Annen del. Kreditorfellesskapet ved insolvensbehandling av bo.
 
@@ -552,19 +546,23 @@ Viser det seg at skyldneren mangler midler til å oppfylle sin del av en gjensid
 
 ### § 7-3. Konkursboets rett til å tre inn i skyldnerens avtaler.
 
-Kommer skyldnerens bo under konkursbehandling, har konkursboet rett til å tre inn i de gjensidig tyngende avtaler skyldneren har sluttet. Konkursboet kan velge om det vil tre inn i en avtale, selv om avtalen har løpt videre etter åpningen av en forutgående gjeldsforhandling. Den annen part kan kreve at konkursboet uten ugrunnet opphold tar stilling til om det vil benytte sin rett.
+Kommer skyldnerens bo under konkursbehandling, har konkursboet rett til å tre inn i de gjensidig tyngende avtaler skyldneren har sluttet. Konkursboet kan velge om det vil tre inn i en avtale, selv om avtalen har løpt videre etter åpningen av en forutgående rekonstruksjonsforhandling. Den annen part kan kreve at konkursboet uten ugrunnet opphold tar stilling til om det vil benytte sin rett.
 
 Bestemmelsene i foregående ledd griper ikke inn i den annen parts rett til å påberope insolvensen som opphørsgrunn etter avtalens art. Avtalebestemmelse som gir den annen part en videre adgang til å heve på grunn av skyldnerens insolvens, er ikke bindende for boet.
 
-> Endret ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
-### § 7-3a. Skyldnerens avtaler ved åpning av gjeldsforhandling.
+### § 7-3 a. Skyldnerens avtaler ved åpning av rekonstruksjonsforhandling.
 
-Skyldnerens avtaler løper videre etter åpning av gjeldsforhandling. Åpningen gir ikke i seg selv den annen part rett til å heve avtalen med skyldneren. Bestemmelsene i [§ 7-3](lov/1984-06-08-59/§7-3) annet ledd gjelder likevel tilsvarende.
+Skyldnerens avtaler består også etter at det er åpnet rekonstruksjonsforhandling.
 
-Har skyldneren misligholdt en avtale om leie av fast eiendom, kan avtalen bare heves dersom begjæring om fravikelse er mottatt hos namsfogden eller tingretten før åpningen av gjeldsforhandlingen.
+Åpningen gir ikke i seg selv den andre parten rett til å heve avtalen med skyldneren. En avtalebestemmelse som gir den andre parten rett til å heve på grunn av at skyldneren har eller i overskuelig fremtid vil få alvorlige økonomiske problemer, eller av at det er åpnet rekonstruksjonsforhandling, er ikke bindende. Første og annet punktum griper likevel ikke inn i den andre partens rett til å påberope skyldnerens økonomiske problemer som opphørsgrunn etter avtalens art.
 
-> Tilføyd ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [19 juni 2026 nr. 45](lov/2026-06-19-45) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](forskrift/2026-06-19-1146)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+Heving som er gjort gjeldende i de siste fire ukene før fristdagen på grunn av skyldnerens betalingsforsinkelse, kan ikke gjøres gjeldende under rekonstruksjonsforhandling med mindre den andre parten har disponert i henhold til hevingen.
+
+Har skyldneren misligholdt en avtale om leie av fast eiendom, kan avtalen heves bare dersom begjæring om fravikelse er mottatt hos namsmannen eller tingretten før åpningen av rekonstruksjonsforhandlingen.
+
+> Tilføyd ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [19 juni 2026 nr. 45](lov/2026-06-19-45) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](forskrift/2026-06-19-1146)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 7-4. Virkningen av at konkursboet trer inn.
 
@@ -576,61 +574,74 @@ Gjelder avtalen en løpende ytelse til skyldneren, blir konkursboet ved sin innt
 
 > Endret ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)).
 
-### § 7-4a. Virkningen av at avtalen løper videre under gjeldsforhandling.
+### § 7-4 a. Virkningen av at avtalen består under rekonstruksjonsforhandlingen.
 
-Skyldneren er under gjeldsforhandlingen fortsatt forpliktet og berettiget på avtalens vilkår. Skal skyldnerens avtaler omfattes av gjeldsforhandlingen, må den annen part meddeles dette senest ved utsendelsen av forslaget til gjeldsordning.
+Skyldneren er under rekonstruksjonsforhandlingen fortsatt forpliktet og berettiget på avtalens vilkår.
 
-Bestemmelsene i [§ 7-4](lov/1984-06-08-59/§7-4) annet og tredje ledd gjelder uansett tilsvarende, slik at den annen parts vederlagskrav ved gjeldsforhandlingens åpning omfattes av gjeldsordningen.
+Den andre partens vederlagskrav ved åpningen av rekonstruksjonsforhandlingen er likevel en fordring som kan omfattes av rekonstruksjonsplanen, jf. [konkursloven § 32](lov/1984-06-08-58/§32). Dersom den andre partens eller skyldnerens ytelse etter avtalen er udelelig eller på grunn av sammenhengen mellom de enkelte deler må betraktes som en enhet og avtalen ikke skal omfattes av rekonstruksjonsplanen, jf. [§ 7-6 a tredje ledd](lov/1984-06-08-59/§7-6/ledd/3), har avtalemotparten likevel hele vederlagskravet i behold.
 
-> Tilføyd ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Tilføyd ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 7-5. Plikt til å oppfylle eller stille sikkerhet.
 
-Trer konkursboet inn i skyldnerens avtale, eller skal en avtale løpe videre etter åpning av gjeldsforhandling, og er tiden for hel eller delvis oppfyllelse fra den annen parts side kommet, kan den annen part kreve at en tilsvarende del av avtalen oppfylles eller dersom henstand er gitt, at det stilles sikkerhet for slik oppfyllelse. Samme rett har den annen part som har levert en ytelse, dersom ytelsen kunne vært krevd tilbake om konkursboet ikke var trådt inn i avtalen, eller dersom avtalen løper videre etter åpning av gjeldsforhandling. Sikkerhet kan ikke kreves stilt for den del av motytelsen som den annen part allerede har oppnådd rettsvern for.
+Trer konkursboet inn i skyldnerens avtale, eller skal en avtale bestå etter åpning av rekonstruksjonsforhandling, og er tiden for hel eller delvis oppfyllelse fra den annen parts side kommet, kan den annen part kreve at en tilsvarende del av avtalen oppfylles eller dersom henstand er gitt, at det stilles sikkerhet for slik oppfyllelse. Samme rett har den annen part som har levert en ytelse, dersom ytelsen kunne vært krevd tilbake om konkursboet ikke var trådt inn i avtalen, eller dersom avtalen løper videre etter åpning av rekonstruksjonsforhandling. Sikkerhet kan ikke kreves stilt for den del av motytelsen som den annen part allerede har oppnådd rettsvern for.
 
-Angår avtalen en løpende ytelse til skyldneren, og skal vederlaget leveres etterskuddsvis for en periode om gangen, skal sikkerheten til enhver tid dekke den først forfalte termin for så vidt denne gjelder tiden etter åpning av konkurs eller gjeldsforhandling.
+Angår avtalen en løpende ytelse til skyldneren, og skal vederlaget leveres etterskuddsvis for en periode om gangen, skal sikkerheten til enhver tid dekke den først forfalte terminen for så vidt denne gjelder tiden etter åpning av konkurs eller rekonstruksjonsforhandling. For sikkerhetsstillelse eller forskuddsbetaling under en rekonstruksjonsforhandling kan skyldneren kreve at hver termin ikke skal være lengre enn to uker om gangen.
 
-Finner retten at en sikkerhetsstillelse etter reglene i de foregående ledd ikke gir den annen part tilstrekkelig beskyttelse, kan den bestemme at det skal stilles sikkerhet også før den annen parts oppfyllelsestid er kommet eller i videre omfang enn nevnt.
+Finner retten at en sikkerhetsstillelse etter reglene i de foregående ledd ikke gir den annen part tilstrekkelig beskyttelse, kan den bestemme at det skal stilles sikkerhet også før den annen parts oppfyllelsestid er kommet, eller i videre omfang enn nevnt.
 
-Avtaler som skyldneren og den annen avtalepart har truffet om plikt til å stille sikkerhet, kan settes til side av retten dersom de er urimelig tyngende for konkursboet eller skyldneren under gjeldsforhandling.
+Avtaler som skyldneren og den annen avtalepart har truffet om plikt til å stille sikkerhet, kan settes til side av retten dersom de er urimelig tyngende for konkursboet eller skyldneren under rekonstruksjonsforhandling.
 
-> Endret ved [lover 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
-### § 7-6. Ekstraordinær oppsigelsesadgang.
+### § 7-6. Ekstraordinær oppsigelse under konkurs.
 
-Selv om avtalen løper videre etter åpning av gjeldsforhandling, kan skyldneren, uansett avtalens bestemmelser om oppsigelse, si opp avtalen med sedvanemessig varsel, eller dersom slik sedvane ikke foreligger, med tre måneders varsel. Trer konkursboet inn i skyldnerens avtale, kan det, uansett avtalens bestemmelser om oppsigelse, si opp avtalen med sedvanemessig varsel, eller dersom slik sedvane ikke foreligger, med tre måneders varsel.
+Trer konkursboet inn i skyldnerens avtale, kan det, uansett avtalens bestemmelser om oppsigelse, si opp avtalen med sedvanemessig varsel, eller dersom slik sedvane ikke foreligger, med tre måneders varsel.
 
-Sies avtalen opp før det etter denne er adgang til det, kan den annen part kreve det tap vedkommende derved lider, dekket som dividendefordring.
+Sies avtalen opp før det etter denne er adgang til det, kan den annen part kreve det tapet vedkommende derved lider, dekket som dividendefordring.
 
 Ekstraordinær oppsigelse etter første ledd griper ikke inn i den annen parts rett i den utstrekning den er beskyttet ved tinglysing eller på annen tilsvarende måte.
 
-> Endret ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 7-6 a. Ekstraordinær oppsigelse m.m. under rekonstruksjonsforhandling.
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+For avtaler som etter sin art er oppsigelige, gjelder følgende uavhengig av om avtalen inneholder bestemmelser om oppsigelse:
+
+1. Skyldneren kan si opp avtalen frem til utsendelsen av rekonstruksjonsplanen etter [konkursloven § 37](lov/1984-06-08-58/§37). Dersom skyldneren sier opp avtalen innen to måneder etter åpningen av rekonstruksjonsforhandlingen, gjelder ingen oppsigelsestid. Etter dette kan skyldneren si opp avtalen med tre måneders varsel.
+2. Skyldneren kan fastsette i rekonstruksjonsplanen at en avtale skal sies opp på et bestemt tidspunkt etter utsendelsen av rekonstruksjonsplanen, men ikke senere enn tolv måneder etter stadfestelsen av rekonstruksjonsplanen. Avtalen kan likevel ikke sies opp etter denne bestemmelsen med mindre enn tre måneders varsel.
+
+Første ledd griper ikke inn i den andre partens rett i den utstrekning den er beskyttet ved tinglysing eller på annen tilsvarende måte.
+
+For avtaler som etter sin art ikke er oppsigelige, kan skylderen bestemme at avtalen skal omfattes av rekonstruksjonsplanen dersom den andre parten meddeles dette senest ved utsendelsen av rekonstruksjonsplanen.
+
+Skyldneren skal betale fullt vederlag etter avtalen i den utstrekning eller for den tiden etter åpningen av rekonstruksjonsforhandlingen som skyldneren nyttiggjør seg avtalen. Skyldneren anses alltid for å ha nyttiggjort seg avtalen i perioden frem til den er sagt opp.
+
+Det tapet den andre parten lider som følge av at skyldneren benytter sine rettigheter etter denne paragrafen, kan kreves dekket som dividendefordring i rekonstruksjonsplanen.
+
+> Tilføyd ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 7-7. Den annen parts hevingsrett.
 
-Dersom konkursboet ikke trer inn i skyldnerens avtale, eller ikke oppfyller eller stiller sikkerhet etter [§ 7-5](lov/1984-06-08-59/§7-5), kan den annen part heve avtalen. Samme rett til heving har den annen part dersom skyldneren under gjeldsforhandling ikke oppfyller eller stiller sikkerhet etter [§ 7-5](lov/1984-06-08-59/§7-5). Mislighold fra skyldnerens side som ikke står i direkte sammenheng med insolvensen, kan den annen part også gjøre gjeldende som hevingsgrunn etter de regler som gjelder for vedkommende avtale.
+Dersom konkursboet ikke trer inn i skyldnerens avtale, eller ikke oppfyller eller stiller sikkerhet etter [§ 7-5](lov/1984-06-08-59/§7-5), kan den annen part heve avtalen. Samme rett til heving har den annen part dersom skyldneren under rekonstruksjonsforhandling ikke oppfyller eller stiller sikkerhet etter [§ 7-5](lov/1984-06-08-59/§7-5). Mislighold fra skyldnerens side som ikke står i direkte sammenheng med insolvensen, kan den annen part også gjøre gjeldende som hevingsgrunn etter de regler som gjelder for vedkommende avtale.
 
-Har den annen part før åpning av gjeldsforhandling eller konkurs helt eller delvis levert sin ytelse, kan vedkommende for den leverte del bare heve dersom det er tatt gyldig forbehold om tilbakeføring av ytelsen eller dersom ytelsen var en pengeytelse. Den annen part har bare krav på dividende av pengeytelse som skal tilbakeføres på grunn av heving.
+Har den annen part før åpning av rekonstruksjonsforhandling eller konkurs helt eller delvis levert sin ytelse, kan vedkommende for den leverte del bare heve dersom det er tatt gyldig forbehold om tilbakeføring av ytelsen eller dersom ytelsen var en pengeytelse. Den annen part har bare krav på dividende av pengeytelse som skal tilbakeføres på grunn av heving.
 
-> Endret ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 7-8. Den annen parts erstatningskrav.
 
-Dersom en avtale faller bort eller blir hevet som følge av at det åpnes gjeldsforhandling eller konkurs, kan den annen part kreve sitt tap ved at avtalen ikke blir riktig oppfylt dekket som dividendefordring.
+Dersom en avtale faller bort eller blir hevet som følge av at det åpnes rekonstruksjonsforhandling eller konkurs, kan den annen part kreve sitt tap ved at avtalen ikke blir riktig oppfylt dekket som dividendefordring.
 
-> Endret ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 7-9. Tilbakeleveringsplikt.
 
 Er den annen parts ytelser overgitt til konkursboet etter boåpningen, skal boet levere ytelsen tilbake dersom det ikke trer inn i avtalen etter de foranstående regler.
 
-Er den annen parts ytelse overgitt til skyldneren etter åpning av gjeldsforhandling, skal skyldneren levere ytelsen tilbake, foreta kontraktsmessig oppgjør eller stille sikkerhet for slikt oppgjør.
+Er den annen parts ytelse overgitt til skyldneren etter åpning av rekonstruksjonsforhandling, skal skyldneren levere ytelsen tilbake, foreta kontraktsmessig oppgjør eller stille sikkerhet for slikt oppgjør.
 
-> Endret ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 7-10. Avtale om leie av fast eiendom ved konkurs.
 
@@ -660,17 +671,17 @@ Det svares ikke arbeidsgiveravgift av dividendebetalinger vedrørende lønn og a
 
 ### § 7-12. Avtaler om produksjonsavgift.
 
-Har skyldneren forpliktet seg til å betale avgift (royalty) av sin produksjon, kan avgiftskravet for produksjon som er blitt påbegynt før åpningen av bobehandlingen og hvor det er foretatt investeringer av betydning, bare gjøres gjeldende som dividendekrav, selv om produksjonen blir fullført eller det produserte solgt av konkursboet eller skyldneren etter åpning av gjeldsforhandling. Konkursboet eller skyldneren må likevel betale fullt ut så meget av avgiften som svarer til den medvirkning den annen part har ydet etter åpningen av konkursen eller gjeldsforhandlingen.
+Har skyldneren forpliktet seg til å betale avgift (royalty) av sin produksjon, kan avgiftskravet for produksjon som er blitt påbegynt før åpningen av bobehandlingen og hvor det er foretatt investeringer av betydning, bare gjøres gjeldende som dividendekrav, selv om produksjonen blir fullført eller det produserte solgt av konkursboet eller skyldneren etter åpning av rekonstruksjonsforhandling. Konkursboet eller skyldneren må likevel betale fullt ut så meget av avgiften som svarer til den medvirkning den annen part har ydet etter åpningen av konkursen eller rekonstruksjonsforhandlingen.
 
-> Endret ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 7-13. Gaver.
 
-Retten etter et gaveløfte faller bort dersom giveren åpner gjeldsforhandling eller går konkurs, og gaven ikke er fullbyrdet før åpningen av bobehandlingen.
+Retten etter et gaveløfte faller bort dersom giveren åpner rekonstruksjonsforhandling eller går konkurs, og gaven ikke er fullbyrdet før åpningen av bobehandlingen.
 
 Dersom en fullbyrdet gave blir omstøtt, kan det ikke kreves dividende av gavens verdi.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 7-14. Avtaler om rett til å tre inn i langsiktige kraftavtaler m.m.
 
@@ -712,9 +723,9 @@ Etterprioriterte fordringer kan ikke benyttes til motregning, med mindre de vanl
 
 Er en motfordring som ellers kunne benyttes til motregning, betinget, må fordringshaveren ved forfall betale sin gjeld til boet dersom betingelsen da ikke er inntrådt. Inntrer betingelsen før boet blir opptatt til slutning, kan fordringshaveren som massefordring kreve utbetalt et så stort beløp at fordringshaveren blir stilt som om motregning hadde funnet sted.
 
-Er det når boet opptas til slutning usikkert om eller når betingelsen vil inntreffe, gjelder § 133 første ledd i [lov om gjeldsforhandling og konkurs](lov/1984-06-08-58) tilsvarende.
+Er det når boet opptas til slutning usikkert om eller når betingelsen vil inntreffe, gjelder [§ 133 første ledd](lov/1984-06-08-58/§133/ledd/1) i [lov om rekonstruksjonsforhandling og konkurs](lov/1984-06-08-58) tilsvarende.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 8-6. Erstatning for tapt motregningsrett.
 
@@ -806,10 +817,10 @@ Etter fordringer som nevnt i første ledd skal følgende fordringer dekkes foran
 I den utstrekning det er midler til det, dekkes dessuten:
 
 1. omkostningene ved en umiddelbart forutgående gjeldsforhandling eller et offentlig skifte av skyldnerens dødsbo;
-2. andre forpliktelser påført skyldnerens bo med gjeldsnemndas tillatelse under en umiddelbart forutgående gjeldsforhandling eller med rettens samtykke under offentlig dødsboskifte;
+2. andre forpliktelser påført skyldnerens bo med rekonstruksjonsutvalgets tillatelse under en umiddelbart forutgående rekonstruksjonsforhandling eller med rettens samtykke under offentlig dødsboskifte;
 3. fordringer som nevnt i [§ 9-4](lov/1984-06-08-59/§9-4) påført skyldnerens bo under en umiddelbart forutgående gjeldsforhandling eller under offentlig dødsboskifte, og fordringer som til slik tid er oppstått ved forbrukerkjøp eller andre avtaler med forbruker under fortsatt drift av skyldnerens forretning.
 
-> Endret ved [lover 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 9-3. Fortrinnsberettigede fordringer av første klasse.
 
