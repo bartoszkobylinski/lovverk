@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Energidepartementet"
 date_in_force: "1999-04-01"
-last_change_in_force: "2026-06-15"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-08-11"
-xml_hash: "9cacd127f03716dd97bad509f4b65884e62c301fc83ded1d98c3c01f6f2bcfca"
+xml_hash: "9b8c3394367c6c0b0d595c23d8ef132d9259b676c9fb65316d15038d9c49857e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -539,11 +539,11 @@ Avtaler med vilkår for tilknytning og bruk av nettet skal inngås direkte mello
 
 ### § 14-1. Utforming av tariffer for ordinære uttak i transmisjons- og regionalnett
 
-I transmisjons- og regionalnett skal energileddet avspeile marginale tapskostnader. Energileddet skal være referert til de enkelte tilknytningspunkter og skal tidsdifferensieres. Tidsdifferensieringen skal minimum være ukentlig med en sats for dag og en annen sats som gjelder både natt og helg. Marginale tapsprosenter skal beregnes med hensyn til systembelastningen i et samlet nettsystem og en produksjons- og lastsituasjon som er representativ for hvert enkelt tidsavsnitt. Tapsprosenten for henholdsvis uttak og innmating skal ha samme absoluttverdi, men motsatt fortegn.
+I transmisjons- og regionalnett skal energileddet avspeile marginale tapskostnader. Energileddet skal være referert til de enkelte tilknytningspunkter og skal tidsdifferensieres. Tidsdifferensieringen skal minimum være ukentlig med en sats for dag og en annen sats som gjelder både natt og helg. Marginale tapsprosenter skal beregnes med hensyn til systembelastningen i et samlet nettsystem og en produksjons- og lastsituasjon som er representativ for hvert enkelt tidsavsnitt. Tapsprosenten for henholdsvis uttak og innmating skal ha samme absoluttverdi, men motsatt fortegn. Dersom kraftprisen overstiger 40 øre per kWh (ekskl. mva.) kan nettselskapet, ved beregningen av energileddet, likevel legge en kraftpris på minimum 40 øre per kWh (ekskl. mva.) til grunn. Foregående punktum gjelder fra og med 1. januar 2027 til og med 31. desember 2027.
 
 I transmisjons- og regionalnett skal effektbaserte tariffledd fastsettes med utgangspunkt i kundens effektbelastning i definerte referansetimer. Referansetimene skal så langt som mulig ikke kunne forutsies av nettbrukerne. Det kan legges flere målinger til grunn. Det kan fastsettes et minimum effektgrunnlag.
 
-> Endret ved [forskrifter 15 des 1999 nr. 1286](forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 12-1), [13 des 2000 nr. 1255](forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 13-1), [17 des 2001 nr. 1486](forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [27 juni 2018 nr. 1092](forskrift/2018-06-27-1092) (i kraft 1 jan 2019), [18 des 2018 nr. 2091](forskrift/2018-12-18-2091) (i kraft 1 jan 2019). **Endres** ved forskrift [15 des 2026 nr. 2858](forskrift/2026-12-15-2858) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 15 des 1999 nr. 1286](forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 12-1), [13 des 2000 nr. 1255](forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 13-1), [17 des 2001 nr. 1486](forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [27 juni 2018 nr. 1092](forskrift/2018-06-27-1092) (i kraft 1 jan 2019), [18 des 2018 nr. 2091](forskrift/2018-12-18-2091) (i kraft 1 jan 2019), [15 des 2026 nr. 2858](forskrift/2026-12-15-2858) (i kraft 1 jan 2027).
 
 ### § 14-2. Utforming av tariffer for ordinære uttak i distribusjonsnettet
 
@@ -557,7 +557,9 @@ Energileddet skal dekke marginale tapskostnader. Energileddet kan i tillegg dekk
 
 Effektleddet skal baseres på kundens effektuttak i definerte perioder. En periode kan maksimalt gjelde én måned. Effektleddet skal tidsdifferensieres.
 
-> Endret ved [forskrifter 15 des 1999 nr. 1286](forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 12-2), [13 des 2000 nr. 1255](forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 13-2), [17 des 2001 nr. 1486](forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [10 juni 2021 nr. 1904](forskrift/2021-06-10-1904) (i kraft 1 juli 2022, endringen endret ved forskrifter [21 des 2021 nr. 3750](forskrift/2021-12-21-3750) og [10 mai 2022 nr. 825](forskrift/2022-05-10-825)), [2 mai 2024 nr. 716](forskrift/2024-05-02-716), [15 juni 2026 nr. 1094](forskrift/2026-06-15-1094). **Endres** ved forskrift [15 des 2026 nr. 2858](forskrift/2026-12-15-2858) (i kraft 1 jan 2027).
+Kravet om at energileddet som minimum skal dekke marginale tapskostnader gjelder ikke for perioden 1. januar 2027 til og med 31. desember 2027.
+
+> Endret ved [forskrifter 15 des 1999 nr. 1286](forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 12-2), [13 des 2000 nr. 1255](forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 13-2), [17 des 2001 nr. 1486](forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [10 juni 2021 nr. 1904](forskrift/2021-06-10-1904) (i kraft 1 juli 2022, endringen endret ved forskrifter [21 des 2021 nr. 3750](forskrift/2021-12-21-3750) og [10 mai 2022 nr. 825](forskrift/2022-05-10-825)), [2 mai 2024 nr. 716](forskrift/2024-05-02-716), [15 juni 2026 nr. 1094](forskrift/2026-06-15-1094), [15 des 2026 nr. 2858](forskrift/2026-12-15-2858) (i kraft 1 jan 2027).
 
 ### § 14-3. Fellesmåling av sluttkunder
 
@@ -575,7 +577,9 @@ Energileddet for innmating for produsenter med installert effekt større eller l
 
 For kraftverk med installert effekt mindre enn 1 MW skal energileddet avspeile marginale tapskostnader i eget og overliggende nett.
 
-> Endret ved [forskrifter 15 des 1999 nr. 1286](forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 14-1), [13 des 2000 nr. 1255](forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 15-1), [17 des 2001 nr. 1486](forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [27 juni 2018 nr. 1092](forskrift/2018-06-27-1092) (i kraft 1 jan 2019, tidligere § 16-1). **Endres** ved forskrift [15 des 2026 nr. 2858](forskrift/2026-12-15-2858) (i kraft 1 jan 2027).
+Dersom kraftprisen overstiger 40 øre per kWh (ekskl. mva.) kan nettselskapet, ved beregningen av energileddet, likevel legge en kraftpris på minimum 40 øre per kWh (ekskl. mva.) til grunn. Foregående punktum gjelder fra og med 1. januar 2027 til og med 31. desember 2027.
+
+> Endret ved [forskrifter 15 des 1999 nr. 1286](forskrift/1999-12-15-1286) (i kraft 1 jan 2000, tidligere § 14-1), [13 des 2000 nr. 1255](forskrift/2000-12-13-1255) (i kraft 1 jan 2001, tidligere § 15-1), [17 des 2001 nr. 1486](forskrift/2001-12-17-1486) (i kraft 1 jan 2002), [27 juni 2018 nr. 1092](forskrift/2018-06-27-1092) (i kraft 1 jan 2019, tidligere § 16-1), [15 des 2026 nr. 2858](forskrift/2026-12-15-2858) (i kraft 1 jan 2027).
 
 ### § 15-2. Fastledd for innmating
 
