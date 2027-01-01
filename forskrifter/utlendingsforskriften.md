@@ -10,13 +10,13 @@ ministry:
   - "Arbeids- og inkluderingsdepartementet"
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2010-01-01"
-last_change_in_force: "2026-12-18"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-11-10"
-xml_hash: "1e4441e888210f8eed93ea857fdc072731a87a9f5ca4c95d0039823a80063ea2"
+xml_hash: "91b957a1cc3c394680ce659b95723cd52c9fc1a16d45a693e934ac9a0c4498b3"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -164,9 +164,9 @@ I stedet for pass, jf. lovens § 8, kan godtas gyldig legitimasjonsdokument utst
 5. utlending med FN Laissez Passer reisedokument utferdiget i henhold til særskilt avtale med FN,
 6. tjenestemann eller annen representant for Den europeiske union (EU).
 
-For militærpersonell som tilhører medlemsstat i NATO, herunder militærpersonell tilknyttet et alliert hovedkvarter på tjenesteoppdrag, kan det i stedet for pass godtas personlig identitetskort sammen med individuell eller kollektiv reiseordre. Identitetskortet må være utstedt av senderstaten og inneholde fotografi av innehaveren og opplysninger om navn, fødselsdato, grad og eventuelt tjenestenummer. Reiseordren må være utstedt av vedkommende myndighet i senderstaten eller i NATO og bekrefte enkeltpersonens eller gruppens status som medlem eller som medlemmer av en styrke, og den reise det er gitt ordre om.
+For militærpersonell som tilhører medlemsstat i NATO, herunder militærpersonell tilknyttet et alliert hovedkvarter på tjenesteoppdrag, kan det i stedet for pass godtas personlig identitetskort sammen med individuell eller kollektiv reiseordre. Identitetskortet må være utstedt av senderstaten og inneholde ansiktsbilde av innehaveren og opplysninger om navn, fødselsdato, grad og eventuelt tjenestenummer. Reiseordren må være utstedt av vedkommende myndighet i senderstaten eller i NATO og bekrefte enkeltpersonens eller gruppens status som medlem eller som medlemmer av en styrke, og den reise det er gitt ordre om.
 
-> Endret ved forskrift [27 feb 2023 nr. 258](forskrift/2023-02-27-258). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrifter [27 feb 2023 nr. 258](forskrift/2023-02-27-258), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 1-8. Særregler om visum
 
@@ -293,13 +293,13 @@ For andre enn EU-, EØS- eller EFTA-borgere og deres familiemedlemmer jf. lovens
 
 Pass (nasjonalitetspass) skal være utstedt av kompetent myndighet i den staten innehaveren er borger av, eller ved kompetent konsulat eller ambassade. Passet skal være utstedt ved personlig fremmøte. Det skal være gyldig for innreise i Norge og gi adgang til innreise i utstederstaten eller et tredjeland. Gyldighetstiden skal være angitt.
 
-Passet skal inneholde fotografi av innehaveren, fullt navn, fødselsdato, statsborgerforhold og underskrift.
+Passet skal inneholde ansiktsbilde av innehaveren, fullt navn, fødselsdato, statsborgerforhold og underskrift.
 
 Passet skal ha tekst på dansk, engelsk, fransk, italiensk, norsk, spansk, svensk eller tysk. Passet skal være uendret i innhold og utseende etter utstedelse, med mindre endringen er bekreftet av utstedende myndighet.
 
 Utlendingsdirektoratet kan beslutte at det skal gjøres unntak fra vilkårene i bestemmelsen her for å godta pass som reisedokument.
 
-> **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 2-5. Vilkår for å godta reisebevis og utlendingspass som reisedokument
 
@@ -319,7 +319,7 @@ For utlendinger som skal reise gjennom riket i samlet følge eller oppholde seg 
 
 Kollektivpasset skal være utstedt av kompetent myndighet i reisedeltakernes hjemland, forsynt med dennes stempel og gyldig for innreise i Norge. Det skal gi adgang til tilbakereise til utstederstaten. Gyldighetstiden skal være angitt. Passet må bare omfatte personer som er borgere av utstederstaten. Det skal gi opplysning om deltakernes fulle navn, fødselsdato og faste bopel, reiselederens navn, samt nummer og utstedelsesdato for kollektivpasset. Reiselederen skal medbringe to kopier av passet, hvorav den ene leveres passkontrollen ved innreise og den andre ved utreise i de tilfeller utreisekontroll finner sted.
 
-Reiselederen må ha pass (nasjonalitetspass), jf. [§ 2-4](forskrift/2009-10-15-1286/§2-4). De enkelte deltakerne må ha med personlig identitetskort med fotografi utstedt av offentlig myndighet i hjemlandet.
+Reiselederen må ha pass (nasjonalitetspass), jf. [§ 2-4](forskrift/2009-10-15-1286/§2-4). De enkelte deltakerne må ha med personlig identitetskort med ansiktsbilde utstedt av offentlig myndighet i hjemlandet.
 
 Kollektivpass for ungdom under 21 år som er utstedt i henhold til avtale 16. desember 1961 om reiser for ungdom på fellespass mellom Europarådets medlemsland, kan omfatte flyktninger og statsløse under denne aldersgrensen dersom
 
@@ -327,7 +327,7 @@ Kollektivpass for ungdom under 21 år som er utstedt i henhold til avtale 16. de
 2. navnene på de oppførte flyktninger og statsløse er adskilt fra navnene på utstederstatens egne borgere med tydelig angivelse av deres status, og
 3. overskriften i kollektivpasset angir tydelig at reiseselskapet ikke bare omfatter utstederstatens egne borgere.
 
-> **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 2-8. Sjøfolks identitetsbevis
 
@@ -353,9 +353,9 @@ Luftfartssertifikat (flymannskaps- eller besetningsmedlemssertifikat) godtas som
 
 Sertifikatet må angi det land som har utstedt det, samt nummer og art. Det skal være forsynt med den utstedende myndighetens stempel og underskrift, og dato for utstedelsen.
 
-Sertifikatet skal inneholde fotografi av innehaveren, fullt navn, fødselsdato, statsborgerforhold og underskrift.
+Sertifikatet skal inneholde ansiktsbilde av innehaveren, fullt navn, fødselsdato, statsborgerforhold og underskrift.
 
-> **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 2-10. Andre legitimasjonsdokumenter som er gyldige reisedokumenter
 
@@ -592,11 +592,11 @@ For utlendinger med familiepass eller kollektivpass, jf. [§ 2-6](forskrift/2009
 
 ### § 3-16. Fremgangsmåte ved søknad om visum
 
-Søknad om visum fremmes på fastsatt Schengenskjema eller ved elektronisk visumsøknad. I løpet av søknadsprosessen skal det innhentes fotografi av søkeren og søkerens underskrift. Når Norge er hovedbestemmelsesstedet på Schengenterritoriet, rettes visumsøknaden til norsk utenriksstasjon eller til Sysselmesteren på Svalbard. Søknaden kan også rettes til et annet lands utenriksstasjon som er gitt innvilgelsesmyndighet etter [§ 3-14](forskrift/2009-10-15-1286/§3-14) annet ledd. Det samme gjelder når Norge er første innreiseland på Schengenterritoriet og det ikke kan avgjøres hvilket av Schengenlandene som er hovedbestemmelsessted.
+Søknad om visum fremmes på fastsatt Schengenskjema eller ved elektronisk visumsøknad. I løpet av søknadsprosessen skal det innhentes ansiktsbilde av søkeren og søkerens underskrift. Når Norge er hovedbestemmelsesstedet på Schengenterritoriet, rettes visumsøknaden til norsk utenriksstasjon eller til Sysselmesteren på Svalbard. Søknaden kan også rettes til et annet lands utenriksstasjon som er gitt innvilgelsesmyndighet etter [§ 3-14](forskrift/2009-10-15-1286/§3-14) annet ledd. Det samme gjelder når Norge er første innreiseland på Schengenterritoriet og det ikke kan avgjøres hvilket av Schengenlandene som er hovedbestemmelsessted.
 
 Utlendingsdirektoratet kan gi nærmere retningslinjer for fremgangsmåten ved søknad om visum, og kan i enkelttilfeller og for grupper av søkere samtykke i at søknaden fremmes på annen måte enn nevnt i første ledd.
 
-> Endret ved forskrift [11 juni 2021 nr. 1926](forskrift/2021-06-11-1926) (i kraft 1 juli 2021). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrifter [11 juni 2021 nr. 1926](forskrift/2021-06-11-1926) (i kraft 1 juli 2021), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 3-17. Behandling av søknad om visum
 
@@ -1747,11 +1747,11 @@ Når søkeren ikke fyller vilkårene for å søke fra riket, avslås søknaden p
 
 Utlendingsdirektoratet gir nærmere retningslinjer om hvordan en søknad om oppholdstillatelse skal fremmes. Utlendingsdirektoratet kan herunder kreve at søknaden skal fremmes på fastsatt skjema, eller kan gi adgang til å fremme søknaden elektronisk. Den myndigheten som mottar søknaden, skal påse at den er riktig utfylt og at de nødvendige vedleggene følger søknaden.
 
-Søkeren må dokumentere sin identitet ved pass eller annet legitimasjonsdokument utstedt av offentlig myndighet, og skal pålegges å dokumentere andre opplysninger som er gitt når dette anses nødvendig. I forbindelse med at det fremmes søknad om oppholdstillatelse kan det stilles krav om at det skal tas ansiktsfoto og fingeravtrykk, jf. [lovens § 100](lov/2008-05-15-35/§100) og [forskriftens § 18-1](forskrift/2009-10-15-1286/§18-1). Det skal gjøres påtegning om hvordan søkerens identitet er bekreftet, jf. også [lovens § 100](lov/2008-05-15-35/§100) og [forskriftens § 18-1](forskrift/2009-10-15-1286/§18-1).
+Søkeren må dokumentere sin identitet ved pass eller annet legitimasjonsdokument utstedt av offentlig myndighet, og skal pålegges å dokumentere andre opplysninger som er gitt når dette anses nødvendig. I forbindelse med at det fremmes søknad om oppholdstillatelse kan det stilles krav om at det skal tas ansiktsbilde og fingeravtrykk, jf. [lovens § 100](lov/2008-05-15-35/§100) og [forskriftens § 18-1](forskrift/2009-10-15-1286/§18-1). Det skal gjøres påtegning om hvordan søkerens identitet er bekreftet, jf. også [lovens § 100](lov/2008-05-15-35/§100) og [forskriftens § 18-1](forskrift/2009-10-15-1286/§18-1).
 
 Når søkeren oppholder seg utenfor riket, skal søknaden fremmes gjennom norsk utenriksstasjon i det landet søkeren er borger av, eller gjennom norsk utenriksstasjon i det landet der søkeren har hatt oppholdstillatelse i de siste seks månedene. Utenriksstasjonen skal innhente opplysninger om søkerens grunnlag for oppholdet i vedkommende land. Etter nærmere retningslinjer som gis av Utlendingsdirektoratet, kan en utlending som har oppholdt seg lovlig på Svalbard i seks måneder, fremme søknad om oppholdstillatelse gjennom Sysselmesteren på Svalbard. Det kan kreves personlig fremmøte.
 
-Norsk utenriksstasjon kan, etter fullmakt fra Utlendingsdirektoratet, inngå avtale med ekstern tjenesteyter, som på vegne av utenriksstasjonen kan utføre oppgaver med å motta søknad om oppholdstillatelse, herunder oppta ansiktsfoto, fingeravtrykk og signatur, håndheve de krav som stilles til legitimasjonskontroll og gi generell praktisk veiledning om hvordan søknaden skal fremmes og hvilke dokumenter som skal legges ved søknaden. Ekstern tjenesteyter kan ikke gis kompetanse til å avgjøre søknad om oppholdstillatelse. Opplysningene skal overføres mellom den eksterne tjenesteyteren og norsk utenriksstasjon på en sikker måte. Ekstern tjenesteyter kan kreve et servicehonorar for de utførte tjenestene. Avtale om tjenesteutsetting skal ikke være til hinder for muligheten for å levere inn søknad direkte til utenriksstasjonen.
+Norsk utenriksstasjon kan, etter fullmakt fra Utlendingsdirektoratet, inngå avtale med ekstern tjenesteyter, som på vegne av utenriksstasjonen kan utføre oppgaver med å motta søknad om oppholdstillatelse, herunder oppta ansiktsbilde, fingeravtrykk og signatur, håndheve de krav som stilles til legitimasjonskontroll og gi generell praktisk veiledning om hvordan søknaden skal fremmes og hvilke dokumenter som skal legges ved søknaden. Ekstern tjenesteyter kan ikke gis kompetanse til å avgjøre søknad om oppholdstillatelse. Opplysningene skal overføres mellom den eksterne tjenesteyteren og norsk utenriksstasjon på en sikker måte. Ekstern tjenesteyter kan kreve et servicehonorar for de utførte tjenestene. Avtale om tjenesteutsetting skal ikke være til hinder for muligheten for å levere inn søknad direkte til utenriksstasjonen.
 
 Søknad fra riket fremmes elektronisk til utlendingsforvaltningen eller ved personlig fremmøte hos politiet i det distriktet der søkeren har sitt faste opphold. Utlendingsdirektoratet gir retningslinjer for når søknad må fremmes ved personlig fremmøte. Utlendingsdirektoratet gir i samarbeid med Arbeidstilsynet, politiet og Skatteetaten, nærmere retningslinjer om når slik søknad også kan fremmes via et Servicesenter for utenlandske arbeidstakere. Søknad fra riket som fremmes av referanseperson ved personlig fremmøte, fremmes gjennom politiet i det distriktet der referansepersonen har sitt bosted. Søknad om tillatelse til sjøfolk, jf. [§ 6-6](forskrift/2009-10-15-1286/§6-6), som fremmes ved personlig fremmøte, fremmes gjennom politiet i det distriktet hvor sjøfartøyet først anløper. Når arbeids- eller oppdragsgiver fremmer søknaden, gjelder også bestemmelsene i [§ 10-3](forskrift/2009-10-15-1286/§10-3).
 
@@ -1767,7 +1767,7 @@ Utlendingsdirektoratet kan fastsette at søknader som ikke er riktig fremsatt, i
 
 Bestemmelsene i denne paragrafen gjelder også for søknad om oppholdstillatelse på nytt faktisk eller rettslig grunnlag og om permanent oppholdstillatelse. For søknader på nytt grunnlag gjelder [§ 10-1](forskrift/2009-10-15-1286/§10-1) med mindre søkeren har hatt lovlig opphold i medhold av tidligere tillatelse minst de siste ni månedene. Søknad om permanent oppholdstillatelse kan unntaksvis fremsettes fra utlandet. Utlendingsdirektoratet kan gi retningslinjer for når søknad om permanent oppholdstillatelse kan fremmes fra utlandet.
 
-> Endret ved forskrifter [17 des 2009 nr. 1655](forskrift/2009-12-17-1655), [31 aug 2012 nr. 848](forskrift/2012-08-31-848) (i kraft 3 sep 2012), [26 juni 2013 nr. 793](forskrift/2013-06-26-793), [21 mars 2014 nr. 328](forskrift/2014-03-21-328) (i kraft 31 mars 2014), [4 des 2014 nr. 1698](forskrift/2014-12-04-1698) (i kraft 1 jan 2015), [11 mars 2021 nr. 736](forskrift/2021-03-11-736) (i kraft 15 april 2021), [11 juni 2021 nr. 1926](forskrift/2021-06-11-1926) (i kraft 1 juli 2021), [29 april 2022 nr. 668](forskrift/2022-04-29-668) (i kraft 1 mai 2022), [11 mars 2026 nr. 380](forskrift/2026-03-11-380) (i kraft 1 mai 2026). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrifter [17 des 2009 nr. 1655](forskrift/2009-12-17-1655), [31 aug 2012 nr. 848](forskrift/2012-08-31-848) (i kraft 3 sep 2012), [26 juni 2013 nr. 793](forskrift/2013-06-26-793), [21 mars 2014 nr. 328](forskrift/2014-03-21-328) (i kraft 31 mars 2014), [4 des 2014 nr. 1698](forskrift/2014-12-04-1698) (i kraft 1 jan 2015), [11 mars 2021 nr. 736](forskrift/2021-03-11-736) (i kraft 15 april 2021), [11 juni 2021 nr. 1926](forskrift/2021-06-11-1926) (i kraft 1 juli 2021), [29 april 2022 nr. 668](forskrift/2022-04-29-668) (i kraft 1 mai 2022), [11 mars 2026 nr. 380](forskrift/2026-03-11-380) (i kraft 1 mai 2026), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 10-3. Søknad som fremmes av arbeids- eller oppdragsgivere
 
@@ -2337,7 +2337,7 @@ Reisebevis kan inndras når
 1. det inntrer forhold som nevnt i [§ 12-1](forskrift/2009-10-15-1286/§12-1) første ledd bokstav a eller b,
 2. dets utseende eller innhold på uhjemlet måte er endret,
 3. det er skadd eller på andre måter uegnet til fortsatt bruk,
-4. fotografi eller signalement ikke lenger svarer til innehaverens utseende,
+4. ansiktsbilde eller signalement ikke lenger svarer til innehaverens utseende,
 5. det finnes i uvedkommendes besittelse,
 6. innehaveren har foretatt reise i strid med de begrensningene som er satt for reisebevisets gyldighetsområde,
 7. innehaveren ikke lenger har tillatelse til opphold i riket, eller
@@ -2345,7 +2345,7 @@ Reisebevis kan inndras når
 
 Foreløpig inndragning foretas av politiet, utenriksstasjon eller annen offentlig kontrollmyndighet, som oversender saken til Utlendingsdirektoratet til avgjørelse.
 
-> Endret ved [forskrifter 20 des 2010 nr. 1719](forskrift/2010-12-20-1719) (i kraft 24 des 2010), [20 des 2013 nr. 1683](forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [4 des 2014 nr. 1698](forskrift/2014-12-04-1698) (i kraft 1 jan 2015). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 20 des 2010 nr. 1719](forskrift/2010-12-20-1719) (i kraft 24 des 2010), [20 des 2013 nr. 1683](forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [4 des 2014 nr. 1698](forskrift/2014-12-04-1698) (i kraft 1 jan 2015), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 12-5. Vilkår for utstedelse av utlendingspass
 
@@ -2416,13 +2416,13 @@ Søknad om beskyttelse omfatter også søknad om reisebevis eller utlendingspass
 
 For øvrig fremmes søknad om reisebevis eller utlendingspass gjennom politiet i det distriktet der søkeren har sitt faste opphold.
 
-Søknaden skal fremmes på fastsatt skjema eller i henhold til retningslinjer fastsatt av Utlendingsdirektoratet. Det skal opptas ansiktsfoto, fingeravtrykk og signatur av søkeren. Biometriske opplysninger opptatt etter annet punktum skal lagres i utlendingsregisteret. Ansiktsfoto, fingeravtrykk og signatur som allerede er opptatt og lagret i utlendingsregisteret, kan benyttes til utstedelse av reisebevis eller utlendingspass ved samtidig søknad om dette. Det skal ikke tas fingeravtrykk av barn under 12 år, og barn under 10 år skal ikke avgi signatur. Utlendingsdirektoratet kan gi nærmere retningslinjer for opptak av ansiktsfoto, fingeravtrykk og signatur. Pass eller annet reisedokument søkeren er i besittelse av, må innleveres sammen med søknaden, jf. lovens [§ 64 tredje ledd](lov/2008-05-15-35/§64/ledd/3).
+Søknaden skal fremmes på fastsatt skjema eller i henhold til retningslinjer fastsatt av Utlendingsdirektoratet. Det skal opptas ansiktsbilde, fingeravtrykk og signatur av søkeren. Biometriske opplysninger opptatt etter annet punktum skal lagres i utlendingsregisteret. Ansiktsbilde, fingeravtrykk og signatur som allerede er opptatt og lagret i utlendingsregisteret, kan benyttes til utstedelse av reisebevis eller utlendingspass ved samtidig søknad om dette. Det skal ikke tas fingeravtrykk av barn under 12 år, og barn under 10 år skal ikke avgi signatur. Utlendingsdirektoratet kan gi nærmere retningslinjer for opptak av ansiktsbilde, fingeravtrykk og signatur. Pass eller annet reisedokument søkeren er i besittelse av, må innleveres sammen med søknaden, jf. lovens [§ 64 tredje ledd](lov/2008-05-15-35/§64/ledd/3).
 
 Politiet skal om nødvendig forlange fremlagt de legitimasjonspapirene søkeren har eller kan skaffe, og eventuell dokumentasjon av søkerens status som flyktning.
 
 Søknad om reisebevis for flyktningsjømann, jf. [§ 12-1](forskrift/2009-10-15-1286/§12-1) tredje ledd, sendes direkte til Utlendingsdirektoratet eller gjennom norsk utenriksstasjon.
 
-> Endret ved forskrifter [2 juni 2025 nr. 907](forskrift/2025-06-02-907), [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrifter [2 juni 2025 nr. 907](forskrift/2025-06-02-907), [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 12-12. Om utstedelse av reisebevis og utlendingspass
 
@@ -3056,19 +3056,29 @@ Utlendingsdirektoratet er behandlingsansvarlig for Utlendingsdatabasen.
 
 > Tilføyd ved [forskrift 26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018), endret ved forskrift [18 jan 2023 nr. 53](forskrift/2023-01-18-53).
 
-### Lovens § 84. Opplysningsplikt og unntak fra taushetsplikt for offentlige organer
+### § 17-7c. Utvikling og testing av informasjonssystemer, herunder systemer basert på kunstig intelligens
 
-> Tilføyd ved [forskrift 22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012).
+Utlendingsmyndighetene kan behandle personopplysninger innhentet etter andre bestemmelser i [utlendingsloven](lov/2008-05-15-35) eller i forskrifter gitt i medhold av [utlendingsloven](lov/2008-05-15-35) til utvikling og testing av utlendingsforvaltningens informasjonssystemer, herunder systemer basert på kunstig intelligens, dersom det vil være umulig eller uforholdsmessig vanskelig å oppnå formålet ved å bruke anonyme eller fiktive opplysninger.
 
-### § 17-7c. Bruk av automatiserte avgjørelser
+Personopplysningene skal ikke brukes til utvikling og testing lenger enn nødvendig.
+
+Tilgang til personopplysningene skal bare gis til personer som er særskilt bemyndiget. Bemyndigelse gis av den behandlingsansvarlige.
+
+> Tilføyd ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+
+### § 17-7d. Bruk av automatiserte avgjørelser
 
 Utlendingsdirektoratet kan treffe avgjørelser som utelukkende er basert på automatisert behandling av personopplysninger. Avgjørelsen kan ikke bygge på skjønnsmessige lov- eller forskriftsvilkår, med mindre avgjørelsen er utvilsom. Den registrerte skal gis rett til manuell overprøving av avgjørelsen.
 
 Utlendingsdirektoratet skal foreta jevnlige manuelle kontroller av bruken av automatiserte avgjørelser.
 
-> Tilføyd ved [forskrift 28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020), endret ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027, tidligere § 17-7c).
 
-### § 17-7d. Barnevernsmyndighetene
+### Lovens § 84. Opplysningsplikt og unntak fra taushetsplikt for offentlige organer
+
+> Tilføyd ved [forskrift 22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012).
+
+### § 17-7e. Barnevernsmyndighetene
 
 Barnevernsmyndighetene skal etter anmodning fra politiet i sak om iverksetting av vedtak, gi opplysninger om utlendingens navn og adresse.
 
@@ -3084,9 +3094,9 @@ Barnevernsmyndighetene skal etter anmodning fra Utlendingsdirektoratet, Utlendin
 
 Opplysninger etter bestemmelsen her kan gis uten hinder av reglene om taushetsplikt i [barnevernsloven § 13-1](lov/2021-06-18-97/§13-1).
 
-> Tilføyd ved forskrift [22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7a), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7c), [18 sep 2024 nr. 2187](forskrift/2024-09-18-2187), [25 april 2025 nr. 699](forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7a), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7c), [18 sep 2024 nr. 2187](forskrift/2024-09-18-2187), [25 april 2025 nr. 699](forskrift/2025-04-25-699) (i kraft 2 juni 2025), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027, tidligere § 17-7d).
 
-### § 17-7e. Kommunene
+### § 17-7f. Kommunene
 
 Kommunene skal etter anmodning fra politiet, norsk utenriksstasjon, Utlendingsdirektoratet eller Utlendingsnemnda i sak om
 
@@ -3099,9 +3109,9 @@ Første og annet ledd gjelder tilsvarende for opplysninger om referansepersonens
 
 Opplysningene kan innhentes fra nasjonale registre.
 
-> Tilføyd ved [forskrift 22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [16 des 2016 nr. 1602](forskrift/2016-12-16-1602) (i kraft 1 jan 2017), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7b), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7d), [18 nov 2020 nr. 2402](forskrift/2020-11-18-2402) (i kraft 1 jan 2021), [31 mai 2022 nr. 947](forskrift/2022-05-31-947) (i kraft 1 juni 2022). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [16 des 2016 nr. 1602](forskrift/2016-12-16-1602) (i kraft 1 jan 2017), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7b), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7d), [18 nov 2020 nr. 2402](forskrift/2020-11-18-2402) (i kraft 1 jan 2021), [31 mai 2022 nr. 947](forskrift/2022-05-31-947) (i kraft 1 juni 2022), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027, tidligere § 17-7e).
 
-### § 17-7f. Statens lånekasse for utdanning
+### § 17-7g. Statens lånekasse for utdanning
 
 Statens lånekasse for utdanning skal etter anmodning fra politiet, norsk utenriksstasjon, Utlendingsdirektoratet eller Utlendingsnemnda gi opplysninger om utdanningsstøtte til utlending eller referanseperson, herunder opplysninger om vedtak, støttebeløp og status på utbetalingene for støtteperioden, i sak om
 
@@ -3112,9 +3122,9 @@ Statens lånekasse for utdanning skal etter anmodning fra politiet, norsk utenri
 5. tilbakekall av oppholdstillatelse etter lovens § 63, og
 6. tildeling av ytelser til utlending som er innkvartert etter lovens § 95.
 
-> Tilføyd ved [forskrift 22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved [forskrifter 4 des 2014 nr. 1698](forskrift/2014-12-04-1698) (i kraft 1 jan 2015), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7c), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7e). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved [forskrifter 4 des 2014 nr. 1698](forskrift/2014-12-04-1698) (i kraft 1 jan 2015), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7c), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7e), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027, tidligere § 17-7f).
 
-### § 17-7g. Arbeids- og velferdsforvaltningen
+### § 17-7h. Arbeids- og velferdsforvaltningen
 
 Arbeids- og velferdsforvaltningen skal etter anmodning, uten hinder av taushetsplikt i [lov om arbeids- og velferdsforvaltningen § 7](lov/2006-06-16-20/§7) og [lov om sosiale tjenester i arbeids- og velferdsforvaltningen § 44](lov/2009-12-18-131/§44), i sak om
 
@@ -3135,9 +3145,9 @@ Arbeids- og velferdsforvaltningen skal etter anmodning fra politiet, norsk utenr
 6. utvisning etter [lovens kapittel 8](forskrift/2009-10-15-1286/kap8) og § 122, og
 7. tildeling av ytelser til utlending som er innkvartert etter lovens § 95.
 
-> Tilføyd ved forskrift [22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7d), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7f), [25 april 2025 nr. 699](forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7d), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7f), [25 april 2025 nr. 699](forskrift/2025-04-25-699) (i kraft 2 juni 2025), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027, tidligere § 17-7g).
 
-### § 17-7h. Skattemyndighetene
+### § 17-7i. Skattemyndighetene
 
 Skattemyndighetene skal etter anmodning fra politiet, norsk utenriksstasjon, Utlendingsdirektoratet eller Utlendingsnemnda, uten hinder av taushetsplikt i [skatteforvaltningsloven § 3-1](lov/2016-05-27-14/§3-1), gi opplysninger om utlendingens inntekt og formue i sak om
 
@@ -3152,9 +3162,9 @@ Skattemyndighetene skal etter anmodning fra politiet, norsk utenriksstasjon, Utl
 
 Første ledd bokstav b til f gjelder tilsvarende for opplysninger om referanseperson og tredjemannsgarantist i sak om familieinnvandring.
 
-> Tilføyd ved [forskrift 22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved [forskrifter 19 des 2016 nr. 1717](forskrift/2016-12-19-1717) (i kraft 1 jan 2017), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7e), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7g). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved [forskrifter 19 des 2016 nr. 1717](forskrift/2016-12-19-1717) (i kraft 1 jan 2017), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7e), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7g), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027, tidligere § 17-7h).
 
-### § 17-7i. Politiet
+### § 17-7j. Politiet
 
 Politiet skal etter anmodning fra norsk utenriksstasjon, Utlendingsdirektoratet, Utlendingsnemnda eller departementet gi vandelsopplysninger, jf. annet ledd, om utlendingen i sak om
 
@@ -3178,9 +3188,9 @@ Politiet skal etter anmodning fra Utlendingsdirektoratet eller Utlendingsnemnda 
 
 Politiet skal etter anmodning fra Utlendingsdirektoratet eller Utlendingsnemnda i sak om oppholdstillatelse etter lovens § 38, jf. forskriftens [§ 8-3](forskrift/2009-10-15-1286/§8-3) og [§ 8-4](forskrift/2009-10-15-1286/§8-4), gi opplysninger knyttet til straffesak der utlendingen har avgitt forklaring for retten eller for politiet, herunder om anmeldelse, etterforskningsskritt, henleggelse, rettsavgjørelser, samt vurdering av utlendingens samarbeid med politiet, troverdighet og sikkerhetssituasjon. Opplysningene må være nødvendige for avgjørelse av saken. Politiets plikt til å utlevere opplysninger etter leddet her gjelder bare der etterforskningshensyn ikke taler mot.
 
-> Tilføyd ved forskrift [22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [4 jan 2013 nr. 11](forskrift/2013-01-04-11) (i kraft 15 jan 2013), [20 des 2013 nr. 1683](forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [19 des 2014 nr. 1889](forskrift/2014-12-19-1889) (i kraft 15 jan 2015), [17 juni 2016 nr. 712](forskrift/2016-06-17-712) (i kraft 1 juli 2016), [31 jan 2018 nr. 155](forskrift/2018-01-31-155) (i kraft 1 mars 2018), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7f), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7h), [5 juni 2020 nr. 1137](forskrift/2020-06-05-1137), [12 jan 2021 nr. 67](forskrift/2021-01-12-67), [18 mai 2026 nr. 829](forskrift/2026-05-18-829). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 juni 2012 nr. 636](forskrift/2012-06-22-636) (i kraft 23 juni 2012), endret ved forskrifter [4 jan 2013 nr. 11](forskrift/2013-01-04-11) (i kraft 15 jan 2013), [20 des 2013 nr. 1683](forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [19 des 2014 nr. 1889](forskrift/2014-12-19-1889) (i kraft 15 jan 2015), [17 juni 2016 nr. 712](forskrift/2016-06-17-712) (i kraft 1 juli 2016), [31 jan 2018 nr. 155](forskrift/2018-01-31-155) (i kraft 1 mars 2018), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7f), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7h), [5 juni 2020 nr. 1137](forskrift/2020-06-05-1137), [12 jan 2021 nr. 67](forskrift/2021-01-12-67), [18 mai 2026 nr. 829](forskrift/2026-05-18-829), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027, tidligere § 17-7i).
 
-### § 17-7j. Folkeregistermyndigheten
+### § 17-7k. Folkeregistermyndigheten
 
 Folkeregistermyndigheten skal etter anmodning fra politiet, norsk utenrikstjeneste, Utlendingsdirektoratet eller Utlendingsnemnda, uten hinder av taushetsplikt, gi opplysninger om utlendingen registrert etter [folkeregisterloven § 3-1](lov/2016-12-09-88/§3-1) og [§ 3-2 i](lov/2016-12-09-88/§3-2) sak om
 
@@ -3219,9 +3229,9 @@ Folkeregistermyndigheten skal etter anmodning fra offentlige myndigheter nevnt i
 
 Folkeregistermyndigheten skal, uten hinder av taushetsplikt, gi opplysninger registrert etter [folkeregisterloven § 3-1](lov/2016-12-09-88/§3-1) og [§ 3-2](lov/2016-12-09-88/§3-2) til de offentlige myndigheter nevnt i første ledd i forbindelse med utlendingsmyndighetenes rekvirering av d-nummer og innsending av opplysninger for tildeling av fødselsnummer til utlendinger som oppholder seg i Norge.
 
-> Tilføyd ved forskrift [31 juli 2013 nr. 952](forskrift/2013-07-31-952), opphevet ved forskrift [20 des 2013 nr. 1683](forskrift/2013-12-20-1683) (i kraft 1 jan 2014), tilføyd ved forskrift [18 sep 2017 nr. 1410](forskrift/2017-09-18-1410) (i kraft 1 okt 2017), endret ved forskrifter [31 jan 2018 nr. 155](forskrift/2018-01-31-155) (i kraft 1 mars 2018), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7g), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7i), [29 april 2022 nr. 668](forskrift/2022-04-29-668) (i kraft 1 mai 2022), [25 april 2025 nr. 699](forskrift/2025-04-25-699) (i kraft 2 juni 2025). **Endres** ved forskrifter [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027), [16 des 2026 nr. 2883](forskrift/2026-12-16-2883) (i kraft 15 jan 2027).
+> Tilføyd ved forskrift [31 juli 2013 nr. 952](forskrift/2013-07-31-952), opphevet ved forskrift [20 des 2013 nr. 1683](forskrift/2013-12-20-1683) (i kraft 1 jan 2014), tilføyd ved forskrift [18 sep 2017 nr. 1410](forskrift/2017-09-18-1410) (i kraft 1 okt 2017), endret ved forskrifter [31 jan 2018 nr. 155](forskrift/2018-01-31-155) (i kraft 1 mars 2018), [26 juni 2018 nr. 1077](forskrift/2018-06-26-1077) (i kraft 20 juli 2018, tidligere § 17-7g), [28 feb 2020 nr. 212](forskrift/2020-02-28-212) (i kraft 5 mars 2020, tidligere § 17-7i), [29 april 2022 nr. 668](forskrift/2022-04-29-668) (i kraft 1 mai 2022), [25 april 2025 nr. 699](forskrift/2025-04-25-699) (i kraft 2 juni 2025), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027, tidligere § 17-7j). **Endres** ved forskrift [16 des 2026 nr. 2883](forskrift/2026-12-16-2883) (i kraft 15 jan 2027).
 
-### § 17-7k. Fylkeskommunene, universiteter, høyskoler, frittstående skoler, studentsamskipnadene og Direktoratet for høyere utdanning og kompetanse
+### § 17-7l. Fylkeskommunene, universiteter, høyskoler, frittstående skoler, studentsamskipnadene og Direktoratet for høyere utdanning og kompetanse
 
 Fylkeskommunene, universiteter, høyskoler, frittstående skoler og studentsamskipnadene skal etter anmodning fra politiet, Utlendingsdirektoratet eller Utlendingsnemnda gi opplysninger om utlendingens studier, herunder opptak, hjemmel for opptak, progresjon, permisjoner, vitnemål, bolig og underhold, dersom det er nødvendig for å behandle sak om
 
@@ -3238,7 +3248,7 @@ Direktoratet for høyere utdanning og kompetanse skal etter anmodning fra politi
 
 Opplysningene kan innhentes fra nasjonale registre.
 
-> Tilføyd ved forskrift [31 mai 2022 nr. 947](forskrift/2022-05-31-947) (i kraft 1 juni 2022). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [31 mai 2022 nr. 947](forskrift/2022-05-31-947) (i kraft 1 juni 2022), endret ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027, tidligere § 17-7k).
 
 ### Lovens § 85. Vandelskontroll i sak om familieinnvandring, jf. forvaltningsloven § 19 tredje ledd
 
@@ -3683,18 +3693,18 @@ I tillegg til dekning som omtalt i første ledd, dekkes nødvendige utgifter til
 
 ## Kapittel 18. Behandling av fingeravtrykk mv., tvangsmidler og straff
 
-### Lovens § 100. Fotografi og fingeravtrykk
+### Lovens § 100. Ansiktsbilde og fingeravtrykk
 
-> **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
-### § 18-1. Opptak og lagring av ansiktsfoto og fingeravtrykk, jf. lovens § 100
+### § 18-1. Opptak og lagring av ansiktsbilde og fingeravtrykk, jf. lovens § 100
 
-Det skal opptas og lagres biometriske opplysninger i form av ansiktsfoto og fingeravtrykk av
+Det skal opptas og lagres biometriske opplysninger i form av ansiktsbilde og fingeravtrykk av
 
 1. utlending som søker beskyttelse eller omfattes av [lovens § 35](lov/2008-05-15-35/§35)
-2. utlending som søker oppholdstillatelse, så langt det er mulig. I tilfeller der det skal innhentes fingeravtrykk og ansiktsfoto, men dette ikke er mulig å gjøre før innreise til Norge av organisatoriske årsaker, skal innhenting skje etter innreise til Norge
-3. utlending som får oppholdstillatelse og som ikke allerede er registrert med fingeravtrykk eller ansiktsfoto
-4. utlending som søker Schengenvisum, jf. lovens [§ 10](lov/2008-05-15-35/§10) eller visum av humanitære grunner, jf. lovens [§ 11](lov/2008-05-15-35/§11), med mindre unntak følger av visumforordningen. I tillegg til at ansiktsfoto og fingeravtrykk skal lagres i VIS, jf. lovens [§ 102 b](lov/2008-05-15-35/§102b) første ledd bokstav b og c, skal opplysningene så langt det er mulig også registreres i utlendingsregisteret
+2. utlending som søker oppholdstillatelse, så langt det er mulig. I tilfeller der det skal innhentes fingeravtrykk og ansiktsbilde, men dette ikke er mulig å gjøre før innreise til Norge av organisatoriske årsaker, skal innhenting skje etter innreise til Norge
+3. utlending som får oppholdstillatelse og som ikke allerede er registrert med fingeravtrykk eller ansiktsbilde
+4. utlending som søker Schengenvisum, jf. lovens [§ 10](lov/2008-05-15-35/§10) eller visum av humanitære grunner, jf. lovens [§ 11](lov/2008-05-15-35/§11), med mindre unntak følger av visumforordningen. I tillegg til at ansiktsbilde og fingeravtrykk skal lagres i VIS, jf. lovens [§ 102 b](lov/2008-05-15-35/§102b) første ledd bokstav b og c, skal opplysningene så langt det er mulig også registreres i utlendingsregisteret
 5. utlending som søker innreisevisum, jf. lovens [§ 12](lov/2008-05-15-35/§12)
 6. utlending som ikke kan dokumentere sin identitet eller som det er grunn til å mistenke for å oppgi uriktige opplysninger
 7. utlending som oppholder seg ulovlig i Norge
@@ -3703,29 +3713,29 @@ Det skal opptas og lagres biometriske opplysninger i form av ansiktsfoto og fing
 
 Det skal ikke opptas fingeravtrykk etter første ledd av barn under seks år. I tilfeller som faller inn under første ledd bokstav d, skal det ikke opptas fingeravtrykk av barn under tolv år, jf. visumforordningen artikkel 13 nr. 7 bokstav a.
 
-Opptak av ansiktsfoto eller fingeravtrykk etter første ledd kan utføres av Utlendingsdirektoratet, politiet, norsk utenrikstjeneste eller ekstern tjenesteyter i henhold til avtale etter [§ 10-2](forskrift/2009-10-15-1286/§10-2) fjerde ledd.
+Opptak av ansiktsbilde eller fingeravtrykk etter første ledd kan besluttes og utføres av Utlendingsdirektoratet, politiet eller norsk utenrikstjeneste. En ekstern tjenesteyter kan etter avtale med utenrikstjenesten utføre opptak av ansiktsbilde eller fingeravtrykk.
 
-Utlending som får oppholdstillatelse før innreise kan etter innreise pålegges kontroll mot registrert ansiktsfoto og fingeravtrykk, herunder i forbindelse med søknad om fornyet eller permanent oppholdstillatelse. Ved slik kontroll kan det også foretas fornyet opptak og registrering. Det kan også ellers pålegges ny registrering dersom dette er nødvendig for oppdatering av utlendingsregisteret.
+Utlending som får oppholdstillatelse før innreise kan etter innreise pålegges kontroll mot registrert ansiktsbilde og fingeravtrykk, herunder i forbindelse med søknad om fornyet eller permanent oppholdstillatelse. Ved slik kontroll kan det også foretas fornyet opptak og registrering. Det kan også ellers pålegges ny registrering dersom dette er nødvendig for oppdatering av utlendingsregisteret.
 
-Opptak og registrering av ansiktsfoto eller fingeravtrykk etter første ledd kan unnlates dersom dette allerede er registrert og det ikke anses å være behov for ny registrering.
+Opptak og registrering av ansiktsbilde eller fingeravtrykk etter første ledd kan unnlates dersom dette allerede er registrert og det ikke anses å være behov for ny registrering.
 
-Utlendingsdirektoratet fastsetter, i samarbeid med Utenriksdepartementet, nærmere retningslinjer som sikrer nødvendige unntak fra kravet til opptak av fingeravtrykk og ansiktsfoto for utenlandske diplomater mv., jf. [lovens § 5](lov/2008-05-15-35/§5) og [forskriftens § 1-4](forskrift/2009-10-15-1286/§1-4), [§ 1-5](forskrift/2009-10-15-1286/§1-5) og [§ 1-5A](forskrift/2009-10-15-1286/§1-5a).
+Utlendingsdirektoratet fastsetter, i samarbeid med Utenriksdepartementet, nærmere retningslinjer som sikrer nødvendige unntak fra kravet til opptak av fingeravtrykk og ansiktsbilde for utenlandske diplomater mv., jf. [lovens § 5](lov/2008-05-15-35/§5) og [forskriftens § 1-4](forskrift/2009-10-15-1286/§1-4), [§ 1-5](forskrift/2009-10-15-1286/§1-5) og [§ 1-5A](forskrift/2009-10-15-1286/§1-5a).
 
-Utlendingsdirektoratet kan fastsette når fingeravtrykk og ansiktsfoto for øvrig skal tas i henhold til [lovens § 100](lov/2008-05-15-35/§100) første ledd. Utlendingsdirektoratet kan herunder fastsette rutiner for opptak og registrering av ansiktsfoto i identitetskort som benyttes i asylmottak.
+Utlendingsdirektoratet kan fastsette når fingeravtrykk og ansiktsbilde for øvrig skal tas i henhold til [lovens § 100](lov/2008-05-15-35/§100) første ledd. Utlendingsdirektoratet kan herunder fastsette rutiner for opptak og registrering av ansiktsbilde i identitetskort som benyttes i asylmottak.
 
-En utlending som oppholder seg i Norge og som blir innkalt til kontroll eller opptak av ansiktsfoto eller fingeravtrykk etter bestemmelsene ovenfor eller etter andre bestemmelser i loven eller forskriften, har plikt til å møte og medvirke til dette.
+En utlending som oppholder seg i Norge og som blir innkalt til kontroll eller opptak av ansiktsbilde eller fingeravtrykk etter bestemmelsene ovenfor eller etter andre bestemmelser i loven eller forskriften, har plikt til å møte og medvirke til dette.
 
-For behandling av fingeravtrykk og ansiktsfoto i henhold til Eurodac-forordningen, jf. lovens [§ 101](lov/2008-05-15-35/§101), gjelder reglene i [§ 18-5](forskrift/2009-10-15-1286/§18-5) til [§ 18-7](forskrift/2009-10-15-1286/§18-7).
+For behandling av fingeravtrykk og ansiktsbilde i henhold til Eurodac-forordningen, jf. lovens [§ 101](lov/2008-05-15-35/§101), gjelder reglene i [§ 18-5](forskrift/2009-10-15-1286/§18-5) til [§ 18-7](forskrift/2009-10-15-1286/§18-7).
 
-> Endret ved forskrifter [17 des 2013 nr. 1568](forskrift/2013-12-17-1568) (i kraft 1 jan 2014), [11 mars 2021 nr. 736](forskrift/2021-03-11-736) (i kraft 15 april 2021), [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrifter [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027), [16 des 2026 nr. 2883](forskrift/2026-12-16-2883) (i kraft 15 jan 2027).
+> Endret ved forskrifter [17 des 2013 nr. 1568](forskrift/2013-12-17-1568) (i kraft 1 jan 2014), [11 mars 2021 nr. 736](forskrift/2021-03-11-736) (i kraft 15 april 2021), [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027). **Endres** ved forskrift [16 des 2026 nr. 2883](forskrift/2026-12-16-2883) (i kraft 15 jan 2027).
 
-### § 18-2. Registrering av ansiktsfoto og fingeravtrykk i utlendingsregisteret
+### § 18-2. Registrering av ansiktsbilde og fingeravtrykk i utlendingsregisteret
 
-Fingeravtrykk og ansiktsfoto som opptas for lagring etter [§ 18-1](forskrift/2009-10-15-1286/§18-1), skal registreres i et elektronisk register (utlendingsregisteret).
+Fingeravtrykk og ansiktsbilde som opptas for lagring etter [§ 18-1](forskrift/2009-10-15-1286/§18-1), skal registreres i et elektronisk register (utlendingsregisteret).
 
 Utlendingsdirektoratet er behandlingsansvarlig for utlendingsregisteret, og Kripos er databehandler.
 
-> Endret ved [forskrifter 17 des 2009 nr. 1655](forskrift/2009-12-17-1655), [16 mai 2011 nr. 514](forskrift/2011-05-16-514) (i kraft 1 juli 2011, jf. [forskrift 20 juni 2011 nr. 603](forskrift/2011-06-20-603)), [11 mars 2021 nr. 736](forskrift/2021-03-11-736) (i kraft 15 april 2021). **Endres** ved forskrift 10 des 2026 nr. 2729 (i kraft 1 jan 2027).
+> Endret ved [forskrifter 17 des 2009 nr. 1655](forskrift/2009-12-17-1655), [16 mai 2011 nr. 514](forskrift/2011-05-16-514) (i kraft 1 juli 2011, jf. [forskrift 20 juni 2011 nr. 603](forskrift/2011-06-20-603)), [11 mars 2021 nr. 736](forskrift/2021-03-11-736) (i kraft 15 april 2021), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 18-3. Søk i utlendingsregisteret og andre registre
 
@@ -3742,7 +3752,7 @@ Fingeravtrykk fra personer som er gitt norsk statsborgerskap kan ikke utleveres 
 
 > Endret ved forskrift [2 juni 2025 nr. 907](forskrift/2025-06-02-907).
 
-### § 18-4. Sletting av fingeravtrykk og ansiktsfoto
+### § 18-4. Sletting av fingeravtrykk og ansiktsbilde
 
 Fingeravtrykk opptatt etter forskriftens [§ 18-1](forskrift/2009-10-15-1286/§18-1) skal slettes 20 år etter siste registrering av fingeravtrykkene i utlendingsregisteret.
 
@@ -3752,15 +3762,15 @@ Fingeravtrykk av en utlending som er utvist fra riket med tidsbegrenset innreise
 
 I tilfeller hvor grunnleggende nasjonale interesser gjør seg gjeldende, gjelder [§ 19A-6](forskrift/2009-10-15-1286/§19A-6).
 
-Ansiktsfoto skal slettes når fortsatt lagring ikke lenger er nødvendig ut fra formålet opplysningene er innhentet for, jf. [personvernforordningen artikkel 5 nr. 1 bokstav e](lov/2018-06-15-38/gdpr/a5/nummer/1/bokstav/e).
+Ansiktsbilde skal slettes når fortsatt lagring ikke lenger er nødvendig ut fra formålet opplysningene er innhentet for, jf. [personvernforordningen artikkel 5 nr. 1 bokstav e](lov/2018-06-15-38/gdpr/a5/nummer/1/bokstav/e).
 
 Sletting skal skje i samsvar med [arkivloven](lov/2025-06-20-96).
 
-> Endret ved forskrifter [9 des 2010 nr. 1644](forskrift/2010-12-09-1644) (i kraft 1 jan 2011), [20 des 2013 nr. 1683](forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [11 mars 2021 nr. 736](forskrift/2021-03-11-736) (i kraft 15 april 2021), [25 april 2025 nr. 699](forskrift/2025-04-25-699) (i kraft 2 juni 2025), [2 juni 2025 nr. 907](forskrift/2025-06-02-907). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Endret ved forskrifter [9 des 2010 nr. 1644](forskrift/2010-12-09-1644) (i kraft 1 jan 2011), [20 des 2013 nr. 1683](forskrift/2013-12-20-1683) (i kraft 1 jan 2014), [11 mars 2021 nr. 736](forskrift/2021-03-11-736) (i kraft 15 april 2021), [25 april 2025 nr. 699](forskrift/2025-04-25-699) (i kraft 2 juni 2025), [2 juni 2025 nr. 907](forskrift/2025-06-02-907), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
-### Lovens § 100a. Innhenting og lagring av biometriske opplysninger (ansiktsfoto og fingeravtrykk) i standardisert oppholdskort, innsyn, retting og sletting
+### Lovens § 100a. Innhenting og lagring av biometriske opplysninger (ansiktsbilde og fingeravtrykk) i standardisert oppholdskort, innsyn, retting og sletting
 
-> Tilføyd ved forskrift [11 mai 2012 nr. 418](forskrift/2012-05-11-418) (i kraft 20 mai 2012), endret ved forskrift [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [11 mai 2012 nr. 418](forskrift/2012-05-11-418) (i kraft 20 mai 2012), endret ved forskrifter [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00), [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 18-4a. Standardisert oppholdskort, grenseboerbevis mv.
 
@@ -3790,11 +3800,11 @@ Den kontrollerende myndighet etter Eurodac-forordningen artikkel 6 nr. 1 ligger 
 
 > Opphevet ved [forskrift 30 juni 2015 nr. 813](forskrift/2015-06-30-813) (i kraft 20 juli 2015), tilføyd ved forskrift [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00).
 
-### § 18-7. Den registrertes klageadgang etter Eurodac-forordningen
+### § 18-7. Opptak av biometriske opplysninger etter Eurodac-forordningen
 
-Den registrerte kan påklage avgjørelse om innsyn, retting, sletting eller erstatning. Klage fremsettes for den behandlingsansvarlige, jf. [§ 18-5](forskrift/2009-10-15-1286/§18-5), som forbereder og oversender klagen til departementet for avgjørelse.
+Opptak av ansiktsbilde eller fingeravtrykk etter Eurodac-forordningen kan besluttes og utføres av Utlendingsdirektoratet, politiet eller norsk utenrikstjeneste. Utlendingsnemnda kan beslutte opptak av ansiktsbilde eller fingeravtrykk. En ekstern tjenesteyter kan etter avtale med utenrikstjenesten utføre opptak av ansiktsbilde eller fingeravtrykk.
 
-> Opphevet ved [forskrift 30 juni 2015 nr. 813](forskrift/2015-06-30-813) (i kraft 20 juli 2015), tilføyd ved forskrift [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00). **Endres** ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
+> Opphevet ved [forskrift 30 juni 2015 nr. 813](forskrift/2015-06-30-813) (i kraft 20 juli 2015), tilføyd ved forskrift [12 juni 2026 nr. 1060](forskrift/2026-06-12-1060) (i kraft 12 juni 2026 kl. 15.00), endret ved forskrift [10 des 2026 nr. 2729](forskrift/2026-12-10-2729) (i kraft 1 jan 2027).
 
 ### § 18-8. (Opphevet)
 
