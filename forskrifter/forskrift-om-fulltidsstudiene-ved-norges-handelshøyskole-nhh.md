@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2024-08-01"
-last_change_in_force: "2026-08-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "11173aaffd74c731b7d2e25074ac720ccf8aa42dce04faac75064f173aa36d4c"
+xml_hash: "f497913a6344d04ef578bc52735bbf3dfd586aa3d5f8c7df5f8bc58ea8aa7335"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -26,13 +26,11 @@ eu_basis: []
 
 ### § 1-1. Virkeområde
 
-(1) Bestemmelsene i denne forskriften gjelder fulltidsstudiene ved Norges Handelshøyskole (NHH) og vurderinger i tilknytning til disse.
+(1) Bestemmelsene i denne forskriften gjelder fulltidsstudiene på bachelor- og masternivå ved Norges Handelshøyskole (NHH) og vurderinger i tilknytning til disse.
 
-(2) Fulltidsstudiene inkluderer våre bachelorstudier (Bachelor i økonomi og administrasjon og Bachelor in Business, Economics and Data Science) samt våre masterstudier (Master i økonomi og administrasjon og Master i regnskap og revisjon).
+(2) Bestemmelsene i denne forskriften vil så langt de passer, også gjelde for utvekslingsstudenter og dobbeltgradsstudenter fra utenlandske institusjoner som NHH har avtale med, for vurderinger under opplæringsdelen av ph.d.-programmet og for gjennomføringen av autorisasjonsprøven i oversettelse.
 
-(3) Bestemmelsene i denne forskriften vil så langt de passer, også gjelde for utvekslingsstudenter og dobbeltgradsstudenter fra utenlandske institusjoner som NHH har avtale med, for vurderinger under opplæringsdelen av ph.d.-programmet og for gjennomføringen av autorisasjonsprøven i oversettelse.
-
-> **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
 ### § 1-2. Utfyllende bestemmelser
 
@@ -72,7 +70,7 @@ Antall studieplasser fastsettes av styret i medhold av [lov om universiteter og 
 
 ### § 2-2. Opptak til studiene
 
-(1) Opptak til den femårige siviløkonomutdanningen skjer i henhold til opptaksforskriften, og ivaretas av Samordna opptak. Søknader til vårt engelskspråklige bachelorstudium (Bachelor in Business, Economics and Data Science), som er basert på et ikke-nordisk vitnemål, behandles lokalt.
+(1) Opptak til grunnstudiene skjer i henhold til [opptaksforskriften](forskrift/2025-09-11-1850), og ivaretas av Samordna opptak. Søknader til vårt engelskspråklige bachelorstudium (Bachelor in Business, Economics and Data Science), som er basert på et ikke-nordisk vitnemål, behandles lokalt.
 
 (2) Opptak av eksterne søkere til våre masterstudier skjer i henhold til [universitets- og høyskoleforskriften § 2-6](forskrift/2024-06-28-1392/§2-6), og ivaretas lokalt.
 
@@ -84,27 +82,27 @@ Antall studieplasser fastsettes av styret i medhold av [lov om universiteter og 
 
 (6) Tildelt studieplass kan reserveres i inntil to år som følge av tjeneste etter [forsvarsloven § 17](lov/2016-08-12-77/§17) eller tilsvarende tjeneste for EU/EØS-statsborgere, svangerskap, fødsel, adopsjon og andre tungtveiende grunner. Søker må takke ja til tilbudet og søke Studieadministrativ avdeling om reservert studieplass innen gitte frister.
 
-> Endret ved forskrifter [17 juni 2025 nr. 1065](forskrift/2025-06-17-1065) (i kraft 1 aug 2025), [16 juni 2026 nr. 1096](forskrift/2026-06-16-1096) (i kraft 1 aug 2026). **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+> Endret ved forskrifter [17 juni 2025 nr. 1065](forskrift/2025-06-17-1065) (i kraft 1 aug 2025), [16 juni 2026 nr. 1096](forskrift/2026-06-16-1096) (i kraft 1 aug 2026), [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
-### § 2-3. Rett til direkte overgang til masterstudiet
+### § 2-3. Rett til direkte overgang til masterstudium
 
-(1) Fullført bachelorgrad fra NHH gir rett til direkte overgang til våre masterstudier. I særlige tilfeller kan Studieadministrativ avdeling innvilge student som gjenstår med ett emne (7,5 studiepoeng) overgang til masterstudiet. Det gjenstående emnet kan ikke være et metodeemne (kode MET) og årsaken må være en uforutsett hendelse eller stryk i ett av emnene fra studentens siste semester.
+(1) En fullført bachelorgrad fra NHH gir rett til direkte overgang til ett av våre masterstudier, forutsatt at aktuelle kvalifikasjonskrav er oppfylt. Studieadministrativ avdeling kan i særlige tilfeller innvilge student, som gjenstår med ett emne (7,5 studiepoeng), overgang til masterstudiet. Det gjenstående emnet kan ikke være et metodeemne og årsaken må være en uforutsett hendelse eller stryk i ett av emnene fra studentens siste semester.
 
 (2) Rett til direkte overgang etter første ledd gjelder i inntil to år etter fullføring av bachelorgraden. Studenten må innen fastsatte frister søke om overgang eller opphold.
 
-> **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
 ### § 2-4. Studierett
 
-(1) Den som innen fastsatte frister har akseptert tilbud om studieplass, gjennomført semesterregistrering, inkludert stadfesting av utdanningsplan, og betalt semesteravgift til Sammen – Studentsamskipnaden på Vestlandet, oppnår studierett i det som er angitt som normert tid i aktuell studieplan. En student kan ikke ha studierett til mer enn ett studieprogram ved NHH samtidig, jf. [§ 2-7 (2)](forskrift/2024-06-18-1108/§2-7/ledd/2).
+(1) Den som innen fastsatte frister har akseptert tilbud om studieplass, gjennomført semesterregistrering, inkludert stadfesting av utdanningsplan, og betalt semesteravgift til Sammen – Studentsamskipnaden på Vestlandet, oppnår studierett i det som er angitt som normert tid i aktuell studieplan. Statsborgere fra land utenfor EØS og Sveits må i tillegg ha betalt eventuell studieavgift (egenbetaling) etter [universitets- og høyskoleloven § 2-6](lov/2024-03-08-9/§2-6). En student kan ikke ha studierett til mer enn ett studieprogram ved NHH samtidig, jf. [§ 2-7 (2)](forskrift/2024-06-18-1108/§2-7/ledd/2)
 
-(2) For å opprettholde studieretten gjennom studiet, må studenten hvert semester gjenta semesterregistreringen, inkludert stadfesting av utdanningsplanen, og betale semesteravgift innen fastsatt frist.
+(2) For å opprettholde studieretten gjennom studiet, må studenten hvert semester gjenta semesterregistreringen, inkludert stadfesting av utdanningsplanen, og betale semesteravgift innen fastsatt frist. Statsborgere fra land utenfor EØS og Sveits må i tillegg ha betalt eventuell studieavgift (egenbetaling) etter [universitets- og høyskoleloven § 2-6](lov/2024-03-08-9/§2-6).
 
 (3) Studierett gir studenten rett og plikt til undervisning, veiledning og vurdering, samt tilgang til læringsplattform og øvrige digitale tjenester NHH tilbyr, samt tilgang til bibliotek, lesesaler, grupperom og annen infrastruktur på campus.
 
 (4) En student i fullføringstid etter [§ 2-6](forskrift/2024-06-18-1108/§2-6) har studierett med de begrensninger som følger av [§ 2-6, andre](forskrift/2024-06-18-1108/§2-6/ledd/2) og [tredje ledd](forskrift/2024-06-18-1108/§2-6/ledd/3).
 
-> **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
 ### § 2-5. Progresjonsoppfølgning
 
@@ -124,7 +122,9 @@ Antall studieplasser fastsettes av styret i medhold av [lov om universiteter og 
 
 (4) Student som får innvilget særskilt forlengelse etter tredje ledd, har ikke anledning til å kontinuere tidligere beståtte emner. Vedkommende har kun anledning til å fullføre påbegynt studium, og uavhengig av angitt utløpstid vil denne avgrensede studieretten opphøre når studenten har oppnådd aktuell grad.
 
-> **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+(5) MRR-student som har særskilt forlenget studierett etter tredje ledd og som i ett eller flere emner ikke har oppnådd karakterkravet for å bli statsautorisert revisor, kan gis anledning til gjentak av slike emner. Det er en forutsetning at studenten har gjenstående forsøk etter [§ 4-8](forskrift/2024-06-18-1108/§4-8), og at det gjennomføres vurdering i aktuelt emne. Søknad avgjøres av seksjon for eksamen.
+
+> Endret ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
 ### § 2-7. Automatisk tap av studierett
 
@@ -141,12 +141,12 @@ Antall studieplasser fastsettes av styret i medhold av [lov om universiteter og 
 3. ved utløpet av et semester har et etterslep på 60 studiepoeng eller mer, jf. [§ 2-5](forskrift/2024-06-18-1108/§2-5)
 4. har brukt opp sine forsøk på vurdering etter [§ 4-8](forskrift/2024-06-18-1108/§4-8)
 5. i forbindelse med kontroll ikke legger frem originaldokumentene som ligger til grunn for opptak eller for utstedelse av vitnemål
-6. er utestengt pga. fusk, forsøk på fusk eller medvirkning til fusk
-7. ikke har betalt krav om eventuell studieavgift (egenbetaling) etter [uh-loven § 2-6](lov/2024-03-08-9/§2-6).
+6. ikke har betalt krav om eventuell studieavgift (egenbetaling) etter [universitets- og høyskoleloven § 2-6](lov/2024-03-08-9/§2-6).
+7. er utestengt pga. fusk, forsøk på fusk eller medvirkning til fusk
 
-(2) Vedtak om tap av studierett etter bokstavene a) til e) fattes av Prorektor for utdanning. Vedtak om tap av studierett etter bokstav f) fattes av Nemnd for studentsaker etter innstilling fra Studieadministrativ avdeling.
+(2) Vedtak om tap av studierett etter første ledd bokstavene a) til f) fattes av Prorektor for utdanning. Vedtak om tap av studierett etter bokstav g) fattes av Nemnd for studentsaker etter innstilling fra Studieadministrativ avdeling.
 
-> Endret ved forskrifter [17 juni 2025 nr. 1065](forskrift/2025-06-17-1065) (i kraft 1 aug 2025), [16 juni 2026 nr. 1096](forskrift/2026-06-16-1096) (i kraft 1 aug 2026). **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+> Endret ved forskrifter [17 juni 2025 nr. 1065](forskrift/2025-06-17-1065) (i kraft 1 aug 2025), [16 juni 2026 nr. 1096](forskrift/2026-06-16-1096) (i kraft 1 aug 2026), [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
 ### § 2-9. Poststudierett
 
@@ -204,7 +204,7 @@ Antall studieplasser fastsettes av styret i medhold av [lov om universiteter og 
 
 ### § 3-3. Innpass
 
-(1) En student med studierett kan søke om å få innpasset emne studenten har avlagt tidligere, jf. [universitets- og høyskoleloven § 9-1](lov/2024-03-08-9/§9-1). Søknad må sendes Studieadministrativ avdeling innen fastsatte frister. For å få innpass må det aktuelle emnet tilsvarer et emne NHH tilbyr. Det omsøkte emnet må minst ha samme omfang målt i studiepoeng, minst være på samme nivå (bachelor/master) og ha tilsvarende innhold/læringsutbytte (bredde/dybde) som NHH-emnet. Et bestått NHH-emne kan ikke erstattes ved innpass.
+(1) En student med studierett kan søke om å få innpasset emne studenten har avlagt tidligere, jf. [universitets- og høyskoleloven § 9-1](lov/2024-03-08-9/§9-1). Søknad må sendes Studieadministrativ avdeling innen fastsatte frister. For å få innpass må det aktuelle emnet tilsvare et emne NHH tilbyr. Det omsøkte emnet må minst ha samme omfang målt i studiepoeng, minst være på samme nivå (bachelor/master) og ha tilsvarende innhold/læringsutbytte (bredde/dybde) som NHH-emnet. Et bestått NHH-emne kan ikke erstattes ved innpass.
 
 (2) Det generelle kravet om tilknytning i [§ 6-1](forskrift/2024-06-18-1108/§6-1) og det spesielle kravet i relasjon til utstedelse av en ny grad i [§ 6-2](forskrift/2024-06-18-1108/§6-2) vil kunne begrense mulighetene etter første ledd.
 
@@ -212,7 +212,7 @@ Antall studieplasser fastsettes av styret i medhold av [lov om universiteter og 
 
 (4) Student som har fått innpass for et emne, kan likevel velge å ta emnet ved NHH. Vedtaket om innpass faller da bort.
 
-> **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
 ### § 3-4. Permisjon
 
@@ -246,17 +246,23 @@ Antall studieplasser fastsettes av styret i medhold av [lov om universiteter og 
 
 (1) En student plikter å gjøre seg kjent med og overholde fastsatte frister for innleveringer som inngår i emner ved NHH. Fastsatte frister knyttet til en vurderingsordning er absolutte. Øvrige frister knyttet til gjennomføringen av emnet er absolutte, med mindre den emneansvarlige opplyser noe annet.
 
-(2) Ved vurdering (eksamen) er det ikke mulig å supplere eller erstatte en innlevert besvarelse etter innleveringsfristen. Uavhengig av fastsatt frist for innlevering, kan en innlevert masteroppgave ikke suppleres eller erstattes i ettertid.
+(2) Ved hjemmeeksamen er det ikke mulig å erstatte, supplere eller på annen måte endre en innlevert besvarelse etter innleveringsfristen. Uavhengig av innleveringsfrist, er det under skoleeksamen, ikke mulig å erstatte, supplere eller på annen måte endre en innlevert besvarelse. Det samme gjelder en innlevert masteroppgave.
 
-> **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
 ### § 4-4. Vurderingsformer, vurderingsordninger og vurderingsuttrykk
 
-(1) Vurderingsordningen i et emne kan bestå av én vurderingsform alene eller en kombinasjon av flere vurderingsformer (deler). Det kan stilles særskilte krav til gjennomføringen av en vurderingsordning. Det skal være oppgitt i emnebeskrivelsen hvilken vurderingsordning som benyttes, jf. [§ 3-1](forskrift/2024-06-18-1108/§3-1), femte ledd. Benyttes det flere vurderingsformer i kombinasjon skal også vektingen mellom delene være angitt. Bestått resultat forutsetter at samtlige deler er bestått.
+(1) Det skal være oppgitt i emnebeskrivelsen hvilken vurderingsordning som benyttes, jf. [§ 3-1, femte ledd](forskrift/2024-06-18-1108/§3-1/ledd/5).
 
-(2) Etter [universitets- og høyskoleloven § 11-7](lov/2024-03-08-9/§11-7) skal vurderingsuttrykket ved eksamen, prøve, bedømmelse av oppgave, eller annen vurdering være bestått / ikke bestått eller en gradert skala med fem trinn fra A til E for bestått og F for ikke bestått. De to vurderingsuttrykkene kan ikke kombineres i samme emne. Ved behov for konvertering tilsvarer bokstavkarakterene følgende tallverdier: A = 5, B = 4, C = 3, D = 2 og E = 1.
+(2) Vurderingsordningen i et emne kan bestå av én vurderingsform alene eller en kombinasjon av flere vurderingsformer (deler). Det kan stilles særskilte krav til gjennomføringen av en vurderingsordning. Benyttes det flere vurderingsformer i kombinasjon skal også vektingen mellom delene være angitt.
 
-> **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+(3) En vurderingsordning etter første ledd kan avsluttes med en justerende muntlig, som gjennomføres i tråd med fastsatt rutine. I en vurderingsordning med justerende muntlig skal ikke delene vektes som angitt i andre ledd.
+
+(4) Bestått resultat forutsetter at samtlige deler av vurderingsordningen, jf. andre og tredje ledd, er bestått.
+
+(5) Etter [universitets- og høyskoleloven § 11-7](lov/2024-03-08-9/§11-7) skal vurderingsuttrykket ved eksamen, prøve, bedømmelse av oppgave, eller annen vurdering være bestått / ikke bestått eller en gradert skala med fem trinn fra A til E for bestått og F for ikke bestått. De to vurderingsuttrykkene kan ikke kombineres i samme emne. Ved behov for konvertering tilsvarer bokstavkarakterene følgende tallverdier: A = 5, B = 4, C = 3, D = 2 og E = 1.
+
+> Endret ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
 ### § 4-5. Semester for vurdering
 
@@ -308,9 +314,9 @@ Antall studieplasser fastsettes av styret i medhold av [lov om universiteter og 
 
 ### § 4-9. Særlige sensurfrister
 
-Med hjemmel i [universitets- og høyskoleloven § 11-7, fjerde ledd](lov/2024-03-08-9/§11-7/ledd/4), fastsettes en særskilt sensurfrist på 30 virkedager på masteroppgave, avhandlinger eller lignende skriftlige arbeider med et omfang på minimum 10 studiepoeng.
+Med hjemmel i [universitets- og høyskoleloven § 11-7, fjerde ledd](lov/2024-03-08-9/§11-7/ledd/4), fastsettes en særskilt sensurfrist på 30 virkedager på masteroppgave, avhandlinger eller lignende skriftlige arbeider med et omfang på minimum 10 studiepoeng. Denne særlige sensurfristen løper fra fastsatt frist for innlevering.
 
-> Endret ved forskrift [16 juni 2026 nr. 1096](forskrift/2026-06-16-1096) (i kraft 1 aug 2026). **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 juni 2026 nr. 1096](forskrift/2026-06-16-1096) (i kraft 1 aug 2026), [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
 ### § 4-10. Plagiatkontroll
 
@@ -370,17 +376,17 @@ Etter [universitets- og høyskoleloven § 11-12, andre ledd](lov/2024-03-08-9/§
 
 ### § 6-3. Masteroppgaven – det selvstendige arbeidet
 
-(1) Masteroppgaven må være gjennomført som en del av masterstudiet ved NHH. Unntatt fra dette kravet er grader som gis i samarbeid med andre norske eller utenlandske institusjoner.
+(1) Det selvstendige arbeidet (masteroppgaven) må være innlevert og sensurert ved NHH som en del av et masterstudium ved NHH. Den endelige karakteren på det selvstendige arbeidet fastsettes etter en justerende muntlig, jf. [§ 4-4](forskrift/2024-06-18-1108/§4-4).
 
-(2) Unntak for hovedregelen i første ledd kan også gjøres for student som gjennomfører masterstudiet i regnskap og revisjon som en ett-årig påbygning til annen mastergradsutdanning.
+(2) Hvis det selvstendige arbeidet (masteroppgaven) inngår i en grad som gis i samarbeid med andre norske eller utenlandske institusjoner kan innlevering og sensur skje ved aktuell institusjon.
 
-> **Endres** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+(3) Unntak fra hovedregelen i første ledd kan også gjøres for student som gjennomfører masterstudiet i regnskap og revisjon som en ett-årig påbygning til annen mastergradsutdanning.
 
-### § 6-4. Siviløkonom – tilleggsbetegnelse til master i økonomi og administrasjon
+> Endret ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
-Studenter som ved opptak til masterstudiet i økonomi og administrasjon tilfredsstiller kravene til fagkombinasjon fastsatt av Universitets- og høgskolerådet, får den beskyttede tittelen siviløkonom som tilleggsbetegnelse på vitnemålet ved fullført masterstudium i økonomi og administrasjon.
+### § 6-4. (Opphevet)
 
-> **Oppheves** ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
+> Opphevet ved forskrift [15 des 2026 nr. 2867](forskrift/2026-12-15-2867) (i kraft 1 jan 2027).
 
 ## Kapittel 7. Vitnemål og karakterutskrift
 
