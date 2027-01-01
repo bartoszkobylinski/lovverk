@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2026-08-01"
-last_change_in_force: "2026-10-23"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-09-22"
-xml_hash: "27265a5c191e44fb29de0c32c6c0cb3efe8048615043c08c6b3b1d62a04486ff"
+xml_hash: "e42bc14a18cd2dfac529375af6df3f72fe11acd35d533a5de40a6f9adcec0357"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-28T10:21:45.190128+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -83,15 +83,15 @@ Kommuner som ikke har kommunale ordinære barnehager, skal gi grunntilskudd ut f
 
 |  | *Grunntilskuddssats, inklusive administrasjonspåslag* |
 | --- | --- |
-| Ordinære barnehager, barn fra null år til to år | 310 400 |
-| Ordinære barnehager, barn fra tre år til seks år | 164 500 |
+| Ordinære barnehager, barn fra null år til to år | 311 400 |
+| Ordinære barnehager, barn fra tre år til seks år | 165 600 |
 
 Kommuner som ligger i sentralitetssone 5 eller sentralitetssone 6 som ikke har kommunale ordinære barnehager, skal gi grunntilskudd ut fra følgende satser:
 
 |  | *Grunntilskuddssats, inklusive administrasjonspåslag* |
 | --- | --- |
-| Ordinære barnehager, barn fra null år til to år | 315 900 |
-| Ordinære barnehager, barn fra tre år til seks år | 170 100 |
+| Ordinære barnehager, barn fra null år til to år | 316 900 |
+| Ordinære barnehager, barn fra tre år til seks år | 171 100 |
 
 Med sentralitetssone 5 og sentralitetssone 6 menes kommuner som grupperes i nest-minst sentrale kommuner (klasse 5) eller minst sentrale kommuner (klasse 6) i den siste versjonen av sentralitetsindeksen som utarbeides av Statistisk sentralbyrå.
 
@@ -104,7 +104,7 @@ Kommuner i innsatssonen i Finnmark og Nord-Troms som ikke har kommunale ordinær
 
 Med kommuner i innsatssonen i Finnmark og Nord-Troms menes alle kommuner i Finnmark samt sju kommuner i Nord-Troms (Kåfjord, Skjervøy, Nordreisa, Kvænangen, Karlsøy, Lyngen og Storfjord).
 
-> Endret ved forskrift [23 okt 2026 nr. 2127](forskrift/2026-10-23-2127).
+> Endret ved forskrifter [23 okt 2026 nr. 2127](forskrift/2026-10-23-2127), [16 des 2026 nr. 3104](forskrift/2026-12-16-3104) (i kraft 1 jan 2027).
 
 ### § 8. Kommunale satsinger
 
@@ -190,31 +190,31 @@ Kommuner som ikke har kommunale familiebarnehager, skal gi grunntilskudd inklusi
 | Sone IVa | 233 800 | 184 400 |
 | Sone V | 218 000 | 171 800 |
 
+Kommuner som ikke har kommunale familiebarnehager, skal gi grunntilskudd inklusive administrasjonspåslag til private familiebarnehager etter følgende satser:
+
+| *Arbeidsgiveravgiftsone* | *Sats for heltidsplass for barn fra null år til to år* | *Sats for heltidsplass for barn fra tre år til seks år* |
+| --- | --- | --- |
+| Sone I | 247 200 | 195 300 |
+| Sone Ia | 247 200 | 195 300 |
+| Sone II | 240 200 | 189 700 |
+| Sone III | 231 800 | 183 000 |
+| Sone IV | 229 200 | 180 900 |
+| Sone IVa | 234 800 | 185 400 |
+| Sone V | 219 000 | 172 800 |
+
 Kommuner som ligger i sentralitetssone 5 eller 6, jf. [§ 7 andre ledd](forskrift/2026-03-23-454/§7/ledd/2), som ikke har kommunale familiebarnehager, skal gi grunntilskudd inklusive administrasjonspåslag til private familiebarnehager etter følgende satser:
 
 | *Arbeidsgiveravgiftsone* | *Sats for heltidsplass for barn fra null år til to år* | *Sats for heltidsplass for barn fra tre år til seks år* |
 | --- | --- | --- |
-| Sone I | 251 700 | 199 800 |
-| Sone Ia | 251 700 | 199 800 |
-| Sone II | 244 700 | 194 200 |
-| Sone III | 236 300 | 187 500 |
-| Sone IV | 233 700 | 185 400 |
-| Sone IVa | 239 300 | 189 900 |
-| Sone V | 223 500 | 177 300 |
+| Sone I | 252 700 | 200 800 |
+| Sone Ia | 252 700 | 200 800 |
+| Sone II | 245 700 | 195 200 |
+| Sone III | 237 300 | 188 500 |
+| Sone IV | 234 700 | 186 400 |
+| Sone IVa | 240 300 | 190 900 |
+| Sone V | 224 500 | 178 300 |
 
-Kommuner i innsatssonen i Finnmark og Nord-Troms, jf. [§ 7 tredje ledd](forskrift/2026-03-23-454/§7/ledd/3), som ikke har kommunale familiebarnehager, skal gi grunntilskudd inklusive administrasjonspåslag til private familiebarnehager etter følgende satser:
-
-| *Arbeidsgiveravgiftsone* | *Sats for heltidsplass for barn fra null år til to år* | *Sats for heltidsplass for barn fra tre år til seks år* |
-| --- | --- | --- |
-| Sone I | 259 400 | 199 800 |
-| Sone Ia | 259 400 | 199 800 |
-| Sone II | 252 400 | 194 200 |
-| Sone III | 244 000 | 187 500 |
-| Sone IV | 241 400 | 185 400 |
-| Sone IVa | 247 000 | 189 900 |
-| Sone V | 231 200 | 177 300 |
-
-> Endret ved forskrift [23 okt 2026 nr. 2127](forskrift/2026-10-23-2127).
+> Endret ved forskrifter [23 okt 2026 nr. 2127](forskrift/2026-10-23-2127), [16 des 2026 nr. 3104](forskrift/2026-12-16-3104) (i kraft 1 jan 2027).
 
 ### § 18. Tilskudd til åpne barnehager
 
@@ -350,7 +350,6 @@ Søknader om ekstra pensjonstilskudd som gjelder dekning av pensjonsutgifter for
 | 873885262 | Hem barnehage |
 | 973456636 | Hofmoen barnehage |
 | 873349352 | HOLMENTOPPEN BARNEHAGE |
-| 974102226 | Hvitsten Naturbarnehage SA |
 | 974305658 | Ihle Barnehage |
 | 974157187 | Imi barnehage |
 | 996005364 | JESSHEIM ÅPEN BARNEHAGE |
@@ -442,7 +441,7 @@ Søknader om ekstra pensjonstilskudd som gjelder dekning av pensjonsutgifter for
 | 993481947 | ÅPEN BARNEHAGE FANA KM |
 | 973877070 | Åpen barnehage Haugesund |
 
-> Endret ved forskrift [29 juni 2026 nr. 1440](forskrift/2026-06-29-1440).
+> Endret ved forskrifter [29 juni 2026 nr. 1440](forskrift/2026-06-29-1440), [16 des 2026 nr. 3104](forskrift/2026-12-16-3104) (i kraft 1 jan 2027).
 
 ## Veiledning til de enkelte bestemmelsene i forskrift om finansiering av private barnehager (finansieringsforskriften)
 
