@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2007-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "f42b8d3580a331206bafabfee0c306998da552e30746a1c302f6d4c0f06d3b11"
+xml_hash: "5692a510e7f4b12c489c6a37cea550f9cb0acb97ac35cf8a325ce6fa1917b084"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -271,11 +271,11 @@ Nærmere detaljer om overføringen og håndteringen av opplysninger fastsettes i
 
 ### § 10-1-1. Årsregnskap for utenlandske foretak som driver virksomhet på norsk sokkel, unntatt petroleumsutvinning og rørledningstransport, eller foretak som driver midlertidig virksomhet på land
 
-Bestemmelsene i [§ 10-1-2](forskrift/2006-09-07-1062/§10-1-2) og [§ 10-1-3](forskrift/2006-09-07-1062/§10-1-3) gjelder for regnskapspliktige som nevnt i [regnskapsloven § 1-2](lov/1998-07-17-56/§1-2) første ledd nr. 13 som utøver eller deltar i virksomhet som er skattepliktig etter [lov 13. juni 1975 nr. 35](lov/1975-06-13-35) om skattlegging av undersjøiske petroleumsforekomster mv. med unntak av skattepliktige etter lovens § 3 og § 5. Bestemmelsene i [§ 10-1-2](forskrift/2006-09-07-1062/§10-1-2) og [§ 10-1-3](forskrift/2006-09-07-1062/§10-1-3) gjelder også for regnskapspliktige som nevnt i [regnskapsloven § 1-2](lov/1998-07-17-56/§1-2) første ledd nr. 13 som ikke har varig tilknytning til riket.
+Bestemmelsene i [§ 10-1-2](forskrift/2006-09-07-1062/§10-1-2) og [§ 10-1-3](forskrift/2006-09-07-1062/§10-1-3) gjelder for regnskapspliktige som nevnt i [regnskapsloven § 1-2 første ledd](lov/1998-07-17-56/§1-2/ledd/1) nr. 13 som utøver eller deltar i virksomhet som er skattepliktig etter [skatteloven § 2-3 første ledd bokstav o](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o) med unntak av skattepliktige etter [skatteloven § 20-3](lov/1999-03-26-14/§20-3). Bestemmelsene i [§ 10-1-2](forskrift/2006-09-07-1062/§10-1-2) og [§ 10-1-3](forskrift/2006-09-07-1062/§10-1-3) gjelder også for regnskapspliktige som nevnt i [regnskapsloven § 1-2 første ledd](lov/1998-07-17-56/§1-2/ledd/1) nr. 13 som ikke har varig tilknytning til riket.
 
 Bestemmelsene i [§ 10-1-2](forskrift/2006-09-07-1062/§10-1-2) og [§ 10-1-3](forskrift/2006-09-07-1062/§10-1-3) gjelder uavhengig av om virksomhet som nevnt i første ledd er unntatt fra skatteplikt til Norge i henhold til skatteavtale med annen stat.
 
-> Endret ved [forskrift 21 des 2007 nr. 1768](forskrift/2007-12-21-1768) (i kraft 1 jan 2008). **Endres** ved forskrift [18 des 2026 nr. 3075](forskrift/2026-12-18-3075) (i kraft 1 jan 2027).
+> Endret ved forskrifter [21 des 2007 nr. 1768](forskrift/2007-12-21-1768) (i kraft 1 jan 2008), [18 des 2026 nr. 3075](forskrift/2026-12-18-3075) (i kraft 1 jan 2027).
 
 ### § 10-1-2. Regnskapsplikt mv. for regnskapspliktige nevnt i § 10-1-1
 
