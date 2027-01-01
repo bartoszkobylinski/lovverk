@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2005-07-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "1274ed26999306399f22a5c31809906deefcd700b763179e6de325f4c685a8cb"
+xml_hash: "3c2d936b01fe07e867ef7789ddf79d198aed397dc5f7d96ab483a6eddc98294a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -222,17 +222,17 @@ Gebyret skal betales etter følgende satser:
 
 - Salg:
 
-  - 0,26 kr pr. vareliter for alkoholholdig drikk i gruppe 1
-  - 0,75 kr pr. vareliter for alkoholholdig drikk i gruppe 2
+  - 0,27 kr pr. vareliter for alkoholholdig drikk i gruppe 1
+  - 0,77 kr pr. vareliter for alkoholholdig drikk i gruppe 2
 - Skjenking:
 
-  - 0,63 kr pr. vareliter for alkoholholdig drikk i gruppe 1
-  - 1,62 kr pr. vareliter for alkoholholdig drikk i gruppe 2
-  - 5,35 kr pr. vareliter for alkoholholdig drikk i gruppe 3.
+  - 0,65 kr pr. vareliter for alkoholholdig drikk i gruppe 1
+  - 1,67 kr pr. vareliter for alkoholholdig drikk i gruppe 2
+  - 5,52 kr pr. vareliter for alkoholholdig drikk i gruppe 3.
 
-Bevillingsgebyret utgjør pr. år minimum kr 2130 for salg og kr 6600 for skjenking. Bevillingsmyndigheten kan likevel i særlige tilfeller bestemme at gebyret skal settes lavere. For ambulerende bevilling kan bevillingsmyndigheten kreve et gebyr på inntil kr 470 pr. gang.
+Bevillingsgebyret utgjør pr. år minimum kr 2200 for salg og kr 6800 for skjenking. Bevillingsmyndigheten kan likevel i særlige tilfeller bestemme at gebyret skal settes lavere. For ambulerende bevilling kan bevillingsmyndigheten kreve et gebyr på inntil kr 480 pr. gang.
 
-> Endret ved forskrifter [8 des 2011 nr. 1218](forskrift/2011-12-08-1218) (i kraft 1 jan 2012), [5 des 2012 nr. 1142](forskrift/2012-12-05-1142) (i kraft 1 jan 2013), [26 nov 2013 nr. 1381](forskrift/2013-11-26-1381) (i kraft 1 jan 2014), [8 des 2014 nr. 1547](forskrift/2014-12-08-1547) (i kraft 1 jan 2015), [4 nov 2015 nr. 1294](forskrift/2015-11-04-1294) (i kraft 1 jan 2016), [24 juni 2016 nr. 816](forskrift/2016-06-24-816) (i kraft 1 juli 2016), [23 nov 2016 nr. 1361](forskrift/2016-11-23-1361) (i kraft 1 jan 2017), [21 nov 2017 nr. 1818](forskrift/2017-11-21-1818) (i kraft 1 jan 2018), [20 nov 2018 nr. 1730](forskrift/2018-11-20-1730) (i kraft 1 jan 2019), [29 nov 2019 nr. 1595](forskrift/2019-11-29-1595) (i kraft 1 jan 2020), [26 okt 2020 nr. 2167](forskrift/2020-10-26-2167) (i kraft 1 jan 2021), [25 nov 2021 nr. 3526](forskrift/2021-11-25-3526) (i kraft 1 jan 2022), [31 okt 2022 nr. 1914](forskrift/2022-10-31-1914) (i kraft 1 jan 2023), [3 nov 2023 nr. 1791](forskrift/2023-11-03-1791) (i kraft 1 jan 2024), [26 nov 2024 nr. 2856](forskrift/2024-11-26-2856) (i kraft 1 jan 2025), [28 nov 2025 nr. 2361](forskrift/2025-11-28-2361) (i kraft 1 jan 2026). **Endres** ved forskrift [9 des 2026 nr. 2725](forskrift/2026-12-09-2725) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2011 nr. 1218](forskrift/2011-12-08-1218) (i kraft 1 jan 2012), [5 des 2012 nr. 1142](forskrift/2012-12-05-1142) (i kraft 1 jan 2013), [26 nov 2013 nr. 1381](forskrift/2013-11-26-1381) (i kraft 1 jan 2014), [8 des 2014 nr. 1547](forskrift/2014-12-08-1547) (i kraft 1 jan 2015), [4 nov 2015 nr. 1294](forskrift/2015-11-04-1294) (i kraft 1 jan 2016), [24 juni 2016 nr. 816](forskrift/2016-06-24-816) (i kraft 1 juli 2016), [23 nov 2016 nr. 1361](forskrift/2016-11-23-1361) (i kraft 1 jan 2017), [21 nov 2017 nr. 1818](forskrift/2017-11-21-1818) (i kraft 1 jan 2018), [20 nov 2018 nr. 1730](forskrift/2018-11-20-1730) (i kraft 1 jan 2019), [29 nov 2019 nr. 1595](forskrift/2019-11-29-1595) (i kraft 1 jan 2020), [26 okt 2020 nr. 2167](forskrift/2020-10-26-2167) (i kraft 1 jan 2021), [25 nov 2021 nr. 3526](forskrift/2021-11-25-3526) (i kraft 1 jan 2022), [31 okt 2022 nr. 1914](forskrift/2022-10-31-1914) (i kraft 1 jan 2023), [3 nov 2023 nr. 1791](forskrift/2023-11-03-1791) (i kraft 1 jan 2024), [26 nov 2024 nr. 2856](forskrift/2024-11-26-2856) (i kraft 1 jan 2025), [28 nov 2025 nr. 2361](forskrift/2025-11-28-2361) (i kraft 1 jan 2026), [9 des 2026 nr. 2725](forskrift/2026-12-09-2725) (i kraft 1 jan 2027).
 
 ### § 6-3
 
