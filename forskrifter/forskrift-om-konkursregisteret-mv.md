@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1993-09-01"
-last_change_in_force: "2025-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-11-26"
-xml_hash: "b1611a89c7fd09cccc3ccdeed4014c9ee199a00f2ed6caf4e8bf0d4f64d848c1"
+xml_hash: "d4ccebdc32d14ad584af1433cb90839f874ea61027f6d35c31d8483914eb07d2"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-01T12:17:33.824154+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -26,11 +26,11 @@ eu_basis: []
 
 ### § 1
 
-Det føres et register over sentrale opplysninger om bo tatt under behandling av retten som konkursbo etter [lov 8. juni 1984 nr. 58](lov/1984-06-08-58) om gjeldsforhandling og konkurs og om aksjeselskaper, allmennaksjeselskaper og samvirkeforetak som tvangsavvikles etter konkurslovens regler.
+Det føres et register over sentrale opplysninger om bo tatt under behandling av retten som konkursbo etter [konkursloven](lov/1984-06-08-58) og om aksjeselskaper, allmennaksjeselskaper og samvirkeforetak som tvangsavvikles etter [konkurslovens](lov/1984-06-08-58) regler.
 
 Konkursregisteret føres av Registerenheten i Brønnøysund.
 
-> Endret ved [forskrifter 11 okt 2002 nr. 1094](forskrift/2002-10-11-1094) (i kraft 1 jan 2003), [15 feb 2008 nr. 138](forskrift/2008-02-15-138) (i kraft 1 mars 2008). **Endres** ved forskrift [24 nov 2026 nr. 2474](forskrift/2026-11-24-2474) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 11 okt 2002 nr. 1094](forskrift/2002-10-11-1094) (i kraft 1 jan 2003), [15 feb 2008 nr. 138](forskrift/2008-02-15-138) (i kraft 1 mars 2008), [24 nov 2026 nr. 2474](forskrift/2026-11-24-2474) (i kraft 1 jan 2027).
 
 ### § 2
 
@@ -201,9 +201,9 @@ Opplysningene i Konkursregisteret er, ti år etter avsluttende kjennelse eller u
 
 ### § 12
 
-Dersom boet leveres tilbake til skyldneren i medhold av [konkursloven § 136](lov/1984-06-08-58/§136) eller dersom det oppnås tvangsakkord under konkursbehandlingen etter [konkursloven kapittel XIV](lov/1984-06-08-58/kapxiv), skal opplysningene om konkurskarantene kun gis myndigheter og personer som nevnt i [§ 10](forskrift/1993-08-23-824/§10) tredje ledd. Det samme gjelder dersom karantenetiden er utløpt.
+Dersom boet leveres tilbake til skyldneren i medhold av [konkursloven § 136](lov/1984-06-08-58/§136) eller dersom det oppnås tvangsakkord under konkursbehandlingen etter [konkursloven kapittel XVII](lov/1984-06-08-58/kapXVII), skal opplysningene om konkurskarantene kun gis myndigheter og personer som nevnt i [§ 10 tredje ledd](forskrift/1993-08-23-824/§10/ledd/3). Det samme gjelder dersom karantenetiden er utløpt.
 
-> **Endres** ved forskrift [24 nov 2026 nr. 2474](forskrift/2026-11-24-2474) (i kraft 1 jan 2027).
+> Endret ved forskrift [24 nov 2026 nr. 2474](forskrift/2026-11-24-2474) (i kraft 1 jan 2027).
 
 ### § 13
 
@@ -238,11 +238,11 @@ Det skal være mulig for enhver å søke informasjon etter følgende søkekriter
 
 Opplysninger om konkursbo eller tvangsavviklingsbo som gjelder fysiske personer skal slettes ett år etter avsluttende kjennelse eller utlodning. Opplysninger om konkursbo eller tvangsavviklingsbo som gjelder juridiske personer skal slettes tre år etter avsluttende kjennelse eller utlodning.
 
-Opplysninger om gjeldsforhandlinger etter konkursloven i boet til fysiske personer skal slettes ett år etter gjeldsforhandlingens avslutning, jf. [konkursloven kapittel VII](lov/1984-06-08-58/kapvii). Opplysninger om gjeldsforhandlinger etter konkursloven i boet til juridiske personer skal slettes tre år etter avslutningen.
+Opplysninger om rekonstruksjonsforhandlinger etter [konkursloven](lov/1984-06-08-58) i boet til fysiske personer skal slettes ett år etter rekonstruksjonsforhandlingens avslutning, jf. [konkursloven kapittel IX](lov/1984-06-08-58/kapIX). Opplysninger om rekonstruksjonsforhandlinger etter [konkursloven](lov/1984-06-08-58) i boet til juridiske personer skal slettes tre år etter avslutningen.
 
 Før sletting etter første eller annet ledd skal opplysningene lagres og oppbevares tilgjengelig kun for forskning. Den som mottar opplysninger er underlagt taushetsplikt etter reglene i [forvaltningsloven § 13e](lov/1967-02-10/§13e). Opplysningene skal også være tilgjengelige for den de gjelder.
 
-> Tilføyd ved [forskrift 27 jan 2006 nr. 88](forskrift/2006-01-27-88) (i kraft 1 feb 2006). **Endres** ved forskrift [24 nov 2026 nr. 2474](forskrift/2026-11-24-2474) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 27 jan 2006 nr. 88](forskrift/2006-01-27-88) (i kraft 1 feb 2006), endret ved forskrift [24 nov 2026 nr. 2474](forskrift/2026-11-24-2474) (i kraft 1 jan 2027).
 
 ### § 18
 
@@ -250,19 +250,19 @@ Føreren av Konkursregisteret skal tilby abonnementsordninger for opplysninger s
 
 Om konkursbo og tvangsavviklingsbo kan det abonneres på opplysninger om åpninger, innkalling til skiftesamling, avslutninger, innstillinger, opphevinger og beslutninger om at bobehandlingen skal fortsette.
 
-Om gjeldsforhandlingsbo kan det abonneres på kunngjorte opplysninger om åpning av forhandling om frivillig gjeldsordning, åpning av tvangsakkord, opplysning om akkord etter [konkursloven § 53](lov/1984-06-08-58/§53) annet ledd, og om innstilling etter [konkursloven § 56](lov/1984-06-08-58/§56) annet ledd.
+Om rekonstruksjonsforhandlinger kan det abonneres på kunngjorte opplysninger om åpning av rekonstruksjonsforhandling og opplysning om avslutning av rekonstruksjonsforhandling etter [konkursloven § 56 annet ledd](lov/1984-06-08-58/§56/ledd/2).
 
 Det kan abonneres etter følgende kriterier:
 
 1. alle konkurser,
 2. alle konkurser og tvangsavviklingsbo,
-3. alle konkurser, tvangsavviklingsbo og gjeldsforhandlingsbo,
+3. alle konkurser, tvangsavviklingsbo og rekonstruksjonsforhandlinger,
 4. et geografisk område,
 5. en bestemt næring,
 6. skyldnerens organisasjonsnummer eller fødselsnummer,
 7. et bestemt tidsrom.
 
-> Tilføyd ved [forskrift 27 jan 2006 nr. 88](forskrift/2006-01-27-88) (i kraft 1 feb 2006). **Endres** ved forskrift [24 nov 2026 nr. 2474](forskrift/2026-11-24-2474) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 27 jan 2006 nr. 88](forskrift/2006-01-27-88) (i kraft 1 feb 2006), endret ved forskrift [24 nov 2026 nr. 2474](forskrift/2026-11-24-2474) (i kraft 1 jan 2027).
 
 ### § 19
 
@@ -360,9 +360,9 @@ Føreren av Konkursregisteret sender melding også til skattekontoret i samsvar 
 
 Er skyldneren ikke et norskregistrert utenlandsk foretak, kan insolvensforvalter i slik insolvensbehandling som nevnt i første ledd kreve registrering i slike registre som nevnt i første ledd nr. 3, 6, 7 og 8 på de vilkårene som følger av disse bestemmelsene. Begjæringen fremsettes overfor Konkursregisteret, som videreformidler opplysningene om insolvensåpningen til de aktuelle registrene.
 
-Insolvensforvalter i utenlandsk tvangsakkord eller lignende som omfatter skyldnerens samlede formue, kan kreve at åpningen av insolvensbehandlingen registreres i slike registre som nevnt i [konkursloven § 36](lov/1984-06-08-58/§36) første ledd, på de vilkår som følger av bestemmelsen. Begjæringen fremsettes overfor Konkursregisteret, som videreformidler opplysningene om insolvensåpningen til de aktuelle registrene. Insolvensåpningen registreres i Løsøreregisteret bare dersom skyldneren har et norsk organisasjonsnummer.
+Insolvensforvalter i utenlandsk rekonstruksjonsforhandling eller lignende som omfatter skyldnerens samlede formue, kan kreve at åpningen av insolvensbehandlingen registreres i slike registre som nevnt i [konkursloven § 6 annet](lov/1984-06-08-58/§6/ledd/2) og [tredje ledd](lov/1984-06-08-58/§6/ledd/3), på de vilkår som følger av bestemmelsen. Begjæringen fremsettes overfor Konkursregisteret, som videreformidler opplysningene om insolvensåpningen til de aktuelle registrene. Insolvensåpningen registreres i Løsøreregisteret bare dersom skyldneren har et norsk organisasjonsnummer.
 
-> Tilføyd ved forskrift [21 mai 2021 nr. 1617](forskrift/2021-05-21-1617) (i kraft 1 juli 2021). **Endres** ved forskrift [24 nov 2026 nr. 2474](forskrift/2026-11-24-2474) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [21 mai 2021 nr. 1617](forskrift/2021-05-21-1617) (i kraft 1 juli 2021), endret ved forskrift [24 nov 2026 nr. 2474](forskrift/2026-11-24-2474) (i kraft 1 jan 2027).
 
 ### § 27
 
