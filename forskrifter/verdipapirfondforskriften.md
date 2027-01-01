@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2012-01-01"
-last_change_in_force: "2025-08-20"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-03-16"
-xml_hash: "f696f920198617c9003360d38b7d983fea941706f1d91eff7eb15a055319c654"
+xml_hash: "b2367465e4847f8302da7d199bd421cf7d89d38b389c76388168ead53cd88bbc"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -44,9 +44,9 @@ eu_basis: []
 
 ### § 1-3. Verdipapirhandellovens og verdipapirforskriftens anvendelse for forvaltningsselskap
 
-(1) For forvaltningsselskap med tillatelse etter [verdipapirfondloven § 2-1](lov/2011-11-25-44/§2-1) annet ledd og tredje ledd nr. 1, gjelder [verdipapirhandelloven § 9-16](lov/2007-06-29-75/§9-16), [§ 9-18](lov/2007-06-29-75/§9-18), [§ 9-19](lov/2007-06-29-75/§9-19), [§ 9-21](lov/2007-06-29-75/§9-21) første ledd, [§ 9-38](lov/2007-06-29-75/§9-38) til [§ 9-43](lov/2007-06-29-75/§9-43) og [§ 9-45](lov/2007-06-29-75/§9-45) til [§ 9-49](lov/2007-06-29-75/§9-49), [§ 10-3](lov/2007-06-29-75/§10-3) tredje ledd, [§ 10-4](lov/2007-06-29-75/§10-4), [§ 10-5](lov/2007-06-29-75/§10-5), [§ 10-9](lov/2007-06-29-75/§10-9) til [§ 10-17](lov/2007-06-29-75/§10-17) og [§ 10-22](lov/2007-06-29-75/§10-22) og forskrifter gitt i medhold av disse bestemmelsene så langt de passer.
+(1) For forvaltningsselskap med tillatelse etter [verdipapirfondloven § 2-1 annet ledd](lov/2011-11-25-44/§2-1/ledd/2) og [tredje ledd nr. 1](lov/2011-11-25-44/§2-1/ledd/3/nummer/1), gjelder [verdipapirhandelloven § 9-16](lov/2007-06-29-75/§9-16), [§ 9-18](lov/2007-06-29-75/§9-18), [§ 9-19](lov/2007-06-29-75/§9-19), [§ 9-21 første ledd](lov/2007-06-29-75/§9-21/ledd/1), [§ 9-38](lov/2007-06-29-75/§9-38), [§ 9-41](lov/2007-06-29-75/§9-41), [§ 10-3 tredje ledd](lov/2007-06-29-75/§10-3/ledd/3), [§ 10-4](lov/2007-06-29-75/§10-4), [§ 10-5](lov/2007-06-29-75/§10-5), [§ 10-9](lov/2007-06-29-75/§10-9) til [§ 10-17](lov/2007-06-29-75/§10-17) og [§ 10-22](lov/2007-06-29-75/§10-22) og forskrifter gitt i medhold av disse bestemmelsene så langt de passer.
 
-> Endret ved [forskrifter 16 nov 2018 nr. 1710](forskrift/2018-11-16-1710) (i kraft 1 jan 2019), [6 april 2020 nr. 694](forskrift/2020-04-06-694). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 16 nov 2018 nr. 1710](forskrift/2018-11-16-1710) (i kraft 1 jan 2019), [6 april 2020 nr. 694](forskrift/2020-04-06-694), [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ## Kapittel 2. Forvaltningsselskap
 
@@ -88,15 +88,15 @@ eu_basis: []
 
 (2) Forvaltningsselskap skal ha en ansvarlig kapital som til enhver tid utgjør et beløp i norske kroner som minst svarer til summen av 125 000 euro og et beløp som svarer til 0,02 prosent av forvaltningsselskapets forvaltningskapital ut over 250 millioner euro, begrenset oppad til et beløp i norske kroner tilsvarende 10 millioner euro.
 
-(3) Forvaltningsselskap som ikke har tillatelse til å yte aktiv forvaltning skal beregne sin ansvarlige kapital etter reglene i [forskrift 1. juni 1990 nr. 435](forskrift/1990-06-01-435) om beregning av ansvarlig kapital for forvaltningsselskap, AIF-forvaltere, oppgjørssentraler og pensjonsforetak.
+(3) Forvaltningsselskap skal beregne sin ansvarlige kapital etter reglene i forordning [(EU) nr. 575/2013](eu/32013r0575) annen del.
 
 (4) Forvaltningskapitalen til forvaltningsselskap er den samlede andelsverdien til verdipapirfondene under forvaltning, herunder andelsverdien til verdipapirfond hvor forvaltningen av fondet er utkontraktert til annet foretak.
 
-(5) Forvaltningsselskap skal uten hensyn til størrelsen på kapitalkravet etter første og annet ledd ha en ansvarlig kapital som minst svarer til en fjerdedel av dets faste kostnader i det foregående år. Finanstilsynet kan tilpasse dette kravet dersom det skjer en vesentlig endring i forvaltningsselskapets virksomhet i forhold til det foregående år. Hvis forvaltningsselskapet har drevet virksomhet i mindre enn ett år, skal ansvarlig kapital tilsvare fjerdedelen av faste kostnader fastsatt i budsjettet for inneværende år.
+(5) Forvaltningsselskap skal uten hensyn til størrelsen på kapitalkravet etter første og annet ledd ha en ansvarlig kapital som minst svarer til en fjerdedel av dets faste kostnader i det foregående år, beregnet i samsvar med forordning [(EU) 2019/2033](eu/32019r2033) artikkel 13.
 
 (6) For foretak som ikke oppfyller kravet til ansvarlig kapital, kan Finanstilsynet i særlige tilfeller og for en begrenset tidsperiode samtykke i at et forvaltningsselskap kan ha lavere ansvarlig kapital for å rette opp forholdet eller avslutte virksomheten.
 
-> Endret ved [forskrift 19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019). **Endres** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 19 des 2019 nr. 2111](forskrift/2019-12-19-2111) (i kraft 31 des 2019), [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ### II. Utkontraktering
 
