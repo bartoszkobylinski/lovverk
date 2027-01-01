@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Energidepartementet"
 date_in_force: "2025-09-15"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "0a19d20fbaa4bcc37a3f3b813db212cf49fec39ff7cd7ea6b472774cce28925f"
+xml_hash: "a9a8a77c62f46e16965e306177ca5d9a99c721037774ee05bacdd61a2af81da7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -77,13 +77,13 @@ For å delta i ordning for sikring av strømpris må nettkunden:
 
 Alle vilkårene i bokstav a til f må være oppfylt for å kunne delta i ordningen. For nettkunder som ikke benytter digitalt bestillingsskjema gjelder ikke vilkåret i bokstav b.
 
-Ordning for sikring av strømpris skal gjelde fra registeransvarlig mottar nettkundens bestilling. Unntak fra dette er de første 14 dagene i januar fra og med 2027, hvor avtale om sikring av strømpris vil gjelde fra 1. januar.
+Ordning for sikring av strømpris skal gjelde fra registeransvarlig mottar nettkundens bestilling. Unntak fra dette er bestilling til og med 20. januar, hvor avtale om sikring av strømpris vil gjelde fra 1. januar det aktuelle året.
 
 Nettselskapet skal informere om hvordan nettkunden kan bestille ordning for sikring av strømpris.
 
 Nettselskapet kan åpne for bestilling av ordning for sikring av strømpris etter at referansepris er vedtatt og før referanseprisen trer i kraft.
 
-> **Endres** ved forskrift [15 des 2026 nr. 2868](forskrift/2026-12-15-2868) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 des 2026 nr. 2868](forskrift/2026-12-15-2868) (i kraft 1 jan 2027).
 
 ### § 6. Nærmere om bestillingsskjema
 
@@ -129,9 +129,9 @@ Ved bindingstidens utløp, er ikke lenger nettkundens målepunkt bundet til ordn
 
 ### § 10. Referansepris
 
-Referansepris for perioden 1. oktober 2025 til 31. desember 2026 er 40 øre per kWh, eksklusiv merverdiavgift.
+Referansepris for perioden 1. januar til 31. desember 2027 er 45 øre per kWh, eksklusiv merverdiavgift.
 
-> **Endres** ved forskrift [15 des 2026 nr. 2868](forskrift/2026-12-15-2868) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 des 2026 nr. 2868](forskrift/2026-12-15-2868) (i kraft 1 jan 2027).
 
 ### § 11. Beregning av prissikringsverdi og prissikringsbeløp
 
