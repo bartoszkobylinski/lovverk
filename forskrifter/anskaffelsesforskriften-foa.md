@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-03-24"
-xml_hash: "cfa0958a759d573037bc66b59d48170aa930014a639e1b9a711f405354a42b30"
+xml_hash: "ee9deef76f18f068c758d3174874b94de40584bafab9eb5081670ad32f300496"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-10T19:19:11.230559+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -882,10 +882,10 @@ Oppdragsgiveren kan gjennomføre en anskaffelse uten konkurranse dersom
 3. oppdragsgiveren skal inngå en varekontrakt om tilleggsleveranser med den opprinnelige leverandøren. Tilleggsleveransene skal være beregnet på enten delvis å erstatte leveranser eller installasjoner eller å utvide eksisterende leveranser eller installasjoner. Dette gjelder bare når et skifte av leverandør ville tvinge oppdragsgiveren til å anskaffe varer med tekniske egenskaper som er uforenlige med de opprinnelige leveransene eller installasjonene, eller som ville gjøre drift og vedlikehold uforholdsmessig teknisk vanskelig. Varigheten av den opprinnelige kontrakten og kontrakten om tilleggsleveransene skal normalt ikke overstige tre år;
 4. oppdragsgiveren skal inngå en kontrakt om nye tjenester eller bygge- og anleggsarbeider som er en gjentakelse av lignende tjenester eller bygge- og anleggsarbeider som er utført i forbindelse med en tidligere kontrakt mellom oppdragsgiveren og den samme leverandøren. Dette gjelder bare når den tidligere kontrakten er inngått etter en konkurranse som er kunngjort etter [§ 21-2](forskrift/2016-08-12-974/§21-2) og de nye tjenestene eller bygge- og anleggsarbeidene er i samsvar med det prosjektet som denne kontrakten gjaldt. Oppdragsgiveren skal i anskaffelsesdokumentene for den opprinnelige konkurransen angi omfanget av slike nye tjenester eller bygge- og anleggsarbeider, vilkårene for å inngå en ny kontrakt om disse ytelsene, og at oppdragsgiveren forbeholder seg retten til å inngå kontrakten uten konkurranse. Oppdragsgiveren skal inkludere den anslåtte verdien av de nye tjenestene eller bygge- og anleggsarbeidene i beregningen av verdien av den opprinnelige kontrakten. Oppdragsgiveren kan inngå en slik kontrakt inntil tre år etter at den opprinnelige kontrakten ble inngått;
 5. anskaffelsen gjelder varer som noteres og kjøpes på en varebørs;
-6. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en gjeldsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
+6. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en rekonstruksjonsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
 7. oppdragsgiveren skal inngå en tjenestekontrakt med vinneren av en plan- og designkonkurranse.
 
-> **Endres** ved forskrift [6 des 2026 nr. 2703](forskrift/2026-12-06-2703) (i kraft 1 jan 2027).
+> Endret ved forskrift [6 des 2026 nr. 2703](forskrift/2026-12-06-2703) (i kraft 1 jan 2027).
 
 ### Kapittel 14. Konkurransegrunnlag
 
