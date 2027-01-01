@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: null
-last_change_in_force: "2002-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-19"
-xml_hash: "c9209d47aa700dc01899c86d5fa2dd934c4dff463d3fb78651121c5cf8dccf5c"
+xml_hash: "b07e916353f16281a2d54eca46ee860d12b2695788c7a0d18013168048286672"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -280,11 +280,11 @@ Kommittenten kan naarsomhelst kalde tilbake det opdrag, han har git kommissionæ
 
 ### § 47
 
-Kommer kommittenten eller kommisjonæren under konkurs, faller oppdraget bort. Det samme gjelder når det er nedlagt rådighetsforbud overfor kommittenten etter § 75 i lov om gjeldsforhandling og konkurs.
+Kommer kommittenten eller kommisjonæren under konkurs, faller oppdraget bort. Det samme gjelder når det er nedlagt rådighetsforbud overfor kommittenten etter [§ 75](lov/1984-06-08-58/§75) i lov om rekonstruksjonsforhandling og konkurs.
 
-Når kommittenten går konkurs, gjelder likevel reglene i § 100 annet og fjerde ledd i lov om gjeldsforhandling og konkurs tilsvarende for kommisjonærens adgang til å slutte avtaler for kommittentens regning.
+Når kommittenten går konkurs, gjelder likevel reglene i [§ 100](lov/1984-06-08-58/§100) annet og fjerde ledd i lov om rekonstruksjonsforhandling og konkurs tilsvarende for kommisjonærens adgang til å slutte avtaler for kommittentens regning.
 
-> Endret ved [lov 8 juni 1984 nr. 60](lov/1984-06-08-60). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [8 juni 1984 nr. 60](lov/1984-06-08-60), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 48
 
@@ -352,9 +352,9 @@ Har kommissionæren godset i sin besiddelse, og forføier han uberettiget over d
 
 Ved avtale, som kommissionæren slutter for kommittentens regning, men i eget navn, faar tredjemand fordring kun paa kommissionæren og ikke paa kommittenten. Lovregler om krav mot tidligere salgsledd gjelder likevel tilsvarende for krav mot en kommittent.
 
-Tredjemand kan ikke grunde nogen ret overfor kommissionæren paa, at denne har krav paa at faa eller har faat gods eller penger av kommittenten til opfyldelse av avtalen. Dette gjelder også om det åpnes konkurs eller gjeldsforhandling i kommisjonærens bo.
+Tredjemand kan ikke grunde nogen ret overfor kommissionæren paa, at denne har krav paa at faa eller har faat gods eller penger av kommittenten til opfyldelse av avtalen. Dette gjelder også om det åpnes konkurs eller rekonstruksjonsforhandling i kommisjonærens bo.
 
-> Endret ved [lover 8 juni 1984 nr. 60](lov/1984-06-08-60), [21 juni 2002 nr. 34](lov/2002-06-21-34) (ikr. 1 juli 2002). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved [lover 8 juni 1984 nr. 60](lov/1984-06-08-60), [21 juni 2002 nr. 34](lov/2002-06-21-34) (ikr. 1 juli 2002), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 57
 
