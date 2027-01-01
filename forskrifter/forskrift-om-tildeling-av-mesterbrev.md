@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2000-12-08"
-last_change_in_force: "2023-03-17"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "18e10b8cca53115a13646046c51f10c9b73229ba4f1806cb8d53476fd04d86dc"
+xml_hash: "676bb81d79529008730d878ebedf627d620d34e79efb3340d51a04d293e568bd"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -28,16 +28,14 @@ Mesterbrevnemnda fastsetter i hvilke fag det kan utstedes mesterbrev.
 
 ## § 2.
 
-Vilkår for tildeling av Mesterbrev skal i alminnelighet være at søkeren:
+Vilkår for tildeling av Mesterbrev skal i alminnelighet være at søkeren
 
-1. er myndig og fast bosatt i riket. Vilkåret om å være fast bosatt i riket gjelder ikke for statsborgere i stater som er parter i EØS-avtalen når de er bosatt i en slik stat,
-2. har avlagt svenneprøve/fagprøve i fag under mesterbrevordningen,
-3. har minst 6 års praksis i faget eller minst 2 års praksis i faget etter svenneprøve/fagprøve,
-4. har avlagt eksamen i fagets mesterprøve fastsatt av Mesterbrevnemnda.
+1. er myndig og fast bosatt i riket. Vilkåret om å være fast bosatt i riket gjelder ikke for statsborgere i stater som er parter i [EØS-avtalen](lov/1992-11-27-109/eøsl) når de er bosatt i en slik stat
+2. har avlagt svenneprøve/fagprøve i fag under mesterbrevordningen
+3. har minst 6 års praksis i faget eller minst 2 års praksis i faget etter svenneprøve/fagprøve, jf. [forskrift 13. mars 2002 nr. 407 om vurdering av den praksis som godkjennes ved søknad om mesterbrev](forskrift/2002-03-13-407)
+4. fremlegger godkjent dokumentasjon for fullført opplæring eller utdanning med eksamenskarakteren D eller bedre i alle relevante fag, jf. [forskrift 4. desember 2026 nr. 2872 om dokumentasjon av opplæring eller utdanning i mesterfag (dokumentasjonsforskriften) § 4-1](forskrift/2026-12-04-2872/§4-1) eller [§ 4-2](forskrift/2026-12-04-2872/§4-1). I fag der det bare gis standpunktkarakter kan den legges til grunn. I særskilte tilfeller kan nemnda dispensere fra kravet, også der andre vurderingsskalaer er brukt.
 
-Mesterbrevnemnda kan også godta annen utdanning og praksis, samt likeverdig utdanning fra utlandet.
-
-> **Endres** ved forskrift [4 des 2026 nr. 2873](forskrift/2026-12-04-2873) (i kraft 1 jan 2027).
+> Endret ved forskrift [4 des 2026 nr. 2873](forskrift/2026-12-04-2873) (i kraft 1 jan 2027).
 
 ## § 3.
 
