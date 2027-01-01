@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Kommunal- og distriktsdepartementet"
 date_in_force: "2017-07-01"
-last_change_in_force: "2026-10-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-07-02"
-xml_hash: "fad939f85bf2f65babcab18a1a00c0940d3993b2a294dc254ee088599641d379"
+xml_hash: "606ab69b96ed2faf15aaeb53e97f0abdbccafc34b2ca71a23847dbc291385c43"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -336,7 +336,7 @@ Berørte regionale og statlige myndigheter, skal få mulighet til å uttale seg.
 
 (4) Er personsikkerheten ivaretatt ved et forsvarlig beredskapssystem som er basert på periodisk eller sanntids overvåking, varsling og evakuering, jf. første ledd bokstav a, kan bygninger, konstruksjoner eller anlegg, herunder lektere og floteller, som plasseres på eller i direkte tilknytning til bygge- eller anleggstomt hvor arbeid pågår, plasseres uten krav om søknad og dispensasjon.
 
-> Endret ved forskrifter [25 aug 2022 nr. 1489](forskrift/2022-08-25-1489) (i kraft 1 sep 2022, endringen endret ved forskrift [30 aug 2022 nr. 1510](forskrift/2022-08-30-1510)), [28 feb 2023 nr. 280](forskrift/2023-02-28-280) (i kraft 15 mars 2023).
+> Endret ved forskrifter [25 aug 2022 nr. 1489](forskrift/2022-08-25-1489) (i kraft 1 sep 2022, endring endret ved forskrift [30 aug 2022 nr. 1510](forskrift/2022-08-30-1510)), [28 feb 2023 nr. 280](forskrift/2023-02-28-280) (i kraft 15 mars 2023).
 
 ## Kapittel 8. Opparbeidet uteareal
 
@@ -485,7 +485,7 @@ Byggverk skal prosjekteres, oppføres, driftes og rives på en måte som medfør
 
 Det skal velges produkter uten eller med lavt innhold av helse- eller miljøfarlige stoffer.
 
-> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).
+> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).
 
 ### § 9-3. Forurensning i grunnen
 
@@ -504,7 +504,7 @@ Følgende bestemmelser gjelder når det er fastsatt forskrift i medhold av [natu
 
 (2) Det skal velges produkter som er egnet for ombruk og materialgjenvinning. Byggverk skal prosjekteres og bygges slik at det er tilrettelagt for senere demontering når dette kan gjennomføres innenfor en praktisk og økonomisk forsvarlig ramme.
 
-> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).
+> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).
 
 ### § 9-6. Avfallsplan
 
@@ -517,7 +517,7 @@ Følgende bestemmelser gjelder når det er fastsatt forskrift i medhold av [natu
 
 (2) Tiltak som omfatter flere bygninger, konstruksjoner eller anlegg skal vurderes under ett.
 
-> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).
+> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).
 
 ### § 9-7. Kartlegging av farlig avfall, bygningsfraksjoner som må fjernes og materialer som er egnet for ombruk. Krav til rapportering
 
@@ -550,19 +550,19 @@ Følgende bestemmelser gjelder når det er fastsatt forskrift i medhold av [natu
 6. opprinnelig byggevaredokumentasjon, hvis dette finnes
 7. alle identifiserte materialer eller bygningsfraksjoner egnet for ombruk sammenstilt i en tabell i henhold til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder.
 
-> Endret ved forskrifter [3 mars 2020 nr. 242](forskrift/2020-03-03-242) (i kraft 1 juli 2020), [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).
+> Endret ved forskrifter [3 mars 2020 nr. 242](forskrift/2020-03-03-242) (i kraft 1 juli 2020), [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).
 
 ### § 9-8. Avfallssortering
 
 Minimum 70 vektprosent av avfallet som oppstår i tiltak etter [§ 9-6](forskrift/2017-06-19-840/§9-6) første ledd skal sorteres i rene avfallstyper, og alt avfall skal leveres til godkjent avfallsmottak, ombruk eller direkte til gjenvinning.
 
-> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).
+> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).
 
 ### § 9-9. Sluttrapport for faktisk disponering av avfall
 
 For tiltak etter [§ 9-6](forskrift/2017-06-19-840/§9-6) første ledd skal det utarbeides en sluttrapport som viser faktisk disponering av avfallet, fordelt på ulike avfallstyper og avfallsmengder. Levering til godkjent avfallsmottak, ombruk eller direkte til gjenvinning skal dokumenteres.
 
-> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).
+> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).
 
 ### § 9-10. Utslippskrav til vedovner
 
@@ -1320,7 +1320,7 @@ Overflater i rom, kanaler og lignende skal være rengjort før bygningen tas i b
 
 (2) Rør, utstyr og kanaler som er knyttet til bygningens varmesystem skal isoleres. Isolasjonstykkelsen skal være økonomisk optimal beregnet etter norsk standard eller en likeverdig europeisk standard.
 
-> Endret ved forskrifter [12 des 2017 nr. 2000](forskrift/2017-12-12-2000) (i kraft 1 jan 2018), [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).
+> Endret ved forskrifter [12 des 2017 nr. 2000](forskrift/2017-12-12-2000) (i kraft 1 jan 2018), [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).
 
 ### § 14-4. Krav til løsninger for energiforsyning
 
@@ -1339,7 +1339,7 @@ Overflater i rom, kanaler og lignende skal være rengjort før bygningen tas i b
 1. boenheten oppføres med vannbåren varme, eller
 2. årlig netto energibehov til oppvarming ikke overstiger kravet til passivhus, beregnet etter Norsk Standard NS 3700:2013 Kriterier for passivhus og lavenergibygninger – Boligbygninger.
 
-> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023).
+> Endret ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).
 
 ### § 14-5. Unntak og krav til særskilte tiltak
 
@@ -1720,27 +1720,90 @@ Departementet kan i forskrift fastsette maksimalpris for sikkerhetskontroll av h
 
 ### § 17-1. Klimagassregnskap fra materialer
 
-Ved oppføring og hovedombygging av boligblokk og yrkesbygning skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2018 Metode for klimagassberegninger for bygninger. Klimagassregnskapet skal som minimum inkludere modulene A1–A4, B2 og B4 for bygningselementene angitt i tabell Bygningsdeler. I tillegg skal avfallet fra byggeplassen inngå i klimagassregnskapet.
+(1) For følgende tiltak skal det utarbeides et klimagassregnskap basert på metoden i Norsk Standard NS 3720:2026 Metode for klimagassberegninger for bygninger, som minimum skal inkludere informasjonsmodulene A1–A5, B2 og B4 for bygningsdelene angitt i tabellen Bygningsdeler 1:
 
-Tabell: Bygningsdeler
+1. oppføring og hovedombygging av boligblokk og yrkesbygning
+2. oppføring og hovedombygging av småhus som i byggesaken samlet omfatter minimum 1000 m2 bruttoareal (BTA).
 
-| *Bygningsdel[^\*]* | *Bygningselement* |
+*Tabell: Bygningsdeler 1*
+
+| *Bygningsdel*[^\*] | *Navn* |
 | --- | --- |
-| 215 | Pelefundamentering |
-| 216 | Direkte fundamentering |
-| 22 | Bæresystemer |
-| 23 | Yttervegger |
-| 24 | Innervegger |
+| 21 | Grunn og fundamenter |
+| 22 | Bæresystem |
+| 23 | Yttervegg |
+| 24 | Innervegg |
 | 25 | Dekker |
 | 26 | Yttertak |
+| 28 | Trapper og balkonger |
+| 61 | Prefabrikkerte rom |
 
 \* Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder.
 
-> Tilføyd ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriftens del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2880](forskrift/2026-12-15-2880) (i kraft 1 jan 2027).
+(2) Ved utarbeidelse av klimagassregnskap etter første ledd, skal følgende legges til grunn:
+
+1. Beregningsperiode på 50 år
+2. Basisscenarioet i NS 3720:2026
+3. Ved bruk av generiske, normerte og erfaringsmessige utslippsverdier i modul A1–A3 skal det gis et påslag på 25 %. Påslaget gjelder ikke for brukte byggevarer.
+
+(3) For tiltak som i byggesaken samlet omfatter minimum 5000 m2 bruttoareal (BTA), skal klimagassregnskapet etter første ledd i tillegg inkludere følgende bygningsdeler:
+
+*Tabell: Bygningsdeler 2*
+
+| *Bygningsdel*[^\*] | *Navn* |
+| --- | --- |
+| 31 | Sanitær |
+| 32 | Varme |
+| 33 | Brannslokking |
+| 35 | Varmepumpe- og kuldeinstallasjoner |
+| 36 | Luftbehandling |
+| 37 | Komfortkjøling |
+| 47 | Lokal elkraftproduksjon |
+
+\* Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder.
+
+> Tilføyd ved forskrift [29 mai 2022 nr. 945](forskrift/2022-05-29-945) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel), endret ved forskrift [15 des 2026 nr. 2880](forskrift/2026-12-15-2880) (i kraft 1 jan 2027, se endringsforskriften del II for overgangsregel).
 
 ### § 17-2. Grenseverdier for klimagassutslipp fra materialer
 
-> **Tilføyes** ved forskrift [15 des 2026 nr. 2880](forskrift/2026-12-15-2880) (i kraft 1 jan 2027).
+(1) For bygningskategoriene i tabellen Grenseverdier skal klimagassutslipp ikke overstige angitte grenseverdier. Dette gjelder for informasjonsmodulene A1-A4, A5.3, B2 og B4. Kravet til grenseverdier gjelder for bygningsdelene angitt i tabellen Bygningsdeler.
+
+*Tabell: Grenseverdier*
+
+| *Bygningskategori* | *Grenseverdier*<br>*[kg CO2-ekv./ m2 BTA]* |
+| --- | --- |
+| Småhus (samlet areal i byggesaken 1000 m2 BTA) | 220 |
+| Barnehage | 370 |
+| Skolebygning | 370 |
+| Boligblokk | 354 |
+| Kontorbygning | 396 |
+| Forretningsbygning | 326 |
+| Sykehjem | 373 |
+| Hotell | 465 |
+| Oppvarmet kjeller | 296 |
+| Uoppvarmet kjeller | 241 |
+
+*Tabell: Bygningsdeler*
+
+| *Bygningsdel*[^\*] | *Navn* |
+| --- | --- |
+| 22 | Bæresystem |
+| 23 | Yttervegg |
+| 24 | Innervegg |
+| 25 | Dekker |
+| 26 | Yttertak |
+| 28 | Trapper og balkonger |
+| 61 | Prefabrikkerte rom |
+
+\* Tallene refererer til Norsk Standard NS 3451:2022 Bygningsdelstabell og systemkodetabell for bygninger og tilhørende uteområder.
+
+(2) For bygningsdel 25 Dekker i tabellen Bygningsdeler skal kun 100 mm av armert betong inkluderes i bygningsdel 252 (Gulv på grunn, bunnplate). Dersom armert betong utgjør mindre enn 100 mm, skal den reelle tykkelsen på den armerte betongen legges til grunn.
+
+(3) For bygninger som består av flere bygningskategorier, skal det beregnes en egen grenseverdi for klimagassutslipp som omfatter hele bygningen. Grenseverdien beregnes ut fra en arealvekting av grenseverdiene som gjelder for hver av bygningskategoriene etter formelen nedenfor, der n er antall bygningskategorier:
+
+$$Grenseverdi = \\frac{\\sum_{i=1}^{n} (BTA_i \\times Grenseverdi_i)}{BTA_{total}}$$
+
+> Tilføyd ved forskrift [15 des 2026 nr. 2880](forskrift/2026-12-15-2880) (i kraft 1 jan 2027, se endringsforskriften del II for overgangsregel).
 
 ## Kapittel 18. Ikrafttredelse og overgangsbestemmelser
 
