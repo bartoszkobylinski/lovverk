@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2019-01-01"
 last_change_in_force: "2026-10-05"
 last_updated: null
-xml_hash: "de0b7e68f66fdcdc31f168abd00325abeb64350c89cfefa6a0f946909f16e25d"
+xml_hash: "f75e1c36698b4e43778faf0163d48d8dd4772bf1f7a27d6eae7fa5669a22970e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-06T11:12:14.474092+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -32,7 +32,7 @@ eu_basis: []
 
 herunder regler om krav til utslipp av CO2 for produsenter av person- og varebiler og tunge kjøretøy (M, N og O), ileggelse og innkreving av overtredelsesgebyr, overvåkning, rapportering og innovative teknologier, gjelder som forskrift med de tilpasninger som følger av [vedlegg XX](avtale/avt-1992-05-02-1-v20), protokoll X til avtalen og avtalen for øvrig.
 
-> Endret ved forskrifter [10 mars 2022 nr. 355](forskrift/2022-03-10-355), [2 sep 2022 nr. 1539](forskrift/2022-09-02-1539), [23 sep 2022 nr. 1640](forskrift/2022-09-23-1640), [27 mars 2023 nr. 431](forskrift/2023-03-27-431), [3 mai 2023 nr. 653](forskrift/2023-05-03-653), [27 nov 2023 nr. 1917](forskrift/2023-11-27-1917), [29 april 2024 nr. 701](forskrift/2024-04-29-701), [5 aug 2024 nr. 1869](forskrift/2024-08-05-1869) (i kraft 7 aug 2024), [7 aug 2024 nr. 1879](forskrift/2024-08-07-1879) (i kraft 9 aug 2024), [7 aug 2024 nr. 1880](forskrift/2024-08-07-1880) (i kraft 9 aug 2024), [4 nov 2024 nr. 2658](forskrift/2024-11-04-2658) (i kraft 6 nov 2024), [4 nov 2024 nr. 2659](forskrift/2024-11-04-2659) (i kraft 6 nov 2024), [10 des 2024 nr. 3032](forskrift/2024-12-10-3032) (i kraft 12 des 2024), [19 mai 2025 nr. 846](forskrift/2025-05-19-846) (i kraft 27 mai 2025), [21 juli 2025 nr. 1554](forskrift/2025-07-21-1554) (i kraft 28 juli 2025), [18 feb 2026 nr. 241](forskrift/2026-02-18-241) (i kraft 23 feb 2026), [24 mars 2026 nr. 473](forskrift/2026-03-24-473) (i kraft 26 mars 2026), [8 juni 2026 nr. 1026](forskrift/2026-06-08-1026) (i kraft 12 juni 2026), [8 juni 2026 nr. 1027](forskrift/2026-06-08-1027) (i kraft 12 juni 2026), [30 sep 2026 nr. 1975](forskrift/2026-09-30-1975) (i kraft 5 okt 2026), [2 okt 2026 nr. 1982](forskrift/2026-10-02-1982) (i kraft 5 okt 2026).
+> Endret ved forskrifter [10 mars 2022 nr. 355](forskrift/2022-03-10-355), [2 sep 2022 nr. 1539](forskrift/2022-09-02-1539), [23 sep 2022 nr. 1640](forskrift/2022-09-23-1640), [27 mars 2023 nr. 431](forskrift/2023-03-27-431), [3 mai 2023 nr. 653](forskrift/2023-05-03-653), [27 nov 2023 nr. 1917](forskrift/2023-11-27-1917), [29 april 2024 nr. 701](forskrift/2024-04-29-701), [5 aug 2024 nr. 1869](forskrift/2024-08-05-1869) (i kraft 7 aug 2024), [7 aug 2024 nr. 1879](forskrift/2024-08-07-1879) (i kraft 9 aug 2024), [7 aug 2024 nr. 1880](forskrift/2024-08-07-1880) (i kraft 9 aug 2024), [4 nov 2024 nr. 2658](forskrift/2024-11-04-2658) (i kraft 6 nov 2024), [4 nov 2024 nr. 2659](forskrift/2024-11-04-2659) (i kraft 6 nov 2024), [10 des 2024 nr. 3032](forskrift/2024-12-10-3032) (i kraft 12 des 2024), [19 mai 2025 nr. 846](forskrift/2025-05-19-846) (i kraft 27 mai 2025), [21 juli 2025 nr. 1554](forskrift/2025-07-21-1554) (i kraft 28 juli 2025), [18 feb 2026 nr. 241](forskrift/2026-02-18-241) (i kraft 23 feb 2026), [24 mars 2026 nr. 473](forskrift/2026-03-24-473) (i kraft 26 mars 2026), [8 juni 2026 nr. 1026](forskrift/2026-06-08-1026) (i kraft 12 juni 2026), [8 juni 2026 nr. 1027](forskrift/2026-06-08-1027) (i kraft 12 juni 2026), [30 sep 2026 nr. 1975](forskrift/2026-09-30-1975) (i kraft 5 okt 2026), [2 okt 2026 nr. 1982](forskrift/2026-10-02-1982) (i kraft 5 okt 2026). **Endres** ved forskrifter [22 des 2026 nr. 3187](forskrift/2026-12-22-3187) (i kraft 4 jan 2027) og [22 des 2026 nr. 3188](forskrift/2026-12-22-3188) (i kraft 4 jan 2027).
 
 ## § 2. Ikrafttredelse
 
