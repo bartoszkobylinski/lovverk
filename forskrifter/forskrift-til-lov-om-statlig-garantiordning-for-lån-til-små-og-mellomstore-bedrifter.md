@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2020-03-27"
-last_change_in_force: "2021-12-17"
+last_change_in_force: "2027-01-01"
 last_updated: "2024-09-27"
-xml_hash: "2917b7bf9f4deaaa0d1a306a0d69b2d13450193f3b92624a14fcfb2a7e9d69c0"
+xml_hash: "4ca2a42385aef524f2b00bd9149d18fa6f6b190301878e603199c5ae45cf4155"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -120,9 +120,9 @@ Foretak med hovedsete i en annen EØS-stat som etter [finansforetaksloven § 5-5
 
 Dekningen av 90 prosent av finansforetakets tap pro rata på hvert lån som nevnt i loven [§ 4](lov/2020-03-27-14/§4) første ledd første punktum, gjelder tap av hovedstol og renter og tap knyttet til omkostninger. Dekningen er begrenset til det maksimale garantibeløpet som er meldt inn etter [§ 20](forskrift/2020-03-27-490/§20), dog redusert forholdsmessig etter nedbetaling i samsvar med loven [§ 4](lov/2020-03-27-14/§4) første ledd annet punktum.
 
-Garantien dekker ikke forfalte, ikke betalte renter utover 90 dager eller renter som påløper etter at det er åpnet gjeldsforhandlinger, rekonstruksjon eller konkurs hos låntaker.
+Garantien dekker ikke forfalte, ikke betalte renter utover 90 dager eller renter som påløper etter at det er åpnet rekonstruksjon eller konkurs hos låntaker.
 
-> Endret ved [forskrift 27 okt 2020 nr. 2143](forskrift/2020-10-27-2143). **Endres** ved forskrift [18 des 2026 nr. 2997](forskrift/2026-12-18-2997) (i kraft 1 jan 2027).
+> Endret ved forskrifter [27 okt 2020 nr. 2143](forskrift/2020-10-27-2143), [18 des 2026 nr. 2997](forskrift/2026-12-18-2997) (i kraft 1 jan 2027).
 
 ### § 9. Forholdet til andre støtteordninger. Kumulering av støtte
 
