@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1988-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-24"
-xml_hash: "ec8ca6792f3aa877d2a76a76eb6f8684ca26f2f5ed9ce64a775441dd684473a8"
+xml_hash: "a3a72d1eba639262b54d04d9873d3cd5e26b68fbcdfc600e7c8c0d6e4bb22f10"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -252,7 +252,7 @@ En avgjørelse fra Patentstyret om å avvise eller avslå et krav om administrat
 
 Et vedtak fra Patentstyret om å oppheve registreringen av et foretaksnavn på grunnlag av [§ 3-6](lov/1985-06-21-79/§3-6) kan bringes inn for domstolen av rettighetshaveren hvis klageretten etter [§ 3-7](lov/1985-06-21-79/§3-7) har blitt brukt, og Klagenemnden har avgjort klagen. Søksmål må være reist innen to måneder etter den dagen da meldingen om avgjørelsen ble sendt til rettighetshaveren. Det kan ikke gis oppfriskning mot oversittelse av søksmålsfristen, som skal nevnes i meldingen om vedtaket. Søksmål rettes mot staten ved Klagenemnden.
 
-> Tilføyd ved lov [5 sep 2003 nr. 91](lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118)), endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3), [22 juni 2012 nr. 58](lov/2012-06-22-58) (ikr. 1 apr 2013 iflg. [res. 1 mars 2013 nr. 244](forskrift/2013-03-01-244)).
+> Tilføyd ved lov [5 sep 2003 nr. 91](lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118)), endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), [22 juni 2012 nr. 58](lov/2012-06-22-58) (ikr. 1 apr 2013 iflg. [res. 1 mars 2013 nr. 244](forskrift/2013-03-01-244)).
 
 ## Kapittel 4. Overdragelse mv. av foretaksnavn og sekundære forretningskjennetegn
 
@@ -332,7 +332,7 @@ For bruk av andre foretaksnavn enn dem som er vernet etter [§§ 3-2](lov/1985-0
 
 Den som bruker foretaksnavn i strid med denne lov straffes med bøter eller med fengsel inntil tre måneder, for så vidt ikke strengere straffebestemmelse kommer til anvendelse. Medvirkning straffes ikke.
 
-> Endret ved lover [5 sep 2003 nr. 91](lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118)), [31 mai 2013 nr. 25](lov/2013-05-31-25) (ikr. 1 juli 2013 iflg. [res. 31 mai 2013 nr. 543](forskrift/2013-05-31-543)), tidligere § 6-1, [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015).
+> Endret ved lover [5 sep 2003 nr. 91](lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118)), [31 mai 2013 nr. 25](lov/2013-05-31-25) (ikr. 1 juli 2013 iflg. [res. 31 mai 2013 nr. 543](forskrift/2013-05-31-543), tidligere § 6-1), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015).
 
 ### § 6-3
 
@@ -340,7 +340,7 @@ Den som forsettlig eller uaktsomt har brukt foretaksnavn i strid med annens rett
 
 Er bruken skjedd i god tro, kan retten i den utstrekning det finnes rimelig, pålegge brukeren å erstatte skaden, dog ikke ut over den vinning som må antas å være oppnådd.
 
-> Endret ved lover [5 sep 2003 nr. 91](lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118)), [31 mai 2013 nr. 25](lov/2013-05-31-25) (ikr. 1 juli 2013 iflg. [res. 31 mai 2013 nr. 543](forskrift/2013-05-31-543)), tidligere § 6-2.
+> Endret ved lover [5 sep 2003 nr. 91](lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118)), [31 mai 2013 nr. 25](lov/2013-05-31-25) (ikr. 1 juli 2013 iflg. [res. 31 mai 2013 nr. 543](forskrift/2013-05-31-543), tidligere § 6-2).
 
 ## Kapittel 7. Forskjellige bestemmelser
 
@@ -350,9 +350,9 @@ Er bruken skjedd i god tro, kan retten i den utstrekning det finnes rimelig, på
 
 Partsangivelse ved foretaksnavn i dokumenter skal skje ved at det fulle foretaksnavn skrives med tydelig leselige bokstaver, stemples e.l., og at den eller de signaturberettigede egenhendig skriver sitt navn.
 
-Trer en juridisk person i likvidasjon eller åpnes det gjeldsforhandling eller konkurs hos innehaveren av et foretaksnavn skal foretaksnavnet ved tegning av foretaksnavnet gis en tilføyelse som angir dette, jf. [foretaksregisterloven § 7-2](lov/2025-06-20-106/§7-2).[^1]
+Trer en juridisk person i likvidasjon eller åpnes det rekonstruksjonsforhandling eller konkurs hos innehaveren av et foretaksnavn skal foretaksnavnet ved tegning av foretaksnavnet gis en tilføyelse som angir dette, jf. [foretaksregisterloven § 7-2](lov/2025-06-20-106/§7-2).[^1]
 
-> Endret ved lover [27 nov 1992 nr. 118](lov/1992-11-27-118), [5 sep 2003 nr. 91](lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118)), [19 juni 2015 nr. 77](lov/2015-06-19-77) (ikr. 1 juli 2015 iflg. [res. 19 juni 2015 nr. 675](forskrift/2015-06-19-675)), [20 juni 2025 nr. 106](lov/2025-06-20-106) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1119](forskrift/2025-06-20-1119)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [27 nov 1992 nr. 118](lov/1992-11-27-118), [5 sep 2003 nr. 91](lov/2003-09-05-91) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118)), [19 juni 2015 nr. 77](lov/2015-06-19-77) (ikr. 1 juli 2015 iflg. [res. 19 juni 2015 nr. 675](forskrift/2015-06-19-675)), [20 juni 2025 nr. 106](lov/2025-06-20-106) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1119](forskrift/2025-06-20-1119)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 1 Jf. [EØS-avtalen vedlegg XXII](avtale/avt-1992-05-02-1-v22) nr. 1 (direktiv [2009/101/EF](eu/32009l0101)).
 
