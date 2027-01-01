@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2025-08-01"
-last_change_in_force: "2025-10-16"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "a13d56dfbba26559429f8ddb80acc2986946ca62a51a0617f3dda684656b1661"
+xml_hash: "930179b954bc59b4b3c1e873b6651a7adfa1cec3a5f9339e685b47003b83dce8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -89,15 +89,13 @@ Universitetet i Stavanger tildeler grader i samsvar med [forskrift til universit
 
 (1) Studieprogrammets navn, grad og tilleggsbetegnelse fastsettes av styret og skal fremgå av studieplanen.
 
-(2) Bachelorgrad oppnådd på grunnlag av fullført studieprogram ved Universitetet i Stavanger, gis normalt betegnelsen «bachelor i [studieprogrammets navn]», engelsk «Bachelor of [programme name]».
+(2) Bachelorgrad oppnådd på grunnlag av fullført studieprogram ved Universitetet i Stavanger, gis normalt betegnelsen «Bachelor i [studieprogrammets navn]», engelsk «Bachelor of [programme name]».
 
-(3) Bachelorgrad oppnådd på annet grunnlag gis normalt graden «bachelor» uten tilleggsbetegnelse.
+(3) Bachelorgrad oppnådd på annet grunnlag gis normalt graden «Bachelor» uten tilleggsbetegnelse.
 
-(4) Grad oppnådd på grunnlag av fullført masterprogram, gis normalt betegnelsen «Master i [studieprogrammets navn]», engelsk «Master of [programme name]».
+(4) Grad oppnådd på grunnlag av fullført masterprogram, gis normalt betegnelsen «Master i [studieprogrammets navn]», engelsk «Master in/of [programme name]».
 
-(5) Mastergrader med matematisk-naturvitenskapelig eller teknisk faglig tyngdepunkt gis normalt betegnelsen «Master i [studieprogrammets navn]», eller «Master i teknologi [studieprogrammets navn]».
-
-(6) Masterprogram med internasjonalt opptak med matematisk-naturvitenskapelig eller teknisk faglig tyngdepunkt gis normalt betegnelsen «Master of Science in [programme name]».
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Studierett
 
@@ -127,15 +125,14 @@ Universitetet i Stavanger tildeler grader i samsvar med [forskrift til universit
 4. For studenter som tas opp til et masterprogram på 90 eller 120 studiepoeng, tildeles en studierett på inntil tre år
 5. For studenter som tas opp til en videreutdanning på 90 studiepoeng på fulltid, tildeles en studierett på inntil tre år
 6. For studenter som tas opp til et studieprogram med en normert studietid på fem år, tildeles en studierett på inntil syv år
-7. For studenter som er tatt opp på definerte deltidsstudier, tildeles en studierett på inntil ett år utover normert tid for deltidsstudier
-8. For studenter som får innvilget forlenget studieløp i henhold til [§ 3-5 nr. 3](forskrift/2025-06-12-1278/§3-5/nummer/3), tildeles en studierett i henhold til den individuelle utdanningsplanen
-9. For studenter ved Fakultet for utøvende kunstfag tildeles et gitt antall hovedinstrumenttimer på det studieprogrammet de har studierett på. Dersom studieretten forlenges, har ikke studenten krav på hovedinstrumenttimer utover dette.
+7. For studenten som tas opp til et studieprogram med en normert studietid på seks år, tildeles en studierett på inntil åtte år
+8. For studenter som er tatt opp på definerte deltidsstudier, tildeles en studierett på inntil ett år utover normert tid for deltidsstudier
+9. For studenter som får innvilget forlenget studieløp i henhold til [§ 3-5 nr. 3](forskrift/2025-06-12-1278/§3-5/nummer/3), tildeles en studierett i henhold til den individuelle utdanningsplanen
+10. For studenter ved Fakultet for utøvende kunstfag tildeles et gitt antall hovedinstrumenttimer på det studieprogrammet de har studierett på. Dersom studieretten forlenges, har ikke studenten krav på hovedinstrumenttimer utover dette.
 
 (3) Dekan kan etter søknad innvilge forlengelse av studieretten i inntil ett år dersom studiet nærmer seg fullførelse, eller det foreligger særlige omstendigheter.
 
-(4) Studenter som har fullført studiet, kan be om å få opprettholdt opprinnelig tildelt studierett for å forbedre karakterer eller ta tilleggsemner. Dette må skje før siste karakter er kunngjort, og dato for når vitnemålet tidligst ønskes utstedt må oppgis. I slike tilfeller vil vitnemål ikke bli utstedt før studenten ber om det.
-
-(5) Etter fullført utdanning, kan dekan ved søknad forlenge studieretten i ytterligere ett påfølgende år for studenter som ønsker å forbedre karakterer eller ta tilleggsemner.
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ### § 3-4. Opphør av studierett
 
@@ -189,7 +186,7 @@ Universitetet i Stavanger tildeler grader i samsvar med [forskrift til universit
 
 (4) Studentene kan søke om tilrettelegging innen fastsatte frister. Tilretteleggingsbehovet må dokumenteres ved legeerklæring eller annen dokumentasjon fra fagkyndig.
 
-(5) Utdanningsavdelingen behandler søknader om tilrettelegging ved skriftlig skoleeksamen. Fakultetet behandler søknader om tilrettelegging ved hjemmeeksamen, muntlig eksamen, tilrettelegging i studiehverdagen, tilrettelegging i praksis, og tilrettelegging ved bachelor- og masteroppgaver. Søknad om tilrettelegging som består av alternative prøvingsformer skal avgjøres av dekan.
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ### § 4-4. Permisjon fra studier
 
@@ -220,13 +217,15 @@ Universitetet i Stavanger tildeler grader i samsvar med [forskrift til universit
 
 (5) Ved hjemmeeksamen eller innlevering skal det fremgå av emnebeskrivelsen dersom samarbeid mellom studenter er tillatt.
 
-(6) Muntlig og utøvende eksamen skal være offentlig. Dersom hensynet til gjennomføring av eksamen tilsier det, kan styret bestemme at den i sin helhet skal være lukket for offentligheten. Når særlige grunner taler for det, kan muntlig eller utøvende eksamen i det enkelte tilfelle lukkes for offentligheten, etter ønske fra studenten selv. Dekan avgjør søknader om lukking av muntlig eksamen.
+(6) Muntlig og utøvende eksamen skal være offentlig. Dekan kan gjøre unntak dersom gjennomføring av eksamen, personvernet til tredjepersoner, eller hensyn til studenten tilsier dette.
 
 (7) Løpende vurdering er en eksamensform der endelig karakter i et emne fastsettes på bakgrunn av flere deleksamener som arrangeres i løpet av semesteret. Det gis delkarakter for hver enkelt eksamensdel og endelig karakter i emnet fastsettes på bakgrunn av vekting av eksamensdelene. Vekting av eksamensdelene skal fremgå av emnebeskrivelsen. Tidspunktet for den enkelte deleksamen skal kunngjøres senest tre uker før eksamensdato.
 
 (8) Mappevurdering er en eksamensform sammensatt av flere arbeid. Mappen vurderes samlet, i samsvar med emnebeskrivelsen, og etter at alle arbeid er innlevert. Det gis én felles karakter ved sensur av mappen. Det er bare etterprøvbare arbeid som kan inngå i mappevurdering. Skriftlig skoleeksamen kan likevel ikke inngå i mappevurdering.
 
-(9) Justerende muntlig eksamen gjennomføres i etterkant av skriftlig eksamen eller mappevurdering og innebærer at studentene blir prøvd muntlig etter at en foreløpig karakter på skriftlig del er satt og kunngjort. Justerende muntlig eksamen kan som hovedregel justere den foreløpige karakteren opp eller ned én karakter. Eventuell ny justerende muntlig eksamen arrangeres bare dersom det er gjennomført ny sensur av minst én skriftlig del i emnet, som medfører at karakteren på skriftlig del er endret.
+(9) Justerende muntlig eksamen gjennomføres i etterkant av skriftlig eksamen og innebærer at studentene blir prøvd muntlig etter at en foreløpig karakter på skriftlig del er satt og kunngjort. Justerende muntlig eksamen kan som hovedregel justere den foreløpige karakteren opp eller ned én karakter. Studenter med gyldig fravær fra justerende muntlig eksamen skal få anledning til å gjennomføre justerende muntlig eksamen innen rimelig tid. Dette gjelder likevel ikke dersom det fremgår av emnebeskrivelsen at hele eksamen må gjennomføres på nytt for å sikre en faglig betryggende vurdering.
+
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ### § 5-2. Obligatoriske aktiviteter
 
@@ -256,7 +255,9 @@ Universitetet i Stavanger tildeler grader i samsvar med [forskrift til universit
 
 (2) Etter skriftlig begrunnet søknad fra studenten, kan utdanningsavdelingen innvilge utsatt oppmelding til eksamen i inntil én uke etter fristens utløp. Etter dette tidspunktet skal søknader om oppmelding til eksamen kun unntaksvis innvilges. Forholdet som ligger til grunn for søknaden skal dokumenteres.
 
-(3) Ved ny ordinær eksamen gjelder det pensum og den eksamensform som er fastsatt for den aktuelle eksamen. I særlige tilfeller kan dekan etter søknad gi tillatelse til at studenten benytter samme pensum som ved forrige ordinære eksamen. Søknad om dette skal foreligge senest samtidig med studentens oppmelding til eksamen.
+(3) Ved ny ordinær eksamen gjelder det pensum og den eksamensform som er fastsatt for den aktuelle eksamen. I særlige tilfeller kan dekan, etter søknad, gi tillatelse til at studenten benytter samme pensum som ved forrige ordinære eksamen. Søknad om dette skal foreligge senest samtidig med studentens oppmelding til eksamen.
+
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ### § 6-3. Tidspunkt for eksamen
 
@@ -266,11 +267,15 @@ Universitetet i Stavanger tildeler grader i samsvar med [forskrift til universit
 
 (3) Frist for innlevering av bachelor- og masteroppgaver fastsettes av dekan selv og kunngjøres senest seks måneder før innlevering.
 
-(4) Opplysning om klokkeslett og sted for eksamen kunngjøres på Studentweb senest én uke før eksamen. Studenten er selv ansvarlig for å orientere seg om tidspunkt og sted for eksamen.
+(4) Opplysning om dato og sted for eksamen kunngjøres på Studentweb senest én uke før eksamen. Klokkeslett for eksamen kunngjøres i Studentweb eller på læringsplattform senest én uke før eksamen. Studenten er selv ansvarlig for å orientere seg om tidspunkt og sted for eksamen.
 
 (5) Eksamen skal gjennomføres innenfor undervisningsterminen for emnet.
 
 (6) Eksamensplanen fastsettes på grunnlag av det studieprogrammet studenten er tatt opp til. Universitetet er ikke ansvarlig for eventuelle kollisjoner mellom eksamener for studenter som velger et annet løp enn det ordinære.
+
+(7) Fristene i denne bestemmelsen kan fravikes for kontinuasjonseksamen etter [§ 6-7](forskrift/2025-06-12-1278/§6-7), eksamen som gjennomføres eller endres som følge av utsatt innleveringsfrist etter [§ 6-4](forskrift/2025-06-12-1278/§6-4), gyldig fravær etter [§ 6-6](forskrift/2025-06-12-1278/§6-6), og formelle feil etter [§ 7-9](forskrift/2025-06-12-1278/§7-9).
+
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ### § 6-4. Utsatt frist for innlevering
 
@@ -297,9 +302,11 @@ Universitetet i Stavanger tildeler grader i samsvar med [forskrift til universit
 1. egen sykdom, eller
 2. annen tvingende fraværsgrunn.
 
-(2) Grunnlaget for fraværet skal dokumenteres og mottas av administrasjonen innen fem virkedager etter eksamensdato. Dersom dokumentert søknad ikke er mottatt innen fristen, vil studenten bli registrert med et eksamensforsøk.
+(2) Grunnlaget for fraværet skal dokumenteres og mottas av administrasjonen innen fem virkedager etter dato for eksamenen eller den obligatoriske aktiviteten. Dersom dokumentert søknad ikke er mottatt innen fristen, vil studenten bli registrert med et eksamensforsøk.
 
 (3) Utdanningsutvalget fastsetter regler og vilkår for godkjenning av gyldig fravær.
+
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ### § 6-7. Kontinuasjonseksamen
 
@@ -319,6 +326,8 @@ Universitetet i Stavanger tildeler grader i samsvar med [forskrift til universit
 
 (6) Ved Fakultet for utøvende kunstfag kan dekan selv fastsette regler for kontinuasjonseksamen ved utøvende eksamen.
 
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
+
 ### § 6-8. Tellende eksamensforsøk
 
 Med tellende eksamensforsøk menes at studenten:
@@ -329,6 +338,8 @@ Med tellende eksamensforsøk menes at studenten:
 4. ikke har levert skriftlig eksamen, bachelor- eller masteroppgave innen angitt frist
 5. ikke har bestått eksamen / karakter F
 6. får eksamen annullert på grunn av fusk eller forsøk på fusk.
+
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ### § 6-9. Antall forsøk
 
@@ -351,13 +362,15 @@ Med tellende eksamensforsøk menes at studenten:
 
 ### § 6-10. Ekstraordinær eksamen
 
-(1) Ekstraordinær eksamen er en eksamen som kan arrangeres ved behov; enten når det går mer enn ett år mellom to ordinære eksamener, når et emne opphører, eller i helt spesielle tilfeller. Ekstraordinær eksamen skal arrangeres innen ett år etter siste ordinære eksamen.
+(1) Ekstraordinær eksamen er en eksamen som kan arrangeres ved behov; enten når det går mer enn ett år mellom to ordinære eksamener, når et emne opphører, eller i helt spesielle tilfeller. Ekstraordinær eksamen skal arrangeres innen ett studieår etter siste ordinære eksamen.
 
 (2) Studenter som tidligere har vært oppmeldt til eksamen i emnet og oppfyller eventuelle vilkår for å gå opp til eksamen i henhold til sist vedtatte emnebeskrivelse, har adgang til ekstraordinær eksamen.
 
 (3) Dersom ekstraordinær eksamen arrangeres, gjelder de samme regler for oppmelding som ved ordinær eksamen, så langt det er praktisk mulig.
 
-(4) Dersom eksamensformene mappevurdering eller deleksamen benyttes i emnet, kan dekan beslutte at ekstraordinær eksamen skal gjennomføres og at denne skal gjennomføres med annen vurderingsform.
+(4) Dersom eksamensformene mappevurdering eller deleksamen benyttes i emnet, kan dekan selv beslutte at ekstraordinær eksamen skal gjennomføres og at denne skal gjennomføres med annen vurderingsform.
+
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ### § 6-11. Regler og vilkår for gjennomføring av studier og eksamen
 
@@ -369,15 +382,32 @@ Med tellende eksamensforsøk menes at studenten:
 
 (4) Faglig ansvarlig for emnet eller annen person oppnevnt av denne, skal være tilgjengelig for å svare på spørsmål knyttet til oppgaven under gjennomføring av eksamen.
 
-### § 6-12. Språk og målform
+### § 6-12. Undervisningsspråk
 
-(1) Eksamen skal som hovedregel utformes og besvares på undervisningsspråket, med mindre annet følger av emnebeskrivelsen. Dersom undervisningsspråket er norsk, skal også svensk og dansk tillates. Dersom undervisningsspråket er både norsk og engelsk, kan begge språk tillates som eksamensspråk.
+(1) Undervisningsspråket skal være norsk. Unntak må være faglig begrunnet.
 
-(2) Studenter kan ved oppmelding til eksamen velge å få skriftlige eksamensoppgaver på norsk fremlagt på enten bokmål eller nynorsk.
+(2) Undervisningsspråk fastsettes i og skal fremgå av emnebeskrivelsen.
 
-(3) Eksamensoppgaver som besvares på annet språk enn det som fremkommer av emnebeskrivelsen eller denne bestemmelsen fører til F / ikke bestått.
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
-### § 6-13. Hjelpemidler
+### § 6-13. Eksamen og målform
+
+(1) Eksamen skal utformes på undervisningsspråket. Dersom undervisningsspråket er:
+
+1. norsk, kan besvarelser også gis på svensk eller dansk,
+2. norsk og engelsk, kan besvarelser gis på begge språk.
+
+(2) Studenter har rett til å levere eksamensbesvarelser på norsk.
+
+(3) Studenten kan kreve at skriftlige eksamensoppgaver på norsk gis på bokmål eller nynorsk. Unntak kan gjøres når det er nødvendig for å prøve fagspesifikke ferdigheter i nynorsk og bokmål.
+
+(4) Unntak fra første og andre ledd må være faglig begrunnet.
+
+(5) Besvarelser avgitt i strid med denne bestemmelsen vurderes til ikke bestått.
+
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
+
+### § 6-14. Hjelpemidler
 
 (1) Det fakultet som har ansvar for emnet, avgjør hvilke hjelpemidler som er tillatt. Oversikt over tillatte hjelpemidler ved eksamen skal fremgå av emnebeskrivelsen.
 
@@ -387,22 +417,13 @@ Med tellende eksamensforsøk menes at studenten:
 
 (4) Bruk eller besittelse av ulovlige hjelpemidler i forbindelse med gjennomføring av eksamen, betraktes som fusk eller forsøk på fusk etter [§ 7-11](forskrift/2025-06-12-1278/§7-11).
 
+> Tilføyd ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
+
 ## Kapittel 7. Sensur og klage
 
 ### § 7-1. Oppnevning av sensor
 
-(1) Det skal benyttes sensor ved vurdering av eksamen. Sensor kan være faglærer, annen intern sensor, eller ekstern sensor. Ekstern sensor skal oppnevnes av dekan, normalt for en periode på tre år.
-
-(2) Ekstern sensor kan ikke være ansatt i hovedstilling eller bistilling ved Universitetet i Stavanger og heller ikke hatt engasjement som timelærer i det aktuelle emnet for eksamenskullet, eller en nær tilknytning til det fagmiljøet som har undervisning i emnet. Ekstern sensor må ha minst én av følgende kvalifikasjoner:
-
-1. være ansatt som universitetslektor-/høgskolelektor-/amanuensisnivå eller høyere ved universitet, høgskole eller annen forskningsinstitusjon
-2. på annen måte ha dokumentert vitenskapelig kompetanse på samme nivå
-3. ha erfaring som sensor i vedkommende fag/emne ved universitet eller høyskole
-4. gjennom yrkespraksis være særlig kvalifisert innen vedkommende fag/emne.
-
-### § 7-2. Sensorordninger
-
-(1) Eksamen skal kvalitetssikres gjennom ekstern deltakelse, enten ved den enkelte eksamen, eller ved ekstern evaluering av eksamensordningen. I disse tilfellene kreves det minst to sensorer:
+(1) Det skal benyttes sensor ved vurdering av eksamen. I følgende tilfeller kreves det minst to sensorer:
 
 1. sensur av eksamen som alene utgjør minst 15 studiepoeng
 2. sensur av eksamen som ikke lar seg etterprøve
@@ -410,19 +431,38 @@ Med tellende eksamensforsøk menes at studenten:
 4. sensur av masteroppgave, der minst en av sensorene skal være ekstern
 5. klagesensur etter [§§ 7-8](forskrift/2025-06-12-1278/§7-8) og [7-9](forskrift/2025-06-12-1278/§7-9), der minst én av sensorene skal være ekstern.
 
-(2) På eksamener hvor det ikke stilles krav om ekstern sensor etter [§ 7-2 (1)](forskrift/2025-06-12-1278/§7-2/ledd/1), skal det i tillegg til intern sensor benyttes ekstern sensor på minst 1/3 av emnene, slik at alle emnene i løpet av en treårsperiode har hatt ekstern sensur. For store kull kan det benyttes ekstern sensor bare på en fastsatt del av besvarelsene, som skal være grunnlag for vurdering av de øvrige besvarelsene.
+(2) Sensor kan være faglærer, annen intern sensor, eller ekstern sensor. Ekstern sensor skal oppnevnes av dekan, normalt for en periode på tre år.
 
-(3) Dersom det ikke benyttes ekstern sensor ved den enkelte eksamen, skal kvalitetssikring skje gjennom en eller flere av følgende ordninger:
+(3) Ekstern sensor kan ikke være ansatt i hovedstilling eller bistilling ved Universitetet i Stavanger og heller ikke hatt engasjement som timelærer i det aktuelle emnet for eksamenskullet, eller en nær tilknytning til det fagmiljøet som har undervisning i emnet. Ekstern sensor må ha minst én av følgende kvalifikasjoner:
+
+1. være ansatt som universitetslektor-/høgskolelektor-/amanuensisnivå eller høyere ved universitet, høgskole eller annen forskningsinstitusjon
+2. på annen måte ha dokumentert vitenskapelig kompetanse på samme nivå
+3. ha erfaring som sensor i vedkommende fag/emne ved universitet eller høyskole
+4. gjennom yrkespraksis være særlig kvalifisert innen vedkommende fag/emne.
+
+(4) Ved sensur av bearbeidet bachelor- eller masteroppgave kan samme sensurkommisjon som ved førstegangsvurdering benyttes.
+
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
+
+### § 7-2. Sensorordninger
+
+(1) Det skal enten være ekstern sensor ved sensur av den enkelte eksamen eller ekstern evaluering av eksamens- og sensurordningen, jf. universitetets- og [høyskoleloven § 11-6 første ledd](lov/2024-03-08-9/§11-6/ledd/1).
+
+(2) Ved sensur av masteroppgave og ved klagesensur etter [§§ 7-8](forskrift/2025-06-12-1278/§7-8) og [7-9](forskrift/2025-06-12-1278/§7-9) er det krav om ekstern sensor i tillegg til intern sensor.
+
+(3) Ved eksamener hvor det ikke er krav om ekstern sensor etter annet ledd, skal ekstern sensor benyttes rullerende slik at alle emner har ekstern sensor minst én gang i løpet av en treårsperiode. For store kull kan ekstern sensor benyttes på en fastsatt del av besvarelsene, som danner grunnlag for vurdering av de øvrige besvarelsene. Dekan kan gjøre unntak for ekstern sensor ved flervalgseksamen.
+
+(4) I de tilfeller det ikke benyttes ekstern sensor ved den enkelte eksamen etter tredje ledd, skal kvalitetssikring skje gjennom ekstern evaluering på en av følgende måter:
 
 1. ekstern deltakelse ved oppgaveutforming og fastsetting av eksamenskriterier
-2. ekstern stikkprøvekontroll av sensurering foretatt av intern sensor, som gjennomføres i etterkant av avsluttet sensur
-3. ekstern evaluering av eksamener som regnes inn i endelig karakter.
+2. ekstern stikkprøvekontroll av sensur foretatt av intern sensor, gjennomført etter avsluttet sensur
+3. ekstern evaluering av eksamener som inngår i endelig karakter.
 
-(4) Ekstern bidragsyter i kvalitetssikring etter [§ 7-2 (3)](forskrift/2025-06-12-1278/§7-2/ledd/3) skal oppfylle vilkårene for ekstern sensor i [§ 7-1 (2)](forskrift/2025-06-12-1278/§7-1/ledd/2).
+(5) Den som gjennomfører ekstern evaluering, skal oppfylle vilkårene for ekstern sensor etter [§ 7-1 (2)](forskrift/2025-06-12-1278/§7-1/ledd/2).
 
-(5) Ved sensurering av bearbeidet bachelor- eller masteroppgave, kan samme sensurkommisjon benyttes.
+(6) Fakultetet kan i utfyllende regler fastsette strengere krav til sensur enn det som følger av denne bestemmelsen.
 
-(6) Fakultetet kan i utfyllende regler sette strengere regler for sensur enn det som fremgår av denne bestemmelsen.
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ### § 7-3. Sensur
 
@@ -464,7 +504,9 @@ Vurderingsuttrykket ved eksamen skal være bestått / ikke bestått, eller en gr
 
 (4) Dekan selv er ansvarlig for at sensurfristen overholdes. Dersom sensurfristen ikke kan overholdes, skal fakultetet snarest mulig informere de berørte studentene om dette, og opplyse ny dato for kunngjøring av sensur.
 
-(5) Sensurfristen for oppgaver på mer enn 15 studiepoeng er senest fire uker fra innleveringsfristen. For masteroppgaver og andre større skriftlige arbeid med et omfang på 30 studiepoeng eller mer, er sensurfristen senest åtte uker etter innleveringsfristen.
+(5) Sensurfristen for oppgaver på mer enn 15 studiepoeng er senest 25 virkedager fra innleveringsfristen. For masteroppgaver og andre større skriftlige arbeid med et omfang på 30 studiepoeng eller mer, er sensurfristen senest 40 virkedager fra innleveringsfristen.
+
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ### § 7-7. Rett til begrunnelse
 
@@ -549,7 +591,9 @@ Vurderingsuttrykket ved eksamen skal være bestått / ikke bestått, eller en gr
 
 ### § 8-2. Vedtaksmyndighet
 
-Vedtaksmyndighet følger av universitetets delegasjonsreglement. I saker der vedtaksmyndighet ikke er lagt til styret, nemnd for studentsaker, utdanningsutvalget eller dekan, treffes avgjørelser av rektor eller den rektor gir fullmakt.
+Vedtaksmyndighet følger av universitetets delegeringsreglement.
+
+> Endret ved forskrift [11 nov 2026 nr. 3157](forskrift/2026-11-11-3157) (i kraft 1 jan 2027).
 
 ## Kapittel 9. Ikrafttredelse
 
