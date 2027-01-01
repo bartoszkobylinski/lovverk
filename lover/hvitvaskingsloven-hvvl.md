@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2018-10-15"
-last_change_in_force: "2026-08-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-06-15"
-xml_hash: "88b645ccb951d5b79ecf6a67f92446ea3b0e1abd24a1aa29c0671780dd9c6a09"
+xml_hash: "20c54a83b7a9ec2442d1e9d913220c75d21461c89eaf38ec1a0855d9749a3999"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32015L0849"
@@ -686,11 +686,13 @@ Dersom tilsynsmyndigheten får mistanke om at det foreligger forhold med tilknyt
 
 (3) Opplysninger om ilagte forbud kan utveksles mellom tilsynsmyndighetene.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
+(4) Et vedtak etter første eller annet ledd kan gis for et tidsrom av inntil fem år.
+
+> Endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 49. Overtredelsesgebyr
 
-(1) Dersom rapporteringspliktige eller noen som har handlet på vegne av et rapporteringspliktig foretak, har overtrådt [§§ 6](lov/2018-06-01-23/§6) til [8](lov/2018-06-01-23/§8), [kapittel 4](lov/2018-06-01-23/kap4), [§§ 25](lov/2018-06-01-23/§25), [26](lov/2018-06-01-23/§26), [27](lov/2018-06-01-23/§27), [28](lov/2018-06-01-23/§28), [30](lov/2018-06-01-23/§30), [35](lov/2018-06-01-23/§35), [36](lov/2018-06-01-23/§36), [39](lov/2018-06-01-23/§39), [42](lov/2018-06-01-23/§42) eller [52](lov/2018-06-01-23/§52) eller forskrift gitt i medhold av disse bestemmelsene, kan tilsynsmyndigheten ilegge den rapporteringspliktige overtredelsesgebyr. For ileggelse av overtredelsesgebyr til rapporteringspliktige foretak gjelder [forvaltningsloven § 46 første ledd første punktum](lov/1967-02-10/§46/ledd/1/setning/1). Rapporteringspliktige som ikke er foretak, må ha utvist forsett eller grov uaktsomhet.
+(1) Dersom rapporteringspliktige eller noen som har handlet på vegne av et rapporteringspliktig foretak, forsettlig eller uaktsomt har overtrådt [§§ 6](lov/2018-06-01-23/§6) til [8](lov/2018-06-01-23/§8), [kapittel 4](lov/2018-06-01-23/kap4), [§§ 25](lov/2018-06-01-23/§25), [26](lov/2018-06-01-23/§26), [27](lov/2018-06-01-23/§27), [28](lov/2018-06-01-23/§28), [30](lov/2018-06-01-23/§30), [35](lov/2018-06-01-23/§35), [36](lov/2018-06-01-23/§36), [39](lov/2018-06-01-23/§39), [42](lov/2018-06-01-23/§42), forskrift gitt i medhold av disse bestemmelsene eller forskrift gitt i medhold av [§ 52](lov/2018-06-01-23/§52), kan tilsynsmyndigheten ilegge den rapporteringspliktige overtredelsesgebyr. Rapporteringspliktige som ikke er foretak, må ha utvist forsett eller grov uaktsomhet.
 
 (2) Når overtredelsesgebyr ilegges foretak etter første ledd, kan overtredelsesgebyr i tillegg ilegges styremedlemmer eller daglig leder eller person i tilsvarende stilling i foretak uten styre eller daglig leder dersom vedkommende har utvist forsett eller grov uaktsomhet.
 
@@ -704,7 +706,7 @@ Dersom tilsynsmyndigheten får mistanke om at det foreligger forhold med tilknyt
 
 (7) Adgangen til å ilegge overtredelsesgebyr foreldes fem år etter at overtredelsen har opphørt. Foreldelsesfristen avbrytes ved at tilsynsmyndigheten sender forhåndsvarsel eller fatter vedtak om overtredelsesgebyr.
 
-> Endret ved lover [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 22 juni 2022 iflg. [res. 22 juni 2022 nr. 1108](forskrift/2022-06-22-1108)), [27 mai 2025 nr. 19](lov/2025-05-27-19) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 869](forskrift/2025-05-27-869)), [20 juni 2025 nr. 47](lov/2025-06-20-47) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1110](forskrift/2025-06-20-1110)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
+> Endret ved lover [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 22 juni 2022 iflg. [res. 22 juni 2022 nr. 1108](forskrift/2022-06-22-1108)), [27 mai 2025 nr. 19](lov/2025-05-27-19) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 869](forskrift/2025-05-27-869)), [20 juni 2025 nr. 47](lov/2025-06-20-47) (i kraft 1 juli 2025 iflg. [res. 20 juni 2025 nr. 1110](forskrift/2025-06-20-1110)), [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 50. Vurderingsmomenter for forbud mot å ha ledelsesfunksjon og vedtak om overtredelsesgebyr
 
