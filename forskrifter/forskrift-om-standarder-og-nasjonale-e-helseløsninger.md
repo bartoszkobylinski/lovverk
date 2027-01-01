@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2015-09-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-07-01"
-xml_hash: "78cde0ccb43c98264bd7f100f6a233988e1337caeea5633969701c97d3b6e232"
+xml_hash: "43ad2f43ba50e59447cbf8bad390b7b0d29570cbfb8981bf493195dfbcce977e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -159,70 +159,77 @@ Selvstendig næringsdrivende fastleger skal gjøre følgende tjenester tilgjenge
 1. timebestilling fra 1. januar 2026.
 2. e-kontakt fra 1. juli 2026.
 3. reseptfornyelse fra 1. juli 2026.
+4. digital konsultasjon via tekst fra 1. juli 2027.
+5. digital konsultasjon via video (videokonsultasjon) fra 1. juli 2027.
 
 Kommunene har ansvar for at kommunale fastlegekontorer, jf. [forskrift om fastlegeordning i kommunene § 2 bokstav d](forskrift/2025-12-02-2405/§2/bokstav/d), gjør følgende tjenester tilgjengelig for pasienter og brukere på helsenorge.no:
 
 1. timebestilling fra 1. januar 2026.
 2. e-kontakt fra 1. juli 2026.
 3. reseptfornyelse fra 1. juli 2026.
+4. digital konsultasjon via tekst fra 1. juli 2027.
 
-> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrift [2 des 2025 nr. 2405](forskrift/2025-12-02-2405) (i kraft 1 jan 2026, endring endret ved forskrift [22 des 2025 nr. 2858](forskrift/2025-12-22-2858)). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
+Kommunene har ansvar for at helsestasjons- og skolehelsetjenesten, jf. [forskrift om kommunens helsefremmende og forebyggende arbeid i helsestasjons- og skolehelsetjenesten § 2](forskrift/2018-10-19-1584/§2), gjør følgende tjenester tilgjengelig for pasienter og brukere på, eller via, helsenorge.no:
+
+1. timeadministrasjon og dialogtjenester fra 1. januar 2028.
+
+> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2025 nr. 2405](forskrift/2025-12-02-2405) (i kraft 1 jan 2026, endring endret ved forskrift [22 des 2025 nr. 2858](forskrift/2025-12-22-2858)), [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
 
 ### § 13. Betaling for forvaltning og drift av helsenettet
 
 Kostnadene for forvaltning og drift av helsenettet skal betales av virksomheter som har tatt i bruk helsenettet (medlemmer).
 
-Regionale helseforetak skal samlet betale Norsk helsenett SF 65,7 mill. kroner årlig til forvaltning og drift av helsenettet, 36,4 mill. kroner årlig til forvaltning og drift av grunndata og helseID og 1,6 mill. kroner årlig til forvaltning og drift av velferdsteknologisk knutepunkt. Betalingen fordeles på det enkelte regionale helseforetak etter fordelingsnøklene i det gjeldende inntektssystemet for fordeling av basisfinansieringen mellom de regionale helseforetakene.
+Regionale helseforetak skal samlet betale Norsk helsenett SF 68,9 mill. kroner årlig til forvaltning og drift av helsenettet, 42,2 mill. kroner årlig til forvaltning og drift av grunndata og helseID og 1,6 mill. kroner årlig til forvaltning og drift av velferdsteknologisk knutepunkt. Betalingen fordeles på det enkelte regionale helseforetak etter fordelingsnøklene i det gjeldende inntektssystemet for fordeling av basisfinansieringen mellom de regionale helseforetakene.
 
-Kommunene skal samlet betale Norsk helsenett SF 65,7 mill. kroner årlig til forvaltning og drift av helsenettet og 36,4 mill. kroner årlig til forvaltning og drift av grunndata og helseID. Betalingen fordeles på den enkelte kommune etter delkostnadsnøkkelen for kommunehelse i inntektssystemet for kommunene. I tillegg skal kommunene betale Norsk helsenett 30,4 mill. kroner årlig til forvaltning og drift av velferdsteknologisk knutepunkt. Den ene halvparten av betalingen fordeles mellom alle kommuner etter delkostnadsnøkkel for kommunehelse, og den andre halvparten fordeles mellom kommunene som har tatt tjenesten i bruk basert på delkostnadsnøkkel kommunehelse.
+Kommunene skal samlet betale Norsk helsenett SF 68,9 mill. kroner årlig til forvaltning og drift av helsenettet og 42,2 mill. kroner årlig til forvaltning og drift av grunndata og helseID. Betalingen fordeles på den enkelte kommune etter delkostnadsnøkkelen for kommunehelse i inntektssystemet for kommunene. I tillegg skal kommunene betale Norsk helsenett 30,5 mill. kroner årlig til forvaltning og drift av velferdsteknologisk knutepunkt. Den ene halvparten av betalingen fordeles mellom alle kommuner etter delkostnadsnøkkel for kommunehelse, og den andre halvparten fordeles mellom kommunene som har tatt tjenesten i bruk basert på delkostnadsnøkkel kommunehelse.
 
 Øvrige medlemmer fordeler seg i syv priskategorier og skal betale Norsk helsenett SF følgende beløp per måned til forvaltning og drift av helsenettet, inkludert grunndata og helseID:
 
-1. Små virksomheter (omsetning 0–15 mill. kroner): 748 kroner
-2. Mellomstore virksomheter (omsetning 15–40 mill. kroner): 1 495 kroner
-3. Store virksomheter (omsetning 40–80 mill. kroner): 8 826 kroner
-4. Ekstra store virksomheter (omsetning mer enn 80 mill. kroner): 13 249 kroner
-5. Kjeder (10 eller flere lokasjoner): 748 kroner per lokasjon
-6. Fylkeskommuner: 13 249 kroner
-7. Virksomheter som yter helsehjelp til egne ansatte/beboere: 1 947 kroner.
+1. Små virksomheter (omsetning 0–15 mill. kroner): 439 kroner
+2. Mellomstore virksomheter (omsetning 15–40 mill. kroner): 1 795 kroner
+3. Store virksomheter (omsetning 40–80 mill. kroner): 10 602 kroner
+4. Ekstra store virksomheter (omsetning mer enn 80 mill. kroner): 15 914 kroner
+5. Kjeder (10 eller flere filialer som yter helsehjelp, registrert i Brønnøysundregisteret): 990 kroner per filial
+6. Fylkeskommuner og virksomheter som forvalter og tilgjengeliggjør helseopplysninger for helseregistre: 15 914 kroner
+7. Virksomheter som yter helsehjelp til egne ansatte/beboere: 3 017 kroner.
 
 Nye medlemmer i helsenettet faktureres fra og med måneden etter at de har signert medlemsavtale.
 
 Beløpene som nevnt i andre til fjerde ledd er uten merverdiavgift.
 
-> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023, endringen endret ved forskrift [22 des 2022 nr. 2496](forskrift/2022-12-22-2496)), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023, endringen endret ved forskrift [22 des 2022 nr. 2496](forskrift/2022-12-22-2496)), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026), [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
 
 ### § 14. Betaling for forvaltning og drift av Nasjonal kjernejournal
 
-Regionale helseforetak skal samlet betale Norsk helsenett SF 56,4 mill. kroner årlig til forvaltning og drift av Nasjonal kjernejournal. Betalingen fordeles på det enkelte regionale helseforetak etter fordelingsnøklene i det gjeldende inntektssystemet for fordeling av basisfinansieringen mellom de regionale helseforetakene.
+Regionale helseforetak skal samlet betale Norsk helsenett SF 73 mill. kroner årlig til forvaltning og drift av Nasjonal kjernejournal, herunder pasientens prøvesvar. Betalingen fordeles på det enkelte regionale helseforetak etter fordelingsnøklene i det gjeldende inntektssystemet for fordeling av basisfinansieringen mellom de regionale helseforetakene.
 
-Kommunene skal samlet betale Norsk helsenett SF 56,4 mill. kroner årlig til forvaltning og drift av Nasjonal kjernejournal. Betalingen fordeles på den enkelte kommune etter delkostnadsnøkkelen for kommunehelse i inntektssystemet for kommunene.
+Kommunene skal samlet betale Norsk helsenett SF 69,2 mill. kroner årlig til forvaltning og drift av Nasjonal kjernejournal, herunder pasientens prøvesvar. Betalingen fordeles på den enkelte kommune etter delkostnadsnøkkelen for kommunehelse i inntektssystemet for kommunene.
 
 Beløpene som nevnt i første og andre ledd er uten merverdiavgift.
 
-> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026), [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
 
 ### § 15. Betaling for forvaltning og drift av e-resept
 
-Regionale helseforetak skal samlet betale Norsk helsenett SF 81,2 mill. kroner årlig til forvaltning og drift av e-resept. Betalingen fordeles på det enkelte regionale helseforetak etter fordelingsnøklene i det gjeldende inntektssystemet for fordeling av basisfinansieringen mellom de regionale helseforetakene.
+Regionale helseforetak skal samlet betale Norsk helsenett SF 79,4 mill. kroner årlig til forvaltning og drift av e-resept. Betalingen fordeles på det enkelte regionale helseforetak etter fordelingsnøklene i det gjeldende inntektssystemet for fordeling av basisfinansieringen mellom de regionale helseforetakene.
 
-Kommunene skal samlet betale Norsk helsenett SF 81,2 mill. kroner årlig til forvaltning og drift av e-resept. Betalingen fordeles på den enkelte kommune etter delkostnadsnøkkelen for kommunehelse i inntektssystemet for kommunene.
+Kommunene skal samlet betale Norsk helsenett SF 79,4 mill. kroner årlig til forvaltning og drift av e-resept. Betalingen fordeles på den enkelte kommune etter delkostnadsnøkkelen for kommunehelse i inntektssystemet for kommunene.
 
-Apotek og bandasjister skal samlet betale Norsk helsenett SF 11,8 mill. kroner årlig til forvaltning og drift av e-resept. Betalingen fordeles basert på virksomhetenes oppslag i e-resept som fører til salg.
+Apotek og bandasjister skal samlet betale Norsk helsenett SF 10,1 mill. kroner årlig til forvaltning og drift av e-resept. Betalingen fordeles basert på virksomhetenes oppslag i e-resept som fører til salg.
 
 Beløpene som nevnt i første til tredje ledd er uten merverdiavgift.
 
-> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026), [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
 
 ### § 16. Betaling for forvaltning og drift av nasjonal innbyggerportal (helsenorge.no)
 
-Regionale helseforetak skal samlet betale Norsk helsenett SF 202,1 mill. kroner årlig til forvaltning og drift av [helsenorge.no](https://www.helsenorge.no/). Betalingen fordeles på det enkelte regionale helseforetak etter fordelingsnøklene i det gjeldende inntektssystemet for fordeling av basisfinansieringen mellom de regionale helseforetakene.
+Regionale helseforetak skal samlet betale Norsk helsenett SF 212,8 mill. kroner årlig til forvaltning og drift av helsenorge.no. Betalingen fordeles på det enkelte regionale helseforetak etter fordelingsnøklene i det gjeldende inntektssystemet for fordeling av basisfinansieringen mellom de regionale helseforetakene.
 
-Kommunene skal samlet betale Norsk helsenett SF 202,1 mill. kroner årlig til forvaltning og drift av helsenorge.no. Betalingen fordeles på den enkelte kommune etter delkostnadsnøkkelen for kommunehelse i inntektssystemet for kommunene.
+Kommunene skal samlet betale Norsk helsenett SF 212,8 mill. kroner årlig til forvaltning og drift av helsenorge.no. Betalingen fordeles på den enkelte kommune etter delkostnadsnøkkelen for kommunehelse i inntektssystemet for kommunene.
 
 Beløpene som nevnt i første og andre ledd er uten merverdiavgift.
 
-> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [22 des 2021 nr. 3883](forskrift/2021-12-22-3883) (i kraft 1 jan 2022), endret ved forskrifter [2 des 2022 nr. 2070](forskrift/2022-12-02-2070) (i kraft 1 jan 2023), [18 des 2023 nr. 2119](forskrift/2023-12-18-2119) (i kraft 1 jan 2024), [10 des 2024 nr. 3173](forskrift/2024-12-10-3173) (i kraft 1 jan 2025), [22 des 2025 nr. 2858](forskrift/2025-12-22-2858) (i kraft 1 jan 2026), [17 des 2026 nr. 2972](forskrift/2026-12-17-2972) (i kraft 1 jan 2027).
 
 ### § 17. Konsumprisindeks og fakturering
 
