@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "1964-01-01"
-last_change_in_force: "2025-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-09-27"
-xml_hash: "090d0ea3eb7482351ed72b0f9db152fe8781f4c6573dd26b1abcfbb79ae757dc"
+xml_hash: "6221855bfaea701f46f1f79b7a555453f8e4d954ed8823631c5faa6b0e1e92de"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-31T10:11:58.876981+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -368,7 +368,7 @@ Etter nærare føresegner som vegstyremaktene fastsett, kan skogsvirke plasseras
 
 Erstatning på grunn av byggegrenser fastsette i eller i medhald av [§ 29](lov/1963-06-21-23/§29), jfr. [§ 30](lov/1963-06-21-23/§30), kan bortsett frå i ekspropriasjonssak berre krevjast av den som har søkt om løyve etter [§ 30](lov/1963-06-21-23/§30) og som, etter at han har fått avslag, har klaga saka inn for høgre styremakt og har fått klageavgjerda mot seg. Kravet vert forelda eit år etter at vedkommande har fått melding om avgjerda eller er blitt kjent med eller burde ha gjort seg kjent med henne.
 
-Første leden gjeld tilsvarande for krav om erstatning for forbod fastsette i eller i medhald av føresegnene i §§ 32-35.
+Første leden gjeld tilsvarande for krav om erstatning for forbod fastsette i eller i medhald av føresegnene i [§§ 32](lov/1963-06-21-23/§32)-[35](lov/1963-06-21-23/§35).
 
 > Føyd til med [lov 21 mai 1967 nr. 4](lov/1967-05-21-4).
 
@@ -410,7 +410,7 @@ Avgjerd etter første, andre og fjerde ledd tar Statens vegvesen for riksvegar, 
 
 ### § 34
 
-Når byggverk eller anna innretning som nemnt i §§ 30 eller 32 heilt eller delvis ligg eller er plassert i strid med [denne lov](lov/1963-06-21-23/§30)a eller med føresegner gitt med heimel i lova, må byggverket eller innretninga ikkje utan særskilt løyve frå vegstyremakta på nokon måte endrast slik at byggverket eller innretninga vert meir i strid med lova. Byggverket eller innretninga må heller ikkje utan slikt løyve takast i bruk til vesentlig anna føremål enn før.
+Når byggverk eller anna innretning som nemnt i [§§ 30](lov/1963-06-21-23/§30) eller [32](lov/1963-06-21-23/§32) heilt eller delvis ligg eller er plassert i strid med [denne lov](lov/1963-06-21-23/§30)a eller med føresegner gitt med heimel i lova, må byggverket eller innretninga ikkje utan særskilt løyve frå vegstyremakta på nokon måte endrast slik at byggverket eller innretninga vert meir i strid med lova. Byggverket eller innretninga må heller ikkje utan slikt løyve takast i bruk til vesentlig anna føremål enn før.
 
 > Endra med [lover 1 mars 1996 nr. 11](lov/1996-03-01-11) (ikr. 1 apr 1996), [21 juni 2002 nr. 39](lov/2002-06-21-39) (ikr. 1 juli 2002 iflg. [res. 21 juni 2002 nr. 576](forskrift/2002-06-21-576)), [21 juni 2019 nr. 68](lov/2019-06-21-68) (ikr. 1 jan 2020 iflg. [res. 21 juni 2019 nr. 869](forskrift/2019-06-21-869)).
 
@@ -560,9 +560,9 @@ Så langt vegbrot, fare for vegbrot eller liknande omstende gjer det naudsynlig,
 
 Når eigedomsrett eller annen rett er vunnen etter [§§ 50](lov/1963-06-21-23/§50) eller [51](lov/1963-06-21-23/§51) eller etter avtale, skal det utferdast eit dokument som klårt seier kva rett det er, kor langt han går og kven som skal ha retten. Rett som knyter seg til riksveg, fylkesveg eller kommunal veg, skal i same rekkefylgd ligge hos staten, vedkomande fylkeskommune eller vedkomande kommune.
 
-Omregistrering i grunnboka eller matrikkelen i samband med overføring av vegmyndighet skjer ved namneendring. Det skal ikkje betales dokumentavgift etter § 6 i lov 12. desember 1975 nr. 59 om dokumentavgift eller rettsgebyr etter § 21 i lov 17. desember 1982 nr. 86 om rettsgebyr ved overføringa.
+Omregistrering i grunnboka eller matrikkelen i samband med overføring av vegmyndighet skjer ved namneendring. Det skal ikkje betalast rettsgebyr etter [tinglysingsloven § 12 b](lov/1935-06-07-2/§12b) ved overføringa.
 
-> Endra med lov [19 juni 2009 nr. 109](lov/2009-06-19-109) (ikr. 1 jan 2010). **Vert endra** ved lov [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
+> Endra med lover [19 juni 2009 nr. 109](lov/2009-06-19-109) (ikr. 1 jan 2010), [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
 
 ## Kap. VII. Private vegar.
 
