@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2010-01-01"
-last_change_in_force: "2026-10-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-08-13"
-xml_hash: "3a0a7849c8258bae909f4779bc5dfa9d202f6fda4e4db9bb67d43986d39d44e7"
+xml_hash: "680317b8a4d0b09aea2c4b7490aaa2ea97e776e74121c9a5451546ff0c119c25"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32004L0038"
@@ -1139,7 +1139,7 @@ Det kan bare oppnevnes personer som
 
 1. er norske statsborgere og bosatt i Norge
 2. er mellom 18 og 70 år på oppnevningstidspunktet
-3. ikke er under offentlig gjeldsforhandling eller konkursbehandling eller i konkurskarantene
+3. ikke er under rekonstruksjonsforhandling eller konkursbehandling eller i konkurskarantene
 4. fyller kravene til vandel i [domstolloven § 72](lov/1915-08-13-5/§72)
 5. har tilstrekkelige norskkunnskaper og
 6. er personlig egnet til oppgaven.
@@ -1157,7 +1157,7 @@ Nemndas møter foregår for lukkede dører. Enhver som deltar ved behandlingen a
 
 Kongen kan gi forskrift med nærmere bestemmelser om oppnevning av nemndmedlemmer og om vilkårene for å bli løst fra vervet.
 
-> Endret ved lover [13 apr 2012 nr. 15](lov/2012-04-13-15) (ikr. 1 mai 2012 iflg. [res. 13 apr 2012 nr. 327](forskrift/2012-04-13-327)), [21 juni 2013 nr. 92](lov/2013-06-21-92) (ikr. 1 jan 2014 iflg. [res. 13 des 2013 nr. 1497](forskrift/2013-12-13-1497)), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [12 juni 2020 nr. 66](lov/2020-06-12-66) (ikr. 12 juni 2020 iflg. [res. 12 juni 2020 nr. 1185](forskrift/2020-06-12-1185)), [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)), [18 juni 2021 nr. 127](lov/2021-06-18-127) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 2026](forskrift/2021-06-18-2026)), [2 juni 2023 nr. 20](lov/2023-06-02-20) (i kraft 1 jan 2025 iflg. [res. 15 sep 2023 nr. 2100](forskrift/2023-09-15-2100)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [13 apr 2012 nr. 15](lov/2012-04-13-15) (ikr. 1 mai 2012 iflg. [res. 13 apr 2012 nr. 327](forskrift/2012-04-13-327)), [21 juni 2013 nr. 92](lov/2013-06-21-92) (ikr. 1 jan 2014 iflg. [res. 13 des 2013 nr. 1497](forskrift/2013-12-13-1497)), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [12 juni 2020 nr. 66](lov/2020-06-12-66) (ikr. 12 juni 2020 iflg. [res. 12 juni 2020 nr. 1185](forskrift/2020-06-12-1185)), [7 mai 2021 nr. 34](lov/2021-05-07-34) (ikr. 1 juni 2021 iflg. [res. 7 mai 2021 nr. 1416](forskrift/2021-05-07-1416)), [18 juni 2021 nr. 127](lov/2021-06-18-127) (ikr. 1 juli 2021 iflg. [res. 18 juni 2021 nr. 2026](forskrift/2021-06-18-2026)), [2 juni 2023 nr. 20](lov/2023-06-02-20) (i kraft 1 jan 2025 iflg. [res. 15 sep 2023 nr. 2100](forskrift/2023-09-15-2100)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 78. Avgjørelsesformer mv. i Utlendingsnemnda
 
@@ -1290,10 +1290,11 @@ Dersom det organet som behandler en sak etter loven her, anser det som nødvendi
 9. universiteter og offentlige høyskoler
 10. frittstående skoler og private høyskoler
 11. Direktoratet for høyere utdanning og kompetanse
+12. kriminalomsorgen
 
 Kongen skal i forskrift gi nærmere regler om hvilke organer som kan be om opplysninger etter første ledd, i hvilke sakstyper det kan innhentes opplysninger, hvem det kan innhentes opplysninger om og hvilke opplysninger som kan innhentes.
 
-> Endret ved lover [18 des 2009 nr. 132](lov/2009-12-18-132) (ikr. 8 jan 2010 iflg. [res. 8 jan 2010 nr. 3](forskrift/2010-01-08-3)), [24 juni 2011 nr. 30](lov/2011-06-24-30) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1252](forskrift/2011-12-16-1252)), [22 juni 2012 nr. 51](lov/2012-06-22-51) (ikr. 23 juni 2012 iflg. [res. 22 juni 2012 nr. 577](forskrift/2012-06-22-577)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [9 des 2016 nr. 88](lov/2016-12-09-88) (ikr. 1 okt 2017 iflg. [res. 9 juni 2017 nr. 718](forskrift/2017-06-09-718)), [20 des 2018 nr. 117](lov/2018-12-20-117) (ikr. 1 jan 2019 iflg. [res. 20 des 2018 nr. 2065](forskrift/2018-12-20-2065)), [25 mars 2022 nr. 16](lov/2022-03-25-16) (i kraft 1 juni 2022 iflg. [res. 20 mai 2022 nr. 886](forskrift/2022-05-20-886)). **Endres** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+> Endret ved lover [18 des 2009 nr. 132](lov/2009-12-18-132) (ikr. 8 jan 2010 iflg. [res. 8 jan 2010 nr. 3](forskrift/2010-01-08-3)), [24 juni 2011 nr. 30](lov/2011-06-24-30) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1252](forskrift/2011-12-16-1252)), [22 juni 2012 nr. 51](lov/2012-06-22-51) (ikr. 23 juni 2012 iflg. [res. 22 juni 2012 nr. 577](forskrift/2012-06-22-577)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [9 des 2016 nr. 88](lov/2016-12-09-88) (ikr. 1 okt 2017 iflg. [res. 9 juni 2017 nr. 718](forskrift/2017-06-09-718)), [20 des 2018 nr. 117](lov/2018-12-20-117) (ikr. 1 jan 2019 iflg. [res. 20 des 2018 nr. 2065](forskrift/2018-12-20-2065)), [25 mars 2022 nr. 16](lov/2022-03-25-16) (i kraft 1 juni 2022 iflg. [res. 20 mai 2022 nr. 886](forskrift/2022-05-20-886)), [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
 
 ### § 84 a. Utlevering av opplysninger til politiet
 
@@ -1342,7 +1343,11 @@ Kongen kan gi forskrift om hvilke opplysninger som skal gis etter første ledd, 
 
 ### § 84 c. Opplysningsplikt og unntak fra taushetsplikt for opplysninger om utlendinger i utlendingsinternat
 
-> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+Kriminalomsorgen skal etter anmodning gi politiet opplysninger om en utlending i utlendingsinternat til bruk i sak etter loven her, herunder om forhold av betydning for å avklare utlendingens identitet og andre opplysninger som er nødvendige for iverksetting av et vedtak som pålegger en utreiseplikt, jf. [§ 90](lov/2008-05-15-35/§90). Kriminalomsorgen har adgang til å gi opplysninger om utlendingen uten anmodning som nevnt i første punktum. Opplysninger etter første og annet punktum kan gis uten hinder av lovbestemt taushetsplikt.
+
+Kongen kan gi forskrift om hvilke opplysninger som skal gis etter denne bestemmelsen, om fremgangsmåten for innhenting av opplysninger og den videre behandling av de innhentede opplysninger.
+
+> Tilføyd ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
 
 ### § 85. Vandelsopplysninger i sak om familieinnvandring, jf. § 40 femte og sjette ledd og § 48
 
@@ -2081,39 +2086,191 @@ Ved vurderingen av unndragelsesfare etter første ledd kan også generelle erfar
 
 ### § 107. Utlendingsinternat
 
-En utlending som pågripes og interneres i medhold av [§ 106](lov/2008-05-15-35/§106) første ledd, skal som hovedregel anbringes i utlendingsinternat eller på annet særskilt tilrettelagt innkvarteringssted. På særskilt tilrettelagt innkvarteringssted som nevnt i første punktum gjelder reglene i tredje til sjuende ledd så langt de passer.
+En utlending som pågripes og interneres i medhold av [§ 106 første ledd](lov/2008-05-15-35/§106/ledd/1), skal som hovedregel anbringes i utlendingsinternat eller på annet særskilt tilrettelagt innkvarteringssted. På særskilt tilrettelagt innkvarteringssted som nevnt i første punktum gjelder denne bestemmelsen og [§ 107 a](lov/2008-05-15-35/§107a) til [§ 107](lov/2008-05-15-35/§107) i så langt de passer.
 
-Utlendingsinternatet er ikke underlagt kriminalomsorgen, men administreres av politiet.
+Formålet med utlendingsinternat er å tjene som oppholdssted for utlendinger som er internert, og legge til rette for politiets arbeid med å avklare identitet og returnere utlendinger uten lovlig opphold i Norge.
 
-Utlendingen har rett til blant annet å motta besøk, telefonere, motta og sende postsendinger, helsetjenester, fellesskap, opphold i friluft, fysisk aktivitet, privatliv, religionsutøvelse og livssynsutøvelse, såfremt ikke annet følger av loven her.
+Utlendingsinternat kan være lukket. For øvrig kan det ikke besluttes eller iverksettes begrensninger i utlendingens frihet eller rettigheter ut over det som har hjemmel i lov eller i forskrift i medhold av lov. Ved alle beslutninger og handlinger som berører barn, skal barnets beste være et grunnleggende hensyn.
 
-Når det er nødvendig for å opprettholde ro, orden eller sikkerhet, eller sikre iverksetting av et vedtak som pålegger en utreiseplikt, jf. [§ 90](lov/2008-05-15-35/§90), kan politiet
+Barn skal holdes adskilt fra voksne med mindre det motsatte anses å være det beste for barnet.
 
-1. undersøke utlendingens person, rom og eiendeler, samt øvrige gjenstander, rom og areal på internatets område,
-2. midlertidig frata og forvare utlendingens penger og andre gjenstander,
-3. kontrollere og begrense utlendingens besøk, telefonsamtaler og postsendinger,
-4. kontrollere og begrense utlendingens fysiske aktivitet, opphold i friluft, religionsutøvelse og livssynsutøvelse, eller
-5. visitere besøkende og andre som oppholder seg på internatets område.
+Kriminalomsorgen skal gjennom samarbeid med andre offentlige etater legge til rette for at utlendingen mottar de tjenester som lovgivningen gir krav på.
 
-Tiltak etter bokstav a, b og c kan også iverksettes overfor en utlending når det er grunn til å tro at vedkommende skjuler eller tilbakeholder opplysninger om sin eller en annen utlendings identitet eller oppholdssted. Telefonavlytting etter bokstav c kan ikke foretas uten at samtalepartnerne er varslet på forhånd. Tiltak etter bokstav e kan også iverksettes for å undersøke om vedkommende skjuler opplysninger om en utlendings identitet. Tiltak etter dette leddet kan ikke iverksettes overfor utlendingens prosessfullmektig eller representanter for offentlig myndighet.
+Utlendingsinternatets fellesområder kan overvåkes med kamera.
 
-Når det er strengt nødvendig for å opprettholde ro, orden eller sikkerhet, eller sikre iverksetting av et vedtak som pålegger en utreiseplikt, jf. [§ 90](lov/2008-05-15-35/§90), og andre, mindre inngripende tiltak forgjeves har vært forsøkt eller åpenbart vil være utilstrekkelig, kan politiet
+Kriminalomsorgen kan behandle personopplysninger, herunder personopplysninger som nevnt i [personvernforordningen artikkel 9](lov/2018-06-15-38/gdpr/a9) og [10](lov/2018-06-15-38/gdpr/a10), når dette er nødvendig for å utøve myndighet eller utføre andre oppgaver etter [§ 107](lov/2008-05-15-35/§107) til [§ 107 i](lov/2008-05-15-35/§107i).
 
-1. bruke makt og godkjente maktmidler, jf. [politiloven § 6](lov/1995-08-04-53/§6) fjerde ledd,
-2. plassere utlendingen i særlig sikret avdeling eller sikkerhetscelle, eller
-3. utelukke utlendingen helt eller delvis fra fellesskapet på internatet.
+For å ivareta formålet med oppholdet på internatet og overholdelse av utlendingens rettigheter skal kriminalomsorgen føre register med opplysninger om beslutninger som tas, ankomster, gjennomførte kontrolltiltak, bruk av makt og maktmidler, hendelser, interne flyttinger, utpasseringer, tidspunkt for tilsyn og behandling fra helsepersonell.
 
-Uttalelse fra lege skal så vidt mulig innhentes og tas i betraktning ved vurderingen av iverksetting og opprettholdelse av tiltak etter dette leddet bokstav b og c.
+Kongen kan gi utfyllende bestemmelser i forskrift til [§ 107](lov/2008-05-15-35/§107) til [§ 107 i](lov/2008-05-15-35/§107i).
 
-Tiltak etter fjerde og femte ledd kan ikke brukes når det vil være et uforholdsmessig inngrep. Slike tiltak skal brukes med varsomhet. Politiet skal fortløpende vurdere om det er grunnlag for å opprettholde tiltaket.
+> Endret ved lover [20 nov 2015 nr. 94](lov/2015-11-20-94), [20 nov 2015 nr. 94](lov/2015-11-20-94) (endring endret ved lov [15 des 2017 nr. 108](lov/2017-12-15-108)), [20 apr 2018 nr. 9](lov/2018-04-20-9) (ikr. 15 mai 2018 iflg. [res. 20 apr 2018 nr. 590](forskrift/2018-04-20-590)), [11 juni 2021 nr. 72](lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](forskrift/2022-12-16-2254)), [4 april 2025 nr. 7](lov/2025-04-04-7) (i kraft 2 juni 2025 iflg. [res. 4 april 2025 nr. 602](forskrift/2025-04-04-602)), [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
 
-For å sikre formålet med oppholdet i internatet og utlendingenes rettigheter kan politiet føre register med opplysninger om beslutninger som tas, ankomster, gjennomførte kontrolltiltak, bruk av makt og maktmidler, hendelser, interne flyttinger, utpasseringer, tidspunkt for tilsyn og behandling fra helsepersonell.
+### § 107 a. Begrensninger i utlendingens bevegelsesfrihet
 
-Kongen kan gi utfyllende bestemmelser i forskrift.
+Kriminalomsorgen kan gi generelle anvisninger for hvor utlendingene kan oppholde seg innenfor utlendinginternatets område.
 
-> Endret ved lover [20 nov 2015 nr. 94](lov/2015-11-20-94), [20 nov 2015 nr. 94](lov/2015-11-20-94) (endring endret ved lov [15 des 2017 nr. 108](lov/2017-12-15-108)), [20 apr 2018 nr. 9](lov/2018-04-20-9) (ikr. 15 mai 2018 iflg. [res. 20 apr 2018 nr. 590](forskrift/2018-04-20-590)), [11 juni 2021 nr. 72](lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](forskrift/2022-12-16-2254)), [4 april 2025 nr. 7](lov/2025-04-04-7) (i kraft 2 juni 2025 iflg. [res. 4 april 2025 nr. 602](forskrift/2025-04-04-602)). **Endres** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+Når det er nødvendig for å opprettholde ro eller sikkerhet ved internatet, kan kriminalomsorgen låse utlendingene inn på eget rom om natten.
 
-### § 107 a. Tilsynsrådet for tvangsreturer og utlendingsinternatet
+Dersom det er forhold ved den enkelte som gjør innlåsing etter annet ledd uforholdsmessig tyngende, skal vedkommende ikke låses inn, eller innlåsingstiden skal reduseres tilstrekkelig til at inngrepet ikke er uforholdsmessig. Utlendinger under 18 år kan ikke låses inn etter denne bestemmelsen.
+
+Når en utlending har oppholdt seg i internatet i 72 timer og vært innlåst etter annet ledd, skal kriminalomsorgen foreta en grundigere vurdering av om innlåsingen skal videreføres. Det skal også vurderes om innlåsing kan reduseres i tid per døgn. Videreføres innlåsingen, skal tiltaket deretter vurderes på nytt minst én gang per uke så lenge oppholdet varer.
+
+> Tilføyd ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 b. Midlertidig fratakelse av gjenstander
+
+Med de unntakene som følger av denne bestemmelsen og [§ 107 i første ledd](lov/2008-05-15-35/§107i/ledd/1), har utlendingen rett til å beholde og bruke egne eiendeler under oppholdet i utlendingsinternatet.
+
+Når det er nødvendig for å opprettholde sikkerheten ved internatet eller å unngå krenkelse av noens personvern eller ro, kan kriminalomsorgen midlertidig frata utlendingene
+
+1. elektroniske kommunikasjonsmidler med kamerafunksjon
+2. gjenstander som representerer en særskilt sikkerhetsmessig risiko
+3. gjenstander som er brukt slik at de forstyrrer andres ro i betydelig grad.
+
+Dersom det er forhold ved den enkelte som gjør fratakelse etter annet ledd uforholdsmessig tyngende, skal fratakelse ikke skje. Elektroniske kommunikasjonsmidler kan heller ikke fratas med mindre utlendingen på andre måter er sikret en rimelig adgang til å kommunisere muntlig og skriftlig med personer utenfor internatet.
+
+Når en utlending har oppholdt seg i internatet i 72 timer og er fratatt elektronisk kommunikasjonsmiddel etter annet ledd, skal kriminalomsorgen foreta en grundigere vurdering av om fratakelsen skal videreføres. Det skal også vurderes om utlendingen kan disponere kommunikasjonsmiddelet til tider av døgnet hvor utlendingen eventuelt er innlåst. Videreføres fratakelsen, skal tiltaket deretter vurderes på nytt minst én gang per uke så lenge oppholdet varer.
+
+> Tilføyd ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 c. Andre kontrolltiltak fra kriminalomsorgen
+
+Utlendingen har rett til å motta besøk, telefonere og sende og motta post, herunder å motta pakker fra besøkende under oppholdet i utlendingsinternatet. Kriminalomsorgen gir nærmere regler om praktiske sider ved gjennomføringen av besøk, telefonering og postforsendelser.
+
+Når det etter en individuell vurdering finnes nødvendig for å opprettholde sikkerheten ved internatet, og det ikke vil innebære et uforholdsmessig inngrep overfor den som kontrollen retter seg mot, kan kriminalomsorgen
+
+1. undersøke utlendingens person, rom eller gjenstander på internatets område
+2. kontrollere og begrense utlendingens tilgang til besøk, telefonsamtaler og postsendinger, herunder begrense hvilke gjenstander besøkende kan ta med inn i internatet
+3. visitere besøkende og andre som oppholder seg på internatets område.
+
+Kriminalomsorgen kan ikke avlytte telefonsamtaler eller andre samtaler uten at samtalepartene på forhånd er varslet om dette.
+
+Kontrolltiltak skal gjennomføres på en mest mulig skånsom måte og ikke være mer omfattende enn hensynet til sikkerhet krever. Beslutning om undersøkelse av en utlending ved avkledning treffes av enhetsleder eller den som enhetsleder gir slik myndighet.
+
+Det kan ikke gjennomføres kontrolltiltak etter bestemmelsen her overfor utlendingens advokat eller annen prosessfullmektig eller representanter for tilsynsorganer eller offentlig myndighet.
+
+> Tilføyd ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 d. Fellesskap og utelukkelse fra fellesskap
+
+Utlendingen har rett til fellesskap med andre under oppholdet i utlendingsinternatet. Utlendingen kan bare utelukkes fra fellesskap når mindre inngripende tiltak forgjeves har vært forsøkt eller åpenbart vil være utilstrekkelige. Det kan heller ikke besluttes utelukkelse dersom tiltaket sammen med andre tiltak etter [§ 107](lov/2008-05-15-35/§107) til [§ 107 g](lov/2008-05-15-35/§107g) vil innebære et uforholdsmessig inngrep overfor utlendingen.
+
+Kriminalomsorgen kan utelukke en utlending fra fellesskap helt eller delvis når dette er strengt nødvendig for å
+
+1. hindre utlendingen i å skade seg selv eller andre
+2. hindre betydelig materiell skade
+3. hindre utlendingen i å påvirke miljøet på internatet på en særlig negativ måte
+4. hindre rømning fra internatet
+5. hindre utbredelse av en allmennfarlig smittsom sykdom som smitter ved indirekte kontakt, dråpesmitte eller luftbåren smitte, eller
+6. sikre forsvarlig drift av internatet når det har oppstått akutte bygningsmessige, bemanningsmessige eller sikkerhetsmessige forhold som truer sikkerheten.
+
+Dersom hensyn til sikkerhet krever det, kan utelukkelse etter annet ledd skje ved overføring til særlig sikret avdeling.
+
+En utlending under 18 år kan bare utelukkes fra fellesskap dersom dette er tvingende nødvendig. Før beslutning om utelukkelse av en utlending under 18 år skal kriminalomsorgen så vidt mulig innhente råd fra en ansatt med barnefaglig kompetanse og innhente informasjon fra den kommunale helse- og omsorgstjenesten. Det skal fremgå av beslutningen at hensynet til barnets beste har vært et grunnleggende hensyn, og hvordan dette hensynet er avveid mot øvrige hensyn.
+
+Utelukkelse skal ikke være mer omfattende eller vare lenger enn det som er strengt nødvendig for å oppnå formålet. Kriminalomsorgen skal fortløpende vurdere om det fortsatt er grunnlag for utelukkelsen. Kriminalomsorgen skal søke å avhjelpe negative virkninger av utelukkelsen.
+
+En utlending som er utelukket fra fellesskapet, skal ha tilsyn fra kriminalomsorgen så ofte som utlendingens situasjon tilsier, og daglig tilbys minst to timers meningsfull kontakt med andre personer. En utlending under 18 år som er utelukket fra fellesskapet, skal til enhver tid kunne kontakte kriminalomsorgens ansatte og ha tilgang til meningsfull kontakt med andre mennesker.
+
+Kriminalomsorgen skal uten ugrunnet opphold varsle den kommunale helse- og omsorgstjenesten om en utlending som er utelukket fra fellesskapet, og anmode om tilsyn og oppfølging av utlendingen.
+
+Beslutning om utelukkelse skal treffes av enhetsleder eller den som enhetsleder gir slik myndighet. En utlending som er utelukket, skal gis anledning til å kontakte advokat eller annen prosessfullmektig.
+
+Dersom behovet for å utelukke en utlending etter andre ledd bokstav a til e vedvarer, må ny beslutning treffes senest innen syv dager og videre senest hver syvende dag. Hvis utelukkelsen overstiger 14 dager, overtar regionalt nivå beslutningskompetansen. Gjelder utelukkelsen en utlending under 18 år, skal regionalt nivå umiddelbart gis melding om utelukkelsen, og regionalt nivå overtar beslutningskompetansen etter tre døgn. Kriminalomsorgsdirektoratet skal gis melding om utelukkelse som har vart i mer enn 30 dager, og deretter en ny melding hver fjortende dag.
+
+Utelukkelse etter annet ledd bokstav f kan ikke overstige syv dager. Regionalt nivå skal gis melding om utelukkelsen dersom utelukkelse etter annet ledd bokstav f overstiger ett døgn.
+
+> Tilføyd ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 e. Generelle vilkår for kriminalomsorgens bruk av makt og maktmidler
+
+Kriminalomsorgen kan bare benytte makt overfor en utlending under opphold i utlendingsinternatet når dette er strengt nødvendig for å gjennomføre tiltak etter [§ 107 a](lov/2008-05-15-35/§107a) til [§ 107 d](lov/2008-05-15-35/§107d), og kan bare benytte maktmiddel når dette har hjemmel i [§ 107 f](lov/2008-05-15-35/§107f) eller [§ 107 g](lov/2008-05-15-35/§107g) og Kriminalomsorgsdirektoratet har godkjent maktmiddelet for bruk ved utlendingsinternatet.
+
+Det kan bare benyttes makt eller maktmidler når mindre inngripende tiltak forgjeves har vært forsøkt eller åpenbart vil være utilstrekkelige og inngrepet ikke vil innebære et uforholdsmessig inngrep.
+
+Makt og maktmidler skal ikke brukes i større omfang eller lenger enn det som er strengt nødvendig for å oppnå formålet. Kriminalomsorgen skal fortløpende vurdere om det fortsatt er grunnlag for maktbruken. Makt og maktmidler skal brukes med varsomhet, slik at ingen blir påført unødig skade eller lidelse.
+
+Beslutning om bruk av maktmiddel skal treffes av enhetsleder eller den som enhetsleder gir slik myndighet. Beslutningen skal nedtegnes skriftlig og begrunnes. Gjelder beslutningen en utlending under 18 år, skal det fremgå av beslutningen at hensynet til barnets beste har vært et grunnleggende hensyn, og hvordan dette hensynet er avveid mot øvrige hensyn.
+
+> Tilføyd ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 f. Kriminalomsorgens adgang til å bruke maktmidler
+
+Kriminalomsorgen kan benytte håndjern, strips eller spyttbeskytter, eller en kombinasjon av disse, når vilkårene etter [§ 107 e](lov/2008-05-15-35/§107e) er oppfylt og bruken er strengt nødvendig for å
+
+1. hindre alvorlig angrep eller skade på person
+2. hindre andre fysiske angrep på person når angrepet er egnet til å skape frykt, smerte eller annet betydelig ubehag
+3. hindre iverksettelse av alvorlige trusler eller betydelig materiell skade
+4. hindre alvorlige opptøyer eller uroligheter, eller
+5. hindre rømning fra utlendingsinternatet, fra annet oppholdssted eller under transport.
+
+På samme vilkår som i første ledd kan kriminalomsorgen benytte skjold, kølle eller gass for å
+
+1. hindre alvorlig angrep eller skade på person
+2. stanse alvorlige opptøyer eller uroligheter
+3. hindre rømning fra utlendingsinternatet, fra annet oppholdssted eller under transport, eller
+4. sikre tilgang til sperret eller forskanset rom.
+
+Overfor en utlending under 18 år kan kriminalomsorgen bare benytte maktmidler etter denne bestemmelsen når det er tvingende nødvendig for å oppnå formålet. Spyttbeskytter og maktmidler etter annet ledd kan ikke brukes overfor en utlending under 18 år.
+
+Maktmidler skal bare brukes under tilsyn av ansatte.
+
+> Tilføyd ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 g. Overføring til sikkerhetscelle
+
+Kriminalomsorgen kan overføre en utlending til sikkerhetscelle når vilkårene etter [§ 107 e](lov/2008-05-15-35/§107e) er oppfylt og det er strengt nødvendig for å
+
+1. hindre alvorlig angrep eller skade på person
+2. hindre at utlendingen påfører seg selv alvorlig skade, eller
+3. hindre betydelig materiell skade.
+
+En utlending under 18 år kan ikke overføres til sikkerhetscelle, bortsett fra helt kortvarig dersom det er tvingende nødvendig for å redde liv.
+
+En utlending som er i sikkerhetscelle, skal ha tilsyn fra kriminalomsorgen så ofte som forholdene tilsier, og minst én gang i halvtimen, og på en måte som sikrer at utlendingens grunnleggende behov og trygghet er ivaretatt. Negative virkninger av opphold i sikkerhetscelle skal søkes avhjulpet.
+
+Kriminalomsorgen skal straks varsle den kommunale helse- og omsorgstjenesten om overføring til sikkerhetscelle og anmode om tilsyn og oppfølging av utlendingen.
+
+En utlending som er overført til sikkerhetscelle, skal gis anledning til å kontakte advokat eller annen prosessfullmektig.
+
+Dersom behovet for overføringen vedvarer, må ny beslutning treffes senest innen tolv timer og videre senest hver nye tolvte time. Det skal registreres minst hver sjette time hvordan plikten til fortløpende å vurdere om overføringen skal videreføres, følges opp.
+
+Hvis overføringen til sikkerhetscelle overstiger tre døgn, overtar regionalt nivå beslutningskompetansen. Kriminalomsorgsdirektoratet skal gis melding om overføring som overstiger seks døgn.
+
+> Tilføyd ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 h. Saksbehandlingsregler for kriminalomsorgen. Taushetsplikt
+
+Kriminalomsorgens beslutninger etter loven her kan treffes av lokalt nivå i kriminalomsorgen med mindre det følger av lov eller instruks fra Kriminalomsorgsdirektoratet at beslutningsmyndigheten ligger til overordnet nivå i kriminalomsorgen.
+
+[Forvaltningsloven](lov/1967-02-10) gjelder for kriminalomsorgens utførelse av oppgaver etter loven her. Saksbehandlingen, beslutningen og underretning om beslutningen til utlendingen kan være muntlig når tidsmessige grunner gjør det nødvendig. For beslutninger som kan påklages, er klagefristen syv dager. Ved beslutning om utelukkelse fra fellesskap etter [§ 107 d](lov/2008-05-15-35/§107d) eller overføring til sikkerhetscelle etter [§ 107 g](lov/2008-05-15-35/§107g) løper klagefristen først fra det tidspunktet utelukkelsen eller overføringen opphører.
+
+Enhver som er tilsatt i eller utfører tjeneste eller arbeid for kriminalomsorgen, har taushetsplikt om det som vedkommende i forbindelse med tjenesten får vite om forhold av betydning for sikkerheten ved utlendingsinternatet og om opplysninger knyttet til forestående tvangsreturer og andre opplysninger som det av hensyn til politiets operative virksomhet eller arbeid med tvangsreturer er behov for å holde hemmelig.
+
+> Tilføyd ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 i. Kontrolltiltak fra politiet
+
+Når det er grunn til å tro at utlendingen skjuler eller tilbakeholder opplysninger om sin eller en annen utlendings identitet eller oppholdssted, eller det er nødvendig for å sikre iverksetting av et vedtak som pålegger en utreiseplikt etter [§ 90](lov/2008-05-15-35/§90), kan politiet
+
+1. undersøke utlendingens person, rom eller gjenstander på internatets område
+2. midlertidig frata utlendingen gjenstander, herunder elektroniske kommunikasjonsmidler
+3. kontrollere og begrense utlendingens tilgang til besøk, telefonsamtaler og postsendinger.
+
+Politiet kan visitere besøkende og andre som oppholder seg på internatets område, for å undersøke om vedkommende skjuler opplysninger om en utlendings identitet, eller når det er nødvendig for å sikre iverksetting av et vedtak som pålegger en utreiseplikt.
+
+Tiltak etter første og annet ledd kan ikke besluttes dersom tiltaket vil innebære et uforholdsmessig inngrep overfor den som kontrollen retter seg mot. Politiet skal fortløpende vurdere om det er grunnlag for å opprettholde tiltaket.
+
+Politiet kan ikke avlytte telefonsamtaler eller andre samtaler uten at samtalepartene på forhånd er varslet om dette.
+
+Politiet kan overlate til kriminalomsorgen å gjennomføre kontroll og begrensninger i tilgangen til besøk, telefonsamtaler og postsendinger etter bestemmelsen her.
+
+Det kan ikke gjennomføres kontrolltiltak etter bestemmelsen her overfor utlendingens advokat eller annen prosessfullmektig eller representanter for tilsynsorganer eller offentlig myndighet.
+
+> Tilføyd ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+
+### § 107 j. Tilsynsrådet for tvangsreturer og utlendingsinternatet
 
 Et uavhengig tilsynsråd fører tilsyn med tvangsreturer, driften av utlendingsinternatet og særskilt tilrettelagte innkvarteringssteder og behandlingen av utlendingene som oppholder seg der.
 
@@ -2121,39 +2278,7 @@ Enhver som utfører tjeneste eller arbeid for tilsynsrådet, har taushetsplikt e
 
 Kongen kan gi utfyllende bestemmelser i forskrift.
 
-> Tilføyd ved lov [11 juni 2021 nr. 72](lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](forskrift/2022-12-16-2254)), endret ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1283](forskrift/2026-06-19-1283)). **Endres** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft fra den tid Kongen bestemmer, blir § 107 j).
-
-### § 107 b. Midlertidig fratakelse av gjenstander
-
-> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
-
-### § 107 c. Andre kontrolltiltak fra kriminalomsorgen
-
-> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
-
-### § 107 d. Fellesskap og utelukkelse fra fellesskap
-
-> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
-
-### § 107 e. Generelle vilkår for kriminalomsorgens bruk av makt og maktmidler
-
-> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
-
-### § 107 f. Kriminalomsorgens adgang til å bruke maktmidler
-
-> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
-
-### § 107 g. Overføring til sikkerhetscelle
-
-> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
-
-### § 107 h. Saksbehandlingsregler for kriminalomsorgen. Taushetsplikt
-
-> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
-
-### § 107 i. Kontrolltiltak fra politiet
-
-> **Tilføyes** ved lov [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991)).
+> Tilføyd ved lov [11 juni 2021 nr. 72](lov/2021-06-11-72) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2254](forskrift/2022-12-16-2254)), endret ved lover [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1283](forskrift/2026-06-19-1283)), [18 des 2026 nr. 90](lov/2026-12-18-90) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2991](forskrift/2026-12-18-2991), tidligere § 107a).
 
 ### § 108. Straff
 
