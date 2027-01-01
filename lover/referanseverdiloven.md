@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2016-01-01"
-last_change_in_force: "2025-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "9236d2f29fbd5cf68de146f8282d52ffa6963feba83f2033e075178445a56769"
+xml_hash: "81882ef9eee636f3cbb05f4dde38eecce023cb7d36f9cf1dd3f22f362e96c523"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32016R1011"
@@ -114,9 +114,11 @@ Ved pålegg etter [§§ 7](lov/2015-12-04-95/§7) og [8](lov/2015-12-04-95/§8) 
 
 (1) Dersom styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i foretak med tillatelse eller godkjenning av registrering etter denne loven har overtrådt eller medvirket til overtredelse av bestemmelser gitt i eller i medhold av loven her, kan Finanstilsynet fatte vedtak om at vedkommende ikke kan inneha ledelsesfunksjon i administrator som nevnt i [§ 2](lov/2015-12-04-95/§2) eller bidragsytere under tilsyn, dersom overtredelsen eller medvirkningen til denne medfører at vedkommende må anses uskikket til å inneha slik ledelsesfunksjon.
 
-(2) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+(2) Et vedtak etter første ledd kan gis for et tidsrom av inntil fem år.
 
-> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 81](lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).
+(3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+
+> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)), endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 81](lov/2026-12-18-81) (i kraft fra den tid Kongen bestemmer).
 
 ## § 11. Administrativ inndragning
 
@@ -148,7 +150,7 @@ Ved pålegg etter [§§ 7](lov/2015-12-04-95/§7) og [8](lov/2015-12-04-95/§8) 
 
 (1) Finanstilsynet kan ilegge overtredelsesgebyr ved overtredelse av bestemmelser som nevnt i referanseverdiforordningen artikkel 42 nr. 1 eller forskrifter gitt til utfylling av disse bestemmelsene. Det samme gjelder ved overtredelse av pålegg om å innrette seg etter bestemmelser som nevnt i første punktum eller ved brudd på plikter som følger av enkeltvedtak gitt med hjemmel i disse bestemmelsene. Overtredelsesgebyr kan også ilegges ved manglende etterlevelse av pålegg om opplysningsplikt gitt i medhold av [§§ 4](lov/2015-12-04-95/§4) eller [5](lov/2015-12-04-95/§5) eller finanstilsynsloven, og ved brudd på vilkår i tillatelse eller godkjenning etter [§ 2](lov/2015-12-04-95/§2).
 
-(2) Fysiske personer kan ilegges overtredelsesgebyr bare for forsettlige eller uaktsomme overtredelser. [Forvaltningsloven § 46](lov/1967-02-10/§46) første ledd gjelder for foretak.
+(2) Fysiske personer kan ilegges overtredelsesgebyr bare for forsettlige eller uaktsomme overtredelser. Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på vegne av foretaket, forsettlig eller uaktsomt har begått en overtredelse som nevnt i første ledd.
 
 (3) For juridiske personer kan det fastsettes overtredelsesgebyr på inntil 10 millioner kroner, eller opptil 10 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap. For et morselskap eller et datterselskap av et morselskap som skal utarbeide konsernregnskap etter direktiv [2013/34/EU](eu/32013l0034), skal den relevante samlede omsetningen være den samlede årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver, etter siste godkjente konsernregnskap. For overtredelse av referanseverdiforordningens artikkel 11 nr. 1 bokstav d eller artikkel 11 nr. 4 er grensene henholdsvis 2,5 millioner kroner og 2 prosent av samlet årsomsetning.
 
@@ -160,7 +162,7 @@ Ved pålegg etter [§§ 7](lov/2015-12-04-95/§7) og [8](lov/2015-12-04-95/§8) 
 
 (7) Departementet kan i forskrift gi nærmere bestemmelser om kvalifisert skyldkrav for å ilegge overtredelsesgebyr. Departementet kan i forskrift gi nærmere regler om renter ved forsinket betaling av overtredelsesgebyr.
 
-> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
+> Tilføyd ved [lov 6 des 2019 nr. 76](lov/2019-12-06-76) (ikr. 20 des 2019 iflg. [res. 20 des 2019 nr. 1913](forskrift/2019-12-20-1913)), endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)). **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
 ## § 13. Momenter ved ileggelse av overtredelsesgebyr
 
