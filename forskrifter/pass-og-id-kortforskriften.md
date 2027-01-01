@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2020-10-19"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2025-07-08"
-xml_hash: "bf54145b7d4c5f8b8aaa75571b1986414f31a78b1479b4912035b64b896ddab7"
+xml_hash: "aa3516315d05a6af0c60cb953495632fba033aae18b52db03d032f0ea6a9a057"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -333,9 +333,9 @@ Midlertidig pass kan gis gyldighet for den tid som er nødvendig for å gjennomf
 
 For behandling av søknad om pass fremmet i Norge betales følgende gebyr:
 
-1. Ordinært pass til søkere over 16 år 840 kroner.
-2. Ordinært pass til søkere under 16 år 510 kroner.
-3. Midlertidig pass 1320 kroner.
+1. Ordinært pass til søkere over 16 år 980 kroner.
+2. Ordinært pass til søkere under 16 år 590 kroner.
+3. Midlertidig pass 1400 kroner.
 
 For behandling av søknad om pass fremmet ved norsk utenriksstasjon betales følgende gebyr:
 
@@ -349,20 +349,20 @@ Det påløper ikke gebyr ved utstedelse av nytt pass som erstatning for pass med
 
 Søknadsgebyret kan unntaksvis frafalles i samsvar med retningslinjer gitt av Politidirektoratet.
 
-> Endret ved forskrifter [21 des 2020 nr. 3045](forskrift/2020-12-21-3045) (i kraft 1 jan 2021), [18 des 2023 nr. 2097](forskrift/2023-12-18-2097) (i kraft 1 jan 2024), [16 des 2024 nr. 3145](forskrift/2024-12-16-3145) (i kraft 1 jan 2025), [18 des 2025 nr. 2657](forskrift/2025-12-18-2657) (i kraft 1 jan 2026). **Endres** ved forskrift [18 des 2026 nr. 3109](forskrift/2026-12-18-3109) (i kraft 1 jan 2027).
+> Endret ved forskrifter [21 des 2020 nr. 3045](forskrift/2020-12-21-3045) (i kraft 1 jan 2021), [18 des 2023 nr. 2097](forskrift/2023-12-18-2097) (i kraft 1 jan 2024), [16 des 2024 nr. 3145](forskrift/2024-12-16-3145) (i kraft 1 jan 2025), [18 des 2025 nr. 2657](forskrift/2025-12-18-2657) (i kraft 1 jan 2026), [18 des 2026 nr. 3109](forskrift/2026-12-18-3109) (i kraft 1 jan 2027).
 
 ### § 7-2. Søknadsgebyr for nasjonalt ID-kort
 
 For behandling av søknad om nasjonalt ID-kort betales følgende gebyr:
 
-1. Nasjonalt ID-kort til søkere over ti år 840 kroner.
-2. Nasjonalt ID-kort til søkere under ti år 510 kroner.
+1. Nasjonalt ID-kort til søkere over ti år 930 kroner.
+2. Nasjonalt ID-kort til søkere under ti år 560 kroner.
 
 Søknadsgebyret refunderes ikke ved avslag på søknaden.
 
 Det påløper ikke gebyr ved utstedelse av nytt nasjonalt ID-kort som erstatning for nasjonalt ID-kort med produksjonsfeil.
 
-> Endret ved forskrifter [21 des 2020 nr. 3045](forskrift/2020-12-21-3045) (i kraft 1 jan 2021), [18 des 2023 nr. 2097](forskrift/2023-12-18-2097) (i kraft 1 jan 2024), [16 des 2024 nr. 3145](forskrift/2024-12-16-3145) (i kraft 1 jan 2025), [18 des 2025 nr. 2657](forskrift/2025-12-18-2657) (i kraft 1 jan 2026). **Endres** ved forskrift [18 des 2026 nr. 3109](forskrift/2026-12-18-3109) (i kraft 1 jan 2027).
+> Endret ved forskrifter [21 des 2020 nr. 3045](forskrift/2020-12-21-3045) (i kraft 1 jan 2021), [18 des 2023 nr. 2097](forskrift/2023-12-18-2097) (i kraft 1 jan 2024), [16 des 2024 nr. 3145](forskrift/2024-12-16-3145) (i kraft 1 jan 2025), [18 des 2025 nr. 2657](forskrift/2025-12-18-2657) (i kraft 1 jan 2026), [18 des 2026 nr. 3109](forskrift/2026-12-18-3109) (i kraft 1 jan 2027).
 
 ### § 7-3. Søknadsgebyr ved samtidig søknad om pass og nasjonalt ID-kort
 
