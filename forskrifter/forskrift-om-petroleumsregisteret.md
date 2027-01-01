@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Energidepartementet"
 date_in_force: "1997-07-01"
-last_change_in_force: "2024-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "7260406ac15c49ee0fd0811a807b56886bd8a85ad0a048461631570132642ab7"
+xml_hash: "236f8ffe3de16342ad29fc11d096315e810f55ff94aa5800cce8f62de44454d8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -87,7 +87,7 @@ Følgende dokumentasjon skal sendes inn til registerfører sammen med meldingen:
 1. ved melding etter første ledd litra a), c) og d): dokumentasjon på vedtak fattet av Energidepartementet.
 2. ved melding etter første ledd litra b): bekreftet firmaattest som viser det nye navnet.
 3. ved melding etter første ledd litra e): pantobligasjon med bekreftet kopi, bekreftet firmaattest for pantsetter, dokumentasjon på at samtykke fra Energidepartementet er innhentet og kvittering for betalt gebyr, jf. [§ 4-3](forskrift/1997-06-19-618/§4-3). Pantobligasjonen skal være undertegnet av signaturberettiget eller i henhold til fullmakt undertegnet av signaturberettiget. Ved transport av pantobligasjonen skal dette fremgå på originaldokumentet med bekreftet kopi.
-4. ved melding etter første ledd litra f): skjøte med bekreftet kopi, bekreftet firmaattest for selger og dokumentasjon på samtykke til overdragelsen fra Energidepartementet og Finansdepartementet. Behøves ikke faktisk samtykke fra Finansdepartementet, skal det fremlegges kopi av redegjørelse i henhold til § 1 i forskrift om samtykke til overdragelse av tillatelse og interesseoverføring etter [petroleumsskatteloven § 10](lov/1975-06-13-35/§10). Skjøtet skal være på blankett fastsatt av registerfører og skal være undertegnet av signaturberettiget eller i henhold til fullmakt undertegnet av signaturberettiget.
+4. ved melding etter første ledd litra f): skjøte med bekreftet kopi, bekreftet firmaattest for selger og dokumentasjon på samtykke til overdragelsen fra Energidepartementet og Finansdepartementet. Behøves ikke faktisk samtykke fra Finansdepartementet, skal det fremlegges kopi av redegjørelse etter § 20-40-1 i [forskrift til utfylling og gjennomføring mv. av skatteloven av 26. mars 1999 nr. 14](forskrift/1999-11-19-1158). Skjøtet skal være på blankett fastsatt av registerfører og skal være undertegnet av signaturberettiget eller i henhold til fullmakt undertegnet av signaturberettiget
 
 Melding skal gis straks endringen er godkjent av myndighetene. Melding om overdragelse etter første ledd litra f) skal gis så snart overdragelsen er gjennomført mellom partene. Ved endring av selskapsnavn skal melding gis straks endringen er registrert i foretaksregisteret. Ved endring som nevnt i [petroleumsloven § 3-9](lov/1996-11-29-72/§3-9) annet ledd og [§ 3-15](lov/1996-11-29-72/§3-15), skal melding gis straks endringen får virkning. Meldingen skal være undertegnet av signaturberettiget for selskapet eller i henhold til fullmakt undertegnet av signaturberettiget.
 
@@ -97,7 +97,7 @@ Ved brudd på meldeplikten kan registerfører etter reglene i [petroleumsloven �
 
 Registerfører kan av eget tiltak registrere meldepliktige opplysninger dersom rettighetshaver ikke oppfyller sin meldeplikt. I tilfeller hvor tvangsmulkt er ilagt, kan registerfører registrere opplysningen av eget tiltak når tvangsmulkten er opphørt. Registerfører skal sende skriftlig underretning til rettighetshaver straks slik registrering er foretatt.
 
-> Endret ved [forskrifter 28 jan 2013 nr. 117](forskrift/2013-01-28-117) (i kraft 1 feb 2013), [18 des 2023 nr. 2278](forskrift/2023-12-18-2278) (i kraft 1 jan 2024).
+> Endret ved [forskrifter 28 jan 2013 nr. 117](forskrift/2013-01-28-117) (i kraft 1 feb 2013), [18 des 2023 nr. 2278](forskrift/2023-12-18-2278) (i kraft 1 jan 2024), [21 des 2026 nr. 3116](forskrift/2026-12-21-3116) (i kraft 1 jan 2027).
 
 ## Kap. 3. Registrering av rettigheter m.v.
 
