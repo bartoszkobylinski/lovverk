@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1995-10-01"
-last_change_in_force: "2026-10-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-07-01"
-xml_hash: "559b5cf360ec6b050c3caae57783bada82e7529816e50e73f49c132bf8453e8b"
+xml_hash: "00033f3d29dcca39cceaf325630e4f9dd9cfb2c7ad6f78da15393140479432b0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -70,11 +70,11 @@ Politiet skal opptre saklig og upartisk og med omtanke for personers integritet,
 
 Politiet kan anvende makt under tjenesteutførelsen i den utstrekning det er nødvendig og forsvarlig.
 
-Politidirektoratet kan beslutte at politiet skal være bevæpnet i daglig tjeneste. Politidirektoratet gir nærmere bestemmelser om omfanget av bevæpningen, herunder knyttet til tid og sted, oppdragets art og på annen måte.
+Politiet skal i alminnelighet være bevæpnet med skytevåpen i tjenesten. Politidirektoratet skal gi nærmere bestemmelser om omfanget av bevæpningen, herunder om tjenestetyper og oppdrag som kan utføres ubevæpnet.
 
 Når tjenestehandlingen berører eller skjer overfor eller i nærvær av barn, skal barnets beste være et grunnleggende hensyn.
 
-> Endret ved lover [7 juni 2024 nr. 28](lov/2024-06-07-28) (i kraft 7 juni 2024 iflg. [res. 7 juni 2024 nr. 929](forskrift/2024-06-07-929)), [20 juni 2025 nr. 87](lov/2025-06-20-87) (i kraft 20 juni 2025 iflg. [res. 20. juni 2025 nr. 1111](forskrift/2025-06-20-1111)). **Endres** ved lov [19 juni 2026 nr. 51](lov/2026-06-19-51) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2356](forskrift/2026-11-13-2356)).
+> Endret ved lover [7 juni 2024 nr. 28](lov/2024-06-07-28) (i kraft 7 juni 2024 iflg. [res. 7 juni 2024 nr. 929](forskrift/2024-06-07-929)), [20 juni 2025 nr. 87](lov/2025-06-20-87) (i kraft 20 juni 2025 iflg. [res. 20. juni 2025 nr. 1111](forskrift/2025-06-20-1111)), [19 juni 2026 nr. 51](lov/2026-06-19-51) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2356](forskrift/2026-11-13-2356)).
 
 ### § 6 a. Kameraovervåking
 
@@ -441,12 +441,13 @@ Taushetsplikten er ikke til hinder for at opplysningene brukes
 2. som ledd i etterforsking av et straffbart forhold som nevnt i [§ 17 d](lov/1995-08-04-53/§17d) første ledd, herunder som ledd i avhør av de mistenkte,
 3. som bevis for en terrorhandling, jf. [straffeloven §§ 131](lov/2005-05-20-28/§131), [133](lov/2005-05-20-28/§133) og [134](lov/2005-05-20-28/§134),
 4. for å forebygge at noen uskyldig blir straffet,
-5. for å forhindre en alvorlig straffbar handling som kan krenke andres liv, helse eller frihet, eller
-6. for at Politiets sikkerhetstjeneste kan utlevere opplysninger til Etterretningstjenesten dersom det er nødvendig for forebyggelses- og sikkerhetsmessige formål.
+5. for å forhindre en alvorlig straffbar handling som kan krenke andres liv, helse eller frihet,
+6. for at Politiets sikkerhetstjeneste kan utlevere opplysninger til Etterretningstjenesten dersom det er nødvendig for forebyggelses- og sikkerhetsmessige formål, eller
+7. til testing og utvikling av informasjonssystemer som skal brukes innenfor [politiregisterlovens](lov/2010-05-28-16) virkeområde.
 
 Alle skal bevare taushet overfor uvedkommende om opplysninger om noens private forhold som de blir kjent med i forbindelse med bruken av tvangsmidler.
 
-> Tilføyd ved lov [17 juni 2005 nr. 87](lov/2005-06-17-87) (ikr. 5 aug 2005 iflg. [res. 5 aug 2005 nr. 849](forskrift/2005-08-05-849)), endret ved lover [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [16 juni 2017 nr. 59](lov/2017-06-16-59) (ikr. 16 juni 2017 iflg. [res. 16 juni 2017 nr. 783](forskrift/2017-06-16-783)). **Endres** ved lov [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](forskrift/2026-12-18-3000)). **Endres** ved lov [15 apr 2011 nr. 11](lov/2011-04-15-11) (ikr. fra den tid Kongen bestemmer).
+> Tilføyd ved lov [17 juni 2005 nr. 87](lov/2005-06-17-87) (ikr. 5 aug 2005 iflg. [res. 5 aug 2005 nr. 849](forskrift/2005-08-05-849)), endret ved lover [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [16 juni 2017 nr. 59](lov/2017-06-16-59) (ikr. 16 juni 2017 iflg. [res. 16 juni 2017 nr. 783](forskrift/2017-06-16-783)), [19 juni 2026 nr. 46](lov/2026-06-19-46) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 3000](forskrift/2026-12-18-3000)). **Endres** ved lov [15 apr 2011 nr. 11](lov/2011-04-15-11) (ikr. fra den tid Kongen bestemmer).
 
 ### § 17 g. Beslutning om båndlegging
 
