@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "1967-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-04-26"
-xml_hash: "f02e7f9f6ff597d91cc01e99536c26f5b4ef5da2dc679001de212ae32cfbab48"
+xml_hash: "637bfe19d0837637f76d421a8723653724442bc23a7cd869d19278773a5f9f40"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -154,13 +154,13 @@ Trygderettens leder kan gi nærmere regler om saksforberedelse og om rettens sam
 
 (1) Fristen for anke til Trygderetten er seks uker fra det tidspunkt skriftlig underretning om vedtaket og om ankeadgang og ankefrist er kommet fram til vedkommende.
 
-(2) Har en part krevd å få oppgitt begrunnelsen for vedtaket etter [forvaltningsloven § 24](lov/1967-02-10/§24) andre ledd, avbrytes ankefristen. Ny ankefrist tar til å løpe fra det tidspunkt meddelelse om begrunnelsen er kommet fram til vedkommende.
+(2) Har en part krevd å få oppgitt en begrunnelse for vedtaket etter [forvaltningsloven § 24 andre ledd](lov/1967-02-10/§24/ledd/2), avbrytes ankefristen. Tilsvarende avbrytes ankefristen for en part som har krevd å få oppgitt begrunnelse for vedtaket fra offentlig tjenestepensjonsordning. Ny ankefrist løper fra det tidspunkt meddelelse om begrunnelsen er kommet fram til vedkommende.
 
-(3) Trygderetten eller ankemotparten kan i særlige tilfeller forlenge ankefristen.
+(3) Trygderetten kan i særlige tilfeller forlenge ankefristen.
 
 (4) Trygderetten kan se bort fra at ankefristen er oversittet når særlige grunner taler for det.
 
-> Endret ved [lover 5 juni 1987 nr. 27](lov/1987-06-05-27), [10 des 1999 nr. 84](lov/1999-12-10-84), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)). **Endres** ved lov [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
+> Endret ved lover [5 juni 1987 nr. 27](lov/1987-06-05-27), [10 des 1999 nr. 84](lov/1999-12-10-84), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)), [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
 
 ### § 10. Beregning av ankefristen
 
@@ -177,22 +177,22 @@ Trygderettens leder kan gi nærmere regler om saksforberedelse og om rettens sam
 
 ### § 11. Ankeerklæringen og hvem som skal motta den
 
-(1) Anke til Trygderetten skal settes fram for den institusjon som har fattet vedtaket, i loven her kalt ankemotpart. Anke over vedtak etter lovgivning som hører under Arbeids- og velferdsdirektoratet skal settes fram for den enheten som Arbeids- og velferdsdirektoratet bestemmer.
+(1) Ankeerklæring skal framsettes for Trygderetten.
 
-(2) Anken kan settes fram skriftlig eller muntlig. Ved muntlig anke skal mottaker sørge for å sette opp anken skriftlig og underskrive den sammen med den ankende part.
+(2) Anken kan settes fram skriftlig eller muntlig. Ved muntlig anke skal Trygderetten sørge for å sette opp anken skriftlig.
 
 (3) Erklæringen om anke må være underskrevet og nevne:
 
 1. at den er en anke til Trygderetten,
 2. navn, fødselsdag og fødselsår samt adresse til den ankende part,
 3. det vedtak som påankes,
-4. den endring i vedtaket som kreves, og så vidt mulig de nærmere omstendigheter som anføres til støtte for anken,
+4. den ankende parts påstand, som angir den endring i vedtaket som kreves, og så vidt mulig de nærmere omstendigheter som anføres til støtte for anken,
 5. erklæringer og andre bevis som påberopes,
 6. bilag som følger anken.
 
-(4) Hvis en skriftlig anke er ufullstendig eller uklar, skal den ankende part gjøres oppmerksom på eventuelle mangler ved anken eller andre forhold som kan ha betydning i saken, og gis en frist for å rette opp eller supplere anken.
+(4) Trygderetten skal vurdere om vilkårene for å behandle saken er oppfylt. Hvis en skriftlig anke er ufullstendig eller uklar, skal den ankende part gjøres oppmerksom på eventuelle mangler ved anken eller andre forhold som kan ha betydning i saken, og gis en frist for å rette opp eller supplere anken.
 
-> Endret ved lover 29 jan 1971 nr. 27, [8 mai 1981 nr. 18](lov/1981-05-08-18), [15 juni 1990 nr. 34](lov/1990-06-15-34), [14 juni 1991 nr. 31](lov/1991-06-14-31), [17 des 1993 nr. 130](lov/1993-12-17-130), [16 juni 1994 nr. 17](lov/1994-06-16-17), [16 juni 1995 nr. 32](lov/1995-06-16-32), [28 juni 1996 nr. 56](lov/1996-06-28-56) (ikr. 1 jan 1997), [28 feb 1997 nr. 19](lov/1997-02-28-19) (ikr. 1 mai 1997), [18 juni 1998 nr. 38](lov/1998-06-18-38) (ikr. 1 okt 1998 iflg. [res. 18 juni 1998 nr. 578](forskrift/1998-06-18-578)), [10 des 1999 nr. 84](lov/1999-12-10-84), [10 des 2004 nr. 76](lov/2004-12-10-76) (ikr. 1 juli 2005 iflg. [res. 10 des 2004 nr. 1616](forskrift/2004-12-10-1616)), [16 juni 2006 nr. 20](lov/2006-06-16-20) (ikr. 1 juli 2006 iflg. [res. 16 juni 2006 nr. 631](forskrift/2006-06-16-631)), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)). **Endres** ved lov [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
+> Endret ved lover 29 jan 1971 nr. 27, [8 mai 1981 nr. 18](lov/1981-05-08-18), [15 juni 1990 nr. 34](lov/1990-06-15-34), [14 juni 1991 nr. 31](lov/1991-06-14-31), [17 des 1993 nr. 130](lov/1993-12-17-130), [16 juni 1994 nr. 17](lov/1994-06-16-17), [16 juni 1995 nr. 32](lov/1995-06-16-32), [28 juni 1996 nr. 56](lov/1996-06-28-56) (ikr. 1 jan 1997), [28 feb 1997 nr. 19](lov/1997-02-28-19) (ikr. 1 mai 1997), [18 juni 1998 nr. 38](lov/1998-06-18-38) (ikr. 1 okt 1998 iflg. [res. 18 juni 1998 nr. 578](forskrift/1998-06-18-578)), [10 des 1999 nr. 84](lov/1999-12-10-84), [10 des 2004 nr. 76](lov/2004-12-10-76) (ikr. 1 juli 2005 iflg. [res. 10 des 2004 nr. 1616](forskrift/2004-12-10-1616)), [16 juni 2006 nr. 20](lov/2006-06-16-20) (ikr. 1 juli 2006 iflg. [res. 16 juni 2006 nr. 631](forskrift/2006-06-16-631)), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)), [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
 
 ### § 12. Benyttelse av klageadgang
 
@@ -200,29 +200,40 @@ Dersom et vedtak kan påklages etter [folketrygdloven § 21-12](lov/1997-02-28-1
 
 > Endret ved [lover 10 des 1999 nr. 84](lov/1999-12-10-84), [21 des 2001 nr. 118](lov/2001-12-21-118), [16 juni 2006 nr. 20](lov/2006-06-16-20) (ikr. 1 juli 2006 iflg. [res. 16 juni 2006 nr. 631](forskrift/2006-06-16-631)), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)).
 
-### § 13. Ankemotpartens forberedelse av ankesaken
+### § 13. Pålegg om tilsvar
 
-(1) Ankemotparten skal ta det påankede vedtaket opp til ny prøving. Hvis anken ikke faller bort, skal ankemotparten tilrettelegge saken og snarest mulig framstille den i et oversendelsesbrev til Trygderetten. Oversendelsesbrevet skal inneholde en beskrivelse av det faktiske grunnlaget ankemotparten bygger på, partenes påstandsgrunnlag og partenes påstander.
+(1) Trygderetten skal gi den institusjon som har fattet vedtaket, i loven her kalt ankemotparten, pålegg om å inngi tilsvar. Trygderetten skal sette en frist for å inngi tilsvaret, som normalt bør være fire uker.
 
-(2) Oversendelsesbrevet sendes den ankende part med melding om at mulige merknader må avgis til ankemotparten innen tre uker regnet fra og med den dag meldingen er mottatt.
+(2) Tilsvaret skal angi
 
-(3) Straks fristen for merknader er ute, utarbeider ankemotparten et ekspedisjonsbrev med eventuelle tilleggsmerknader og sender sakens dokumenter til Trygderetten.
+1. om det framsatte krav godtas eller bestrides,
+2. om det er innsigelser mot at retten behandler saken,
+3. ankemotpartens påstand, som angir det resultat som kreves,
+4. den faktiske og rettslige begrunnelse for ankemotpartens påstand,
+5. de bevis som ankemotparten ønsker å føre, og
+6. ankemotpartens syn på den videre behandling av saken, herunder behovet for muntlig bevisførsel.
 
-(4) Kopi av ekspedisjonsbrevet sendes den ankende part med frist for merknader på tre uker. Den ankende part sender eventuelle merknader direkte til Trygderetten, så vidt mulig med kopi til ankemotparten. Har ankemotparten ytterligere merknader i saken, sendes disse til Trygderetten og den ankende part innen tre uker.
+(3) Sammen med tilsvaret skal ankemotparten fremlegge alle dokumenter av betydning for saken.
 
-(5) Bestemmelsene i [§ 31](lov/1966-12-16-9/§31) første ledd første og tredje punktum og [§ 31](lov/1966-12-16-9/§31) andre ledd gjelder tilsvarende for meldinger til den ankende part etter andre ledd.
+(4) Trygderetten skal sende tilsvaret med bilag til den ankende part, som gis en frist for å komme med merknader til tilsvaret. Den ankende part sender eventuelle merknader direkte til Trygderetten med kopi til ankemotparten.
 
-> Endret ved [lover 8 mai 1981 nr. 18](lov/1981-05-08-18), [10 mai 1985 nr. 27](lov/1985-05-10-27), [15 juni 1990 nr. 34](lov/1990-06-15-34), [14 juni 1991 nr. 31](lov/1991-06-14-31), [18 des 1992 nr. 144](lov/1992-12-18-144), [11 juni 1993 nr. 84](lov/1993-06-11-84), [16 juni 1994 nr. 17](lov/1994-06-16-17), [28 juni 1996 nr. 56](lov/1996-06-28-56) (ikr. 1 jan 1997), [28 feb 1997 nr. 19](lov/1997-02-28-19) (ikr. 1 mai 1997), [13 juni 1997 nr. 59](lov/1997-06-13-59), [18 juni 1998 nr. 38](lov/1998-06-18-38) (ikr. 1 okt 1998 iflg. [res. 18 juni 1998 nr. 578](forskrift/1998-06-18-578)), [10 des 1999 nr. 84](lov/1999-12-10-84), [19 des 2003 nr. 135](lov/2003-12-19-135) (ikr. 1 jan 2004, se dens III), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)), [15 april 2020 nr. 19](lov/2020-04-15-19) (med virkning fra 16 mars 2020). **Endres** ved lov [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
+(5) Bestemmelsene i [§ 31 første ledd første punktum](lov/1966-12-16-9/§31/ledd/1/setning/1) og [§ 31 andre ledd](lov/1966-12-16-9/§31/ledd/2) gjelder tilsvarende for meldinger til den ankende part etter fjerde ledd.
+
+> Endret ved lover [8 mai 1981 nr. 18](lov/1981-05-08-18), [10 mai 1985 nr. 27](lov/1985-05-10-27), [15 juni 1990 nr. 34](lov/1990-06-15-34), [14 juni 1991 nr. 31](lov/1991-06-14-31), [18 des 1992 nr. 144](lov/1992-12-18-144), [11 juni 1993 nr. 84](lov/1993-06-11-84), [16 juni 1994 nr. 17](lov/1994-06-16-17), [28 juni 1996 nr. 56](lov/1996-06-28-56) (ikr. 1 jan 1997), [28 feb 1997 nr. 19](lov/1997-02-28-19) (ikr. 1 mai 1997), [13 juni 1997 nr. 59](lov/1997-06-13-59), [18 juni 1998 nr. 38](lov/1998-06-18-38) (ikr. 1 okt 1998 iflg. [res. 18 juni 1998 nr. 578](forskrift/1998-06-18-578)), [10 des 1999 nr. 84](lov/1999-12-10-84), [19 des 2003 nr. 135](lov/2003-12-19-135) (ikr. 1 jan 2004, se dens III), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)), [15 april 2020 nr. 19](lov/2020-04-15-19) (med virkning fra 16 mars 2020), [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
 
 ### § 13 a. Aktiv saksstyring
 
-Administrator har ansvaret for saksstyringen og sakens framdrift. Avgjørelser om saksbehandlingen og om saken skal avvises eller heves, skal treffes så tidlig som mulig under saksforberedelsen. Administrator kan sette frister for prosesshandlinger og treffe avgjørelser som er nødvendige for behandlingen av saken.
+Administrator har ansvaret for saksstyringen og sakens framdrift. Avgjørelser om saksbehandlingen og om saken skal avvises eller heves, skal treffes så tidlig som mulig under saksforberedelsen. Administrator kan sette frister for prosesshandlinger og treffe avgjørelser som er nødvendige for behandlingen av saken. Frister Trygderetten har fastsatt, løper ikke i rettsferiene som framgår av [domstolloven § 140 første ledd](lov/1915-08-13-5/§140/ledd/1). [Domstolloven § 149](lov/1915-08-13-5/§149) og [§ 151](lov/1915-08-13-5/§151) gjelder tilsvarende for frister Trygderetten har fastsatt.
 
-> Tilføyd ved lov [24 mai 2024 nr. 23](lov/2024-05-24-23) (i kraft 1 juli 2024 [res. 24 mai 2024 nr. 824](forskrift/2024-05-24-824)). **Endres** ved lov [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
+> Tilføyd ved lov [24 mai 2024 nr. 23](lov/2024-05-24-23) (i kraft 1 juli 2024 [res. 24 mai 2024 nr. 824](forskrift/2024-05-24-824)), endret ved lov [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
 
 ### § 13 b. Veiledningsplikt
 
-> **Tilføyes** ved lov [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
+(1) Trygderetten skal gi partene slik veiledning om regler og rutiner for saksbehandlingen og andre formelle forhold som er nødvendig for at de kan ivareta sine interesser i saken.
+
+(2) Har en prosesshandling mangler som kan avhjelpes, setter retten en frist for retting og gir nødvendig veiledning med opplysning om følgene av at retting ikke foretas.
+
+> Tilføyd ved lov [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
 
 ### § 14. Utsatt iverksetting av vedtak
 
@@ -304,7 +315,7 @@ En part som er nektet innsyn, kan påklage Trygderettens beslutning til departem
 
 (3) Dersom retten finner avgjørelsen klar, er det tilstrekkelig at kjennelsen inneholder en kort beskrivelse av hva saken gjelder og en redegjørelse for momentene som det er lagt avgjørende vekt på.
 
-(4) Andre kjennelser skal begrunnes som dommer. Det kan i begrunnelsen siteres fra tidligere vedtak eller oversendelsesbrev.
+(4) Andre kjennelser skal begrunnes som dommer. Det kan i begrunnelsen siteres fra tidligere vedtak eller ankemotpartens tilsvar.
 
 (5) Kjennelser nevnt i fjerde ledd, skal for øvrig inneholde:
 
@@ -313,17 +324,17 @@ En part som er nektet innsyn, kan påklage Trygderettens beslutning til departem
 
 (6) Når retten avgjør realiteten i saken, kan avgjørelsen gå ut på stadfestelse eller omgjøring. Hvis det ikke foreligger et forsvarlig grunnlag for å avgjøre realiteten, kan retten oppheve vedtaket og henvise saken til ny behandling. Dersom det er grunnlag for det, kan retten også henvise til ny behandling uten å oppheve vedtaket.
 
-> Endret ved [lover 9 juni 1972 nr. 40](lov/1972-06-09-40), [16 juni 1994 nr. 22](lov/1994-06-16-22), [13 juni 1997 nr. 59](lov/1997-06-13-59), [10 des 1999 nr. 84](lov/1999-12-10-84), [19 des 2003 nr. 135](lov/2003-12-19-135) (ikr. 1 jan 2004, se dens III), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)), [24 mai 2024 nr. 23](lov/2024-05-24-23) (i kraft 1 juli 2024 [res. 24 mai 2024 nr. 824](forskrift/2024-05-24-824)). **Endres** ved lov [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
+> Endret ved lover [9 juni 1972 nr. 40](lov/1972-06-09-40), [16 juni 1994 nr. 22](lov/1994-06-16-22), [13 juni 1997 nr. 59](lov/1997-06-13-59), [10 des 1999 nr. 84](lov/1999-12-10-84), [19 des 2003 nr. 135](lov/2003-12-19-135) (ikr. 1 jan 2004, se dens III), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)), [24 mai 2024 nr. 23](lov/2024-05-24-23) (i kraft 1 juli 2024 [res. 24 mai 2024 nr. 824](forskrift/2024-05-24-824)), [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
 
 ### § 22. Avsigelse og underretning om kjennelse
 
-(1) Kjennelse skal avsies snarest mulig etter at Trygderetten har mottatt saken.
+(1) Kjennelse skal avsies snarest mulig og senest innen seks måneder etter at Trygderetten mottok anken. Når særlige grunner gjør det nødvendig, kan avsigelsen skje senere. Hvis fristen overskrides, skal årsaken oppgis i avgjørelsen.
 
 (2) En kjennelse er avsagt når den er underskrevet av rettens medlemmer.
 
 (3) Partene skal straks underrettes om kjennelsen. I underretningen skal partene gjøres oppmerksom på søksmålsfristen etter [§ 26](lov/1966-12-16-9/§26) femte ledd.
 
-> Endret ved [lover 10 des 1999 nr. 84](lov/1999-12-10-84), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)). **Endres** ved lov [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
+> Endret ved lover [10 des 1999 nr. 84](lov/1999-12-10-84), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)), [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
 
 ### § 23. Beslutninger
 
@@ -388,7 +399,7 @@ En part som er nektet innsyn, kan påklage Trygderettens beslutning til departem
 
 ### § 28. Behandling av begjæring om gjenopptak mv.
 
-(1) Den ankende part setter fram begjæring om gjenopptak for ankemotparten i den aktuelle ankesaken. Dersom det aktuelle vedtaket ikke omgjøres, skal ankemotparten forberede sak om gjenopptak for Trygderetten.
+(1) Den ankende part setter fram begjæring om gjenopptak for Trygderetten. Retten tar stilling til begjæringen etter at ankemotparten er gitt anledning til å uttale seg.
 
 (2) Ankemotparten setter fram begjæring om gjenopptak for Trygderetten. Retten tar stilling til begjæringen etter at den ankende part er gitt anledning til å uttale seg.
 
@@ -398,7 +409,7 @@ En part som er nektet innsyn, kan påklage Trygderettens beslutning til departem
 
 (5) For øvrig skal de alminnelige regler i denne loven gjelde så langt de passer.
 
-> Endret ved [lover 10 des 1999 nr. 84](lov/1999-12-10-84), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)). **Endres** ved lov [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
+> Endret ved lover [10 des 1999 nr. 84](lov/1999-12-10-84), [18 des 2015 nr. 105](lov/2015-12-18-105) (ikr. 1 apr 2016 iflg. [res. 18 des 2015 nr. 1581](forskrift/2015-12-18-1581)), [20 juni 2025 nr. 38](lov/2025-06-20-38) (i kraft 1 jan 2027 iflg. [res. 20 juni 2025 nr. 1113](forskrift/2025-06-20-1113)).
 
 ## Kapittel 6. Utgifter ved saksbehandlingen
 
