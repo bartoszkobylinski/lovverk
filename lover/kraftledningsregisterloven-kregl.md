@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1928-06-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-26"
-xml_hash: "1715be86b7ffde5f6a01d1eb5a0cfdd31d3758563cbc4695d00d84961618af93"
+xml_hash: "7c59ff317aae93d1cb2f996f63e61614685052952fb049146cb6c0f07f3251d6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-31T10:11:58.876981+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -152,13 +152,9 @@ Om registreringen sendes melding til vedkommende departement.
 
 Foranstående bestemmelser kommer ikke til anvendelse, når et ledningsanlegg som i medhold av [§ 2](lov/1927-07-01-1/§2), annet ledd, har vært å anse som en del av en registrert kraftledning, skifter eier på en sådan måte at den ophører å være del av den registrerte ledning. Sådant eierskifte er uten virkning for dem som før overdragelsen blev registrert, hadde panterett eller annen rettighet i ledningen.
 
-## § 14.
+## § 14. (Opphevet)
 
-– – –
-
-Av dokumenter vedkommende overdragelse av registrert kraftledning svares ikke stempelavgift.
-
-> Endret ved lov 4 feb 1938. **Oppheves** ved lov [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
+> Endret ved lov 4 feb 1938, opphevet ved lov [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
 
 ## § 15.
 
