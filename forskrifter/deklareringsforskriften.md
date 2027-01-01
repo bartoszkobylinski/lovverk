@@ -11,13 +11,13 @@ ministry:
   - "Justis- og beredskapsdepartementet"
   - "Klima- og miljødepartementet"
 date_in_force: "2015-06-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2025-04-02"
-xml_hash: "0ba5d70327890aa38d2627cd62568fe45108089d5f8637f6f031c753654516bd"
+xml_hash: "ee7a89fbe36dbb20a15ac1c5b9cc6acbb0f9d548c0d67e879dc6abd1e7dbf7af"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -134,11 +134,11 @@ Kjemikalier som det skal betales årsgebyr for etter [forskrift 10. april 2014 n
 
 ### § 11. Gebyrsatser
 
-Gebyret er kr 890,– for hvert av de 100 første deklareringspliktige kjemikalier, og kr 140,– pr. kjemikalie utover dette. Gebyret skal ikke overstige kr 116 690,– per år for den enkelte produsent eller importør.
+Gebyret er kr 920,– for hvert av de 100 første deklareringspliktige kjemikalier, og kr 150,– pr. kjemikalie utover dette. Gebyret skal ikke overstige kr 120 630,– per år for den enkelte produsent eller importør.
 
 Samlet gebyr skal ikke overstige faktiske kostnader knyttet til myndighetenes kontroll med kjemikalier. Miljødirektoratet kan endre gebyrsatsene i samsvar med endringer i konsumprisindeksen i perioden 1. oktober til 30. september. Satsene skal avrundes til nærmeste 10 kr. Slik endring trer i kraft den påfølgende 1. januar.
 
-> Endret ved forskrifter [27 okt 2023 nr. 1825](forskrift/2023-10-27-1825) (i kraft 1 jan 2024), [30 okt 2024 nr. 2920](forskrift/2024-10-30-2920) (i kraft 1 jan 2025), [11 des 2025 nr. 2493](forskrift/2025-12-11-2493) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 3138](forskrift/2026-12-08-3138) (i kraft 1 jan 2027).
+> Endret ved forskrifter [27 okt 2023 nr. 1825](forskrift/2023-10-27-1825) (i kraft 1 jan 2024), [30 okt 2024 nr. 2920](forskrift/2024-10-30-2920) (i kraft 1 jan 2025), [11 des 2025 nr. 2493](forskrift/2025-12-11-2493) (i kraft 1 jan 2026), [8 des 2026 nr. 3138](forskrift/2026-12-08-3138) (i kraft 1 jan 2027).
 
 ### § 12. Innkreving og nedsettelse/frafall av gebyr
 
