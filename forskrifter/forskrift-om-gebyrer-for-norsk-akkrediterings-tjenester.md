@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2021-08-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "88a8a9055b1ecc05afed401209fec8e24be57e4cb1b0ab7c928a10e398ed4fb0"
+xml_hash: "78793b43a621f3d17a2ed07589b0748446123d3b03fc74dfdb599500c4c3717a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -49,35 +49,35 @@ I forskriften menes med
 
 ### § 4. Søknadsgebyr
 
-(1) Søknadsgebyr utgjør kr 13 990 for søknad om ny akkreditering eller annen godkjenning.
+(1) Søknadsgebyr utgjør kr 15 390 for søknad om ny akkreditering eller annen godkjenning.
 
-(2) Søknadsgebyr utgjør kr 4 220 for søknad om utvidelse av eksisterende akkreditering eller annen godkjenning.
+(2) Søknadsgebyr utgjør kr 4 650 for søknad om utvidelse av eksisterende akkreditering eller annen godkjenning.
 
-> Endret ved forskrifter [25 nov 2021 nr. 3281](forskrift/2021-11-25-3281) (i kraft 1 jan 2022), [1 nov 2022 nr. 1898](forskrift/2022-11-01-1898) (i kraft 1 jan 2023), [13 nov 2023 nr. 1830](forskrift/2023-11-13-1830) (i kraft 1 jan 2024), [29 okt 2024 nr. 2590](forskrift/2024-10-29-2590) (i kraft 1 jan 2025), [27 nov 2025 nr. 2401](forskrift/2025-11-27-2401) (i kraft 1 jan 2026).
+> Endret ved forskrifter [25 nov 2021 nr. 3281](forskrift/2021-11-25-3281) (i kraft 1 jan 2022), [1 nov 2022 nr. 1898](forskrift/2022-11-01-1898) (i kraft 1 jan 2023), [13 nov 2023 nr. 1830](forskrift/2023-11-13-1830) (i kraft 1 jan 2024), [29 okt 2024 nr. 2590](forskrift/2024-10-29-2590) (i kraft 1 jan 2025), [27 nov 2025 nr. 2401](forskrift/2025-11-27-2401) (i kraft 1 jan 2026), [22 des 2026 nr. 3222](forskrift/2026-12-22-3222) (i kraft 1 jan 2027).
 
 ### § 5. Saksbehandlingsgebyr
 
-(1) For Norsk akkrediterings egne ansatte utgjør saksbehandlingsgebyret en fast pris på kr 1 940 pr. time.
+(1) For Norsk akkrediterings egne ansatte utgjør saksbehandlingsgebyret en fast pris på kr 2 140 pr. time.
 
 (2) Norsk akkreditering inngår egne kontrakter med innleid personell, hvor deres timepris fastsettes.
 
 (3) For Norsk akkrediterings egne ansatte og innleid personell vil reisetid bli fakturert med 50 prosent av timepris.
 
-> Endret ved forskrifter [25 nov 2021 nr. 3281](forskrift/2021-11-25-3281) (i kraft 1 jan 2022), [1 nov 2022 nr. 1898](forskrift/2022-11-01-1898) (i kraft 1 jan 2023), [13 nov 2023 nr. 1830](forskrift/2023-11-13-1830) (i kraft 1 jan 2024), [29 okt 2024 nr. 2590](forskrift/2024-10-29-2590) (i kraft 1 jan 2025), [27 nov 2025 nr. 2401](forskrift/2025-11-27-2401) (i kraft 1 jan 2026).
+> Endret ved forskrifter [25 nov 2021 nr. 3281](forskrift/2021-11-25-3281) (i kraft 1 jan 2022), [1 nov 2022 nr. 1898](forskrift/2022-11-01-1898) (i kraft 1 jan 2023), [13 nov 2023 nr. 1830](forskrift/2023-11-13-1830) (i kraft 1 jan 2024), [29 okt 2024 nr. 2590](forskrift/2024-10-29-2590) (i kraft 1 jan 2025), [27 nov 2025 nr. 2401](forskrift/2025-11-27-2401) (i kraft 1 jan 2026), [22 des 2026 nr. 3222](forskrift/2026-12-22-3222) (i kraft 1 jan 2027).
 
 ### § 6. Årsgebyr
 
-(1) Årsgebyr utgjør kr 18 280 pr. akkreditering.
+(1) Årsgebyr utgjør kr 20 110 pr. akkreditering.
 
 (2) Fakturering av årsgebyr gjøres etterskuddsvis årlig. For virksomheter som har vært akkreditert en del av året, multipliseres årsgebyret med den brøkdelen av året akkrediteringen har vart.
 
-> Endret ved forskrifter [25 nov 2021 nr. 3281](forskrift/2021-11-25-3281) (i kraft 1 jan 2022), [1 nov 2022 nr. 1898](forskrift/2022-11-01-1898) (i kraft 1 jan 2023), [13 nov 2023 nr. 1830](forskrift/2023-11-13-1830) (i kraft 1 jan 2024), [29 okt 2024 nr. 2590](forskrift/2024-10-29-2590) (i kraft 1 jan 2025), [27 nov 2025 nr. 2401](forskrift/2025-11-27-2401) (i kraft 1 jan 2026).
+> Endret ved forskrifter [25 nov 2021 nr. 3281](forskrift/2021-11-25-3281) (i kraft 1 jan 2022), [1 nov 2022 nr. 1898](forskrift/2022-11-01-1898) (i kraft 1 jan 2023), [13 nov 2023 nr. 1830](forskrift/2023-11-13-1830) (i kraft 1 jan 2024), [29 okt 2024 nr. 2590](forskrift/2024-10-29-2590) (i kraft 1 jan 2025), [27 nov 2025 nr. 2401](forskrift/2025-11-27-2401) (i kraft 1 jan 2026), [22 des 2026 nr. 3222](forskrift/2026-12-22-3222) (i kraft 1 jan 2027).
 
 ### § 7. Administrasjons- og harmoniseringsgebyr
 
-Ved innleie av personell kommer det i tillegg et administrasjons- og harmoniseringsgebyr på kr 280 pr. utført time.
+Ved innleie av personell kommer det i tillegg et administrasjons- og harmoniseringsgebyr på kr 310 pr. utført time.
 
-> Endret ved forskrifter [25 nov 2021 nr. 3281](forskrift/2021-11-25-3281) (i kraft 1 jan 2022), [1 nov 2022 nr. 1898](forskrift/2022-11-01-1898) (i kraft 1 jan 2023), [13 nov 2023 nr. 1830](forskrift/2023-11-13-1830) (i kraft 1 jan 2024), [29 okt 2024 nr. 2590](forskrift/2024-10-29-2590) (i kraft 1 jan 2025), [27 nov 2025 nr. 2401](forskrift/2025-11-27-2401) (i kraft 1 jan 2026).
+> Endret ved forskrifter [25 nov 2021 nr. 3281](forskrift/2021-11-25-3281) (i kraft 1 jan 2022), [1 nov 2022 nr. 1898](forskrift/2022-11-01-1898) (i kraft 1 jan 2023), [13 nov 2023 nr. 1830](forskrift/2023-11-13-1830) (i kraft 1 jan 2024), [29 okt 2024 nr. 2590](forskrift/2024-10-29-2590) (i kraft 1 jan 2025), [27 nov 2025 nr. 2401](forskrift/2025-11-27-2401) (i kraft 1 jan 2026), [22 des 2026 nr. 3222](forskrift/2026-12-22-3222) (i kraft 1 jan 2027).
 
 ### § 8. Reisekostnader
 
