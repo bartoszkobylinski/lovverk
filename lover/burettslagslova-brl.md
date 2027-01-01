@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Kommunal- og distriktsdepartementet"
 date_in_force: "2004-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-05"
-xml_hash: "be32bc25f582cdead9622ab7256090edc2775115f23eb3c979a5ad76a984ed41"
+xml_hash: "f87bad079df07523e6f26cba8454b5d3176692d2eff2209bd0eae130febabff0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -420,7 +420,7 @@ Det er berre laget som kan gjere forkjøpsretten gjeldande på vegner av forkjø
 
 (2) Tvist om løysingssummen høyrer under skjøn. Skjønet skal styrast av jordskifteretten.
 
-> Endra ved lover [25 juni 2004 nr. 53](lov/2004-06-25-53) (ikr. 1 jan 2006 iflg. [res. 19 aug 2005 nr. 901](forskrift/2005-08-19-901)) som endra ved lov [17 juni 2005 nr. 84](lov/2005-06-17-84), [11 mai 2017 nr. 26](lov/2017-05-11-26) (ikr. 1 jan 2018 iflg. [res. 11 mai 2017 nr. 563](forskrift/2017-05-11-563)).
+> Endra ved lover [25 juni 2004 nr. 53](lov/2004-06-25-53) (ikr. 1 jan 2006 iflg. [res. 19 aug 2005 nr. 901](forskrift/2005-08-19-901), endring endra ved lov [17 juni 2005 nr. 84](lov/2005-06-17-84)), [11 mai 2017 nr. 26](lov/2017-05-11-26) (ikr. 1 jan 2018 iflg. [res. 11 mai 2017 nr. 563](forskrift/2017-05-11-563)).
 
 ### § 4-19. Angrefrist
 
@@ -804,15 +804,15 @@ Når ikkje anna er avtala eller følgjer av stiftingsgrunnlaget eller av [§ 6-1
 
 (2) Der ein panterett blir sletta, og det seinast samtidig blir registrert ein ny panterett (ombyting), får den nye retten same prioritet som den sletta, så sant utferdaren har gitt fråsegn om dette, og den nye panteretten ikkje har større pålydande eller maksimum enn den sletta.
 
-### § 6-11. Rettsvern ved konkurs og akkord
+### § 6-11. Rettsvern ved konkurs og rekonstruksjonsforhandling
 
-(1) For at ein rett som byggjer på frivillig disposisjon, skal ha rettsvern i konkurs, må retten vere registrert seinast dagen før konkursopninga. Likevel har rettserverv som nemnde i [§§ 6-6](lov/2003-06-06-39/§6-6) tredje og fjerde ledd og [§ 6-7](lov/2003-06-06-39/§6-7) rettsvern i konkurs utan omsyn til om og når ervervet er registrert.
+(1) For at ein rett som byggjer på frivillig disposisjon, skal ha rettsvern i konkurs, må retten vere registrert seinast dagen før konkursopninga. Likevel har rettserverv som nemnde i [§§ 6-6 tredje](lov/2003-06-06-39/§6-6/ledd/3) og [fjerde ledd](lov/2003-06-06-39/§6-6/ledd/4) og [§ 6-7](lov/2003-06-06-39/§6-7) rettsvern i konkurs utan omsyn til om og når ervervet er registrert.
 
-(2) Har det vore opna forhandling om tvangsakkord under ei gjeldsforhandling rett før konkursen, jf. [dekningsloven § 1-4](lov/1984-06-08-59/§1-4) sjette ledd, må retten vere registrert seinast dagen før opninga av forhandling av tvangsakkord. Når retten er stifta med samtykke av gjeldsnemnda, er likevel rettsvernet i høve til konkursbuet ikkje avhengig av registrering.
+(2) Har det vore opna rekonstruksjonsforhandling rett før konkursen, jf. [dekningsloven § 1-4 femte ledd](lov/1984-06-08-59/§1-4/ledd/5), må retten vere registrert seinast dagen før opninga av rekonstruksjonsforhandlinga. Når retten er stifta med samtykke av rekonstruksjonsutvalet, er likevel rettsvernet i høve til konkursbuet ikkje avhengig av registrering.
 
-(3) For at ein frivillig stifta rett skal ha rettsvern ved tvangsakkord, må retten vere registrert seinast dagen før opninga av forhandling om tvangsakkord.
+(3) For at ein frivillig stifta rett skal ha rettsvern ved rekonstruksjonsforhandling, må retten vere registrert seinast dagen før opninga av rekonstruksjonsforhandlinga.
 
-> **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 6-12. Prioritet i tilfelle av registreringsfeil o.a.
 
@@ -1350,11 +1350,11 @@ Skadebotansvar etter [§ 12-1](lov/2003-06-06-39/§12-1) kan lempast etter [skad
 
 ### § 12-3. Vedtak om å fremje lagets krav
 
-(1) Generalforsamlinga avgjer om laget skal fremje skadebotkrav etter [§ 12-1](lov/2003-06-06-39/§12-1). Er det opna gjeldsforhandling eller konkurs, gjeld føresegnene i konkursloven.
+(1) Generalforsamlinga avgjer om laget skal fremje skadebotkrav etter [§ 12-1](lov/2003-06-06-39/§12-1). Er det opna rekonstruksjonsforhandling eller konkurs, gjeld føresegnene i konkursloven.
 
 (2) Første ledd gjeld tilsvarande for inngåing av førehandsavtale mellom laget og nokon som er nemnd i [§ 12-1](lov/2003-06-06-39/§12-1), som regulerer eller avgrensar skadebotansvaret deira.
 
-> **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 12-4. Krav på vegner av laget
 
@@ -1398,7 +1398,7 @@ Føresegnene i [§§ 12-4](lov/2003-06-06-39/§12-4) og [12-5](lov/2003-06-06-39
 
 (3) Ein anke etter andre ledd kan ikkje grunnast på at avgjerda er utenleg eller uheldig. Dette gjeld ikkje orskurd etter [§§ 7-14](lov/2003-06-06-39/§7-14) til [7-16](lov/2003-06-06-39/§7-16).
 
-> Endra ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endra ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endra ved lov [18 des 2020 nr. 149](lov/2020-12-18-149).
+> Endra ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endra ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endra ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)).
 
 ### § 13-3. Fristrekning
 
