@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1987-07-01"
-last_change_in_force: "2026-11-25"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-01-21"
-xml_hash: "1aaf45b7c3c6f7787c7ab2d6a7dbabd2650d8eee2cd901733ea3d1aa99898b4d"
+xml_hash: "d5c52e12554cd1cce67240e3b4e38c51f0c2dbbc737e2fb8d0f9dc64c5dadddd"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -91,11 +91,9 @@ Sjøfartsdirektoratet kan unnta et skip fra ett eller flere av kravene i forskri
 
 (1) Faste og flyttbare atkomstmidler skal vedlikeholdes på en forsvarlig måte. Oppstår det skade på et atkomstmiddel, skal dette om nødvendig avsperres inntil nødvendig reparasjon er foretatt.
 
-(2) Bevegelige plattformer med tilhørende utstyr skal kontrolleres og merkes i samsvar med den til enhver tid gjeldende forskrift om laste- og losseinnretninger på skip.
+(2) Når det føres dekkslast, skal det settes opp holdetau eventuelt anordnes passasjer over lasten på steder der folk om bord må ferdes. Holdetau eller avsperringer skal ellers også settes opp når det er fare for at noen kan falle over bord, ned i rom, tanker o.l.
 
-(3) Når det føres dekkslast, skal det settes opp holdetau eventuelt anordnes passasjer over lasten på steder der folk om bord må ferdes. Holdetau eller avsperringer skal ellers også settes opp når det er fare for at noen kan falle over bord, ned i rom, tanker o.l.
-
-> **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Endret ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 8. (Opphevet)
 
@@ -124,9 +122,7 @@ Sjøfartsdirektoratet kan unnta et skip fra ett eller flere av kravene i forskri
 
 (7) Fallrep skal ha lengde slik at det ved 55° (50° for faste trinn) med horisontalplanet minst rekker ned til 1 meter over vannlinjen ved ugunstig trim og dypgående. Er avstanden fra dekket til vannlinjen over 10 meter, skal fallrepet ved en vinkel på 50° med horisontalplanet minst rekkes ned til 1 meter over vannlinjen ved ugunstig trim og dypgående. Teleskopiske fallrep tillates for lengder opp til 30 meter.
 
-(8) Heisanlegg skal vedlikeholdes og kontrolleres i henhold til ISO-standard 8383–1985.
-
-> Endret ved [forskrift 5 sep 2014 nr. 1159](forskrift/2014-09-05-1159) (i kraft 15 sep 2014). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 5 sep 2014 nr. 1159](forskrift/2014-09-05-1159) (i kraft 15 sep 2014), [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Lukningsanordninger, plassering av last m.m.
 
@@ -412,11 +408,9 @@ Sjøfartsdirektoratet kan unnta et skip fra ett eller flere av kravene i forskri
 
 > Opphevet ved forskrift [23 jan 2024 nr. 165](forskrift/2024-01-23-165).
 
-### § 19. Føring av truck eller kran
+### § 19. (Opphevet)
 
-Besetningsmedlemmer som pålegges å kjøre truck eller kran, skal være opplært til dette, og skal være over 18 år.
-
-> **Oppheves** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Opphevet ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## Kapittel 5. Sikkerhetstiltak under helikopteroperasjoner på skip med helikopterdekk/landingsdekk/landingsområde/nødlandingsområde/område for vinsjoperasjoner
 
