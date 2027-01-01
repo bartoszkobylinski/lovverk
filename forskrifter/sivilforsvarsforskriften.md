@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2022-03-01"
-last_change_in_force: "2024-02-28"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "4094b228300e17a079257ca6c1e4b68da5c308839071af1af5f16d151c07cac0"
+xml_hash: "12a1dc1e647b05b9f7c852d1c2ea903f16cc08caf2401b6b220fc2e76c2d6977"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-04T05:01:39.078044+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -314,16 +314,16 @@ Virksomheter og arbeidsgivere kan påklage et avslag på søknad om midlertidig 
 
 ### § 32. Tjenestetillegg
 
-Tjenestepliktige i Sivilforsvaret gis et tjenestetillegg på 0,2 % av grunnbeløpet i folketrygden (G) per påbegynt tjenestedøgn og et ulempetillegg på 0,4 % av G ved innsats per påbegynt tjenestedøgn.
+Tjenestepliktige i Sivilforsvaret gis et tjenestetillegg på 0,2 % av grunnbeløpet i folketrygden (G) per påbegynt tjenestedøgn og et ulempetillegg på 0,57 % av G ved innsats per påbegynt tjenestedøgn.
 
 Befal gis etter grad et ledertillegg per påbegynt tjenestedøgn med følgende satser:
 
-1. nestlagfører (grad 10): 0,05 % av G
-2. lagfører (grad 9): 0,1 % av G
-3. nestleder (grad 8): 0,2 % av G
-4. leder (grad 7): 0,3 % av G.
+1. nestlagfører (grad 10): 0,07 prosent av G
+2. lagfører (grad 9): 0,14 prosent av G
+3. nestleder (grad 8): 0,29 prosent av G
+4. leder (grad 7): 0,43 prosent av G.
 
-> **Endres** ved forskrift [2 des 2026 nr. 2617](forskrift/2026-12-02-2617) (i kraft 1 jan 2027).
+> Endret ved forskrift [2 des 2026 nr. 2617](forskrift/2026-12-02-2617) (i kraft 1 jan 2027).
 
 ### § 33. Godtgjøring for tapt arbeidsinntekt ved tjeneste
 
