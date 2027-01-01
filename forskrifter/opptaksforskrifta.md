@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2027-01-01"
-last_change_in_force: "2026-12-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "a4eed5c5d082137603a9bf0c40697bf13bfc628efd681d49988e300395d839f2"
+xml_hash: "447ad153a91e7c9480a121cdffbd113900a99be72aff3550a4e0cc0082352d18"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -44,21 +44,21 @@ Søkarar som ikkje har bestått norsk vidaregåande opplæring som gir generell 
 
 ### § 2-3. Opptak på grunnlag av utanlandsk vidaregåande opplæring
 
-Søkarar med 3-årig vidaregåande opplæring frå dei andre nordiske landa får generell studiekompetanse når den vidaregåande opplæringa gir eit generelt opptaksgrunnlag til universitet og høgskular i dei respektive landa.
+Søkarar med 3-årig vidaregåande opplæring frå dei andre nordiske landa får generell studiekompetanse når den vidaregåande opplæringa gir opptak til universitet og høgskular i dei respektive landa, jf. [vedlegg I](forskrift/2025-09-11-1850/vedleggI) (GSU-lista).
 
-Søkarar som har utanlandsk vidaregåande opplæring frå land utanfor Norden, skal oppfylle utdanningskravet og språkkrava i [vedlegg I](forskrift/2025-09-11-1850/vedleggI) (GSU-lista), for å oppnå generell studiekompetanse. Sjå også [§ 3-8](forskrift/2025-09-11-1850/§3-8). Ved særskilte høve kan anna utdanning godkjennast som likeverdig.
+Søkarar som har utanlandsk vidaregåande opplæring frå land utanfor Norden, skal oppfylle utdanningskravet og språkkrava i [vedlegg I](forskrift/2025-09-11-1850/vedleggI), for å oppnå generell studiekompetanse. Sjå også [§ 3-8](forskrift/2025-09-11-1850/§3-8). Ved særskilte høve kan anna utdanning godkjennast som likeverdig.
 
 Søkarar som har utanlandsk vidaregåande opplæring frå land utanfor Norden og som ikkje oppfyller krava i andre ledd, er kvalifisert når dei kan dokumentere å ha bestått fag i samsvar med [§ 2-2 andre ledd](forskrift/2025-09-11-1850/§2-2/ledd/2).
 
-> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+> Endra ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 ### § 2-4. Opptak på grunnlag av utdanning frå International Baccalaureate (IB)
 
 Søkarar med Diplom frå IB som enten har teke norsk A på minst lågare nivå («standard level»), eller norsk B på høgare nivå («higher level»), eller fyller kravet til norsk i [vedlegg I](forskrift/2025-09-11-1850/vedleggI) (GSU-lista), får generell studiekompetanse. Sjå også [§ 7-2](forskrift/2025-09-11-1850/§7-2).
 
-Søkarar som ikkje har oppnådd Diplom frå IB, men som har fått IB Diploma Programme Course Result (tidlegare IB-Certificate), får generell studiekompetanse om dei oppfyller norskkravet i første ledd, har meir enn 20 poeng og enten har bestått tre fag på lågare nivå («standard level») og tre fag på høgare nivå («higher level»), eller bestått to fag på lågare nivå («standard level») og fire fag på høgare nivå («higher level»). Slike søkarar kan ikkje ha lågare karakter enn 3 i desse faga. For begge alternativa må faget Theory of Knowledge, Creativity, Action and Service og Extended Essay vere bestått.
+Søkarar som ikkje har oppnådd Diplom frå IB, men som har fått IB Diploma Programme Course Result (tidlegare IB-Certificate), får generell studiekompetanse om dei oppfyller norskkravet i første ledd, har meir enn 20 poeng og enten har bestått tre fag på lågare nivå («standard level») og tre fag på høgare nivå («higher level»), eller bestått to fag på lågare nivå («standard level») og fire fag på høgare nivå («higher level»). Slike søkarar kan ikkje ha lågare karakter enn 3 i desse faga. For begge alternativa må Theory of Knowledge, Creativity, Action and Service og Extended Essay vere bestått.
 
-> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+> Endra ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 ### § 2-5. Opptak på grunnlag av høgare yrkesfagleg utdanning og høgare utdanning
 
@@ -110,10 +110,9 @@ Universitet og høgskular kan ta opp søkarar som ikkje har generell studiekompe
 Universitet og høgskular kan gjere unntak frå kravet om generell studiekompetanse for ein søkar som har særskilde faglege føresetnader ved følgande studium:
 
 1. Studium i utøvande og skapande kunst, scenekunst og musikk
-2. Studium i film, audiovisuelle media, og tv ved Høyskolen Kristiania
-3. Studium ved Den norske filmskolen ved Universitetet i Innlandet.
+2. Studium ved Den norske filmskolen ved Universitetet i Innlandet.
 
-> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+> Endra ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 ### § 3-8. Opptak med unntak frå kravet om norskkunnskapar
 
@@ -211,11 +210,11 @@ Universitet og høgskular som vil ha unntak frå kravet om førstegongsvitnemål
 
 ### § 5-6. Omrekning frå utanlandske til norske karakterar
 
-Søkarar med utanlandsk vidaregåande opplæring skal rangerast på grunnlag av [§ 5-1](forskrift/2025-09-11-1850/§5-1). Karakterpoenga skal bereknast slik som fastsett i [vedlegg II](forskrift/2025-09-11-1850/vedleggII). Dersom det er fastsett lineær omrekning og dette blir urimeleg, skal rangering skje etter [§ 5-1 fjerde ledd](forskrift/2025-09-11-1850/§5-1/ledd/4).
+Søkarar med utanlandsk vidaregåande opplæring skal rangerast på grunnlag av [§ 5-1](forskrift/2025-09-11-1850/§5-1). Karakterpoenga skal bereknast slik som fastsett i [vedlegg II](forskrift/2025-09-11-1850/vedleggII). Dersom det er fastsett lineær omrekning og dette blir urimeleg, skal rangering skje etter [§ 5-1 femte ledd](forskrift/2025-09-11-1850/§5-1/ledd/5).
 
 For søkarar med utanlandsk vidaregåande opplæring som kvalifiserer for opptak etter [§ 2-3 tredje ledd](forskrift/2025-09-11-1850/§2-3/ledd/3) skal tilleggspoeng for fag som nemnd i [§ 5-7](forskrift/2025-09-11-1850/§5-7) som er avlagt i norsk vidaregåande opplæring, reknast inn i karakterpoengsummen etter ei gjennomsnittsutrekning som om søkaren hadde 25 karakterar frå det utanlandske vitnemålet.
 
-> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+> Endra ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 ### § 5-7. Tilleggspoeng for realfag og samisk frå vidaregåande opplæring
 
@@ -255,21 +254,23 @@ For å kunne bli teken opp i kvoten for søkarar med samisk språkkompetanse, m�
 
 Når særskilde omstende gjer det ønskeleg, og det er i tråd med [EØS-avtalen](lov/1992-11-27-109/eøsl), kan departementet fastsette kvotar på einskilde studium for søkarar med ei nærare bestemd regional tilknyting for å sikre eit visst antal studentar med denne tilknytinga er representert på studiet og i yrket studiet fører til.
 
-Følgande studium ved Universitetet i Tromsø – Noregs arktiske universitet har kvote for søkarar med nordnorsk tilknyting: studium i ergoterapi, ernæring, farmasi, vernepleie, odontologi og paramedisin, helsefaglege profesjonsstudium i sjukepleie, fysioterapi, tannpleie, bioingeniør og radiografi, profesjonsstudium i medisin og psykologi og integrert masterstudium i rettsvitskap og teknologiske fag.
-
 For å kunne bli teken opp i regional kvote, må søkaren legge fram dokumentasjon på regional tilknyting frå offentleg myndigheit. Den skal vise at søkaren har budd i den aktuelle regionen dei siste ti åra, og framleis er busett der. Dersom søkaren ikkje har budd i regionen dei 10 siste årene, kan søkaren likevel konkurrere i kvoten dersom søkaren kan dokumentere minst to av følgande punkter:
 
 1. vitnemål frå vidaregåande opplæring eller fag- eller sveinebrev i regionen
 2. vitnemål frå grunnskuleopplæring i regionen
 3. budd i regionen minst 10 år totalt.
 
-> **Vert endra** ved forskrift [17 des 2026 nr. 3086](forskrift/2026-12-17-3086) (i kraft 1 jan 2027).
+Gjeldande kvoter følger av [vedlegg IV](forskrift/2025-09-11-1850/vedleggIV) tabell B.
+
+> Endra ved forskrift [17 des 2026 nr. 3086](forskrift/2026-12-17-3086) (i kraft 1 jan 2027).
 
 ### § 5-12. Kvotar for sikre eit visst antal studentar av begge kjønn
 
 Når særskilde omstende gjer det ønskeleg, og vilkåra i [likestillings- og diskrimineringsloven](lov/2017-06-16-51) om positiv særbehandling er oppfylt, kan departementet fastsette kvotar på einskilde studium for å jamne ut skilnader, oppnå meir likestilling mellom kjønna og sikre at eit visst antal studentar av begge kjønn er representert på studiet og i yrket studiet fører til.
 
-> **Vert endra** ved forskrift [17 des 2026 nr. 3086](forskrift/2026-12-17-3086) (i kraft 1 jan 2027).
+Dei gjeldande kvotene følger av [vedlegg IV](forskrift/2025-09-11-1850/vedleggIV), tabell C.
+
+> Endra ved forskrift [17 des 2026 nr. 3086](forskrift/2026-12-17-3086) (i kraft 1 jan 2027).
 
 ### § 5-13. Andre spesielle kvotar
 
@@ -302,15 +303,15 @@ Opptaksprøvar skal brukast som einaste rangeringsgrunnlag, etter reglar fastset
 3. forfattarstudium
 4. Studium ved Kunsthøgskolen i Oslo
 5. produktdesignstudium og bachelorstudium i tolking i offentleg sektor ved OsloMet – storbyuniversitetet
-6. studium i samtidskunst ved Universitetet i Tromsø – Noregs arktiske universitet
+6. bachelorstudium i kunst og bachelorstudium i bevegelege bilete ved Universitetet i Tromsø – Noregs arktiske universitet
 7. bachelorstudium innan film og TV ved Universitetet i Innlandet
 8. integrert masterstudium i arkitektur ved Bergen Arkitekthøgskole
-9. studium i utøvande og skapande kunst Ved Universitetet i Bergen og Noregs teknisk-naturvitskapelege universitet
+9. studium i utøvande og skapande kunst ved Universitetet i Bergen og Noregs teknisk-naturvitskapelege universitet
 10. bachelorstudium i film og TV, visuell kunst, bachelorstudium i manus, bachelorstudium i låtskriving og produksjon, bachelorstudium i lyddesign og studium i dans ved Høyskolen Kristiania.
 
 Institusjonane som har rangerande opptaksprøvar skal i utforming og gjennomføring av slike opptaksprøvar ta omsyn til at studiet reelt sett skal vere ope for søkarar frå heile landet.
 
-> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+> Endra ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 ## Kapittel 6. Det samordna opptaket
 
@@ -318,9 +319,9 @@ Institusjonane som har rangerande opptaksprøvar skal i utforming og gjennomfør
 
 Direktoratet for høgare utdanning og kompetanse er ansvarleg for å samordne opptaket til grunnutdanningar ved universitet og høgskular i Noreg.
 
-Ved endringar som institusjonane kan fastsette sjølv i opptakskrav eller rangeringsreglar for studium i det samordna opptaket, skal institusjonane informere direktoratet for høgare utdanning og kompetanse minst eitt år før endringane tek til å gjelde.
+Ved endringar som institusjonane kan fastsette sjølv i opptakskrav, jf. [§ 4-2](forskrift/2025-09-11-1850/§4-2) eller i rangeringsreglar for studium i det samordna opptaket, jf. [§ 5-14 andre ledd](forskrift/2025-09-11-1850/§5-14/ledd/2), skal institusjonane informere Direktoratet for høgare utdanning og kompetanse minst eitt år før endringane tek til å gjelde. Fristen på eitt år blir rekna frå ei veke før studiet blir opna for søking i det samordna opptaket.
 
-> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+> Endra ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
 
 ### § 6-2. Behandling av personopplysningar i opptaket
 
@@ -387,7 +388,7 @@ Forskrifta trer i kraft 1. januar 2027. Frå same dato blir [forskrift 6. januar
 
 ## Vedlegg I: Generell studiekompetanse for søkarar med utanlandsk utdanning – GSU-lista
 
-> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+> Endra ved forskrifter [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027), [14 des 2026 nr. 3292](forskrift/2026-12-14-3292) (i kraft 1 jan 2027).
 
 Krav til generell studiekompetanse for søkarar med utanlandsk utdanning er sett saman av eit utdanningskrav og to språkkrav: norsk og engelsk.
 
@@ -397,45 +398,42 @@ På nettsida til Samordna opptak finst ei [søkbar versjon av GSU-lista](https:/
 
 Kunnskapar i norsk og engelsk kan dokumenterast med éi av desse prøvane:
 
-Norsk:
+- Norsk:
 
-1. Bestått fellesfaget norsk frå norsk vidaregåande opplæring.
-2. Bestått eksamen frå trinn 3 i norsk for utanlandske studentar ved norske universitet og høgskular.
-3. Bestått årskurs i norsk språk og samfunnskunnskap for utanlandske studentar.
-4. Skriftleg og munnleg test i norsk, høgare nivå («Bergenstesten»), begge vurdert til «bestått» eller betre resultat.
-5. Avsluttande prøve i norsk (norskprøven) med ferdigheiter på minimum nivå B2 i alle delprøvar, jf. [integreringslova § 37](lov/2020-11-06-127/§37).
-6. Frå og med opptak til studieåret 2023–2024 kan kunnskapar i norsk også dokumenterast med ein av følgande kombinasjonar av prøvedelar:
+  1. Bestått fellesfaget norsk frå norsk vidaregåande opplæring.
+  2. Bestått eksamen frå trinn 3 i norsk for utanlandske studentar ved norske universitet og høgskular.
+  3. Bestått årskurs i norsk språk og samfunnskunnskap for utanlandske studentar.
+  4. Skriftleg og munnleg test i norsk, høgare nivå («Bergenstesten»), begge vurdert til «bestått» eller betre resultat.
+  5. Avsluttande prøve i norsk (norskprøven) med ferdigheiter på minimum nivå B2 i alle delprøvar, jf. [integreringslova § 37](lov/2020-11-06-127/§37).
+  6. Frå og med opptak til studieåret 2023–2024 kan kunnskapar i norsk også dokumenterast med ein av følgande kombinasjonar av prøvedelar:
 
-   1. Bestått eller betre resultat i munnleg test frå test i norsk, høgare nivå («Bergenstesten»), saman med avsluttande prøvar i leseforståing, lytteforståing og skriftleg framstilling frå norskprøven (jf. [pkt. 5](forskrift/2025-09-11-1850/kap5) ovanfor) med minimum nivå B2 som resultat i alle tre delprøvar.
-   2. Bestått eller betre resultat i skriftleg test frå test i norsk, høgare nivå («Bergenstesten»), saman med delprøve i munnleg kommunikasjon frå norskprøven (jf. [pkt. 5](forskrift/2025-09-11-1850/kap5) ovanfor) med minimum B2 som resultat.
+     1. Bestått eller betre resultat i munnleg test frå test i norsk, høgare nivå («Bergenstesten»), saman med avsluttande prøvar i leseforståing, lytteforståing og skriftleg framstilling frå norskprøven (jf. pkt. 5 ovanfor) med minimum nivå B2 som resultat i alle tre delprøvar.
+     2. Bestått eller betre resultat i skriftleg test frå test i norsk, høgare nivå («Bergenstesten»), saman med delprøve i munnleg kommunikasjon frå norskprøven (jf. pkt. 5 ovanfor) med minimum B2 som resultat.
+- Engelsk:
 
-Engelsk:
+  1. Bestått fellesfaget engelsk frå norsk vidaregåande opplæring.
+  2. TOEFL ([https://www.ets.org/toefl.html](https://www.ets.org/toefl.html)) med total poengsum på minimum 60 på TOEFL iBT / TOEFL iBT Home Edition, eller total poengsum på minimum 500 på den papirbaserte testen.
 
-1. Bestått fellesfaget engelsk frå norsk vidaregåande opplæring.
-2. Test of English as a Foreign Language (TOEFL) med
+     Test teken inn etter 21. januar 2026: TOEFL iBT / TOEFL iBT Home Edition med total score på minimum 3,5 poeng.
+  3. International English Language Testing Service (IELTS) Academic test eller Online academic test med overall Band Score på minst 5 eller betre.
+  4. Cambridge ESOL Examinations med
 
-   1. Minst 60 poeng på TOEFL iBT, eller
-   2. Minst 60 poeng på TOEFL iBT Home Edition, eller
-   3. Minst 500 poeng på papirbasert test.
-3. International English Language Testing Service (IELTS) Academic test eller Online academic test med overall Band Score på minst 5 eller betre.
-4. Cambridge ESOL Examinations med
+     1. First certificate in English, eller
+     2. Certificate in Advanced English, eller
+     3. Certificate of Proficiency in English.
+  5. Pearson PTE Academic eller Academic online med overall score på minst 51.
+  6. The European language certificate (telc) med
 
-   1. First certificate in English, eller
-   2. Certificate in Advanced English, eller
-   3. Certificate of Proficiency in English.
-5. Pearson PTE Academic eller Academic online med overall score på minst 51.
-6. The European language certificate (telc) med
+     1. English B2, eller
+     2. English B2–C1 University, eller
+     3. English certificate på C1-nivå.
+  7. University of Michigan, Michigan Language Assessment med
 
-   1. English B2, eller
-   2. English B2-C1 University, eller
-   3. English certificate på C1-nivå.
-7. University of Michigan, Michigan Language Assessment med
-
-   1. Certificate of Proficiency (ECPE), eller
-   2. Certificate of Competency in English (ECCE).
-8. Bestått eitt år i vidaregåande skule eller høgare utdanning frå Australia, Canada, Irland, New Zealand, Storbritannia eller USA, der undervisningsspråket har vore engelsk.
-9. Bestått 60 studiepoeng i engelsk språk og litteratur frå universitet eller høgskule.
-10. Bestått engelskspråkleg mastergrad.
+     1. Certificate of Proficiency (ECPE), eller
+     2. Certificate of Competency in English (ECCE).
+  8. Bestått eitt år i vidaregåande skule eller høgare utdanning frå Australia, Canada, Irland, New Zealand, Storbritannia eller USA, der undervisningsspråket har vore engelsk.
+  9. Bestått 60 studiepoeng i engelsk språk og litteratur frå universitet eller høgskule.
+  10. Bestått engelskspråkleg mastergrad.
 
 ### Utdanningskravet
 
@@ -443,15 +441,15 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 
 | *Land* | *Utdanningskrav* | *Engelskkrav* | *Norskkrav* |
 | --- | --- | --- | --- |
-| Afghanistan | Baccalauria (Secondary School Certificate) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
+| Afghanistan | 12 12 Grade Graduation Certificate + 1 års universitetsutdanning ELLER<br>Baccalauria (Secondary School Certificate) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Albania | Dëftëse Pjekurie ELLER Diplomë e Maturës Shtetërore frå ca. 2006 | Ikkje dekt | Ikkje dekt |
 | Algerie | Diplôme du Baccalauréat d'enseignement secondaire / Shahada al-Bakaloria al ta'lim al thanawi + 1 års universitetsutdanning ELLER Diplôme du Baccalauréat de technicien / Shahada al-Bakaloria al teqani + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Andorra | Títol de batxiller + Prova Oficial de Batxillerat (POB) ELLER Títol de batxiller professional + Prova Oficial de Batxillerat Professional (POB Professional). NB! Det er også mogleg å oppnå avsluttande vitnemål frå det franske eller spanske utdanningssystemet. Sjå krav for høvesvis Frankrike og Spania. | Ikkje dekt | Ikkje dekt |
 | Angola | Ensino Geral Certificado de Habilitações + 1 års universitetsutdanning ELLER Certificado (Curso Técnico/Médio/Nível III) + 1 års universitetsutdanning ELLER Certificado de Estudos Pré-Universitários + 1 års universitetsutdanning ELLER Certificado de Habilitações Literárias + 1 års universitetsutdanning. Namn på vitnemål kan variere. | Ikkje dekt | Ikkje dekt |
 | Antigua og Barbuda | Caribbean Advanced Proficiency Examinations (CAPE) med 6 beståtte CAPE-einingar ELLER General Certificate of Education, 3 A Levels, for eldre utdanningar ELLER Caribbean Secondary Education Certificate (CSEC) + 1 års universitetsutdanning | Dekt | Ikkje dekt |
 | Argentina | Bachiller/Bachillerato + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Armenia | Frå 2018: Atestat mijnakarg (lriv) andhanur krtutyan + 1 års universitetsutdanning ELLER fram til 2018 Atestat mijnakarg krtutyan + 2 års universitetsutdanning ELLER Hasunutian vkaiakan (Attestat) + 2 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Aserbajdsjan | Tam orta təhsil haqqında Attestat + 1 års universitetsutdanning ELLER Orta Təhsil Haqqinda Attestat + 1 års universitetsutdanning ELLER Diplom + 1 års universitetsutdanning ELLER Attestat o srednem obrazovanii + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
+| Armenia | Frå 2018 og med:<br>Ատեստատ միջնակարգ կրթության / Atestat mijnakarg krtutyan (Atestat of Secondary Education)<br>Frå og med 2012 til og med 2017<br>• Ատեստատ միջնակարգ կրթության / Atestat mijnakarg krtutian (Atestat of Secondary Education) + 1 års høgare utdanning<br>• Ատեստատ միջնակարգ ( ) կրթության / Atestat Mijnakarg ( ) krtutian<br>(Atestat of Secondary ( ) Education) + 1 års høgare utdanning<br>Til og med 2011<br>• Ատեստատ միջնակարգ (լրիվ) ընդհանուր կրթության /Atestat Mijnakarg (lriv) andhanur krtutian (Atestat of Secondary (Full) General Education) + 2 års høgare utdanning<br>• Ատեստատ ընդհանուր միջնակարգ կրթության /Atestat Andhanur mijnakarg krtutian (Atestat of General Secondary Education) + 2 års høgare utdanning<br>• Ատեստատ միջնակարգ կրթության / Atestat Mijnakarg krtutian (Atestat of Secondary Education) + 2 års høgare utdanning<br>• Հասունության վկայական / Hasunutian vkaiakan (Maturity Certificate) + 2 års høgare utdanning | Ikkje dekt | Ikkje dekt |
+| Aserbajdsjan | Tam orta təhsil haqqında Attestat + 1 års universitetsutdanning ELLER<br>Orta Təhsil Haqqinda Attestat + 1 års universitetsutdanning ELLER<br>Attestat o srednem obrazovanii + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Australia – Australian Capital Territory | ACT Year 12 Certificate i kombinasjon med Tertiary Entrance Statement (TES), Universities Admission Index (UAI) eller Australian Tertiary Admission Rank (ATAR) | Dekt | Ikkje dekt |
 | Australia – New South Wales | Higher School Certificate (HSC) i kombinasjon med Tertiary Entrance Rank (TER) eller Australian Tertiary Admission Rank (ATAR) | Dekt | Ikkje dekt |
 | Australia – Northern Territory | Før 1996: South Australian Certificate of Education – Northern Territory (Year 12) ELLER frå 1997: Northern Territory Certificate of Education and Training (NTCET). Vitnemål skal vere i kombinasjon med Higher Education Entrance Score, Tertiary Entrance Rank (TER) eller Australian Tertiary Admission Rank (ATAR) | Dekt | Ikkje dekt |
@@ -465,10 +463,10 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Bangladesh | Higher Secondary Certificate + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Barbados | University of Cambridge Local Examinations Syndicate, UCLES, med 3 GCE A Levels ELLER Caribbean Advanced Proficiency Examinations (CAPE) med 6 beståtte CAPE-einingar ELLER Caribbean Secondary Education Certificate (CSEC) + 1 års universitetsutdanning | Dekt | Ikkje dekt |
 | Belarus | Atestat ab ahulnaj sjarednjaj adukatsyi / Aтэcтат аб агyльнаи cярэдняи адyкацыі / Aттecтат oб oбщeм cрeднeм oбразoвании + 1 års universitetsutdanning ELLER Dyplom ab prafesijanalna-tekhnitsjnaj adukatsyi z atrymannem ahulnaj sjarednjaj adukatsyi / Дыплoм аб прафecіянальна-тэхнічнаи адyкацыі з атрыманнeм агyльнаи cярэдняи адyкацыi / Диплoм o прoфeccиoнальнo-тeхничecкoм oбразoвании c пoлyчeниeм oбщeгo cрeднeгo oбразoвания + 1 års universitetsutdanning ELLER Dyplom ab sjarednjaj spetsyjalnaj adukatsyi / Дыплoм аб cярэдняи cпeцыяльнаи адyкацыi / Диплoмoм o cрeднeм cпeциальнoм oбразoвании kan vurderast individuelt for generell studiekompetanse | Ikkje dekt | Ikkje dekt |
-| Belgia – flamsktalande | Getuigschrift van Hoger Secundair Onderwijs ELLER Diploma van Secundair Onderwijs | Dekt med faget på ASO (Algemeen Secundair Onderwijs). | Ikkje dekt |
+| Belgia – flamsktalande | Diploma van Secundair Onderwijs fra ASO, TSO eller KSO ELLER<br>Getuigschrift van Hoger Secundair Onderwijs + Bekwaamheidsdiploma dat toegang verleent tot het hoger onderwijs | Dekt med faget på ASO (Algemeen Secundair Onderwijs). | Ikkje dekt |
 | Belgia – fransktalande | Certificat d'Enseignement Secondaire Supérieur | Dekt med engelsk på General secondary education (Certificat d'Enseignement Secondaire Supérieur). | Ikkje dekt |
 | Belize | 3 GCE A Levels ELLER Caribbean Advanced Proficiency Examinations (CAPE) med 6 beståtte CAPE-einingar ELLER Caribbean Secondary Education Certificate (CSEC) + 1 års universitetsutdanning | Dekt | Ikkje dekt |
-| Benin | Diplôme de Bachelier de l' Enseignement Moyen Général (1984–1991) ELLER Diplôme de Bachellier de l' Enseignement de Second Degré (1991–) ELLER Baccalauréat de l'Enseignement Secondaire | Ikkje dekt | Ikkje dekt |
+| Benin | Diplôme de Bachelier de l' Enseignement Moyen Général (1984–1991) ELLER Diplôme de Bachellier de l' Enseignement de Second Degré (1991-) ELLER Baccalauréat de l'Enseignement Secondaire | Ikkje dekt | Ikkje dekt |
 | Bhutan | Før 2006: Indian School Certificate (ISC) + 1 års universitetsutdanning. Frå 2006: Bhutan Higher Secondary Education Certificate (BHSEC) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Bolivia | Bachiller en Humanidades + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Bosnia-Hercegovina | Diploma o završenoj srednjoj školi ELLER Диплoма o пoлoжeнoм матyрcкoм иcпитy (Diploma o položenom maturskom ispitu) ELLER Svjedocanstvo/Svjedozba / o zavrsnom ispitu / zavrsnom obrazovanju | Ikkje dekt | Ikkje dekt |
@@ -479,7 +477,7 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Burkina Faso | Diplôme de Bachelier de l'Enseignement de Second Degré + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Burundi | Etter 1999: Diplôme des Humanités Generales i kombinasjon med Diplôme d'Etat ELLER Fram til 1999: Diplôme des Humanités Complétes | Ikkje dekt | Ikkje dekt |
 | Cambridge Advanced International Certificate of Education (AICE) | Cambridge Advanced International Certificate of Education (AICE) med minst 3 A Levels. | Dekt | Ikkje dekt |
-| Canada – Alberta | Fra 1995: Alberta High School Diploma ELLER fram til 1997: General High School Diploma ELLER Advanced High School Diploma | Dekt | Ikkje dekt |
+| Canada – Alberta | Frå 1995: Alberta High School Diploma ELLER fram til 1997: General High School Diploma ELLER Advanced High School Diploma | Dekt | Ikkje dekt |
 | Canada – British Columbia | Secondary School Diploma ELLER Senior Secondary Graduation Diploma (Dogwood Diploma) | Dekt | Ikkje dekt |
 | Canada – Manitoba | High School Graduation Diploma | Dekt | Ikkje dekt |
 | Canada – New Brunswick | High School Graduation Diploma ELLER Diplôme de Fin d'Etudes Secondaires | Dekt | Ikkje dekt |
@@ -492,12 +490,12 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Canada – Quebec | Diplôme d'Etudes Collegiales (DEC) | Dekt | Ikkje dekt |
 | Canada – Saskatchewan | Record of Secondary Level Standing / Complete Division IV Grade 12 Standing | Dekt | Ikkje dekt |
 | Canada – Yukon | Yukon Secondary School Graduation Certificate | Dekt | Ikkje dekt |
-| Caribbean Advanced Proficiency Examinations (CAPE) | Caribbean Examinations Council (CXC) sin Caribbean Advanced Proficiency Examinations (CAPE) med 6 beståtte CAPE-einingar CXC-eksamenar tilbydast i: *Anguilla, Antigua og Barbuda, Barbados, Belize*, British Virgin Islands, Cayman Islands, *Dominica, Grenada, Guyana, Jamaica*, Montserrat, Saint Kitts og Nevis, *Saint Lucia*, St. Vincent og the Grenadines, *Trinidad og Tobago*, Turks og Caicos Islands. (Land med eiga oppføring på GSU-lista er skriven i kursiv.) Landa kan ha andre kvalifikasjonar frå vidaregåande skule enn CAPE. GSU-krava for desse er oppført under det einskilde landet. Liste over alle kvalifikasjonane er ikkje uttømande. | Dekt | Ikkje dekt |
+| Caribbean Advanced Proficiency Examinations (CAPE) | Caribbean Examinations Council (CXC) sin Caribbean Advanced Proficiency Examinations (CAPE) med 6 beståtte CAPE-einingar CXC-eksamenar tilbydast i: *Anguilla, Antigua og Barbuda, Barbados, Belize*, British Virgin Islands, Cayman Islands, *Dominica, Grenada, Guyana, Jamaica*, Montserrat, Saint Kitts og Nevis, *Saint Lucia*, St. Vincent og the Grenadines, *Trinidad og Tobago*, Turks og Caicos Islands. (Land med eiga oppføring på GSU-lista er skrivne i kursiv.) Landa kan ha andre kvalifikasjonar frå vidaregåande skule enn CAPE. GSU-krava for desse er oppført under det einskilde landet. Lista over alle kvalifikasjonane er ikkje uttømande. | Dekt | Ikkje dekt |
 | Chile | Licencia de Educación / Enseñanza Media (Humanistico-Científica, Técnico-Profesional eller Artistica) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Colombia | Bachillerato / Diploma de Bachiller + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Costa Rica | Frå 1989: Título de Bachiller en Educación Média + 1 års universitetsutdanning. 1974–1988: Diploma de Conclusión de Estudios de Educación Diversificada + 1 års universitetsutdanning. Før 1974: Título de Bachiller + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Cuba | Certificado de Fin de estudios Secundarios / Bachillerato + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Danmark | Studenterexamen ELLER Højere Forberedelses Eksamen (HF) ELLER Højere Teknisk Eksamen (HTX) ELLER Højere Handels Eksamen (HHX). Fag som svarar til dei norske studiekompetansefaga, må vere bestått. Ein finn detaljert informasjon om fagkrava på heimesida til Samordna opptak. | Dekt med engelsk munnleg nivå C på HF ELLER engelsk nivå A eller B munnleg og skriftleg i vidaregåande skule | Dekt med dansk nivå A munnleg og skriftleg i vidaregåande skule |
+| Danmark | Studenterexamen ELLER Højere Forberedelses Eksamen (HF) før 2017 ELLER Højere Forberedelses Eksamen (HF) med overbygningsforløb etter 2017 ELLER Højere Teknisk Eksamen (HTX) ELLER Højere Handels Eksamen (HHX).<br>Fag som dekker krava til norsk eller engelsk må vere bestått. Ein finn detaljert informasjon om fagkrava på heimesida til Samordna opptak. | Dekt med bestått Engelsk C-nivå | Dekt med bestått dansk A-nivå munnleg og skriftleg eller dansk som andrespråk A-nivå munnleg og skriftleg i vidaregåande skule. |
 | Dei sameinte arabiske emirata | Shahadat Al-Thanawiya Al-Amma (Secondary School Leaving Certificate) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Den demokratiske republikk Kongo | Diplôme d'Etat d'Études Secondaires du Cycle Long + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Den dominikanske republikk | Bachillerato + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
@@ -505,24 +503,24 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Djibouti | L'Enseignement Secondaire + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Dominica | Caribbean Advanced Proficiency Examinations (CAPE) med 6 beståtte CAPE-einingar ELLER 3 A Levels ELLER Caribbean Secondary Education Certificate (CSEC) + 1 års universitetsutdanning | Dekt | Ikkje dekt |
 | Ecuador | Bachillerato + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Egypt | Thanaweya A'ama (General Secondary School Certificate) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
+| Egypt | نوية العامة/ Thanawiya Al- 'Aama / General Secondary Education Certificate + 1 års universitetsutdanning ELLER<br>الأزهرية الثانوية شهادة / Al Thanawiya Al-'Aama Al Azhariah / Secondary Education Certificate of Al-Azhar + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | El Salvador | Título de Bachiller + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Elfenbeinskysten | Baccalaureat de l'Enseignement Secondaire | Ikkje dekt | Ikkje dekt |
-| England, Wales, Nord-Irland | General Certificate of Secondary Education (GCSE) / International General Certificate of Secondary Education (IGCSE) + General Certificate of Education (GCE) med minst 3 fag på Advanced level (A-level) ELLER General Certificate of Education (GCE), Ordinary Level + General Certificate of Education (GCE) med minst 3 fag på Advanced level (A-level) ELLER General Certificate of Secondary Education (GCSE) + Cambridge Pre-U Diploma med 3 Principal subjects ELLER General Certificate of Secondary Education (GCSE) / International General Certificate of Secondary Education (IGCSE) + en kombinasjon av A-levels og Cambridge Pre-U Principal Subjects i 3 ulike fag. | Dekt | Ikkje dekt |
+| England, Wales, Nord-Irland | General Certificate of Secondary Education (GCSE) / International General Certificate of Secondary Education (IGCSE) + General Certificate of Education (GCE) med minst 3 fag på Advanced level (A-level) ELLER General Certificate of Education (GCE), Ordinary Level + General Certificate of Education (GCE) med minst 3 fag på Advanced level (A-level) ELLER General Certificate of Secondary Education (GCSE) + Cambridge Pre-U Diploma med 3 Principal subjects ELLER General Certificate of Secondary Education (GCSE) / International General Certificate of Secondary Education (IGCSE) + ein kombinasjon av A-levels og Cambridge Pre-U Principal Subjects i 3 ulike fag. | Dekt | Ikkje dekt |
 | Eritrea | Eritrean Secondary Education Certificate (ESEC) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Estland | Frå 2014: Gümnaasiumi lõputunnistus ELLER Lõputunnistus kutsekeskhariduse omandamise kohta, begge i kombinasjon med Riigieksamitunnistus (3 eksamenar eller 2 eksamenar og 1 internasjonal språktest.) Frå 1997–2013: Gümnaasiumi lõputunnistus ELLER Lõputunnistus kutsekeskhariduse omandamise kohta, begge i kombinasjon med Riigieksamitunnistus (3 eksamenar) Før 1997: Keskkooli lõputunnistus ELLER Diplom kutsekeskhariduse omandamise kohta | Frå 2014: dekt med engelsk B1 eller B2 på Löputunnistus eller Riigieksamitunnistus. 1997–2013: dekt med statleg eksamen i engelsk på Riigieksamitunnistus bestått med minst 51 poeng. | Ikkje dekt |
 | Eswatini | Swaziland General Certificate of Secondary Education (SGCSE) + 1 års universitetsutdanning ELLER International General Certificate of Secondary Education (IGCSE) + 1 års universitetsutdanning ELLER Cambridge Overseas School Certificate (COSC) + 1 års universitetsutdanning ELLER Cambridge Overseas Higher School Certificate (COHSC) med 3 A-levels | Dekt | Ikkje dekt |
 | Etiopia | Frå 2021: Secondary School Leaving Examination (SSLE) + 1 års universitetsutdanning ELLER Frå 2013–2019: Ethiopian University Entrance Examination Certificate (EUEEC) + 1 års universitetsutdanning ELLER 2012: University Entrance Examination Certificate (UEEC) + 1 års universitetsutdanning ELLER 2003–2011: Ethiopian Higher Education Entrance Qualification Certificate (EHEEQC) + 1 års universitetsutdanning ELLER Fram til og med 2002: Ethiopian School Leaving Certificate Examination (ESLCE) + 1 års universitetsutdanning EUEEC/EHEEQC/UEEC må vere bestått med minst 4 fag. ESLC må vere bestått med minst 5 fag, inkludert engelsk og matematikk. (I 2020 ble det ikkje halde eksamenar grunna COVID-19.) | Dekt med ein fullført bachelorgrad der engelsk har vore undervisningsspråket. | Ikkje dekt |
 | European Baccalaureate (EB) | European Baccalaureate Diploma | Dekt med engelsk som «language 1» eller «language 2» i EB-diplomet. | Ikkje dekt |
-| Fiji | Form VII Examination eller Foundation Year fra University of the South Pacific | Dekt | Ikkje dekt |
+| Fiji | Form VII Examination eller Foundation Year frå University of the South Pacific | Dekt | Ikkje dekt |
 | Filippinene | Frå 2018 High School Diploma + 1 års universitetsutdanning i akademiske fag ELLER fram til 2018 High School Diploma + 2 års universitetsutdanning i akademiske fag | Dekt med ein fullført bachelorgrad der engelsk har vore undervisningsspråket. | Ikkje dekt |
-| Finland | Avgångsbetyg från gymnasiet / Lukion päästötodistus i kombinasjon med Studentexamen/Ylioppilastutkintotodistus. For vitnemålet Examensbetyg / Yrkesinriktad grundexamen / Tutkintotodistus / Ammatillinen perustutkinto er det i tillegg krav om at fag i finsk/svensk, historie/samfunnsfag, engelsk, matematikk og naturfag er bestått. Detaljert informasjon om fagkrava finst på heimesida til Samordna opptak. | Dekt med engelsk på Avgångsbetyg eller Studentexamen | Dekt med svensk på Avgångsbetyg eller Studentexamen |
+| Finland | Avgångsbetyg från gymnasiet / Lukion päästötodistus i kombinasjon med Studentexamen/Ylioppilastutkintotodistus.<br>For vitnemålet Examensbetyg / Yrkesinriktad grundexamen / Tutkintotodistus / Ammatillinen perustutkinto er det i tillegg krav om at fag i finsk/svensk, historie/samfunnsfag, engelsk, matematikk og naturfag er bestått.<br>Fag som dekker krava til norsk eller engelsk må vere bestått. Ein finn detaljert informasjon om fagkrava på heimesida til Samordna opptak. | Dekt med engelsk på Avgångsbetyg eller Studentexamen Detaljert informasjon om språkkravet til engelsk finst på heimesida til Samordna opptak | Dekt med bestått svensk på Avgångsbetyg eller Studentexamen |
 | Frankrike | Frå 1995: Diplôme de Baccalauréat Général, Diplôme de Baccalauréat Technnologique ELLER Diplôme de Baccalauréat Professionnel. 1986–1994: Diplôme de Baccalauréat de l'Enseignement du Second Degré ELLER Diplôme de Baccalauréat Technnologique. Før 1986: Diplôme de Bachelier de l'Enseignement du Second Degré. | Dekt med engelsk på vitnemål frå vidaregåande skule (baccalauréat). | Ikkje dekt |
 | Færøyene | Frå 2016: Gymnasialt miðnámsprógv. Før 2016: Studentereksamen ELLER Højere handelseksamen (HHX) ELLER Højere teknisk eksamen (HTX) ELLER Højere forberedelseseksamen (HF) ELLER Højere eksamen inden for fiskeri (HTX (frå 2010)) | Dekt med bestått engelsk på minst C-nivå i vidaregåande skule | Dekt med bestått dansk og/eller færøyisk på nivå A i vidaregåande skule |
 | Gabon | Diplôme de Bachelier de l' Enseignement de Second Degré + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Gambia | West African Examinations Council, Senior School Certificate med minst 5 fag, der engelsk, matematikk og science må være bestått + 1 års universitetsutdanning ELLER West African Examinations Council School Certificate GCE O-level + West African Examinations Council Higher School Certificate GCE A-level med 3 A-levels ELLER West African Examinations Council School Certificate GCE O-level + 1 års universitetsutdanning | Dekt | Ikkje dekt |
-| Georgia | Frå og med 2009: სრული ზოგადი განათლების ატესტატი (Sruli zogadi ganatlebis atestati) / Complete General Education Diploma Fram til 2009: სრული ზოგადი განათლების ატესტატი (Sruli zogadi ganatlebis atestati) / Complete General Education Diploma + 1 års universitetsutdanning ზოგადი საშუალო განათლების ატესტატი (Zogadi sashualo ganatlebis atestati) / Certificate/Diploma of general secondary education/ + 1 års universitetsutdanning საშუალო განათლების ატესტატი (Sashualo ganatlebis atestati)/ Certificate/Diploma of secondary education / + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Ghana | West African Senior School Certificate (frå 2006) / West African Senior Secondary School Certificate (1993–2005) med minst 6 fag, der engelsk, matematikk og integrated science (før ca. 2000 science) må vere bestått + 1 års universitetsutdanning ELLER West African Examinations Council, General Certificate of Education, Ordinary level (O level) / School Certificate + 1 års universitetsutdanning ELLER West African Examinations Council, General Certificate of Education, Ordinary level (O level) / School Certificate + West African Higher School Certificate GCE Advanced level (A level) med 3 A levels. Alle vitnemål/certificates skal vere utskrivne av The West African Examinations Council. | Dekt | Ikkje dekt |
+| Gambia | West African Examinations Council, Senior School Certificate med minst 5 fag, der engelsk, matematikk og science må vere bestått + 1 års universitetsutdanning ELLER West African Examinations Council School Certificate GCE O-level + West African Examinations Council Higher School Certificate GCE A-level med 3 A-levels ELLER West African Examinations Council School Certificate GCE O-level + 1 års universitetsutdanning | Dekt | Ikkje dekt |
+| Georgia | Frå og med 2009: სრული ზოგადი განათლების ატესტატი (Sruli zogadi ganatlebis atestati) / Complete General Education Diploma Fram til 2009: სრული ზოგადი განათლების ატესტატი (Sruli zogadi ganatlebis atestati) / Complete General Education Diploma + 1 års universitetsutdanning ზოგადი საშუალო განათლების ატესტატი (Zogadi sashualo ganatlebis atestati) / Certificate/Diploma of general secondary education/ + 1 års universitetsutdanning საშუალო განათლების ატესტატი (Sashualo ganatlebis atestati) / Certificate/Diploma of secondary education / + 1 års universitetsutdanning | Ikkje dekt | Ikkje DEKT |
+| Ghana | West African Senior School Certificate (frå 2006) / West African Senior Secondary School Certificate (1993–2005) med minst 6 fag, der engelsk, matematikk og integrated science (science før ca 2000) må vere bestått + 1 års universitetsutdanning ELLER West African Examinations Council, General Certificate of Education, Ordinary level (O level) / School Certificate + 1 års universitetsutdanning<br>ELLER West African Examinations Council, General Certificate of Education, Ordinary level (O level) / School Certificate + West African Higher School Certificate GCE Advanced level (A level) med 3 A levels. Alle vitnemål/certificates skal vere utskrivne av The West African Examinations Council. | Dekt | Ikkje dekt |
 | Grenada | 3 GCE A Levels ELLER Caribbean Advanced Proficiency Examinations (CAPE) med 6 beståtte CAPE-einingar ELLER Caribbean Secondary Education Certificate (CSEC) + 1 års universitetsutdanning | Dekt | Ikkje dekt |
 | Grønland | Den gymnasiale uddannelse (GUX) ELLER Grønlands gymnasiale uddannelse (GU) ELLER Højere handelseksamen (HHX) ELLER Højere tekniske eksamen (HTX) | Dekt med engelsk på minst C-nivå i vidaregåande skule. | Dekt med dansk og grønlandsk på nivå A i vidaregåande skule. |
 | Guatemala | Bachillerato + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
@@ -530,7 +528,7 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Guinea-Bissau | Frå 2011: Certidão de Conclusão do 12 ano de Ensino Secundário + 1 års universitetsutdanning ELLER Certidão de técnico profissional + 1 års universitetsutdanning. Til og med 2010: Certidão – 11a Classe do Ensino Secundário + 2 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Guyana | 3 GCE A Levels ELLER Caribbean Advanced Proficiency Examinations (CAPE) med 6 beståtte CAPE-einingar ELLER Caribbean Secondary Education Certificate (CSEC) + 1 års universitetsutdanning. | Dekt | Ikkje dekt |
 | Haiti | Baccalauréat II (Philosophie) / Certificat de Fin d'Etudes, Secondaires Classiques (Première og Deuxième Partie) og Diplôme d'Etudes Secondaires (Première og Deuxième Partie) (tradisjonelt system) ELLER Baccalauréat / Diplôme d'Enseignement Secondaire (reformsystem) | Ikkje dekt | Ikkje dekt |
-| Hellas | Apolytirio Geniko Lykeio / AΠΟΛYTΗPIΟ ΓΕNIΚΟY ΛYΚΕIΟY (etter 2007) ELLER Apolytirio Epaggelmatikou Lykeiou / AΠΟΛYTΗPIΟ ΕΠAΓΓΕΛMATIΚΟY ΛYΚΕIΟY ELLER Apolytírio Enaíou Lykeio / AΠΟΛYTΗPIΟ ΕNIAΟY ΛYΚΕIΟY (etter 2000) ELLER Lykeio Apolytirion (før 2000) | Ikkje dekt | Ikkje dekt |
+| Hellas | Etter 2007: Apolytirio Geniko Lykeio /ΑΠΟΛΥΤΗΡΙΟ ΓΕΝΙΚΟΥ ΛΥΚΕΙΟΥ<br>Etter 2000: Apolytírio Enaíou Lykeio/ ΑΠΟΛΥΤΗΡΙΟ ΕΝΙΑΟΥ ΛΥΚΕΙΟΥ<br>Før 2000: Lykeio Apolytirion / ΛΥΚΕΙΟY ΑΠΟΛΥΤΗΡΙΟ / ΛYΚΕIΟY AΠΟΛYTΗPIΟ | Ikkje dekt | Ikkje dekt |
 | Honduras | Bachillerato + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Hongkong | Frå 2012: Hong Kong Diploma of Secondary Education (HKDSE) + 1 års universitetsutdanning. Før 2012: Hong Kong Advanced Level Examination med 3 GCE A Levels | Dekt med vitnemål frå vidaregåande skule. | Ikkje dekt |
 | India | All India Senior School Certificate (Standard 12) utskriven av CBSE + 1 års universitetsutdanning ELLER Indian School Certificate (ISC Standard 12) utskriven av CISCE + 1 års universitetsutdanning ELLER Senior Secondary School Certificate utskriven av NIOS + 1 års universitetsutdanning ELLER Higher Secondary Certificate utstedt av eit State Secondary School Board + 1 års universitetsutdanning ELLER Pre-University Examination Certificate + 1 års universitetsutdanning ELLER Intermediate Examination Certificate + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
@@ -538,9 +536,9 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | International Advanced Level | International General Certificate of Secondary Education og International Advanced Level med minst 3 A Levels (Tilbydast av Cambridge International Examinations og Edexcel) | Dekt | Ikkje dekt |
 | International Baccalaureate (IB) | IB Diploma Dersom du har gått på IB Diploma Programme, men ikkje oppnådd IB diploma, har du generell studiekompetanse dersom du har: Diploma Programme Course Results (tidlegare IB Certificate) med 3 fag på standard level og 3 fag på higher level (eventuelt 2 fag på standard level og 4 fag på higher level) og minst 20 poeng, inkludert eventuelle poeng for Theory of Knowledge og Extended Essay og karakteren 3 eller betre i alle fag og bestått Theory of Knowledge og Extended Essay og Creativity, Action and Service (CAS) må vere «fully satisfied». | Dekt | Ikkje dekt |
 | Irak | Secondary School Certificate (Baccalauréat examination) / Certificate (Baccalauréat examination) / Preparatory Baccalauréat / Sixth Form Baccalauréat (Adadiyah) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Iran | Frå 2019: 3-årig High School Diploma / Secondary School Diploma + 1 års universitetsutdanning ELLER 1992–2019: 3-årig High School Diploma / Secondary School Diploma + Pre-University Diploma + 1 års universitetsutdanning ELLER 1977–1992: 4-årig High School Diploma/ Secondary School Diploma + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
+| Iran | Frå 2019: 3-årig High School Diploma / Secondary School Diploma + 1 års universitetsutdanning ELLER 1992–2019: 3-årig High School Diploma / Secondary School Diploma + Pre-University Diploma + 1 års universitetsutdanning ELLER 1977–1992: 4-årig High School Diploma / Secondary School Diploma + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Irland | Leaving Certificate, eksamen i minst 6 fag der minst 2 er på Higher Level | Dekt | Ikkje dekt |
-| Island | Stúdentspróf ELLER Ein 3-årig yrkesfagleg kvalifikasjon på nivå 3 / 3. Þrep. I tillegg er det krav om eit visst tal timar i faga islandsk, engelsk, historie, samfunnsfag, matematikk og naturfag. Alle fag må vere bestått. Detaljert informasjon om fagkrava finst på heimesida til Samordna opptak. | Dekt med eit visst tal timar i faget engelsk i vidaregåande skule | Dekt med eit visst tal timar i faget islandsk i vidaregåande skule |
+| Island | Stúdentspróf ELLER Ein 3-årig yrkesfagleg kvalifikasjon på nivå 3 / 3. Þrep med tilleggskrav om eit visst tal timar i faga islandsk, engelsk, historie, samfunnsfag, matematikk og naturfag.<br>Fag som dekker krava til norsk eller engelsk må vere bestått. Ein finn detaljert informasjon om fagkrava på heimesida til Samordna opptak. | Dekt med eit visst tal timar i faget engelsk i vidaregåande skule Detaljert informasjon om språkkravet til engelsk finst på heimesida til Samordna opptak | Dekt med eit visst tal timar i faget islandsk i vidaregåande skule Detaljert informasjon om språkkravet til norsk finst på heimesida til Samordna opptak |
 | Israel | Bagrut | Ikkje dekt | Ikkje dekt |
 | Italia | Diploma dell' esame di Stato conclusivo dei corsi di istruzione secondaria superiore (sidan 1999) ELLER Diploma di maturità (inntil 1998, classica, scientifica, linguistica, tecnica, professionale og 5-årig magistrale) | Ikkje dekt | Ikkje dekt |
 | Jamaica | Caribbean Secondary Education Certificate (CSEC) + 1 års universitetsutdanning ELLER General Certificate of Education med 3 A Levels ELLER Caribbean Advanced Proficiency Examinations (CAPE) med 6 beståtte CAPE-einingar | Dekt | Ikkje dekt |
@@ -548,9 +546,9 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Jemen | Al Thanawiya (General Secondary Education Certificate) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Jordan | Tawjihi (General Secondary Education Certificate) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Kambodsja | Attestation de Fin d'Etudes Secondaires de l'Enseignement Général + 2 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Kamerun – engelskspråkleg del | Cameroon GCE Ordinary Level + Cameroon GCE Advanced Level med minst 3 beståtte fag. Engelsk og matematikk må vere bestått på minst Ordinary Level | Dekt | Ikkje dekt |
+| Kamerun – engelskspråkleg del | Frå og med 1996: Attestation de Fin d'Etudes Secondaires de l'Enseignement Général / Diploma of Upper Secondary Education + 1 års universitetsutdanning<br>Til og med 1995: Attestation de Fin d'Etudes Secondaires de l'Enseignement Général / Diploma of Upper Secondary Education + 2 års universitetsutdanning | Dekt | Ikkje dekt |
 | Kamerun – franskspråkleg del | Baccalauréat de l'Enseignement Secondaire Général ELLER Baccalauréat de l'Enseignement Secondaire Technique ELLER Brevet de Technicien l'Enseignement Secondaire | Ikkje dekt | Ikkje dekt |
-| Kapp Verde | Certificado de Habilitações Litérarias + 1 års høyere utdanning | Ikkje dekt | Ikkje dekt |
+| Kapp Verde | Certificado de Habilitações Litérarias + 1 års høgare utdanning | Ikkje dekt | Ikkje dekt |
 | Kasakhstan | Svidetelstvo o Srednem Obrazovanii + 1 års universitetsutdanning ELLER Orta Bilim Turaly Attestat + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Kenya | Kenya Certificate of Secondary Education (KCSE) + 1 års universitetsutdanning ELLER Kenya Certificate of Education (KCE) i kombinasjon med Kenya Advanced Certificate of Education (KACE) med 3 fag på Principal level (1980–89) ELLER East African Advanced Certificate of Education med 3 A-levels (1974–1980) ELLER Cambridge Overseas Higher School Certificate (COHSC) med 3 A-levels (fram til 1974) | Dekt | Ikkje dekt |
 | Kina | Etter 1977 高中毕业证书 (Gaozhong Biye Zhengshu) / Senior High School Graduation Certificate + 1 års universitetsutdanning. 1966–1977 Kulturrevolusjonen – ingen vitnemål utstedt. Før 1966 School leaving certificate + 2 års universitetsutdanning. | Ikkje dekt | Ikkje dekt |
@@ -560,11 +558,11 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Kuwait | Shahadat-al-thanawia-al-a'ama (General Secondary School Certificate) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Kypros – gresk | Lykeio Apolytirion | Ikkje dekt | Ikkje dekt |
 | Kypros – tyrkisk | Lise (Bitirme) Diplomasi + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Laos | Baccalauréat + 2 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
+| Laos | Frå og med 2010: Baccalauréat / Upper Secondary School Diploma + 1 års universitetsutdanning<br>Til og med 2009: Baccalauréat / Upper Secondary School Diploma + 2 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Latvia | Før 2000: Atestāts par vidējo izglītību ELLER Diploms par vidējo arodizglītību (Iegustot vispārējo vidējo izglītību), etter 2000: Atestāts par vispārējo vidējo izglītību ELLER Diploms par profesionālo vidējo izglītību | Statleg eksamen i engelsk er dekt med minst B1-nivå på Vispārējās vidējās izglītības sertifikāts frå og med 2013. | Ikkje dekt |
 | Lesotho | Cambridge Overseas School Certificate (COSC) + 1 års universitetsutdanning. | Dekt | Ikkje dekt |
 | Libanon | Baccalauréat Libanais Général + 1 års universitetsutdanning ELLER Baccalauréat Libanais II + 1 års universitetsutdanning ELLER Baccalauréat Technique + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Liberia | Senior School Certificate (SSC) / Senior High School Certificate (SHSC) med minst 6 fag, der engelsk, matematikk og science må vere bestått + 1 års universitetsutdanning. SSC/SHSC må være utskrivne av The West African Examination Council. | Ikkje dekt | Ikkje dekt |
+| Liberia | Senior School Certificate (SSC) / Senior High School Certificate (SHSC) med minst 6 fag, der engelsk, matematikk og science må vere bestått + 1 års universitetsutdanning. SSC/SHSC må vere utskrivne av The West African Examination Council. | Ikkje dekt | Ikkje dekt |
 | Libya | General Secondary Certificate + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Liechtenstein | Matura type B eller Matura type E til og med 2004 ELLER Maturität frå 2005 ELLER Berufsmaturität frå 2001 | Ikkje dekt | Ikkje dekt |
 | Litauen | Brandos Atestatas | Dekt med engelsk på B1- eller B2-nivå på Brandos Atestatas frå og med 2013. | Ikkje dekt |
@@ -587,13 +585,13 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Myanmar | Basic Education Standard X Examination / Matriculation Examination + 2 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Namibia | Frå 2007: Namibia Senior Secondary Certificate Ordinary level + 1 års universitetsutdanning ELLER Namibia Senior Secondary Certificate Ordinary level + Namibia Senior Secondary Certificate Higher level med 5 fag bestått på higher level med karakteren 3 eller betre. ELLER Før 2007: International General Certificate of Secondary Education + 1 års universitetsutdanning ELLER Higher International General Certificate of Secondary Education med 5 fag bestått på higher level med karakteren 3 eller betre | Ikkje dekt | Ikkje dekt |
 | Nederland | Voorbereidend Wetenschappelijk Onderwijs (VWO) ELLER Hoger Algemeen Voortgezet Onderwijs (HAVO) + 1 års Hoger Beroeps Onderwijs (HBO) ELLER Middelbaar beroepsonderwijs, nivå 4 (MBO 4) + 1 års Hoger Beroeps Onderwijs (HBO) | Dekt med engelsk på HAVO eller VWO. | Ikkje dekt |
-| Nepal | Frå 2018: School Leaving Certificate Examination (SLCE) (grades XI and XII) + 1 års universitetsutdanning ELLER Proficiency Certificate Level Nursing Program + 1 års universitetsutdanning ELLER Diploma / Intermediate in Science + 1 års universitetsutdanning Før 2018: Higher Secondary Examination Board Certificate + 1 års universitetsutdanning ELLER Proficiency Certificate + 1 års universitetsutdanning ELLER Diploma / Intermediate in Science + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| New Zealand | Frå 2004: National Certificate of Educational Achievement (NCEA), Level 3 med University Entrance ELLER frå 1993–2003: New Zealand University Bursaries and Scholarships Examination (Year 13 / Form 7) med A, B eller C i tre fag samen med Higher School Certificate ELLER New Zealand Bursaries med A eller B award ELLER før 1993: New Zealand University Bursaries Examination med A, B C eller D i 4 fag | Dekt | Ikkje dekt |
+| Nepal | Frå 2018: School Leaving Certificate Examination (SLCE) (grades XI and XII) + 1 års universitetsutdanning<br>ELLER Proficiency Certificate Level Nursing Program + 1 års universitetsutdanning<br>ELLER Diploma / Intermediate in Science + 1 års universitetsutdanning Før 2018: Higher Secondary Examination Board Certificate + 1 års universitetsutdanning<br>ELLER Proficiency Certificate + 1 års universitetsutdanning<br>ELLER Diploma / Intermediate in Science + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
+| New Zealand | Frå 2004: National Certificate of Educational Achievement (NCEA), Level 3 med University Entrance ELLER frå 1993–2003: New Zealand University Bursaries and Scholarships Examination (Year 13 / Form 7) med A, B eller C i tre fag saman med Higher School Certificate ELLER New Zealand Bursaries med A eller B award ELLER før 1993: New Zealand University Bursaries Examination med A, B C eller D i 4 fag | Dekt | Ikkje dekt |
 | Nicaragua | Diploma de Bachiller + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Niger | Diplôme de Bachelier de l'Enseignement du Second Degré | Ikkje dekt | Ikkje dekt |
-| Nigeria | Senior School Certificate (utskriven anten av West African Examinations Council eller National Examinations Council) med minst 6 fag der engelsk, matematikk og eitt realfag (anten biologi, kjemi eller fysikk) må vere bestått + 1 års universitetsutdanning ELLER West African Senior School Certificate (utskriven av West African Examinations Council) med minst 6 fag der engelsk, matematikk og eitt realfag (anten biologi, kjemi eller fysikk) må vere bestått + 1 års universitetsutdanning ELLER West African Examinations Council, General Certificate of Education Ordinary Level (GCE O Level) + 1 års universitetsutdanning ELLER West African Examinations Council, General Certificate of Education Ordinary Level (GCE O Level) + West African Examinations Council, Certificate of Education Advanced Level (GCE A level) med 3 A-levels | Dekt | Ikkje dekt |
+| Nigeria | Senior School Certificate (utskriven anten av West African Examinations Council eller National Examinations Council med minst 6 fag der engelsk, matematikk og eitt realfag (anten biologi, kjemi eller fysikk) må vere bestått + 1 års universitetsutdanning<br>ELLER West African Senior School Certificate (utskriven av West African Examinations Council) med minst 6 fag der engelsk, matematikk og eitt realfag (anten biologi, kjemi eller fysikk) må vere bestått + 1 års universitetsutdanning<br>ELLER West African Examinations Council, General Certificate of Education Ordinary Level (GCE O Level) + 1 års universitetsutdanning<br>ELLER West African Examinations Council, General Certificate of Education Ordinary Level (GCE O Level) + West African Examinations Council, Certificate of Education Advanced Level (GCE A level) med 3 A-levels | Dekt | Ikkje dekt |
 | Nord-Korea | Secondary School Leaving Certificate + 2 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Nord-Makedonia | Frå og med 2008: Диплoма за пoлoжeна државна матyра (Diploma za polozjena drzjavna matura) / Diplomë për dhënien e matures shtetërore Til og med 2007: Berre fireårige løp gir generell studiekompetanse. Диплoма за пoлoжeн завршeн иcпит (Diploma za polozjen zavrsjen ispit) / Diplomë për dhënien e provimit të pjekurisë, ELLER Cвидeтeлcтвo за cтeпeн на cтрyчна пoдгoтoвка (Svidetelstvo za stepen na strucna podgotovka) / Dëftesë për fazen e pergatitjes profesionale, ELLER Cвидeтeлcтвo за пoлoжeнoм завршeн иcпит вo yчилиштe за cрeднo cтрyчнo oбразoвани (Svidetelstvo za polozjen zavrsjen ispit vo uciliste za sredno obrazovanie) / Dëftesë për provimin e kryer të shkolles së mesme | Ikkje dekt | Ikkje dekt |
+| Nord-Makedonia | Frå og med 2008: Диплoма за пoлoжeна државна матyра (Diploma za polozjena drzjavna matura) / Diplomë për dhënien e matures shtetërore<br>Til og med 2007: Berre fireårige løp gir generell studiekompetanse.<br>Диплoма за пoлoжeн завршeн иcпит (Diploma za polozjen zavrsjen ispit) / Diplomë për dhënien e provimit të pjekurisë,<br>ELLER Cвидeтeлcтвo за cтeпeн на cтрyчна пoдгoтoвка (Svidetelstvo za stepen na strucna podgotovka) / Dëftesë për fazen e pergatitjes profesionale,<br>ELLER Cвидeтeлcтвo за пoлoжeнoм завршeн иcпит вo yчилиштe за cрeднo cтрyчнo oбразoвани (Svidetelstvo za polozjen zavrsjen ispit vo uciliste za sredno obrazovanie) / Dëftesë për provimin e kryer të shkolles së mesme | Ikkje dekt | Ikkje dekt |
 | Oman | Thanawiya amma (Secondary School Leaving Certificate) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Pakistan | Higher Secondary Certificate (HSC) + 1 års universitetsutdanning ELLER Intermediate Examination Certificate + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Palestina | Shahadat Al-Thanaweya Al-'Aama (Tawjiihi) på engelsk: General Secondary Education Certificate (GCEC) + 1 års universitetsutdanning ELLER Certificate of General Secondary Education Examination (CGSEE) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
@@ -601,13 +599,13 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Papua Ny-Guinea | Higher School Certificate | Dekt | Ikkje dekt |
 | Paraguay | Bachiller en Ciencias y Letras + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Peru | «Certificado Oficial de Estudios» de Educación Secundaria (med fag og karakterer for årene 1, 2, 3, 4, 5) + 1 års universitetsutdanning ELLER Certificado de Educación Secundaria Común Completa + 1 year university education | Ikkje dekt | Ikkje dekt |
-| Polen | Frå 2005: Świadectwo Dojrzałości og Swiadectwo Ukonczenia fra: Liceum Ogolnoksztalcacego ELLER Ś Liceum ELLER Liceum Profilowanego ELLER Technikum ELLER Liceum Uzupelniajacego ELLER Technikum Uzupelniajacego ELLER Liceum Plastycznego ELLER Szkoły Baletowej ELLER Szkoły Muzycznej II stopnia Frå 2005 får ein ulike vitnemål: Świadectwo Dojrzałości, for maturitetseksamen og Swiadectwo Ukonczenia for avslutta studiar i vidaregåande skule. Før 2005: Świadectwo Dojrzałości fra: Liceum Ogólnokształcącego ELLER Liceum ELLER Liceum Technicznego ELLER Liceum Zawodowego ELLER Technikum ELLER Sredniego Studium Zawodowego ELLER Liceum Muzycznego ELLER Liceum Sztuk Plastycznych ELLER Szkoly Baletowej. Før 2005 fekk alle same vitnemål: Świadectwo Dojrzałości, for avslutta studiar i vidaregåande skule og for maturitetseksamen. Maturitetseksamen (egzamin dojrzałości, tidligere egzamin maturalny) må også vere avlagt. Informasjon om dette finst på side tre på vitnemålet. | Dekt med bestått eksamen i engelsk (minimum karakter 30) på Swiadectwo Dojrzałości frå og med 2005. | Ikkje dekt |
+| Polen | Frå 2017:<br>Świadectwo Dojrzałości og Swiadectwo Ukonczenia frå:<br>• Liceum Ogólnokształcące<br>• Technikum<br>• Szkoła branżowa II stopnia<br>• Szkoła Artystyczna<br><br>Frå 2005–2017:<br>Świadectwo Dojrzałości og Swiadectwo Ukonczenia frå<br>• Liceum Ogolnoksztalcacego<br>• Liceum Profilowanego<br>• Technikum<br>• Liceum Uzupelniajacego<br>• Technikum Uzupelniajacego<br>• Liceum Plastycznego<br>• Szkoły Baletowej<br>• Szkoły Muzycznej II stopnia<br><br>Før 2005:<br>Świadectwo Dojrzałości frå:<br>• Liceum Ogólnokształcącego<br>• Liceum<br>• Liceum Technicznego<br>• Liceum Zawodowego<br>• Technikum<br>• Sredniego Studium Zawodowego<br>• Liceum Muzycznego<br>• Liceum Sztuk Plastycznych<br>• Szkoly Baletowej | Dekt med bestått eksamen i engelsk (minimum karakter 30) på Swiadectwo Dojrzałości frå og med 2005. | Ikkje dekt |
 | Portugal | Fram til 1986: Certidão do Décimo Segundo Ano de Escolaridade. Frå 1986: Diploma de 12 Ano de Escolaridade ELLER Certificado de Fim de Estudos Secundários ELLER Diploma de Ensino Secundário. Frå 2007 Diploma Nível Secundário de Educação ELLER Certificado Nível Secundário de Educação | Ikkje dekt | Ikkje dekt |
 | Puerto Rico | High School Diploma + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Qatar | Thanawaya Aam Qatari (Qatari General Secondary Education Certificate) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Republikken Kongo (tidlegare Kongo-Brazzaville) | Baccalauréat de l'Enseignement de Second Degré, Enseignement Général | Ikkje dekt | Ikkje dekt |
-| Romania | Diploma de Bacalaureat | Dekt med engelskeksamen med minst B1-nivå på alle fem delprøver. | Ikkje dekt |
-| Russland | Etter 2013: Aттecтат o cрeднeм oбщeм oбразoвании (Attestat o srednem obsjtsjem obrazovanii / Certificate of Secondary General Education) + 1 års universitetsutdanning ELLER før 2013: Aттecтат o cрeднeм (пoлнoм) oбщeм oбразoвании (Attestat o srednem (polnom) obsjtsjem obrazovanii / Certificate of Secondary (Complete) General Education) + 1 års universitetsutdanning ELLER før cirka 1991: Aттecтат o cрeднeм oбразoвании (Attestat o srednem obrazovanii / Certificate of Secondary Education) + 1 års universitetsutdanning ELLER Диплoм o cрeднeм прoфeccиoнальнoм oбразoвании (Diplom o srednem professionalnom obrazovanii/ Diploma of Secondary Vocational Education) vurderast individuelt for generell studiekompetanse. | Ikkje dekt | Ikkje dekt |
+| Romania | Diploma de Bacalaureat | Dekt med engelskeksamen med minst B1-nivå på alle fem delprøvar. | Ikkje dekt |
+| Russland | Etter 2013: Aттecтат o cрeднeм oбщeм oбразoвании (Attestat o srednem obsjtsjem obrazovanii / Certificate of Secondary General Education) + 1 års universitetsutdanning<br>ELLER før 2013: Aттecтат o cрeднeм (пoлнoм) oбщeм oбразoвании (Attestat o srednem (polnom) obsjtsjem obrazovanii / Certificate of Secondary (Complete) General Education) + 1 års universitetsutdanning<br>ELLER før cirka 1991: Aттecтат o cрeднeм oбразoвании (Attestat o srednem obrazovanii / Certificate of Secondary Education) + 1 års universitetsutdanning<br>ELLER Диплoм o cрeднeм прoфeccиoнальнoм oбразoвании (Diplom o srednem professionalnom obrazovanii / Diploma of Secondary Vocational Education) vurderast individuelt for generell studiekompetanse. | Ikkje dekt | Ikkje dekt |
 | Rwanda | Frå 2011: Rwanda Advanced Certificate of Education + 1 års universitetsutdanning ELLER Diplôme d'Etudes Secondaires Professionnelles A2 / Professional Certificate of Secondary Education level A2 / National Advanced Certificate of Technical Secondary Education A2 + 1 års universitetsutdanning Fram til 2010: Certificat du Cycle Supérieur de l'Enseignement Secondaire / Advanced General Certificate of Secondary Education + 1 års universitetsutdanning ELLER Diplôme d'Etudes Secondaires Professionnelles A2 / Professional Certificate of Secondary Education level A2 + 1 års universitetsutdanning Fram til 1998: Diplôme / Certificat de Humanités Générales + 1 års universitetsutdanning ELLER Diplôme de Fin d'Etudes Secondaires + 1 års universitetsutdanning ELLER Diplôme d'Etudes Secondaires Professionnelles A2 / Professional Certificate of Secondary Education level A2 + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Saint Lucia | Caribbean Advanced Proficiency Examinations (CAPE) med 6 beståtte CAPE-einingar ELLER 3 GCE A Levels for eldre utdanningar ELLER Caribbean Secondary Education Certificate (CSEC) + 1 års universitetsutdanning | Dekt | Ikkje dekt |
 | Salomonøyene | Pacific Senior Secondary Certificate ELLER Foundation Year | Dekt | Ikkje dekt |
@@ -619,16 +617,16 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Sierra Leone | West African Senior School Certificate med minst 6 fag der engelsk, matematikk og science må vere bestått + 1 års universitetsutdanning ELLER West African School Certificate, Ordinary level + 1 års universitetsutdanning ELLER West African School Certificate, Ordinary level + West African Higher School Certificate Advanced level med 3 A-levels | Dekt | Ikkje dekt |
 | Singapore | Frå 2008: Singapore-Cambridge GCE (Advanced level) examination med 2 fag på H2-nivå ELLER før 2008: Singapore-Cambridge GCE A-level examination med 3 GCE A-levels | Dekt | Ikkje dekt |
 | Skottland | Frå 2000: Scottish Qualifications Certificate med minst 5 Highers / Advanced Highers bestått ELLER fram til 2000: Scottish Certificate of Education (CSE) med minst 5 Highers bestått ELLER Scottish Certificate of Education + Certificate of Sixth Year Studies (CSYS) | Dekt | Ikkje dekt |
-| Slovakia | Vysvedcenie o Maturitnej skuske (Maturita) | Etter 2005: dekt med engelsk på Vysvédcenie o maturitnej skúske | Ikkje dekt |
+| Slovakia | Vysvedcenie o Maturitnej skuske (Maturita) | Etter 2005: dekt med engelsk på Vysvedčenie o maturitnej skúške og engelskfaget er nivåplassert i CEFR og eksamen er på minimum B1-nivå. | Ikkje dekt |
 | Slovenia | Frå 2009: Spricevalo o splosni maturi ELLER Maturitetno Spricevalo ELLER Spricevalo o Zakljucnem Ispitu ELLER Diplomo (berre 4-årig program) ELLER Spricevalo o poklicni maturi | Dekt med engelsk som fyrste framandspråk på Spricevalo o splošni maturi eller Spricevalo o poklicni maturi. | Ikkje dekt |
 | Somalia | Secondary School Leaving Certificate + 1 års universitetsutdanning ELLER Somaliland Certificate of Secondary Education Examination (utskriven av Somaliland National Examination and Certification Board, SLNECB eller tidlegare av Somaliland National Examination Board SLNEB) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| Spania | Bachillerato Unificado y Polivalente (BUP) + Curso de Orientación Universitaria (COU) ELLER Título de Bachiller | Ikkje dekt | Ikkje dekt |
+| Spania | Título de Bachiller ELLER<br>Bachillerato Unificado Polivalente (BUP) og Curso de Orientación Universitario (COU) | Ikkje dekt | Ikkje dekt |
 | Sri Lanka | Frå 2000: General Certificate of Education Advanced level (GCE A-level) med 3 fag på A-level med karakter S/Ordinary Pass eller betre. Før 2000: General Certificate of Education Advanced level (GCE A-level) med 4 fag på A-level med karakter Pass. | Ikkje dekt | Ikkje dekt |
 | Storbritannia | Krava finst under høvesvis England, Wales, Nord-Irland og Skottland. |  |  |
 | Sudan | Sudan School Certificate / Secondary School Certificate + 1 års universitetsutdanning ELLER Higher Secondary School Certificate + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Surinam | Voorbereidend Wetenschappelijk Onderwijs (VWO) | Ikkje dekt | Ikkje dekt |
 | Sveits | Maturitätzeugnis; Certificat de Maturité; Baccalauréat; Attestato Di Maturità. | Dekt med engelsk på:<br>• Maturitätszeugnis<br>• Certificat de Maturité<br>• Baccalauréat<br>• Attestato di Maturità | Ikkje dekt |
-| Sverige | Frå 2014: Examensbevis Högskoleförberedande examen: eksamensbevis med 2500 gymnasiepoäng med karakteren E eller betre i minst 2250 gymnasiepoäng ELLER Examensbevis yrkesexamen: eksamensbevis med 2500 gymnasiepoäng med karakteren E eller betre i minst 2250 gymnasiepoäng ELLER 2002–2013: Slutbetyg från gymnasieskolan: slutbetyg med 2500 gymnasiepoäng med karakteren Godkänt eller betre i minst 2250 gymnasiepoäng ELLER 1997–2002: Slutbetyg från gymnasieskolan med 2150 gymnasiepoäng med karakteren Godkänt eller betre i minst 1935 gymnasiepoäng ELLER Til og med 1996: Avgångsbetyg från gymnasieskolan: fullstendig Avgångsbetyg frå eit 3-årig program frå éi av følgjande liner: humanistisk, samhällsvetenskaplig, naturvetenskaplig, ekonomisk og teknisk linje. For vitnemåla Examensbevis Högskoleförberedande examen, Examensbevis yrkesexamen og Slutbetyg från gymnasieskolan er det i tillegg krav om at faga svenska, engelska, matematik, naturkunskap, historia og samhällskunskaper er bestått. Meir om fagkrava finnast på heimesida til Samordna opptak. | Dekt med bestått: engelska 5 og 6 eller engelska A i vidaregåande skule | Dekt med bestått: svenska 1, 2 og 3 eller svenska som andra språk 1, 2 og 3 eller svenska A og B eller svenska som andra språk A og B i vidaregåande skule |
+| Sverige | Frå 2014: Examensbevis Högskoleförberedande examen: eksamensbevis med 2500 gymnasiepoäng med karakteren E eller betre i minst 2250 gymnasiepoäng ELLER Examensbevis yrkesexamen: eksamensbevis med 2500 gymnasiepoäng med karakteren E eller betre i minst 2250 gymnasiepoäng ELLER<br>2002–2013: Slutbetyg från gymnasieskolan: slutbetyg med 2500 gymnasiepoäng med karakteren Godkänt eller betre i minst 2250 gymnasiepoäng ELLER<br>1997–2002: Slutbetyg från gymnasieskolan med 2150 gymnasiepoäng med karakteren Godkänt eller betre i minst 1935 gymnasiepoäng ELLER<br>Til og med 1996: Avgångsbetyg från gymnasieskolan: fullstendig Avgångsbetyg frå eit 3-årig program frå éi av følgjande liner: humanistisk, samhällsvetenskaplig, naturvetenskaplig, ekonomisk og teknisk linje.<br>For vitnemålet Examensbevis yrkesexamen er det i tillegg krav om at faga svenska, engelska, matematik, naturkunskap, historia og samhällskunskaper er bestått.<br>Fag som dekker krava til norsk eller engelsk må vere bestått. Ein finn detaljert informasjon om fagkrava på heimesida til Samordna opptak. | Dekt med bestått: engelska 5 og 6 eller engelska A i vidaregåande skule | Dekt med bestått: svenska 1, 2 og 3 eller svenska som andra språk 1, 2 og 3 eller svenska A og B eller svenska som andra språk A og B i vidaregåande skule |
 | Syria | Al Shahada Al Thanawiya / Baccalauréat (General Secondary School Certificate) + 1 års universitetsutdanning. Associate Degree (Mussa'ed el Mujaz) og Technical Diploma (Diblom Teqani) vurderast individuelt for generell studiekompetanse. | Ikkje dekt | Ikkje dekt |
 | Sør-Afrika | Frå 2008: National Senior Certificate, før 2008: Senior Certificate with matriculation endorsement | Dekt | Ikkje dekt |
 | Sør-Korea | High School Diploma + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
@@ -648,11 +646,11 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Tyrkia | Lise Diplomasi + 1 års universitetsutdanning (Preparatory Year ikkje medrekna) | Ikkje dekt | Ikkje dekt |
 | Tyskland | Abitur / Allgemeine Hochschulreife | Dekt med engelsk på Zeugnis der Allgemeinen Hochschulreife (Abitur) | Ikkje dekt |
 | Uganda | Frå 1980: Uganda Certificate of Education (UCE) i kombinasjon med Uganda Advanced Certificate of Education (UACE) med minst 3 fag på «Principal level» i UACE. Faga engelsk og matematikk må vere bestått med minst karakteren 8 (karakterskala: 1–9, 8: lågaste ståkarakter, 9: ikkje bestått) i UCE eller minst karakteren E (karakterskala A–F, E laveste ståkarakter) i UACE, ELLER East African Advanced Certificate (EAACE) med 3 A levels (1969–1980) ELLER Cambridge Overseas Higher School Certificate (COHSC) med 3 A levels (inntil 1972) ELLER East African Certificate of Education (EACE) + 1 års universitetsutdanning (1968–1980) ELLER Cambridge Overseas School Certificate (COSC) + 1 års universitetsutdanning (inntil 1972) | Dekt | Ikkje dekt |
-| Ukraina | Frå og med 2019: Svidotstvo pro zdobuttja povnoji zahalnoji serednoji osvity / Cвідoцтвo прo здoбyття пoвнoї загальнoї ceрeдньoї ocвіти + 1 års universitetsutdanning ELLER Fram til 2018: Atestat pro povnu zahalnu serednju osvitu / Aтecтат прo пoвнy загальнy ceрeдню ocвітy + 1 års universitetsutdanning ELLER Диплoм мoлoдшoгo cпeціаліcта / Dyplom molodsjoho spetsialista kan vurderast individuelt for generell studiekompetanse | Ikkje dekt | Ikkje dekt |
-| Ungarn | Frå og med 2005: Érettségi bizonyítvány<br>Til og med 2004: Gimnáziumi érettségi bizonyítvány ELLER Szakközépiskolai érettségi bizonyítvány ELLER Szakközépiskolai érettségi-képesítő bizonyítvány ELLER Technikusi érettségi-képesítő bizonyítvány. | Etter 2005: Dekt om ein har avslutta vidaregåande skule og har fordjuping i engelsk; emelt szintű érettségi vizsga. | Ikkje dekt |
+| Ukraina | Frå og med 2019: Svidotstvo pro zdobuttja povnoji zahalnoji serednoji osvity / Cвідoцтвo прo здoбyття пoвнoї загальнoї ceрeдньoї ocвіти + 1 års universitetsutdanning ELLER<br>Fram til 2018: Atestat pro povnu zahalnu serednju osvitu / Aтecтат прo пoвнy загальнy ceрeдню ocвітy + 1 års universitetsutdanning ELLER<br>Диплoм мoлoдшoгo cпeціаліcта / Dyplom molodsjoho spetsialista kan vurderast individuelt for generell studiekompetanse | Ikkje dekt | Ikkje dekt |
+| Ungarn | Frå og med 2005: Érettségi bizonyítvány Til og med 2004: Gimnáziumi érettségi bizonyítvány ELLER Szakközépiskolai érettségi bizonyítvány ELLER Szakközépiskolai érettségi-képesítő bizonyítvány ELLER Technikusi érettségi-képesítő bizonyítvány. | Etter 2005: Dekt om ein har avslutta vidaregåande skule og har fordjuping i engelsk; emelt szintű érettségi vizsga. | Ikkje dekt |
 | Uruguay | Bachillerato Oficial / Bachillerato Tecnico + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
-| USA | High School Graduation Diploma + 1 års universitets-/collegestudiar i akademiske fag ELLER High School Graduation Diploma og 3 Advanced Placement Exams med karakteren 3 eller betre ELLER High School Equivalency Diploma (for eksempel GED) + 1 års universitets-/collegestudiar i akademiske fag | Dekt | Ikkje dekt |
-| Usbekistan | Akademik litsey diplomi + 1 års universitetsutdanning ELLER Umumiy O\`rta Ta\`lim To\`g\`risida Attestat + 1 års universitetsutdanning ELLER O'rta Ma'lumot To'g'risida Shahodatnoma + 1 års universitetsutdanning ELLER Kasb-Hunar Kolleji Diplomi + 1 års universitetsutdanning ELLER Attestat o srednem obrazovanii + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
+| USA | High School Graduation Diploma + 1 års universitets-/collegestudiar i akademiske fag ELLER<br>High School Graduation Diploma og 3 Advanced Placement Exams med karakteren 3 eller betre ELLER<br>High School Equivalency Diploma (for eksempel GED) + 1 års universitets-/collegestudiar i akademiske fag | Dekt | Ikkje dekt |
+| Usbekistan | Akademik litsey diplomi + 1 års universitetsutdanning ELLER<br>Umumiy O\`rta Ta\`lim To\`g\`risida Attestat + 1 års universitetsutdanning ELLER<br>O'rta Ma'lumot To'g'risida Shahodatnoma + 1 års universitetsutdanning ELLER<br>Kasb-Hunar Kolleji Diplomi + 1 års universitetsutdanning ELLER<br>Attestat o srednem obrazovanii + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Venezuela | Frå 2009: Título de Educación Media General + 1 års universitetsutdanning ELLER Título de Educación Media Técnica + 1 års universitetsutdanning ELLER Før 2009: Bachillerato (Bachiller en...) + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 | Vietnam (frå ca. 1980) | Bằng Tốt Nghiệp Trung Học Phổ Thong ELLER Bang Tu Tai Pho Thong Trung Hoc ELLER Bang Thot Nghiep Pho Thong Trung Hoc ELLER Giay Chung Nhan Thot Nghiep Pho Thong Trung Hoc ELLER Bằng Tốt Nghiệp Trung Hoc Chuyen Ngieph ELLER Bằng Tốt Nghiệp Trung Cấp Chuyên Nghiệp. + 1 års universitetsutdanning. | Ikkje dekt | Ikkje dekt |
 | Zambia | Zambia School Certificate + 1 års universitetsutdanning. ELLER Cambridge Overseas School Certificate (COSC) + 1 års universitetsutdanning (inntil 1980). NB! General Certificate of Education gir ikkje tilgong til høgare utdanning. | Dekt | Ikkje dekt |
@@ -661,20 +659,20 @@ Utdanningskravet er vitnemål frå vidaregåande skule, og for fleire land er de
 | Østerrike | Reifeprüfung ELLER Berufsreifeprüfung | Dekt med engelsk på Reifeprüfung, Matura eller Reifeprüfungszeugnis | Ikkje dekt |
 | Øst-Timor | Diploma do Ensino Secundário + 1 års universitetsutdanning | Ikkje dekt | Ikkje dekt |
 
-## Vedlegg II: Tabellar for omrekning av karakterar frå utanlandsk vidaregåande utdanning
+## Vedlegg II: Tabellar for omrekning av karakterar frå utanlandsk vidaregåande opplæring
 
-> **Vert endra** ved forskrift [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027).
+> Endra ved forskrifter [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027), [14 des 2026 nr. 3292](forskrift/2026-12-14-3292) (i kraft 1 jan 2027).
 
 ### Omrekning av utanlandske karakterar
 
-For å gi søkjarar med utanlandsk vidaregåande opplæring ein karakterpoengsum dei kan bruke i opptaket til grunnutdanningar, må ein rekne om karakterane frå den utanlandske karakterskalaen til den som er brukt i norsk vidaregåande opplæring (1–6, med 2 som lågaste ståkarakter). Til dette brukar ein omrekningstabellar, om mogleg. Departementet har gitt Direktoratet for høgare utdanning og kompetanse ved tenesta Samordna opptak i oppgåve å utarbeide dei fleste omrekningstabellar. Samordna opptak har òg som oppgåve å halde ved like og gjere tabellane kjende.
+For å gi søkarar med utanlandsk vidaregåande opplæring ein karakterpoengsum dei kan bruke i opptaket til grunnutdanningar, må ein rekne om karakterane frå den utanlandske karakterskalaen til den som er brukt i norsk vidaregåande opplæring (1–6, med 2 som lågaste ståkarakter). Til dette brukar ein omrekningstabellar, om mogleg. Departementet har gitt Direktoratet for høgare utdanning og kompetanse ved tenesta Samordna opptak i oppgåve å utarbeide omrekningstabellar. Samordna opptak har òg som oppgåve å halde ved like og gjere tabellane kjende.
 
 For å vareta likebehandling, blir omrekningstabellane laga etter eit felles metodesett så langt det er mogleg. Tabellane er baserte på følgjande felles prinsipp:
 
 - Karakterfordeling i utanlandsk vidaregåande utdanning skal vurderast så likt karakterfordeling i norsk vidaregåande opplæring som mogleg. Norsk vidaregåande opplæring er målestokken.
-- Så langt det er mogleg, skal søkjarar frå same utdanningssystem behandlast likt. Dette samsvarar med korleis søkjarar med norsk vidaregåande opplæring blir poengrekna. Utdanningar som gir generell studiekompetanse er rekna for å vere samanliknbare i opptaket til grunnutdanningar.
+- Så langt det er mogleg, skal søkarar frå same utdanningssystem behandlast likt. Dette samsvarar med korleis søkarar med norsk vidaregåande opplæring blir poengrekna. Utdanningar som gir generell studiekompetanse er rekna for å vere samanliknbare i opptaket til grunnutdanningar.
 - Det er karakterar frå vidaregåande opplæring som reknast om i omrekningstabellane, og ikkje andre variablar.
-- Omrekningstabellane blir laga etter statistiske metodar. Statistikk over karakterfordeling frå utanlandsk vidaregåande blir samanlikna med karakterstatistikk frå norsk vidaregåande opplæring, når slik statistikk finst. Tabellane skal lagast ved å finne prosentilar i det utanlandske datagrunnlaget. Desse skal så samanliknast med motsvarande prosentilar i det norske talmaterialet, slik at skilnader i karakterfordelinga blir tatt høgde for i tabellane
+- Omrekningstabellane blir laga etter statistiske metodar. Statistikk over karakterfordeling frå utanlandsk vidaregåande blir samanlikna med karakterstatistikk frå norsk vidaregåande opplæring, når slik statistikk finst. Tabellane skal lagast ved å finne prosentilar i det utanlandske datagrunnlaget. Desse skal så samanliknast med motsvarande prosentilar i det norske talmaterialet, slik at skilnader i karakterfordelinga blir tatt høgde for i tabellane.
 
 ### Offisiell karakterstatistikk
 
@@ -682,11 +680,11 @@ Samordna opptak skal bruke offisiell karakterstatistikk frå utanlandske utdanni
 
 ### Eigeninnsamla karakterstatistikk
 
-Der offisiell statistikk ikkje er tilgjengeleg, skal det samlast inn statistikk frå søkjarane i det samordna opptaket, eller ved hjelp av samarbeidspartnerar i andre land. Dette føreset at det er eit tilstrekkeleg tilfang av vitnemål/resultat å byggje statistikken på.
+Der offisiell statistikk ikkje er tilgjengeleg, skal det samlast inn statistikk frå søkarane i det samordna opptaket, eller ved hjelp av samarbeidspartnerar i andre land. Dette føreset at det er eit tilstrekkeleg tilfang av vitnemål/resultat å byggje statistikken på.
 
 ### Lineær omrekning
 
-For utdanningssystem der Samordna opptak ikkje har statistikk som kan brukast, får søkjarane ei lineær omrekning av karakterane sine. Dette betyr å rekne om karakterar til norsk skala utan å ta høgde for skilnader i karakterfordelinga mellom det utanlandske utdanningssystemet og det norske. Lineær omrekning skal berre brukast dersom det er grunnlag for å anta at karakterfordelinga i det utanlandske utdanningssystemet ikkje har store avvik frå karakterfordelinga i norsk vidaregåande opplæring.
+For utdanningssystem der Samordna opptak ikkje har statistikk som kan brukast, får søkarane ei lineær omrekning av karakterane sine. Dette betyr å rekne om karakterar til norsk skala utan å ta høgde for skilnader i karakterfordelinga mellom det utanlandske utdanningssystemet og det norske. Lineær omrekning skal berre brukast dersom det er grunnlag for å anta at karakterfordelinga i det utanlandske utdanningssystemet ikkje har store avvik frå karakterfordelinga i norsk vidaregåande opplæring.
 
 Ei lineær omrekning skjer etter følgjande formel:
 
@@ -698,11 +696,11 @@ Karakterar frå land/utdanningssystem/karakterskalaer som ikkje står i oppført
 
 ### Individuell vurdering
 
-For utdanningssystem Samordna opptak ikkje har statistikk frå, og som ein reknar for å ha vesentlege avvik i karakterfordelinga frå norsk karakterfordeling, skal søknadar rangerast etter [§ 5-1 femte ledd](forskrift/2025-09-11-1850/§5-1/ledd/5).
+For utdanningssystem Samordna opptak ikkje har statistikk frå, og som ein reknar for å ha vesentlege avvik i karakterfordelinga frå norsk karakterfordeling, skal søknadar rangerast etter § 5-1 femte ledd.
 
 ### Liste over utdanningssystem og type omrekning
 
-Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på [Samordna opptak sine nettsider](https://www.samordnaopptak.no/info/om/lover-og-regler/omregningstabeller/Omrekning%20av%20utanlandske%20karakterar.html).
+Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på [Samordna opptak sine nettsider](https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/omrekning-av-utanlandske-karakterar/).
 
 | *Utdanningssystem* | *Karakterskala* | *Type omrekning* |
 | --- | --- | --- |
@@ -728,8 +726,8 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | *Bulgaria, vgs f.o.m. 2022* | Karakterskala: 2–6 med 3 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Bulgaria, eksamen* | Karakterskala: 2–6 med 3 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Burundi* | Karakterskala: 0–100 med 50 som lågaste ståkarakter | Type tabell: individuell vurdering |
-| *Canada, alle provinsar/territorium utanom Quebec* | Karakterskala: 0–100 med 50 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
-| *Canada, Quebec* | Karakterskala: 0–100 med 60 som lågaste ståkarakter | Type tabell: lineær omrekning |
+| *Canada, alle provinsar/territorium utanom Quebec og New Brunswick* | Karakterskala: 0–100 med 50 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
+| *Canada, Quebec og New Brunswick* | Karakterskala: 0–100 med 60 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Chile* | Karakterskala: 1–7 med 4 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Colombia* | Karakterskala: varierer | Type tabell: lineær omrekning |
 | *Costa Rica* | Karakterskala: varierer | Type tabell: lineær omrekning |
@@ -744,7 +742,7 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | *EB, 60–100* | Karakterskala: 0–100 med 60 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Ecuador, 7–10* | Karakterskala: 0–10 med 7 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Ecuador, 12–20* | Karakterskala: 0–20 med 12 som lågaste ståkarakter | Type tabell: lineær omrekning |
-| *Egypt* | Karakterskala: varierer | Type tabell: lineær omrekning |
+| *Egypt* | Karakterskala: varierer | Type tabell: eigeninnsamla karakterstatistikk |
 | *Elfenbeinskysten* | Karakterskala: 1–20 med 10 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *El Salvador* | Karakterskala: varierer | Type tabell: lineær omrekning |
 | *England, Wales og Nord-Irland, A-levels (f.o.m. 2010)* | Karakterskala: N–A\* med E som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
@@ -753,8 +751,8 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | *England, Wales og Nord-Irland, GCSE, IGCSE og O-levels (G–A\*)* | Karakterskala: G–A\* med G som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *England, Wales og Nord-Irland, GCSE, IGCSE og O-levels (1–9)* | Karakterskala: 1–9 med 1 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Eritrea* | Karakterskala: D–A med D som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
-| *Estland, nasjonale eksamenar (1997–2001 + 2014–)* | Karakterskala: 1–100 med 1 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
-| *Estland, nasjonale eksamenar (2002–2013)* | Karakterskala: 1-100 med 20 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
+| *Estland, nasjonale eksamenar (1997–2001 + 2014-)* | Karakterskala: 1–100 med 1 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
+| *Estland, nasjonale eksamenar (2002–2013)* | Karakterskala: 1–100 med 20 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Estland, vgs* | Karakterskala: 1–5 med 3 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Etiopia, F–A* | Karakterskala: F–A med D som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Etiopia, 201–700* | Karakterskala: 201–700 med 201 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
@@ -776,14 +774,14 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | *Grønland, enkeltkarakterar* | Karakterskala: – 3–12 med 02 som lågaste ståkarakter og 00–13 med 6 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Guinea* | Karakterskala: 0–20 med 10 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Hellas, 9,5–20* | Karakterskala: 0–20 med 9,5 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
-| *Hellas, 10–20* | Karakterskala: 0–20 med 10 som lågaste ståkarakter | Type tabell: lineær omrekning |
+| *Hellas, 10–20* | Karakterskala: 0–20 med 10 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Honduras* | Karakterskala: 0–100 med 60 som lågaste ståkarakter | Type tabell: lineær omrekning |
-| *Hongkong, 1–5* | Karakterskala: 1–5 med 1 som lågaste ståkarakter | Type tabell: lineær omrekning |
+| *Hongkong, 1–5* | Karakterskala: 1–5 med 1 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Hongkong, A-levels* | Karakterskala: F–A med F som lågaste ståkarakter | Type tabell: lineær omrekning |
-| *IB, diplom* | Poengsumskala: 0–45 der 24 er lågaste godkjende poengsum for å få diplom |  |
+| *IB, diplom* | Poengsumskala: 0–45 der 24 er lågaste godkjende poengsum for å få diplom | Type tabell: fastsett av Kunnskapsdepartementet (KD) |
 | *IB, enkeltkarakterar* | Karakterskala: 1–7 der 3 er lågaste karakter som reknast om | Type tabell: offisiell karakterstatistikk |
-| *India, 33 %–100 %* | Karakterskala: 33 %–100 % med 33 % som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
-| *India, andre skalaer enn 33 %–100 %* | Karakterskala: andre skalaer enn 33 %–100 % | Type tabell: lineær omrekning |
+| *India, 35 %–100 %* | Karakterskala: 35 %–100 % med 35 % som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
+| *India, andre skalaer enn 33 %–100 %* og 35 %–100 % | Karakterskala: andre skalaer enn 33 %–100 % og 35 %–100 % | Type tabell: lineær omrekning |
 | *Indonesia* | Karakterskala: varierer | Type tabell: Lineær omrekning |
 | *Irak* | Karakterskala: 0–100 med 50 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Iran, vgs* | Karakterskala: 1–20 med 10 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
@@ -806,14 +804,15 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | *Kenya* | Karakterskala: E–A med E som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Kina, D–A* | Karakterskala: D–A med D som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Kina, C–A (gjelder f.o.m. 2024)* | Karakterskala: C–A med C som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
-| *Kina, 60–100 og 90–150* | Karakterskala: 0–100-skala med 60 som lågaste ståkarakter og 0–150-skala med 90 som lågaste ståkarakter | Type tabell: lineær omrekning |
+| *Kina, 60–100 og 90–150* | Karakterskala: 0–100-skala med 60 som lågaste ståkarakter og 0–150-skala med 90 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Kirgisistan* | Karakterskala: 1–5 med 3 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Kongo-Brazzaville* | Karakterskala: 0–20 med 10 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Kongo DRC* | Karakterskala: 0–100 med 50 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Kosovo* | Karakterskala: 1–5 med 2 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Kroatia* | Karakterskala: 1–5 med 2 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Kuwait* | Karakterskala: 0 %–100 % med 50 % som lågaste ståkarakter | Type tabell: lineær omrekning |
-| *Latvia, nasjonale eksamenar (f.o.m. 2023)* | Karakterskala: 1–100 med varierande ståkarakter | Type tabell: lineær omrekning |
+| *Latvia, nasjonale eksamenar (2024)* | Karakterskala: 1–100 med 15 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
+| *Latvia, nasjonale eksamenar (2023)* | Karakterskala: 1–100 med 10 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Latvia, nasjonale eksamenar (2013–2022)* | Karakterskala: 0–100 med 5 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Latvia, nasjonale eksamenar (t.o.m. 2012)* | Karakterskala: E–A med E som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Latvia, vgs (f.o.m. 1991)* | Karakterskala: 1–10 med 4 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
@@ -830,13 +829,16 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | *Madagaskar* | Karakterskala: 0–20 med 10 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Malawi* | Karakterskala: 9–1 med 8 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Marokko* | Karakterskala: 0–20 med 10 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
-| *Mexico* | Karakterskala: varierer | Type tabell: lineær omrekning |
+| *Mexico* | Karakterskala: 0–10 med 6 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
+| *Mexico, andre skalaer enn 6–10* | Karakterskala: varierer | Type tabell: lineær omrekning |
 | *Moldova (inkl. Transnistria)* | Karakterskala: 1–10 med 5 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Mongolia* | Karakterskala: 2–5 med 3 som lågaste ståkarakter, eller varierande karakterskala | Type tabell: lineær omrekning |
 | *Montenegro* | Karakterskala: 1–5 med 2 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Nederland, HAVO* | Karakterskala: 1–10 med 6 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Nederland, VWO* | Karakterskala: 1–10 med 6 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
-| *Nepal, 35–100* | Karakterskala: 0–100 med 35 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
+| *Nederland, andre kvalifikasjonar* | Karakterskala: varierer | Type tabell: lineær omrekning |
+| *Nepal, 2–4* | Karakterskala: 0–4 med 2 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
+| *Nepal, 33–100* | Karakterskala: 0–100 med 33 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Nepal, andre skalaer* | Karakterskala: 0–100 med 33 som lågaste ståkarakter, eller varierande karakterskala | Type tabell: lineær omrekning |
 | *New Zealand* | Karakterskala: Achievement (A), Merit (M) og Excellence (E) med Achievement (A) som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Nicaragua* | Karakterskala: 0–100 med 60 som lågaste ståkarakter | Type tabell: lineær omrekning |
@@ -863,7 +865,7 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | *Serbia* | Karakterskala: 1–5 med 2 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Sierra Leone (WAEC)* | Karakterskala: F9–A1 med E8 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Singapore* | Karakterskala: varierer | Type tabell: lineær omrekning |
-| *Skottland* | Karakterskala: D–A med C som lågaste ståkarakter | Type tabell: lineær omrekning |
+| *Skottland* | Karakterskala: D–A med D som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Slovakia, standpunkt og munnlege eksamenar* | Karakterskala: Nedostatečný, Dostatečný, Dobrý, Chvalitebný, Výborný med Dostatečný som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Slovakia, skriftlege eksamenar* | Karakterskala: 0–100 med 33 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Slovenia* | Karakterskala: 1–5 med 2 som lågaste ståkarakter | Type tabell: lineær omrekning |
@@ -875,11 +877,12 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | *Sverige, GY11* | Karakterskala: F (0), E (10), D (12,5), C (15), B (17,5), A (20), med E som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Sverige, gymnasieskolan (1997–2013)* | Karakterskala: IG (0), G (10), VG (15), MVG (20), med G (10) som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Sverige, gymnasieskolan (t.o.m. 1996)* | Karakterskala: 1–5 med 2 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
-| *Sverige, enkeltkarakterar (f.o.m. 1997)* | Karakterskala: G–MVG med G som lågaste ståkarakter (1997–2013), F–A med E som lågaste ståkarakter (frå 2014) | Type tabell: offisiell karakterstatistikk |
+| *Sverige, enkeltkarakterar (f.o.m. 1997)* | Karakterskala: G-MVG med G som lågaste ståkarakter (1997–2013), F–A med E som lågaste ståkarakter (frå 2014) | Type tabell: offisiell karakterstatistikk |
 | *Sverige, enkeltkarakterar (t.o.m. 1996)* | Karakterskala: 1–5 med 2 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Syria, naturfagleg linje* | Karakterskala: 0–100 med 40 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Syria, litterær linje* | Karakterskala: 0–100 med 42,14 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
-| *Sør-Afrika* | Karakterskala: F–A med F som lågaste ståkarakter, eller 1–7 med 2 som lågaste ståkarakter | Type tabell: lineær omrekning |
+| *Sør-Afrika, Senior Certificate* | Karakterskala: F–A med F som lågaste ståkarakter | Type tabell: lineær omrekning |
+| *Sør-Afrika, National Senior Certificate* | Karakterskala: 0 %–100 % med 33,33 % som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Sør-Korea* | Karakterskala: 0–60 / Ga, 60–69 / Yang, 70–79 / Mi, 80–89 / U/Wu og 90–100 / Su med Ga som lågaste ståkarakter. | Type tabell: lineær omrekning |
 | *Tadsjikistan* | Karakterskala: 2–5 med 3 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Taiwan* | Karakterskala: 0–100 med 60 som lågaste ståkarakter | Type tabell: lineær omrekning |
@@ -893,9 +896,10 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | *Tyskland* | Karakterskala: 6–1 med 4 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Uganda* | Karakterskala: E–A med E som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Ukraina, 3–5* | Karakterskala: 2–5 med 3 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
-| *Ukraina, 4–12* | Karakterskala: 1–12 med 4 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
+| *Ukraina, 1–12* | Karakterskala: 1–12 med 1 som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
 | *Ungarn, vgs* | Karakterskala: Elégtelen, Elégséges, Közepes, Jó, Jeles, med Elégséges som lågaste ståkarakter | Type tabell: eigeninnsamla karakterstatistikk |
-| *Ungarn, eksamen* | Karakterskala: 0–100 med 20 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
+| *Ungarn, eksamen t.o.m 2012* | Karakterskala: 0–100 med 20 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
+| *Ungarn, eksamen f.o.m. 2013* | Karakterskala: 0–100 med 25 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *USA, AP scores* | Karakterskala: 1–5 med 3 som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *USA, high school* | Karakterskala: D–A med D som lågaste ståkarakter | Type tabell: offisiell karakterstatistikk |
 | *Usbekistan* | Karakterskala: 1–5 med 3 som lågaste ståkarakter | Type tabell: lineær omrekning |
@@ -904,21 +908,23 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | *Zambia* | Karakterskala: 8–1 med 8 som lågaste ståkarakter | Type tabell: lineær omrekning |
 | *Zimbabwe* | Karakterskala: E–A med E som lågaste ståkarakter | Type tabell: lineær omrekning |
 
-## Vedlegg III: Spesielle opptakskrav
+## Vedlegg III
 
-> Vedlegg endra ved forskrifter [24 nov 2026 nr. 2473](forskrift/2026-11-24-2473), [1 des 2026 nr. 2594](forskrift/2026-12-01-2594). **Vert endra** ved forskrifter [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027), [17 des 2026 nr. 3086](forskrift/2026-12-17-3086) (i kraft 1 jan 2027).
+> Endra ved forskrifter [24 nov 2026 nr. 2473](forskrift/2026-11-24-2473), [1 des 2026 nr. 2594](forskrift/2026-12-01-2594), [7 des 2026 nr. 2752](forskrift/2026-12-07-2752) (i kraft 1 jan 2027), [17 des 2026 nr. 3086](forskrift/2026-12-17-3086) (i kraft 1 jan 2027).
 
 *Tabell A: Spesielle opptakskrav for opptak til helse- og veterinærfag*
 
 | *Studium* | *Institusjon* | *Spesielle opptakskrav* |
 | --- | --- | --- |
-| Profesjonsstudium og integrert masterstudium i medisin, odontologi, ernæring og farmasi | Alle | Matematikk R1 eller matematikk S1 + S2, fysikk 1 og kjemi 1 + 2 |
-| Bachelorstudium i ernæring | Alle | Matematikk R1 eller matematikk S1 + S2, fysikk 1 og kjemi 1 + 2 |
-| Bioingenørstudium | Alle | Matematikk R1 eller matematikk S1 + S2 og enten fysikk 1 eller biologi 1 eller kjemi 1 |
+| Profesjonsstudium og integrert masterstudium i medisin, odontologi og farmasi | Alle | Matematikk R1 eller matematikk S1 + S2, fysikk 1 og kjemi 1 + 2 |
+| Bachelor- og integrert masterstudium i ernæring | Alle | Matematikk R1 eller matematikk S1 + S2, kjemi 1 og enten fysikk 1, biologi 1 eller kjemi 2 |
+| Bioingeniørstudium | Alle | Matematikk R1 eller matematikk S1 + S2 og enten fysikk 1 eller biologi 1 eller kjemi 1 |
 | Ortopediingeniørstudium | Alle | Matematikk R1 + R2 og fysikk 1 |
 | Bachelorutdanning i farmasi | Alle | Matematikk R1 eller matematikk S1 + S2, kjemi 1 og enten fysikk 1, biologi 1 eller kjemi 2 |
 | Veterinærmedisin | Alle | Matematikk R1 eller matematikk S1 + S2 og kjemi 1 + 2 |
 | 3-årig bachelorstudium i paramedisin | Alle | Gyldig førarkort klasse B (personbil) og bestått fysisk opptaksprøve etter nærare reglar fastsette av institusjonen. |
+| Bachelor i dentale materiale, design og prosessteknikk – tannteknikk | Universitetet i Oslo | Matematikk R1 eller matematikk S1 + S2, kjemi 1 og enten fysikk 1, biologi 1 eller kjemi 2. Kravet gjeld frå og med 1. januar 2028. |
+| Bachelorstudium i biovitskap og laboratorieteknologi | Noregs teknisk-naturvitskaplege universitet | Matematikk R1 eller matematikk S1 + S2 og enten fysikk 1 eller biologi 1 eller kjemi 1 |
 
 *Tabell B: Spesielle opptakskrav for opptak til informatikk, realfag, natur- og miljøfag*
 
@@ -926,17 +932,18 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 | --- | --- | --- |
 | Informatikkstudium | Alle | Matematikk R1 eller matematikk S1 + S2 |
 | Informatikk: robotikk og intelligente system | Universitetet i Oslo | Matematikk R1 + R2 og i tillegg enten fysikk 1 + 2, kjemi 1 + 2, biologi 1 + 2, informasjonsteknologi 1 + 2, geofag 1 + 2 eller teknologi og forskingslære 1 + 2. Andre informatikkstudium har krav om matematikk R1 eller matematikk S1 + S2 |
-| Studium i realfag, natur- og miljøfag | Alle | Matematikk R1 eller matematikk S1 + S2 og enten matematikk R2, fysikk 1 + 2, kjemi 1 + 2, biologi 1 + 2, informasjonsteknologi 1 + 2, geofag 1 + 2 eller teknologi og forskingslære 1 + 2.<br><br>Institusjonane kan sjølv fastsette krav om matematikk R1 + R2 i tillegg til eitt av dei andre realfaga som nemnt i avsnittet over. |
+| Studium i realfag, natur- og miljøfag | Alle | Matematikk R1 eller matematikk S1 + S2 og enten matematikk R2, fysikk 1 + 2, kjemi 1 + 2, biologi 1 + 2, informasjonsteknologi 1 + 2, geofag 1 + 2 eller teknologi og forskingslære 1 + 2.<br>Institusjonane kan sjølv fastsette krav om matematikk R1 + R2 i tillegg til eitt av dei andre realfaga som nemnt i avsnittet over. |
+| Bachelorstudia Matematikk: finans, forsikring og økonomi, Matematikk: data, modellering og berekningar og Matematikk: teoretisk og anvend matematikk | Universitetet i Oslo | Matematikk R1 + R2 og enten fysikk 1 + 2, kjemi 1 + 2, biologi 1 + 2, informasjonsteknologi 1 + 2, geofag 1 + 2, teknologi og forskingslære 1 + 2 eller samfunnsøkonomi 1 + 2 |
 
-*Tabell C: Spesielle opptakskrav for opptak til arkitekturfag og teknologiske fag*
+*Tabell C: Spesielle opptakskrav for opptak til arkitekturfag og teknologiske fag (§ 4-4)*
 
 | *Studium* | *Institusjon* | *Spesielle opptakskrav* |
 | --- | --- | --- |
 | Integrert masterstudium i arkitektur | Noregs teknisk-naturvitskaplege universitet | Matematikk R1 + R2 og fysikk 1. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet 1998–1999 og tidlegare studieordningar fyller krava for opptak utan omsyn til dei spesielle krava i matematikk og fysikk som er fastsette her. |
 | Integrert masterstudium i arkitektur | Arkitektur- og designhøgskolen i Oslo og Bergen arkitekthøgskole | Bestått opptaksprøve etter nærare reglar fastsette av institusjonen. |
-| Integrert masterstudium i teknologiske fag | Alle med unntak av Noregs teknisk-naturvitskaplege universitetet | Matematikk R1 + R2 og fysikk 1.<br><br>Følgande søkarar oppfyller krava for opptak utan omsyn til dei spesielle krava i matematikk og fysikk:<br>a. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet i 1998–1999 og tidlegare studieordningar<br>b. Søkarar med bestått 1-årig forkurs for 3-årig ingeniørutdanning og integrert masterstudium i teknologiske fag etter fagplan av 2014<br>c. Søkarar med bestått 1-årig forkurs for ingeniørutdanning og maritime studium. |
-| Integrert masterstudium i teknologiske fag | Noregs teknisk-naturvitskaplege universitetet | Matematikk R1 + R2 og fysikk 1. Minimum karakteren 4 i matematikk R2.<br><br>Følgande gjeld for søkarar etter tidlegare ordningar mv.:<br>d. Søkarar med nyare godkjend 2-årig fagskuleutdanning i tekniske fag må dokumentere tilsvarande kunnskapar i matematikk og fysikk.<br>e. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet i 1998–1999 og tidlegare studieordningar må dokumentere kunnskapar tilsvarande matematikk R2 med eit gjennomsnitt på minimum karakteren 4.<br>f. Søkarar med bestått 1-årig forkurs for 3-årig ingeniørutdanning og integrert masterstudium i teknologiske fag etter fagplan av 2014 og søkarar med 1-årig forkurs for ingeniørutdanning og maritime studium oppfyller fagkrava for opptak utan omsyn til dei spesielle fagkrava i matematikk og fysikk, men må ha ha karakteren C eller betre i matematikk frå forkurs. |
-| 3-årig ingeniørutdanning | Alle | Matematikk R1 + R2 og fysikk 1.<br><br>Følgande søkarar oppfyller krava for opptak utan omsyn til dei spesielle krava i matematikk og fysikk:<br>g. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet i 1998–1999 og tidlegare studieordningar<br>h. Søkarar med bestått 1-årig forkurs for 3-årig ingeniørutdanning og integrert masterstudium i teknologiske fag etter fagplan av 2014<br>i. Søkarar med bestått 1-årig forkurs for ingeniørutdanning og maritime studium.<br><br>Det spesielle opptakskravet i matematikk og fysikk gjeld ikkje for søkarar som blir tekne opp til treterminordning på 3-årig ingeniørutdanning. |
+| Integrert masterstudium i teknologiske fag | Alle med unntak av Noregs teknisk-naturvitskaplege universitetet | Matematikk R1 + R2 og fysikk 1.<br>Følgande søkarar oppfyller krava for opptak utan omsyn til dei spesielle krava i matematikk og fysikk:<br>a. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet i 1998–1999 og tidlegare studieordningar<br>b. Søkarar med bestått 1-årig forkurs for 3-årig ingeniørutdanning og integrert masterstudium i teknologiske fag etter fagplan av 2014<br>c. Søkarar med bestått 1-årig forkurs for ingeniørutdanning og maritime studium. |
+| Integrert masterstudium i teknologiske fag | Noregs teknisk-naturvitskaplege universitetet | Matematikk R1 + R2 og fysikk 1. Minimum karakteren 4 i matematikk R2.<br>Følgande gjeld for søkarar etter tidlegare ordningar mv.:<br>d. Søkarar med nyare godkjend 2-årig fagskuleutdanning i tekniske fag må dokumentere tilsvarande kunnskapar i matematikk og fysikk.<br>e. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet i 1998–1999 og tidlegare studieordningar må dokumentere kunnskapar tilsvarande matematikk R2 med eit gjennomsnitt på minimum karakteren 4.<br>f. Søkarar med bestått 1-årig forkurs for 3-årig ingeniørutdanning og integrert masterstudium i teknologiske fag etter fagplan av 2014 og søkarar med 1-årig forkurs for ingeniørutdanning og maritime studium oppfyller fagkrava for opptak utan omsyn til dei spesielle fagkrava i matematikk og fysikk, men må ha ha karakteren C eller betre i matematikk frå forkurs. |
+| 3-årig ingeniørutdanning | Alle | Matematikk R1 + R2 og fysikk 1.<br>Følgande søkarar oppfyller krava for opptak utan omsyn til dei spesielle krava i matematikk og fysikk:<br>g. Søkarar med 2-årig teknisk fagskule etter rammeplan fastsett av departementet i 1998-1999 og tidlegare studieordningar<br>h. Søkarar som har generell studiekompetanse og har bestått et realfagskurs med ett semesters omfang med fordypning i matematikk og fysikk<br>i. Søkarar med bestått 1-årig forkurs for 3-årig ingeniørutdanning og integrert masterstudium i teknologiske fag etter fagplan av 2014<br>j. Søkarar med bestått 1-årig forkurs for ingeniørutdanning og maritime studium.<br>Det spesielle opptakskravet i matematikk og fysikk gjeld ikkje for søkarar som blir tekne opp til treterminordning på 3-årig ingeniørutdanning. |
 | Tradisjonelt bygghandverkstudium | Alle | Relevant fag- eller sveinebrev |
 | Landskapsarkitekturstudium | Arkitektur- og designhøgskolen i Oslo | Bestått opptaksprøve etter nærare reglar fastsette av institusjonen. |
 
@@ -944,23 +951,23 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 
 | *Studium* | *Institusjon* | *Spesielle opptakskrav* |
 | --- | --- | --- |
-| Integrert masterstudium i økonomisk-administrative fag | Alle | Matematikk R1 eller matematikk (S1 + S2.<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Integrert masterstudium i økonomi og leiing | Alle | Matematikk R1 eller matematikk (S1 + S2).<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Integrert masterstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2).<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Bachelor of Data Science for Business | BI | Matematikk R1 eller matematikk (S1 + S2).<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Bachelorstudium i økonomi, leiing og IT | Noregs miljø- og biovitskaplege universitet | Matematikk R1 eller matematikk (S1 + S2).<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
-| Bachelorstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2.<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar). |
+| Integrert masterstudium i økonomisk-administrative fag | Alle | Matematikk R1 eller matematikk S1 + S2<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar) |
+| Integrert masterstudium i økonomi og leiing | Alle | Matematikk R1 eller matematikk S1 + S2<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar) |
+| Integrert masterstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk S1 + S2<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar) |
+| Bachelor of Data Science for Business | BI | Matematikk R1 eller matematikk S1 + S2<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar) |
+| Bachelorstudium i økonomi, leiing og IT | Noregs miljø- og biovitskaplege universitet. | Matematikk R1 eller matematikk S1 + S2<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar) |
+| Bachelorstudium i samfunnsøkonomi | Alle | Matematikk R1 eller matematikk (S1 + S2)<br>Eller ha krav om minimum karakteren 4,0 i fellesfaget matematikk (224 timar) |
 
 *Tabell E: Spesielle opptakskrav for opptak til lærarutdanningar*
 
 | *Studium* | *Institusjon* | *Spesielle opptakskrav* |
 | --- | --- | --- |
-| Grunnskulelærarutdanning og 5-årig lektorutdanning | Alle | Minimum 35 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og 4 i fellesfaget matematikk eller minimum 40 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og 3 i fellesfaget matematikk.<br><br>Karakterkravet i matematikk gjeld ikkje for søkarar som kan dokumentere bestått programfag i matematikk med eit omfang på minst 140 timar eller tilsvarande.<br><br>For søkarar som har hatt samisk som førstespråk eller andrespråk og søkarar som har hatt kvensk eller finsk som andrespråk, gjeld karakterkravet i norsk gjennomsnittet av karakterane i første- og andrespråket. For søkarar som har hatt norsk teiknspråk, gjeld karakterkravet i norsk gjennomsnittet av karakterane i norsk teiknspråk og norsk for elever med teiknspråk.<br><br>Institusjonane kan sjølv fastsette krav om at søkarar i tillegg må gjennomføre ei opptaksprøve i form av eit intervju etter nærare reglar fastsette av institusjonen. |
-| Samisk grunnskulelærarutdanning | Alle | Tillegg til dei spesielle opptakskrava som gjeld generelt for grunnskulelærarutdanning:<br><br>Søkarar må dokumentere kunnskapar i samisk språk etter nærare reglar fastsette av institusjonen. |
+| Grunnskulelærarutdanning og 5-årig lektorutdanning | Alle | Minimum 35 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og 4 i fellesfaget matematikk eller minimum 40 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og 3 i fellesfaget matematikk.<br>Karakterkravet i matematikk gjeld ikkje for søkarar som kan dokumentere bestått programfag i matematikk med eit omfang på minst 140 timar eller tilsvarande.<br>For søkarar som har hatt samisk som førstespråk eller andrespråk og søkarar som har hatt kvensk eller finsk som andrespråk, gjeld karakterkravet i norsk gjennomsnittet av karakterane i første- og andrespråket. For søkarar som har hatt norsk teiknspråk, gjeld karakterkravet i norsk gjennomsnittet av karakterane i norsk teiknspråk og norsk for elever med teiknspråk.<br>Institusjonane kan sjølv fastsette krav om at søkarar i tillegg må gjennomføre ei opptaksprøve i form av eit intervju etter nærare reglar fastsette av institusjonen. |
+| Samisk grunnskulelærarutdanning | Alle | Tillegg til dei spesielle opptakskrava som gjeld generelt for grunnskulelærarutdanning:<br>Søkarar må dokumentere kunnskapar i samisk språk etter nærare reglar fastsette av institusjonen. |
 | Samisk barnehagelærarutdanning | Alle | Søkarar må dokumentere kunnskapar i samisk språk etter nærare reglar fastsette av institusjonen. |
-| Grunnskulelærarutdanning med musikk | Alle | Tillegg til dei spesielle opptakskrava som gjeld generelt for grunnskulelærarutdanning:<br><br>Institusjonane kan sjølv fastsette krav om at søkarane kan dokumentere kunnskapar og ferdigheiter i musikk etter nærare reglar fastsette av institusjonen. |
-| Grunnskulelærarutdanning og 5-årig lektorutdanning med realfag, miljø- og naturfag | Alle | I staden for dei spesielle opptakskrava som gjeld generelt for grunnskulelærarutdanning:<br><br>Minimum 35 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk.<br><br>Matematikk R1 eller matematikk S1 + S2 og enten matematikk R2, fysikk 1 + 2, kjemi 1 + 2, biologi 1 + 2, informasjonsteknologi 1 + 2, geofag 1 + 2 eller teknologi og forskingslære 1 + 2. Institusjonane kan sjølv fastsette krav om matematikk R1 + R2 i tillegg til eitt av dei andre realfaga som nemnt over. |
-| Lærarutdanning i praktiske og estetiske fag og lærarutdanning i praktiske og estetiske fag for trinn 1–13 (5-årig) | Alle | Minimum 35 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og 3 i fellesfaget matematikk.<br><br>For lærarutdanning i praktiske og estetiske fag for trinn 1–13, med musikk, dans og/eller drama kan institusjonane i tillegg sjølv fastsette krav om at søkarar må dokumentere kunnskapar og ferdigheiter i musikk, dans eller drama etter nærare reglar fastsette av institusjonen. |
+| Grunnskulelærarutdanning med musikk | Alle | Tillegg til dei spesielle opptakskrava som gjeld generelt for grunnskulelærarutdanning:<br>Institusjonane kan sjølv fastsette krav om at søkarane kan dokumentere kunnskapar og ferdigheiter i musikk etter nærare reglar fastsette av institusjonen. |
+| Grunnskulelærarutdanning og 5-årig lektorutdanning med realfag, miljø- og naturfag | Alle | I staden for dei spesielle opptakskrava som gjeld generelt for grunnskulelærarutdanning:<br>Minimum 35 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk.<br>Matematikk R1 eller matematikk S1 + S2 og enten matematikk R2, fysikk 1 + 2, kjemi 1 + 2, biologi 1 + 2, informasjonsteknologi 1 + 2, geofag 1 + 2 eller teknologi og forskingslære 1 + 2.<br>Institusjonane kan sjølv fastsette krav om matematikk R1 + R2 i tillegg til eitt av dei andre realfaga som nemnt over. |
+| Lærarutdanning i praktiske og estetiske fag og lærarutdanning i praktiske og estetiske fag for trinn 1–13 (5-årig) | Alle | Minimum 35 skulepoeng og eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og 3 i fellesfaget matematikk.<br>For lærarutdanning i praktiske og estetiske fag for trinn 1–13, med musikk, dans og/eller drama kan institusjonane i tillegg sjølv fastsette krav om at søkarar må dokumentere kunnskapar og ferdigheiter i musikk, dans eller drama etter nærare reglar fastsette av institusjonen. |
 | Grunnutdanning i musikk, dans og drama som er pedagogisk retta | Alle | Institusjonane kan sjølv fastsette krav om at søkarar må dokumentere kunnskapar og ferdigheiter i musikk, dans eller drama etter nærare reglar fastsette av institusjonen. |
 | Yrkesfaglærarutdanning | Alle | Fag- eller sveinebrev eller anna bestått 3-årig yrkesutdanning i skule frå vidaregåande opplæring og 2 års relevant arbeidserfaring etter avslutta utdanning. I dei tilfella der ein må ha autorisasjon for å praktisere i yrket, må ein også ha autorisasjon for å kome inn på yrkesfaglærarutdanninga. |
 | 3-årig lærarutdanning for tospråklege lærarar | Alle | Eit gjennomsnitt på minimum karakteren 3 i fellesfaget norsk og tospråkleg kompetanse etter nærare reglar fastsette av institusjonen. |
@@ -969,16 +976,16 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 
 | *Studium med dispensasjon frå krava til karakter i norsk og matematikk og krava til skulepoeng* | *Institusjon* |
 | --- | --- |
-| Grunnskulelærarutdanning for trinn 1–7 og grunnskulelærarutdanning for trinn 5–10 | Høgskolen i Østfold |
-| Grunnskulelærarutdanning for trinn 1–7 og grunnskulelærarutdanning for trinn 5–10 | Høgskulen i Volda |
-| Grunnskulelærarutdanning for trinn 1–7 og grunnskulelærarutdanning for trinn 5–10 og lærarutdanning i praktiske og estetiske fag for trinn 1–13 | Høgskulen på Vestlandet |
+| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10 | Høgskolen i Østfold |
+| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10 | Høgskulen i Volda |
+| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lærarutdanning i praktiske og estetiske fag for trinn 1–13, grunnskolelærarutdanning for trinn 1–10 | Høgskulen på Vestlandet |
 | Grunnskulelærarutdanning for trinn 1–7 og grunnskulelærarutdanning for trinn 5–10 | NLA Høgskolen |
-| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, samisk grunnskulelærarutdanning for trinn 1–7, lærarutdanning i praktiske og estetiske fag for trinn 1–13, lektorutdanning og grunnskulelærarutdanning for trinn 1–10 | Nord universitet |
-| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, grunnskulelærarutdanning for trinn 1–7 med steinerpedagogikk og lærarutdanning i praktiske og estetiske fag for trinn 1–13 | OsloMet-storbyuniversitetet |
+| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, samisk grunnskulelærarutdanning for trinn 1–7, lærarutdanning i praktiske og estetiske fag for trinn 1–13, lektorutdanning, grunnskulelærarutdanning for trinn 1–10 | Nord universitet |
+| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, grunnskulelærarutdanning for trinn 1–7 med steinerpedagogikk, lærarutdanning i praktiske og estetiske fag for trinn 1–13 | OsloMet–storbyuniversitetet |
 | Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lektorutdanning | Universitetet i Tromsø – Noregs arktiske universitet |
-| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lektorutdanning og lærarutdanning i praktiske og estetiske fag for trinn 1–13 | Universitetet i Innlandet |
-| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10 og lektorutdanning | Universitetet i Stavanger |
-| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10 og lærarutdanning i praktiske og estetiske fag for trinn 1–13 | Universitetet i Søraust-Noreg |
+| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lektorutdanning, lærarutdanning i praktiske og estetiske fag for trinn 1–13 | Universitetet i Innlandet |
+| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lektorutdanning | Universitetet i Stavanger |
+| Grunnskulelærarutdanning for trinn 1–7, grunnskulelærarutdanning for trinn 5–10, lærarutdanning i praktiske og estetiske fag for trinn 1–13, grunnskulelærarutdanning for trinn 1–10 | Universitetet i Søraust-Noreg |
 
 | *Studium med dispensasjon frå krava til karakter i matematikk* | *Institusjon* |
 | --- | --- |
@@ -993,7 +1000,7 @@ Omrekningstabellane for kvart utdanningssystem er til ei kvar tid oppdaterte på
 
 | *Studium* | *Institusjon* | *Spesielle opptakskrav* |
 | --- | --- | --- |
-| Bachelorstudium og integrert masterstudium som i sin heilskap har engelsk som undervisningsspråk, | Alle | Institusjonane kan sjølv fastsette krav om minimum karakteren 4 i fellesfaget engelsk. Eventuelle karakterkrav gjeld ikkje for søkarar som kan dokumentere bestått programfag i engelsk med eit omfang på minst 140 timar eller tilsvarande. |
+| Bachelorstudium og integrert masterstudium som i sin heilskap har engelsk som undervisningsspråk | Alle | Institusjonane kan sjølv fastsette krav om minimum karakteren 4 i fellesfaget engelsk. Eventuelle karakterkrav gjeld ikkje for søkarar som kan dokumentere bestått programfag i engelsk med eit omfang på minst 140 timar eller tilsvarande. |
 
 *Tabell H: Spesielle opptakskrav for opptak til kunstfag*
 
@@ -1008,7 +1015,8 @@ Studium og institusjonar med krav om opptaksprøve etter nærare reglar fastsett
 | Studium i utøvande og skapande kunst | Noregs teknisk-naturvitskaplege universitet, Universitetet i Stavanger, Universitetet i Tromsø – Noregs arktiske universitet og Høyskolen Kristiania |
 | Studium ved fakultet for kunst, musikk og design | Universitetet i Bergen |
 | Alle studium | Kunsthøgskolen i Oslo |
-| Studium i musikkvitskap og musikkteknologi ved Noregs teknisk-naturvitskaplege universitet og musikkvitskap | Universitetet i Oslo |
+| Studium i musikkteknologi | Noregs teknisk-naturvitskaplege universitet |
+| Studium i musikkvitskap | Noregs teknisk-naturvitskaplege universitet og Universitetet i Oslo |
 | Bachelorstudium i dansekunst | Høyskolen for dansekunst |
 | Bachelorstudium i manus | NSKI Høgskole |
 | Studium i film- og audiovisuelle kunstformer | Universitetet i Innlandet |
@@ -1024,66 +1032,93 @@ Studium og institusjonar med krav om opptaksprøve etter nærare reglar fastsett
 | Høgskulekandidatstudium som trafikklærar | Alle | Søkarar må oppfylle krava til førarkort som gjeld for godkjenning som trafikklærar. |
 | Høgskulekandidatstudium som trafikklærar for tunge klassar | Nord universitet | Søkarar må oppfylle krava til førarkort for klassane BECEDE per 1. mars i opptaksåret, og dokumenterer tre års arbeidserfaring på heiltid per 1. mars i opptaksåret med køyretøy som har tillaten totalvekt over 16 tonn. |
 | Årsstudium i paramedicutdanning (årsstudium) | Alle | Fagbrev som ambulansearbeidar og to års arbeidserfaring frå ambulanseyrket etter oppnådd fagbrev. |
-| Studium i luftfartsfag |  | Matematikk R1 eller matematikk S1 + S2 og fysikk 1, og bestått opptaksprøve etter nærare reglar fastsette av institusjonen. |
+| Studium i luftfartsfag | Alle | Matematikk R1 eller matematikk S1 + S2 og fysikk 1, og bestått opptaksprøve etter nærare reglar fastsette av institusjonen. |
 | 3-årig bachelorstudium i journalistikk | OsloMet – storbyuniversitetet | Minimum karakteren 4 i fellesfaget norsk. |
 | 1-årig studium i Arktisk naturguide | Universitetet i Tromsø – Noregs arktiske universitet | Gyldig førarkort klasse S eller klasse B og dokumentere relevant arbeidserfaring etter nærare reglar fastsette av institusjonen. |
 | Bachelorstudium i dokumentar- og TV-produksjon, bachelorstudium i dokumentar- og TV-regi, bachelorstudium i prosjekt- og produksjonsleiing for dokumentar og TV og bachelorstudium i animasjon og digital kunst | Universitetet i Innlandet | Søkarar må dokumentere kunnskapar i form av innsendt arbeid og bestå opptaksprøve etter nærare reglar fastsette av institusjonen. |
 | Fotojournaliststudium, produktdesignstudium, bachelorstudium i tolking i offentleg sektor og bachelorstudium i norsk teiknspråk | OsloMet – storbyuniversitetet | Bestått opptaksprøve etter nærare reglar fastsette ved institusjonen |
 | Animasjonstudium | Høgskulen i Volda | Bestått opptaksprøve etter nærare reglar fastsette ved institusjonen |
-| Industridesignstudium | Arkitektur- og designhøgskolen i Oslo | Bestått opptaksprøve etter nærare reglar fastsette ved institusjonen |
+| Integrert masterstudium i design | Arkitektur- og designhøgskolen i Oslo | Bestått opptaksprøve etter nærare reglar fastsette ved institusjonen |
 | Alle studium | Steinerhøyskolen | Bestått opptaksprøve etter nærare reglar fastsette av institusjonen |
-| Bachelorstudium i Art Direction, bachelorstudium i Grafisk design, bachelorstudium i tekst og skribent, bachelorstudium i film og TV, bachelorstudium i manus, bachelorstudium i lyddesign, bachelorstudium i spilldesign og bachelorstudium i interiørarkitektur | Høyskolen Kristiania. | Bestått opptaksprøve etter nærare reglar fastsette av institusjonen |
+| Bachelorstudium i Art Direction,<br>bachelorstudium i Grafisk design,<br>bachelorstudium i tekst og skribent,<br>bachelorstudium i film og TV,<br>bachelorstudium i manus,<br>bachelorstudium i lyddesign og<br>bachelorstudium i interiørarkitektur | Høyskolen Kristiania | Bestått opptaksprøve etter nærare reglar fastsette av institusjonen |
+| Bachelor i straffegjennomføring | Høgskolen for kriminalomsorg | Søkarar må vere eigna til teneste i Kriminalomsorga, bestå opptaksprøve etter nærare reglar fastsette av institusjonen, og ha gyldig førarkort klasse B. |
 | Desentralisert utdanning eller deltidsutdanning | Alle | Institusjonane kan sjølv fastsette spesielle opptakskrav i form av relevant arbeidserfaring og arbeidstilknyting i studietida. Det kan stillast krav om inntil 5 års arbeidserfaring. |
 
 ## Vedlegg IV: Spesielle kvotar
+
+> Endra ved forskrift [14 des 2026 nr. 3292](forskrift/2026-12-14-3292) (i kraft 1 jan 2027).
 
 *Tabell A: Kvote for søkarar med samisk språkkompetanse*
 
 | *Institusjon* | *Studium* | *Kvote* |
 | --- | --- | --- |
-| Universitetet i Innlandet | Bachelorstudium i dokumentar- og TV-produksjon | To studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
-| Noregs miljø- og biovitskapelege universitet | Veterinærstudiet | Éin studieplass i kvoten for førstegongsvitnemål |
-| Universitetet i Tromsø – Noregs arktiske universitet | Studium i akvakultur, fiskerifag og fiskehelse | Éin studieplass |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Farmasistudiet | Inntil to studieplassar er reservert på |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Ergoterapistudiet | 10 prosent av studieplassane innan kvoten for nordnorske søkarar på |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Helsefaglege profesjonsstudium i sjukepleie, fysioterapi, tannpleie, bioingeniør og radiografi | 10 prosent av studieplassane innan kvoten for nordnorske søkarar på |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i medisin | Inntil seks studieplassar |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Paramedisinstudiet | Inntil to studieplassar |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i psykologi | Inntil to studieplassar |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Odontologistudiet | Inntil to studieplassar |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i rettsvitskap | Tre studieplassar |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Ernæringstudiet | Inntil to studieplassar |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i teknologiske fag | 5 prosent av studieplassane |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Vernepleiestudiet | Inntil to studieplassar |
+| Noregs miljø- og biovitskapelege universitet | Profesjonsstudiet i veterinærmedisin | Éin studieplass i kvoten for førstegongsvitnemål |
+| Universitetet i Tromsø – Noregs arktiske universitet | Studium i akvakultur, fiskerifag og fiskehelse | Éin studieplass i kvoten for førstegongsvitnemål |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i farmasi | To studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i ergoterapi | To studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i sjukepleie | Fire studieplassar per studietilbod, tre i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i fysioterapi | Tre studieplassar, to i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i tannpleie | To studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i bioingeniørfag | To studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i radiografi | Tre studieplassar, to i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i medisin | Seks studieplassar, fire i kvote for førstegongsvitnemål og to i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i paramedisinstudiet | To studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i psykologi | To studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i odontologi | To studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i rettsvitskap | Tre studieplassar, to i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i ernæring | to studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i teknologiske fag | Éin studieplass per studietilbod i kvote for førstegongsvitnemål |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i vernepleie | To studieplassar, éin i kvote for førstegongsvitnemål og éin i ordinær kvote |
 
-*Tabell B: Kvote for søkarar med med regional tilknyting*
+*Tabell B: Kvote for søkarar med regional tilknyting*
 
-| *Institusjon* | *Studium* | *Kvote* |
-| --- | --- | --- |
-| Universitetet i Tromsø – Noregs arktiske universitet | Helsefaglege profesjonsstudium i sjukepleie, fysioterapi, tannpleie, bioingeniørutdanning og radiografi | 80 prosent av studieplassane |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Ergoterapistudiet | 50 prosent av studieplassane |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Ernæringstudiet | 60 prosent av studieplassane |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Farmasistudiet | 50 prosent av studieplassane |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i medisin | 60 prosent av studieplassane. Åtte av desse plassane er reservert søkarar frå Nord-Troms og Finnmark. |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Odontologistudiet | 60 prosent av studieplassane |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Paramedisinstudiet | 50 prosent av studieplassane |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i psykologi | 60 prosent av studieplassane |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i rettsvitskap | 67 prosent av studieplassane |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i teknologiske fag | 50 prosent av studieplassane |
-| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Vernepleiestudiet | 60 prosent av studieplassane |
+| *Institusjon* | *Studium* | *Kvote* | *Lengde (år)* |
+| --- | --- | --- | --- |
+| Universitetet i Tromsø – Noregs arktiske universitet | Helsefaglege bachelorstudium i sjukepleie, fysioterapi, tannpleie, bioingeniørfag og radiografi | 80 prosent av studieplassane reservert søkarar frå Nord-Noreg | 1 |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i ergoterapi | 50 prosent av studieplassane reservert søkarar frå Nord-Noreg | 1 |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i ernæring | 60 prosent av studieplassane reservert søkarar frå Nord-Noreg | 1 |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i farmasi | 50 prosent av studieplassane reservert søkarar frå Nord-Noreg | 1 |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i medisin | 60 prosent av studieplassane reservert søkarar frå Nord-Noreg. Åtte av desse plassane er reservert søkarar frå Nord-Troms og Finnmark. | 1 |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i odontologi | 60 prosent av studieplassane reservert søkarar frå Nord-Noreg | 1 |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i paramedisinstudiet | 50 prosent av studieplassane reservert søkarar frå Nord-Noreg | 1 |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Profesjonsstudiet i psykologi | 60 prosent av studieplassane reservert søkarar frå Nord-Noreg | 1 |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i rettsvitskap | 67 prosent av studieplassane reservert søkarar frå Nord-Noreg | 1 |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Masterstudiet i teknologiske fag | 50 prosent av studieplassane reservert søkarar frå Nord-Noreg | 1 |
+| 〃 Universitetet i Tromsø – Noregs arktiske universitet | Bachelor i vernepleie | 60 prosent av studieplassane reservert søkarar frå Nord-Noreg | 1 |
+| Noregs teknisk-naturvitskaplege universitet | Bachelor i audiologi (desentralisert) | 4 studieplassar reservert søkarar frå Nord-Noreg | 5 |
+| Universitetet i Stavanger | Bachelor i toll, vareførsel og grensekontroll, studiested Stavanger | 10 prosent av studieplassane reservert søkarar frå Nord-Noreg | 5 |
 
-*Tabell C: Andre spesielle kvotar*
+*Tabell C: Kvote for sikre eit visst antal studentar av begge kjønn*
 
-| *Institusjon* | *Studium* | *Kvote* |
-| --- | --- | --- |
-| Alle | Journaliststudium | Institusjonane kan sjølv sette av inntil 10 prosent av studieplassane til søkarar som dokumenterer minst ½ års relevant arbeidserfaring i fulltidsstilling |
-| Alle | Ingeniørstudium (bachelor) | Institusjonane kan sjølv sette av inntil 20 prosent av studieplassane til søkarar med godkjent eittårig forkurs med full fagkrets. Søkarane blir poengberekna på grunnlag av karakterpoengsum frå forkurset. Det blir ikkje gitt tilleggspoeng. Søkarar som ikkje blir tekne opp i kvoten, konkurrerer vidare om andre studieplassar med grunnlag i forkurset og eventuell tilleggsdokumentasjon som gir grunnlag for tilleggspoeng. |
-| Noregs idrettshøgskole | Bachelorstudium i sports management | 10 studieplassar for søkarar innstilte av Norges Idrettsforbund |
-| 〃 Noregs idrettshøgskole | Bachelorstudium i trening, helse og presentasjon | 10 studieplassar for søkarar innstilte av Norges Idrettsforbund |
-| 〃 Noregs idrettshøgskole | Bachelorstudium i treningsrolla og idrettspsykologi | 10 studieplassar for søkarar innstilte av Norges Idrettsforbund |
-| OsloMet – storbyuniversitetet | Journalistutdanning | 5 studieplassar til søkarar med minoritetsbakgrunn |
-| Noregs miljø- og biovitskapelege universitet | Bachelorstudium i landsksapsingeniør | Inntil 20 prosent av studieplassane til søkjarar med minst eitt års relevant praksis |
-| Noregs teknisk-naturvitskaplege universitet | Sosionomutdanning | Inntil 20 prosent av studieplassane til søkarar med interkulturell/internasjonal erfaring |
-| Noregs teknisk-naturvitskaplege universitet | Fleksibelt, desentralisert og samlingsbasert bachelorstudium i sjukepleie, Gjøvik | Inntil 30 studieplassar til søkarar med bustadsadresse i Innlandet fylke. 50 prosent av studieplassane innanfor kvoten skal settast av til søkarar med førstegongsvitnemål. |
-| Universitetet i Stavanger | Hotelleiingstudiet | Inntil 50 prosent av studieplassane til søkarar som dokumenterer minst eitt års relevant praksis |
-| Universitetet i Søraust-Noreg | Fleksible, desentraliserte bachelorstudium i sjukepleie | Inntil 80 prosent av studieplassane til søkarar med bustadsadresse i kjernekommunar og 20 prosent av studieplassane til søkarar med bustadadresse i regionkommunar. 50 prosent av studieplassane innanfor kvar kvote skal setjast av til søkarar med førstegongsvitnemål. |
+| *Institusjon* | *Studium* | *Kvote* | *Lengde (år)* |
+| --- | --- | --- | --- |
+| Noregs miljø- og biovitskapelege universitet | Profesjonsstudiet i veterinærmedisin | 20 prosent av studieplassane er reservert til menn og 20 prosent av studieplassane er reservert til kvinner | 5 |
+| Noregs teknisk-naturvitskaplege universitet | Profesjonsstudiet i psykologi | 30 prosent av studieplassane er reservert til menn og 30 prosent av studieplassane er reservert til kvinner | 5 |
+| 〃 Noregs teknisk-naturvitskaplege universitet | Bachelor i barnevern | 20 prosent av studieplassane er reservert til menn og 20 prosent av studieplassane er reservert til kvinner | 5 |
+| 〃 Noregs teknisk-naturvitskaplege universitet | Bachelor i sosialt arbeid | 20 prosent av studieplassane er reservert til menn og 20 prosent av studieplassane er reservert til kvinner | 5 |
+| OsloMet | Bachelor i barnevern | 15 prosent av studieplassane er reservert til menn og 15 prosent av studieplassane er reservert til kvinner | 5 |
+| 〃 OsloMet | Bachelor i sosialt arbeid | 15 prosent av studieplassane er reservert til menn og 15 prosent av studieplassane er reservert til kvinner | 5 |
+| Universitetet i Agder | Bachelor i sosialt arbeid | 25 prosent av studieplassane er reservert til menn og 25 prosent av studieplassane er reservert til kvinner | 5 |
+| 〃 Universitetet i Agder | 5-årig masterprogram i barnevern | 25 prosent av studieplassane er reservert til menn og 25 prosent av studieplassane er reservert til kvinner | 5 |
+| 〃 Universitetet i Agder | Bachelor i sjukepleie | 20 prosent av studieplassane er reservert til menn og 20 prosent av studieplassane er reservert til kvinner | 5 |
+| 〃 Universitetet i Agder | Profesjonsstudiet i psykologi | 30 prosent av studieplassane er reservert til menn og 30 prosent av studieplassane er reservert til kvinner | 5 |
+| Universitetet i Bergen | Profesjonsstudiet i psykologi | 30 prosent av studieplassane er reservert til menn og 30 prosent av studieplassane er reservert til kvinner | 5 |
+| Universitetet i Oslo | Profesjonsstudiet i psykologi | 30 prosent av studieplassane er reservert til menn og 30 prosent av studieplassane er reservert til kvinner | 5 |
+| 〃 Universitetet i Oslo | Bachelor i tannpleie | 20 prosent av studieplassane er reservert til menn og 20 prosent av studieplassane er reservert til kvinner | 5 |
+| 〃 Universitetet i Oslo | Bachelor i kriminologi | 20 prosent av studieplassane er reservert til menn og 20 prosent av studieplassane er reservert til kvinner | 5 |
+| 〃 Universitetet i Oslo | Årsstudium i kriminologi | 20 prosent av studieplassane er reservert til menn og 20 prosent av studieplassane er reservert til kvinner | 5 |
+| Universitetet i Stavanger | Bachelor i toll, vareførsel og grensekontroll | 40 prosent av studieplassane er reservert til menn og 40 prosent av studieplassane er reservert til kvinner | 5 |
+| 〃 Universitetet i Stavanger | Bachelor i sjukepleie | 20 prosent av studieplassane er reservert til menn og 20 prosent av studieplassane er reservert til kvinner | 5 |
+| Universitetet i Tromsø | Profesjonsstudiet i psykologi | 30 prosent av studieplassane er reservert til menn og 30 prosent av studieplassane er reservert til kvinner | 5 |
+
+*Tabell D: Andre spesielle kvotar*
+
+| *Institusjon* | *Studium* | *Kvote* | *Lengde (år)* |
+| --- | --- | --- | --- |
+| Alle | Journaliststudium | Institusjonane kan sjølv sette av inntil 10 prosent av studieplassane til søkarar som dokumenterer minst ½ års relevant arbeidserfaring i fulltidsstilling | 1 |
+| Alle | Ingeniørstudium (bachelor) | Institusjonane kan sjølv sette av inntil 20 prosent av studieplassane til søkarar med godkjent eittårig forkurs med full fagkrets. Søkarane blir poengberekna på grunnlag av karakterpoengsum frå forkurset. Det blir ikkje gitt tilleggspoeng. Søkarar som ikkje blir tekne opp i kvoten, konkurrerer vidare om andre studieplassar med grunnlag i forkurset og eventuell tilleggsdokumentasjon som gir grunnlag for tilleggspoeng. | 1 |
+| Noregs idrettshøgskole | Bachelor i sports management<br>Bachelor i trening, helse og presentasjon<br>Bachelor i treningsrolla og idrettspsykologi | 10 studieplassar for søkarar innstilte av Norges Idrettsforbund | 1 |
+| OsloMet – storbyuniversitetet | Journalistutdanning | 5 studieplassar til søkarar med minoritetsbakgrunn | 1 |
+| Noregs miljø- og biovitskapelege universitet | Bachelor i landsksapsingeniør | Inntil 20 prosent av studieplassane til søkjarar med minst eitt års relevant praksis | 1 |
+| Noregs teknisk-naturvitskaplege universitet | Sosionomutdanning | Inntil 20 prosent av studieplassane til søkarar med interkulturell/internasjonal erfaring | 1 |
+| Universitetet i Stavanger | Hotelleiingstudiet | Inntil 50 prosent av studieplassane til søkarar som dokumenterer minst eitt års relevant praksis | 1 |
