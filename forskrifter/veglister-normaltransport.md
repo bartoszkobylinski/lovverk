@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2023-11-01"
-last_change_in_force: "2026-12-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "f53a048473d128aae824a5643614a15e6229690ba845ad15ce4c5bc188bd7726"
+xml_hash: "b94a54e85de6d24d3ee67ef94af3df13825d80a5b6805df984d286351981eca3"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -24,7 +24,7 @@ eu_basis: []
 
 ## § 1. Veglister
 
-For gjeldende bestemmelser om vekter og dimensjoner vises til [forskrift 25. januar 1990 nr. 92 om bruk av kjøretøy kapittel 5](forskrift/1990-01-25-92/kap5).
+For gjeldende bestemmelser om vekter og dimensjoner vises til [forskrift 30. november 2026 nr. 2619 om vekter og dimensjoner ved kjøring på offentlig veg (vekt- og dimensjonsforskriften)](forskrift/2026-11-30-2619).
 
 Veglister for normaltransport på riks-, fylkes- og kommunale veger:
 
@@ -44,7 +44,7 @@ Veglister for normaltransport på riks-, fylkes- og kommunale veger:
 14. Vestland: [pdf-fil](static/SF/sf-20231024-1694-14-31.pdf)
 15. Østfold: [pdf-fil](static/SF/sf-20231024-1694-15-30.pdf)
 
-> Endret ved forskrifter [27 feb 2024 nr. 342](forskrift/2024-02-27-342) (i kraft 1 mars 2024), [22 mars 2024 nr. 503](forskrift/2024-03-22-503) (i kraft 1 april 2024), [25 april 2024 nr. 695](forskrift/2024-04-25-695) (i kraft 1 mai 2024), [24 mai 2024 nr. 852](forskrift/2024-05-24-852) (i kraft 1 juni 2024), [26 juni 2024 nr. 1355](forskrift/2024-06-26-1355) (i kraft 1 juli 2024), [26 juli 2024 nr. 1838](forskrift/2024-07-26-1838) (i kraft 1 aug 2024), [26 aug 2024 nr. 2027](forskrift/2024-08-26-2027) (i kraft 1 sep 2024), [27 sep 2024 nr. 2318](forskrift/2024-09-27-2318) (i kraft 1 okt 2024), [10 okt 2024 nr. 2448](forskrift/2024-10-10-2448), [25 okt 2024 nr. 2557](forskrift/2024-10-25-2557) (i kraft 1 nov 2024), [26 nov 2024 nr. 2875](forskrift/2024-11-26-2875) (i kraft 1 des 2024), [27 jan 2025 nr. 88](forskrift/2025-01-27-88) (i kraft 1 feb 2025), [26 feb 2025 nr. 322](forskrift/2025-02-26-322) (i kraft 1 mars 2025), [25 mars 2025 nr. 532](forskrift/2025-03-25-532) (i kraft 1 april 2025), [28 april 2025 nr. 700](forskrift/2025-04-28-700) (i kraft 1 mai 2025), [28 april 2025 nr. 700](forskrift/2025-04-28-700) (i kraft 1 mai 2025), [26 mai 2025 nr. 871](forskrift/2025-05-26-871) (i kraft 1 juni 2025), [25 juni 2025 nr. 1314](forskrift/2025-06-25-1314) (i kraft 1 juli 2025), [28 juli 2025 nr. 1563](forskrift/2025-07-28-1563) (i kraft 1 aug 2025), [26 aug 2025 nr. 1728](forskrift/2025-08-26-1728) (i kraft 1 sep 2025), [25 sep 2025 nr. 1946](forskrift/2025-09-25-1946) (i kraft 1 okt 2025), [27 okt 2025 nr. 2109](forskrift/2025-10-27-2109) (i kraft 1 nov 2025), [25 nov 2025 nr. 2342](forskrift/2025-11-25-2342) (i kraft 1 des 2025), [26 jan 2026 nr. 96](forskrift/2026-01-26-96) (i kraft 1 feb 2026), [26 feb 2026 nr. 301](forskrift/2026-02-26-301) (i kraft 1 mars 2026), [25 mars 2026 nr. 488](forskrift/2026-03-25-488) (i kraft 1 april 2026), [27 april 2026 nr. 657](forskrift/2026-04-27-657) (i kraft 1 mai 2026), [26 mai 2026 nr. 942](forskrift/2026-05-26-942) (i kraft 1 juni 2026), [25 juni 2026 nr. 1364](forskrift/2026-06-25-1364) (i kraft 1 juli 2026), [27 juli 2026 nr. 1588](forskrift/2026-07-27-1588) (i kraft 1 aug 2026), [25 aug 2026 nr. 1690](forskrift/2026-08-25-1690) (i kraft 1 sep 2026), [25 sep 2026 nr. 1914](forskrift/2026-09-25-1914) (i kraft 1 okt 2026), [26 okt 2026 nr. 2156](forskrift/2026-10-26-2156) (i kraft 1 nov 2026), [25 nov 2026 nr. 2500](forskrift/2026-11-25-2500) (i kraft 1 des 2026).
+> Endret ved forskrifter [27 feb 2024 nr. 342](forskrift/2024-02-27-342) (i kraft 1 mars 2024), [22 mars 2024 nr. 503](forskrift/2024-03-22-503) (i kraft 1 april 2024), [25 april 2024 nr. 695](forskrift/2024-04-25-695) (i kraft 1 mai 2024), [24 mai 2024 nr. 852](forskrift/2024-05-24-852) (i kraft 1 juni 2024), [26 juni 2024 nr. 1355](forskrift/2024-06-26-1355) (i kraft 1 juli 2024), [26 juli 2024 nr. 1838](forskrift/2024-07-26-1838) (i kraft 1 aug 2024), [26 aug 2024 nr. 2027](forskrift/2024-08-26-2027) (i kraft 1 sep 2024), [27 sep 2024 nr. 2318](forskrift/2024-09-27-2318) (i kraft 1 okt 2024), [10 okt 2024 nr. 2448](forskrift/2024-10-10-2448), [25 okt 2024 nr. 2557](forskrift/2024-10-25-2557) (i kraft 1 nov 2024), [26 nov 2024 nr. 2875](forskrift/2024-11-26-2875) (i kraft 1 des 2024), [27 jan 2025 nr. 88](forskrift/2025-01-27-88) (i kraft 1 feb 2025), [26 feb 2025 nr. 322](forskrift/2025-02-26-322) (i kraft 1 mars 2025), [25 mars 2025 nr. 532](forskrift/2025-03-25-532) (i kraft 1 april 2025), [28 april 2025 nr. 700](forskrift/2025-04-28-700) (i kraft 1 mai 2025), [28 april 2025 nr. 700](forskrift/2025-04-28-700) (i kraft 1 mai 2025), [26 mai 2025 nr. 871](forskrift/2025-05-26-871) (i kraft 1 juni 2025), [25 juni 2025 nr. 1314](forskrift/2025-06-25-1314) (i kraft 1 juli 2025), [28 juli 2025 nr. 1563](forskrift/2025-07-28-1563) (i kraft 1 aug 2025), [26 aug 2025 nr. 1728](forskrift/2025-08-26-1728) (i kraft 1 sep 2025), [25 sep 2025 nr. 1946](forskrift/2025-09-25-1946) (i kraft 1 okt 2025), [27 okt 2025 nr. 2109](forskrift/2025-10-27-2109) (i kraft 1 nov 2025), [25 nov 2025 nr. 2342](forskrift/2025-11-25-2342) (i kraft 1 des 2025), [26 jan 2026 nr. 96](forskrift/2026-01-26-96) (i kraft 1 feb 2026), [26 feb 2026 nr. 301](forskrift/2026-02-26-301) (i kraft 1 mars 2026), [25 mars 2026 nr. 488](forskrift/2026-03-25-488) (i kraft 1 april 2026), [27 april 2026 nr. 657](forskrift/2026-04-27-657) (i kraft 1 mai 2026), [26 mai 2026 nr. 942](forskrift/2026-05-26-942) (i kraft 1 juni 2026), [25 juni 2026 nr. 1364](forskrift/2026-06-25-1364) (i kraft 1 juli 2026), [27 juli 2026 nr. 1588](forskrift/2026-07-27-1588) (i kraft 1 aug 2026), [25 aug 2026 nr. 1690](forskrift/2026-08-25-1690) (i kraft 1 sep 2026), [25 sep 2026 nr. 1914](forskrift/2026-09-25-1914) (i kraft 1 okt 2026), [26 okt 2026 nr. 2156](forskrift/2026-10-26-2156) (i kraft 1 nov 2026), [25 nov 2026 nr. 2500](forskrift/2026-11-25-2500) (i kraft 1 des 2026), [16 des 2026 nr. 3001](forskrift/2026-12-16-3001) (i kraft 1 jan 2027).
 
 ## § 2. Ikrafttredelse
 
