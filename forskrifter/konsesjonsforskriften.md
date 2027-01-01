@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2006-10-13"
-last_change_in_force: "2024-05-24"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "7f4b02c75e29647b175c46e830ff86c6e32ca6b2b51d3c5aedb6ac1a7a7eea5d"
+xml_hash: "de84042f43e723c27e08bf955157cf5d43a380e6cc8cc78175941199de98e2b9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -341,7 +341,9 @@ Det kan dispenseres fra størrelsesbegrensningen i første ledd for fartøy som 
 
 Et fartøy med reketråltillatelse kan ikke ta om bord og levere større fangst pr. tur enn den fastsatte konsesjonskapasiteten i de fiskeriene som ikke er regulert med kvoter på fartøynivå, med mindre det er gjort unntak i reguleringene av det enkelte fiskeri.
 
-Det kan ikke fastsettes større konsesjonskapasitet for fartøy det er tildelt reketråltillatelse for enn 400 m3. Ved sammenslåing av tillatelser etter [§ 3-5](forskrift/2006-10-13-1157/§3-5) kan det likevel fastsettes konsesjonskapasitet inntil 600 m3.
+Det kan ikke fastsettes større konsesjonskapasitet for fartøy det er tildelt reketråltillatelse for enn 400 m3. Ved sammenslåing av tillatelser etter [§ 3-5](forskrift/2006-10-13-1157/§3-5) kan det likevel fastsettes konsesjonskapasitet inntil 760 m3.
+
+> Endret ved forskrift [18 des 2026 nr. 3164](forskrift/2026-12-18-3164) (i kraft 1 jan 2027).
 
 ### § 3-5. (sammenslåing av tillatelser)
 
@@ -349,10 +351,12 @@ Eier av fartøy med reketråltillatelse kan gis tillatelse til å erverve annet 
 
 Tillatelse til sammenslåing kan gis når:
 
-1. ett av fartøyene blir meldt ut av registeret over fiskefartøy og blir kondemnert og
+1. ett av fartøyene blir meldt ut av registeret over fiskefartøy og
 2. alle tillatelser og deltakeradganger knyttet til fartøyet som blir meldt ut av registeret blir oppgitt.
 
-Ved sammenslåing av tillatelser kan konsesjonskapasiteten for det fartøyet som blir i rekefisket økes med inntil 70% av fastsatt konsesjonskapasitet til det fartøyet som trekkes ut av fiske.
+Ved sammenslåing av tillatelser kan konsesjonskapasiteten for det fartøyet som blir i rekefisket økes med inntil 90 % av fastsatt konsesjonskapasitet til det fartøyet som trekkes ut av fiske.
+
+> Endret ved forskrift [18 des 2026 nr. 3164](forskrift/2026-12-18-3164) (i kraft 1 jan 2027).
 
 ## 4. Særskilt om tildeling av tillatelser til å drive fiske med ringnot
 
