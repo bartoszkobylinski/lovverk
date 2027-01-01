@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2019-07-11"
-last_change_in_force: "2026-08-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2019-09-26"
-xml_hash: "76d3d619ffa8057b4f6c478f38936c460c0a987a5c8e7140251f6eabe49f6163"
+xml_hash: "49992064163d02a38a54e12d3d07ab138de16de72981b08a9ff6079cdcfc0a8a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -67,180 +67,75 @@ I denne forskriften menes med:
 
 ### § 6. Falske vitnemål og dokumenter
 
-(1) Et vitnemål eller dokument er falskt dersom det inneholder skriftlig eller digital dokumentasjon som ikke er sannferdig, eller dersom innholdet i et opprinnelig, skriftlig eller digitalt, vitnemål eller dokument er manipulert eller endret.
+(1) Et vitnemåµl eller dokument er falskt dersom det inneholder skriftlig eller digital dokumentasjon som ikke er sannferdig, eller dersom innholdet i et opprinnelig, skriftlig eller digitalt, vitnemål eller dokument er manipulert eller endret.
 
 (2) Med dokument utferdiget av falske utdanningsinstitusjoner menes dokument som er utferdighet av ikke-eksisterende utdanningsinstitusjoner eller av utdanningsinstitusjoner som gir uriktig uttrykk for å ha akkreditering etter [fagskoleloven § 5](lov/2018-06-08-28/§5) eller tilsvarende utenlandsk regelverk.
 
 > Endret ved forskrift [7 juli 2021 nr. 2381](forskrift/2021-07-07-2381) (i kraft 1 aug 2021).
 
-## Kapittel 2. Opptakskrav
+## Kapittel 2. (Opphevet)
 
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-### § 7. Kvalifisering for opptak
+### § 7. (Opphevet)
 
-(1) Opptak til fagskoleutdanning krever enten relevant fag- eller svennebrev, treårig yrkesfaglig opplæring eller generell studiekompetanse, jf. Nasjonalt kvalifikasjonsrammeverk for livslang læring nivå 4, eller tilsvarende realkompetanse.
+> Endret ved forskrifter [8 sep 2021 nr. 2733](forskrift/2021-09-08-2733), [23 juni 2024 nr. 1349](forskrift/2024-06-23-1349) (i kraft 1 aug 2024), opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-(2) Generell studiekompetanse reguleres av [forskrift 6. januar 2017 nr. 13](forskrift/2017-01-06-13) om opptak til høgre utdanning [§ 2-1](forskrift/2017-01-06-13/§2-1), samt [§ 2-3](forskrift/2017-01-06-13/§2-3) og [§ 2-4](forskrift/2017-01-06-13/§2-4) om opptak på grunnlag av henholdsvis fullført høyere utdanning og fullført fagskoleutdanning, med mindre noe annet følger av forskriften her.
+### § 7a. (Opphevet)
 
-(3) Realkompetansevurdering kan ikke foretas for opptakskrav fagskolene har fastsatt som gjelder yrkesgodkjenning, autorisasjon eller sertifisering etter annen lovgivning. Det kan heller ikke gis dispensasjon fra slike opptakskrav, jf. [§ 7b](forskrift/2019-07-11-1005/§7b).
+> Tilføyd ved forskrift [28 juni 2022 nr. 1235](forskrift/2022-06-28-1235), opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-(4) Styret selv kan stille spesielle opptakskrav som er relevante for fagskoleutdanningen. Med spesielle opptakskrav menes krav om bestemte fag, fagbrev, svennebrev, karakterer, poeng, opptaksprøver, arbeidserfaringer, autorisasjoner, sertifiseringer eller andre yrkesgodkjenninger.
+### § 7b. (Opphevet)
 
-(5) Styret selv kan i tillegg stille opptakskrav om fullført og bestått fagskoleutdanning til fagskoleutdanninger. Annen fagskoleutdanning kan kun settes som opptakskrav i tilfeller der de enkelte fagskoleutdanningene er selvstendige enheter som bygger på hverandre, og det totale løpet for utdanningene som bygger på hverandre ikke overskrider to år. I særlige tilfeller kan det totale utdanningsløpet være opptil tre år, jf. [§ 42](forskrift/2019-07-11-1005/§42).
+> Tilføyd ved forskrift [23 juni 2024 nr. 1349](forskrift/2024-06-23-1349) (i kraft 1 aug 2024), opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-> Endret ved forskrifter [8 sep 2021 nr. 2733](forskrift/2021-09-08-2733), [23 juni 2024 nr. 1349](forskrift/2024-06-23-1349) (i kraft 1 aug 2024). **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
+### § 8. (Opphevet)
 
-### § 7a. Dispensasjon
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-(1) For studieåret 2022–23 kan fagskolene gjøre unntak fra kravene til opptak etter [§ 7](forskrift/2019-07-11-1005/§7) første og andre ledd og fra språkkrav i [§ 9](forskrift/2019-07-11-1005/§9) for søkere med oppholdstillatelse etter [utlendingsloven kapittel 4](lov/2008-05-15-35/kap4).
+### § 9. (Opphevet)
 
-(2) Fagskolen må vurdere søkerens kvalifikasjoner opp mot det faget søkeren ønsker å studere, og finne fram til egnede fremgangsmåter for slike vurderinger. Søkeren må ha nødvendige faglige forutsetninger for å gjennomføre den aktuelle utdanningen.
+> Endret ved forskrifter [15 des 2020 nr. 2912](forskrift/2020-12-15-2912) (i kraft 1 jan 2021), [9 feb 2021 nr. 375](forskrift/2021-02-09-375), opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-> Tilføyd ved forskrift [28 juni 2022 nr. 1235](forskrift/2022-06-28-1235). **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
+### § 10. (Opphevet)
 
-### § 7b. Dispensasjon fra det generelle opptakskravet om fullført og bestått videregående opplæring
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-(1) Fagskolene kan i særskilte tilfeller gjøre unntak fra kravet om bestått fag- eller svennebrev, treårig yrkesfaglig opplæring eller generell studiekompetanse. Vilkåret for slik dispensasjon er at søkeren kan dokumentere at det på grunn av varig sykdom, funksjonshemming eller liknende har vært umulig å oppfylle alle kravene som normalt må være oppfylt for å kunne fullføre og bestå videregående opplæring.
+### § 11. (Opphevet)
 
-(2) Fagskolen må vurdere kvalifikasjonene ut fra utdanningen søkeren ønsker å ta, og finne fram til egnede framgangsmåter for slike vurderinger.
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-> Tilføyd ved forskrift [23 juni 2024 nr. 1349](forskrift/2024-06-23-1349) (i kraft 1 aug 2024). **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
+### § 12. (Opphevet)
 
-### § 8. Unntak for kunstfaglige utdanninger
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-Departementet kan etter søknad fra fagskolen gi kunstfaglige fagskoleutdanninger anledning til å ta opp søkere som er 19 år eller eldre i opptaksåret på grunnlag av realkompetanse og opptaksprøve, jf. [fagskoleloven § 16](lov/2018-06-08-28/§16) andre ledd. Dette kan gjelde for inntil 30 prosent av tilbudene om studieplass. Søknad sendes til departementet eller et underliggende organ oppnevnt av departementet.
+### § 13. (Opphevet)
 
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-### § 9. Utfyllende regler om språkkrav for søkere med utenlandsk utdanning
+## Kapittel 3. (Opphevet)
 
-(1) Søkere med bestått og fullført videregående opplæring fra de andre nordiske landene er kvalifiserte for opptak uten tilleggskrav i norsk.
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-(2) Søkere med fullført og bestått treårig videregående opplæring fra land utenfor Norden må dokumentere kunnskaper i norsk, såfremt den omsøkte fagskoleutdanningen ikke tilbys på et fremmedspråk. For fagskoleutdanninger hvor det kreves generell studiekompetanse, må søkere dokumentere kunnskaper i norsk på minimum nivå B2 i Europarådets referanserammeverk for språk. For andre fagskoleutdanninger fastsetter fagskolen i forskrift om søkere må dokumentere kunnskaper i norsk på minimum nivå B1 eller B2 i Europarådets referanserammeverk for språk.
+### § 14. (Opphevet)
 
-(3) Kunnskaper i norsk dokumenteres med én av følgende prøver:
+> Endret ved forskrift [8 sep 2021 nr. 2733](forskrift/2021-09-08-2733), opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-1. Bestått norsk med 393 timer fra videregående opplæring
-2. Bestått eksamen fra trinn 3 i norsk for utenlandske studenter ved universitetene
-3. Bestått eksamen fra 1-årig studium i norsk språk og samfunnskunnskap for utenlandske studenter
-4. Skriftlig test i norsk, høyere nivå («Bergenstesten»), med minimum 450 poeng eller «bestått» etter ny vurderingsordning f.o.m. høsten 2009
-5. Avsluttende prøve i norsk (norskprøven) med ferdigheter på minimum nivå B2 i alle delferdigheter, jf. [lov 6. november 2020 nr. 127 om integrering gjennom opplæring, utdanning og arbeid (integreringsloven) § 37](lov/2020-11-06-127/§37).
+### § 15. (Opphevet)
 
-(4) For fagskoleutdanninger der søkere må dokumentere kunnskaper i norsk på minimum nivå B1, kan disse også dokumenteres med avsluttende prøve i norsk (norskprøven) med ferdigheter på minimum nivå B1 i alle delferdigheter, jf. [lov 6. november 2020 nr. 127 om integrering gjennom opplæring, utdanning og arbeid (integreringsloven) § 37](lov/2020-11-06-127/§37).
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-(5) Søkere som har utdanning fra International Baccalaureate (IB), og som enten har tatt norsk A eller norsk B på minimum lavere nivå («standard level»), eller som oppfyller kravene i tredje ledd, fyller kravene til generell studiekompetanse dersom de i tillegg oppfyller ett av følgende krav:
+### § 16. (Opphevet)
 
-1. oppnådd diplom fra International Baccalaureate (IB)
-2. oppnådd IB-Certificate med mer enn 20 poeng og bestått i tre fag på lavere nivå («standard level») og tre fag på høyere nivå («higher level»), eller bestått to fag på lavere nivå («standard level») og fire fag på høyere nivå («higher level»). Slike søkere kan ikke ha lavere karakter enn 3. Theory of Knowledge, Creativity, Action and Service og Extended Essay må også være bestått.
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-(6) Kravene til norskkunnskaper gjelder ikke for søkere som skal tas opp til fremmedspråklige utdanningsprogram og studenter som deltar i internasjonale utvekslingsprogram.
+### § 17. (Opphevet)
 
-(7) Fagskolen fastsetter i forskrift om det stilles språkkrav i engelsk, og i så fall om søkere må dokumentere kunnskaper i engelsk på minimum nivå B1 eller B2 i Europarådets referanserammeverk for språk.
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
-> Endret ved forskrifter [15 des 2020 nr. 2912](forskrift/2020-12-15-2912) (i kraft 1 jan 2021), [9 feb 2021 nr. 375](forskrift/2021-02-09-375). **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
+### § 18. (Opphevet)
 
-### § 10. Opptak på visse vilkår ved sen fag- eller svenneprøve (betinget opptak)
-
-(1) Søkere som ikke har dokumentert fullført og bestått fag- eller svenneprøve innen fristen for å sende inn dokumentasjon, og som derfor ikke er kvalifisert for opptak, kan få opptak til fagskoleutdanning dersom de kan dokumentere at de skal gjennomføre fag- eller svenneprøven i løpet av det påfølgende semesteret.
-
-(2) Søkere som har fått opptak uten bestått fag- eller svenneprøve, kan ikke reservere studieplassen jf. [§ 13](forskrift/2019-07-11-1005/§13).
-
-(3) Studenter med opptak på visse vilkår som ikke oppfyller opptakskravene i løpet av første semester etter opptak, mister studieplassen og studieretten.
-
-(4) Studenter som går opp til eksamen i en utdanning de har fått opptak til på visse vilkår, får ikke denne eksamenen godkjent som bestått uten at opptakskravet er oppfylt.
-
-(5) Den fagskolen som gir et betinget opptak, skal så langt det er mulig og rimelig legge til rette for at studenten både kan gå opp til fag- eller svenneprøven i videregående opplæring og gjennomføre utdanningen det er gitt betinget opptak til. Dersom fagskolene ikke finner å kunne legge til rette på denne måten, skal studenten få forlenget opptaket på visse vilkår til neste gang det blir arrangert utsatt eksamen i det aktuelle faget i videregående opplæring.
-
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
-
-### § 11. Opptak på visse vilkår (betinget opptak)
-
-(1) Søkere som på grunn av spesielle omstendigheter ikke kan avlegge eksamen i videregående opplæring, og som derfor ikke er kvalifisert for opptak til fagskoler som er omfattet av denne forskriften, kan få opptak til fagskoleutdanning dersom følgende vilkår er oppfylt:
-
-1. søkeren består eksamen i ett eller flere fag i videregående opplæring i løpet av første semester etter opptak
-2. søkeren har standpunktkarakteren 2 eller bedre i faget
-3. ikke allerede har avsluttende vurdering i faget, og
-4. oppfyller fastsatte karakterkrav når eksamen er avlagt.
-
-(2) Med spesielle omstendigheter menes sykdom, ulykker eller dødsfall i nær familie. Fagskolen kan gi betinget opptak på grunn av andre spesielle omstendigheter.
-
-(3) Søkeren som har fått opptak på visse vilkår, kan ikke få reservert studieplass til senere opptak.
-
-(4) Studenter med opptak på visse vilkår som ikke oppfyller opptakskravene innen den fastsatte fristen, mister studieplassen og studieretten.
-
-(5) Studenter som går opp til eksamen i en utdanning de har fått opptak til på visse vilkår, får ikke denne eksamen godkjent som bestått uten at opptakskravet er oppfylt.
-
-(6) Den fagskolen som gir et betinget opptak, skal så langt det er mulig og rimelig, legge til rette for at studenten både kan gå opp til utsatt eksamen i videregående opplæring og gjennomføre utdanningen det er gitt betinget opptak til. Dersom fagskolene ikke finner å kunne legge til rette på denne måten, skal studenten få forlenget opptaket på visse vilkår til neste gang det blir arrangert utsatt eksamen i det aktuelle faget i videregående opplæring.
-
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
-
-### § 12. Overgangsregler for opptak
-
-(1) Generell studiekompetanse etter tidligere ordninger reguleres i [forskrift 6. januar 2017 nr. 13](forskrift/2017-01-06-13) om opptak til høgre utdanning [§ 9-1](forskrift/2017-01-06-13/§9-1).
-
-(2) Omregningstabell for søkere med vitnemål fra norsk gymnas med bokstavkarakterer reguleres i [forskrift 6. januar 2017 nr. 13](forskrift/2017-01-06-13) om opptak til høgre utdanning [§ 9-2](forskrift/2017-01-06-13/§9-2).
-
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
-
-### § 13. Reservasjon av studieplass
-
-(1) Søkere som har fått opptak ved en fagskole, kan etter søknad få inntil to års utsettelse av studiestart ved sykdom, svangerskap/barsel, verneplikt eller andre tungtveiende grunner.
-
-(2) Søknad med dokumentasjon skal sendes til fagskolen innen tre uker fra tilbudet om studieplass ble mottatt.
-
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
-
-## Kapittel 3. Rangering ved opptak
-
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
-
-### § 14. Rangering av søkere ved opptak
-
-(1) Rangering av kvalifiserte søkere skjer ved utregning av poeng.
-
-(2) Grunnlaget for rangering er karakterene fra den dokumentasjonen som kvalifiserer søkeren for en fagskoleutdanning og annen dokumentasjon som gir tilleggspoeng, jf. [§ 15](forskrift/2019-07-11-1005/§15).
-
-(3) Søkere med høy poengsum skal rangeres foran søkere med lav poengsum. Søkere med lik poengsum skal rangeres etter alder, eldre søkere går foran yngre søkere.
-
-(4) Hvis det er ledige studieplasser etter at det ordinære opptaket er gjennomført, kan fagskolene selv tilby disse studieplassene til kvalifiserte søkere. Søknader om opptak til slike ledige studieplasser behandles i den rekkefølgen de mottas, uavhengig av rangeringsbestemmelsene.
-
-(5) Hvis det er venteliste etter at det ordinære opptaket er gjennomført, men fagskolen får ledige studieplasser etter studiestart, skal fagskolen tilby eventuelle ledige studieplasser til søkerne som står på venteliste. Ti dager etter studiestart kan hver fagskole tilby resterende studieplasser til kvalifiserte søkere uten hensyn til rangeringsbestemmelsene.
-
-> Endret ved forskrift [8 sep 2021 nr. 2733](forskrift/2021-09-08-2733). **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
-
-### § 15. Poengberegning ved rangering av søkere
-
-(1) Alle fag med tallkarakterer som inngår i kvalifikasjonsgrunnlaget skal tas med i beregning av karakterpoeng. Karakterpoeng er gjennomsnitt av alle tallkarakterer, med to desimaler, multiplisert med 10.
-
-(2) For fag- eller svennebrev som inngår i kvalifikasjonsgrunnlaget, gis søkere følgende ekstra poeng:
-
-1. et fag- eller svennebrev gir 10 poeng. For søkere med to fagbrev, gir det andre fagbrevet 5 poeng. Dette omfatter også utdanninger som i dag fører til fag- eller svennebrev, men som i tidligere struktur ble avsluttet med yrkesfaglig eksamen og dokumentert med vitnemål.
-2. hvert fag- eller svennebrev med resultatet meget godt bestått gir ytterligere 5 poeng for det første fag- eller svennebrevet og 2 poeng for det andre.
-
-(3) Relevant yrkespraksis gir 1 poeng per 6. måned i tilsvarende 100 prosent stilling. Læretid og yrkespraksis som inngår i grunnlaget for å gå opp til fag- eller svenneprøve som praksiskandidat gir ikke poeng. Det kan gis inntil 10 poeng for relevant yrkespraksis.
-
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
-
-### § 16. Karakterforbedringer
-
-Ved beregning av karakterpoeng skal karakterforbedringer erstatte tidligere karakter(er) i samme fag.
-
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
-
-### § 17. Rangering av søkere som ikke kan poengberegnes
-
-(1) Kvalifiserte søkere som ikke kan poengberegnes, må rangeres i forhold til poengberegnede søkere ved hjelp av en individuell skjønnsmessig vurdering. Fagskolen fastsetter selv skjønnskriteriene. For å få tilbud om opptak kreves det likeverdige ferdigheter og kunnskaper med søkere som får tilbud om opptak etter rangering på grunnlag av poengberegning.
-
-(2) I vurderingen skal fagskolen legge vekt på søkerens reelle kvalifikasjoner for studiet, herunder søkerens norskkunnskaper.
-
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
-
-### § 18. Rangering på grunnlag av opptaksprøve
-
-Søkere til fagskoleutdanninger som har opptaksprøve som spesielt opptakskrav, skal rangeres på grunnlag av [§ 14](forskrift/2019-07-11-1005/§14)–§ 17 og opptaksprøven. Fagskolen fastsetter hvor stor vekt opptaksprøven skal tillegges.
-
-> **Oppheves** ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
+> Opphevet ved forskrift [26 okt 2026 nr. 2162](forskrift/2026-10-26-2162) (i kraft 1 jan 2027).
 
 ## Kapittel 4. Politiattest ved opptak til fagskoleutdanning
 
