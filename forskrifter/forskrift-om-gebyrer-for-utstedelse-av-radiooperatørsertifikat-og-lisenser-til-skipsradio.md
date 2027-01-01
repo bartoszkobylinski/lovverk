@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2026-01-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "1de5261fab4fffc92eec63f794c12832b7c698bf3bad1250dd9eb3b9a272e61b"
+xml_hash: "89b27c177d4fe95fa9934a490ba0d5a6cc55158277e812b013bc531889a84d7d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -44,23 +44,27 @@ Gebyr for søknad om:
 
 | *Sertifikattype* | *Pris NOK* |
 | --- | --- |
-| ROC/GOC-sertifikat | 1059 |
-| Utstedelse av SRC/LRC-sertifikat | 706 |
-| Påtegning – ROC/GOC | 1059 |
-| Fornyelse – ROC/GOC | 1059 |
+| ROC/GOC-sertifikat | 1 091 |
+| Utstedelse av SRC/LRC-sertifikat | 728 |
+| Påtegning – ROC/GOC | 1 091 |
+| Fornyelse – ROC/GOC | 1 091 |
+
+> Endret ved forskrift [19 des 2026 nr. 3165](forskrift/2026-12-19-3165) (i kraft 1 jan 2027).
 
 ## § 4. Gebyrsatser for utstedelse av lisenser
 
-Årlig gebyr for lisens til skipsradio:
+Årlig lisensavgift for radioutstyr:
 
 | *Lisenstype* | *Pris NOK* |
 | --- | --- |
-| Grunnlisens VHF og AIS | 200 |
-| Utvidet lisens (A1, A2, A3 og A4) | 500 |
+| Grunnlisens VHF og AIS | 206 |
+| Utvidet lisens (A1, A2, A3 og A4) | 515 |
 
 Den som er registrert som innehaver av lisens 1. januar er ansvarlig for betaling av gebyr.
 
 Gebyret for en lisens er det samme uavhengig av når på året det søkes om lisens til skipsradio. Gebyr tilbakebetales ikke om radiolisensen avsluttes i løpet av året. Lisens må sies opp før 31. desember for å unngå gebyr for det neste året.
+
+> Endret ved forskrift [19 des 2026 nr. 3165](forskrift/2026-12-19-3165) (i kraft 1 jan 2027).
 
 ## § 5. Uteblitt betaling
 
