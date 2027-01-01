@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1996-02-05"
 last_change_in_force: "2026-03-29"
 last_updated: null
-xml_hash: "4e71ca14a38e7512e8bae777d3b267ec0afe01b2606075c47022e39e19282371"
+xml_hash: "cc8bf11b3cabf350c69012c361ce4b7450101453110221e74ae8f7ac18ed71d1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -732,7 +732,7 @@ Lasteskip med bruttotonnasje 500 eller mer som er registrert klasset i NIS og so
 
 Regning for gebyr omhandlet i dette kapittel utstedes når tjenesten er utført.
 
-> Endret ved [forskrifter 28 feb 2001 nr. 263](forskrift/2001-02-28-263), [7 mai 2002 nr. 673](forskrift/2002-05-07-673) (i kraft 27 mai 2002), [25 sep 2008 nr. 1041](forskrift/2008-09-25-1041), [20 des 2013 nr. 1712](forskrift/2013-12-20-1712) (i kraft 1 jan 2014), [29 sep 2017 nr. 1530](forskrift/2017-09-29-1530), [20 des 2018 nr. 2200](forskrift/2018-12-20-2200) (i kraft 1 jan 2019), [15 jan 2025 nr. 35](forskrift/2025-01-15-35) (i kraft 11 feb 2025), [3 juli 2025 nr. 1438](forskrift/2025-07-03-1438).
+> Endret ved [forskrifter 28 feb 2001 nr. 263](forskrift/2001-02-28-263), [7 mai 2002 nr. 673](forskrift/2002-05-07-673) (i kraft 27 mai 2002), [25 sep 2008 nr. 1041](forskrift/2008-09-25-1041), [20 des 2013 nr. 1712](forskrift/2013-12-20-1712) (i kraft 1 jan 2014), [29 sep 2017 nr. 1530](forskrift/2017-09-29-1530), [20 des 2018 nr. 2200](forskrift/2018-12-20-2200) (i kraft 1 jan 2019), [15 jan 2025 nr. 35](forskrift/2025-01-15-35) (i kraft 11 feb 2025), [3 juli 2025 nr. 1438](forskrift/2025-07-03-1438). **Endres** ved forskrift [19 des 2026 nr. 3294](forskrift/2026-12-19-3294) (i kraft 1 aug 2027).
 
 ### § 20. Utstedelse av gebyr – ansvar
 
@@ -783,7 +783,7 @@ Særskilte gebyr i samsvar med [forskrift om gebyr for tjenester som utføres av
 7. Timebasert arbeid i forbindelse med tilsyn og sertifisering av skip etter [forskrift 6. desember 2018 nr. 1813 om gjenvinning av skip og flyttbare innretninger](forskrift/2018-12-06-1813) (IHM-sertifikat, IIHM-sertifikat, RRC-sertifikat og IRRC-sertifikat).
 8. Utstedelse av sertifikat om forsikring eller annen sikkerhet for ansvar etter Vrakfjerningskonvensjonen 2007 (WRC-sertifikat).
 
-> Endret ved [forskrifter 28 feb 2001 nr. 263](forskrift/2001-02-28-263), [7 mai 2002 nr. 673](forskrift/2002-05-07-673) (i kraft 27 mai 2002), [27 aug 2008 nr. 957](forskrift/2008-08-27-957), [25 sep 2008 nr. 1041](forskrift/2008-09-25-1041), [11 feb 2011 nr. 139](forskrift/2011-02-11-139), [20 des 2013 nr. 1712](forskrift/2013-12-20-1712) (i kraft 1 jan 2014), [20 des 2016 nr. 1754](forskrift/2016-12-20-1754) (i kraft 1 jan 2017), [18 des 2017 nr. 2195](forskrift/2017-12-18-2195) (i kraft 1 jan 2018), [20 des 2018 nr. 2200](forskrift/2018-12-20-2200) (i kraft 1 jan 2019), [15 jan 2025 nr. 35](forskrift/2025-01-15-35) (i kraft 11 feb 2025), [3 juli 2025 nr. 1438](forskrift/2025-07-03-1438).
+> Endret ved [forskrifter 28 feb 2001 nr. 263](forskrift/2001-02-28-263), [7 mai 2002 nr. 673](forskrift/2002-05-07-673) (i kraft 27 mai 2002), [27 aug 2008 nr. 957](forskrift/2008-08-27-957), [25 sep 2008 nr. 1041](forskrift/2008-09-25-1041), [11 feb 2011 nr. 139](forskrift/2011-02-11-139), [20 des 2013 nr. 1712](forskrift/2013-12-20-1712) (i kraft 1 jan 2014), [20 des 2016 nr. 1754](forskrift/2016-12-20-1754) (i kraft 1 jan 2017), [18 des 2017 nr. 2195](forskrift/2017-12-18-2195) (i kraft 1 jan 2018), [20 des 2018 nr. 2200](forskrift/2018-12-20-2200) (i kraft 1 jan 2019), [15 jan 2025 nr. 35](forskrift/2025-01-15-35) (i kraft 11 feb 2025), [3 juli 2025 nr. 1438](forskrift/2025-07-03-1438). **Endres** ved forskrift [19 des 2026 nr. 3294](forskrift/2026-12-19-3294) (i kraft 1 aug 2027).
 
 ### § 25. Krengeprøve og besiktelse ved ombygging, besiktelse for særskilte tillatelser og besiktelser ved havari mv.
 
