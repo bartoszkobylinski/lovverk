@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2025-04-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "0eb6fec9a04ed3a965a2f15a8f39887c3b5b3aeeedde8c66b9db6af419a72eda"
+xml_hash: "5f2293c9b3a433431efd127616d5cf301562c2c0b6652adbf0670c64d667a3d4"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -31,6 +31,8 @@ Forskriften skal fremme utnyttelse av overskuddsvarme.
 ### § 2. Virkeområde
 
 Forskriften gjelder gjennomføring, godkjenning og oppfølging av kost-nytteanalyser ved planlegging av nye anlegg omfattet av [energiloven § 7-2 første ledd](lov/1990-06-29-50/§7-2/ledd/1). Forskriften gjelder også ved planlegging av omfattende oppgradering av anlegg som nevnt i [energiloven § 7-2 første ledd bokstav a](lov/1990-06-29-50/§7-2/ledd/1/bokstav/a), [b](lov/1990-06-29-50/§7-2/ledd/1/bokstav/b) og [d](lov/1990-06-29-50/§7-2/ledd/1/bokstav/d).
+
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
 
 ### § 3. Definisjoner
 
@@ -54,11 +56,15 @@ Med «høyeffektiv kraftvarmeproduksjon» menes kraftvarmeproduksjon der tilfør
 
 Med «omfattende oppgradering» menes en oppgradering hvor kostnadene er høyere enn 50 prosent av investeringskostnadene for et nytt sammenlignbart anlegg.
 
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
+
 ## Kapittel 2. Plikt til å gjennomføre kost-nytteanalyse
 
 ### § 4. Plikt til å gjennomføre kost-nytteanalyser
 
 For alle anlegg omfattet av [energiloven § 7-2 første ledd](lov/1990-06-29-50/§7-2/ledd/1), skal tiltakshaver senest før bygging settes i gang gjennomføre en kost-nytteanalyse av mulighetene for å utnytte overskuddsvarme. For anlegg omfattet av [energiloven § 7-2 første ledd første punktum bokstav a](lov/1990-06-29-50/§7-2/ledd/1/bokstav/a), [b](lov/1990-06-29-50/§7-2/ledd/1/bokstav/b) og [d](lov/1990-06-29-50/§7-2/ledd/1/bokstav/d), gjelder det samme ved omfattende oppgradering.
+
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
 
 ### § 5. Unntak fra plikten til å gjennomføre kost-nytteanalyser
 
@@ -75,6 +81,8 @@ Anlegg for forbrenning av avfall som omfattes av [forskrift 1. juni 2004 nr. 930
 
 Transformatorer med kapasitet mindre eller lik 1000 MVA og omformeranlegg med kapasitet under 250 MVA er unntatt plikten til å gjennomføre kost-nytteanalyser etter [energiloven § 7-2](lov/1990-06-29-50/§7-2).
 
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
+
 ### § 6. Fritak etter søknad
 
 Norges vassdrags- og energidirektorat kan i det enkelte tilfellet og etter begrunnet søknad ved enkeltvedtak frita følgende anlegg fra plikten til å gjennomføre en kost-nytteanalyse:
@@ -84,6 +92,8 @@ Norges vassdrags- og energidirektorat kan i det enkelte tilfellet og etter begru
 3. anlegg som skal plasseres i nærheten av en geologisk lagringslokalitet med godkjennelse etter [forskrift 5. desember 2014 nr. 1517 om lagring og transport av CO2 på sokkelen](forskrift/2014-12-05-1517).
 
 Fritak etter første ledd kan bare gis før byggingen eller oppgraderingen av anlegget settes i gang.
+
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
 
 ## Kapittel 3. Innhold og gjennomføring av kost-nytteanalyser
 
@@ -105,6 +115,8 @@ Kost-nytteanalysens oppsummeringsdel skal så langt det er relevant for det plan
 For fjernvarmenett og fjernkjølenett skal oppsummeringsdelen inneholde en beskrivelse av det planlagte anlegget, herunder temperaturen og formen på overskuddsvarmen (vann, damp, avgasser eller luft), selskapet, aktiviteten som utføres og geografisk plassering.
 
 Kost-nytteanalysens oppsummeringsdel skal inneholde en beskrivelse av gjennomføringen etter [§ 10](forskrift/2024-09-25-2263/§10) og eventuelle mottatte innspill.
+
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
 
 ### § 9. Kost-nytteanalysens analysedel
 
@@ -128,6 +140,8 @@ For anlegg med overskuddsvarme skal det gjøres en vurdering av om kraftproduksj
 
 Ved planleggingen av nye fjernvarmenett og nye fjernkjølenett skal sammenligningsalternativet ta hensyn til alle eksisterende og planlagte anlegg og datasenter med anvendbar overskuddsvarme som ligger eller vil ligge innen en avstand på 2 km i luftlinje fra rørnettet.
 
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
+
 ### § 10. Gjennomføring av kost-nytteanalysen
 
 Før kost-nytteanalysen ferdigstilles og sendes til godkjenning, skal lokale og regionale myndigheter, nettselskap og fjernvarmeselskap i nærheten og andre relevante næringsdrivende kontaktes skriftlig og gis mulighet til å komme med innspill med minst fire ukers frist.
@@ -137,6 +151,8 @@ Før kost-nytteanalysen ferdigstilles og sendes til godkjenning, skal lokale og 
 ### § 11. Innsending
 
 Kost-nytteanalyse som oppfyller kravene i [§§ 7](forskrift/2024-09-25-2263/§7), [8](forskrift/2024-09-25-2263/§8) og [9](forskrift/2024-09-25-2263/§9), sendes elektronisk til Norges vassdrags- og energidirektorat på den måten Norges vassdrags- og energidirektorat bestemmer.
+
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
 
 ### § 12. Godkjenning
 
@@ -148,9 +164,13 @@ Positiv kost-nytte foreligger der summen av neddiskonterte fordeler i den samfun
 
 Vilkår etter annet ledd kan også være at det skal legges til rette for fremtidig utnyttelse dersom dette gir mulighet for vesentlig framtidig positiv kost-nytte.
 
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
+
 ### § 13. Bruk av kost-nytteanalysen
 
 Norges vassdrags- og energidirektorat kan publisere opplysninger i kost-nytteanalysen som ikke er underlagt taushetsplikt. Norges vassdrags- og energidirektorat kan, uten hinder av taushetsplikt, dele kost-nytteanalysen med Enova SF og andre forvaltningsorgan som godkjenner eller gir tillatelser eller støtte i forbindelse med det aktuelle anlegget.
+
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
 
 ## Kapittel 5. Diverse bestemmelser
 
@@ -160,19 +180,27 @@ Norges vassdrags- og energidirektorat fører tilsyn med at bestemmelser gitt i e
 
 Foretak skal medvirke til gjennomføring av kontroll. Dette omfatter blant annet å fremskaffe dokumentasjon og opplysninger som er nødvendige for å gjennomføre kontroll.
 
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
+
 ### § 15. Pålegg
 
 Norges vassdrags- og energidirektorat kan gi de pålegg som er nødvendige for gjennomføring av bestemmelser gitt i eller i medhold av denne forskrift.
 
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
+
 ### § 16. Tvangsmulkt
 
 Ved overtredelse av [§§ 4](forskrift/2024-09-25-2263/§4) eller [10](forskrift/2024-09-25-2263/§10) eller [§ 12 første ledd annet punktum](forskrift/2024-09-25-2263/§12/ledd/1/setning/2) eller pålegg gitt i medhold av [§ 15](forskrift/2024-09-25-2263/§15), kan Norges vassdrags- og energidirektorat ilegge tvangsmulkt i medhold av [energiloven § 10-3](lov/1990-06-29-50/§10-3).
+
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
 
 ### § 17. Overtredelsesgebyr
 
 Ved overtredelse av [§§ 4](forskrift/2024-09-25-2263/§4) eller [10](forskrift/2024-09-25-2263/§10) eller [§ 12 første ledd annet punktum](forskrift/2024-09-25-2263/§12/ledd/1/setning/2) eller pålegg gitt i medhold av [§ 15](forskrift/2024-09-25-2263/§15), kan Norges vassdrags- og energidirektorat ilegge overtredelsesgebyr i medhold av [energiloven § 10-7](lov/1990-06-29-50/§10-7).
 
 Den øvre rammen for ileggelse av overtredelsesgebyr ved overtredelse av [energiloven §§ 7-2](lov/1990-06-29-50/§7-2), [7-3](lov/1990-06-29-50/§7-3) og [7-4](lov/1990-06-29-50/§7-4) og denne forskrift, er 5 ganger folketrygdens grunnbeløp.
+
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
 
 ### § 18. Administrativ inndragning av ulovlig utbytte
 
@@ -181,6 +209,8 @@ Ved overtredelse av bestemmelsene nevnt i [§ 17](forskrift/2024-09-25-2263/§17
 ### § 19. Dispensasjon
 
 Norges vassdrags- og energidirektorat kan i særlige tilfeller gi dispensasjon fra bestemmelsene i denne forskriften.
+
+> **Endres** ved forskrift [21 des 2026 nr. 3167](forskrift/2026-12-21-3167) (i kraft 1 juli 2027).
 
 ### § 20. Ikrafttredelse
 
