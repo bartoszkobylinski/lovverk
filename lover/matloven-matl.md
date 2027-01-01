@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2004-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-24"
-xml_hash: "df459842bb9db7e1db100a2a3c6727f29c24c67427addecf794cdcaaad814ca2"
+xml_hash: "801d8ee45f246786f5cb5e3c58d895ee8dd583ea65c3fe6824d8abe8d2154fd5"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -278,7 +278,17 @@ Kongen kan gi nærmere forskrifter om fastsettelse og beregning av tvangsmulkt.
 
 ### § 26 a. Overtredelsesgebyr
 
-> **Tilføyes** ved lov [20 juni 2025 nr. 75](lov/2025-06-20-75) (i kraft 1 jan 2027 iflg. [res. 20. juni 2025 nr. 1143](forskrift/2025-06-20-1143)).
+Tilsynsmyndigheten kan ilegge overtredelsesgebyr overfor virksomheter som forsettlig eller uaktsomt overtrer forskrifter gitt i medhold av [matloven § 10 tredje ledd](lov/2003-12-19-124/§10/ledd/3), dersom det er fastsatt i forskriften at overtredelse kan medføre slik sanksjon.
+
+Dersom den ansvarlige for overtredelsesgebyret er et foretak som inngår i et konsern, hefter foretakets morselskap og morselskapet i det konsernet selskapet er en del av, subsidiært for beløpet. Morselskapers betalingsforpliktelse er tvangsgrunnlag for utlegg.
+
+Kongen kan i forskrift fastsette hvilke hensyn det kan eller skal legges vekt på ved vurderingen av om overtredelsesgebyr skal ilegges.
+
+Kongen kan i forskrift gi bestemmelser om utmåling. Kongen kan gi forskrifter om betaling av overtredelsesgebyret, herunder betalingsfrister, om renter og om tilleggsgebyr dersom overtredelsesgebyret ikke blir betalt ved forfall.
+
+Tilsynsmyndighetens adgang til å ilegge overtredelsesgebyr foreldes etter 2 år. Fristen regnes fra tidspunktet overtredelsen fant sted. Fristen avbrytes ved at tilsynsmyndigheten gir forhåndsvarsel eller fatter vedtak om overtredelsesgebyr. Kongen kan gi nærmere bestemmelser i forskrift om foreldelse, herunder fravike bestemmelsene om foreldelsesfrist og fristavbrudd for særlige typer overtredelser.
+
+> Tilføyd ved lov [20 juni 2025 nr. 75](lov/2025-06-20-75) (i kraft 1 jan 2027 iflg. [res. 20. juni 2025 nr. 1143](forskrift/2025-06-20-1143)).
 
 ### § 27. Informasjon til allmennheten
 
