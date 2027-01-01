@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kommunal- og distriktsdepartementet"
 date_in_force: "2000-01-01"
-last_change_in_force: "2024-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-07-07"
-xml_hash: "af89fbf84a6ead856e5d03dbe719a9170d37ffb58efbe255e6392c60db076735"
+xml_hash: "e98fd2bf4a06167482a5e95ff12a052f769f89858185312ebe6ded1d6bf92949"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -309,9 +309,9 @@ Selskapet skal forvalte finansielle midler og gjeld på en måte som ikke inneb�
 
 ## § 23. Utlegg, arrest, konkurs m.v.
 
-Selskapets eiendeler kan ikke være gjenstand for utlegg eller arrest. Konkurs og gjeldsforhandling etter [lov av 8. juni 1984 nr. 58 om gjeldsforhandling og konkurs](lov/1984-06-08-58) kan ikke åpnes i selskapet.
+Selskapets eiendeler kan ikke være gjenstand for utlegg eller arrest. Konkurs og rekonstruksjonsforhandling kan ikke åpnes i selskapet.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ## § 24. Betalingsvansker
 
@@ -441,7 +441,7 @@ Når selskapets forpliktelser er betalt eller sikret etter forrige ledd, skal av
 
 Når avviklingsoppgjør er vedtatt og utbetaling av likvidasjonsoppgjør er foretatt, skal avviklingsstyret straks sende melding til Foretaksregisteret om at selskapet er avviklet.
 
-> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ## § 35. Sikrede midler
 
