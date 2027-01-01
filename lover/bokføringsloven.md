@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2005-01-01"
-last_change_in_force: "2021-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-10"
-xml_hash: "1b6cea8688a1cfc8b261a2238b758a151409d8eb1002bb7015c55b62270271ea"
+xml_hash: "c7285aa9cb6c8fb73bd0d380720d268efc1004c862fb2c1630a68984bf2650e1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -40,11 +40,15 @@ For bokføringspliktige etter annet ledd kan departementet i forskrift gjøre un
 
 > Endret ved [lover 29 juni 2007 nr. 65](lov/2007-06-29-65) (ikr. 1 jan 2008 iflg. [res. 7 des 2007 nr. 1370](forskrift/2007-12-07-1370)), [24 juni 2011 nr. 27](lov/2011-06-24-27) (ikr. 1 juli 2011), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)) som endret ved [lov 20 des 2016 nr. 120](lov/2016-12-20-120), [20 des 2019 nr. 96](lov/2019-12-20-96) (ikr. 1 jan 2020).
 
-## § 3. Pliktig regnskapsrapportering
+## § 3. Definisjoner
 
-Med pliktig regnskapsrapportering menes i denne loven årsregnskap og annen rapportering av historiske regnskapsopplysninger til eksterne parter, gitt i skriftlig form til fastsatt tidspunkt og med et forhåndsdefinert innhold, og som er fastsatt i eller med hjemmel i lov. Departementet fastsetter i forskrift hva som er pliktig regnskapsrapportering etter denne loven.
+I denne lov menes med
 
-> **Endres** ved lov [19 juni 2026 nr. 39](lov/2026-06-19-39) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1154](forskrift/2026-06-19-1154)).
+1. pliktig regnskapsrapportering: årsregnskap og annen rapportering av historiske regnskapsopplysninger til eksterne parter, gitt i skriftlig form til fastsatt tidspunkt og med et forhåndsdefinert innhold, og som er fastsatt i eller med hjemmel i lov. Departementet fastsetter i forskrift hva som er pliktig regnskapsrapportering etter denne loven.
+2. elektronisk regnskapssystem: programvare eller digitale tjenester som muliggjør produksjon av pliktig regnskapsrapportering, spesifikasjoner og automatisert behandling av elektronisk faktura, og som er innrettet slik at opplysningsplikten kan ivaretas.
+3. elektronisk faktura: et salgsdokument som kan utstedes, sendes og mottas i et strukturert, elektronisk format, som er egnet for automatisert behandling i regnskapssystemet.
+
+> Endret ved lov [19 juni 2026 nr. 39](lov/2026-06-19-39) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1154](forskrift/2026-06-19-1154)).
 
 ## § 3 a. Personalliste
 
@@ -129,11 +133,13 @@ Når opplysninger slettes, skal dette fremgå av dokumentasjonen eller spesifika
 
 Bokførte opplysninger skal være dokumentert. Dokumentasjonen skal utstedes med et korrekt og fullstendig innhold og vise de bokførte opplysningenes berettigelse. Dokumentasjonen skal ikke endres etter utstedelse. Dersom dokumentasjonen består av flere dokumenter, skal det være referanse fra primærdokumentet til øvrige dokumenter.
 
+Dokumentasjon for salg av varer og tjenester til andre bokføringspliktige skal utstedes i elektronisk fakturaformat, jf. [§ 3 nr. 3](lov/2004-11-19-73/§3/nummer/3). Dokumentasjon for kjøp av varer og tjenester fra andre bokføringspliktige skal tilsvarende mottas i elektronisk fakturaformat.
+
 Departementet kan i forskrift fastsette krav til dokumentasjon av elektroniske forsystem.
 
-Departementet kan i forskrift fastsette krav til dokumentasjonens format.
+Departementet kan i forskrift fastsette ytterligere krav til dokumentasjonens format og kan i forskrift eller enkeltvedtak gjøre unntak fra kravene i annet ledd om elektronisk fakturaformat.
 
-> Endret ved [lov 22 juni 2012 nr. 35](lov/2012-06-22-35) (ikr. 1 juli 2012 iflg. [res. 22 juni 2012 nr. 566](forskrift/2012-06-22-566)). **Endres** ved lov [19 juni 2026 nr. 39](lov/2026-06-19-39) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1154](forskrift/2026-06-19-1154)).
+> Endret ved [lover 22 juni 2012 nr. 35](lov/2012-06-22-35) (ikr. 1 juli 2012 iflg. [res. 22 juni 2012 nr. 566](forskrift/2012-06-22-566)), [19 juni 2026 nr. 39](lov/2026-06-19-39) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1154](forskrift/2026-06-19-1154)).
 
 ## § 10 a. Særlige regler om dokumentasjon av kontantsalg
 
@@ -143,15 +149,15 @@ Bokføringspliktige skal registrere og dokumentere kontantsalg ved bruk av kassa
 
 ## § 11. Dokumentasjon av balansen mv.
 
-Ved utarbeidelse av årsregnskap og næringsoppgave skal det foreligge dokumentasjon for alle balanseposter med mindre de er ubetydelige. Bestemmelsen gjelder tilsvarende for skattemessige verdier som ikke er dokumentert i øvrige skattemeldinger etter skatteforvaltningsloven.
+Ved utarbeidelse av årsregnskap og næringsspesifikasjon skal det foreligge dokumentasjon for alle balanseposter med mindre de er ubetydelige. Bestemmelsen gjelder tilsvarende for skattemessige verdier som ikke er dokumentert i øvrige skattemeldinger etter skatteforvaltningsloven.
 
 Departementet kan i forskrift fastsette nærmere regler om dokumentasjon av de enkelte balansepostene.
 
-> Endret ved [lov 22 juni 2012 nr. 35](lov/2012-06-22-35) (ikr. 1 juli 2012 iflg. [res. 22 juni 2012 nr. 566](forskrift/2012-06-22-566)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)). **Endres** ved lov [19 juni 2026 nr. 39](lov/2026-06-19-39) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1154](forskrift/2026-06-19-1154)).
+> Endret ved [lover 22 juni 2012 nr. 35](lov/2012-06-22-35) (ikr. 1 juli 2012 iflg. [res. 22 juni 2012 nr. 566](forskrift/2012-06-22-566)), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [19 juni 2026 nr. 39](lov/2026-06-19-39) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1154](forskrift/2026-06-19-1154)).
 
 ## § 12. Krav til språk
 
-Spesifikasjoner og dokumentasjon som nevnt i § 13 første ledd nr. 2 og 3, som er utarbeidet av den bokføringspliktige, skal være på norsk, svensk, dansk eller engelsk, med mindre departementet i forskrift eller ved enkeltvedtak bestemmer noe annet.
+Spesifikasjoner og dokumentasjon som nevnt i [§ 13](lov/2004-11-19-73/§13) første ledd nr. 2 og 3, som er utarbeidet av den bokføringspliktige, skal være på norsk, svensk, dansk eller engelsk, med mindre departementet i forskrift eller ved enkeltvedtak bestemmer noe annet.
 
 > Endret ved [lov 22 juni 2012 nr. 35](lov/2012-06-22-35) (ikr. 1 juli 2012 iflg. [res. 22 juni 2012 nr. 566](forskrift/2012-06-22-566)).
 
@@ -168,7 +174,7 @@ Som oppbevaringspliktig regnskapsmateriale regnes:
 7. utgående pakksedler eller tilsvarende dokumentasjon som følger varen eller sendes til kjøper på annen måte,
 8. prisoversikter som kreves utarbeidet ifølge lov eller forskrift.
 
-Regnskapsmateriale som nevnt i første ledd nr. 1 til 4 skal oppbevares i Norge i fem år etter regnskapsårets slutt. Regnskapsmateriale som nevnt i første ledd nr. 5 til 8 skal oppbevares i Norge i tre år og seks måneder etter regnskapsårets slutt. Originalt regnskapsmateriale kan erstattes ved overføring av regnskapsinformasjon til andre media hvis muligheten til å etterprøve pliktig regnskapsrapportering i regnskapsmaterialets oppbevaringstid ikke svekkes. Departementet kan i forskrift fastsette nærmere krav til oppbevaringsmedier.
+Regnskapsmateriale som nevnt i første ledd nr. 1 til 4 skal oppbevares i Norge i fem år etter regnskapsårets slutt. Regnskapsmateriale som nevnt i første ledd nr. 5 til 8 skal oppbevares i Norge i tre år og seks måneder etter regnskapsårets slutt. Originalt regnskapsmateriale kan erstattes ved overføring av regnskapsinformasjon til andre media hvis muligheten til å etterprøve pliktig regnskapsrapportering i regnskapsmaterialets oppbevaringstid ikke svekkes. Elektronisk faktura, jf. [§ 3 nr. 3](lov/2004-11-19-73/§3/nummer/3), skal likevel oppbevares i sitt opprinnelige format. Departementet kan i forskrift fastsette nærmere krav til oppbevaringsmedier.
 
 Oppbevaringspliktig regnskapsmateriale skal oppbevares ordnet og være betryggende sikret mot ødeleggelse, tap og endring. Regnskapsmaterialet skal kunne fremlegges for offentlig kontrollmyndighet i hele oppbevaringstiden i en form som muliggjør etterkontroll.
 
@@ -176,7 +182,7 @@ Regnskapsmaterialet skal være tilgjengelig i lesbar form og skal kunne skrives 
 
 Departementet kan i forskrift fastsette krav om lengre oppbevaringstid for nærmere angitte typer primærdokumentasjon enn det som følger av annet ledd når det finnes nødvendig av hensyn til pliktig regnskapsrapportering eller skatte- og avgiftskontroll. Departementet kan i forskrift eller ved enkeltvedtak gjøre unntak fra bestemmelsene i annet ledd om oppbevaringssted og oppbevaringstid.
 
-> Endret ved [lover 22 juni 2012 nr. 35](lov/2012-06-22-35) (ikr. 1 juli 2012 iflg. [res. 22 juni 2012 nr. 566](forskrift/2012-06-22-566), og med virkning for regnskapsår påbegynt etter 31 des 2012 iflg. [res. 7 sep 2012 nr. 864](forskrift/2012-09-07-864)), [13 des 2013 nr. 121](lov/2013-12-13-121) (ikr. 1 feb 2014 iflg. [res. 24 jan 2014 nr. 53](forskrift/2014-01-24-53)), [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)). **Endres** ved lov [19 juni 2026 nr. 39](lov/2026-06-19-39) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1154](forskrift/2026-06-19-1154)).
+> Endret ved [lover 22 juni 2012 nr. 35](lov/2012-06-22-35) (ikr. 1 juli 2012 iflg. [res. 22 juni 2012 nr. 566](forskrift/2012-06-22-566), og med virkning for regnskapsår påbegynt etter 31 des 2012 iflg. [res. 7 sep 2012 nr. 864](forskrift/2012-09-07-864)), [13 des 2013 nr. 121](lov/2013-12-13-121) (ikr. 1 feb 2014 iflg. [res. 24 jan 2014 nr. 53](forskrift/2014-01-24-53)), [20 nov 2020 nr. 128](lov/2020-11-20-128) (ikr. 1 jan 2021 iflg. [res. 20 nov 2020 nr. 2420](forskrift/2020-11-20-2420)), [19 juni 2026 nr. 39](lov/2026-06-19-39) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1154](forskrift/2026-06-19-1154)).
 
 ## § 13 b. Elektronisk tilgjengelighet
 
