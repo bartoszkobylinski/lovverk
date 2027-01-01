@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2015-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "558f10e4ff0bf518da05c0f78fb589e0f36c7d737fad57d3f7704d70fc4389b6"
+xml_hash: "896d00c331ce7bb843a2dff0af0ee15dae69ae7156a31eefe00557cf1ffa72e8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-09T17:42:05.674472+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -119,13 +119,13 @@ Fribeløpet til en person som mottar uføretrygd er 40 prosent av grunnbeløpet 
 
 > Tilføyd ved forskrift [26 juni 2026 nr. 1383](forskrift/2026-06-26-1383) (i kraft 1 juli 2026 med virkning fra 1 jan 2026).
 
-### § 3-7. Beregning av fribeløpet for et kalenderår
+### § 3-7. Beregning av bunnfradraget for et kalenderår
 
-Dersom fribeløpet til en person som mottar uføretrygd har endret seg i løpet av et kalenderår, utgjør fribeløpet for kalenderåret summen av fribeløpene for hver av årets kalendermåneder.
+Bunnfradraget for et kalenderår er summen av bunnfradragene for hver av årets kalendermåneder. Dersom personen bare hadde rett til uføretrygd deler av året, er det bare bunnfradraget i kalendermåneder personen hadde rett til uføretrygd som inngår i beregningen av bunnfradraget for kalenderåret.
 
-Fribeløpet for en kalendermåned er en tolvtedel av fribeløpet som gjaldt den aktuelle måneden uttrykt som en andel av grunnbeløpet som gjaldt den aktuelle måneden.
+Bunnfradraget for en kalendermåned er en tolvtedel av summen av inntekt etter uførhet og fribeløpet. I beregningen inngår inntekt etter uførhet som gjaldt den aktuelle måneden oppjustert etter grunnbeløpet som gjaldt den aktuelle måneden og fribeløpet som gjaldt den aktuelle måneden.
 
-> Tilføyd ved forskrift [26 juni 2026 nr. 1383](forskrift/2026-06-26-1383) (i kraft 1 juli 2026 med virkning fra 1 jan 2026). **Endres** ved forskrift [4 des 2026 nr. 2675](forskrift/2026-12-04-2675) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [26 juni 2026 nr. 1383](forskrift/2026-06-26-1383) (i kraft 1 juli 2026 med virkning fra 1 jan 2026), endret ved forskrift [4 des 2026 nr. 2675](forskrift/2026-12-04-2675) (i kraft 1 jan 2027).
 
 ## Kapittel 4. Etteroppgjør
 
