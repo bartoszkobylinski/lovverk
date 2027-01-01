@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Kultur- og likestillingsdepartementet"
 date_in_force: "1997-02-28"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-01-01"
-xml_hash: "10ab21e3baddc9a93ab6e26da29fbe5ab3047a2552707efa1b819329300dd0f2"
+xml_hash: "d71c8902e508aaf4359483551302cec8c0115b47cb4da5c52b286fbdb507c0ed"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -141,9 +141,9 @@ Kringkastingsrådet kan likevel vurdere ikke-medieetiske problemstillinger knytt
 
 > Tilføyd ved [forskrift 13 des 2019 nr. 1746](forskrift/2019-12-13-1746) (i kraft 1 jan 2020).
 
-## Kapittel 2 – Europeisk programmateriale i fjernsyn og beskyttelse av mindreårige seere mv.
+## Kapittel 2. – Europeisk programmateriale og investeringsplikt mv.
 
-> Endret ved [forskrift 21 sep 2001 nr. 1093](forskrift/2001-09-21-1093) (i kraft 1 okt 2001). **Endres** ved forskrift [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
+> Endret ved forskrifter [21 sep 2001 nr. 1093](forskrift/2001-09-21-1093) (i kraft 1 okt 2001), [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
 
 ### § 2-1. Europeisk programandel i fjernsyn
 
@@ -234,11 +234,39 @@ Medietilsynet skal rapportere til EFTAs overvåkingsorgan om tiltak som er iverk
 
 ### § 2-9. Rapportering om omsetning
 
-> **Tilføyes** ved forskrift [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
+Tilbydere av audiovisuelle bestillingstjenester som omfattes av investeringsplikten etter [kringkastingsloven § 2-22](lov/1992-12-04-127/§2-22), skal senest 1. september hvert år rapportere brutto omsetning eksklusiv merverdiavgift fra den audiovisuelle bestillingstjenesten i Norge for foregående kalenderår. Rapporten skal sendes digitalt til Medietilsynet på løsninger som tilsynet fastsetter. Det skal fremgå av rapporten hvilken audiovisuell bestillingstjeneste omsetningstallene gjelder.
+
+Følgende omsetning inngår ikke som del av beregningsgrunnlaget for investeringsplikten og skal ikke inngå i rapporten etter første ledd:
+
+1. omsetning knyttet til tilleggstjenester som består av sport og nyheter, som tilbydere tilbyr tilgang til særskilt mot ekstra vederlag i tillegg til et basisabonnement
+2. omsetning fra fjernsyn gjort tilgjengelig i den audiovisuelle bestillingstjenesten
+3. omsetning fra andre audiovisuelle bestillingstjenester som en tjenestetilbyder tilbyr i egen audiovisuell bestillingstjeneste.
+
+Rapporteringen av omsetning etter første ledd skal følges av en erklæring utstedt av godkjent statsautorisert revisor eller tilsvarende fra annen EØS-stat, som bekrefter at opplysningene er korrekte. Revisorerklæringen kan utferdiges på norsk eller engelsk.
+
+> Tilføyd ved forskrift [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
 
 ### § 2-10. Rapportering om investeringer mv.
 
-> **Tilføyes** ved forskrift [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
+Tilbydere av audiovisuelle bestillingstjenester som omfattes av investeringsplikten etter [kringkastingsloven § 2-22](lov/1992-12-04-127/§2-22), skal senest 1. september 2028 og deretter hvert år sende Medietilsynet en rapport over investeringer i norske audiovisuelle verk i det foregående kalenderåret.
+
+Rapporten skal sendes digitalt til Medietilsynet på løsninger som tilsynet fastsetter. Rapporten skal minst inneholde:
+
+1. identifikasjon av hvert norsk audiovisuelt verk det er investert i
+2. investert beløp per verk
+3. tidspunkt/periode for investeringen og investeringsform
+4. hvilken audiovisuell bestillingstjeneste investeringen gjelder
+5. erklæring utstedt av godkjent statsautorisert revisor eller tilsvarende fra annen EØS-stat, som bekrefter at opplysningene er korrekte. Revisorerklæringen kan utferdiges på norsk eller engelsk.
+
+Investeringer i produksjoner som ikke fullføres kan bli godkjent som investeringer. Investeringen godskrives året den regnskapsføres.
+
+Tilbyderen kan selv avgjøre om en investering skal godskrives i regnskapsåret der omkostningene til produksjonen bokføres, eller regnskapsåret når tilbyderen første gang gjør produksjonen tilgjengelig for brukerne av tjenesten.
+
+Dersom investeringsplikten ikke er oppfylt i et regnskapsår, kan Medietilsynet pålegge tilbyderen å foreta investeringer tilsvarende det manglende beløpet i påfølgende regnskapsår.
+
+Medietilsynet skal innen 19. desember 2027 og deretter hvert annet år rapportere til EFTAs overvåkningsorgan om gjennomføringen av [kringkastingsloven §§ 2-22](lov/1992-12-04-127/§2-22) og [2-23](lov/1992-12-04-127/§2-23) og tilhørende forskriftsbestemmelser.
+
+> Tilføyd ved forskrift [27 nov 2026 nr. 2523](forskrift/2026-11-27-2523) (i kraft 1 jan 2027).
 
 ## Kapittel 2A – Universell utforming av bildeprogrammer
 
@@ -767,13 +795,13 @@ Dersom tjenesten kan innlemmes i allmennkringkastingsoppdraget skal avgjørelsen
 
 ### § 7-1. Konsesjon til drift av lokalkringkasting
 
-Medietilsynet gir konsesjon til drift av lokalkringkasting.
+Medietilsynet gir konsesjon til drift av lokalkringkasting. Medietilsynet kan sette vilkår for konsesjon.
 
 Konsesjon til lokalkringkasting kan ikke overføres uten godkjenning fra Medietilsynet. Det samme gjelder erverv av aksjer eller andeler som gir kontroll over foretak, forening eller annen sammenslutning som har konsesjon til lokalkringkasting.
 
-Analoge lokalradiokonsesjoner i konsesjonsområdene 02-03, 02-04, 02-05, 03-01, 03-02, 06-05, 11-03, 11-04, 12-05, 12-08 og 15-03 kan ikke overføres i forlengelsesperioden 1. januar 2022 til og med 31. desember 2026.
+Analoge lokalradiokonsesjoner i konsesjonsområdene 02-03, 02-04, 02-05, 03-01, 03-02, 06-05, 11-03, 11-04, 12-05, 12-08 og 15-03 kan ikke overføres i forlengelsesperioden 1. januar 2027 til og med 31. desember 2031.
 
-> Endret ved forskrifter [20 nov 1998 nr. 1068](forskrift/1998-11-20-1068), [4 juni 2004 nr. 827](forskrift/2004-06-04-827) (i kraft 1 juli 2004), [18 feb 2005 nr. 150](forskrift/2005-02-18-150), [11 april 2008 nr. 354](forskrift/2008-04-11-354) (i kraft 1 mai 2008), [26 nov 2021 nr. 3292](forskrift/2021-11-26-3292) (i kraft 1 jan 2022). **Endres** ved forskrift [14 des 2026 nr. 2792](forskrift/2026-12-14-2792) (i kraft 1 jan 2027).
+> Endret ved forskrifter [20 nov 1998 nr. 1068](forskrift/1998-11-20-1068), [4 juni 2004 nr. 827](forskrift/2004-06-04-827) (i kraft 1 juli 2004), [18 feb 2005 nr. 150](forskrift/2005-02-18-150), [11 april 2008 nr. 354](forskrift/2008-04-11-354) (i kraft 1 mai 2008), [26 nov 2021 nr. 3292](forskrift/2021-11-26-3292) (i kraft 1 jan 2022), [14 des 2026 nr. 2792](forskrift/2026-12-14-2792) (i kraft 1 jan 2027).
 
 ### § 7-2. (Opphevet)
 
@@ -795,9 +823,9 @@ Ved behandling av søknader kan det også legges vekt på om søkeren har overho
 
 ### § 7-4. Søknad om konsesjon til drift av analog lokalkringkasting
 
-Medietilsynet behandler nye søknader om konsesjon til analog lokalkringkasting i områder der det ikke er tildelt konsesjon fra før, og på sendernett der det er ledig sendetid. Søknader skjer på digitalt skjema. I forlengelsesperioden 1. januar 2022 til og med 31. desember 2026 kan det ikke tildeles nye analoge lokalradiokonsesjoner i konsesjonsområdene nevnt i [§ 7-1](forskrift/1997-02-28-153/§7-1) tredje ledd.
+Medietilsynet behandler nye søknader om konsesjon til analog lokalkringkasting i områder der det ikke er tildelt konsesjon fra før, og på sendernett der det er ledig sendetid. Søknader skjer på digitalt skjema. I forlengelsesperioden 1. januar 2027 til og med 31. desember 2031 kan det ikke tildeles nye analoge lokalradiokonsesjoner i konsesjonsområdene nevnt i [§ 7-1 tredje ledd](forskrift/1997-02-28-153/§7-1/ledd/3). I disse konsesjonsområdene kan det likevel tildeles ny senderanleggskonsesjon etter [§ 1-5](forskrift/1997-02-28-153/§1-5) i forlengelsesperioden 1. januar 2027 til og med 31. desember 2031 dersom en annen aktør enn innehaveren av den eksisterende senderanleggskonsesjonen er tildelt frekvenstillatelse etter [ekomloven](lov/2024-12-13-76) for det aktuelle sendernettet for samme periode.
 
-I forlengelsesperioden 1. januar 2022 til og med 31. desember 2026 kan Medietilsynet direktetildele konsesjon til søkeren der det kun foreligger én søknad. Ved overskuddsetterspørsel avgjøres tildelingen ved loddtrekning.
+I forlengelsesperioden 1. januar 2027 til og med 31. desember 2031 kan Medietilsynet direktetildele konsesjon til søkeren der det kun foreligger én søknad. Ved overskuddsetterspørsel avgjøres tildelingen ved loddtrekning.
 
 Medietilsynet fastsetter fordelingen på sendernett som en del av vedtak om konsesjonstildeling.
 
@@ -805,7 +833,7 @@ Det kan i særlige tilfeller gis korttidskonsesjoner for lokalradiosendinger til
 
 Medietilsynet gir forskrift om konsesjonsområder for lokalradio.
 
-> Endret ved forskrifter [20 nov 1998 nr. 1068](forskrift/1998-11-20-1068), [4 juni 2004 nr. 827](forskrift/2004-06-04-827) (i kraft 1 juli 2004), [18 feb 2005 nr. 150](forskrift/2005-02-18-150), [11 april 2008 nr. 354](forskrift/2008-04-11-354) (i kraft 1 mai 2008), [28 okt 2016 nr. 1257](forskrift/2016-10-28-1257) (i kraft 1 jan 2017), [26 nov 2021 nr. 3292](forskrift/2021-11-26-3292) (i kraft 1 jan 2022). **Endres** ved forskrift [14 des 2026 nr. 2792](forskrift/2026-12-14-2792) (i kraft 1 jan 2027).
+> Endret ved forskrifter [20 nov 1998 nr. 1068](forskrift/1998-11-20-1068), [4 juni 2004 nr. 827](forskrift/2004-06-04-827) (i kraft 1 juli 2004), [18 feb 2005 nr. 150](forskrift/2005-02-18-150), [11 april 2008 nr. 354](forskrift/2008-04-11-354) (i kraft 1 mai 2008), [28 okt 2016 nr. 1257](forskrift/2016-10-28-1257) (i kraft 1 jan 2017), [26 nov 2021 nr. 3292](forskrift/2021-11-26-3292) (i kraft 1 jan 2022), [14 des 2026 nr. 2792](forskrift/2026-12-14-2792) (i kraft 1 jan 2027).
 
 ### § 7-5. (Opphevet)
 
