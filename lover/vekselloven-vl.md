@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1932-11-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-12"
-xml_hash: "89649c70cefebfb610f6c11a71b11c65226afe9acfa24de49bb1137a45d106ba"
+xml_hash: "0abe2cc063892fb1839921dfb1ee7edef8496e88651b239e5ea9c5e6a12c8e54"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -345,10 +345,10 @@ Når forfallstid er inne, kan vekselinnehaveren, dersom vekslen ikke er blitt be
 Samme rett har vekselinnehaveren allerede før forfallstid:
 
 1. hvis aksept helt eller delvis er nektet;
-2. hvis trassaten, hva enten han har akseptert eller ikke, er kommet under konkurs eller har åpnet gjeldsforhandling etter loven, eller det ved tvangsforretning hos ham er funnet at han mangler midler til å betale sin gjeld, eller han har innstilt sine betalinger; eller
-3. hvis trassenten i tilfelle hvor han har forbudt vekslens forevisning til aksept, er kommet under konkurs eller har åpnet gjeldsforhandling etter loven.
+2. hvis trassaten, hva enten han har akseptert eller ikke, er kommet under konkurs eller har åpnet rekonstruksjonsforhandling etter loven, eller det ved tvangsforretning hos ham er funnet at han mangler midler til å betale sin gjeld, eller han har innstilt sine betalinger; eller
+3. hvis trassenten i tilfelle hvor han har forbudt vekslens forevisning til aksept, er kommet under konkurs eller har åpnet rekonstruksjonsforhandling etter loven.
 
-> Endret ved [lover 8 juni 1984 nr. 60](lov/1984-06-08-60), [20 juni 2003 nr. 45](lov/2003-06-20-45) (ikr. 1 juli 2003 iflg. [res. 20 juni 2003 nr. 712](forskrift/2003-06-20-712)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [8 juni 1984 nr. 60](lov/1984-06-08-60), [20 juni 2003 nr. 45](lov/2003-06-20-45) (ikr. 1 juli 2003 iflg. [res. 20 juni 2003 nr. 712](forskrift/2003-06-20-712)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 44
 
@@ -362,9 +362,9 @@ Protest for manglende aksept fritar for forevisning til betaling og for protest 
 
 Hvis det ved tvangsforretning hos trassaten er funnet at han mangler midler til betaling av gjeld, eller han har innstilt sine betalinger kan vekselinnehaveren ikke søke regress før han har forevist vekslen for trassaten til betaling og opptatt protest.
 
-Hvis trassaten er kommet under konkurs eller har åpnet gjeldsforhandling etter loven, er det for iverksettelse av regress tilstrekkelig at vekselinnehaveren legger frem rettens bevitnelse for at konkurs eller gjeldsforhandling er åpnet. Det samme gjelder hvis en trassent, som har forbudt vekselens forevisning til aksept, er kommet under konkurs eller har åpnet gjeldsforhandling etter loven.
+Hvis trassaten er kommet under konkurs eller har åpnet rekonstruksjonsforhandling etter loven, er det for iverksettelse av regress tilstrekkelig at vekselinnehaveren legger frem rettens bevitnelse for at konkurs eller rekonstruksjonsforhandling er åpnet. Det samme gjelder hvis en trassent, som har forbudt vekselens forevisning til aksept, er kommet under konkurs eller har åpnet rekonstruksjonsforhandling etter loven.
 
-> Endret ved [lov 8 juni 1984 nr. 60](lov/1984-06-08-60). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved [lover 8 juni 1984 nr. 60](lov/1984-06-08-60), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 45
 
@@ -621,7 +621,7 @@ Har avbrytelsen av foreldelse funnet sted, uten at vekselsøksmålet bringes til
 
 Hvis avbrytelse av foreldelse hindres av nogen sådan omstendighet som omhandles i [§ 54](lov/1932-05-27-2/§54), inntrer foreldelsen ikke i noget tilfelle før en måned efter hindringens ophør.
 
-> Endret ved [lover 14 feb 1969 nr. 9](lov/1969-02-14-9), [8 juni 1984 nr. 60](lov/1984-06-08-60), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lover 26 jan 2007 nr. 3](lov/2007-01-26-3) og [21 des 2007 nr. 127](lov/2007-12-21-127), [20 juni 2008 nr. 46](lov/2008-06-20-46).
+> Endret ved [lover 14 feb 1969 nr. 9](lov/1969-02-14-9), [8 juni 1984 nr. 60](lov/1984-06-08-60), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lover 26 jan 2007 nr. 3](lov/2007-01-26-3) og [21 des 2007 nr. 127](lov/2007-12-21-127)), [20 juni 2008 nr. 46](lov/2008-06-20-46).
 
 ### Kapitel XII. Almindelige bestemmelser.
 
@@ -760,7 +760,7 @@ Dersom det er nødvendig for at protesten skal kunne opptas i tide, kan namsfogd
 
 Tilkalling av vitne er ikke nødvendig.
 
-> Endret ved lover 21 juni 1963 nr. 7, 18 juni 1965 nr. 3, [25 juni 2004 nr. 53](lov/2004-06-25-53) (ikr. 1 jan 2006 iflg. [res. 19 aug 2005 nr. 901](forskrift/2005-08-19-901)) som endret ved [lov 17 juni 2005 nr. 84](lov/2005-06-17-84), [11 mai 2017 nr. 26](lov/2017-05-11-26) (ikr. 1 juni 2017 iflg. [res. 11 mai 2017 nr. 563](forskrift/2017-05-11-563)), [19 juni 2026 nr. 45](lov/2026-06-19-45) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](forskrift/2026-06-19-1146)).
+> Endret ved lover 21 juni 1963 nr. 7, 18 juni 1965 nr. 3, [25 juni 2004 nr. 53](lov/2004-06-25-53) (ikr. 1 jan 2006 iflg. [res. 19 aug 2005 nr. 901](forskrift/2005-08-19-901), endring endret ved [lov 17 juni 2005 nr. 84](lov/2005-06-17-84)), [11 mai 2017 nr. 26](lov/2017-05-11-26) (ikr. 1 juni 2017 iflg. [res. 11 mai 2017 nr. 563](forskrift/2017-05-11-563)), [19 juni 2026 nr. 45](lov/2026-06-19-45) (i kraft 1 juli 2026 iflg. [res. 19 juni 2026 nr. 1146](forskrift/2026-06-19-1146)).
 
 ### § 88
 
