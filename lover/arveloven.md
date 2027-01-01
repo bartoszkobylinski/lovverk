@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2021-01-01"
-last_change_in_force: "2023-10-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-07-02"
-xml_hash: "5a2e0cfd1eed5f5c76a4cad8b31f58c31d0915adaf15cb3ce074539b6ed57ee8"
+xml_hash: "02d6d5ac3aaacb2236b67c81447dbde5d5b519599b62acdb0f9e2f0ed8ee33ff"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -883,14 +883,14 @@ Proklamaet har ikke betydning for krav som bygger på eiendomsrett. Proklamaet h
 Samme virkning som å melde krav har det:
 
 1. at arvingene erkjenner kravets riktighet overfor kreditor, bostyreren eller tingretten
-2. at kravet er blitt meldt under gjeldsforhandling eller konkurs i skyldnerens bo hvis dødsfallet fant sted før gjeldsforhandlingen eller konkursen ble avsluttet
+2. at kravet er blitt meldt under rekonstruksjonsforhandling eller konkurs i skyldnerens bo hvis dødsfallet fant sted før rekonstruksjonsforhandlingen eller konkursen ble avsluttet
 3. at sak er anlagt mot arvingene.
 
 I tilfelle som nevnt i første ledd bokstav c gjelder [foreldelsesloven § 15](lov/1979-05-18-18/§15) nr. 2 og [§ 22](lov/1979-05-18-18/§22) nr. 1 tilsvarende.
 
 Saksanlegg overfor en enkelt av arvingene avbryter ikke fristen for de andre. Den saksøkte kan likevel holde sitt regresskrav åpent hvis han eller hun innen en måned etter utløpet av proklamafristen melder kravet på foreskrevet måte.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### III. Arvingenes rett til å overta eiendeler på skiftet. Verdsettelse og oppgjør
 
@@ -1427,7 +1427,7 @@ En tvist behandles heller ikke som skiftetvist hvis den før det ble åpnet offe
 
 Med de begrensninger som følger av annet og tredje ledd, bestemmer retten saksforberedelsen frem til skiftetvisten er avgjort, herunder om skiftetvisten skal behandles skriftlig eller helt eller delvis muntlig.
 
-Tvisteloven første, annen, fjerde, femte og sjette del og § 9-6 gjelder tilsvarende for skiftetvister så langt de passer. [Tvisteloven kapittel 5](lov/2005-06-17-90/kap5) og [6](lov/2005-06-17-90/kap6) og [kapittel 16](lov/2005-06-17-90/kap16) avsnitt III og [§§ 13-7](lov/2005-06-17-90/§13-7) og [13-8](lov/2005-06-17-90/§13-8) gjelder likevel ikke. Retten kan uten hensyn til første og annet punktum ved behov anvende [tvisteloven § 9-10](lov/2005-06-17-90/§9-10), [§ 9-16](lov/2005-06-17-90/§9-16), [§ 16-6](lov/2005-06-17-90/§16-6) tredje ledd og [§ 16-7](lov/2005-06-17-90/§16-7) annet til fjerde ledd.
+[Tvisteloven](lov/2005-06-17-90) første, annen, fjerde, femte og sjette del og [§ 9-6](lov/2005-06-17-90/§9-6) gjelder tilsvarende for skiftetvister så langt de passer. [Tvisteloven kapittel 5](lov/2005-06-17-90/kap5) og [6](lov/2005-06-17-90/kap6) og [kapittel 16](lov/2005-06-17-90/kap16) avsnitt III og [§§ 13-7](lov/2005-06-17-90/§13-7) og [13-8](lov/2005-06-17-90/§13-8) gjelder likevel ikke. Retten kan uten hensyn til første og annet punktum ved behov anvende [tvisteloven § 9-10](lov/2005-06-17-90/§9-10), [§ 9-16](lov/2005-06-17-90/§9-16), [§ 16-6](lov/2005-06-17-90/§16-6) tredje ledd og [§ 16-7](lov/2005-06-17-90/§16-7) annet til fjerde ledd.
 
 Før retten avsier dom skal partene gis anledning til å uttale seg muntlig eller skriftlig.
 
@@ -1497,17 +1497,17 @@ Etter at proklamafristen er utløpt, men før booppgjøret er fastsatt, kan arvi
 
 Reglene i første ledd gjelder tilsvarende for en ektefelle eller samboer, hvis ektefellen eller samboeren har hatt rett til å sitte i uskifte og sender melding til tingretten om at han eller hun vil benytte sin rett under forutsetning av at akkord blir brakt i stand. Retten utsteder i så fall uskifteattest etter [§ 97](lov/2019-06-14-21/§97) når stadfestelseskjennelsen er rettskraftig.
 
-Akkordforslaget må være i samsvar med [konkursloven § 30](lov/1984-06-08-58/§30), og det skal fremsettes skriftlig overfor tingretten. Finner retten at det er utsikt til at forslaget kan bli vedtatt og stadfestet, skal den sende det til alle kjente kreditorer vedlagt en uttalelse om hvorvidt den anbefaler at det vedtas. Retten skal også uttale seg om sin vurdering av utsikten til og sikkerheten for at forslaget vil bli oppfylt fra arvingenes eller ektefellens eller samboerens side.
+Akkordforslaget må være i samsvar med [konkursloven § 123 annet](lov/1984-06-08-58/§123/ledd/2) til [sjette ledd](lov/1984-06-08-58/§123/ledd/6), og det skal fremsettes skriftlig overfor tingretten. Finner retten at det er utsikt til at forslaget kan bli vedtatt og stadfestet, skal den sende det til alle kjente kreditorer vedlagt en uttalelse om hvorvidt den anbefaler at det vedtas. Retten skal også uttale seg om sin vurdering av utsikten til og sikkerheten for at forslaget vil bli oppfylt fra arvingenes eller ektefellens eller samboerens side.
 
-Reglene i [konkursloven § 18](lov/1984-06-08-58/§18) og [§§ 39](lov/1984-06-08-58/§39) til [44](lov/1984-06-08-58/§44) gjelder tilsvarende, likevel slik at retten trer i stedet for gjeldsnemnda. Retten kan gjøre unntak fra møteplikten etter [konkursloven § 39](lov/1984-06-08-58/§39).
+Reglene i [konkursloven § 126 annet ledd](lov/1984-06-08-58/§126/ledd/2) og [§§ 124](lov/1984-06-08-58/§124), [124 a](lov/1984-06-08-58/§124a) og [124 b](lov/1984-06-08-58/§124b) gjelder tilsvarende, likevel slik at retten trer i stedet for bostyret og bostyreren.
 
-Etter avstemningen avgjør retten ved kjennelse om akkorden skal stadfestes. Hvis boets kontantbeholdning ikke er tilstrekkelig til å dekke massekrav og fortrinnsberettigede krav, kan akkorden stadfestes bare hvis det stilles betryggende sikkerhet for at det manglende beløpet vil bli innbetalt i tilfelle av stadfestelse. For øvrig gjelder [konkursloven § 38](lov/1984-06-08-58/§38), [§§ 47](lov/1984-06-08-58/§47) til [51](lov/1984-06-08-58/§51), [§ 54](lov/1984-06-08-58/§54) og [§ 55](lov/1984-06-08-58/§55) tilsvarende.
+Etter avstemningen avgjør retten ved kjennelse om akkorden skal stadfestes. Hvis boets kontantbeholdning ikke er tilstrekkelig til å dekke massekrav og fortrinnsberettigede krav, kan akkorden stadfestes bare hvis det stilles betryggende sikkerhet for at det manglende beløpet vil bli innbetalt i tilfelle av stadfestelse. For øvrig gjelder [konkursloven § 124 c](lov/1984-06-08-58/§124c) tilsvarende.
 
 Blir akkorden stadfestet, skal skiftebehandlingen innstilles samtidig. Kunngjøring om at akkorden er blitt stadfestet og skiftebehandlingen innstilt, skal sendes til alle kjente kreditorer.
 
-Når kjennelsen om stadfestelse er rettskraftig, skal retten dekke massekravene og de fortrinnsberettigede kravene, eller sette inn i bank nødvendige beløp til dekning av omtvistede krav, jf. [konkursloven § 47](lov/1984-06-08-58/§47) annet ledd.
+Når kjennelsen om stadfestelse er rettskraftig, skal retten dekke massekravene og de fortrinnsberettigede kravene, eller sette inn i bank nødvendige beløp til dekning av omtvistede krav, jf. [konkursloven § 40 første ledd](lov/1984-06-08-58/§40/ledd/1), jf. [§ 124 c tredje ledd](lov/1984-06-08-58/§124/ledd/3).
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ## Fjerde del. Avsluttende bestemmelser
 
