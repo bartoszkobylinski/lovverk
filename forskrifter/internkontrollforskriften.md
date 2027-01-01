@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "1997-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2014-12-05"
-xml_hash: "aae5f626306b8beaed95b5abe3f254b2b830ce3a3bd18699cb7efa83d58bd4bb"
+xml_hash: "b47ab6fdae14402ead0037ac06b606c59a5a6bf2ea13b6b03a0043fffa975fcf"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -47,8 +47,9 @@ Forskriften gjelder for virksomhet som omfattes av
 - arbeidsmiljøloven ([lov 17. juni 2005 nr. 62](lov/2005-06-17-62))
 - forurensningsloven, dersom virksomheten sysselsetter arbeidstaker ([lov 13. mars 1981 nr. 6](lov/1981-03-13-6))
 - genteknologiloven ([lov 2. april 1993 nr. 38](lov/1993-04-02-38))
-- strålevernloven ([lov av 12. mai 2000 nr. 36](lov/2000-05-12-36)).
-- brann- og eksplosjonsvernloven ([lov 14. juni 2002 nr. 20](lov/2002-06-14-20)).
+- strålevernloven ([lov av 12. mai 2000 nr. 36](lov/2000-05-12-36))
+- brann- og eksplosjonsvernloven ([lov 14. juni 2002 nr. 20](lov/2002-06-14-20))
+- atomenergiloven ([lov 12. mai 1972 nr. 28](lov/1972-05-12-28)).
 
 Denne forskrift kommer ikke til anvendelse på
 
@@ -56,7 +57,7 @@ Denne forskrift kommer ikke til anvendelse på
 - virksomhet som nevnt i [arbeidsmiljøloven § 1-3](lov/2005-06-17-62/§1-3)
 - landanlegg i petroleumsvirksomheten som nevnt i [forskrift 12. februar 2010 nr. 158](forskrift/2010-02-12-158) om helse, miljø og sikkerhet i petroleumsvirksomheten og på enkelte landanlegg ([rammeforskriften) § 6](forskrift/2010-02-12-158/§6), med unntak av aktiviteter som faller inn under [sivilbeskyttelsesloven § 23](lov/2010-06-25-45/§23).
 
-> Endret ved [forskrifter 17 des 1999 nr. 1352](forskrift/1999-12-17-1352) (i kraft 1 jan 2000), [19 des 2003 nr. 1599](forskrift/2003-12-19-1599) (i kraft 1 jan 2004), [28 jan 2005 nr. 51](forskrift/2005-01-28-51) (i kraft 1 feb 2005), [12 feb 2010 nr. 159](forskrift/2010-02-12-159) (i kraft 1 jan 2011), [2 des 2011 nr. 1148](forskrift/2011-12-02-1148), [6 juni 2025 nr. 941](forskrift/2025-06-06-941) (i kraft 1 jan 2026). **Endres** ved forskrift [11 des 2026 nr. 2732](forskrift/2026-12-11-2732) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 17 des 1999 nr. 1352](forskrift/1999-12-17-1352) (i kraft 1 jan 2000), [19 des 2003 nr. 1599](forskrift/2003-12-19-1599) (i kraft 1 jan 2004), [28 jan 2005 nr. 51](forskrift/2005-01-28-51) (i kraft 1 feb 2005), [12 feb 2010 nr. 159](forskrift/2010-02-12-159) (i kraft 1 jan 2011), [2 des 2011 nr. 1148](forskrift/2011-12-02-1148), [6 juni 2025 nr. 941](forskrift/2025-06-06-941) (i kraft 1 jan 2026), [11 des 2026 nr. 2732](forskrift/2026-12-11-2732) (i kraft 1 jan 2027).
 
 ## § 3. Definisjoner
 
@@ -135,7 +136,7 @@ Forskriften gjelder for virksomheter som er omfattet av de lover som nevnes i pa
 
 For at forskriften skal gjelde på forurensningslovens område, er det et vilkår at virksomheten sysselsetter arbeidstaker. Det samme gjelder som hovedregel på arbeidsmiljølovens område. Dette betyr bl.a. at enmannsbedrifter ikke direkte er pålagt krav om internkontroll for etterlevelse av forurensningsloven eller forskrift med hjemmel i arbeidsmiljøloven. Slike virksomheter kan imidlertid bli omfattet av et samordnet IK-system i tilfeller hvor de utfører arbeid sammen med andre virksomheter på samme arbeidsplass, jf. forskriften [§ 6](forskrift/1996-12-06-1127/§6).
 
-På strålevernlovens, el-tilsynslovens, brann- og eksplosjonsvernslovens, produktkontrollovens og genteknologilovens område er ikke forskriftens anvendelse avhengig av om virksomheten sysselsetter arbeidstakere eller ikke. Dette er på bakgrunn av formålet med den enkelte lov. Enhver virksomhet, også enmannsbedrifter, som kommer inn under regelverket innenfor disse lovene er således omfattet av internkontrollforskriften med mindre det blir slått direkte fast at den ikke skal gjelde.
+På atomenergilovens, strålevernlovens, el-tilsynslovens, brann- og eksplosjonsvernslovens, produktkontrollovens og genteknologilovens område er ikke forskriftens anvendelse avhengig av om virksomheten sysselsetter arbeidstakere eller ikke. Dette er på bakgrunn av formålet med den enkelte lov. Enhver virksomhet, også enmannsbedrifter, som kommer inn under regelverket innenfor disse lovene er således omfattet av internkontrollforskriften med mindre det blir slått direkte fast at den ikke skal gjelde.
 
 Internkontrollforskriften kommer ikke til anvendelse for byggherren og gjennomføring av pålagte plikter etter byggherreforskriften. I de tilfeller byggherren er arbeidsgiver og utfører arbeid med egne arbeidstakere på bygge- eller anleggsplassen, vil internkontrollforskriften gjelde for ivaretakelse av helse, miljø og sikkerhet for arbeidstakerne. I forhold til lov om produktkontroll gjelder forskriften for virksomhet som tilvirker, bearbeider, importerer, omsetter, bruker eller på annen måte behandler et produkt, og virksomhet som tilbyr en forbrukertjeneste. Virksomhet som tilbyr bruk av produkter eller tjenester, omfattes uavhengig av om det tas betaling eller ikke. Når kommuner f.eks. tilbyr bruk av ballmål, lekeplassutstyr osv., er de underlagt forskriften.
 
@@ -156,7 +157,8 @@ Hvem som er «ansvarlig» for virksomheten vil avhenge av de ulike lover som for
 - brann- og eksplosjonsvernloven; virksomheter
 - lov om tilsyn med elektriske anlegg og elektrisk utstyr; eier og bruker av elektriske anlegg og elektrisk utstyr, produsenter av, samt importører og andre omsetningsledd for elektrisk utstyr, elektroinstallatører o.l.
 - genteknologiloven; virksomhetens ledelse slik den framgår av virksomhetens organisasjon eller selskapsstruktur
-- strålevernloven; virksomhetens ledelse slik den framgår av virksomhetens organisasjon eller selskapsstruktur.
+- strålevernloven; virksomhetens ledelse slik den framgår av virksomhetens organisasjon eller selskapsstruktur
+- Atomenergiloven; virksomhetens ledelse slik den framgår av virksomhetens organisasjon eller selskapsstruktur.
 
 I [§ 4](forskrift/1996-12-06-1127/§4) første ledd ligger også at den som er ansvarlig har plikt til å sørge for at internkontrollen blir overvåket og gjennomgått for å sikre at den fungerer som forutsatt. I dette ligger en plikt til at internkontrollen vurderes kontinuerlig slik at mangler kan fanges opp. Innbakt i plikten ligger også at det med jevne mellomrom foretas en fullstendig gjennomgang, dvs. en revisjon av hele det systematiske arbeidet jf. [§ 5](forskrift/1996-12-06-1127/§5) annet ledd nr. 8.
 
@@ -214,7 +216,7 @@ Bestemmelsen fastslår hvem som skal forestå tilsynet med forskriften. Følgend
 - Næringslivets sikkerhetsorganisasjon (sivilbeskyttelsesloven, industrivern)
 - Sjøfartsdirektoratet (forskrift om fritidsfartøy hjemlet i produktkontrolloven)
 - Helsedirektoratet (genteknologiloven; innesluttet bruk av genmodifiserte organismer).
-- Statens strålevern (strålevernloven, forurensningsloven når det gjelder radioaktiv forurensing og radioaktivt avfall).
+- Direktoratet for strålevern og atomsikkerhet (atomenergiloven, strålevernloven, forurensningsloven når det gjelder radioaktiv forurensing og radioaktivt avfall).
 - Luftfartstilsynet (arbeidsmiljøloven og forskrift om arbeidervern og arbeidsmiljø m.v. for sivil luftfart [§ 9](forskrift/1996-12-06-1127/§9); tilsynsmyndighet med arbeidsmiljøet for flygende personell i sivil luftfart).
 
 Ved å benytte systemrevisjoner og verifikasjoner vurderer tilsynsmyndighetene virksomhetenes helse-, miljø- og sikkerhetstilstand, og legger vekt på det forebyggende arbeidet med HMS. Det er ikke bare de direkte konsekvenser som skader, utslipp og sykefravær som vurderes. Tilsynsmyndighetene vil kunne veilede om forståelsen av forskriftens krav og prinsippene for internkontroll. Veiledningspliktens omfang er regulert i forvaltningsloven. Dersom virksomheten har tilknytning til bransjeorganisasjon eller liknende, er det dessuten mulig å få veiledning derfra bl.a. om hensiktsmessige løsninger i vedkommende bransje.
@@ -245,10 +247,10 @@ Vedtak truffet av Sjøfartsdirektoratet på fritidsfartøyområdet, kan påklage
 
 Vedtak truffet av Helsedirektoratet kan påklages til Helse- og omsorgsdepartementet.
 
-Vedtak truffet av Statens strålevern med hjemmel i strålevernlovgivningen kan påklages til Helse- og omsorgsdepartementet.
+Vedtak truffet av Direktoratet for strålevern og atomsikkerhet med hjemmel i strålevernlovgivningen kan påklages til Helse- og omsorgsdepartementet.
 
-Vedtak truffet av Statens strålevern med hjemmel i forurensningslovgivningen kan påklages til Klima- og miljøverndepartementet.
+Vedtak truffet av Direktoratet for strålevern og atomsikkerhet med hjemmel i forurensningslovgivningen kan påklages til Klima- og miljøverndepartementet.
 
 Vedtak truffet av Luftfartstilsynet med hjemmel i arbeidsmiljøloven kan påklages til Arbeids- og sosialdepartementet.
 
-> Kommentarene oppdatert i sin helhet 8 sep 2004, jf e-post fra Dir. Endret ved [forskrifter 8 okt 2004 nr. 1395](forskrift/2004-10-08-1395), [28 jan 2005 nr. 51](forskrift/2005-01-28-51) (i kraft 1 feb 2005). Endret 8 feb 2005, jf e-post fra ASD. Henvisningenen til ny arbeidsmiljølov oppdatert i henhold til www.arbeidstilsynet.no. Oppdatert i sin helhet per 1 mars 2012, jf. epost fra Dir. Endret ved [forskrift 15 mars 2013 nr. 284](forskrift/2013-03-15-284) (i kraft 1 juli 2013). Endret 5 des 2014, jf e-post fra Direktoratet for arbeidstilsynet.
+> Kommentarene oppdatert i sin helhet 8 sep 2004, jf e-post fra Dir. Endret ved [forskrifter 8 okt 2004 nr. 1395](forskrift/2004-10-08-1395), [28 jan 2005 nr. 51](forskrift/2005-01-28-51) (i kraft 1 feb 2005). Endret 8 feb 2005, jf e-post fra ASD. Henvisningenen til ny arbeidsmiljølov oppdatert i henhold til www.arbeidstilsynet.no. Oppdatert i sin helhet per 1 mars 2012, jf. epost fra Dir. Endret ved [forskrift 15 mars 2013 nr. 284](forskrift/2013-03-15-284) (i kraft 1 juli 2013). Endret 5 des 2014, jf e-post fra Direktoratet for arbeidstilsynet. Endret 1 jan 2027, jf epost fra Direktoratet for arbeidstilsynet.
