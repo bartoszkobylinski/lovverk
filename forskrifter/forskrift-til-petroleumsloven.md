@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Energidepartementet"
 date_in_force: "1997-07-01"
-last_change_in_force: "2026-01-17"
+last_change_in_force: "2027-01-01"
 last_updated: "2011-12-01"
-xml_hash: "57c9a378746d45d44cc635c9ec3c8ea67e1c52daa9ace6ecece3310d58898089"
+xml_hash: "29b434acae5a540e841866180d97573cb254d0b6c711b144866c61315124b784"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -62,58 +62,62 @@ Lovens definisjoner gjelder for forskriften.
 
 ### § 3. Søknad om undersøkelsestillatelse
 
-Søknad om undersøkelsestillatelse etter loven § 2-1 sendes Oljedirektoratet og skal inneholde opplysninger om:
+Søknad om undersøkelsestillatelse etter loven § 2-1 sendes Sokkeldirektoratet og skal inneholde opplysninger om:
 
 1. søkers navn, adresse og nasjonalitet. Dersom søknaden omfatter flere søkere, skal samtlige navn, adresser og nasjonaliteter oppgis,
 2. hvem i Norge som skal være representant overfor myndighetene,
 3. hvilket område søknaden omfatter,
 4. formålet med og arten av undersøkelsen.
 
-Oljedirektoratet kan kreve tilleggsopplysninger.
+Sokkeldirektoratet kan kreve tilleggsopplysninger.
 
 Kvittering for innbetalt avgift jf. [§ 5](forskrift/1997-06-27-653/§5), skal vedlegges søknaden.
 
 Søknad om undersøkelsestillatelse med vedlegg skal være skrevet på norsk eller engelsk.
 
+> Endret ved forskrift [21 des 2026 nr. 3119](forskrift/2026-12-21-3119) (i kraft 1 jan 2027).
+
 ### § 4. Hvilke undersøkelser tillatelsen gir rett til
 
-Undersøkelsestillatelsen gir rett til å foreta geologiske, petrofysiske, geofysiske, geokjemiske og geotekniske aktiviteter. Det kan foretas grunne boringer til en dybde som fastsettes av Oljedirektoratet. Oljedirektoratet kan begrense den enkelte undersøkelsestillatelse til å gjelde bestemte typer undersøkelser.
+Undersøkelsestillatelsen gir rett til å foreta geologiske, petrofysiske, geofysiske, geokjemiske og geotekniske aktiviteter. Det kan foretas grunne boringer til en dybde som fastsettes av Sokkeldirektoratet. Sokkeldirektoratet kan begrense den enkelte undersøkelsestillatelse til å gjelde bestemte typer undersøkelser.
 
-Oljedirektoratet kan sette som vilkår for undersøkelsestillatelse at det skal gis opplysninger om salg eller bytte av undersøkelsesresultater og sette vilkår for utførelse av undersøkelsene.
+Sokkeldirektoratet kan sette som vilkår for undersøkelsestillatelse at det skal gis opplysninger om salg eller bytte av undersøkelsesresultater og sette vilkår for utførelse av undersøkelsene.
+
+> Endret ved forskrift [21 des 2026 nr. 3119](forskrift/2026-12-21-3119) (i kraft 1 jan 2027).
 
 ### § 5. Betaling for undersøkelsestillatelsen
 
-For undersøkelsestillatelsen skal det forskuddsvis betales et gebyr til staten ved Oljedirektoratet på kr 65 000 pr. kalenderår.
+For undersøkelsestillatelsen skal det forskuddsvis betales et gebyr til staten ved Sokkeldirektoratet på kr 65 000 pr. kalenderår.
 
 Undersøkelsestillatelsen bortfaller dersom rettighetshaver innen 31. desember ikke har betalt avgiften for kommende år.
 
-For hver seismiske eller elektromagnetiske undersøkelse skal det betales et gebyr til staten ved Oljedirektoratet på kr 33 000. Gebyret skal betales senest samtidig med oppstart av undersøkelsen. Ved forsinket betaling skal det betales rente etter [lov 17. desember 1976 nr. 100](lov/1976-12-17-100) om renter ved forsinket betaling m.m.
+For hver seismiske eller elektromagnetiske undersøkelse skal det betales et gebyr til staten ved Sokkeldirektoratet på kr 33 000. Gebyret skal betales senest samtidig med oppstart av undersøkelsen. Ved forsinket betaling skal det betales rente etter [lov 17. desember 1976 nr. 100](lov/1976-12-17-100) om renter ved forsinket betaling m.m.
 
 Departementet kan endre gebyr i denne bestemmelsen i samsvar med endringer i pengeverdien.
 
-> Endret ved forskrifter [22 des 2006 nr. 1536](forskrift/2006-12-22-1536) (i kraft 1 jan 2007), [18 des 2009 nr. 1731](forskrift/2009-12-18-1731) (i kraft 1 jan 2010), [9 jan 2020 nr. 28](forskrift/2020-01-09-28) (i kraft 1 feb 2020).
+> Endret ved forskrifter [22 des 2006 nr. 1536](forskrift/2006-12-22-1536) (i kraft 1 jan 2007), [18 des 2009 nr. 1731](forskrift/2009-12-18-1731) (i kraft 1 jan 2010), [9 jan 2020 nr. 28](forskrift/2020-01-09-28) (i kraft 1 feb 2020), [21 des 2026 nr. 3119](forskrift/2026-12-21-3119) (i kraft 1 jan 2027).
 
 ### § 6. Meddelelse av opplysninger i forbindelse med undersøkelser mv.
 
-Rettighetshaver skal senest fem uker før aktiviteten etter en undersøkelsestillatelse påbegynnes sende opplysninger til Oljedirektoratet, Fiskeridirektoratet, Havforskningsinstituttet og Forsvaret om:
+Rettighetshaver skal senest fem uker før aktiviteten etter en undersøkelsestillatelse påbegynnes sende opplysninger til Sokkeldirektoratet, Fiskeridirektoratet, Havforskningsinstituttet og Forsvaret om:
 
 1. tid, varighet og nøyaktige opplysninger om området for undersøkelsen,
 2. undersøkelsesmetoder som skal anvendes,
 3. hvilket fartøy som skal benyttes.
 
-Oljedirektoratet fastsetter nærmere bestemmelser om innsending av opplysninger i forbindelse med undersøkelser, blant annet om unntak fra fristen i første ledd.
+Sokkeldirektoratet fastsetter nærmere bestemmelser om innsending av opplysninger i forbindelse med undersøkelser, blant annet om unntak fra fristen i første ledd.
 
-Fartøy som foretar geofysisk undersøkelse, skal ha fiskerikyndig person om bord når det er nødvendig av hensyn til fiskerivirksomheten i området. I tvilstilfeller har Oljedirektoratet i samråd med Fiskeridirektoratet avgjørende myndighet. Oljedirektoratet fastsetter nærmere bestemmelser om fiskerikyndig person.
+Fartøy som foretar geofysisk undersøkelse, skal ha fiskerikyndig person om bord når det er nødvendig av hensyn til fiskerivirksomheten i området. I tvilstilfeller har Sokkeldirektoratet i samråd med Fiskeridirektoratet avgjørende myndighet. Sokkeldirektoratet fastsetter nærmere bestemmelser om fiskerikyndig person.
 
-Oljedirektoratet skal sørge for at det finnes en nettside med oppdatert informasjon om geofysiske undersøkelser.
+Sokkeldirektoratet skal sørge for at det finnes en nettside med oppdatert informasjon om geofysiske undersøkelser.
 
-Etter at den enkelte aktiviteten i medhold av en undersøkelsestillatelse er fullført, skal rettighetshaver sende data, registreringer og resultater fra aktiviteten til Oljedirektoratet. Rettighetshaver skal videre opplyse om resultatene mv. fra undersøkelsen skal være omsettelige. Oljedirektoratet fastsetter nærmere bestemmelser om innsending av slik data, registreringer og resultater.
+Etter at den enkelte aktiviteten i medhold av en undersøkelsestillatelse er fullført, skal rettighetshaver sende data, registreringer og resultater fra aktiviteten til Sokkeldirektoratet. Rettighetshaver skal videre opplyse om resultatene mv. fra undersøkelsen skal være omsettelige. Sokkeldirektoratet fastsetter nærmere bestemmelser om innsending av slik data, registreringer og resultater.
 
-Fartøy som utfører geofysisk undersøkelse skal ha om bord og bruke utstyr som overvåker og rapporterer fartøyets posisjon og bevegelser så lenge undersøkelsesaktiviteten pågår. Oljedirektoratet fastsetter nærmere bestemmelser om sporingsutstyr, herunder tilgang til data.
+Fartøy som utfører geofysisk undersøkelse skal ha om bord og bruke utstyr som overvåker og rapporterer fartøyets posisjon og bevegelser så lenge undersøkelsesaktiviteten pågår. Sokkeldirektoratet fastsetter nærmere bestemmelser om sporingsutstyr, herunder tilgang til data.
 
 Denne paragrafen gjelder tilsvarende for undersøkelser som foretas etter en utvinningstillatelse.
 
-> Endret ved [forskrifter 26 juni 2009 nr. 857](forskrift/2009-06-26-857) (i kraft 1 juli 2009), [23 des 2022 nr. 2503](forskrift/2022-12-23-2503) (i kraft 1 jan 2023).
+> Endret ved [forskrifter 26 juni 2009 nr. 857](forskrift/2009-06-26-857) (i kraft 1 juli 2009), [23 des 2022 nr. 2503](forskrift/2022-12-23-2503) (i kraft 1 jan 2023), [21 des 2026 nr. 3119](forskrift/2026-12-21-3119) (i kraft 1 jan 2027).
 
 ## Kapittel 2a. Konsekvensutredning ved åpning av nye områder for petroleumsvirksomhet
 
@@ -899,9 +903,9 @@ Innen 15 dager etter utløpet av hvert kvartal skal det gis oppgaver til departe
 
 Rettighetshaver skal likeledes gi fullstendige opplysninger om andre særlige omstendigheter som kan ha påvirket priser eller betalingsvilkår.
 
-Opplysninger pliktes ikke gitt etter denne paragraf i den utstrekning tilsvarende opplysninger gis etter [lov 13. juni 1975 nr. 35](lov/1975-06-13-35) om skattlegging av undersjøiske petroleumsforekomster m.v. eller [lov 27. mai 2016 nr. 14](lov/2016-05-27-14) om skatteforvaltning og forskrifter gitt i medhold av disse.
+Opplysninger pliktes ikke gitt etter denne paragraf i den utstrekning tilsvarende opplysninger gis etter [lov 27. mai 2016 nr. 14 om skatteforvaltning](lov/2016-05-27-14) og forskrifter gitt i medhold av denne.
 
-> Endret ved [forskrift 17 des 2018 nr. 2039](forskrift/2018-12-17-2039).
+> Endret ved [forskrifter 17 des 2018 nr. 2039](forskrift/2018-12-17-2039), [21 des 2026 nr. 3119](forskrift/2026-12-21-3119) (i kraft 1 jan 2027).
 
 ### § 50. Opplysninger om planer og budsjett m.v.
 
@@ -921,14 +925,13 @@ Rapportering til nasjonalbudsjettprosessen skal sendes departementet og Sokkeldi
 
 Skatteetaten og Sokkeldirektoratet skal innen 1. august hvert år rapportere til departementet alle innbetalinger de har mottatt fra og utbetalinger til rettighetshaver i foregående kalenderår på grunnlag av de betalingsplikter som fremgår av:
 
-- [lov 13. juni 1975 nr. 35](lov/1975-06-13-35) om skattlegging av undersjøiske petroleumsforekomster mv.,
-- [lov 21. desember 1990 nr. 72](lov/1990-12-21-72) om avgift på utslipp av CO2 i petroleumsvirksomhet på kontinentalsokkelen,
-- forskrift [11. desember 2001 nr. 1451](forskrift/2001-12-11-1451) om særavgifter [kapittel 3](forskrift/2001-12-11-1451/kap3)–19 om avgift på utslipp av NOx ,
+- [skatteloven kapittel 20](lov/1999-03-26-14/kap20)
+- [særavgiftsloven kapittel 13](lov/2026-06-19-41/kap13) og [16](lov/2026-06-19-41/kap16)
 - loven § 4-10.
 
 Departementet kan fastsette skjema for rapportering av betalinger i henhold til denne bestemmelsen.
 
-> Tilføyd ved [forskrift 15 juni 2018 nr. 888](forskrift/2018-06-15-888) (i kraft 1 juli 2018), endret ved forskrift [18 des 2023 nr. 2278](forskrift/2023-12-18-2278) (i kraft 1 jan 2024).
+> Tilføyd ved [forskrift 15 juni 2018 nr. 888](forskrift/2018-06-15-888) (i kraft 1 juli 2018), endret ved forskrifter [18 des 2023 nr. 2278](forskrift/2023-12-18-2278) (i kraft 1 jan 2024), [21 des 2026 nr. 3119](forskrift/2026-12-21-3119) (i kraft 1 jan 2027).
 
 ### § 51. Informasjon om forsknings- og utviklingsprosjekt
 
