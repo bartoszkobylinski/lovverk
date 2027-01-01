@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2026-08-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "12ab99a81a4bec4b139103e3afa36eab4c637d4ce4c7c031181445701fc399eb"
+xml_hash: "9f666a20557a81fde3ec40e690a5ce5b2cad8e0c86b0d7a6dae11a73741d9493"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32020R1503"
@@ -121,9 +121,11 @@ Dersom det er rimelig grunn til å anta at bestemmelser gitt i eller i medhold a
 
 (1) Dersom styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i et folkefinansieringsforetak eller i et foretak som utfører oppgaver for folkefinansieringsforetaket, har overtrådt eller medvirket til overtredelse av bestemmelser gitt i eller i medhold av denne loven, kan Finanstilsynet fatte vedtak om at vedkommende ikke kan ha ledelsesfunksjon i en tilbyder av folkefinansieringstjenester, hvis overtredelsen eller medvirkningen til denne medfører at vedkommende må anses uskikket til å ha en slik ledelsesfunksjon.
 
-(2) Departementet kan i forskrift gi nærmere regler om forbud mot å ha ledelsesfunksjon.
+(2) Et vedtak etter første ledd kan gis for et tidsrom av inntil fem år.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
+(3) Departementet kan i forskrift gi nærmere regler om forbud mot å ha ledelsesfunksjon.
+
+> Endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 2-9. Tvangsmulkt
 
@@ -159,11 +161,11 @@ Dersom det er rimelig grunn til å anta at bestemmelser gitt i eller i medhold a
 
 (1) Fysiske personer kan bare ilegges overtredelsesgebyr etter [§ 3-1](lov/2026-02-06-2/§3-1) for forsettlige eller uaktsomme overtredelser.
 
-(2) [Forvaltningsloven § 46 første ledd](lov/1967-02-10/§46/ledd/1) gjelder for foretak.
+(2) Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på vegne av foretaket, forsettlig eller uaktsomt har begått en overtredelse som nevnt i [§ 3-1](lov/2026-02-06-2/§3-1).
 
 (3) Departementet kan i forskrift gi regler om kvalifisert skyldkrav som vilkår for å ilegge overtredelsesgebyr.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
+> Endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 3-3. Foreldelse mv.
 
