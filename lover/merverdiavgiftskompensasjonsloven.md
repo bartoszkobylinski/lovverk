@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2004-01-01"
-last_change_in_force: "2022-06-15"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-26"
-xml_hash: "f6996b4dab17b4bac8f63e9cf19b026b16fa2609bfac44693ad1721b9aeefa90"
+xml_hash: "c8864d6c98cb1c0217fc8c867e353fa0f2fb6273dc007de4e6d3594ca779ee84"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -88,25 +88,13 @@ Krav om kompensasjon medtas i oppgaven for den periode beløpet er registrert i 
 
 > Opphevet ved [lov 27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)).
 
-## § 9. Krav på kompensasjon
+## § 9. (Opphevet)
 
-Dersom skattemeldingen mottas etter utløpet av leveringsfristen skal kravet avvises. Med de begrensninger som følger av [§ 10](lov/2003-12-12-108/§10) kan kravet tas med i skattemeldingen for en senere periode.
+> Endret ved [lover 10 des 2004 nr. 77](lov/2004-12-10-77) (ikr. 1 jan 2005), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), opphevet ved lov [21 des 2026 nr. 96](lov/2026-12-21-96) (i kraft 1 jan 2027).
 
-> Endret ved [lover 10 des 2004 nr. 77](lov/2004-12-10-77) (ikr. 1 jan 2005), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)). **Oppheves** ved lov [21 des 2026 nr. 96](lov/2026-12-21-96) (i kraft 1 jan 2027).
+## § 10. (Opphevet)
 
-## § 10. Foreldelse
-
-Foreldelsesfristen for krav om kompensasjon er sammenfallende med fristen for å sende inn skattemelding for sjette periode påfølgende år.
-
-For virksomheter som nevnt i [§ 2](lov/2003-12-12-108/§2) bokstav a er foreldelsesfristen sammenfallende med fristen for å sende inn skattemelding for neste periode.
-
-Foreldelsesfristen etter første og annet ledd begynner å løpe den datoen kompensasjonsbeløpet er eller skulle ha vært registrert i regnskapssystemet etter bestemmelsene i [§ 6](lov/2003-12-12-108/§6) annet ledd.
-
-Foreldelse avbrytes kun ved innsendelse av skattemelding for merverdiavgiftskompensasjon etter bestemmelsene i [skatteforvaltningsloven](lov/2016-05-27-14).
-
-Departementet kan i forskrift gi regler om avvikende foreldelsesfrist for enkelte situasjoner.
-
-> Endret ved [lover 25 juni 2004 nr. 42](lov/2004-06-25-42), [10 des 2004 nr. 77](lov/2004-12-10-77) (ikr. 1 jan 2005), [14 des 2007 nr. 108](lov/2007-12-14-108) (ikr. 1 jan 2008), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [23 juni 2020 nr. 104](lov/2020-06-23-104). **Oppheves** ved lov [21 des 2026 nr. 96](lov/2026-12-21-96) (i kraft 1 jan 2027).
+> Endret ved [lover 25 juni 2004 nr. 42](lov/2004-06-25-42), [10 des 2004 nr. 77](lov/2004-12-10-77) (ikr. 1 jan 2005), [14 des 2007 nr. 108](lov/2007-12-14-108) (ikr. 1 jan 2008), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [23 juni 2020 nr. 104](lov/2020-06-23-104), opphevet ved lov [21 des 2026 nr. 96](lov/2026-12-21-96) (i kraft 1 jan 2027).
 
 ## § 11. (Opphevet)
 
