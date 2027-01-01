@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2002-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-23"
-xml_hash: "1af08b7ea5928f319888fd257218a5706237c613dca6f19196ba3744bccc5260"
+xml_hash: "cc6dcd96cf903ca50dad493d01a5ebe9dd0c09bf1161a556e3887c2965a5f038"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -72,11 +72,11 @@ Forvaltningsloven gjelder for foretakenes virksomhet. I saker om ansettelse, opp
 
 [Lov 18. juli 1958 nr. 2 om offentlige tjenestetvister](lov/1958-07-18-2) og [lov 16. juni 2017 nr. 67 om statens ansatte mv.](lov/2017-06-16-67) gjelder ikke for foretak.
 
-Konkurs og gjeldsforhandling etter konkursloven kan ikke åpnes i foretak. Foretakenes eiendeler kan ikke være gjenstand for utlegg eller arrest.
+Konkurs og rekonstruksjonsforhandling etter konkursloven kan ikke åpnes i foretak. Foretakenes eiendeler kan ikke være gjenstand for utlegg eller arrest.
 
 Foretakene regnes som organer etter [arkivlova § 2 bokstav h](lov/2025-06-20-96/§2/bokstav/h).
 
-> Endret ved [lover 19 mai 2006 nr. 16](lov/2006-05-19-16) (ikr. 1 jan 2009 iflg. [res. 17 okt 2008 nr. 1118](forskrift/2008-10-17-1118)), [10 juni 2022 nr. 37](lov/2022-06-10-37), [20 juni 2025 nr. 96](lov/2025-06-20-96) (i kraft 1 jan 2026 iflg. [res. 12 des 2025 nr. 2510](forskrift/2025-12-12-2510)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [19 mai 2006 nr. 16](lov/2006-05-19-16) (ikr. 1 jan 2009 iflg. [res. 17 okt 2008 nr. 1118](forskrift/2008-10-17-1118)), [10 juni 2022 nr. 37](lov/2022-06-10-37), [20 juni 2025 nr. 96](lov/2025-06-20-96) (i kraft 1 jan 2026 iflg. [res. 12 des 2025 nr. 2510](forskrift/2025-12-12-2510)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ## Kapittel 2. Partsstilling og ansvar
 
@@ -522,13 +522,13 @@ Fylkeskommunal, kommunal og statlig virksomhet eller del av slik virksomhet kan 
 
 Overføring til foretaket av forpliktelser knyttet til fylkeskommunen, kommunen og staten har frigjørende virkning for denne. Fordringshavere og andre rettighetshavere kan ikke motsette seg overføringen eller gjøre gjeldende at overføringen utgjør en bortfallsgrunn for rettsforholdet.
 
-Det skal ikke betales dokumentavgift etter § 6 i lov 12. desember 1975 nr. 59 om dokumentavgift, omregistreringsavgift etter § 1 i lov 19. juni 1959 nr. 2 om avgifter vedrørende kjøretøy og båter eller rettsgebyr etter § 21 i lov 17. desember 1982 nr. 86 om rettsgebyr i forbindelse med omdanninger i medhold av denne bestemmelsen.
+Det skal ikke betales rettsgebyr etter [tinglysingsloven § 12 b](lov/1935-06-07-2/§12b) i forbindelse med omdanninger i medhold av denne bestemmelsen.
 
 Det som er bestemt i paragrafen her, gjelder tilsvarende ved overføring av virksomhet til foretak etter loven her fra heleid fylkeskommunalt, kommunalt og statlig selskap eller foretak.
 
 Bestemmelsene i paragrafen her gjelder også ved overføring av virksomhet mellom foretak etter loven her. Forrige punktum medfører ingen begrensninger i ansvaret etter [§ 7](lov/2001-06-15-93/§7).
 
-> Endret ved [lov 14 des 2012 nr. 86](lov/2012-12-14-86) (ikr. 1 jan 2013 iflg. [res. 14 des 2012 nr. 1210](forskrift/2012-12-14-1210)). **Endres** ved lov [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
+> Endret ved [lover 14 des 2012 nr. 86](lov/2012-12-14-86) (ikr. 1 jan 2013 iflg. [res. 14 des 2012 nr. 1210](forskrift/2012-12-14-1210)), [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
 
 ## Kapittel 15. Ikraftsettings- og overgangsbestemmelser. Endringer i andre lover
 
@@ -559,7 +559,7 @@ Fra 1 jan 2002 for resten av loven iflg. [res. 14 des 2001 nr. 1417](forskrift/2
 7. Dersom det i forbindelse med overføring til staten av rettigheter og plikter, som nevnt i nr. 6 første ledd, overføres gjeld eller andre forpliktelser knyttet til virksomhetene, er det frigjørende for fylkeskommunen og kommunen.
 
    Kreditor og andre rettighetshavere kan ikke motsette seg overføringen eller gjøre gjeldende at den utgjør en bortfallsgrunn for rettsforholdet.
-8. Det skal ikke betales dokumentavgift etter [§ 6 i lov 12. desember 1975 nr. 59](lov/1975-12-12-59/§6) om dokumentavgift, omregistreringsavgift etter [§ 1 i lov 19. juni 1959 nr. 2](lov/1959-06-19-2/§1) om avgifter vedrørende kjøretøy og båter eller rettsgebyr etter §[§ 21](lov/1982-12-17-86/§21) og [24](lov/1982-12-17-86/§24) i [lov 17. desember 1982 nr. 86](lov/1982-12-17-86) om rettsgebyr i forbindelse med statens overtakelse av formuesposisjoner som er en direkte følge av denne loven.
+8. (Opphevet)
 9. Både staten og vedkommende fylkeskommune kan kreve at spørsmål som gjelder nærmere klargjøring og konkretisering av hvilke formuesposisjoner staten har rett og plikt til å overta fra den enkelte fylkeskommune etter nr. 6 første og annet ledd, skal avgjøres av en nemnd. Nemnda vurderer ikke hvilke konkrete gjeldsforpliktelser staten har rett og plikt til å tre inn i. Hvilke regionale helseforetak som skal overta de enkelte formuesposisjoner besluttes av departementet.
 
    Nemnda skal ha syv medlemmer. Departementet oppnevner tre medlemmer og varamedlemmer for disse til nemnda. Kommunenes Sentralforbund oppnevner tre medlemmer og varamedlemmer for disse til nemnda. I tillegg utpeker førstelagmannen i Borgarting leder for nemnda og leders varamedlem. Nemndas leder og leders varamedlem skal ha de egenskapene som er foreskrevet for dommere, se [domstolsloven § 53](lov/1915-08-13-5/§53), jf. [§ 54](lov/1915-08-13-5/§54) annet ledd.
@@ -570,7 +570,7 @@ Fra 1 jan 2002 for resten av loven iflg. [res. 14 des 2001 nr. 1417](forskrift/2
 10. Spørsmål om rettigheter og plikter etter nr. 6 første og annet ledd, kan ikke bringes inn for de alminnelige domstoler før muligheten til å få saken avgjort av nemnd opprettet etter nr. 9 annet ledd, er nyttet.
 11. Klage over beslutninger truffet i medhold av denne loven, gir ikke oppsettende virkning for statens rettigheter og plikter etter nr. 6.
 
-> **Endres** ved lov [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
+> Endret ved lov [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
 
 1 Iflg. [res. 15 juni 2001 nr. 669](forskrift/2001-06-15-669) trådte nr. 1, nr. 2, nr. 3, nr. 9, nr. 10 og nr. 11 ikr. 1 juli 2001. Iflg. [res. 14 des 2001 nr. 1417](forskrift/2001-12-14-1417) trådte resten av paragrafen ikr. 1 jan 2002.
 
