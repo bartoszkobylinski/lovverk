@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Kommunal- og distriktsdepartementet"
 date_in_force: "2010-07-01"
-last_change_in_force: "2026-07-03"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-07-02"
-xml_hash: "5dea0eb134c087c23b4da78c3876291d5bb2cef5c0f98acd1bdb5a86d25c98b6"
+xml_hash: "fc3c8d7a46fc74ef4cd9d8e22d2a2d73c26a94289c00e3716a1d3086930d4d0c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -363,9 +363,10 @@ Dokumentasjon som viser oppfyllelse av krav gitt i eller med hjemmel i [plan- og
 5. dokumentasjon for oppfyllelsen av [byggteknisk forskrift kapittel 2](forskrift/2017-06-19-840/kap2) og [§ 3-1](forskrift/2017-06-19-840/§3-1) tredje ledd
 6. dokumentasjon for oppfyllelse av kvalifikasjonskrav som følger av [kapittel 9](forskrift/2010-03-26-488/kap9) til [11](forskrift/2010-03-26-488/kap11)
 7. kopi av søknad med tiltakshavers signatur ved bruk av elektronisk søknad, jf. [§ 5-1](forskrift/2010-03-26-488/§5-1) andre ledd
-8. avfallsplan, dokumentasjon på faktisk disponering av avfallet og rapport fra miljøkartlegging, jf. [byggteknisk forskrift § 9-6](forskrift/2017-06-19-840/§9-6), [§ 9-7](forskrift/2017-06-19-840/§9-7) og [§ 9-9](forskrift/2017-06-19-840/§9-9).
+8. avfallsplan, dokumentasjon på faktisk disponering av avfallet og rapport fra miljøkartlegging, jf. [byggteknisk forskrift § 9-6](forskrift/2017-06-19-840/§9-6), [§ 9-7](forskrift/2017-06-19-840/§9-7) og [§ 9-9](forskrift/2017-06-19-840/§9-9)
+9. klimagassregnskap over faktisk bruk av materialer, jf. [byggteknisk forskrift § 17-1](forskrift/2017-06-19-840/§17-1).
 
-> Endret ved [forskrifter 9 juni 2015 nr. 627](forskrift/2015-06-09-627) (i kraft 1 jan 2016), [29 mai 2022 nr. 946](forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2879](forskrift/2026-12-15-2879) (i kraft 1 jan 2027).
+> Endret ved forskrifter [9 juni 2015 nr. 627](forskrift/2015-06-09-627) (i kraft 1 jan 2016), [29 mai 2022 nr. 946](forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel), [15 des 2026 nr. 2879](forskrift/2026-12-15-2879) (i kraft 1 jan 2027, se endringsforskriften del II for overgangsregel).
 
 ### Kapittel 6. Kommunens saksbehandling
 
@@ -559,7 +560,7 @@ Kommunen skal etter søknad utstede ferdigattest for alle søknadspliktige tilta
 2. midlertidige bygninger, konstruksjoner eller anlegg som nevnt i [plan- og bygningsloven § 20-4](lov/2008-06-27-71/§20-4) første ledd bokstav c som ikke skal brukes til varig opphold
 3. Skilt- og reklameinnretninger der tillatelse er gitt for et bestemt tidsrom.
 
-Ved søknad om ferdigattest skal søker bekrefte at tilstrekkelig dokumentasjon som grunnlag for driftsfasen er overlevert byggverkets eier.
+Ved søknad om ferdigattest skal søker bekrefte at tilstrekkelig dokumentasjon som grunnlag for driftsfasen er overlevert byggverkets eier. Der det kreves klimagassregnskap, skal søker i søknad om ferdigattest også bekrefte at dette er overlevert byggverkets eier.
 
 Der det søkes om midlertidig brukstillatelse, skal søker identifisere gjenstående arbeid, bekrefte at byggverket har, eller innen 14 dager vil få, tilfredsstillende sikkerhetsnivå, og angi tidspunkt for ferdigstillelse. Dersom byggverket ikke har tilfredsstillende sikkerhetsnivå på søknadstidspunktet, skal søker innen 14 dager sende en bekreftelse til kommunen på at kravet er oppfylt.
 
@@ -574,7 +575,7 @@ For tiltak der søknad om byggetillatelse ble sendt kommunen i perioden fra og m
 
 Der det søkes om ferdigattest etter bokstav b, avgjør kommunen om gjenstående arbeider er av en slik art at bestemmelsen kan benyttes.
 
-> Endret ved forskrifter [8 mars 2015 nr. 206](forskrift/2015-03-08-206) (i kraft 1 juli 2015), [1 okt 2018 nr. 1503](forskrift/2018-10-01-1503), [29 mai 2022 nr. 946](forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2879](forskrift/2026-12-15-2879) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 mars 2015 nr. 206](forskrift/2015-03-08-206) (i kraft 1 juli 2015), [1 okt 2018 nr. 1503](forskrift/2018-10-01-1503), [29 mai 2022 nr. 946](forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel), [15 des 2026 nr. 2879](forskrift/2026-12-15-2879) (i kraft 1 jan 2027, se endringsforskriften del II for overgangsregel).
 
 ### § 8-2. Overlevering av dokumentasjon for forvaltning, drift og vedlikehold
 
@@ -782,9 +783,9 @@ I tillegg til ansvar etter [plan- og bygningsloven § 23-4](lov/2008-06-27-71/§
 11. å identifisere gjenstående arbeid, bekrefte at byggverket har tilfredsstillende sikkerhetsnivå, og å angi tidspunkt for ferdigstillelse dersom det søkes om midlertidig brukstillatelse
 12. å legge til rette for kommunalt tilsyn
 13. å påse at dokumentasjon for forvaltning, drift og vedlikehold etter [§ 8-2](forskrift/2010-03-26-488/§8-2) foreligger, og overlevere denne til eier mot kvittering.
-14. å påse at det blir utarbeidet klimagassregnskap over faktisk bruk av byggematerialer, jf. [byggteknisk forskrift § 17-1](forskrift/2017-06-19-840/§17-1).
+14. å påse at det blir utarbeidet klimagassregnskap over faktisk bruk av materialer, jf. [byggteknisk forskrift § 17-1](forskrift/2017-06-19-840/§17-1).
 
-> Endret ved [forskrifter 9 juni 2015 nr. 627](forskrift/2015-06-09-627) (i kraft 1 jan 2016), [29 mai 2022 nr. 946](forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel som gjelder frem til 1. juli 2023). **Endres** ved forskrift [15 des 2026 nr. 2879](forskrift/2026-12-15-2879) (i kraft 1 jan 2027).
+> Endret ved forskrifter [9 juni 2015 nr. 627](forskrift/2015-06-09-627) (i kraft 1 jan 2016), [29 mai 2022 nr. 946](forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel), [15 des 2026 nr. 2879](forskrift/2026-12-15-2879) (i kraft 1 jan 2027, se endringsforskriften del II for overgangsregel).
 
 ### § 12-3. Ansvarlig prosjekterendes ansvar
 
@@ -801,7 +802,7 @@ I tillegg til ansvar etter [plan- og bygningsloven § 23-5](lov/2008-06-27-71/§
 9. å utarbeide eller sørge for at det fremskaffes dokumentasjon som grunnlag for forvaltning, drift og vedlikehold med hjemmel i [byggteknisk forskrift kapittel 4](forskrift/2017-06-19-840/kap4) innenfor ansvarsområdet, og at denne overleveres til ansvarlig søker.
 10. Å lukke avvik ved å etterkomme kontrollerendes merknad eller ved verifikasjon for samsvar med tekniske krav, samt gi melding til ansvarlig kontrollerende at avvik er lukket, herunder hvilket alternativ som er valgt for å lukke avviket.
 
-> Endret ved forskrifter [30 juni 2010 nr. 1041](forskrift/2010-06-30-1041) (i kraft 1 juli 2010), [9 des 2011 nr. 1324](forskrift/2011-12-09-1324) (i kraft 1 jan 2012), [8 nov 2012 nr. 1060](forskrift/2012-11-08-1060) (i kraft 1 jan 2013), [17 des 2013 nr. 1579](forskrift/2013-12-17-1579) (i kraft 1 jan 2014), [29 mai 2022 nr. 946](forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel som gjelder frem til 1. juli 2023).
+> Endret ved forskrifter [30 juni 2010 nr. 1041](forskrift/2010-06-30-1041) (i kraft 1 juli 2010), [9 des 2011 nr. 1324](forskrift/2011-12-09-1324) (i kraft 1 jan 2012), [8 nov 2012 nr. 1060](forskrift/2012-11-08-1060) (i kraft 1 jan 2013), [17 des 2013 nr. 1579](forskrift/2013-12-17-1579) (i kraft 1 jan 2014), [29 mai 2022 nr. 946](forskrift/2022-05-29-946) (i kraft 1 juli 2022, se endringsforskriften del II for overgangsregel).
 
 ### § 12-4. Ansvarlig utførendes ansvar
 
