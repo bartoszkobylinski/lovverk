@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "1994-01-01"
-last_change_in_force: "2026-09-18"
+last_change_in_force: "2027-01-01"
 last_updated: "2015-01-06"
-xml_hash: "3275cabd28dc2c8d4dbf8ee30beb404220c30655f54db350eb579e974a84bc81"
+xml_hash: "00d1688dd38642770d1b9bb1e720d830d95c47984ebaf8dc5283d2ba348ae11a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -40,7 +40,7 @@ Med legemiddelformidler (broker) menes virksomhet eller person som driver med fo
 
 ### § 1a. Virkeområde
 
-Forskriften kap. I til IV og VI a og VII gjelder bare for legemidler til mennesker. Forskriften kapittel V og VI gjelder også for legemidler til dyr.
+Forskriften [kap. I](forskrift/1993-12-21-1219/kapI) til [IV](forskrift/1993-12-21-1219/kapIV) og [VI](forskrift/1993-12-21-1219/kapVI) a og [VII](forskrift/1993-12-21-1219/kapVII) gjelder bare for legemidler til mennesker. Forskriften [kapittel V](forskrift/1993-12-21-1219/kapV) og [VI](forskrift/1993-12-21-1219/kapVI) gjelder også for legemidler til dyr.
 
 > Tilføyd ved [forskrift 22 des 1999 nr. 1560](forskrift/1999-12-22-1560) (i kraft 1 jan 2000), endret ved forskrift [23 aug 2022 nr. 1572](forskrift/2022-08-23-1572) (i kraft 16 sep 2022).
 
@@ -117,35 +117,37 @@ Grossist som omsetter legemidler til en virksomhet som ikke er apotek og som dri
 
 ### § 5
 
-Legemiddelgrossister som distribuerer legemidler til apotek, plikter å beredskapssikre et ekstra lager av legemidler i Norge. Legemidlene omfattet av beredskapsplikten fremgår av vedlegg til denne forskriften.
+Legemiddelgrossister som distribuerer legemidler til apotek, plikter å beredskapssikre et ekstra lager av legemidler i Norge. Direktoratet for medisinske produkter fastsetter i vedlegg til denne forskriften hvilke legemidler og hvor store volumer av disse som skal beredskapssikres.
 
 Direktoratet for medisinske produkter kan gi dispensasjon fra krav som følger av denne bestemmelsen.
 
 Direktoratet for medisinske produkter fører tilsyn med legemiddelgrossisters oppfyllelse av bestemmelsen.
 
-> Endret ved [forskrifter 27 des 2000 nr. 1578](forskrift/2000-12-27-1578) (i kraft 1 jan 2001), [23 sep 2015 nr. 1096](forskrift/2015-09-23-1096) (i kraft 1 jan 2016), [14 des 2023 nr. 2059](forskrift/2023-12-14-2059) (i kraft 15 des 2023, se forskriften del III tredje ledd for overgangsregel), [14 des 2023 nr. 2059](forskrift/2023-12-14-2059) (i kraft 1 jan 2024, se forskriftens del III annet ledd). **Endres** ved forskrifter [17 des 2026 nr. 3010](forskrift/2026-12-17-3010) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 27 des 2000 nr. 1578](forskrift/2000-12-27-1578) (i kraft 1 jan 2001), [23 sep 2015 nr. 1096](forskrift/2015-09-23-1096) (i kraft 1 jan 2016), [14 des 2023 nr. 2059](forskrift/2023-12-14-2059) (i kraft 15 des 2023, se forskriften del III tredje ledd for overgangsregel), [14 des 2023 nr. 2059](forskrift/2023-12-14-2059) (i kraft 1 jan 2024, se forskriftens del III annet ledd), [17 des 2026 nr. 3010](forskrift/2026-12-17-3010) (i kraft 1 jan 2027).
 
 ### § 5a
 
 Legemiddelgrossist omfattet av beredskapsplikten skal rapportere til Direktoratet for medisinske produkter. Direktoratet for medisinske produkter fastsetter nærmere retningslinjer for rapportering.
 
-Beredskapslageret beregnes av legemiddelgrossistens totale lagerbeholdning av legemidler i vedlegg til denne forskriften med fratrekk for salgslager beregnet til 20 dagers ordinær omsetning.
+Beredskapslageret beregnes av legemiddelgrossistens totale lagerbeholdning av legemidler i vedlegg til denne forskriften med fratrekk for salgslager beregnet til 20 dagers ordinær omsetning. Direktoratet for medisinske produkter kan i vedlegg til denne forskriften fastsette at beredskapslageret i stedet skal inneholde et bestemt antall pakninger.
 
-Legemiddelgrossist som distribuerer legemidler til apotek i Norge, skal kompenseres for beredskapsplikt etter § 5 basert på faktisk lagerbeholdning.
+Legemiddelgrossist som distribuerer legemidler til apotek i Norge, skal kompenseres for beredskapsplikt etter [§ 5](forskrift/1993-12-21-1219/§5) basert på faktisk lagerbeholdning.
 
-Det gis kompensasjon for kapitalkostnad beregnet av maksimal AIP av beredskapslageret minus 10 prosent etter sats fastsatt av Helse- og omsorgsdepartementet. Sats for kompensasjon for kapitalkostnad er NIBOR + 2 % per siste dag i inneværende måned.
+Det gis kompensasjon for kapitalkostnad beregnet av maksimal AIP av beredskapslageret minus 10 prosent, for vaksiner og immunglobuliner maksimal AIP minus 5 prosent, etter sats fastsatt av Helse- og omsorgsdepartementet. I tilfeller hvor det ikke er fastsatt maksimal AIP, legges faktisk AIP innrapportert fra legemiddelgrossist til grunn. Sats for kompensasjon for kapitalkostnad er NIBOR + 2 % per siste dag i inneværende måned.
 
 Det gis kompensasjon for håndtering og lagring etter sats fastsatt av Helse- og omsorgsdepartementet. Sats for håndtering og lagring er 4 kroner per pakning.
 
 Det gis økt sats pr. pakning av kjølevarer, A-preparater og B-preparater. Økt sats er 8 kroner per pakning.
 
-Det gis kompensasjon for nødvendige kostnader til ukurans på inntil 10 %.
+Det gis kompensasjon for nødvendige kostnader til ukurans på inntil 10 %. For vaksiner og immunglobuliner gis kompensasjon for nødvendige kostnader til ukurans utover 10 %, såfremt ikke grossisten selv kan lastes for dette og skriftlig kan dokumentere dette og årsaken til ukurans utover 10 %.
 
 Kompensasjon utbetales månedlig basert på rapportert lagerbeholdning fra legemiddelgrossist.
 
+Direktoratet for medisinske produkter kan i særlige tilfeller fastsette annen økonomisk kompensasjon for beredskapsplikten enn det som fremgår av denne bestemmelsen. Vedtak om annen kompensasjon fremgår av vedlegg til denne forskriften jf. [§ 5](forskrift/1993-12-21-1219/§5).
+
 Direktoratet for medisinske produkter forvalter kompensasjonsordningen.
 
-> Tilføyd ved forskrift [14 des 2023 nr. 2059](forskrift/2023-12-14-2059) (i kraft 15 aug 2024), endret ved forskrift [30 aug 2024 nr. 2075](forskrift/2024-08-30-2075) (i kraft 1 sep 2024). **Endres** ved forskrifter [17 des 2026 nr. 3010](forskrift/2026-12-17-3010) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [14 des 2023 nr. 2059](forskrift/2023-12-14-2059) (i kraft 15 aug 2024), endret ved forskrifter [30 aug 2024 nr. 2075](forskrift/2024-08-30-2075) (i kraft 1 sep 2024), [17 des 2026 nr. 3010](forskrift/2026-12-17-3010) (i kraft 1 jan 2027).
 
 ### § 6
 
@@ -222,7 +224,7 @@ Grossister kan bare kjøpe legemidler fra produsenter med tilvirkertillatelse el
 Grossister kan bare selge legemidler til:
 
 1. Apotek.
-2. Tilvirkere med tillatelse etter § 12 i lov av 4. desember 1992 nr. 132 om legemidler m.v. (legemiddelloven).
+2. Tilvirkere med tillatelse etter [§ 12 i lov av 4. desember 1992 nr. 132](lov/1992-12-04-132/§12) om legemidler m.v. [(legemiddelloven)](lov/1992-12-04-132).
 3. Importører og tilvirkere som i medhold av [legemiddelloven § 14](lov/1992-12-04-132/§14) og [§ 16](lov/1992-12-04-132/§16) har tillatelse til å selge samme vare.
 4. Sykehjem som inngår i den kommunale helse- og omsorgstjenesten.
 5. Offentlige og offentlig godkjente laboratorier og vitenskapelige institusjoner og andre lignende institusjoner eller bedrifter, etter Direktoratet for medisinske produkters nærmere bestemmelse.
@@ -230,7 +232,7 @@ Grossister kan bare selge legemidler til:
 7. Sykehus, for de varegrupper som er fastsatt av Direktoratet for medisinske produkter etter retningslinjer fra Helsedepartementet.
 8. Andre helseinstitusjoner enn kommunale sykehjem for de varegrupper som er fastsatt av Direktoratet for medisinske produkter etter retningslinjer fra Helsedepartementet.
 9. Sluttbruker av legemiddelet, for de varegrupper som er fastsatt av Direktoratet for medisinske produkter.
-10. Kjøpmenn som i medhold av lov om legemidler [§ 16](forskrift/1993-12-21-1219/§16) har tillatelse til å selge legemidler.
+10. Kjøpmenn som i medhold av lov om legemidler [§ 16](lov/1992-12-04-132/§16) har tillatelse til å selge legemidler.
 
 Når særlige grunner foreligger, kan Direktoratet for medisinske produkter gjøre unntak fra denne bestemmelse.
 
@@ -242,7 +244,7 @@ Når særlige grunner foreligger, kan Direktoratet for medisinske produkter gjø
 
 Grossist kan ikke selge legemidler direkte til sykehjem dersom grossisten har eller burde ha grunn til å tro at sykehjemmet ikke tilfredsstiller fastsatte krav til internkontroll og lagring av legemidler.
 
-Ved salg av legemidler til sykehjem kan grossist ikke kreve en pris for legemidlene som overstiger apotekenes maksimale utsalgspris slik denne beregnes etter kapittel 12 i [forskrift av 22. desember 1999 nr. 1559](forskrift/1999-12-22-1559) om legemidler.
+Ved salg av legemidler til sykehjem kan grossist ikke kreve en pris for legemidlene som overstiger apotekenes maksimale utsalgspris slik denne beregnes etter [kapittel 12](forskrift/1999-12-22-1559/kap12) i [forskrift av 22. desember 1999 nr. 1559](forskrift/1999-12-22-1559) om legemidler.
 
 Grossister som driver direkte salg av legemidler til sykehjem i den kommunale helse- og omsorgstjenesten må kunne:
 
@@ -441,7 +443,7 @@ Med netto legemiddelsalg menes alt kontant- og kredittsalg av legemidler til kj�
 
 ### § 28a. Avgiftspliktig omsetning (legemidler utenom apotek)
 
-Avgiftspliktig omsetning er grossistens netto salg med fradrag av merverdiavgift og rabatter til utsalgssteder utenom apotek av legemidler som forutsetter særskilt tillatelse gitt i medhold av forskrift om omsetning mv. av visse reseptfrie legemidler utenom apotek [§ 3](forskrift/1993-12-21-1219/§3).
+Avgiftspliktig omsetning er grossistens netto salg med fradrag av merverdiavgift og rabatter til utsalgssteder utenom apotek av legemidler som forutsetter særskilt tillatelse gitt i medhold av [forskrift om omsetning mv. av visse reseptfrie legemidler utenom apotek § 3](forskrift/2003-08-14-1053/§3).
 
 > Tilføyd ved [forskrift 1 des 2006 nr. 1346](forskrift/2006-12-01-1346) (i kraft 1 jan 2007).
 
@@ -474,7 +476,7 @@ Den avgiftspliktige skal føre legemiddeldetaljistavgiften og LUA-avgiften på s
 
 ### § 32. Beregning av apotekenes utsalgspris
 
-Apotek kan ikke legge avgiften inn i sitt grunnlag for beregning av utsalgspris for legemidler som er gitt maksimal utsalgspris som fastlagt i legemiddelforskriften.
+Apotek kan ikke legge avgiften inn i sitt grunnlag for beregning av utsalgspris for legemidler som er gitt maksimal utsalgspris som fastlagt i [legemiddelforskriften](forskrift/2009-12-18-1839).
 
 > Tilføyd ved [forskrift 21 des 2001 nr. 1553](forskrift/2001-12-21-1553) (i kraft 1 jan 2002), endret ved [forskrifter 18 jan 2002 nr. 56](forskrift/2002-01-18-56) (i kraft 1 feb 2002), [10 nov 2009 nr. 1364](forskrift/2009-11-10-1364) (i kraft 1 jan 2010).
 
@@ -538,11 +540,11 @@ Direktoratet for medisinske produkter skal legge resultatet etter utført tilsyn
 
 ### § 36
 
-Denne forskrift, unntatt [§ 3](forskrift/1993-12-21-1219/§3), [kapittel V](forskrift/1993-12-21-1219/kapv) og [kapittel VI](forskrift/1993-12-21-1219/kapvi), trådte i kraft samtidig med at Avtale om Det europeiske økonomiske samarbeidsområde trådte i kraft i Norge. § 3 trådte i kraft fra 1. januar 1995. [Kapittel V](forskrift/1993-12-21-1219/kapv) og [kapittel VI](forskrift/1993-12-21-1219/kapvi) trer i kraft 1. januar 2002.
+Denne forskrift, unntatt [§ 3](forskrift/1993-12-21-1219/§3), [kapittel V](forskrift/1993-12-21-1219/kapv) og [kapittel VI](forskrift/1993-12-21-1219/kapvi), trådte i kraft samtidig med at Avtale om Det europeiske økonomiske samarbeidsområde trådte i kraft i Norge. [§ 3](forskrift/1993-12-21-1219/§3) trådte i kraft fra 1. januar 1995. [Kapittel V](forskrift/1993-12-21-1219/kapv) og [kapittel VI](forskrift/1993-12-21-1219/kapvi) trer i kraft 1. januar 2002.
 
 > Tilføyd ved [forskrift 21 des 2001 nr. 1553](forskrift/2001-12-21-1553) (i kraft 1 jan 2002).
 
-## Vedlegg: Liste over legemidler omfattet av beredskapsplikt jf. § 5
+## Vedlegg: Liste over legemidler omfattet av beredskapsplikt jf. [§ 5](forskrift/1993-12-21-1219/§5)
 
 | *ATC* | *Virkestoff* | *Formulering* | *Antall måneder beredskap* |
 | --- | --- | --- | --- |
@@ -589,4 +591,24 @@ Denne forskrift, unntatt [§ 3](forskrift/1993-12-21-1219/§3), [kapittel V](for
 | R03BB01 | Ipratropiumbromid | Inhalasjon | 3 |
 | S01 | Glaukommidler | Øyedråper | 3 |
 
-> Tilføyd ved [forskrift 23 sep 2015 nr. 1096](forskrift/2015-09-23-1096) (i kraft 1 jan 2016), endret ved [forskrifter 3 mars 2020 nr. 226](forskrift/2020-03-03-226), [27 april 2020 nr. 891](forskrift/2020-04-27-891) (i kraft 1 mai 2020), [14 des 2023 nr. 2059](forskrift/2023-12-14-2059) (i kraft 15 des 2023), [18 sep 2026 nr. 1835](forskrift/2026-09-18-1835). **Endres** ved forskrifter [17 des 2026 nr. 3010](forskrift/2026-12-17-3010) (i kraft 1 jan 2027). **Endres** ved forskrift [18 sep 2026 nr. 1835](forskrift/2026-09-18-1835) (i kraft 16 jan 2027).
+*Liste over vaksiner og immunglobuliner*
+
+| *ATC* | *Virkestoff* | *Formulering og ev. andre momenter* | *Antall måneder beredskap* | *\*) Dersom ingen varer tilgjengelig med norsk MT gjelder beredskapsplikt for minst en variant uten norsk MT* |
+| --- | --- | --- | --- | --- |
+| J06BB02 | Spesifikt tetanus immunglobulin | Parenteral | 6 | \* |
+| J06BB04 | Humant immunglobulin mot hepatitt B | Parenteral | 6 | \* |
+| J06BB05 | Rabies immunglobulin | Parenteral | 6 | \* |
+| J07AG01 | Haemophilus influenzae type b konjugat vaksine. | Parenteral | 3 | \* |
+| J07AH08 | Meningokokk A, C, Y, W-135, tetravalent konjugert renset polysakkaridantigen | Parenteral | 3 |  |
+| J07AH09 | Meningokokk B, multikomponentvaksine | Parenteral | 3 |  |
+| J07AL02 | Pneumokokkvaksine | Parenteral | 3 |  |
+| J07BC01 | Hepatitt B, renset antigen | Parenteral. Gjelder både standard vaksine og vaksine til personer med nedsatt nyrefunksjon. | 3 |  |
+| J07BC02 | Hepatitt A, inaktivert helvirus | Parenteral | 3 |  |
+| J07BD52 | Meslinger, kombinasjoner med kusma og rubella, levende svekket | Parenteral | 3 |  |
+| J07BF03 | Poliomyelitt, trivalent, inaktivert helvirus | Parenteral | 3 | \* |
+| J07BG01 | Rabies, inaktivert helvirus | Parenteral | 3 |  |
+| J07BK01 | Varicella, levende svekket | Parenteral | 3 |  |
+| J07BL01 | Gulfeber, levende svekket | Parenteral | 3 |  |
+| J07CA02 | Difteri, kikhoste, poliomyelitt og tetanus | Parenteral. Gjelder både vaksine til primærvaksinasjon og vaksine til boostervaksinasjon. | 3 |  |
+
+> Tilføyd ved [forskrift 23 sep 2015 nr. 1096](forskrift/2015-09-23-1096) (i kraft 1 jan 2016), endret ved [forskrifter 3 mars 2020 nr. 226](forskrift/2020-03-03-226), [27 april 2020 nr. 891](forskrift/2020-04-27-891) (i kraft 1 mai 2020), [14 des 2023 nr. 2059](forskrift/2023-12-14-2059) (i kraft 15 des 2023), [18 sep 2026 nr. 1835](forskrift/2026-09-18-1835), [17 des 2026 nr. 3010](forskrift/2026-12-17-3010) (i kraft 1 jan 2027). **Endres** ved forskrift [18 sep 2026 nr. 1835](forskrift/2026-09-18-1835) (i kraft 16 jan 2027).
