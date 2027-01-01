@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-09-07"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-12-09"
-xml_hash: "87851aa4f47e8525df15ecabbf6fbd521e630c11031d4ba00b8a2a247956d6f6"
+xml_hash: "d32347a3fda10a95980a770bd60839552b2c1a3c996d266597bfa4e3d380ca99"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -388,11 +388,11 @@ Statens vegvesen kan gjøre unntak fra kravet i første ledd dersom investerings
 
 ### § 36. Kontrollsanksjon
 
-Ved overtredelse av vilkårene for parkering kan det ilegges en kontrollsanksjon på kr 660.
+Ved overtredelse av vilkårene for parkering kan det ilegges en kontrollsanksjon på kr 810.
 
-For brudd på dokumentasjonsplikt ved tidsbegrenset gratisparkering er satsen kr 330.
+For brudd på dokumentasjonsplikt ved tidsbegrenset gratisparkering er satsen kr 400.
 
-For overtredelse av vilkårene på plass reservert for forflytningshemmede med parkeringstillatelse er satsen kr 990. Forflytningshemmede med parkeringstillatelse som overtrer vilkårene på slik plass kan ilegges kontrollsanksjon etter første ledd.
+For overtredelse av vilkårene på plass reservert for forflytningshemmede med parkeringstillatelse er satsen kr 1210. Forflytningshemmede med parkeringstillatelse som overtrer vilkårene på slik plass kan ilegges kontrollsanksjon etter første ledd.
 
 Fører av motorvogn skal gis rimelig frist til å sette seg inn i parkeringsvilkårene og å foreta nødvendig betaling/registrering før kontrollsanksjon kan ilegges. Det kan ilegges kontrollsanksjon tidligst fem minutter etter at parkeringstiden er utløpt.
 
@@ -400,7 +400,7 @@ Satsene reguleres hvert femte år i takt med endringer i konsumprisindeksen.
 
 Ved overtredelse av vilkårene for avgiftsparkering i over tre døgn skal kontrollsanksjonen settes til prisen for den parkeringstid som er benyttet i tillegg til det beløp som fremkommer i første til tredje ledd.
 
-> Endret ved forskrifter [8 des 2021 nr. 3424](forskrift/2021-12-08-3424) (i kraft 1 jan 2022), [24 nov 2023 nr. 1950](forskrift/2023-11-24-1950) (i kraft 4 des 2023). **Endres** ved forskrift [16 des 2026 nr. 3064](forskrift/2026-12-16-3064) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2021 nr. 3424](forskrift/2021-12-08-3424) (i kraft 1 jan 2022), [24 nov 2023 nr. 1950](forskrift/2023-11-24-1950) (i kraft 4 des 2023), [16 des 2026 nr. 3064](forskrift/2026-12-16-3064) (i kraft 1 jan 2027).
 
 ### § 37. Betalingsansvar og kontrollsanksjonens lovlighet
 
