@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1918-07-03"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-06-15"
-xml_hash: "041d2b65750428dff9e0e3b75438c77bdd0170acc68bfd1fca70d43f928e0061"
+xml_hash: "a3c978ea86e4fd0db0c70bef1239fd3a2b4c682abc77483de67fac6fed5f5df3"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "31993L0013"
@@ -87,11 +87,11 @@ Indtar nogen ifølge avtale med en anden en stilling, som efter lov eller sedvan
 
 Har fuldmægtigen handlet i strid med forskrifter, som fuldmagtsgiveren har git ham, og forstod tredjemand det eller burde han forstaat det, blir retshandelen ikke bindende for fuldmagtsgiveren, selv om den ligger indenfor fuldmagten.
 
-Har fuldmagtsgiveren bare meddelt fuldmagten til fuldmægtigen (§ 18), gjælder det samme, selv om tredjemand var i god tro.
+Har fuldmagtsgiveren bare meddelt fuldmagten til fuldmægtigen ([§ 18](lov/1918-05-31-4/§18)), gjælder det samme, selv om tredjemand var i god tro.
 
 ### § 12
 
-Vil fuldmagtsgiveren tilbakekalde en fuldmagt, som er omhandlet i §§ 13-16, har han, selv om han har underrettet fuldmægtigen om, at fuldmagten ikke længer skal gjælde, at foreta, hvad der i de nævnte paragrafer for hvert enkelt tilfælde er foreskrevet. Er flere av disse forskrifter anvendelige paa samme fuldmagt, blir de alle at iagtta.
+Vil fuldmagtsgiveren tilbakekalde en fuldmagt, som er omhandlet i [§§ 13](lov/1918-05-31-4/§13)-[16](lov/1918-05-31-4/§16), har han, selv om han har underrettet fuldmægtigen om, at fuldmagten ikke længer skal gjælde, at foreta, hvad der i de nævnte paragrafer for hvert enkelt tilfælde er foreskrevet. Er flere av disse forskrifter anvendelige paa samme fuldmagt, blir de alle at iagtta.
 
 Den tredjemand, overfor hvem en fuldmagt er tilbakekaldt paa den i [§ 13](lov/1918-05-31-4/§13) omtalte maate, kan dog ikke gjøre gjældende, at den ogsaa skulde være kaldt tilbake paa anden maate.
 
@@ -141,7 +141,7 @@ Er fuldmagten ikke kaldt tilbake eller erklært magtesløs, men har fuldmagtsgiv
 
 ### § 21
 
-Dør fuldmagtsgiveren, gjælder fuldmagten allikevel, forsaavidt ikke særlige grunde viser, at den skal falde bort. En retshandel, som fuldmægtigen foretar i henhold til fuldmagten, blir i hvert fald bindende for fuldmagtsgiverens bo, hvis tredjemand ikke kjendte eller burde ha kjendt dødsfaldet og dets betydning for fuldmagten til at foreta retshandelen. Har fuldmagtsgiveren bare meddelt fuldmagten til fuldmægtigen (§ 18), kræves det dog, forat retshandelen skal være bindende, at heller ikke fuldmægtigen kjendte forholdet eller burde ha kjendt det, da han foretok retshandelen.
+Dør fuldmagtsgiveren, gjælder fuldmagten allikevel, forsaavidt ikke særlige grunde viser, at den skal falde bort. En retshandel, som fuldmægtigen foretar i henhold til fuldmagten, blir i hvert fald bindende for fuldmagtsgiverens bo, hvis tredjemand ikke kjendte eller burde ha kjendt dødsfaldet og dets betydning for fuldmagten til at foreta retshandelen. Har fuldmagtsgiveren bare meddelt fuldmagten til fuldmægtigen ([§ 18](lov/1918-05-31-4/§18)), kræves det dog, forat retshandelen skal være bindende, at heller ikke fuldmægtigen kjendte forholdet eller burde ha kjendt det, da han foretok retshandelen.
 
 Fuldmagten ophører fra det tidspunkt, fuldmagtsgiverens dødsbo tages under offentlig skiftebehandling.
 
@@ -155,21 +155,21 @@ Blir fullmaktsgiveren fratatt rettslig handleevne etter [vergemålsloven § 22](
 
 Blir fullmaktsgiveren satt under vergemål, kan vergen innenfor sitt mandat kalle tilbake fullmakter.
 
-> Endret ved [lov 26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12).
+> Endret ved [lov 26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12)).
 
 ### § 23
 
 Kommer fullmaktsgiveren under konkurs, blir en rettshandel, som fullmektigen deretter foretar, ikke bindende for boet i større utstrekning enn om den var foretatt av fullmaktsgiveren selv. Er rettshandelen foretatt i henhold til en fullmakt som nevnt i [§ 18](lov/1918-05-31-4/§18), kan tredjemann likevel ikke gjøre rettshandelen gjeldende overfor boet, dersom fullmektigen kjente eller burde ha kjent til konkursen da han foretok den.
 
-Reglene i første ledd gjelder tilsvarende når det er nedlagt rådighetsforbud overfor fullmaktsgiveren etter [§ 75 i lov om gjeldsforhandling og konkurs](lov/1984-06-08-58/§75).
+Reglene i første ledd gjelder tilsvarende når det er nedlagt rådighetsforbud overfor fullmaktsgiveren etter [§ 75 i lov om rekonstruksjonsforhandling og konkurs](lov/1984-06-08-58/§75).
 
-> Endret ved [lov 8 juni 1984 nr. 60](lov/1984-06-08-60). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [8 juni 1984 nr. 60](lov/1984-06-08-60), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 24
 
 Selv om fullmaktsgiveren er i en tilstand eller situasjon som nevnt i [§ 22](lov/1918-05-31-4/§22) første eller annet ledd eller hans bo som dødsbo eller konkursbo er kommet under offentlig skiftebehandling, kan fullmektigen likevel i kraft av fullmakten foreta de rettshandler, som er nødvendige for å beskytte vedkommende eller boet mot tap, inntil vergen eller bestyrelsen kan vareta deres tarv.
 
-> Endret ved [lover 8 juni 1984 nr. 60](lov/1984-06-08-60), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12).
+> Endret ved [lover 8 juni 1984 nr. 60](lov/1984-06-08-60), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12)).
 
 ### § 25
 
