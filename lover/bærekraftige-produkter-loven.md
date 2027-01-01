@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Klima- og miljødepartementet"
 date_in_force: "2024-07-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: "2025-01-06"
-xml_hash: "25336bfe1d0a5cdfc6b8d431480b77db9462a572ce707d05a1c52cf70c801999"
+xml_hash: "5fe17f33056022815aa2b5aeb6955ee726d5db2730cac5bccec323e2eac3ecd0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32009L0125"
@@ -60,7 +60,14 @@ Kongen kan gi forskrift for å gjennomføre EØS-rettslige forpliktelser om krav
 
 ## § 4 a. Bærekraftskrav for brensler
 
-> **Tilføyes** ved lov [19 juni 2026 nr. 55](lov/2026-06-19-55) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1150](forskrift/2026-06-19-1150)).
+Kongen kan gi forskrift for å gjennomføre EØS-rettslige forpliktelser om bærekraftskrav for brensler, blant annet om
+
+1. bærekraft i livsløpet, herunder krav til reduksjon av klimagassutslipp, energibruk og økt energieffektivitet
+2. dokumentasjon av bærekraftsaspekter
+3. restriksjoner på, forbud mot og krav til omsetning og bruk
+4. tildeling av økonomisk støtte.
+
+> Tilføyd ved lov [19 juni 2026 nr. 55](lov/2026-06-19-55) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1150](forskrift/2026-06-19-1150)).
 
 ## § 5. Tilsynsmyndighet
 
@@ -86,15 +93,15 @@ Kongen kan gi forskrift om opplysningsplikt, undersøkelsesplikt og kostnadsdekn
 
 ## § 7. Nødvendige vedtak for gjennomføring av loven
 
-Tilsynsmyndigheten kan fatte enkeltvedtak som er nødvendige for gjennomføringen av bestemmelser gitt i medhold av [§§ 3](lov/2024-06-25-69/§3), [4](lov/2024-06-25-69/§4), [6](lov/2024-06-25-69/§6), [8](lov/2024-06-25-69/§8), [10](lov/2024-06-25-69/§10) og [11](lov/2024-06-25-69/§11), blant annet
+Tilsynsmyndigheten kan fatte enkeltvedtak som er nødvendige for gjennomføringen av bestemmelser gitt i medhold av [§§ 3](lov/2024-06-25-69/§3), [4](lov/2024-06-25-69/§4), [4 a](lov/2024-06-25-69/§4a), [6](lov/2024-06-25-69/§6), [8](lov/2024-06-25-69/§8), [10](lov/2024-06-25-69/§10) og [11](lov/2024-06-25-69/§11), blant annet
 
 1. forby produksjon, innførsel, omsetning, eksport, bruk eller annen behandling av produkter
 2. pålegge tilbakekall eller tilbaketrekking av produkter
 3. pålegge gjennomføring av tiltak for å bringe et produkt eller et tilfelle i samsvar med bestemmelser gitt i medhold av denne loven.
 
-Kongen kan gi forskrifter som er nødvendige for å gjennomføre bestemmelser gitt i medhold av [§§ 3](lov/2024-06-25-69/§3), [4](lov/2024-06-25-69/§4), [6](lov/2024-06-25-69/§6), [8](lov/2024-06-25-69/§8), [10](lov/2024-06-25-69/§10) og [11](lov/2024-06-25-69/§11).
+Kongen kan gi forskrifter som er nødvendige for å gjennomføre bestemmelser gitt i medhold av [§§ 3](lov/2024-06-25-69/§3), [4](lov/2024-06-25-69/§4), [4 a](lov/2024-06-25-69/§4a), [6](lov/2024-06-25-69/§6), [8](lov/2024-06-25-69/§8), [10](lov/2024-06-25-69/§10) og [11](lov/2024-06-25-69/§11).
 
-> **Endres** ved lov [19 juni 2026 nr. 55](lov/2026-06-19-55) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1150](forskrift/2026-06-19-1150)).
+> Endret ved lov [19 juni 2026 nr. 55](lov/2026-06-19-55) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1150](forskrift/2026-06-19-1150)).
 
 ## § 8. Midlertidig forbud
 
@@ -144,21 +151,21 @@ Tvangsmulkt ilegges den ansvarlige for overtredelsen. Er overtredelsen skjedd p�
 
 Kongen kan gi forskrift om ileggelse og utmåling av overtredelsesgebyr til den som forsettlig eller uaktsomt overtrer
 
-1. bestemmelser i forskrift gitt med hjemmel i [§§ 3](lov/2024-06-25-69/§3), [4](lov/2024-06-25-69/§4), [6](lov/2024-06-25-69/§6), [7](lov/2024-06-25-69/§7), [8](lov/2024-06-25-69/§8), [10](lov/2024-06-25-69/§10) og [11](lov/2024-06-25-69/§11)
+1. bestemmelser i forskrift gitt med hjemmel i [§§ 3](lov/2024-06-25-69/§3), [4](lov/2024-06-25-69/§4), [4 a](lov/2024-06-25-69/§4a), [6](lov/2024-06-25-69/§6), [7](lov/2024-06-25-69/§7), [8](lov/2024-06-25-69/§8), [10](lov/2024-06-25-69/§10) og [11](lov/2024-06-25-69/§11)
 2. plikter som følger av enkeltvedtak gitt med hjemmel i [§§ 6](lov/2024-06-25-69/§6) til [9](lov/2024-06-25-69/§9)
-3. plikter som følger av enkeltvedtak gitt med hjemmel i forskrift i medhold av [§§ 3](lov/2024-06-25-69/§3), [4](lov/2024-06-25-69/§4), [6](lov/2024-06-25-69/§6), [8](lov/2024-06-25-69/§8), [10](lov/2024-06-25-69/§10) og [11](lov/2024-06-25-69/§11).
+3. plikter som følger av enkeltvedtak gitt med hjemmel i forskrift i medhold av [§§ 3](lov/2024-06-25-69/§3), [4](lov/2024-06-25-69/§4), [4 a](lov/2024-06-25-69/§4a), [6](lov/2024-06-25-69/§6), [8](lov/2024-06-25-69/§8), [10](lov/2024-06-25-69/§10) og [11](lov/2024-06-25-69/§11).
 
 Foretak kan ilegges overtredelsesgebyr dersom overtredelsen ble begått av noen som handlet på vegne av foretaket. Det gjelder selv om ingen enkeltperson kan ilegges overtredelsesgebyr for overtredelsen.
 
 Adgangen til å ilegge overtredelsesgebyr foreldes 2 år etter at overtredelsen er opphørt. Fristen avbrytes ved at tilsynsmyndigheten gir forhåndsvarsel eller fatter vedtak om overtredelsesgebyr.
 
-> **Endres** ved lov [19 juni 2026 nr. 55](lov/2026-06-19-55) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1150](forskrift/2026-06-19-1150)).
+> Endret ved lov [19 juni 2026 nr. 55](lov/2026-06-19-55) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1150](forskrift/2026-06-19-1150)).
 
 ## § 15. Straff
 
-I forskrift etter [§§ 3](lov/2024-06-25-69/§3), [4](lov/2024-06-25-69/§4), [6](lov/2024-06-25-69/§6), [8](lov/2024-06-25-69/§8), [10](lov/2024-06-25-69/§10) og [11](lov/2024-06-25-69/§11) kan det bestemmes at forsettlig eller uaktsom overtredelse av forskriften straffes med bøter.
+I forskrift etter [§§ 3](lov/2024-06-25-69/§3), [4](lov/2024-06-25-69/§4), [4 a](lov/2024-06-25-69/§4a), [6](lov/2024-06-25-69/§6), [8](lov/2024-06-25-69/§8), [10](lov/2024-06-25-69/§10) og [11](lov/2024-06-25-69/§11) kan det bestemmes at forsettlig eller uaktsom overtredelse av forskriften straffes med bøter.
 
-> **Endres** ved lov [19 juni 2026 nr. 55](lov/2026-06-19-55) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1150](forskrift/2026-06-19-1150)).
+> Endret ved lov [19 juni 2026 nr. 55](lov/2026-06-19-55) (i kraft 1 jan 2027 iflg. [res. 19 juni 2026 nr. 1150](forskrift/2026-06-19-1150)).
 
 ## § 16. Ikrafttredelse
 
