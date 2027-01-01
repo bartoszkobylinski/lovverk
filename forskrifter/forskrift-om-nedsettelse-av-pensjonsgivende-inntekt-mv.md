@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "1998-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "f4ee8fa5715f1bf13a4138cf9cb996e7f76e2340048b379d3e4c8e3e319dcf03"
+xml_hash: "1d3ec5df5113bb3c266e28998f39299ff5359cdd7e8419129078072484c56799"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -45,13 +45,12 @@ Pensjonsgivende inntekt nedsettes ikke når:
 1. nedsettelsen av den pensjonsgivende inntekt ikke vil utgjøre mer enn 25 prosent av folketrygdens grunnbeløp for det inntektsår nedsettelsen gjelder,
 2. fastsatt skatt nedsettes etter søknad i forbindelse med etterbetaling av skatte- og avgiftspliktige ytelser etter opptjeningsåret,
 3. det pågår avdragsbetaling i henhold til avtale mellom Innkrevingsmyndigheten og skattyter, og denne ikke misligholdes,
-4. det pågår tvangsmessig innfordring i form av utleggstrekk,
-5. videre innfordring etter skattekontorets avgjørelse foreløpig er stilt i bero fordi skatte- og avgiftskravet er sikret ved pant,
-6. skatte- og avgiftskravet er brakt inn for domstolene, og saken ikke er endelig avgjort,
-7. det er klart at fastsettingen vil bli endret,
-8. foreldre, adoptivforeldre eller pleieforeldre som skattlegges under ett med barn, jf. [skatteloven § 2-14](lov/1999-03-26-14/§2-14) første, annet og tredje ledd, får nedsatt eller ettergitt skatt av formue og/eller inntekt som ikke har inngått i beregningsgrunnlaget for pensjonsgivende inntekt.
+4. videre innfordring etter skattekontorets avgjørelse foreløpig er stilt i bero fordi skatte- og avgiftskravet er sikret ved pant,
+5. skatte- og avgiftskravet er brakt inn for domstolene, og saken ikke er endelig avgjort,
+6. det er klart at fastsettingen vil bli endret,
+7. foreldre, adoptivforeldre eller pleieforeldre som skattlegges under ett med barn, jf. [skatteloven § 2-14](lov/1999-03-26-14/§2-14) første, annet og tredje ledd, får nedsatt eller ettergitt skatt av formue og/eller inntekt som ikke har inngått i beregningsgrunnlaget for pensjonsgivende inntekt.
 
-> Endret ved [forskrifter 9 des 2016 nr. 1508](forskrift/2016-12-09-1508) (i kraft 1 jan 2017), [12 okt 2020 nr. 2017](forskrift/2020-10-12-2017) (i kraft 1 nov 2020), [13 juni 2025 nr. 1017](forskrift/2025-06-13-1017) (i kraft 1 jan 2026). **Endres** ved forskrift [13 juni 2025 nr. 1017](forskrift/2025-06-13-1017) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 9 des 2016 nr. 1508](forskrift/2016-12-09-1508) (i kraft 1 jan 2017), [12 okt 2020 nr. 2017](forskrift/2020-10-12-2017) (i kraft 1 nov 2020), [13 juni 2025 nr. 1017](forskrift/2025-06-13-1017) (i kraft 1 jan 2026), [13 juni 2025 nr. 1017](forskrift/2025-06-13-1017) (i kraft 1 jan 2027).
 
 ### § 4
 
