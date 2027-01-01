@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Forsvarsdepartementet"
 date_in_force: "2014-01-01"
-last_change_in_force: "2026-07-25"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-03-24"
-xml_hash: "5f5bed63e2ab770b8ba3d0b7c9c4a7ca83bd699964c127893cd942182b4ea29f"
+xml_hash: "085fae480bd2c07ea0874fccd24e9266657b153bb4d50c6af9da8a5ecfadbd3a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -355,7 +355,7 @@ Oppdragsgiver kan benytte konkurranse med forhandling uten forutgående kunngjø
 7. dersom varene i en varekontrakt skal produseres kun med sikte på forskning og utvikling. Dette gjelder ikke ved produksjon i større mengder for å påvise varens kommersielle muligheter eller for å dekke forsknings- og utviklingsomkostninger,
 8. ved tilleggsleveranser i en varekontrakt fra den opprinnelige leverandør til delvis fornyelse av normale leveranser eller installasjoner, eller til utvidelse av allerede foretatte leveranser eller installasjoner, dersom skifte av leverandør vil pålegge oppdragsgiveren å anskaffe utstyr som er teknisk uforenlig med eksisterende utstyr, eller som skaper uforholdsmessig store tekniske vanskeligheter ved drift og vedlikehold. Varigheten for den opprinnelige kontrakten og tilleggsleveransen må normalt ikke overstige fem år, med unntak av under særlige omstendigheter som tar hensyn til det leverte materialet og installasjoner eller systemers forventede levetid og de tekniske vanskeligheter som et leverandørskifte kan medføre,
 9. dersom varene noteres og kjøpes på en varebørs,
-10. dersom varene anskaffes på særdeles fordelaktige vilkår, enten hos en leverandør som endelig innstiller sin virksomhet eller et konkursbo, tvangsakkord eller en tilsvarende behandling,
+10. dersom varene anskaffes på særdeles fordelaktige vilkår, enten hos en leverandør som endelig innstiller sin virksomhet eller et konkursbo, i en rekonstruksjonsforhandling eller en tilsvarende behandling,
 11. ved tilleggstjenester som ikke var med i det opprinnelige prosjektforslag eller i den opprinnelige kontrakten og tilleggsarbeider som ikke var med i den opprinnelige kunngjøring eller i den opprinnelige kontrakten, forutsatt at:
 
     1. forhold oppdragsgiver ikke kunne forutse gjør det nødvendig å utføre tilleggstjenesten eller tilleggsarbeidet for å utføre de tjenestene som opprinnelig ble beskrevet,
@@ -366,7 +366,7 @@ Oppdragsgiver kan benytte konkurranse med forhandling uten forutgående kunngjø
 13. ved kontrakter vedrørende levering av luft- og sjøtransporttjenester til væpnede styrker eller sikkerhetsstyrker som skal eller er stasjonert i utlandet når oppdragsgiver er nødt til å anskaffe slike tjenester fra en leverandør som kun kan garantere for et tilbud i så kort tid at fristen for prosedyrene begrenset konkurranse eller konkurranse med forhandlinger etter forutgående kunngjøring ikke kan overholdes,
 14. ved dekningskjøp som er nødvendig som følge av at en kontrakt er kjent uten virkning etter reglene i [kapittel 14](forskrift/2013-10-04-1185/kap14), forutsatt at det er umulig å overholde fristene fastsatt i denne forskrift og kontrakt ikke inngås for en lengre periode enn det som er nødvendig for å gjennomføre en konkurranse i samsvar med forskriften.
 
-> **Endres** ved forskrift [13 nov 2026 nr. 2342](forskrift/2026-11-13-2342) (i kraft 1 jan 2027).
+> Endret ved forskrift [13 nov 2026 nr. 2342](forskrift/2026-11-13-2342) (i kraft 1 jan 2027).
 
 ### Kapittel 6. Rammeavtaler
 
@@ -881,8 +881,8 @@ Oppdragsgiver kan fastsette bestemmelser om priser eller betaling til deltagerne
 
 (2) Oppdragsgiver kan avvise leverandører som:
 
-1. er konkurs, under gjeldsforhandling eller avvikling, har innstilt sin virksomhet eller befinner seg i en tilsvarende prosess med hjemmel i nasjonale lover og forskrifter,
-2. er begjært konkurs, har begjært åpning av gjeldsforhandling eller tvangsoppløsning eller annen lignende prosess med hjemmel i nasjonale lover og forskrifter,
+1. er konkurs, under rekonstruksjonsforhandling eller avvikling, har innstilt sin virksomhet eller befinner seg i en tilsvarende prosess med hjemmel i nasjonale lover og forskrifter,
+2. er begjært konkurs, har begjært åpning av rekonstruksjonsforhandling eller tvangsoppløsning eller annen lignende prosess med hjemmel i nasjonale lover og forskrifter,
 3. ved en rettskraftig dom er kjent skyldig i straffbare forhold som angår den yrkesmessige vandel, som for eksempel overtredelse av [lov 18. desember 1987 nr. 93](lov/1987-12-18-93) om kontroll med eksport av strategiske varer, tjenester og teknologi mv.,
 4. i sitt yrke har gjort seg skyldig i alvorlige forsømmelser mot faglige og etiske krav i vedkommende bransje, som for eksempel mislighold av forpliktelser vedrørende beskyttelse av gradert informasjon eller forsyningssikkerheten, relasjon til en tidligere kontrakt,
 5. ikke har oppfylt sine forpliktelser vedrørende innbetaling av trygdeavgifter i samsvar med lovbestemmelser i den stat hvor han er etablert, eller i Norge,
@@ -894,7 +894,7 @@ Oppdragsgiver kan fastsette bestemmelser om priser eller betaling til deltagerne
 
 (4) Denne bestemmelsen gjelder tilsvarende for avvisning av underleverandører.
 
-> **Endres** ved forskrift [13 nov 2026 nr. 2342](forskrift/2026-11-13-2342) (i kraft 1 jan 2027).
+> Endret ved forskrift [13 nov 2026 nr. 2342](forskrift/2026-11-13-2342) (i kraft 1 jan 2027).
 
 ### § 11-13. Avvisning på grunn av forhold ved tilbudet
 
