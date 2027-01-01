@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2020-04-15"
-last_change_in_force: "2025-04-15"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-06-29"
-xml_hash: "d98f7dfd0a153a5e133d5a76bc2916d8add6faf5300c0c3ea343680028eb3b73"
+xml_hash: "8d9c553a3a346bc2b6245f1e1d408fc5aead40cb44ddcad8118cdbb18ac25e27"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,7 +34,9 @@ Det gjøres unntak fra kravet om varighet for grunnutdanning for yrkessjåfør o
 
 Hvis en utdanning ikke lenger oppfyller vilkårene for godkjenning, har søkeren rett til lån og stipend ut påbegynt semester. Et høstsemester varer normalt fra 16. august til 15. januar, og et vårsemester fra 16. januar til 15. juni.
 
-> **Endres** ved forskrift [16 des 2026 nr. 2915](forskrift/2026-12-16-2915) (i kraft 1 jan 2027).
+Utdanninger etter [§ 3 femte ledd](forskrift/2020-03-27-562/§3/ledd/5) ved nettskoler som var godkjent etter [voksenopplæringsloven](lov/2009-06-19-95) før 1. januar 2027, gir rett til lån og stipend frem til 15. juni 2027.
+
+> Endret ved forskrift [16 des 2026 nr. 2915](forskrift/2026-12-16-2915) (i kraft 1 jan 2027).
 
 ## § 3. Krav om godkjenning etter en utdanningslov
 
@@ -46,9 +48,9 @@ Utdanning etter [folkehøyskoleloven](lov/2002-12-06-72) eller etter [privatskol
 
 Utdanning etter [universitets- og høyskoleloven](lov/2005-04-01-15) eller [fagskoleloven](lov/2018-06-08-28) godkjennes for utdanningsstøtte.
 
-Utdanning som tilsvarer universitets- og høyskoleutdanning ved offentlige utdanningsinstitusjoner eller som følger læreplaner for videregående opplæring ved nettskoler eller studieforbund som er godkjent etter voksenopplæringsloven, godkjennes for utdanningsstøtte. Utdanningen skal føre frem til eksamen.
+Utdanning som tilsvarer universitets- og høyskoleutdanning ved offentlige utdanningsinstitusjoner eller som følger læreplaner for videregående opplæring ved studieforbund som er godkjent etter [voksenopplæringsloven](lov/2009-06-19-95), godkjennes for utdanningsstøtte. Utdanningen skal føre frem til eksamen.
 
-> Endret ved forskrifter [24 mars 2021 nr. 1027](forskrift/2021-03-24-1027), [4 mars 2024 nr. 377](forskrift/2024-03-04-377) (i kraft 15 april 2024, med virkning fra 16 aug 2024). **Endres** ved forskrift [16 des 2026 nr. 2915](forskrift/2026-12-16-2915) (i kraft 1 jan 2027).
+> Endret ved forskrifter [24 mars 2021 nr. 1027](forskrift/2021-03-24-1027), [4 mars 2024 nr. 377](forskrift/2024-03-04-377) (i kraft 15 april 2024, med virkning fra 16 aug 2024), [16 des 2026 nr. 2915](forskrift/2026-12-16-2915) (i kraft 1 jan 2027).
 
 ## § 4. Andre utdanninger som godkjennes
 
