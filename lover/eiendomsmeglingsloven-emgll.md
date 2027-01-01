@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2008-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-19"
-xml_hash: "95edc7bdc326fe63bbc64fce91d96d56946ccd56b3dc43a51f9c4ff684f01336"
+xml_hash: "0232eb23caae48ba4f19c0de05ea2c37f7d57ef22061a586bbce0ee98c34b61c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-31T10:11:58.876981+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -501,11 +501,11 @@ Oppdragstakeren kan ikke binde oppdragsgiveren overfor en tredjeperson uten sær
 3. utferdigelse av konsesjonssøknad og andre søknader, erklæringer e.l. og
 4. gjennomføringen av det økonomiske oppgjøret.
 
-(2) Oppdragstakere som bistår med oppgaver som nevnt i første ledd nr. 1, 2 eller 4 er etter [lov 12. desember 1975 nr. 59 om dokumentavgift](lov/1975-12-12-59), [lov 6. juni 2003 nr. 39 om burettslag](lov/2003-06-06-39) og [lov 7. juni 1935 nr. 2 om tinglysing](lov/1935-06-07-2), ansvarlig for at avgifter, gebyrer og renter knyttet til tinglysing av skjøte og andre dokumenter som har sammenheng med salget, blir betalt.
+(2) Oppdragstakere som bistår med oppgaver som nevnt i første ledd nr. 1, 2 eller 4 er etter [særavgiftsloven kapittel 21](lov/2026-06-19-41/kap21), [lov 6. juni 2003 nr. 39 om burettslag](lov/2003-06-06-39) og [lov 7. juni 1935 nr. 2 om tinglysing](lov/1935-06-07-2), ansvarlig for at avgifter, gebyrer og renter knyttet til tinglysing av skjøte og andre dokumenter som har sammenheng med salget, blir betalt.
 
 (3) Oppdragstakere som forestår oppgjør, skal sørge for at kjøperen har fått rettsvern for sitt erverv før kjøpesummen disponeres på vegne av selgeren. Departementet kan gi nærmere regler i forskrift om gjennomføring av det økonomiske oppgjøret, herunder unntak fra regelen i første punktum.
 
-> Endret ved lover [11 apr 2014 nr. 12](lov/2014-04-11-12) (ikr. 1 juli 2014 iflg. [res. 11 apr 2014 nr. 547](forskrift/2014-04-11-547)), [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)), [10 april 2025 nr. 10](lov/2025-04-10-10) (i kraft 1 juli 2025 iflg. [res. 10 juni 2025 nr. 987](forskrift/2025-06-10-987), tidligere § 6-9). **Endres** ved lov [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
+> Endret ved lover [11 apr 2014 nr. 12](lov/2014-04-11-12) (ikr. 1 juli 2014 iflg. [res. 11 apr 2014 nr. 547](forskrift/2014-04-11-547)), [4 des 2015 nr. 96](lov/2015-12-04-96) (ikr. 1 jan 2016 iflg. [res. 4 des 2015 nr. 1399](forskrift/2015-12-04-1399)), [10 april 2025 nr. 10](lov/2025-04-10-10) (i kraft 1 juli 2025 iflg. [res. 10 juni 2025 nr. 987](forskrift/2025-06-10-987), tidligere § 6-9), [19 juni 2026 nr. 41](lov/2026-06-19-41) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2205](forskrift/2026-10-30-2205)).
 
 ## Kapittel 7. Vederlag. Utlegg
 
