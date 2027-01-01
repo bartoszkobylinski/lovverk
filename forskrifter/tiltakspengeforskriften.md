@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2014-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-04-01"
-xml_hash: "6d4c29bf1660baa17d49416c7fafe21bd358c271a0ef2bd5cdddf4d5d4f70178"
+xml_hash: "2dfa571302f823159e2c47f9506f903dcff2507c7431dd8209694ed83884e86c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -47,11 +47,11 @@ Det kan også gis tiltakspenger til deltakere fra Norge på arbeidsmarkedstiltak
 
 ## § 3. Tiltakspenger og barnetillegg
 
-Tiltakspenger kan gis til tiltaksdeltakere som har fylt 18 år. Tiltakspengene utgjør 312 kroner per dag. Det gis et barnetillegg på 56 kroner per dag for hvert barn under 16 år som tiltaksdeltakeren forsørger.
+Tiltakspenger kan gis til tiltaksdeltakere som har fylt 18 år. Tiltakspengene utgjør 327 kroner per dag. Det gis et barnetillegg på 58 kroner per dag for hvert barn under 16 år som tiltaksdeltakeren forsørger.
 
 Det er et vilkår for rett til barnetillegg at barnet er bosatt og oppholder seg i Norge, herunder Svalbard. Det gis likevel barnetillegg under utenlandsopphold hvis oppholdet eller oppholdene til sammen ikke varer mer enn 90 dager i løpet av en tolvmånedersperiode.
 
-> Endret ved [forskrifter 21 des 2015 nr. 1829](forskrift/2015-12-21-1829) (i kraft 1 jan 2016), [4 juni 2020 nr. 1154](forskrift/2020-06-04-1154) (i kraft 1 juli 2020), [22 des 2021 nr. 3844](forskrift/2021-12-22-3844) (i kraft 1 jan 2022, se endringsforskriften for overgangsregler), [24 jan 2023 nr. 88](forskrift/2023-01-24-88) (med virkning fra og med 1 jan 2023), [19 des 2023 nr. 2204](forskrift/2023-12-19-2204) (i kraft 1 jan 2024), [8 jan 2024 nr. 49](forskrift/2024-01-08-49) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 21 des 2015 nr. 1829](forskrift/2015-12-21-1829) (i kraft 1 jan 2016), [4 juni 2020 nr. 1154](forskrift/2020-06-04-1154) (i kraft 1 juli 2020), [22 des 2021 nr. 3844](forskrift/2021-12-22-3844) (i kraft 1 jan 2022, se endringsforskriften for overgangsregler), [24 jan 2023 nr. 88](forskrift/2023-01-24-88) (med virkning fra og med 1 jan 2023), [19 des 2023 nr. 2204](forskrift/2023-12-19-2204) (i kraft 1 jan 2024), [8 jan 2024 nr. 49](forskrift/2024-01-08-49) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026), [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
 
 ## § 4. (Opphevet)
 
