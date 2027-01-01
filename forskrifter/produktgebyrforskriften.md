@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Klima- og miljødepartementet"
 date_in_force: "2024-07-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "e09ba7d7cb1447dceaa0072e98317b9b7a5882e7c40fe2c50bcefffe9cb0b7f7"
+xml_hash: "7c9e1af806752cb22ffff7337549798a026efa5d885ebe8700e80498a8457b85"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -57,14 +57,14 @@ Ved kontroll skal den ansvarlige for virksomheten betale gebyr etter følgende s
 
 |  | *Sats for endags stedlig tilsyn* | *Sats for flerdags stedlig tilsyn* | *Sats for digitalt tilsyn* | *Sats for dokumenttilsyn* |
 | --- | --- | --- | --- | --- |
-| 1 | kr 53 800 | kr 107 700 | kr 51 100 | kr 9 500 |
-| 2 | kr 43 100 | kr 96 900 | kr 40 900 | kr 8 200 |
-| 3 | kr 32 300 | kr 86 100 | kr 30 600 | kr 6 800 |
-| 4 | kr 21 600 | kr 75 300 | kr 20 400 | kr 5 400 |
-| 5 | kr 10 800 | kr 64 600 | kr 10 200 | kr 4 100 |
-| 6 | kr 5 300 | kr 53 800 | kr 5 100 | kr 2 800 |
+| 1 | kr 55 700 | kr 111 500 | kr 53 000 | kr 9 800 |
+| 2 | kr 44 700 | kr 100 400 | kr 42 300 | kr 8 500 |
+| 3 | kr 33 500 | kr 89 200 | kr 31 700 | kr 7 100 |
+| 4 | kr 22 300 | kr 78 000 | kr 21 100 | kr 5 600 |
+| 5 | kr 11 200 | kr 66 900 | kr 10 600 | kr 4 200 |
+| 6 | kr 5 500 | kr 55 700 | kr 5 300 | kr 2 900 |
 
-> Endret ved forskrifter [6 des 2024 nr. 3029](forskrift/2024-12-06-3029) (i kraft 1 jan 2025), [14 nov 2025 nr. 2413](forskrift/2025-11-14-2413) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2766](forskrift/2026-12-08-2766) (i kraft 1 jan 2027).
+> Endret ved forskrifter [6 des 2024 nr. 3029](forskrift/2024-12-06-3029) (i kraft 1 jan 2025), [14 nov 2025 nr. 2413](forskrift/2025-11-14-2413) (i kraft 1 jan 2026), [8 des 2026 nr. 2766](forskrift/2026-12-08-2766) (i kraft 1 jan 2027).
 
 ## § 5. Tidsavgrensede kontrollaksjoner
 
