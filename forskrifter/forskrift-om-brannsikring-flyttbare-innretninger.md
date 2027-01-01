@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1984-01-31"
-last_change_in_force: "2026-11-25"
+last_change_in_force: "2027-01-01"
 last_updated: "2016-02-16"
-xml_hash: "90492505a0640de49cc455c38d4049ade3d2d95715c1c560be837dbd51232444"
+xml_hash: "02fe83c314e750bcdf60d0f6c8dc136105d6ef78c0e1a9ee7dd0973dffe0f3f8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -862,11 +862,11 @@ Kraftforsyningssystemet skal bestå av minst to uavhengige kraftkilder, som hver
 
 5\.
 
-Deteksjonssystemet skal være oppdelt i sløyfer. Det skal være separate sløyfer for boligkvarteret, for maskinrom av kategori A og for eksplosjonsfarlige områder.
+Deteksjonssystemet skal være oppdelt i sløyfer. Det skal være separate sløyfer for boligkvarteret, for maskinrom av kategori A og for eksplosjonsfarlige områder. Sløyfer for batterirom eller rom med elektrokjemiske kondensatorsystemer skal ikke kobles til sløyfer for boligkvarter eller eksplosjonsfarlige områder.
 
 6\.
 
-Alle områder i maskinrom av kategori A og i nødgeneratorrom skal være effektivt overvåket av egnede detektorer. Det skal tilstrebes en særskilt god dekning av spesielt brannfarlige områder ved motorer, generatorer og oljefyrte kjeler. Detektorinstallasjonen skal være basert på to forskjellige detektorprinsipper hvorav det ene skal være følsomt overfor forbrenningsgasser (røkdetektorer). I boligkvarteret skal detektorinstallasjonen være basert på røkdetektorer.
+Alle områder i maskinrom av kategori A, nødgeneratorrom, batterirom og rom med elektrokjemiske kondensatorsystemer skal være effektivt overvåket av egnede detektorer. Det skal tilstrebes en særskilt god dekning av spesielt brannfarlige områder ved motorer, generatorer og oljefyrte kjeler. Detektorinstallasjonen skal være basert på to forskjellige detektorprinsipper, der det ene skal være følsomt overfor forbrenningsgasser (røykdetektorer). I boligkvarteret skal detektorinstallasjonen være basert på røykdetektorer.
 
 7\.
 
@@ -892,7 +892,7 @@ Automatisk brannalarmanlegg skal være sertifisert i henhold til krav gitt i ane
 
 Det skal verifiseres at systemet er forskriftsmessig utført og at systemet virker tilfredsstillende, samt at de installerte alarmklokker og høyttalere m.m. kan høres av de ombordværende overalt i boligkvarter, arbeidsrom og maskinrom. Minst en gang hvert år, skal det ved en praktisk prøve undersøkes om alarmsystemet virker tilfredsstillende.
 
-> Endret ved [forskrifter 11 april 2003 nr. 493](forskrift/2003-04-11-493) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 11 april 2003 nr. 493](forskrift/2003-04-11-493) (i kraft 1 juli 2003), [28 juni 2004 nr. 1046](forskrift/2004-06-28-1046), [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ### § 23. Kommunikasjonssystem.
 
