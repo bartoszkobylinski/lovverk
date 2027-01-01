@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2025-04-25"
-last_change_in_force: "2025-08-15"
+last_change_in_force: "2027-01-01"
 last_updated: "2025-05-19"
-xml_hash: "4c9f699caea21cbb3ada2fc4832e91c64a05c37e0c2c70cbfe1a9c913b537554"
+xml_hash: "9343aad869f1ba242d0bbae6760f2ea505487b5d34da92820649beafee52ff28"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -83,17 +83,31 @@ Finner Helsedirektoratet at noen av bestemmelsene i [§ 4](forskrift/2025-04-25-
 
 Samtidig med pålegget om retting kan Helsedirektoratet ilegge tvangsmulkt i samsvar med [matloven § 26](lov/2003-12-19-124/§26).
 
-## § 8. Overgangsbestemmelse
+## § 8. Ileggelse av overtredelsesgebyr
+
+I samsvar med vilkårene i [matloven § 26a](lov/2003-12-19-124/§26a) kan Helsedirektoratet ilegge virksomheter som forsettlig eller uaktsomt overtrer [§ 4](forskrift/2025-04-25-684/§4) i denne forskriften overtredelsesgebyr på inntil fire prosent av virksomhetens årsomsetning eller inntil 20 ganger folketrygdens grunnbeløp (G), der det høyeste beløpet utgjør den øvre rammen.
+
+Ved avgjørelsen om overtredelsesgebyr skal ilegges og ved utmålingen av gebyret, kan det blant annet legges vekt på følgende momenter:
+
+1. overtredelsens grovhet og varighet
+2. grad av skyld
+3. eventuelle tidligere overtredelser av denne forskriften
+4. om flere personer berøres av overtredelsen
+5. momentene som nevnt i [forvaltningsloven § 44 tredje ledd](lov/1967-02-10/§44/ledd/3) og [§ 46 andre ledd](lov/1967-02-10/§46/ledd/2).
+
+> Tilføyd ved forskrift [15 aug 2025 nr. 1645](forskrift/2025-08-15-1645) (i kraft 1 jan 2027).
+
+## § 9. Overgangsbestemmelse
 
 Kravene i forskriftens [§§ 4](forskrift/2025-04-25-684/§4) og [5](forskrift/2025-04-25-684/§5) får ikke anvendelse overfor virksomheter som omfattes av [§ 2 første ledd](forskrift/2025-04-25-684/§2/ledd/1) før 25. oktober 2025.
 
-> **Endres** ved forskrift [15 aug 2025 nr. 1645](forskrift/2025-08-15-1645) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 aug 2025 nr. 1645](forskrift/2025-08-15-1645) (i kraft 1 jan 2027, tidligere § 8).
 
-## § 9. Ikrafttredelse
+## § 10. Ikrafttredelse
 
 Denne forskriften trer i kraft 25. april 2025.
 
-> **Endres** ved forskrift [15 aug 2025 nr. 1645](forskrift/2025-08-15-1645) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 aug 2025 nr. 1645](forskrift/2025-08-15-1645) (i kraft 1 jan 2027, tidligere § 9).
 
 ## Vedlegg I til forskrift om forbud mot markedsføring av visse næringsmidler særlig rettet mot barn
 
