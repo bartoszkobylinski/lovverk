@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2015-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2021-08-26"
-xml_hash: "d2b78ca3ad284530eb63346ed20e74c01fa1260b99f00333789aed639c428169"
+xml_hash: "9d3b0bdd53c736e99bcb18f396eb075985871a6e6848a3f0297ba0dd3e4c1264"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-01T10:53:16.759325+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -51,7 +51,7 @@ Departementet kan i forskrift gi regler om opplysningspliktens omfang.
 
 Skattedirektoratet kan fastsette skjemaer som skal benyttes når det skal gis opplysninger.
 
-> Endret ved lover [20 juni 2014 nr. 23](lov/2014-06-20-23), [19 des 2014 nr. 86](lov/2014-12-19-86), [27 mai 2016 nr. 12](lov/2016-05-27-12), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2019 nr. 32](lov/2019-06-21-32) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2698](forskrift/2020-12-11-2698)), [21 des 2020 nr. 169](lov/2020-12-21-169) (ikr. 1 jan 2021), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med unntak i saker om utlegg, se [ikrafttredelsesvedtaket](forskrift/2025-06-10-967) bokstav a).
+> Endret ved lover [20 juni 2014 nr. 23](lov/2014-06-20-23), [19 des 2014 nr. 86](lov/2014-12-19-86), [27 mai 2016 nr. 12](lov/2016-05-27-12), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2019 nr. 32](lov/2019-06-21-32) (ikr. 1 jan 2021 iflg. [res. 11 des 2020 nr. 2698](forskrift/2020-12-11-2698)), [21 des 2020 nr. 169](lov/2020-12-21-169) (ikr. 1 jan 2021), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med gradvis anvendelse i saker om utlegg).
 
 ## § 4. Frist for levering av opplysninger
 
@@ -109,7 +109,7 @@ Statistisk sentralbyrå skal ha tilgang til opplysningene i registeret i forbind
 
 Tilgangen er begrenset til opplysninger som organet har hjemmel i lov til å innhente.
 
-> Endret ved [lover 27 mai 2016 nr. 12](lov/2016-05-27-12), [20 des 2016 nr. 118](lov/2016-12-20-118) (med virkning fra inntektsåret 2017), [19 des 2017 nr. 122](lov/2017-12-19-122) (ikr. 1 apr 2018 iflg. [res. 16 feb 2018 nr. 220](forskrift/2018-02-16-220)), [20 des 2019 nr. 100](lov/2019-12-20-100) (ikr. 1 nov 2020 iflg. [res. 30 okt 2020 nr. 2181](forskrift/2020-10-30-2181)), [22 jan 2021 nr. 2](lov/2021-01-22-2) (ikr. 1 jan 2021), [18 juni 2021 nr. 97](lov/2021-06-18-97) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](forskrift/2022-10-14-1739)), [17 juni 2022 nr. 44](lov/2022-06-17-44) (i kraft 1 jan 2023 iflg. [res. 17 juni 2022 nr. 1037](forskrift/2022-06-17-1037)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med unntak i saker om utlegg, se [ikrafttredelsesvedtaket](forskrift/2025-06-10-967) bokstav a).
+> Endret ved [lover 27 mai 2016 nr. 12](lov/2016-05-27-12), [20 des 2016 nr. 118](lov/2016-12-20-118) (med virkning fra inntektsåret 2017), [19 des 2017 nr. 122](lov/2017-12-19-122) (ikr. 1 apr 2018 iflg. [res. 16 feb 2018 nr. 220](forskrift/2018-02-16-220)), [20 des 2019 nr. 100](lov/2019-12-20-100) (ikr. 1 nov 2020 iflg. [res. 30 okt 2020 nr. 2181](forskrift/2020-10-30-2181)), [22 jan 2021 nr. 2](lov/2021-01-22-2) (ikr. 1 jan 2021), [18 juni 2021 nr. 97](lov/2021-06-18-97) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](forskrift/2022-10-14-1739)), [17 juni 2022 nr. 44](lov/2022-06-17-44) (i kraft 1 jan 2023 iflg. [res. 17 juni 2022 nr. 1037](forskrift/2022-06-17-1037)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med gradvis anvendelse i saker om utlegg).
 
 1 Inkurie: Ved endring [17 juni 2022 nr. 44](lov/2022-06-17-44) ble «barnevernsloven» ved en inkurie endret tilbake til «barnevernloven».
 
