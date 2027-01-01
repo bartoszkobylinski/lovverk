@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2000-04-14"
-last_change_in_force: "2023-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-24"
-xml_hash: "f435306a9fe9962ca6efd1f7b81bdf49bb1459cb2248a2bf9f1fe8ae0c052178"
+xml_hash: "6f83a099932671fffad3b54d4b8c53570c1e49ceb715a81f18b38e99c0eb8a6d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "31998L0026"
@@ -59,7 +59,7 @@ Med oppgjør menes endelig overføring av penger eller finansielle instrumenter 
 
 Med oppdrag menes deltakers ordre om å overføre betalinger eller finansielle instrumenter til en annen deltaker i systemet.
 
-Med innledning av insolvensbehandling menes tidspunkt for åpning av gjeldsforhandling etter [lov 8. juni 1984 nr. 58](lov/1984-06-08-58) om gjeldsforhandling og konkurs (konkursloven) [§ 4](lov/1984-06-08-58/§4) fjerde ledd, tidspunkt for åpning av konkurs etter [konkursloven § 74](lov/1984-06-08-58/§74) første ledd, eller tidspunkt for vedtak om offentlig administrasjon etter [lov 10. april 2015 nr. 17](lov/2015-04-10-17) om finansforetak og finanskonsern [§ 21-11](lov/2015-04-10-17/§21-11).
+Med innledning av insolvensbehandling menes tidspunkt for åpning av rekonstruksjonsforhandling etter [lov 8. juni 1984 nr. 58](lov/1984-06-08-58) om rekonstruksjonsforhandling og konkurs [§ 4 fjerde ledd](lov/1984-06-08-58/§4/ledd/4), tidspunkt for åpning av konkurs etter [konkursloven § 74 første ledd](lov/1984-06-08-58/§74/ledd/1), eller tidspunkt for vedtak om offentlig administrasjon etter [lov 10. april 2015 nr. 17 om finansforetak og finanskonsern § 21-11](lov/2015-04-10-17/§21-11).
 
 Med betalingskort menes uttaks-, debet- og kredittkort eller lignende kort for uttak eller overføring av penger.
 
@@ -67,7 +67,7 @@ Med EØS menes Det europeiske økonomiske samarbeidsområdet.
 
 Med samvirkende system menes to eller flere system der operatørene har gjort avtale med hverandre om utføring av oppdrag på tvers av systemene. En ordning som er innført mellom samvirkende systemer, utgjør ikke et system.
 
-> Endret ved [lover 18 nov 2011 nr. 42](lov/2011-11-18-42) (ikr. 1 jan 2012 iflg. [res. 18 nov 2011 nr. 1107](forskrift/2011-11-18-1107)), [20 des 2018 nr. 103](lov/2018-12-20-103) (ikr. 1 jan 2019). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [18 nov 2011 nr. 42](lov/2011-11-18-42) (ikr. 1 jan 2012 iflg. [res. 18 nov 2011 nr. 1107](forskrift/2011-11-18-1107)), [20 des 2018 nr. 103](lov/2018-12-20-103) (ikr. 1 jan 2019), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ## Kapittel 2. Interbanksystemer
 
@@ -285,7 +285,7 @@ Departementet kan fastsette nærmere regler om:
 4. Dersom det oppstår tvist mellom betalingsmottakere og deres tilbydere av betalingstjenester om bestemmelser i forordning [(EU) 2015/751](eu/32015r0751), kan hver av partene kreve å få behandlet denne av kompetent organ som fastsatt i forskrift av departementet. I forskriften kan departementet fastsette nærmere bestemmelser om organets virksomhet, herunder bestemmelser om at utgifter til organets virksomhet skal utliknes på foretakene eller dekkes av partene. Så lenge tvisten er til behandling i organet, kan ingen av partene bringe tvisten inn for domstolene. En sak som er realitetsbehandlet av organet, kan bringes direkte inn for domstolene.
 5. utfylling og avgrensning av bestemmelsene i loven her.
 
-> Endret ved [lover 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771)), tidligere § 5-1, [20 des 2018 nr. 103](lov/2018-12-20-103) (ikr. 1 jan 2019), [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125)), tidligere § 6-1, [13 des 2019 nr. 79](lov/2019-12-13-79) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1778](forskrift/2019-12-13-1778)).
+> Endret ved [lover 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771), tidligere § 5-1), [20 des 2018 nr. 103](lov/2018-12-20-103) (ikr. 1 jan 2019), [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125), tidligere § 6-1), [13 des 2019 nr. 79](lov/2019-12-13-79) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1778](forskrift/2019-12-13-1778)).
 
 ### § 6-3. Taushetsplikt
 
@@ -293,7 +293,7 @@ Ansatte og tillitsvalgte i en institusjon som omfattes av denne lov, har taushet
 
 Taushetsplikten er ikke til hinder for at styret eller noen som har fullmakt fra styret gir andre finansforetak opplysninger som er mottatt i egenskap av operatør.
 
-> Endret ved [lover 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771)), tidligere § 5-2, [20 des 2018 nr. 103](lov/2018-12-20-103) (ikr. 1 jan 2019), [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125)), tidligere § 6-2.
+> Endret ved [lover 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771), tidligere § 5-2), [20 des 2018 nr. 103](lov/2018-12-20-103) (ikr. 1 jan 2019), [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125), tidligere § 6-2).
 
 ### § 6-4. Straffebestemmelser og tvangsmulkt
 
@@ -303,17 +303,17 @@ Foreldelsesfristen for adgang til å reise straffesak er 5 år.
 
 Hvis pålegg i medhold av loven ikke blir etterkommet, kan departementet bestemme at de personer eller den institusjon som skal oppfylle pålegget, skal betale en daglig løpende mulkt til forholdet er rettet. Pålegg om mulkt er tvangsgrunnlag for utlegg.
 
-> Endret ved [lover 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771)), tidligere § 5-3, [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125)), tidligere § 6-3.
+> Endret ved [lover 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771), tidligere § 5-3), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015), [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125), tidligere § 6-3).
 
 ### § 6-5. Lovens anvendelse på Svalbard
 
 Kongen gir forskrift om denne lovs anvendelse for Norges økonomiske sone og for Svalbard, Jan Mayen og bilandene, og kan fastsette særlige regler under hensyn til forholdene der.
 
-> Endret ved [lover 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771)), tidligere § 5-4, [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125)), tidligere § 6-4.
+> Endret ved [lover 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771), tidligere § 5-4), [23 nov 2018 nr. 87](lov/2018-11-23-87) (ikr. 1 apr 2019 iflg. [res. 15 feb 2019 nr. 125](forskrift/2019-02-15-125), tidligere § 6-4).
 
 ## Kapittel 7. Ikrafttredelse. Overgangsregler. Endringer i andre lover
 
-> Endret ved [lov 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771)), endret kapittelnummer fra 6.
+> Endret ved [lov 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771), tidligere kapittel 6).
 
 ### § 7-1. Ikrafttredelse og overgangsregler
 
@@ -321,7 +321,7 @@ Loven trer i kraft fra den tid Kongen bestemmer.[^1] De enkelte bestemmelser kan
 
 Departementet[^1] kan fastsette nærmere overgangsregler.
 
-> Endret ved [lov 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771)), tidligere § 6-1.
+> Endret ved [lov 4 juni 2010 nr. 20](lov/2010-06-04-20) (ikr. 1 juli 2010 iflg. [res. 4 juni 2010 nr. 771](forskrift/2010-06-04-771), tidligere § 6-1).
 
 1 Finansdepartementet iflg. [res. 17 des 1999 nr. 1344](forskrift/1999-12-17-1344), som ved [forskr. 13 apr 2000 nr. 324](forskrift/2000-04-13-324) satte loven ikr. fra 14 apr 2000.
 
