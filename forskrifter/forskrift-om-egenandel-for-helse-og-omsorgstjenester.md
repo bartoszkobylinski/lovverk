@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2012-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "d1ecb1eb096e59e0464017dd20c5b4a16ce8812cd37b44c37945a3b97b983a0e"
+xml_hash: "ea8fae8b9060a7cc9822913ee706674e46b2615b6cf672dc89909c48d6366561"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -52,7 +52,7 @@ Når vedtak om betaling er truffet skal kommunen straks gi underretning om dette
 
 Egenandelen må ikke overstige de reelle oppholdsutgifter. Kapitalutgiftene skal ikke tas med i beregningen av oppholdsutgiftene. Kommunen fastsetter oppholdsutgiftene ved den enkelte institusjon.
 
-Av inntekter inntil folketrygdens grunnbeløp, fratrukket et fribeløp på kroner 10 950 pr. år, kan det kreves betalt 75 prosent årlig. Av inntekter utover folketrygdens grunnbeløp betales inntil 85 prosent. Betalingen skal begrenses slik at enhver har i behold til eget bruk minst 25 prosent av folketrygdens grunnbeløp i tillegg til fordelen av fribeløpet. Beboer som, uten selv å ønske det, legges på dobbeltrom skal ved beregningen tilstås et fribeløp på kroner 52 950 pr. år.
+Av inntekter inntil folketrygdens grunnbeløp, fratrukket et fribeløp på kroner 11 500 pr. år, kan det kreves betalt 75 prosent årlig. Av inntekter utover folketrygdens grunnbeløp betales inntil 85 prosent. Betalingen skal begrenses slik at enhver har i behold til eget bruk minst 25 prosent av folketrygdens grunnbeløp i tillegg til fordelen av fribeløpet. Beboer som, uten selv å ønske det, legges på dobbeltrom skal ved beregningen tilstås et fribeløp på kroner 55 550 pr. år.
 
 Kommunen kan kreve egenandel av barn som har opphold i institusjon. En forutsetning for kommunens egenandelskrav er at barnet har selvstendig inntekt. Foreldrenes inntekts- og formuesforhold skal holdes utenfor egenandelsberegningen.
 
@@ -64,13 +64,13 @@ Dersom beboerens økonomiske situasjon endrer seg vesentlig, eller tidligere ved
 
 Arbeids- og velferdsetaten kan holde tilbake utbetaling av trygdeytelser og andre samordnede ytelser som legges til grunn for betaling av egenandel etter denne forskrift, jf. [folketrygdloven § 22-7](lov/1997-02-28-19/§22-7).
 
-> Endret ved [forskrifter 17 des 2012 nr. 1281](forskrift/2012-12-17-1281) (i kraft 1 jan 2013), [12 des 2013 nr. 1448](forskrift/2013-12-12-1448) (i kraft 1 jan 2014), [11 juni 2014 nr. 846](forskrift/2014-06-11-846) (i kraft 1 juli 2014), [17 des 2014 nr. 1705](forskrift/2014-12-17-1705) (i kraft 1 jan 2015), [17 des 2015 nr. 1730](forskrift/2015-12-17-1730) (i kraft 1 jan 2016), [20 des 2016 nr. 1825](forskrift/2016-12-20-1825) (i kraft 1 jan 2017), [20 des 2017 nr. 2259](forskrift/2017-12-20-2259) (i kraft 1 jan 2018), [17 des 2018 nr. 2038](forskrift/2018-12-17-2038) (i kraft 1 jan 2019), [17 des 2019 nr. 1887](forskrift/2019-12-17-1887) (i kraft 1 jan 2020), [18 des 2020 nr. 2987](forskrift/2020-12-18-2987) (i kraft 1 jan 2021), [21 des 2021 nr. 3791](forskrift/2021-12-21-3791) (i kraft 1 jan 2022), [21 des 2022 nr. 2405](forskrift/2022-12-21-2405) (i kraft 1 jan 2023), [19 des 2023 nr. 2194](forskrift/2023-12-19-2194) (i kraft 1 jan 2024), [16 des 2024 nr. 3180](forskrift/2024-12-16-3180) (i kraft 1 jan 2025), [17 des 2025 nr. 2619](forskrift/2025-12-17-2619) (i kraft 1 jan 2026). **Endres** ved forskrift [16 des 2026 nr. 2882](forskrift/2026-12-16-2882) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 17 des 2012 nr. 1281](forskrift/2012-12-17-1281) (i kraft 1 jan 2013), [12 des 2013 nr. 1448](forskrift/2013-12-12-1448) (i kraft 1 jan 2014), [11 juni 2014 nr. 846](forskrift/2014-06-11-846) (i kraft 1 juli 2014), [17 des 2014 nr. 1705](forskrift/2014-12-17-1705) (i kraft 1 jan 2015), [17 des 2015 nr. 1730](forskrift/2015-12-17-1730) (i kraft 1 jan 2016), [20 des 2016 nr. 1825](forskrift/2016-12-20-1825) (i kraft 1 jan 2017), [20 des 2017 nr. 2259](forskrift/2017-12-20-2259) (i kraft 1 jan 2018), [17 des 2018 nr. 2038](forskrift/2018-12-17-2038) (i kraft 1 jan 2019), [17 des 2019 nr. 1887](forskrift/2019-12-17-1887) (i kraft 1 jan 2020), [18 des 2020 nr. 2987](forskrift/2020-12-18-2987) (i kraft 1 jan 2021), [21 des 2021 nr. 3791](forskrift/2021-12-21-3791) (i kraft 1 jan 2022), [21 des 2022 nr. 2405](forskrift/2022-12-21-2405) (i kraft 1 jan 2023), [19 des 2023 nr. 2194](forskrift/2023-12-19-2194) (i kraft 1 jan 2024), [16 des 2024 nr. 3180](forskrift/2024-12-16-3180) (i kraft 1 jan 2025), [17 des 2025 nr. 2619](forskrift/2025-12-17-2619) (i kraft 1 jan 2026), [16 des 2026 nr. 2882](forskrift/2026-12-16-2882) (i kraft 1 jan 2027).
 
 ### § 4. Egenandelens størrelse ved korttidsopphold
 
-Kommunen kan ta betaling med inntil kroner 205 pr. døgn for korttidsopphold og med inntil kroner 115 for det enkelte dag- eller nattopphold.
+Kommunen kan ta betaling med inntil kroner 210 pr. døgn for korttidsopphold og med inntil kroner 120 for det enkelte dag- eller nattopphold.
 
-> Endret ved [forskrifter 17 des 2012 nr. 1281](forskrift/2012-12-17-1281) (i kraft 1 jan 2013), [12 des 2013 nr. 1448](forskrift/2013-12-12-1448) (i kraft 1 jan 2014), [17 des 2014 nr. 1705](forskrift/2014-12-17-1705) (i kraft 1 jan 2015), [17 des 2015 nr. 1730](forskrift/2015-12-17-1730) (i kraft 1 jan 2016), [20 des 2016 nr. 1825](forskrift/2016-12-20-1825) (i kraft 1 jan 2017), [20 des 2017 nr. 2259](forskrift/2017-12-20-2259) (i kraft 1 jan 2018), [17 des 2018 nr. 2038](forskrift/2018-12-17-2038) (i kraft 1 jan 2019), [17 des 2019 nr. 1887](forskrift/2019-12-17-1887) (i kraft 1 jan 2020), [18 des 2020 nr. 2987](forskrift/2020-12-18-2987) (i kraft 1 jan 2021), [21 des 2021 nr. 3791](forskrift/2021-12-21-3791) (i kraft 1 jan 2022), [21 des 2022 nr. 2405](forskrift/2022-12-21-2405) (i kraft 1 jan 2023), [19 des 2023 nr. 2194](forskrift/2023-12-19-2194) (i kraft 1 jan 2024), [16 des 2024 nr. 3180](forskrift/2024-12-16-3180) (i kraft 1 jan 2025), [17 des 2025 nr. 2619](forskrift/2025-12-17-2619) (i kraft 1 jan 2026). **Endres** ved forskrift [16 des 2026 nr. 2882](forskrift/2026-12-16-2882) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 17 des 2012 nr. 1281](forskrift/2012-12-17-1281) (i kraft 1 jan 2013), [12 des 2013 nr. 1448](forskrift/2013-12-12-1448) (i kraft 1 jan 2014), [17 des 2014 nr. 1705](forskrift/2014-12-17-1705) (i kraft 1 jan 2015), [17 des 2015 nr. 1730](forskrift/2015-12-17-1730) (i kraft 1 jan 2016), [20 des 2016 nr. 1825](forskrift/2016-12-20-1825) (i kraft 1 jan 2017), [20 des 2017 nr. 2259](forskrift/2017-12-20-2259) (i kraft 1 jan 2018), [17 des 2018 nr. 2038](forskrift/2018-12-17-2038) (i kraft 1 jan 2019), [17 des 2019 nr. 1887](forskrift/2019-12-17-1887) (i kraft 1 jan 2020), [18 des 2020 nr. 2987](forskrift/2020-12-18-2987) (i kraft 1 jan 2021), [21 des 2021 nr. 3791](forskrift/2021-12-21-3791) (i kraft 1 jan 2022), [21 des 2022 nr. 2405](forskrift/2022-12-21-2405) (i kraft 1 jan 2023), [19 des 2023 nr. 2194](forskrift/2023-12-19-2194) (i kraft 1 jan 2024), [16 des 2024 nr. 3180](forskrift/2024-12-16-3180) (i kraft 1 jan 2025), [17 des 2025 nr. 2619](forskrift/2025-12-17-2619) (i kraft 1 jan 2026), [16 des 2026 nr. 2882](forskrift/2026-12-16-2882) (i kraft 1 jan 2027).
 
 ### § 5. Fradrag i beregningsgrunnlaget
 
@@ -124,7 +124,7 @@ Det kan ikke kreves dekning i vedkommendes formue.
 
 Når kommunen bestemmer den maksimale egenandelen en person skal betale pr. år for tjenester som nevnt i [§ 8](forskrift/2011-12-16-1349/§8) skal betalingen beregnes på grunnlag av husstandens samlede skattbare nettoinntekt før særfradrag. Siste tilgjengelige skatteligning pr. 1. januar i det aktuelle året legges til grunn med mindre inntekten er vesentlig endret. Til inntekten legges også hjelpestønad fra folketrygden til hjelp i huset, mens omsorgslønn etter [helse- og omsorgstjenesteloven § 3-6](lov/2011-06-24-30/§3-6) skal trekkes fra inntektsgrunnlaget.
 
-Dersom husstandens samlede skattbare nettoinntekt før særfradrag er under 2 G, skal den samlede egenandelen for tjenester som nevnt i [§ 8](forskrift/2011-12-16-1349/§8) ikke overstige et utgiftstak på kroner 245 pr. måned. Til grunn for fastsetting av utgiftstaket legges G pr. 1. januar i det aktuelle året.
+Dersom husstandens samlede skattbare nettoinntekt før særfradrag er under 2 G, skal den samlede egenandelen for tjenester som nevnt i [§ 8](forskrift/2011-12-16-1349/§8) ikke overstige et utgiftstak på kroner 250 pr. måned. Til grunn for fastsetting av utgiftstaket legges G pr. 1. januar i det aktuelle året.
 
 Til husstanden regnes bare ektefeller eller samboere og i tillegg barn under 18 år, dersom hjelpen ytes på grunnlag av barnets omsorgs- eller pleiebehov.
 
@@ -134,7 +134,7 @@ Kommunen skal minst årlig oppdatere egenandelsvedtaket ut fra nye opplysninger 
 
 Departementet gir veiledende retningslinjer for beregningen av egenandel for tjenester som nevnt i [§ 1](forskrift/2011-12-16-1349/§1).
 
-> Endret ved [forskrifter 17 des 2012 nr. 1281](forskrift/2012-12-17-1281) (i kraft 1 jan 2013), [12 des 2013 nr. 1448](forskrift/2013-12-12-1448) (i kraft 1 jan 2014), [17 des 2014 nr. 1705](forskrift/2014-12-17-1705) (i kraft 1 jan 2015), [17 des 2015 nr. 1730](forskrift/2015-12-17-1730) (i kraft 1 jan 2016), [20 des 2016 nr. 1825](forskrift/2016-12-20-1825) (i kraft 1 jan 2017), [4 sep 2017 nr. 1345](forskrift/2017-09-04-1345) (i kraft 1 okt 2017), [20 des 2017 nr. 2259](forskrift/2017-12-20-2259) (i kraft 1 jan 2018), [17 des 2018 nr. 2038](forskrift/2018-12-17-2038) (i kraft 1 jan 2019), [17 des 2019 nr. 1887](forskrift/2019-12-17-1887) (i kraft 1 jan 2020), [18 des 2020 nr. 2987](forskrift/2020-12-18-2987) (i kraft 1 jan 2021), [21 des 2021 nr. 3791](forskrift/2021-12-21-3791) (i kraft 1 jan 2022), [21 des 2022 nr. 2405](forskrift/2022-12-21-2405) (i kraft 1 jan 2023), [19 des 2023 nr. 2194](forskrift/2023-12-19-2194) (i kraft 1 jan 2024), [16 des 2024 nr. 3180](forskrift/2024-12-16-3180) (i kraft 1 jan 2025), [17 des 2025 nr. 2619](forskrift/2025-12-17-2619) (i kraft 1 jan 2026). **Endres** ved forskrift [16 des 2026 nr. 2882](forskrift/2026-12-16-2882) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 17 des 2012 nr. 1281](forskrift/2012-12-17-1281) (i kraft 1 jan 2013), [12 des 2013 nr. 1448](forskrift/2013-12-12-1448) (i kraft 1 jan 2014), [17 des 2014 nr. 1705](forskrift/2014-12-17-1705) (i kraft 1 jan 2015), [17 des 2015 nr. 1730](forskrift/2015-12-17-1730) (i kraft 1 jan 2016), [20 des 2016 nr. 1825](forskrift/2016-12-20-1825) (i kraft 1 jan 2017), [4 sep 2017 nr. 1345](forskrift/2017-09-04-1345) (i kraft 1 okt 2017), [20 des 2017 nr. 2259](forskrift/2017-12-20-2259) (i kraft 1 jan 2018), [17 des 2018 nr. 2038](forskrift/2018-12-17-2038) (i kraft 1 jan 2019), [17 des 2019 nr. 1887](forskrift/2019-12-17-1887) (i kraft 1 jan 2020), [18 des 2020 nr. 2987](forskrift/2020-12-18-2987) (i kraft 1 jan 2021), [21 des 2021 nr. 3791](forskrift/2021-12-21-3791) (i kraft 1 jan 2022), [21 des 2022 nr. 2405](forskrift/2022-12-21-2405) (i kraft 1 jan 2023), [19 des 2023 nr. 2194](forskrift/2023-12-19-2194) (i kraft 1 jan 2024), [16 des 2024 nr. 3180](forskrift/2024-12-16-3180) (i kraft 1 jan 2025), [17 des 2025 nr. 2619](forskrift/2025-12-17-2619) (i kraft 1 jan 2026), [16 des 2026 nr. 2882](forskrift/2026-12-16-2882) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Egenandel for kommunal legehjelp og fysikalsk behandling
 
