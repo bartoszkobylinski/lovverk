@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kommunal- og distriktsdepartementet"
 date_in_force: "2019-11-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-03-23"
-xml_hash: "d5e17f5c9aef747775436c322dad5fc261c3fdf450c4507b1f4d894867ec78a1"
+xml_hash: "31f84ef7b9d8bb1633d9d868702702814f3adf868a971635f2287147854d0528"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1878,9 +1878,9 @@ Hvis det er avgitt en revisjonsberetning med negativ konklusjon om årsregnskape
 
 Det kan ikke tas utlegg eller arrest i eiendelene til en kommune eller fylkeskommune.
 
-En kommune eller fylkeskommune kan ikke tas under konkursbehandling eller begjære åpning av gjeldsforhandling etter konkursloven.
+En kommune eller fylkeskommune kan ikke tas under konkursbehandling eller begjære åpning av rekonstruksjonsforhandling etter konkursloven.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 29-2. Vedtak om betalingsinnstilling. Oppnevning av tilsynsnemnd
 
@@ -1982,7 +1982,7 @@ Kongen kan sette i kraft og oppheve de enkelte bestemmelsene til forskjellig tid
 
 ### § 31-2. Overgangsregler for interkommunale styrer etter § 27 i kommuneloven av 1992
 
-Interkommunalt samarbeid som er organisert som et interkommunalt styre etter [§ 27 i lov 25. september 1992 nr. 107](lov/1992-09-25-107/§27) om kommuner og fylkeskommuner, må være omdannet til et interkommunalt politisk råd etter § 18-1 eller et kommunalt oppgavefellesskap etter § 19-1 senest fire år etter at henholdsvis kapittel 18 og 19 i loven her trer i kraft.
+Interkommunalt samarbeid som er organisert som et interkommunalt styre etter [§ 27 i lov 25. september 1992 nr. 107](lov/1992-09-25-107/§27) om kommuner og fylkeskommuner, må være omdannet til et interkommunalt politisk råd etter [§ 18-1](lov/2018-06-22-83/§18-1) eller et kommunalt oppgavefellesskap etter [§ 19-1](lov/2018-06-22-83/§19-1) senest fire år etter at henholdsvis [kapittel 18](lov/2018-06-22-83/kap18) og [19](lov/2018-06-22-83/kap19) i loven her trer i kraft.
 
 De enkelte kommunestyrene og fylkestingene i alle deltakerkommunene skal selv treffe vedtak om omdanning etter første ledd og vedta samarbeidsavtalen.
 
