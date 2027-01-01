@@ -1,26 +1,26 @@
 ---
 id: "nl-20250620-095"
-slug: "lov-om-behandling-av-personopplysninger-i-norges-idrettsforbund-mv"
+slug: "lov-om-behandling-av-personopplysninger-i-idretten"
 type: "lov"
 ref_id: "lov/2025-06-20-95"
-title: "Lov om behandling av personopplysninger i Norges idrettsforbund og olympiske og paralympiske komité og dets organisasjonsledd for å forebygge, avdekke og reagere mot seksuelle overgrep, trakassering og vold mv. i idretten"
-short_title: "Lov om behandling av personopplysninger i Norges idrettsforbund mv"
+title: "Lov om behandling av personopplysninger i Norges idrettsforbund og olympiske og paralympiske komité og dets organisasjonsledd for å forebygge, avdekke og reagere mot seksuelle overgrep, trakassering og vold mv. i idretten (lov om behandling av personopplysninger i idretten)"
+short_title: "Lov om behandling av personopplysninger i idretten"
 language: "nb"
 ministry:
   - "Kultur- og likestillingsdepartementet"
 date_in_force: "2025-07-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "754f4344db680cdefeacb4957fa082fb5c826110a30d5b5721e07582a388280f"
+xml_hash: "cdb7c843c74184a6cdf528fbb2704b52a15f4fb99b8c9ecba48a0fe4cec9fb0f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
 
-# Lov om behandling av personopplysninger i Norges idrettsforbund og olympiske og paralympiske komité og dets organisasjonsledd for å forebygge, avdekke og reagere mot seksuelle overgrep, trakassering og vold mv. i idretten
+# Lov om behandling av personopplysninger i Norges idrettsforbund og olympiske og paralympiske komité og dets organisasjonsledd for å forebygge, avdekke og reagere mot seksuelle overgrep, trakassering og vold mv. i idretten (lov om behandling av personopplysninger i idretten)
 
 ## § 1. Lovens formål
 
@@ -36,11 +36,11 @@ Loven gjelder også på Svalbard.
 
 Med seksuelle overgrep mv. menes handlinger som omfattes av [straffeloven §§ 291](lov/2005-05-20-28/§291) til [318](lov/2005-05-20-28/§318).
 
-Med trakassering mv. menes handlinger som omfattes av [likestillings- og diskrimineringsloven § 13 første](lov/2017-06-16-51/§13/ledd/1) til [femte ledd](lov/2017-06-16-51/§13/ledd/5), herunder seksuell trakassering, og [straffeloven §§ 185](lov/2005-05-20-28/§185), [267](lov/2005-05-20-28/§267), [267 a](lov/2005-05-20-28/§267a) og [267 b](lov/2005-05-20-28/§267b).
+Med trakassering mv. menes handlinger som omfattes av [likestillings- og diskrimineringsloven § 13](lov/2017-06-16-51/§13) første til femte ledd, herunder seksuell trakassering, og [straffeloven §§ 185](lov/2005-05-20-28/§185), [267](lov/2005-05-20-28/§267), [267 a](lov/2005-05-20-28/§267a) og [267 b](lov/2005-05-20-28/§267b). Trakassering er handlinger, unnlatelser eller ytringer som har som formål eller virkning å være krenkende, skremmende, fiendtlige, nedverdigende eller ydmykende, og som skjer på grunn av kjønn, graviditet, permisjon ved fødsel eller adopsjon, omsorgsoppgaver, etnisitet, religion, livssyn, funksjonsnedsettelse, seksuell orientering, kjønnsidentitet, kjønnsuttrykk, alder eller kombinasjoner av disse grunnlagene. Med etnisitet menes blant annet nasjonal opprinnelse, avstamning, hudfarge og språk. Seksuell trakassering er enhver form for uønsket seksuell oppmerksomhet som har som formål eller virkning å være krenkende, skremmende, fiendtlig, nedverdigende, ydmykende eller plagsom.
 
 Med vold mv. menes handlinger som omfattes av [straffeloven §§ 251](lov/2005-05-20-28/§251), [252](lov/2005-05-20-28/§252), [263](lov/2005-05-20-28/§263), [264](lov/2005-05-20-28/§264), [266](lov/2005-05-20-28/§266), [266 a](lov/2005-05-20-28/§266a), [271](lov/2005-05-20-28/§271), [272](lov/2005-05-20-28/§272), [273](lov/2005-05-20-28/§273), [274](lov/2005-05-20-28/§274), [275](lov/2005-05-20-28/§275), [280](lov/2005-05-20-28/§280), [281](lov/2005-05-20-28/§281), [282](lov/2005-05-20-28/§282) og [283](lov/2005-05-20-28/§283), og som bryter reglene for godkjente handlinger i en idrett.
 
-> **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft 1 jan 2027 iflg. res. [18 des 2026 nr. 2989](forskrift/2026-12-18-2989)).
+> Endret ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft 1 jan 2027 iflg. res. [18 des 2026 nr. 2989](forskrift/2026-12-18-2989)).
 
 ## § 4. Behandling av særlige kategorier av personopplysninger
 
