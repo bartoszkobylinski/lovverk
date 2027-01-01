@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "1994-04-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-04-04"
-xml_hash: "284ce74192100191cbcba0c26639d75fd71bac2d77703c63369789d5e8a7dbae"
+xml_hash: "8a1959087d45b11fad21e683f35e10fb7b95affad34010837788dc94cee4d0ff"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32010R0996"
@@ -292,7 +292,7 @@ Klagefristen er 3 uker, om ikke registreringsmyndigheten i særlige tilfelle set
 
 De innskrenkninger i adgangen til å ta anke til følge som er fastsatt i [tinglysingsloven §§ 10 a](lov/1935-06-07-2/§10a) og [10 b](lov/1935-06-07-2/§10b), gjelder tilsvarende ved klage over registreringsmyndighetens avgjørelser.
 
-> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### 2. Rettighetsregistrering
 
@@ -302,7 +302,7 @@ I luftfartøyregisteret kan anmerkes dokument som går ut på å stifte, forandr
 
 Når et søksmål, som er brakt inn for tingretten eller en høyere rett, gjelder rettighet som etter sin art kan registreres etter første ledd, kan retten ved kjennelse beslutte at stevningen eller et utdrag av den skal registreres. Det samme gjelder beslutning om en midlertidig forføyning i medhold av [tvisteloven kapittel 32](lov/2005-06-17-90/kap32) og [34](lov/2005-06-17-90/kap34).
 
-> Endret ved [lover 14 des 2001 nr. 98](lov/2001-12-14-98) (ikr. 1 jan 2002 iflg. [res. 14 des 2001 nr. 1416](forskrift/2001-12-14-1416)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lover 14 des 2001 nr. 98](lov/2001-12-14-98) (ikr. 1 jan 2002 iflg. [res. 14 des 2001 nr. 1416](forskrift/2001-12-14-1416)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 3-23. Registerhjemmel m.v.
 
@@ -322,7 +322,7 @@ Dokument utstedt av tingretten mens offentlig skifte av hjemmelshaverens bo påg
 
 Tvangssalgsskjøte kan ikke registreres med mindre tvangssalget etter norsk rett er bindende for hjemmelshaveren. Dom, kjennelse eller voldgiftsdom kan ikke registreres med mindre de etter norsk rett er bindende for hjemmelshaveren.
 
-> Endret ved [lover 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [20 juni 2003 nr. 45](lov/2003-06-20-45) (ikr. 1 juli 2003 iflg. [res. 20 juni 2003 nr. 712](forskrift/2003-06-20-712)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149).
+> Endret ved [lover 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [20 juni 2003 nr. 45](lov/2003-06-20-45) (ikr. 1 juli 2003 iflg. [res. 20 juni 2003 nr. 712](forskrift/2003-06-20-712)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)).
 
 ### § 3-25. Overføring av registerhjemmel
 
@@ -332,7 +332,7 @@ Bestemmelsen i første ledd gjelder også dokument utstedt av arvinger eller tin
 
 Ved registrering av dom, kjennelse eller voldgiftsdom som stadfester eller gir uttrykk for et ubetinget eiendoms- eller rettighetserverv, overføres registerhjemmelen. Er ervervet i henhold til avgjørelsen betinget, gjelder det samme når det registreres bevis for eller er en vitterlig kjensgjerning at betingelsen er oppfylt.
 
-> Endret ved [lover 4 mai 2001 nr. 18](lov/2001-05-04-18) (ikr. 1 juli 2001 iflg. [res. 4 mai 2001 nr. 445](forskrift/2001-05-04-445)), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149).
+> Endret ved [lover 4 mai 2001 nr. 18](lov/2001-05-04-18) (ikr. 1 juli 2001 iflg. [res. 4 mai 2001 nr. 445](forskrift/2001-05-04-445)), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)).
 
 ### § 3-26. Hovedregler om prioritet
 
@@ -386,15 +386,15 @@ Hvor en pantobligasjon slettes og det senest samtidig registreres en ny pantobli
 
 Skadesløsbrev er likestillet med pantobligasjoner i denne paragraf.
 
-### § 3-31. Rettsvern ved konkurs og akkord
+### § 3-31. Rettsvern ved konkurs og rekonstruksjonsforhandling
 
 For at en frivillig stiftet rett skal ha rettsvern i konkurs, må retten være dagbokført senest dagen før konkursåpningen. Likevel har rettserverv som nevnt i [§ 3-27](lov/1993-06-11-101/§3-27) tredje, fjerde og femte ledd rettsvern i konkurs uten hensyn til om og når ervervet er dagbokført.
 
-Har det vært åpnet forhandling om tvangsakkord under en umiddelbart forutgående gjeldsforhandling, jf. [lov om fordringshavernes dekningsrett § 1-4](lov/1984-06-08-59/§1-4) sjette ledd, må retten være dagbokført senest dagen før åpningen av forhandling om tvangsakkord. Når retten er stiftet med samtykke av gjeldsnemnda, er dog dens rettsvern overfor konkursboet ikke avhengig av registrering.
+Har det vært åpnet konkurs etter en umiddelbart forutgående rekonstruksjonsforhandling, jf. [lov om fordringshavernes dekningsrett § 1-4 femte ledd](lov/1984-06-08-59/§1-4/ledd/5), må retten være dagbokført senest dagen før åpningen av rekonstruksjonsforhandlingen. Når retten er stiftet med samtykke av gjeldsnemnda, er dog dens rettsvern overfor konkursboet ikke avhengig av registrering.
 
-For at en frivillig stiftet rett skal ha rettsvern ved tvangsakkord, må retten være dagbokført senest dagen før åpningen av forhandling om tvangsakkord. Unntaket i første ledds annet punktum gjelder tilsvarende.
+For at en frivillig stiftet rett skal ha rettsvern ved en rekonstruksjonsforhandling, må retten være dagbokført senest dagen før åpningen av rekonstruksjonsforhandlingen. Unntaket i første ledds annet punktum gjelder tilsvarende.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 3-32. Prioritet i tilfelle av registreringsfeil m.v.
 
@@ -440,7 +440,7 @@ For at en pantobligasjon som er omsetningsgjeldsbrev, skal kunne slettes, må do
 
 En heftelse som er falt bort ved tvangssalg eller annet salg etter tvangsfullbyrdelsesloven, eller ved salg etter [konkursloven § 117a](lov/1984-06-08-58/§117a), skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres skjøte som viser at heftelsen er falt bort. Tilsvarende gjelder når det godtgjøres at en heftelse er falt bort ved tvangssalg av fartøyet i utlandet, forutsatt at tvangssalget etter norske interlegale rettsregler er bindende for rettighetshaveren.
 
-En pantheftelse som er falt bort ved tvangsakkord, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres en stadfestelseskjennelse etter [konkursloven § 52](lov/1984-06-08-58/§52), jf. [§ 53](lov/1984-06-08-58/§53), som viser at heftelsen er falt bort.
+En pantheftelse som er falt bort ved en rekonstruksjonsforhandling, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres en stadfestelseskjennelse etter [konkursloven § 49](lov/1984-06-08-58/§49), jf. [§ 56](lov/1984-06-08-58/§56), som viser at heftelsen er falt bort.
 
 Enhver heftelse som er over 10 år gammel, kan slettes etter oppfordring som nevnt i annet ledds annet punktum når det sannsynliggjøres at den er opphørt.
 
@@ -448,7 +448,7 @@ Heftelse som registreringsmyndigheten finner er åpenbart opphørt, skal den sle
 
 I tilfelle av uriktig slettelse gjelder [§ 3-32](lov/1993-06-11-101/§3-32) tilsvarende.
 
-> Endret ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### 4. Forskjellige bestemmelser
 
@@ -880,7 +880,7 @@ Departementet kan gi nærmere forskrifter om tester og undersøkelser som nevnt 
 
 Kongen fastsetter i hvilken utstrekning bestemmelsene i dette kapittel kommer til anvendelse for utenlandsk luftfartøy innenfor norsk område.
 
-> Endret ved [lov 10 aug 2012 nr. 63](lov/2012-08-10-63), tidligere § 6-12.
+> Endret ved [lov 10 aug 2012 nr. 63](lov/2012-08-10-63) (tidligere § 6-12).
 
 ### Kapittel VII. Landingsplasser, bakketjenesten, flysikringstjenester og sikkerhetskritisk virksomhet utenfor luftfartsanlegg
 
@@ -1056,7 +1056,7 @@ Skjønn må forlanges av den som krever erstatning, innen en frist som fastsette
 
 Skjønnskostnadene bæres av plassens innehaver, om ikke retten bestemmer noe annet.
 
-> Endret ved [lover 30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lover 30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 7-19. Innehavers plikter
 
@@ -1535,7 +1535,7 @@ Ved død eller personskade på passasjer kan erstatningssøksmål også reises i
 1. driver lufttransport til eller fra den staten, enten med egne luftfartøy eller med luftfartøy tilhørende en annen fraktfører, etter forretningsavtale med denne, og
 2. fraktføreren også i den staten utøver lufttransportvirksomheten i lokaler som eies eller leies av fraktføreren selv, eller av en annen fraktfører som denne har en forretningsavtale med. Søksmål etter første punktum må reises ved passasjerens alminnelige verneting på ulykkestidspunktet.
 
-> Endret ved [lover 16 jan 2004 nr. 4](lov/2004-01-16-4) (ikr. 28 juni 2004 iflg. [res. 28 mai 2004 nr. 793](forskrift/2004-05-28-793)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lover 16 jan 2004 nr. 4](lov/2004-01-16-4) (ikr. 28 juni 2004 iflg. [res. 28 mai 2004 nr. 793](forskrift/2004-05-28-793)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 10-29. Foreldelse av erstatningskrav
 
@@ -1581,7 +1581,7 @@ Erstatningssøksmål kan, uansett om det rettes mot begge fraktførere eller bar
 
 Blir søksmål reist mot bare den ene fraktfører og vil denne gjøre regresskrav gjeldende mot den annen, kan han dra regresskravet inn i saken i samsvar med [tvisteloven § 15-2](lov/2005-06-17-90/§15-2) annet og tredje ledd uten hensyn til om det hører under norsk domsmyndighet.
 
-> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### F. Andre bestemmelser
 
@@ -1896,7 +1896,7 @@ Første og annet ledd går foran bestemmelsene i rapporteringsforordningen artik
 
 ### § 12-17. (Opphevet)
 
-> Tilføyd ved [lov 3 juni 2005 nr. 35](lov/2005-06-03-35), endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3), opphevet ved [lov 17 juni 2016 nr. 75](lov/2016-06-17-75) (ikr. 1 juli 2016).
+> Tilføyd ved [lov 3 juni 2005 nr. 35](lov/2005-06-03-35), endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)), opphevet ved [lov 17 juni 2016 nr. 75](lov/2016-06-17-75) (ikr. 1 juli 2016).
 
 ### § 12-18. (Opphevet)
 
@@ -1991,7 +1991,7 @@ Departementet kan gi nærmere retningslinjer for gjennomføringen av denne beste
 
 Reglene i første og andre ledd får anvendelse i den grad de ikke kommer i konflikt med [lov 26. juni 1992 nr. 86](lov/1992-06-26-86) om tvangsfullbyrdelse, tvisteloven sjuende del og Overenskomst om innføring av visse ensartede regler om arrest i luftfartøyer av 29. mai 1933.
 
-> Endret ved [lover 4 mai 2001 nr. 18](lov/2001-05-04-18) (ikr. 1 juli 2001 iflg. [res. 4 mai 2001 nr. 445](forskrift/2001-05-04-445)), [13 des 2002 nr. 83](lov/2002-12-13-83), [13 des 2002 nr. 85](lov/2002-12-13-85) (ikr. 1 jan 2003 iflg. [res. 13 des 2002 nr. 1498](forskrift/2002-12-13-1498)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lover 4 mai 2001 nr. 18](lov/2001-05-04-18) (ikr. 1 juli 2001 iflg. [res. 4 mai 2001 nr. 445](forskrift/2001-05-04-445)), [13 des 2002 nr. 83](lov/2002-12-13-83), [13 des 2002 nr. 85](lov/2002-12-13-85) (ikr. 1 jan 2003 iflg. [res. 13 des 2002 nr. 1498](forskrift/2002-12-13-1498)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 13-3. Om oppbevaring av drivstoff m.v.
 
