@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "1997-05-01"
-last_change_in_force: "2018-10-02"
+last_change_in_force: "2027-01-01"
 last_updated: "2011-05-16"
-xml_hash: "5fb570018c25fab706f6662d8806bbd45599f8890fd5bc030eca36bdf69d5253"
+xml_hash: "db26f7906b6bc4eb9df31dda7ae0298203027ff12c0019e12f036277e5b1f98a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -64,11 +64,11 @@ Utgifter til reparasjon av skader som skyldes skjødesløs behandling dekkes ikk
 
 ### § 4. Søknad om stønad til høreapparat
 
-1. Det er et vilkår for å få stønad til høreapparat og ørepropp at det foreligger søknad om stønad fra hørselssentral eller fra avtalespesialist som fyller de krav og vilkår som er nevnt i [§ 5](forskrift/1997-04-18-337/§5). Avtalespesialisten må ha skriftlig avtale med det regionale helseforetaket om å formidle og tilpasse høreapparat og tinnitusmaskerer. Søknad om stønad skrives på blankett fastsatt av Arbeids- og velferdsdirektoratet. Søknad om stønad sendes Arbeids- og velferdsetaten etter forutgående undersøkelse av den hørselshemmede og tilpasning av høreapparatet.
+1. Det er et vilkår for å få stønad til høreapparat og ørepropp at det foreligger søknad som er begrunnet av hørselssentral, avtalespesialist eller audiograf ansatt hos en avtalespesialist. Søknad kan også begrunnes av private virksomheter som har avtale med det regionale helseforetaket om å formidle og tilpasse høreapparat og tinnitusmaskerer. Avtalespesialisten må ha skriftlig avtale med det regionale helseforetaket om å formidle og tilpasse høreapparat og tinnitusmaskerer. Søknad om stønad skrives på blankett fastsatt av Arbeids- og velferdsdirektoratet. Søknad om stønad sendes Arbeids- og velferdsetaten etter forutgående undersøkelse av den hørselshemmede og tilpasning av høreapparatet.
 2. Det kan bare gis stønad til høreapparat som omfattes av leverings- og prisavtale som nevnt i [§ 6](forskrift/1997-04-18-337/§6). Unntaksvis kan det søkes om dispensasjon til å anskaffe en ny apparattype som det ikke er inngått avtale om, når dette er helt nødvendig for å oppnå et ønskelig resultat.
 3. En avtalespesialist, lege eller andre profesjonsutøvere i høreapparatformidlingen kan ikke formidle høreapparat som er levert av et firma som avtalespesialisten, legen eller profesjonsutøveren eller noen av deres nærmeste pårørende har økonomiske interesser i.
 
-> Endret ved [forskrifter 3 juni 2002 nr. 512](forskrift/2002-06-03-512), [30 juni 2006 nr. 790](forskrift/2006-06-30-790) (i kraft 1 juli 2006, se endringsforskriften for overgangsregel), [2 mai 2011 nr. 433](forskrift/2011-05-02-433). **Endres** ved forskrift [21 sep 2026 nr. 2199](forskrift/2026-09-21-2199) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 3 juni 2002 nr. 512](forskrift/2002-06-03-512), [30 juni 2006 nr. 790](forskrift/2006-06-30-790) (i kraft 1 juli 2006, se endringsforskriften for overgangsregel), [2 mai 2011 nr. 433](forskrift/2011-05-02-433), [21 sep 2026 nr. 2199](forskrift/2026-09-21-2199) (i kraft 1 jan 2027).
 
 ### § 5. Undersøkelse og tilpasning
 
