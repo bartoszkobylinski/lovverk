@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2023-01-01"
-last_change_in_force: "2026-12-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "4bf34c4d2c57bb55bf954a52d2e0b518010c7adebb40b7f90b03e363eb9aa17f"
+xml_hash: "75728f7c7061a66f8096295c3f18eef268eb60b5faf8cbea4f77adf4bd60beb3"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -167,14 +167,15 @@ Ved gjeninnførsel av industrivarer kan tollmyndighetene dispensere fra vilkåre
 33. [frihandelsavtalen EFTA–Singapore vedlegg I](https://www.toll.no/globalassets/00-upload/avtaler/frihandelsavtaler/singapore/sg-no-vedlegg-1roo.pdf)
 34. [frihandelsavtalen Norge-Storbritannia vedlegg I](https://www.toll.no/contentassets/969794f45891449fa98e45ef6007f228/frihandelsavtale-med-storbritannia---vedlegg-i---opprinnelsesregler.pdf)
 35. [frihandelsavtalen EFTA–Sør-Korea vedlegg I](https://www.toll.no/globalassets/00-upload/avtaler/frihandelsavtaler/sor-korea/2-vedlegg-i-opprinnelsesregler-og-tollprosedyrer-norsk.pdf)
-36. [frihandelsavtalen EFTA-Tunisia protokoll B](https://www.efta.int/sites/default/files/uploads/2024-10/EFTA-Tunisia%20-%202nd%20Joint%20Committee%20meeting%20Decision%201-2024%20%289%20October%202024%29.pdf)
-37. [frihandelsavtalen EFTA–Tyrkia vedlegg I](https://www.efta.int/sites/default/files/documents/legal-texts/free-trade-relations/turkey/Goods%2BCustoms/EFTA-Turkey%20-%20Annex%20I%20-%20Rules%20of%20Origin%20and%20Methods%20of%20Administrative%20Cooperation.pdf)
-38. [frihandelsavtalen EFTA–Ukraina protokoll om opprinnelsesregler](https://www.toll.no/globalassets/00-upload/avtaler/frihandelsavtaler/ukraina/vedlegg-1--protokoll_opprinnelsesregler.pdf)
-39. [frihandelsavtalen Norge-Færøyene vedlegg 3](https://www.toll.no/files/752d23495e2f7669213ba7cadc9832f6349d9f7f.pdf)
+36. [frihandelsavtalen EFTA-Thailand Vedlegg I](https://www.toll.no/files/9fb48e60728cdcc3176cab60001bef7e27e0d3be.pdf)
+37. [frihandelsavtalen EFTA-Tunisia protokoll B](https://www.efta.int/sites/default/files/uploads/2024-10/EFTA-Tunisia%20-%202nd%20Joint%20Committee%20meeting%20Decision%201-2024%20%289%20October%202024%29.pdf)
+38. [frihandelsavtalen EFTA–Tyrkia vedlegg I](https://www.efta.int/sites/default/files/documents/legal-texts/free-trade-relations/turkey/Goods%2BCustoms/EFTA-Turkey%20-%20Annex%20I%20-%20Rules%20of%20Origin%20and%20Methods%20of%20Administrative%20Cooperation.pdf)
+39. [frihandelsavtalen EFTA–Ukraina protokoll om opprinnelsesregler](https://www.toll.no/globalassets/00-upload/avtaler/frihandelsavtaler/ukraina/vedlegg-1--protokoll_opprinnelsesregler.pdf)
+40. [frihandelsavtalen Norge-Færøyene vedlegg 3](https://www.toll.no/files/752d23495e2f7669213ba7cadc9832f6349d9f7f.pdf)
 
 (2) Bilaterale landbruksavtaler som er inngått i henhold til frihandelsavtalene, kan inneholde avvikende regler. Disse vil i tilfelle gjelde foran bestemmelsene i første ledd. Vilkårene i henhold til første ledd gjelder også for bilaterale avtaler om landbruksvarer, i den utstrekning disse ikke inneholder egne vilkår.
 
-> Endret ved forskrifter [24 sep 2025 nr. 1919](forskrift/2025-09-24-1919) (i kraft 1 okt 2025), [19 des 2025 nr. 2804](forskrift/2025-12-19-2804) (i kraft 1 jan 2026), [19 des 2025 nr. 2804](forskrift/2025-12-19-2804) (i kraft 1 feb 2026), [17 feb 2026 nr. 228](forskrift/2026-02-17-228) (i kraft 1 mars 2026), [21 aug 2026 nr. 1659](forskrift/2026-08-21-1659) (i kraft 1 sep 2026), [15 okt 2026 nr. 2077](forskrift/2026-10-15-2077) (i kraft 1 nov 2026). **Endres** ved forskrift [15 des 2026 nr. 2810](forskrift/2026-12-15-2810) (i kraft 1 jan 2027).
+> Endret ved forskrifter [24 sep 2025 nr. 1919](forskrift/2025-09-24-1919) (i kraft 1 okt 2025), [19 des 2025 nr. 2804](forskrift/2025-12-19-2804) (i kraft 1 jan 2026), [19 des 2025 nr. 2804](forskrift/2025-12-19-2804) (i kraft 1 feb 2026), [17 feb 2026 nr. 228](forskrift/2026-02-17-228) (i kraft 1 mars 2026), [21 aug 2026 nr. 1659](forskrift/2026-08-21-1659) (i kraft 1 sep 2026), [15 okt 2026 nr. 2077](forskrift/2026-10-15-2077) (i kraft 1 nov 2026), [15 des 2026 nr. 2810](forskrift/2026-12-15-2810) (i kraft 1 jan 2027).
 
 ### § 4-1-2. Preferansetollavgift
 
@@ -600,8 +601,9 @@ Tollavgift kan refunderes for vare som gjenutføres fordi den er feilsendt, feil
 11. til offentlige myndigheter som nevnt i [a-kriminformasjonsforskriften § 3](forskrift/2022-06-17-1045/§3) for å forebygge, avdekke, forhindre eller sanksjonere arbeidslivskriminalitet
 12. til offentlig myndighet som kan ha bruk for dem i sitt arbeid med tilsyn etter arbeidsmiljølovgivningen
 13. til landbruksmyndighetene til bruk for arbeid med markedsovervåking av handelen med landbruksvarer.
+14. til offentlige myndigheter som nevnt i [ø-kriminformasjonsforskriften § 2](forskrift/2026-12-18-2981/§2), og på samme vilkår, i arbeidet mot økonomisk kriminalitet.
 
-> Endret ved forskrift [2 des 2022 nr. 2080](forskrift/2022-12-02-2080) (i kraft 1 jan 2023).
+> Endret ved forskrifter [2 des 2022 nr. 2080](forskrift/2022-12-02-2080) (i kraft 1 jan 2023), [21 des 2026 nr. 3118](forskrift/2026-12-21-3118) (i kraft 1 jan 2027).
 
 ### § 8-9-1. Unntak fra tollrepresentantens opplysningsplikt
 
