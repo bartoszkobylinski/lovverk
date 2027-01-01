@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2016-01-01"
-last_change_in_force: "2026-11-30"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-10-01"
-xml_hash: "3ff43deaa87c91928f4e20caa47e1ebcfeee09598c7576569194dbfc40084ddb"
+xml_hash: "ae43c8916ec416c4eae8f7ea1ad825216ee9e6b92bc4b7919c7359a50c198569"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -268,11 +268,9 @@ Minstekapitalkravet skal ikke være mindre enn kravet til startkapital i [finans
 8. uttale seg om foretakets gjenforsikringsordninger er tilstrekkelige, og
 9. bidra til effektiv gjennomføring av risikostyringssystemet, særlig med hensyn til risikomodelleringen som danner grunnlaget for beregningen av solvenskapitalkravet og egenvurderingen av foretakets kapitalbehov.
 
-### § 29. Melding om brudd på kravene til egnethet
+### § 29. (Opphevet)
 
-(1) Forsikringsforetak skal gi særskilt melding til Finanstilsynet i tilfeller der personer som nevnt i [finansforetaksloven § 3-1](lov/2015-04-10-17/§3-1) fjerde ledd er skiftet ut fordi de ikke lenger oppfyller kravene til egnethet i loven [§ 3-5](lov/2015-04-10-17/§3-5).
-
-> **Oppheves** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Opphevet ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## Kapittel 7. Kapitalkravstillegg
 
