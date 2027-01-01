@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2000-01-01"
-last_change_in_force: "2026-12-21"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-11-01"
-xml_hash: "b1cac2fafecf2cd721d88fc6da98cb8fdfa050be16b3446c384e56f204f1a836"
+xml_hash: "747c1b4e2c53357571d797cc0914ffccc5af4c295f636d0bd3eeeb28f0de9ebb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -31,11 +31,12 @@ eu_basis: []
 1. formuesskatt til stat og kommune
 2. inntektsskatt til stat, fylkeskommune og kommune
 3. grunnrenteskatt til staten og naturressursskatt til fylkeskommune og kommune
-4. tonnasjeskatt til staten
+4. særskatt til staten
+5. tonnasjeskatt til staten
 
 (2) Stortinget kan fastsette unntak fra denne lov for skatt til staten som nevnt i første ledd.
 
-> **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 1-2. Hvem som pålegger skatt
 
@@ -172,13 +173,21 @@ Som bolig anses likevel ikke boenhet som er anskaffet minst fem år før det inn
 
    1. Skatteplikten omfatter inntekt vunnet ved arbeid om bord i tjeneste hos rederi eller hos arbeidsgiver som driver virksomhet på norsk registrert fartøy, begrenset etter [§ 2-36](lov/1999-03-26-14/§2-36) fjerde ledd. Dette gjelder ikke når det godtgjøres at vedkommende er skattepliktig til bostedsstaten av hele sin hyreinntekt og dobbeltbeskatning ikke er forebygget gjennom skatteavtale med vedkommende stat.
    2. For person bosatt i Norden gjelder skatteplikten etter nr. 1 også ved tjenestegjøring på utenlandsregistrert fartøy som eies eller drives av norsk rederi, eller ved tjeneste hos norsk rederi eller hos norsk arbeidsgiver som driver virksomhet ombord på slikt fartøy.
-   3. Skatteplikten etter nr. 1 og 2 gjelder likevel ikke for person som er bosatt utenfor Norden og ansatt på skip registrert i Det Norske Internasjonale Skipsregister (NIS) eller er ansatt i tjeneste hos utenlandsk arbeidsgiver som driver virksomhet om bord. Skatteplikten gjelder heller ikke for person som er skattepliktig etter første ledd bokstav k, l, m eller n eller [petroleumsskatteloven § 1 første ledd](lov/1975-06-13-35/§1/ledd/1).
+   3. Skatteplikten etter nr. 1 og 2 gjelder likevel ikke for person som er bosatt utenfor Norden og ansatt på skip registrert i Det Norske Internasjonale Skipsregister (NIS) eller er ansatt i tjeneste hos utenlandsk arbeidsgiver som driver virksomhet om bord. Skatteplikten gjelder heller ikke for person som er skattepliktig etter første ledd k,l, m, n eller o.
 9. renter etter bestemmelsene i [§ 10-80](lov/1999-03-26-14/§10-80),
 10. vederlag for bruk av eller retten til å bruke immaterielle rettigheter eller skip, fartøy, rigger mv., fly og helikopter, etter bestemmelsene i [§ 10-81](lov/1999-03-26-14/§10-81).
 11. formue knyttet til og inntekt av undersøkelse og utvinning av mineralforekomster, og dertil knyttet virksomhet og arbeid, på norsk kontinentalsokkel som fastsatt i kontinentalsokkelloven. Departementet kan i forskrift unnta visse typer skipstransport fra skatteplikten etter denne bokstav,
 12. formue knyttet til og inntekt av undersøkelse og utnyttelse av fornybare energiressurser, og dertil knyttet virksomhet og arbeid, i sonene opprettet i medhold av [økonomiske soneloven](lov/1976-12-17-91). Skatteplikten gjelder også omforming og overføring av elektrisk energi utenfor sonene, og virksomhet og arbeid i tilknytning til dette. Forrige punktum gjelder bare i den utstrekning Norges rett til å skattlegge virksomhet og arbeid som nevnt, følger av folkeretten eller av særskilt avtale med fremmed stat. Kongen kan bestemme at skatteplikten etter denne bokstav skal gjelde på norsk kontinentalsokkel som fastsatt i kontinentalsokkelloven,
 13. formue knyttet til og inntekt av undersøkelse og utøvelse av karbonhåndtering, og dertil knyttet virksomhet og arbeid, i sonene opprettet i medhold av [økonomiske soneloven](lov/1976-12-17-91) og på norsk kontinentalsokkel som fastsatt i kontinentalsokkelloven. Skatteplikten gjelder også transport av CO2 og utnyttelse av undersjøiske reservoarer til lagring av CO2 utenfor norsk kontinentalsokkel, og virksomhet og arbeid i tilknytning til dette. Forrige punktum gjelder bare i den utstrekning Norges rett til å skattlegge virksomhet og arbeid som nevnt, følger av folkeretten eller av særskilt avtale med fremmed stat. Departementet kan i forskrift unnta visse typer skipstransport fra skatteplikten etter denne bokstav,
 14. formue knyttet til og inntekt av undersøkelse og produksjon av akvatiske organismer (akvakultur) i sonene opprettet i medhold av [økonomiske soneloven](lov/1976-12-17-91) og sedentære arter på norsk kontinentalsokkel som fastsatt i kontinentalsokkelloven, og dertil knyttet virksomhet og arbeid. Departementet kan i forskrift unnta visse typer skipstransport fra skatteplikten etter denne bokstav.
+15. formue knyttet til og inntekt av undersøkelse etter og utvinning av undersjøiske petroleumsforekomster og dertil knyttet virksomhet og arbeid, herunder rørledningstransport av utvunnet petroleum
+
+    1. i indre norsk farvann, på norsk sjøterritorium og på norsk kontinentalsokkel som fastsatt i [kontinentalsokkelloven](lov/1963-06-21-12),
+    2. i tilstøtende havområder for petroleumsforekomster som strekker seg utover midtlinjen i forhold til annen stat, i den utstrekning utvinningen er forbeholdt Norge etter avtale med vedkommende annen stat,
+    3. utenfor riket eller havområder som nevnt i nr. 1, for ilandføring av petroleum og virksomhet eller arbeid i tilknytning til dette, i den utstrekning Norges rett til å skattlegge virksomhet og arbeid som nevnt følger av alminnelig folkerett eller av særskilt avtale med fremmed stat,
+    4. i riket for så vidt gjelder transport av petroleum ved rørledning fra områder som nevnt i nr. 1, 2 eller 3, samt annen virksomhet ved mottaks- og utskipningsanlegg som ledd i utvinning og rørledningstransport av slik petroleum.
+
+    Departementet kan bestemme at visse arter virksomhet eller arbeid ikke skal omfattes av denne bokstav.
 
 (2) Arbeidstaker som er bosatt i utlandet og stilles til rådighet for andre for å utføre arbeid her i riket, plikter å svare skatt av inntekt av dette arbeidet.
 
@@ -192,7 +201,7 @@ Som bolig anses likevel ikke boenhet som er anskaffet minst fem år før det inn
 
 (5) For inntektsåret 2020 får bestemmelsen i første ledd bokstav b ikke anvendelse for virksomhet som vedkommende utøver mv. her i riket som følge av Covid-19-pandemien, og som under ordinære omstendigheter ikke ville blitt utøvd her i riket. Departementet kan i forskrift bestemme at foregående punktum også skal gjelde for inntektsåret 2021.
 
-> Endret ved lover [17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2006, tredje og fjerde ledd opphevet, nytt tredje ledd, som siden ble fjerde ledd, tilføyd med virkning fra 13 juni 2006 t o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009 for nytt tredje ledd), [6 mars 2009 nr. 14](lov/2009-03-06-14) (f o m inntektsåret 2010 for nytt fjerde ledd), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2015 iflg. [res. 26 sep 2014 nr. 1221](forskrift/2014-09-26-1221)), [19 juni 2015 nr. 52](lov/2015-06-19-52) (f o m inntektsåret 2015), [19 des 2017 nr. 121](lov/2017-12-19-121), [21 juni 2017 nr. 78](lov/2017-06-21-78) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [21 des 2020 nr. 164](lov/2020-12-21-164), [21 des 2020 nr. 164](lov/2020-12-21-164) (gjelder for inntektsårene 2020 og 2021), [21 des 2020 nr. 164](lov/2020-12-21-164) (ikr. 1 juli 2021, se endringsloven del V for overgangsregler), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved lover [17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2006, tredje og fjerde ledd opphevet, nytt tredje ledd, som siden ble fjerde ledd, tilføyd med virkning fra 13 juni 2006 t o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009 for nytt tredje ledd), [6 mars 2009 nr. 14](lov/2009-03-06-14) (f o m inntektsåret 2010 for nytt fjerde ledd), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2015 iflg. [res. 26 sep 2014 nr. 1221](forskrift/2014-09-26-1221)), [19 juni 2015 nr. 52](lov/2015-06-19-52) (f o m inntektsåret 2015), [19 des 2017 nr. 121](lov/2017-12-19-121), [21 juni 2017 nr. 78](lov/2017-06-21-78) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [21 des 2020 nr. 164](lov/2020-12-21-164), [21 des 2020 nr. 164](lov/2020-12-21-164) (gjelder for inntektsårene 2020 og 2021), [21 des 2020 nr. 164](lov/2020-12-21-164) (ikr. 1 juli 2021, se endringsloven del V for overgangsregler), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 2-4. Eier av norsk-kontrollert selskap m.v. i lavskattland
 
@@ -384,7 +393,7 @@ Når eiendom eller virksomhet skifter eier i inntektsåret, skattlegges hver av 
 1. eget eller innleid skip i internasjonal fart, eller
 2. eget eller innleid bore- og entreprenørfartøy i internasjonal virksomhet.
 
-(2) Første ledd gjelder ikke for tilfeller hvor Norge i skatteavtale er tillagt eksklusiv rett til å skattlegge formue og inntekt som nevnt i første ledd, eller virksomhet som er skattepliktig etter [§ 2-3 første ledd bokstav k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), [l](lov/1999-03-26-14/§2-3/ledd/1/bokstav/l), [m](lov/1999-03-26-14/§2-3/ledd/1/bokstav/m) eller [n](lov/1999-03-26-14/§2-3/ledd/1/bokstav/n) eller [petroleumsskatteloven](lov/1975-06-13-35).
+(2) Første ledd gjelder ikke for tilfeller hvor Norge i skatteavtale er tillagt eksklusiv rett til å skattlegge formue og inntekt som nevnt i første ledd, eller virksomhet som er skattepliktig etter [§ 2-3 første ledd k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), l, m, n eller o.
 
 (3) Første ledd gjelder for utenlandsk selskap med begrenset ansvar eller utenlandsk innretning bare når skattytere som har skatteplikt etter [§§ 2-1](lov/1999-03-26-14/§2-1) første eller annet ledd eller [2-2](lov/1999-03-26-14/§2-2) første eller annet ledd (innenlandske skattytere)
 
@@ -399,7 +408,7 @@ Når eiendom eller virksomhet skifter eier i inntektsåret, skattlegges hver av 
    1. ha tilgang på alle opplysninger vedrørende selskapets eller innretningens eierforhold, og
    2. i tilfelle et annet selskap er eier, kunne kreve fremlagt de opplysninger som er nødvendige for å klarlegge eierforholdene til alle selskaper i eierkjeden.
 
-> Endret ved lover [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved lover [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 2-35. Begrensning av skatteplikt etter denne lov ved skatteplikt etter andre lover
 
@@ -505,13 +514,13 @@ Betydelig eierinteresse foreligger ved eie av minst 10 prosent av kapitalen elle
 
 ### § 2-39. Fritak for skatteplikt for inntekt ved utvinning av petroleum i utlandet
 
-(1) Som skattepliktig inntekt regnes ikke inntekt ved utvinning av petroleum i utlandet utenfor det geografiske området som er angitt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1).
+(1) Som skattepliktig inntekt regnes ikke inntekt ved utvinning av petroleum i utlandet utenfor det geografiske området som er angitt i [§ 20-1](lov/1999-03-26-14/§20-1).
 
 (2) Det gis ikke fradrag for kostnader og tap som er pådratt for å erverve, sikre eller vedlikeholde inntekt som nevnt i første ledd. For gjeldsrenter gjelder [§ 6-91](lov/1999-03-26-14/§6-91) tilsvarende.
 
 (3) Renteinntekter, samt gevinster og tap på valuta og andre finansielle poster, omfattes ikke av første og annet ledd.
 
-> Tilføyd ved [lov 7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2013, se dens VII for overgangsregel: «Selve innføringen av skattefritaket i [§ 2-39](lov/1999-03-26-14/§2-39) medfører ikke at driftsmiddel, eiendel eller forpliktelse anses tatt ut av norsk beskatningsområde etter [§ 9-14](lov/1999-03-26-14/§9-14) eller [§ 14-60](lov/1999-03-26-14/§14-60)»). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2013, se endringsloven del VII for overgangsregel), endret ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 2-40. Begrensning av skatteplikt for visse selskap eid av Norges Bank
 
@@ -593,7 +602,9 @@ Selskaper og innretninger svarer kun skatt til staten, jf. [§ 2-36](lov/1999-03
 
 (5) Person som ikke er bosatt i riket og som regelmessig driver berging med sammenhengende virksomhet på norsk territorium, skattlegges for formue i og inntekt av den virksomheten som drives her, til den kommunen hvor vedkommende skip lengst har vært stasjonert i inntektsåret.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000, tidligere § 3-7), [29 juni 2007 nr. 60](lov/2007-06-29-60) (ikr. 1 jan 2008 iflg. [res. 7 des 2007 nr. 1370](forskrift/2007-12-07-1370)), [22 juni 2012 nr. 36](lov/2012-06-22-36) (f o m inntektsåret 2012), [21 juni 2019 nr. 34](lov/2019-06-21-34) (ikr. 1 jan 2020 med virkning fra inntektsåret 2020). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+(6) Skattyter som er skattepliktig for inntekt av arbeid etter [§ 2-3 første ledd o](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o), og i samme inntektsår beskattes for arbeidsinntekt mv. i riket, skal svare kommuneskatt for begge inntekter til den kommunen som etter bestemmelsene i annet og tredje ledd skal ha skatten for inntekten i riket.
+
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000, tidligere § 3-7), [29 juni 2007 nr. 60](lov/2007-06-29-60) (ikr. 1 jan 2008 iflg. [res. 7 des 2007 nr. 1370](forskrift/2007-12-07-1370)), [22 juni 2012 nr. 36](lov/2012-06-22-36) (f o m inntektsåret 2012), [21 juni 2019 nr. 34](lov/2019-06-21-34) (ikr. 1 jan 2020 med virkning fra inntektsåret 2020), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 3-5. Særregler for medlemmer av Stortinget og regjeringen mv.
 
@@ -980,13 +991,13 @@ Fordel vunnet ved arbeid omfatter blant annet:
 
 ### § 5-13. Særlig om privat bruk av arbeidsgivers bil
 
-(1) Fordel ved privat bruk av arbeidsgivers bil fastsettes til 30 prosent av bilens listepris som ny, inntil et beløp fastsatt av departementet i forskrift, og 20 prosent av overskytende listepris. For biler eldre enn 3 år pr. 1. januar i inntektsåret, regnes det bare med 75 prosent av bilens listepris. Vederlag for bruk av arbeidsgivers bil påvirker ikke fordelsfastsettelsen. Tilsvarende gjelder når arbeidstaker selv dekker bilkostnader.
+(1) Fordel ved privat bruk av arbeidsgivers bil fastsettes til 20 prosent av bilens listepris som ny, tillagt et beløp for kostnader ved bilholdet, som fastsettes av departementet i forskrift. For biler eldre enn 3 år pr. 1. januar i inntektsåret, regnes det bare med 75 prosent av bilens listepris. Vederlag for bruk av arbeidsgivers bil påvirker ikke fordelsfastsettelsen. Tilsvarende gjelder når arbeidstaker selv dekker bilkostnader.
 
 (2) For privat bruk av arbeidsgivers bil som faller utenfor standardreglene, eller hvor listeprisen ikke står i forhold til fordelen ved den private bruken, gis reglene for forskuddstrekk tilsvarende anvendelse ved skattefastsettingen, jf. [skattebetalingsloven § 5-8](lov/2005-06-17-67/§5-8) annet ledd.
 
 (3) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf. Herunder kan det gis forskrift om særregler for biler med særlig omfattende yrkeskjøring og for el-biler.
 
-> Endret ved [lover 21 des 2001 nr. 112](lov/2001-12-21-112) (f o m inntektsåret 2002), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [20 des 2019 nr. 94](lov/2019-12-20-94) (ikr. 1 jan 2020 med virkning fra inntektsåret 2020). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Endret ved [lover 21 des 2001 nr. 112](lov/2001-12-21-112) (f o m inntektsåret 2002), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [20 des 2019 nr. 94](lov/2019-12-20-94) (ikr. 1 jan 2020 med virkning fra inntektsåret 2020), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 5-14. Særlig om opsjoner og aksjer ervervet ved opsjoner i arbeidsforhold
 
@@ -1019,7 +1030,10 @@ Fordel vunnet ved arbeid omfatter blant annet:
       - ekstrahyre, effektgodtgjørelse og annen godtgjørelse ved forlis,
       - krigsrisikotillegg opptjent under fart i erklært krigssone,
    2. ytelse fra Nortraships Sjømannsfond og utbetaling i henhold til Stortingets vedtak av 27. april 1972 vedrørende norske sjømenn som seilte for Nortraship i tiden 1. juli 1940 til 30. juni 1945,
-6. følgende ytelser til tjenestepliktige i Forsvaret og sivile tjenestepliktige: dagpenger, dimisjonsgodtgjørelse, utdanningsbonus av samme størrelse og forsørgertillegg m.v. til tjenestepliktige som ikke er tilsatt samt lagførere og mannskap i Sivilforsvaret etter offentlig regulativ,
+6. følgende ytelser til tjenestepliktige i Forsvaret og i Sivilforsvaret:
+
+   1. dagpenger, dimisjonsgodtgjørelse, utdanningsbonus av samme størrelse og forsørgertillegg mv. etter offentlig regulativ til tjenestepliktige i Forsvaret som ikke er tilsatt,
+   2. tjenestetillegg på 0,2 G til tjenestepliktige i Sivilforsvaret etter [sivilforsvarsforskriften § 32 første ledd](forskrift/2022-02-14-253/§32/ledd/1),
 7. ettergivelse av utdanningslån i Statens lånekasse for utdanning i medhold av [lov om utdanningsstøtte § 10](lov/2005-06-03-37/§10) tredje ledd,
 8. følgende erstatninger i og utenfor tjenesteforhold:
 
@@ -1051,7 +1065,7 @@ Fordel vunnet ved arbeid omfatter blant annet:
 
 (2) Departementet kan bestemme at mindre naturalytelser og andre mindre fordeler skal være skattefrie innenfor fastsatte rammer, og kan herunder fastsette beløpsgrenser. Departementet kan også gi forskrift om skattefritak for arbeidsgivers dekning av kostnad til barnehave for ansattes barn. Ytelse i form av utdanning i arbeidsforhold er skattefri etter nærmere regler gitt av departementet. Departementet kan gi nærmere regler og fastsette vilkår for at sikkerhetstiltak finansiert av arbeidsgiver mv. kan mottas skattefritt. Departementet kan gi utfyllende regler og fastsette satser for skattefrie ytelser som kan mottas av ansatte som av hensyn til arbeidet må bo utenfor hjemmet.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000, første ledd ny bokstav l med virkning for inntektsåret 2000), [23 juni 2000 nr. 45](lov/2000-06-23-45) (f o m inntektsåret 2000), [21 des 2000 nr. 117](lov/2000-12-21-117) (f o m inntektsåret 2001, første ledd, l, videreføres), [20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [6 juni 2003 nr. 36](lov/2003-06-06-36) (f o m inntektsåret 2002), [25 juni 2004 nr. 42](lov/2004-06-25-42) (f o m inntektsåret 2004), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2005), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2006), [16 juni 2006 nr. 29](lov/2006-06-16-29) (ikr. 1 juli 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [15 juni 2007 nr. 23](lov/2007-06-15-23) (f o m inntektsåret 2006), [15 juni 2007 nr. 23](lov/2007-06-15-23) (ikr. 1 juli 2006 for første ledd bokstav e nr. 1 første strekpunkt), [29 juni 2007 nr. 60](lov/2007-06-29-60) (f o m inntektsåret 2007), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2008), [9 mai 2008 nr. 23](lov/2008-05-09-23) (f o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [19 feb 2010 nr. 5](lov/2010-02-19-5) (f o m inntektsåret 2010), [26 apr 2013 nr. 16](lov/2013-04-26-16) (ikr. 1 juli 2013 iflg. [res. 26 apr 2013 nr. 413](forskrift/2013-04-26-413)), [20 jan 2012 nr. 6](lov/2012-01-20-6) (ikr. 1 juli 2014 iflg. [res. 13 juni 2014 nr. 721](forskrift/2014-06-13-721)), [20 juni 2014 nr. 49](lov/2014-06-20-49) (ikr. 1 juli 2014 iflg. [res. 20 juni 2014 nr. 795](forskrift/2014-06-20-795)), [20 juni 2014 nr. 23](lov/2014-06-20-23) (ikr. 1 jan 2015 iflg. [res. 26 sep 2014 nr. 1220](forskrift/2014-09-26-1220)), [18 des 2015 nr. 115](lov/2015-12-18-115) (f o m inntektsåret 2016, se dens VII), [20 des 2016 nr. 111](lov/2016-12-20-111) (med virkning fra inntektsåret 2017 for endringen i første ledd, a), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [12 aug 2016 nr. 77](lov/2016-08-12-77) (ikr. 1 juli 2017 iflg. [res. 16 juni 2017 nr. 778](forskrift/2017-06-16-778)), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [18 des 2015 nr. 124](lov/2015-12-18-124) (ikr. 1 mars 2018 iflg. [res. 16 feb 2018 nr. 235](forskrift/2018-02-16-235)), [20 des 2019 nr. 94](lov/2019-12-20-94) (med virkning fra inntektsåret 2019), [23 juni 2020 nr. 103](lov/2020-06-23-103), [22 juni 2022 nr. 73](lov/2022-06-22-73), [20 des 2023 nr. 98](lov/2023-12-20-98), [20 des 2024 nr. 86](lov/2024-12-20-86), [20 juni 2025 nr. 56](lov/2025-06-20-56) (i kraft 1 okt 2025), [23 juni 2026 nr. 66](lov/2026-06-23-66), [21 des 2026 nr. 95](lov/2026-12-21-95). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000, første ledd ny bokstav l med virkning for inntektsåret 2000), [23 juni 2000 nr. 45](lov/2000-06-23-45) (f o m inntektsåret 2000), [21 des 2000 nr. 117](lov/2000-12-21-117) (f o m inntektsåret 2001, første ledd, l, videreføres), [20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [6 juni 2003 nr. 36](lov/2003-06-06-36) (f o m inntektsåret 2002), [25 juni 2004 nr. 42](lov/2004-06-25-42) (f o m inntektsåret 2004), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2005), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2006), [16 juni 2006 nr. 29](lov/2006-06-16-29) (ikr. 1 juli 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [15 juni 2007 nr. 23](lov/2007-06-15-23) (f o m inntektsåret 2006), [15 juni 2007 nr. 23](lov/2007-06-15-23) (ikr. 1 juli 2006 for første ledd bokstav e nr. 1 første strekpunkt), [29 juni 2007 nr. 60](lov/2007-06-29-60) (f o m inntektsåret 2007), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2008), [9 mai 2008 nr. 23](lov/2008-05-09-23) (f o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [19 feb 2010 nr. 5](lov/2010-02-19-5) (f o m inntektsåret 2010), [26 apr 2013 nr. 16](lov/2013-04-26-16) (ikr. 1 juli 2013 iflg. [res. 26 apr 2013 nr. 413](forskrift/2013-04-26-413)), [20 jan 2012 nr. 6](lov/2012-01-20-6) (ikr. 1 juli 2014 iflg. [res. 13 juni 2014 nr. 721](forskrift/2014-06-13-721)), [20 juni 2014 nr. 49](lov/2014-06-20-49) (ikr. 1 juli 2014 iflg. [res. 20 juni 2014 nr. 795](forskrift/2014-06-20-795)), [20 juni 2014 nr. 23](lov/2014-06-20-23) (ikr. 1 jan 2015 iflg. [res. 26 sep 2014 nr. 1220](forskrift/2014-09-26-1220)), [18 des 2015 nr. 115](lov/2015-12-18-115) (f o m inntektsåret 2016, se dens VII), [20 des 2016 nr. 111](lov/2016-12-20-111) (med virkning fra inntektsåret 2017 for endringen i første ledd, a), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [12 aug 2016 nr. 77](lov/2016-08-12-77) (ikr. 1 juli 2017 iflg. [res. 16 juni 2017 nr. 778](forskrift/2017-06-16-778)), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [18 des 2015 nr. 124](lov/2015-12-18-124) (ikr. 1 mars 2018 iflg. [res. 16 feb 2018 nr. 235](forskrift/2018-02-16-235)), [20 des 2019 nr. 94](lov/2019-12-20-94) (med virkning fra inntektsåret 2019), [23 juni 2020 nr. 103](lov/2020-06-23-103), [22 juni 2022 nr. 73](lov/2022-06-22-73), [20 des 2023 nr. 98](lov/2023-12-20-98), [20 des 2024 nr. 86](lov/2024-12-20-86), [20 juni 2025 nr. 56](lov/2025-06-20-56) (i kraft 1 okt 2025), [23 juni 2026 nr. 66](lov/2026-06-23-66), [21 des 2026 nr. 95](lov/2026-12-21-95), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 5-16. Fri bolig for medlemmer av Stortinget og regjeringen mv.
 
@@ -1199,7 +1213,7 @@ Som skattepliktig inntekt anses
    1. invaliderenter etter lov om ulykkestrygding for fiskarar, [lov om ulykkestrygd for industriarbeidere](lov/1931-06-24-6) mv. og [lov om ulykkestrygd for sjømenn](lov/1931-06-24-11), jf. [§§ 53](lov/1958-12-12-10/§53) og [54 i lov om yrkesskadetrygd](lov/1958-12-12-10/§54)
    2. invaliderenter etter lov om ulykkestrygd for militærpersoner, jf lov av 9. juni 1961 om endring i [lov om yrkesskadetrygd](lov/1958-12-12-10) del II
    3. invalidepensjon etter lov om krigspensjonering for militærpersoner og lov om krigspensjonering for hjemmestyrkepersonell og sivilpersoner, når ytelsen ikke ble omregnet ved den ervervsmessige omvurdering pr. 1. juli 1962, jf [lov av 18. desember 1964 nr. 13](lov/1964-12-18-13) del B
-   4. invalidepensjon for øvrig med inntil 20 prosent av full invalidepensjon etter samme lover som nevnt i nr. 3 og tilleggslov [til disse av 22. mars 1968 nr. 2](lov/1968-03-22-2)
+   4. invalidepensjon for øvrig med inntil 20 prosent av full invalidepensjon etter samme lover som nevnt i nr. 3 og tilleggslov til disse av [22. mars 1968 nr. 2](lov/1968-03-22-2)
    5. 25 prosent årlig uførepensjon etter lov om yrkesskadetrygd.
 8. Barnebidrag og særtilskudd etter [barneloven kapittel 8](lov/1981-04-08-7/kap8), oppfostringsbidrag etter [barnevernsloven](lov/2021-06-18-97) og bidragsforskudd etter forskotteringsloven.
 9. kompensasjonstillegg etter [AFP-tilskottsloven § 9](lov/2010-02-19-5/§9).
@@ -1232,9 +1246,9 @@ Departementet kan gi forskrift til utfylling og gjennomføring av bokstav b og c
 
 ### § 5-60. Tilbakebetaling av skatt etter avregning
 
-Som inntekt regnes ikke rente ved tilbakebetaling av skatt etter avregning. Forrige punktum omfatter ikke renter ved tilbakebetaling av skatt på formue i og inntekt av virksomhet etter [petroleumsskatteloven § 5](lov/1975-06-13-35/§5).
+Som inntekt regnes ikke rente ved tilbakebetaling av skatt etter avregning. Forrige punktum omfatter ikke renter ved tilbakebetaling av skatt på inntekt av virksomhet etter [§ 20-3](lov/1999-03-26-14/§20-3).
 
-> Endret ved [lover 12 des 2008 nr. 99](lov/2008-12-12-99) (ikr. 1 jan 2009), [20 des 2019 nr. 94](lov/2019-12-20-94) (med virkning fra inntektsåret 2019). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 12 des 2008 nr. 99](lov/2008-12-12-99) (ikr. 1 jan 2009), [20 des 2019 nr. 94](lov/2019-12-20-94) (med virkning fra inntektsåret 2019), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ## Kapittel 6. Alminnelig inntekt – fradrag
 
@@ -1303,7 +1317,7 @@ Det gis fradrag for kostnad til vedlikehold og forsikring av hus samt lignende k
 
 ### § 6-13. Opphold utenfor hjemmet
 
-(1) Skattyter som av hensyn til arbeidet må bo utenfor hjemmet, gis fradrag for merkostnader på grunn av fraværet med de begrensninger som følger av denne paragraf. Fradrag for kost og losji gis for en periode på inntil 24 måneder. Departementet kan gi nærmere regler om tidsbegrensningen i forskrift, herunder unntak for pendlere som bor på brakke. Dersom skattyteren kan oppbevare og tilberede mat i tilknytning til pendlerboligen, gis det ikke fradrag for kost.
+(1) Skattyter som av hensyn til arbeidet må bo utenfor hjemmet, gis fradrag for merkostnader på grunn av fraværet med de begrensninger som følger av denne paragraf. Fradrag for kost og losji gis for en periode på inntil 24 måneder. Departementet kan gi nærmere regler om tidsbegrensningen i forskrift, herunder unntak for pendlere som bor på brakke og for flypiloter og kabinpersonale på fly. Dersom skattyteren kan oppbevare og tilberede mat i tilknytning til pendlerboligen, gis det ikke fradrag for kost.
 
 (2) Fradrag for merkostnader etter første ledd gis etter satser som fastsettes av departementet med mindre skattyteren godtgjør og krever fradrag for større kostnader. Fradrag for reisekostnader ved besøk i hjemmet gis etter [§ 6-44](lov/1999-03-26-14/§6-44).
 
@@ -1311,7 +1325,7 @@ Det gis fradrag for kostnad til vedlikehold og forsikring av hus samt lignende k
 
 (4) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf, herunder gi regler om fradrag for merutgifter for personer med hjem i utlandet.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2005), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018, se lovens del VIII for overgangsbestemmelse for første ledd annet punktum), [20 des 2024 nr. 86](lov/2024-12-20-86), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2005), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018, se lovens del VIII for overgangsbestemmelse for første ledd annet punktum), [20 des 2024 nr. 86](lov/2024-12-20-86), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 6-14. Elektronisk kommunikasjonskostnad
 
@@ -1347,13 +1361,13 @@ Fradrag gis ikke for foreningskontingent utenom de tilfellene som omfattes av [�
 
 (1) Det gis fradrag for kontingent til arbeidsgiverforening. Fradraget kan ikke settes høyere enn til to promille av samlet utbetalt lønn. Departementet kan samtykke i helt eller delvis fradrag for særkontingent til bransjeforening eller landssammenslutning som er tilsluttet en arbeidsgiverforening. Hvis en arbeidsgiver nekter å inngå tariffavtale med en ansatt som er organisert og som fremsetter krav om tariffavtale, bortfaller arbeidsgiverens fradragsrett. Departementet kan i tvilstilfelle avgjøre om en sammenslutning skal regnes som arbeidsgiverforening.
 
-(2) Det gis fradrag for kontingent til landsomfattende yrkes- og næringsorganisasjon når foreningen har som hovedformål å ivareta de økonomiske interessene for den ervervsgruppen skattyteren tilhører. Den delen av kontingenten som går til forsikringspremie eller andre formål utenfor foreningsvirksomheten, er ikke fradragsberettiget. Fradrag gis kun til aktiv yrkesutøver eller næringsdrivende og er betinget av at det senest ved utløpet av fristen for å levere skattemelding legges frem attest for innbetalt kontingent. Fradrag kan enten gis med inntil 8 700 kroner eller med inntil to promille av samlet utbetalt lønn. Fradrag gis ikke dersom skattyter krever fradrag for fagforeningskontingent etter [§ 6-20](lov/1999-03-26-14/§6-20). Departementet avgjør i tvilstilfelle om en sammenslutning skal regnes som yrkes- eller næringsorganisasjon. Når særlige grunner foreligger, kan departementet bestemme at kontingent til slik organisasjon skal være fradragsberettiget selv om organisasjonen ikke er landsomfattende.
+(2) Det gis fradrag for kontingent til landsomfattende yrkes- og næringsorganisasjon når foreningen har som hovedformål å ivareta de økonomiske interessene for den ervervsgruppen skattyteren tilhører. Den delen av kontingenten som går til forsikringspremie eller andre formål utenfor foreningsvirksomheten, er ikke fradragsberettiget. Fradrag gis kun til aktiv yrkesutøver eller næringsdrivende og er betinget av at det senest ved utløpet av fristen for å levere skattemelding legges frem attest for innbetalt kontingent. Fradrag kan enten gis med inntil 8 950 kroner eller med inntil to promille av samlet utbetalt lønn. Fradrag gis ikke dersom skattyter krever fradrag for fagforeningskontingent etter [§ 6-20](lov/1999-03-26-14/§6-20). Departementet avgjør i tvilstilfelle om en sammenslutning skal regnes som yrkes- eller næringsorganisasjon. Når særlige grunner foreligger, kan departementet bestemme at kontingent til slik organisasjon skal være fradragsberettiget selv om organisasjonen ikke er landsomfattende.
 
 (3) Samlet fradrag etter første og annet ledd kan ikke overstige to promille av samlet utbetalt lønn.
 
 (4) Departementet kan gi nærmere regler om gjennomføring av fradragsretten etter denne paragraf, herunder regler om organisasjonenes opplysnings- og oppgaveplikt, avrundingsregler m.v.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [27 juni 2003 nr. 63](lov/2003-06-27-63) (f o m inntektsåret 2003), [12 des 2003 nr. 107](lov/2003-12-12-107) (f o m inntektsåret 2004), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [11 des 2009 nr. 123](lov/2009-12-11-123) (f o m inntektsåret 2010), [9 des 2011 nr. 52](lov/2011-12-09-52) (f o m inntektsåret 2012), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2013), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [20 des 2022 nr. 105](lov/2022-12-20-105) (i kraft 1 jan 2023 med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [27 juni 2003 nr. 63](lov/2003-06-27-63) (f o m inntektsåret 2003), [12 des 2003 nr. 107](lov/2003-12-12-107) (f o m inntektsåret 2004), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [11 des 2009 nr. 123](lov/2009-12-11-123) (f o m inntektsåret 2010), [9 des 2011 nr. 52](lov/2011-12-09-52) (f o m inntektsåret 2012), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2013), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [20 des 2022 nr. 105](lov/2022-12-20-105) (i kraft 1 jan 2023 med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 6-20. Fagforeningskontingent
 
@@ -1361,13 +1375,13 @@ Fradrag gis ikke for foreningskontingent utenom de tilfellene som omfattes av [�
 
 (2) Departementet kan bestemme at kontingent til enkelte organisasjoner skal kunne trekkes fra selv om vedkommende organisasjon ikke er landsomfattende.
 
-(3) Fradrag er betinget av at skattyter er lønnstaker eller aktiv fisker og betaler slik kontingent. Fradrag kan samlet gis med inntil 8 700 kroner eller med en forholdsmessig del av dette beløpet når fradragsberettiget kontingent er betalt bare for en del av året.
+(3) Fradrag er betinget av at skattyter er lønnstaker eller aktiv fisker og betaler slik kontingent. Fradrag kan samlet gis med inntil 8 950 kroner eller med en forholdsmessig del av dette beløpet når fradragsberettiget kontingent er betalt bare for en del av året.
 
 (4) Innbefatter kontingent som nevnt i første ledd forsikringspremie, kommer også denne delen av kontingenten til fradrag innenfor beløpsgrensen i tredje ledd i den utstrekning premien ikke overstiger grenser som fastsettes av departementet.
 
 (5) Departementet kan gi nærmere regler om gjennomføring av fradragsretten etter denne paragraf, herunder regler om organisasjonenes opplysnings- og oppgaveplikt, avrundingsregler m.v.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [27 juni 2003 nr. 63](lov/2003-06-27-63) (f o m inntektsåret 2003), [12 des 2003 nr. 107](lov/2003-12-12-107) (f o m inntektsåret 2004), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [11 des 2009 nr. 123](lov/2009-12-11-123) (f o m inntektsåret 2010), [9 des 2011 nr. 52](lov/2011-12-09-52) (f o m inntektsåret 2012), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2013), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2013), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [20 des 2022 nr. 105](lov/2022-12-20-105) (i kraft 1 jan 2023 med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [27 juni 2003 nr. 63](lov/2003-06-27-63) (f o m inntektsåret 2003), [12 des 2003 nr. 107](lov/2003-12-12-107) (f o m inntektsåret 2004), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [11 des 2009 nr. 123](lov/2009-12-11-123) (f o m inntektsåret 2010), [9 des 2011 nr. 52](lov/2011-12-09-52) (f o m inntektsåret 2012), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2013), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2013), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [20 des 2022 nr. 105](lov/2022-12-20-105) (i kraft 1 jan 2023 med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 6-21. Representasjon
 
@@ -1435,9 +1449,9 @@ Kostnader til egen forskning og utvikling knyttet til konkrete prosjekter som ka
 
 (3) Ektefelle som har inntekt av virksomhet som tilhører den andre ektefellen eller begge ektefellene, kan ikke kreve minstefradrag av denne inntekten. Bestemmelsen gjelder tilsvarende for samboere som omfattes av [§ 2-16](lov/1999-03-26-14/§2-16).
 
-(4) Har skattyter bodd i riket i bare en del av inntektsåret, avkortes øvre grense for minstefradraget etter det antall hele eller påbegynte måneder av inntektsåret skattyteren har vært bosatt i riket. Tilsvarende gjelder for skattyter som har hatt midlertidig opphold i riket bare en del av året uten å være bosatt her, jf. [§ 2-3 første ledd bokstav d](lov/1999-03-26-14/§2-3/ledd/1/bokstav/d) og annet ledd og for utenlandsk arbeidstaker som er skattepliktig etter [§ 2-3 første ledd bokstav h](lov/1999-03-26-14/§2-3/ledd/1/bokstav/h), [k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), [l](lov/1999-03-26-14/§2-3/ledd/1/bokstav/l), [m](lov/1999-03-26-14/§2-3/ledd/1/bokstav/m) eller [n](lov/1999-03-26-14/§2-3/ledd/1/bokstav/n), bare en del av året. For skattyter bosatt i utlandet, jf. [§ 2-3](lov/1999-03-26-14/§2-3) første ledd e og f, kan fradrag ikke overstige 4 000 kroner.
+(4) Har skattyter bodd i riket i bare en del av inntektsåret, avkortes øvre grense for minstefradraget etter det antall hele eller påbegynte måneder av inntektsåret skattyteren har vært bosatt i riket. Tilsvarende gjelder for skattyter som har hatt midlertidig opphold i riket bare en del av året uten å være bosatt her, jf. [§ 2-3 første ledd d](lov/1999-03-26-14/§2-3/ledd/1/bokstav/d) og annet ledd og for utenlandsk arbeidstaker som er skattepliktig etter [§ 2-3 første ledd h](lov/1999-03-26-14/§2-3/ledd/1/bokstav/h), k, l, m, n eller o, bare en del av året. For skattyter bosatt i utlandet, jf. [§ 2-3 første ledd e](lov/1999-03-26-14/§2-3/ledd/1/bokstav/e) og f, kan fradrag ikke overstige 4 000 kroner.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [14 apr 2000 nr. 30](lov/2000-04-14-30) (f o m inntektsåret 2000), [21 des 2000 nr. 111](lov/2000-12-21-111) (f o m inntektsåret 2000), [21 des 2000 nr. 117](lov/2000-12-21-117) (f o m inntektsåret 2000), [21 des 2001 nr. 112](lov/2001-12-21-112) (f o m inntektsåret 2002), [20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [15 juni 2001 nr. 37](lov/2001-06-15-37) (ikr. 1 okt 2003 iflg. [res. 31 jan 2003 nr. 78](forskrift/2003-01-31-78)), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [29 juni 2007 nr. 60](lov/2007-06-29-60) (f o m inntektsåret 2007), [19 juni 2009 nr. 54](lov/2009-06-19-54) (f o m inntektsåret 2009), [19 des 2008 nr. 106](lov/2008-12-19-106) (ikr. 1 mars 2010 iflg. [res. 19 feb 2010 nr. 189](forskrift/2010-02-19-189)), [10 des 2010 nr. 67](lov/2010-12-10-67) (f o m inntektsåret 2011), [9 des 2011 nr. 52](lov/2011-12-09-52) (f o m inntektsåret 2012), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2013), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014 for enslig mor og far som får innvilget overgangsstønad etter ftrl § 15-6 tidligst fra 1 apr 2014. For enslig forsørger som mottar overgangsstønad 31 mars 2014 eller tidligere, skattlegges overgangsstønaden som pensjonsinntekt og kvalifiserer til skattlegging etter [§ 17-1](lov/1999-03-26-14/§17-1) om skattebegrensning ved lav alminnelig inntekt. Endringene under IV gis virkning for alle mottakere av overgangsstønad etter [ftrl § 15-6](lov/1997-02-28-19/§15-6) fra inntektsåret 2017, se dens VIII), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2015 iflg. [res. 26 sep 2014 nr. 1221](forskrift/2014-09-26-1221)), [19 des 2014 nr. 80](lov/2014-12-19-80) (f o m inntektsåret 2015), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2015 iflg. [res. 4 des 2015 nr. 1400](forskrift/2015-12-04-1400)), [20 des 2016 nr. 111](lov/2016-12-20-111) (med virkning fra inntektsåret 2017), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [21 juni 2017 nr. 78](lov/2017-06-21-78) (med virkning fra inntektsåret 2017), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [23 juni 2020 nr. 103](lov/2020-06-23-103), [21 des 2020 nr. 164](lov/2020-12-21-164) (ikr. 1 jan 2021 med virkning fra inntektsåret 2021), [18 juni 2021 nr. 105](lov/2021-06-18-105) (med virkning fra inntektsåret 2021), [22 des 2021 nr. 152](lov/2021-12-22-152), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [20 des 2022 nr. 105](lov/2022-12-20-105) (i kraft 1 jan 2023 med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024, se endringsloven for overgangsregel), [20 des 2023 nr. 102](lov/2023-12-20-102) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [25 juni 2024 nr. 61](lov/2024-06-25-61) (med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [20 juni 2025 nr. 58](lov/2025-06-20-58) (med virkning fra inntektsåret 2025), [23 juni 2026 nr. 66](lov/2026-06-23-66) (i kraft 1 juli 2026). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [14 apr 2000 nr. 30](lov/2000-04-14-30) (f o m inntektsåret 2000), [21 des 2000 nr. 111](lov/2000-12-21-111) (f o m inntektsåret 2000), [21 des 2000 nr. 117](lov/2000-12-21-117) (f o m inntektsåret 2000), [21 des 2001 nr. 112](lov/2001-12-21-112) (f o m inntektsåret 2002), [20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [15 juni 2001 nr. 37](lov/2001-06-15-37) (ikr. 1 okt 2003 iflg. [res. 31 jan 2003 nr. 78](forskrift/2003-01-31-78)), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [29 juni 2007 nr. 60](lov/2007-06-29-60) (f o m inntektsåret 2007), [19 juni 2009 nr. 54](lov/2009-06-19-54) (f o m inntektsåret 2009), [19 des 2008 nr. 106](lov/2008-12-19-106) (ikr. 1 mars 2010 iflg. [res. 19 feb 2010 nr. 189](forskrift/2010-02-19-189)), [10 des 2010 nr. 67](lov/2010-12-10-67) (f o m inntektsåret 2011), [9 des 2011 nr. 52](lov/2011-12-09-52) (f o m inntektsåret 2012), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2013), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014 for enslig mor og far som får innvilget overgangsstønad etter ftrl § 15-6 tidligst fra 1 apr 2014. For enslig forsørger som mottar overgangsstønad 31 mars 2014 eller tidligere, skattlegges overgangsstønaden som pensjonsinntekt og kvalifiserer til skattlegging etter [§ 17-1](lov/1999-03-26-14/§17-1) om skattebegrensning ved lav alminnelig inntekt. Endringene under IV gis virkning for alle mottakere av overgangsstønad etter [ftrl § 15-6](lov/1997-02-28-19/§15-6) fra inntektsåret 2017, se dens VIII), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2015 iflg. [res. 26 sep 2014 nr. 1221](forskrift/2014-09-26-1221)), [19 des 2014 nr. 80](lov/2014-12-19-80) (f o m inntektsåret 2015), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2015 iflg. [res. 4 des 2015 nr. 1400](forskrift/2015-12-04-1400)), [20 des 2016 nr. 111](lov/2016-12-20-111) (med virkning fra inntektsåret 2017), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [21 juni 2017 nr. 78](lov/2017-06-21-78) (med virkning fra inntektsåret 2017), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [23 juni 2020 nr. 103](lov/2020-06-23-103), [21 des 2020 nr. 164](lov/2020-12-21-164) (ikr. 1 jan 2021 med virkning fra inntektsåret 2021), [18 juni 2021 nr. 105](lov/2021-06-18-105) (med virkning fra inntektsåret 2021), [22 des 2021 nr. 152](lov/2021-12-22-152), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [20 des 2022 nr. 105](lov/2022-12-20-105) (i kraft 1 jan 2023 med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024, se endringsloven for overgangsregel), [20 des 2023 nr. 102](lov/2023-12-20-102) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [25 juni 2024 nr. 61](lov/2024-06-25-61) (med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [20 juni 2025 nr. 58](lov/2025-06-20-58) (med virkning fra inntektsåret 2025), [23 juni 2026 nr. 66](lov/2026-06-23-66) (i kraft 1 juli 2026), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### Særlige bestemmelser om fradrag
 
@@ -1454,8 +1468,8 @@ Kostnader til egen forskning og utvikling knyttet til konkrete prosjekter som ka
 (5) Det gis ikke fradrag for
 
 1. renter som sparebank og gjensidige forsikringsselskap, samvirkeforetak av låntakere og selveiende finansieringsforetak har utbetalt på egenkapitalbevis, jf. [finansforetaksloven §§ 10-9](lov/2015-04-10-17/§10-9) flg.
-2. rentetillegg som omfattes av [skattebetalingsloven § 11-5](lov/2005-06-17-67/§11-5), og tilsvarende rente beregnet etter andre lands lovgivning, ved for lite innbetalt skatt. Fradrag gis likevel for renter ved for lite innbetalt skatt på formue i og inntekt av virksomhet etter [petroleumsskatteloven § 5](lov/1975-06-13-35/§5),
-3. renter som omfattes av [skattebetalingsloven § 11-2](lov/2005-06-17-67/§11-2), og tilsvarende rente beregnet etter andre lands lovgivning, ved for lite innbetalt skatt. Fradrag gis likevel for renter ved for lite innbetalt skatt på formue i og inntekt av virksomhet etter [petroleumsskatteloven § 5](lov/1975-06-13-35/§5).
+2. rentetillegg som omfattes av [skattebetalingsloven § 11-5](lov/2005-06-17-67/§11-5), og tilsvarende rente beregnet etter andre lands lovgivning, ved for lite innbetalt skatt. Fradrag gis likevel for renter ved for lite innbetalt skatt på inntekt av virksomhet etter [§ 20-3](lov/1999-03-26-14/§20-3),
+3. renter som omfattes av [skattebetalingsloven § 11-2](lov/2005-06-17-67/§11-2), og tilsvarende rente beregnet etter andre lands lovgivning, ved for lite innbetalt skatt. Fradrag gis likevel for renter ved for lite innbetalt skatt på inntekt av virksomhet etter [§ 20-3](lov/1999-03-26-14/§20-3).
 
 (6) Ved fradrag for rente av gjeld til utenlandsk fordringshaver skal rentekostnaden dokumenteres på den måten departementet har bestemt.
 
@@ -1463,7 +1477,7 @@ Kostnader til egen forskning og utvikling knyttet til konkrete prosjekter som ka
 
 (8) Renter og andre kostnader til finansiering ved egentilvirkning av driftsmidler kan behandles som del av kostprisen for vedkommende driftsmiddel.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [21 des 2001 nr. 112](lov/2001-12-21-112) (f o m inntektsåret 2001), [27 juni 2003 nr. 63](lov/2003-06-27-63) (f o m inntektsåret 2003), [6 juni 2003 nr. 36](lov/2003-06-06-36) (ikr. 1 jan 2004 iflg. [res. 19 des 2003 nr. 1588](forskrift/2003-12-19-1588)), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2005), [10 juni 2005 nr. 44](lov/2005-06-10-44) (ikr. 1 juli 2006 iflg. [res. 30 juni 2006 nr. 776](forskrift/2006-06-30-776)), [29 juni 2007 nr. 81](lov/2007-06-29-81) (ikr. 1 jan 2008 iflg. [res. 23 nov 2007 nr. 1287](forskrift/2007-11-23-1287)), [17 juni 2005 nr. 67](lov/2005-06-17-67) (ikr. 1 jan 2009 iflg. [res. 21 des 2007 nr. 1616](forskrift/2007-12-21-1616)) som endret ved [lov 12 des 2008 nr. 100](lov/2008-12-12-100), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [19 des 2017 nr. 121](lov/2017-12-19-121), [20 des 2018 nr. 102](lov/2018-12-20-102) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [20 des 2019 nr. 94](lov/2019-12-20-94) (med virkning fra inntektsåret 2019), [23 juni 2020 nr. 103](lov/2020-06-23-103). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [21 des 2001 nr. 112](lov/2001-12-21-112) (f o m inntektsåret 2001), [27 juni 2003 nr. 63](lov/2003-06-27-63) (f o m inntektsåret 2003), [6 juni 2003 nr. 36](lov/2003-06-06-36) (ikr. 1 jan 2004 iflg. [res. 19 des 2003 nr. 1588](forskrift/2003-12-19-1588)), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2005), [10 juni 2005 nr. 44](lov/2005-06-10-44) (ikr. 1 juli 2006 iflg. [res. 30 juni 2006 nr. 776](forskrift/2006-06-30-776)), [29 juni 2007 nr. 81](lov/2007-06-29-81) (ikr. 1 jan 2008 iflg. [res. 23 nov 2007 nr. 1287](forskrift/2007-11-23-1287)), [17 juni 2005 nr. 67](lov/2005-06-17-67) (ikr. 1 jan 2009 iflg. [res. 21 des 2007 nr. 1616](forskrift/2007-12-21-1616)) som endret ved [lov 12 des 2008 nr. 100](lov/2008-12-12-100), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [19 des 2017 nr. 121](lov/2017-12-19-121), [20 des 2018 nr. 102](lov/2018-12-20-102) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [20 des 2019 nr. 94](lov/2019-12-20-94) (med virkning fra inntektsåret 2019), [23 juni 2020 nr. 103](lov/2020-06-23-103), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 6-41. Begrensning av rentefradrag i konsern og mellom nærstående
 
@@ -1472,7 +1486,7 @@ Kostnader til egen forskning og utvikling knyttet til konkrete prosjekter som ka
 1. selskap mv. som nevnt i [§ 2-2](lov/1999-03-26-14/§2-2) første ledd,
 2. selskap som nevnt i [§ 10-40](lov/1999-03-26-14/§10-40) ved fastsettelse av overskudd og underskudd etter [§ 10-41](lov/1999-03-26-14/§10-41),
 3. selskap mv. som nevnt i [§ 10-60](lov/1999-03-26-14/§10-60) ved fastsettelse av overskudd og underskudd etter [§ 10-65](lov/1999-03-26-14/§10-65) og
-4. selskap mv. som ikke er hjemmehørende i riket, men er begrenset skattepliktig etter [§ 2-3](lov/1999-03-26-14/§2-3) eller [petroleumsskatteloven § 1](lov/1975-06-13-35/§1), jf. [§ 2](lov/1975-06-13-35/§2).
+4. selskap mv. som ikke er hjemmehørende i riket, men er begrenset skattepliktig etter [§ 2-3](lov/1999-03-26-14/§2-3).
 
 (2) I netto rentekostnader etter denne paragraf inngår rentekostnader som nevnt i [§ 6-40](lov/1999-03-26-14/§6-40), fratrukket renteinntekter. Gevinst og tap på sammensatte obligasjoner som ikke skal dekomponeres i en obligasjonsdel og en derivatdel for skattemessige formål, regnes i sin helhet som renteinntekt eller rentekostnad. Det samme gjelder for gevinst og tap på fordring som er utstedt til høyere eller lavere kurs enn innløsningskursen. Gevinst og tap som nevnt i foregående punktum regnes ikke som renteinntekt eller rentekostnad for innehaver som har ervervet fordringen i annenhåndsmarkedet.
 
@@ -1536,11 +1550,11 @@ Selskap som er stiftet i inntektsåret kan ikke kreve fradrag etter nr. 1, men k
 
 (11) Denne paragraf gjelder ikke for finansforetak etter [finansforetaksloven § 1-3](lov/2015-04-10-17/§1-3) første ledd. Gjeld til finansforetak som midlertidig er nærstående til låntaker etter [finansforetaksloven § 13-2](lov/2015-04-10-17/§13-2) annet ledd, skal ikke regnes som gjeld til nærstående ved anvendelse av denne paragraf. Foregående punktum omfatter bare låneavtaler inngått før finansforetaket og låntaker ble nærstående.
 
-(12) Denne paragraf gjelder ikke for selskap som er omfattet av petroleumsskatteloven § 3 d.
+(12) Denne paragraf gjelder ikke for selskap som er omfattet av [§ 20-22](lov/1999-03-26-14/§20-22).
 
 (13) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf, og herunder gi nærmere regler om hva som skal anses som renteinntekter og rentekostnader, og hva som skal inngå ved beregningen av alminnelig inntekt og årets udekkede underskudd i tredje ledd. Departementet kan i forskrift også gi regler om hvilke nærstående parter som skal omfattes av syvende ledd bokstav a. Videre kan departementet gi forskrift om hvilke selskap som er i konsern, herunder norsk del av konsern, og hvilke poster som skal inngå ved beregningen av egenkapitalandel etter åttende ledd.
 
-> Tilføyd ved [lov 13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014), tidligere § 6-41 endret paragrafnummer til § 6-52, endret ved [lover 18 des 2015 nr. 115](lov/2015-12-18-115) (f o m inntektsåret 2016), [19 des 2017 nr. 121](lov/2017-12-19-121) (med virkning fra inntektsåret 2017, se del VIII), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [20 des 2018 nr. 102](lov/2018-12-20-102) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [20 des 2019 nr. 94](lov/2019-12-20-94), [20 des 2019 nr. 94](lov/2019-12-20-94) (med virkning fra inntektsåret 2019), [22 des 2021 nr. 152](lov/2021-12-22-152) (med virkning fra inntektsåret 2021), [22 des 2021 nr. 152](lov/2021-12-22-152), [22 juni 2022 nr. 73](lov/2022-06-22-73) (med virkning fra inntektsåret 2022), [22 juni 2022 nr. 73](lov/2022-06-22-73) (i kraft 1 jan 2023 med virkning for leveringen av skattemeldingen for 2022), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014), tidligere § 6-41 endret paragrafnummer til § 6-52, endret ved [lover 18 des 2015 nr. 115](lov/2015-12-18-115) (f o m inntektsåret 2016), [19 des 2017 nr. 121](lov/2017-12-19-121) (med virkning fra inntektsåret 2017, se del VIII), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [20 des 2018 nr. 102](lov/2018-12-20-102) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [20 des 2019 nr. 94](lov/2019-12-20-94), [20 des 2019 nr. 94](lov/2019-12-20-94) (med virkning fra inntektsåret 2019), [22 des 2021 nr. 152](lov/2021-12-22-152) (med virkning fra inntektsåret 2021), [22 des 2021 nr. 152](lov/2021-12-22-152), [22 juni 2022 nr. 73](lov/2022-06-22-73) (med virkning fra inntektsåret 2022), [22 juni 2022 nr. 73](lov/2022-06-22-73) (i kraft 1 jan 2023 med virkning for leveringen av skattemeldingen for 2022), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 6-42. Tilskudd til vitenskapelig forskning og yrkesopplæring
 
@@ -1632,9 +1646,9 @@ Fradrag for kostnad til sikring av pensjoner gis bare etter reglene i [§§ 6-46
 
 ### § 6-49. Særskilt fradrag i barnepensjon
 
-Det gis særskilt fradrag i barnepensjon fra folketrygden og i barnepensjon fra andre ordninger med inntil 32 600 kroner i året. Fradraget skal ikke overstige mottatt barnepensjon.
+Det gis særskilt fradrag i barnepensjon fra folketrygden og i barnepensjon fra andre ordninger med inntil 33 900 kroner i året. Fradraget skal ikke overstige mottatt barnepensjon.
 
-> Endret ved [lover 27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [23 juni 2020 nr. 103](lov/2020-06-23-103), [20 des 2023 nr. 102](lov/2023-12-20-102) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Endret ved [lover 27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [23 juni 2020 nr. 103](lov/2020-06-23-103), [20 des 2023 nr. 102](lov/2023-12-20-102) (i kraft 1 jan 2024 med virkning fra inntektsåret 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 6-50. Gaver til visse frivillige organisasjoner mv.
 
@@ -1725,7 +1739,7 @@ Ved aksjeinnskudd som nevnt i tredje ledd gjelder fjerde ledd første setning bo
 
 ### § 6-60. Særskilte fradrag for fiskere og fangstfolk
 
-(1) Skattyter som i minst 130 dager av inntektsåret personlig har drevet eller deltatt i fiske eller fangst på havet eller langs kysten, gis fradrag med inntil 30 prosent av netto arbeidsinntekt av fisket eller fangsten, begrenset til 160 000 kroner.
+(1) Skattyter som i minst 130 dager av inntektsåret personlig har drevet eller deltatt i fiske eller fangst på havet eller langs kysten, gis fradrag med inntil 30 prosent av netto arbeidsinntekt av fisket eller fangsten, begrenset til 164 300 kroner.
 
 (2) Fradrag etter første ledd kan ikke gis samtidig med fradrag etter [§ 6-61](lov/1999-03-26-14/§6-61).
 
@@ -1733,11 +1747,11 @@ Ved aksjeinnskudd som nevnt i tredje ledd gjelder fjerde ledd første setning bo
 
 (4) Det gis fradrag for kostnad til kosthold under fiske og fangst.
 
-> Endret ved [lover 20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [27 juni 2008 nr. 60](lov/2008-06-27-60) (f o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Endret ved [lover 20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [27 juni 2008 nr. 60](lov/2008-06-27-60) (f o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 6-61. Særskilt fradrag for sjøfolk
 
-(1) Sjøfolk gis fradrag med inntil 30 prosent av inntekten om bord, begrenset til 86 300 kroner.
+(1) Sjøfolk gis fradrag med inntil 30 prosent av inntekten om bord, begrenset til 88 600 kroner.
 
 (2) Sjøfolk er personer som har arbeid om bord på skip i fart som hovedbeskjeftigelse såfremt arbeidet varer til sammen minst 130 dager i samme inntektsår. Statsloser anses ikke som sjøfolk etter denne paragraf. Fradraget gis ikke for inntekt ved arbeid om bord på ferger eller passasjerfartøy i rutetrafikk mellom norske havner når rutens distanse mellom første og siste anløp er under 300 nautiske mil.
 
@@ -1751,7 +1765,7 @@ Ved aksjeinnskudd som nevnt i tredje ledd gjelder fjerde ledd første setning bo
 
 (5) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [20 des 2018 nr. 102](lov/2018-12-20-102) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [20 des 2018 nr. 102](lov/2018-12-20-102) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### Særlige bestemmelser om fradrag for utenlandske arbeidstakere mv. og begrenset skattepliktige
 
@@ -1759,7 +1773,7 @@ Ved aksjeinnskudd som nevnt i tredje ledd gjelder fjerde ledd første setning bo
 
 ### § 6-70. Standardfradrag for utenlandsk arbeidstaker
 
-(1) Skattyter som har begrenset skatteplikt etter [§ 2-3](lov/1999-03-26-14/§2-3) første ledd h, skal ha standardfradrag etter denne paragraf. Har personen utelukkende skatteplikt etter [§ 2-3 første ledd bokstav h](lov/1999-03-26-14/§2-3/ledd/1/bokstav/h), [k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), [l](lov/1999-03-26-14/§2-3/ledd/1/bokstav/l), [m](lov/1999-03-26-14/§2-3/ledd/1/bokstav/m) eller [n](lov/1999-03-26-14/§2-3/ledd/1/bokstav/n), skal han ha standardfradrag uansett hvor lenge denne skatteplikten består.
+(1) Skattyter som har begrenset skatteplikt etter [§ 2-3](lov/1999-03-26-14/§2-3) første ledd h, skal ha standardfradrag etter denne paragraf. Har personen utelukkende skatteplikt etter [§ 2-3 første ledd h](lov/1999-03-26-14/§2-3/ledd/1/bokstav/h), k, l, m, n eller o, skal han ha standardfradrag uansett hvor lenge denne skatteplikten består.
 
 (2) Standardfradraget utgjør 10 prosent av samme beregningsgrunnlag som minstefradrag, jf. [§ 6-31](lov/1999-03-26-14/§6-31). Fradraget kan ikke settes høyere enn 40.000 kroner.
 
@@ -1772,7 +1786,7 @@ Ved aksjeinnskudd som nevnt i tredje ledd gjelder fjerde ledd første setning bo
 
 (4) Valg av standardfradrag må gjelde begge ektefeller.
 
-> Endret ved [lover 20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [19 juni 2015 nr. 52](lov/2015-06-19-52) (f o m inntektsåret 2015), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [23 juni 2020 nr. 103](lov/2020-06-23-103), [22 juni 2022 nr. 73](lov/2022-06-22-73), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2003), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [19 juni 2015 nr. 52](lov/2015-06-19-52) (f o m inntektsåret 2015), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [23 juni 2020 nr. 103](lov/2020-06-23-103), [22 juni 2022 nr. 73](lov/2022-06-22-73), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 6-71. Fradrag for personlig skattyter med begrenset skatteplikt
 
@@ -2012,9 +2026,9 @@ Departementet kan gi forskrift til utfylling og gjennomføring av bestemmelsene 
 
 (4) Dyr som inngår i buskap på gårdsbruk, reinflokk i reindriftsnæringen eller bestand i pelsdyrnæringen, anses som omløpsmidler i virksomhet. Det samme gjelder akvatiske organismer i akvakultur.
 
-(5) Ved fastsettelsen av årets positive alminnelige inntekt fra jord- og hagebruk, herunder biinntekt fra slik virksomhet, gis produsenten et jordbruksfradrag på inntil 99 600 kroner per driftsenhet per år. I tillegg til jordbruksinntekten kan det i fradragsgrunnlaget velges å ta med nettoinntekt fra produksjon av biomasse til energiformål, herunder vedproduksjon. For inntekt over 99 600 kroner gis i tillegg et fradrag på 38 prosent av inntekten opp til samlet fradrag på 208 900 kroner. Fradraget kan bare kreves av bruker som har bodd på og drevet jordbruksvirksomhet på driftsenheten over halvparten av inntektsåret. Personer som deler inntekten fra samme næringsoppgave mellom seg, skal dele fradraget forholdsmessig. Minst en av de personer som får fradrag må være registrert som bosatt på en av de landbrukseiendommene som driftsenheten består av. Hver skattyter kan til sammen ikke gjøre krav på mer enn ett helt fradrag. Ektefeller med bopel på samme driftsenhet kan ikke kreve fradrag for annen driftsenhet. Departementet kan gi forskrift til utfylling og gjennomføring av dette ledd.
+(5) Ved fastsettelsen av årets positive alminnelige inntekt fra jord- og hagebruk, herunder biinntekt fra slik virksomhet, gis produsenten et jordbruksfradrag på inntil 99 600 kroner per driftsenhet per år. I tillegg til jordbruksinntekten kan det i fradragsgrunnlaget velges å ta med nettoinntekt fra produksjon av biomasse til energiformål, herunder vedproduksjon. For inntekt over 99 600 kroner gis i tillegg et fradrag på 38 prosent av inntekten opp til samlet fradrag på 214 500 kroner. Fradraget kan bare kreves av bruker som har bodd på og drevet jordbruksvirksomhet på driftsenheten over halvparten av inntektsåret. Personer som deler inntekten fra samme næringsoppgave mellom seg, skal dele fradraget forholdsmessig. Minst en av de personer som får fradrag må være registrert som bosatt på en av de landbrukseiendommene som driftsenheten består av. Hver skattyter kan til sammen ikke gjøre krav på mer enn ett helt fradrag. Ektefeller med bopel på samme driftsenhet kan ikke kreve fradrag for annen driftsenhet. Departementet kan gi forskrift til utfylling og gjennomføring av dette ledd.
 
-(6) Ved fastsettelsen av årets positive næringsinntekt fra reindrift gis produsenten et inntektsfradrag på inntil 99 600 kroner per år. For inntekt over 99 600 kroner gis i tillegg et fradrag på 38 prosent av den overskytende inntekten opp til et samlet fradrag på 208 900 kroner. Fradraget kan bare kreves av reineier som har drevet reindriftsvirksomhet over halvparten av inntektsåret. Personer som deler inntekten fra samme næringsoppgave mellom seg, skal dele fradraget forholdsmessig. Ektefeller kan til sammen ikke kreve mer enn ett fradrag. Departementet kan gi forskrift til utfylling og gjennomføring av dette ledd.
+(6) Ved fastsettelsen av årets positive næringsinntekt fra reindrift gis produsenten et inntektsfradrag på inntil 99 600 kroner per år. For inntekt over 99 600 kroner gis i tillegg et fradrag på 38 prosent av den overskytende inntekten opp til et samlet fradrag på 214 500 kroner. Fradraget kan bare kreves av reineier som har drevet reindriftsvirksomhet over halvparten av inntektsåret. Personer som deler inntekten fra samme næringsoppgave mellom seg, skal dele fradraget forholdsmessig. Ektefeller kan til sammen ikke kreve mer enn ett fradrag. Departementet kan gi forskrift til utfylling og gjennomføring av dette ledd.
 
 (7) Ved fastsettelsen av årets positive næringsinntekt fra skiferproduksjon i Finnmark fylke eller kommunene Karlsøy, Kvænangen, Kåfjord, Lyngen, Nordreisa, Skjervøy og Storfjord i Troms fylke gis produsenten et inntektsfradrag på inntil 54 200 kroner per år. For inntekt over 54.200 kroner gis i tillegg et fradrag på 32 prosent av inntekten opp til et samlet fradrag på 142.000 kroner. Fradraget kan bare kreves av skiferdriver som har drevet virksomhet over halvparten av inntektsåret. Personer som deler inntekten fra samme næringsoppgave mellom seg, skal dele fradraget forholdsmessig. Ektefeller kan til sammen ikke kreve mer enn ett fradrag. Dersom fordelen av fradraget sammen med fordel av eventuell annen støtte etter EØS-reglene om bagatellmessig støtte overstiger 530.000 kroner, skal fradraget reduseres slik at den samlede støtten ikke overskrider 530.000 kroner. Departementet kan gi forskrift til utfylling og gjennomføring av dette ledd.
 
@@ -2024,7 +2038,7 @@ Departementet kan gi forskrift til utfylling og gjennomføring av bestemmelsene 
 
 (10) Underskudd ved drift av våningshus i jordbruk oppstått i inntektsåret 2004 eller tidligere kan fremføres til fradrag bare i inntekt av jordbruk, skogbruk eller pelsdyrnæring.
 
-> Endret ved [lover 15 des 2000 nr. 95](lov/2000-12-15-95), [20 des 2002 nr. 99](lov/2002-12-20-99), [27 juni 2003 nr. 63](lov/2003-06-27-63) (f o m inntektsåret 2003), [25 juni 2004 nr. 42](lov/2004-06-25-42) (f o m inntektsåret 2004), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2005), [17 juni 2005 nr. 79](lov/2005-06-17-79) (ikr. 1 jan 2006), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2006), [16 juni 2006 nr. 29](lov/2006-06-16-29) (f o m inntektsåret 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [9 des 2011 nr. 52](lov/2011-12-09-52) (f o m inntektsåret 2012), [20 des 2019 nr. 94](lov/2019-12-20-94) (ikr. 1 jan 2020 med virkning fra inntektsåret 2020), [21 des 2020 nr. 164](lov/2020-12-21-164) (ikr. 1 jan 2021 med virkning fra inntektsåret 2021), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [20 juni 2025 nr. 58](lov/2025-06-20-58) (med virkning fra inntektsåret 2025), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Endret ved [lover 15 des 2000 nr. 95](lov/2000-12-15-95), [20 des 2002 nr. 99](lov/2002-12-20-99), [27 juni 2003 nr. 63](lov/2003-06-27-63) (f o m inntektsåret 2003), [25 juni 2004 nr. 42](lov/2004-06-25-42) (f o m inntektsåret 2004), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2005), [17 juni 2005 nr. 79](lov/2005-06-17-79) (ikr. 1 jan 2006), [9 des 2005 nr. 116](lov/2005-12-09-116) (f o m inntektsåret 2006), [16 juni 2006 nr. 29](lov/2006-06-16-29) (f o m inntektsåret 2006), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2008), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [9 des 2011 nr. 52](lov/2011-12-09-52) (f o m inntektsåret 2012), [20 des 2019 nr. 94](lov/2019-12-20-94) (ikr. 1 jan 2020 med virkning fra inntektsåret 2020), [21 des 2020 nr. 164](lov/2020-12-21-164) (ikr. 1 jan 2021 med virkning fra inntektsåret 2021), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [20 des 2023 nr. 98](lov/2023-12-20-98) (i kraft 1 jan 2024), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [20 juni 2025 nr. 58](lov/2025-06-20-58) (med virkning fra inntektsåret 2025), [22 des 2025 nr. 119](lov/2025-12-22-119) (i kraft 1 jan 2026 med virkning fra inntektsåret 2026), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 8-2. Skogsdrift
 
@@ -2116,9 +2130,9 @@ For avsetning til fond for selvassuranse av skip gjelder:
 
 (1) Bestemmelsene i [§§ 8-11](lov/1999-03-26-14/§8-11) til [8-20](lov/1999-03-26-14/§8-20) gjelder for aksjeselskap som er stiftet i henhold til aksjeloven og allmennaksjeselskap som er stiftet i henhold til allmennaksjeloven, og som skattlegges etter den særskilte beskatningsordningen i henhold til bestemmelsene i [§§ 8-11](lov/1999-03-26-14/§8-11) til [8-20](lov/1999-03-26-14/§8-20).
 
-(2) Bestemmelsene i [§§ 8-11](lov/1999-03-26-14/§8-11) til [8-20](lov/1999-03-26-14/§8-20) gjelder også for selskap hjemmehørende i annen EØS-stat, som tilsvarer selskap som nevnt i første ledd, og som kun driver virksomhet som nevnt i [§ 8-13](lov/1999-03-26-14/§8-13) med skatteplikt etter [§ 2-3](lov/1999-03-26-14/§2-3) første ledd bokstav b eller [petroleumsskatteloven § 2](lov/1975-06-13-35/§2), jf. [§ 1](lov/1975-06-13-35/§1).
+(2) Bestemmelsene i [§§ 8-11](lov/1999-03-26-14/§8-11) til [8-20](lov/1999-03-26-14/§8-20) gjelder også for selskap hjemmehørende i annen EØS-stat, som tilsvarer selskap som nevnt i første ledd, og som kun driver virksomhet som nevnt i [§ 8-13](lov/1999-03-26-14/§8-13) med skatteplikt etter [§ 2-3 første ledd b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b) eller [o](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o).
 
-> Endret ved [lover 14 apr 2000 nr. 30](lov/2000-04-14-30) (f o m inntektsåret 2000), [29 mai 2009 nr. 29](lov/2009-05-29-29) (f o m inntektsåret 2008), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 14 apr 2000 nr. 30](lov/2000-04-14-30) (f o m inntektsåret 2000), [29 mai 2009 nr. 29](lov/2009-05-29-29) (f o m inntektsåret 2008), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 8-11. Krav til eiendeler i selskapet
 
@@ -2175,7 +2189,7 @@ For avsetning til fond for selvassuranse av skip gjelder:
 
 (2) Arbeidsinnsats i selskap innenfor ordningen kan bare gjelde virksomhet som nevnt i første ledd.
 
-(3) Selskap innenfor ordningen kan ikke ha inntekt som oppebæres ved drift av entreprenørskip, når slik virksomhet omfattes av [petroleumsskatteloven § 1](lov/1975-06-13-35/§1).
+(3) Selskap innenfor ordningen kan ikke ha inntekt som oppebæres ved drift av entreprenørskip, når slik virksomhet omfattes av [§ 2-3 første ledd o](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o).
 
 (4) Selskap innenfor ordningen kan ikke ha inntekt som oppebæres ved drift i norsk territorialfarvann av fartøy som nevnt i [§ 8-11](lov/1999-03-26-14/§8-11) første ledd i, når tilsvarende virksomhet ville medført skatteplikt etter [§ 2-3](lov/1999-03-26-14/§2-3) første ledd b for selskap som ikke er hjemmehørende i riket.
 
@@ -2206,7 +2220,7 @@ Andelen av selskapsgruppens tonnasje som er utleid på bareboat-vilkår kan ikke
 
 (10) Andelen av selskapsgruppens tonnasje som er leid inn på time charter- eller voyage charter-vilkår og som ikke er EØS-registrert kan ikke overstige 90 prosent av den totale tonnasjen i selskapsgruppen som er omfattet av skatteordningen etter [§§ 8-10](lov/1999-03-26-14/§8-10) til [8-20](lov/1999-03-26-14/§8-20). Fartøyer anses som leid inn på time charter- eller voyage charter-vilkår dersom verken innleier eller et selskap i samme selskapsgruppe har overtatt ansvaret for bemanning av fartøyet. Med tonnasje forstås nettotonnasje slik denne til enhver tid er fastsatt i målebrev som er gyldige her i riket i henhold til [forskrift 30. juni 2015 nr. 823](forskrift/2015-06-30-823) om måling av skip og flyttbare innretninger. I selskapsgruppe etter dette ledd inngår norske og utenlandske selskaper som utgjør et konsern i henhold til [regnskapsloven § 1-3](lov/1998-07-17-56/§1-3) per 31. desember i inntektsåret. Tonnasje som leies inn til et selskap på bareboat-vilkår og som leies ut igjen på bareboat-vilkår medtas ikke. Tonnasje i underliggende selskap som beskattes etter [§§ 8-10](lov/1999-03-26-14/§8-10) til [8-20](lov/1999-03-26-14/§8-20), jf. [§ 8-11](lov/1999-03-26-14/§8-11) første ledd g, medregnes bare dersom det underliggende selskapet tilhører selskapsgruppen. Andelen beregnes som et vektet snitt av andelen for alle inntektsårets dager. Tonnasje i underliggende selskap med deltakerfastsetting og NOKUS-selskap, jf. [§ 8-11](lov/1999-03-26-14/§8-11) første ledd e og f, medregnes med en forholdsmessig andel. Ved endring i eierandel i løpet av året medregnes tonnasje i underliggende selskap med deltakerfastsetting og NOKUS-selskap slik at selskapets samlede tonnasje for hele året fordeles i forhold til eierandel og dager andelen har vært eiet.
 
-> Endret ved [lover 14 apr 2000 nr. 30](lov/2000-04-14-30) (f o m inntektsåret 2000), [17 juni 2005 nr. 74](lov/2005-06-17-74), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2007, se dens IX), [9 mai 2008 nr. 23](lov/2008-05-09-23) (f o m inntektsåret 2007), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2008), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [20 des 2016 nr. 111](lov/2016-12-20-111) (ikr. 26 jan 2018 med virkning f o m inntektsåret 2017 iflg. [res. 26 jan 2018 nr. 107](forskrift/2018-01-26-107)), [14 des 2018 nr. 93](lov/2018-12-14-93) (med virkning for inntekståret 2018), [20 des 2018 nr. 102](lov/2018-12-20-102). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 14 apr 2000 nr. 30](lov/2000-04-14-30) (f o m inntektsåret 2000), [17 juni 2005 nr. 74](lov/2005-06-17-74), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2007, se dens IX), [9 mai 2008 nr. 23](lov/2008-05-09-23) (f o m inntektsåret 2007), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2008), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [20 des 2016 nr. 111](lov/2016-12-20-111) (ikr. 26 jan 2018 med virkning f o m inntektsåret 2017 iflg. [res. 26 jan 2018 nr. 107](forskrift/2018-01-26-107)), [14 des 2018 nr. 93](lov/2018-12-14-93) (med virkning for inntekståret 2018), [20 des 2018 nr. 102](lov/2018-12-20-102), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 8-14. Inntreden i ordningen
 
@@ -2407,7 +2421,7 @@ Inngangsverdien ved varig rettighetsstiftelse i formuesobjekt settes til en forh
 
 (4) Ved gave, herunder gavesalg og arveforskudd, av formuesgjenstand eller varebeholdning knyttet til giverens virksomhet, gjelder [§ 5-2](lov/1999-03-26-14/§5-2) ikke når gavemottakeren er arveberettiget etter [lov om arv og dødsboskifte kapittel 2](lov/2019-06-14-21/kap2), [3](lov/2019-06-14-21/kap3) og [4](lov/2019-06-14-21/kap4), og vedkommende overtar hele eller deler av virksomheten. Når fordel ved uttak til gaveoverføring regnes som skattepliktig inntekt etter [§ 5-2](lov/1999-03-26-14/§5-2), skal gavemottakers inngangsverdi settes til den utgangsverdi som giver blir skattlagt for.
 
-(5) Bestemmelsene i første til tredje ledd gjelder ikke for bolig, fritidsbolig og alminnelig gårdsbruk eller skogbruk, når arvelater eller giver kunne realisert slike eiendommer uten gevinstbeskatning på dødsfalls- eller gavetidspunktet etter [§ 9-3](lov/1999-03-26-14/§9-3) annet, tredje eller fjerde ledd eller etter [§ 9-13](lov/1999-03-26-14/§9-13). Når fritak for gevinstbeskatning som nevnt gjelder en del av en eiendom, gjelder første punktum kun for denne del. Inngangsverdien for slik eiendom som er ervervet ved arv eller gave eller på skifte med medarvinger, settes til antatt salgsverdi på ervervstidspunktet. For alminnelig gårdsbruk eller skogbruk settes inngangsverdien til tre fjerdedeler av antatt salgsverdi.
+(5) Bestemmelsene i første til tredje ledd gjelder ikke for bolig, fritidsbolig og alminnelig gårdsbruk eller skogbruk, når arvelater eller giver kunne realisert slike eiendommer uten gevinstbeskatning på dødsfalls- eller gavetidspunktet etter [§ 9-3](lov/1999-03-26-14/§9-3) annet, tredje eller fjerde ledd eller etter [§ 9-13](lov/1999-03-26-14/§9-13). Når fritak for gevinstbeskatning som nevnt gjelder en del av en eiendom, gjelder første punktum kun for denne del. Inngangsverdien for slik eiendom som er ervervet ved arv eller gave eller på skifte med medarvinger, settes til antatt salgsverdi på ervervstidspunktet. For alminnelig gårdsbruk eller skogbruk settes inngangsverdien til tre fjerdedeler av antatt salgsverdi. Når bolig eller fritidsbolig som nevnt i femte ledd første punktum realiseres innen ett år etter arve- eller gavetidspunktet, er det ikke skatteplikt for gevinst eller fradragsrett for tap.
 
 (6) Ved overdragelse av formuesobjekter i næring mot delvis vederlag (gavesalg) til en som er arveberettiget etter [lov om arv og dødsboskifte kapittel 2](lov/2019-06-14-21/kap2), [3](lov/2019-06-14-21/kap3) og [4](lov/2019-06-14-21/kap4) og vedkommende overtar hele eller deler av virksomheten, kan overdrager velge å unnlate inntektsoppgjør og i stedet la reglene i tredje ledd komme til anvendelse. Skattepliktig gevinst på givers hånd som følge av gavesalg til mottaker i andre tilfeller enn dem som er nevnt i foregående punktum, legges til den inngangsverdi mottaker trer inn i etter første ledd. Fradragsberettiget tap på givers hånd som følge av gavesalg til mottaker trekkes fra den inngangsverdi mottaker trer inn i etter første ledd.
 
@@ -2415,7 +2429,7 @@ Inngangsverdien ved varig rettighetsstiftelse i formuesobjekt settes til en forh
 
 (8) Departementet kan gi forskrifter til utfylling og gjennomføring av denne paragraf, herunder om opplysningsplikt ved erverv av formuesobjekt som nevnt i femte ledd og valgadgang som nevnt i sjette ledd.
 
-> Endret ved lover [17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2006), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014, se dens VIII), [20 juni 2014 nr. 33](lov/2014-06-20-33) (f o m inntektsåret 2014), [19 des 2014 nr. 80](lov/2014-12-19-80) (f o m inntektsåret 2014), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Endret ved lover [17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2006), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014, se dens VIII), [20 juni 2014 nr. 33](lov/2014-06-20-33) (f o m inntektsåret 2014), [19 des 2014 nr. 80](lov/2014-12-19-80) (f o m inntektsåret 2014), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 9-8. Oppregulering av inngangsverdi
 
@@ -2532,12 +2546,7 @@ Valutagevinst utenfor virksomhet som fremkommer ved realisasjon av muntlig fordr
 2. eiendel som tilhører eller forpliktelse som påhviler skattepliktig etter [§ 2-3](lov/1999-03-26-14/§2-3), når skattyterens skatteplikt opphører etter denne bestemmelsen eller etter skatteavtale med fremmed stat, eller når eiendelens eller forpliktelsens tilknytning til riket eller til virksomhet i riket som nevnt i [§ 2-3](lov/1999-03-26-14/§2-3) opphører, og
 3. eiendel som tilhører eller forpliktelse som påhviler utenlandsk selskap eller innretning hvor deltakerne skattlegges etter [§ 10-61](lov/1999-03-26-14/§10-61), når norsk kontroll av selskapet eller innretningen opphører.
 
-Med skatteplikt som nevnt under a og b likestilles skatteplikt etter [petroleumsskatteloven § 2](lov/1975-06-13-35/§2). Selv om vilkårene under a, b eller c er oppfylt, anses en eiendel eller forpliktelse ikke for tatt ut av norsk beskatningsområde dersom den samtidig får slik tilknytning til Norge at norsk skattelovgivning får virkning for inntekter og kostnader knyttet til eiendelen eller forpliktelsen. Eiendel som tilhører eller forpliktelse som påhviler selskap som nevnt i [§ 10-40](lov/1999-03-26-14/§10-40) anses tatt ut av norsk beskatningsområde
-
-1. ved overføring av andel i selskapet fra deltaker som har skatteplikt etter [§§ 2-1](lov/1999-03-26-14/§2-1) eller [2-2](lov/1999-03-26-14/§2-2), til deltaker som ikke har slik skatteplikt og
-2. når eiendelen eller forpliktelsen på annen måte mister tilknytning til Norge slik at norsk skattelovgivning ikke får virkning for inntekter og kostnader knyttet til eiendelen eller forpliktelsen.
-
-Eiendel eller forpliktelse som nevnt i foregående punktum anses tatt ut av beskatningsområdet med en forholdsmessig del, svarende til den overførte andelen. Den forholdsmessige delen av gevinsten eller tapet skal tas med ved beregning av årets overskudd eller underskudd på andelen uten fordeling mellom overdrager og erverver etter [§ 10-41](lov/1999-03-26-14/§10-41) tredje ledd.
+Selv om vilkårene under a, b eller c er oppfylt, anses en eiendel eller forpliktelse ikke for tatt ut av norsk beskatningsområde dersom den samtidig får slik tilknytning til Norge at norsk skattelovgivning får virkning for inntekter og kostnader knyttet til eiendelen eller forpliktelsen.
 
 (3) Skatteplikt etter denne paragraf omfatter gevinst på
 
@@ -2571,7 +2580,7 @@ Eiendel eller forpliktelse som nevnt i foregående punktum anses tatt ut av besk
 
 (13) Departementet kan gi regler til utfylling og gjennomføring av denne paragraf, herunder om plikt til å levere oppgave med beregning av gevinst eller tap.
 
-> Tilføyd ved [lov 12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2008 for uttak fra norsk beskatningsområde etter 6 okt 2008), endret ved lover [22 juni 2012 nr. 40](lov/2012-06-22-40) (ikr. 22 juni 2012 for (4), (5), (6), (7), (9), (10), (11) og (12) med virkning for uttak f o m 15 mai 2012, ikr. 22 juni 2012 for (2) og (3)), [7 des 2012 nr. 76](lov/2012-12-07-76), [21 juni 2013 nr. 69](lov/2013-06-21-69) (ikr. 21 juni 2013, (2) med virkning for uttak f o m 22 juni 2012, (9) med virkning for uttak f o m 15 mai 2012), [13 des 2013 nr. 117](lov/2013-12-13-117) (ikr. 13 des 2013, (9) med virkning for uttak f o m 15 mai 2012), [19 des 2014 nr. 80](lov/2014-12-19-80) (f o m inntektsåret 2014, (3) a til c med virkning for uttak f o m 19 juni 2014), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [25 juni 2024 nr. 61](lov/2024-06-25-61), [21 des 2026 nr. 95](lov/2026-12-21-95). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2008 for uttak fra norsk beskatningsområde etter 6 okt 2008), endret ved lover [22 juni 2012 nr. 40](lov/2012-06-22-40) (ikr. 22 juni 2012 for (4), (5), (6), (7), (9), (10), (11) og (12) med virkning for uttak f o m 15 mai 2012, ikr. 22 juni 2012 for (2) og (3)), [7 des 2012 nr. 76](lov/2012-12-07-76), [21 juni 2013 nr. 69](lov/2013-06-21-69) (ikr. 21 juni 2013, (2) med virkning for uttak f o m 22 juni 2012, (9) med virkning for uttak f o m 15 mai 2012), [13 des 2013 nr. 117](lov/2013-12-13-117) (ikr. 13 des 2013, (9) med virkning for uttak f o m 15 mai 2012), [19 des 2014 nr. 80](lov/2014-12-19-80) (f o m inntektsåret 2014, (3) a til c med virkning for uttak f o m 19 juni 2014), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [25 juni 2024 nr. 61](lov/2024-06-25-61), [21 des 2026 nr. 95](lov/2026-12-21-95), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ## Kapittel 10. Særregler om inntektsbeskatning av selskaper, selskapsdeltakere og samvirkeforetak
 
@@ -2589,9 +2598,9 @@ Eiendel eller forpliktelse som nevnt i foregående punktum anses tatt ut av besk
 
 (1) Aksjeselskap og allmennaksjeselskap har krav på fradrag for konsernbidrag ved skattleggingen så langt dette, før nedjustering etter annet punktum, ligger innenfor den ellers skattepliktige alminnelige inntekt, og for så vidt konsernbidraget ellers er lovlig etter aksjelovens og allmennaksjelovens regler. For selskap som svarer finansskatt på lønn, jf. [folketrygdloven § 23-2 a](lov/1997-02-28-19/§23-2a), skal fradragsberettiget konsernbidrag til selskap som ikke svarer finansskatt på lønn, nedjusteres med en faktor som settes til skattesatsen på alminnelig inntekt delt på skattesatsen på alminnelig inntekt for selskap som svarer finansskatt på lønn. Likestilt selskap og sammenslutning kan kreve fradrag for konsernbidrag i den utstrekning aksjeselskap og allmennaksjeselskap kan gjøre det. Bestemmelsen i [§ 10-4](lov/1999-03-26-14/§10-4) første ledd annet punktum gjelder likevel ikke når et samvirkeforetak yter konsernbidrag til et foretak som inngår i samme føderative samvirke, jf. [samvirkeloven § 32](lov/2007-06-29-81/§32).
 
-(2) Det kan ikke kreves fradrag i inntekt som skattlegges etter reglene i petroleumsskatteloven. Det kan ikke kreves fradrag for konsernbidrag til dekning av underskudd i virksomhet som nevnt i [petroleumsskatteloven §§ 3](lov/1975-06-13-35/§3) og 5. Det kan ikke kreves fradrag for konsernbidrag til dekning av underskudd som etter [§ 14-6](lov/1999-03-26-14/§14-6) femte ledd ikke kan fremføres til fradrag i senere år.
+(2) Det kan ikke kreves fradrag i inntekt som skattlegges etter reglene i [§ 20-3](lov/1999-03-26-14/§20-3). Det kan ikke kreves fradrag for konsernbidrag til dekning av underskudd i virksomhet som nevnt i [§ 20-3](lov/1999-03-26-14/§20-3). Det kan ikke kreves fradrag for konsernbidrag til dekning av underskudd som etter [§ 14-6 femte ledd](lov/1999-03-26-14/§14-6/ledd/5) ikke kan fremføres til fradrag i senere år.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [29 juni 2007 nr. 81](lov/2007-06-29-81) (ikr. 1 jan 2008 iflg. [res. 23 nov 2007 nr. 1287](forskrift/2007-11-23-1287)), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2012), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78) (med virkning fra inntektsåret 2017). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [29 juni 2007 nr. 81](lov/2007-06-29-81) (ikr. 1 jan 2008 iflg. [res. 23 nov 2007 nr. 1287](forskrift/2007-11-23-1287)), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2012), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78) (med virkning fra inntektsåret 2017), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 10-3. Skatteplikt for mottatt konsernbidrag
 
@@ -2608,12 +2617,12 @@ Eiendel eller forpliktelse som nevnt i foregående punktum anses tatt ut av besk
 (2) Utenlandsk selskap hjemmehørende i land innenfor EØS anses likestilt med norsk selskap hvis:
 
 1. det utenlandske selskapet tilsvarer et norsk selskap eller sammenslutning som nevnt i [§ 10-2](lov/1999-03-26-14/§10-2) første ledd,
-2. selskapet er skattepliktig etter [§ 2-3](lov/1999-03-26-14/§2-3) første ledd b eller [petroleumsskatteloven § 2](lov/1975-06-13-35/§2), jf. [§ 1](lov/1975-06-13-35/§1), og
+2. selskapet er skattepliktig etter [§ 2-3 første ledd b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b) eller o, og
 3. det mottatte konsernbidrag er skattepliktig inntekt i Norge for mottakeren.
 
 (3) Det kan også ytes konsernbidrag til utenlandsk selskap som nevnt i annet ledd a, begrenset til mottakers underskudd til fremføring, jf. [§ 14-6](lov/1999-03-26-14/§14-6).
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2005), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2005), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 10-5. Konsernbidrag til utenlandsk datterselskap
 
@@ -2749,7 +2758,7 @@ Vurderingen i bokstav a og b skal gjøres på grunnlag av situasjonen ved utgang
 
 (1) Med aksjesparekonto menes en investeringskonto som kan opprettes av personlig skattyter bosatt i EØS, hos tilbyder av aksjesparekonto. Departementet kan gi forskrift om hvem som kan tilby aksjesparekonto og hvilke tjenester som må inngå i ordningen.
 
-(2) Midler på aksjesparekonto kan bare benyttes til å investere i børsnoterte aksjer og egenkapitalbevis i selskap hjemmehørende i land innenfor EØS og andeler i aksjefond hjemmehørende i land innenfor EØS. Med aksjefond menes i denne paragraf verdipapirfond med mer enn 80 prosent aksjeandel ved inntektsårets begynnelse, jf. [§ 10-20](lov/1999-03-26-14/§10-20) tredje ledd bokstav a. Det kan ikke opptjenes renter på kontoen.
+(2) Midler på aksjesparekonto kan bare benyttes til å investere i aksjer og egenkapitalbevis i selskap hjemmehørende i EØS og andeler i aksjefond hjemmehørende i EØS. Aksjer og egenkapitalbevis må være børsnotert eller tatt opp til handel på multilateral handelsfasilitet. Med aksjefond menes i denne paragraf verdipapirfond med mer enn 80 prosent aksjeandel ved inntektsårets begynnelse, jf. [§ 10-20](lov/1999-03-26-14/§10-20) tredje ledd bokstav a. Det kan ikke opptjenes renter på kontoen.
 
 (3) Gevinst ved realisasjon av aksjer, egenkapitalbevis og andeler knyttet til aksjesparekontoen er fritatt for skatt. Det samme gjelder utbytte på slike eierandeler. Tap gir ikke rett til fradrag.
 
@@ -2757,13 +2766,13 @@ Vurderingen i bokstav a og b skal gjøres på grunnlag av situasjonen ved utgang
 
 (5) Kontohaver gis fradrag for skjerming i fastsatt alminnelig inntekt. Fradraget kan ikke overstige kontohaverens skattepliktige uttak fra kontoen tillagt utbytte for det aktuelle år fra aksjer, egenkapitalbevis og andeler knyttet til kontoen. Dersom skjermingen overstiger skattepliktig uttak og utbytte fra aksjer, egenkapitalbevis og andeler knyttet til kontoen, kan ubenyttet skjerming fremføres til fradrag i senere års uttak og utbytter. Skjermingen beregnes til kontoens skjermingsgrunnlag multiplisert med en skjermingsrente, jf. [§ 10-12](lov/1999-03-26-14/§10-12) annet ledd tredje punktum. Skjermingsgrunnlaget settes til kontohavers laveste innskudd på kontoen i løpet av inntektsåret, tillagt ubenyttet skjerming fra tidligere år. Skjermingen tilordnes kontohaver 31. desember i inntektsåret.
 
-(6) Overføring av aksje, egenkapitalbevis eller andel i aksjefond fra kontohaver til aksjesparekonto anses som innskudd på kontoen. Innskuddet settes til aksjens, egenkapitalbevisets eller aksjefondsandelens verdi på overføringstidspunktet. Overføringen skattlegges som realisasjon hos kontohaveren, jf. [§ 10-31](lov/1999-03-26-14/§10-31). Ved beregningen av gevinst og tap settes vederlaget til aksjen, egenkapitalbeviset eller aksjefondsandelens verdi på overføringstidspunktet. Overføring av aksje, egenkapitalbevis eller andel fra aksjesparekonto til kontohaver anses som uttak fra kontoen. Uttaket settes til aksjens, egenkapitalbevisets eller aksjefondsandelens verdi på overføringstidspunktet. For kontohavere bosatt i utlandet, anses gevinst ved realisasjon av aksjer, egenkapitalbevis eller aksjefondsandeler knyttet til kontoen som innskudd på kontoen, og tap reduserer innskuddet.
+(6) Overføring av aksje, egenkapitalbevis eller andel i aksjefond fra kontohaver til aksjesparekonto anses som innskudd på kontoen. Innskuddet settes til aksjens, egenkapitalbevisets eller aksjefondsandelens siste kjente kursverdi. Overføringen skattlegges som realisasjon hos kontohaveren, jf. [§ 10-31](lov/1999-03-26-14/§10-31). Ved beregningen av gevinst og tap settes vederlaget til aksjen, egenkapitalbeviset eller aksjefondsandelens siste kjente kursverdi. Overføring av aksje, egenkapitalbevis eller andel fra aksjesparekonto til kontohaver anses som uttak fra kontoen. Uttaket settes til aksjens, egenkapitalbevisets eller aksjefondsandelens siste kjente kursverdi. For kontohavere bosatt i utlandet, anses gevinst ved realisasjon av aksjer, egenkapitalbevis eller aksjefondsandeler knyttet til kontoen som innskudd på kontoen, og tap reduserer innskuddet.
 
-(7) Kontohaver kan overføre aksjer, egenkapitalbevis og andeler i aksjefond mellom egne aksjesparekontoer uten beskatning. Ved overføring av aksjer, egenkapitalbevis, andeler i aksjefond og kontanter mellom egne aksjesparekontoer, overføres samtidig en andel av kontohavers innskudd og ubenyttet skjerming fra tidligere år på den avgivende kontoen til den mottakende kontoen. Innskudd og ubenyttet skjerming overføres i samme forhold som overføring av verdier fra den avgivende kontoen. Det samme gjelder ved overføring til arvings aksjesparekonto i forbindelse med utlodning fra dødsbo og overføring til ektefelles aksjesparekonto i forbindelse med skilsmisse.
+(7) Kontohaver kan overføre aksjer, egenkapitalbevis og andeler i aksjefond mellom egne aksjesparekontoer uten beskatning. Ved overføring av aksjer, egenkapitalbevis, andeler i aksjefond og kontanter mellom egne aksjesparekontoer, overføres samtidig en andel av kontohavers innskudd og ubenyttet skjerming fra tidligere år på den avgivende kontoen til den mottakende kontoen. Innskudd og ubenyttet skjerming overføres i samme forhold som overføring av verdier fra den avgivende kontoen. Siste kjente kursverdi legges til grunn ved fordelingen. Det samme gjelder ved overføring til arvings aksjesparekonto i forbindelse med utlodning fra dødsbo og overføring til ektefelles aksjesparekonto i forbindelse med skilsmisse.
 
 (8) Ved opphør av aksjesparekonto skattlegges innestående på kontoen fratrukket innskudd på kontoen på samme måte som uttak fra kontoen, jf. fjerde og femte ledd. Er innestående på kontoen lavere enn innskudd på kontoen, anses differansen som tap på aksjer. Tapet skal oppjusteres med 1,72 og kan føres til fradrag i kontohavers inntekt.
 
-> Opphevet ved [lov 10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), tilføyd ved [lov 20 des 2016 nr. 111](lov/2016-12-20-111) (ikr. 1 sep 2017 iflg. [res. 21 juni 2017 nr. 833](forskrift/2017-06-21-833), se lovens del VIII for overgangsregler), endret ved lover [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [20 des 2018 nr. 102](lov/2018-12-20-102) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [20 des 2022 nr. 105](lov/2022-12-20-105) (med virkning fra 6 okt 2022). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Opphevet ved [lov 10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), tilføyd ved [lov 20 des 2016 nr. 111](lov/2016-12-20-111) (ikr. 1 sep 2017 iflg. [res. 21 juni 2017 nr. 833](forskrift/2017-06-21-833), se lovens del VIII for overgangsregler), endret ved lover [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [20 des 2018 nr. 102](lov/2018-12-20-102) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), [22 des 2021 nr. 152](lov/2021-12-22-152) (ikr. 1 jan 2022 med virkning fra inntektsåret 2022), [20 des 2022 nr. 105](lov/2022-12-20-105) (med virkning fra 6 okt 2022), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 10-22. (Opphevet)
 
@@ -2962,7 +2971,7 @@ I forhold til [§ 10-41](lov/1999-03-26-14/§10-41) og [§ 10-42](lov/1999-03-26
 
 ### § 10-47. Særlig om utenlandsforhold
 
-(1) Personlig deltaker som på grunn av skatteavtale med fremmed stat eller på grunn av begrenset skatteplikt til riket, jf. § 2-3, ikke kan skattlegges her for hele sin del av selskapets inntekt i inntektsåret eller noen av de fire forutgående årene, kan kreve at tillegg i alminnelig inntekt etter [§ 10-42](lov/1999-03-26-14/§10-42) begrenses forholdsmessig etter nærmere regler som departementet fastsetter i forskrift.
+(1) Personlig deltaker som på grunn av skatteavtale med fremmed stat eller på grunn av begrenset skatteplikt til riket, jf. [§ 2-3](lov/1999-03-26-14/§2-3), ikke kan skattlegges her for hele sin del av selskapets inntekt i inntektsåret eller noen av de fire forutgående årene, kan kreve at tillegg i alminnelig inntekt etter [§ 10-42](lov/1999-03-26-14/§10-42) begrenses forholdsmessig etter nærmere regler som departementet fastsetter i forskrift.
 
 (2) Personlig deltaker kan kreve at tillegg i alminnelig inntekt etter [§ 10-42](lov/1999-03-26-14/§10-42) begrenses forholdsmessig også i andre tilfeller enn nevnt i første ledd, når det er åpenbart at utdelingen må anses tatt fra virksomhet som ikke er skattlagt i riket på grunn av skatteavtale med fremmed stat eller deltakerens begrensede skatteplikt til riket, jf. [§ 2-3](lov/1999-03-26-14/§2-3).
 
@@ -3016,7 +3025,7 @@ Deltakeres skjermingsgrunnlag, inngangsverdi og innbetalt kapital pr. 1. januar 
 
 (6) Departementet kan gi forskrift om hvordan inntekt fra medlemmene skal fastsettes, og om kravene til legitimasjon.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [29 juni 2007 nr. 81](lov/2007-06-29-81) (ikr. 1 jan 2008 iflg. [res. 23 nov 2007 nr. 1287](forskrift/2007-11-23-1287)), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2008). **Endres** ved [lov 15 des 2006 nr. 81](lov/2006-12-15-81) (ikr. fra den tid Kongen bestemmer). **Endres** ved [lov 12 des 2008 nr. 99](lov/2008-12-12-99) (ikr. fra den tid Kongen bestemmer).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [29 juni 2007 nr. 81](lov/2007-06-29-81) (ikr. 1 jan 2008 iflg. [res. 23 nov 2007 nr. 1287](forskrift/2007-11-23-1287)), [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2008). **Endres** ved [lov 15 des 2006 nr. 81](lov/2006-12-15-81) (i kraft fra den tid Kongen bestemmer). **Endres** ved [lov 12 des 2008 nr. 99](lov/2008-12-12-99) (i kraft fra den tid Kongen bestemmer).
 
 ### § 10-51. (Opphevet)
 
@@ -3155,9 +3164,8 @@ Departementet kan gi forskrift til gjennomføring av dette ledd, og om vilkår f
 
 1. som nevnt i [§ 2-2](lov/1999-03-26-14/§2-2) første ledd,
 2. som nevnt i [§ 10-40](lov/1999-03-26-14/§10-40), eller tilsvarende utenlandsk selskap eller innretning, når minst en av deltakerne skattlegges i Norge etter reglene i §[§ 10-40](lov/1999-03-26-14/§10-40) til [10-49](lov/1999-03-26-14/§10-49),
-3. som er skattepliktig etter [petroleumsskatteloven § 1](lov/1975-06-13-35/§1), jf. [§ 2](lov/1975-06-13-35/§2),
-4. som er skattepliktig etter [skatteloven § 2-3 første ledd bokstav b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b), når betalingen tilordnes virksomhet som er skattepliktig til Norge, eller
-5. som er skattepliktig etter [§ 2-3 første ledd bokstav k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), [l](lov/1999-03-26-14/§2-3/ledd/1/bokstav/l), [m](lov/1999-03-26-14/§2-3/ledd/1/bokstav/m) eller [n](lov/1999-03-26-14/§2-3/ledd/1/bokstav/n), når betalingen tilordnes virksomhet som er skattepliktig til Norge.
+3. som er skattepliktig etter [§ 2-3 første ledd b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b), når betalingen tilordnes virksomhet som er skattepliktig til Norge, eller
+4. som er skattepliktig etter [§ 2-3 første ledd k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), l, m, n eller o, når betalingen tilordnes virksomhet som er skattepliktig til Norge.
 
 Nærstående etter denne bestemmelsen er regulert i [§ 10-82](lov/1999-03-26-14/§10-82).
 
@@ -3165,11 +3173,11 @@ Nærstående etter denne bestemmelsen er regulert i [§ 10-82](lov/1999-03-26-14
 
 1. selskap eller innretning som er reelt etablert og driver reell økonomisk aktivitet i et EØS-land på tilsvarende vilkår som fastsatt i [§ 10-64](lov/1999-03-26-14/§10-64) bokstav b,
 2. selskap eller innretning der alle deltakerne oppfyller vilkårene for å svare skatt for deltakelse i selskapet etter reglene i [§§ 10-60](lov/1999-03-26-14/§10-60) til [10-68](lov/1999-03-26-14/§10-68),
-3. renter som skattlegges etter [§ 2-3 første ledd bokstav b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b), [k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), [l](lov/1999-03-26-14/§2-3/ledd/1/bokstav/l), [m](lov/1999-03-26-14/§2-3/ledd/1/bokstav/m) eller [n](lov/1999-03-26-14/§2-3/ledd/1/bokstav/n) eller [petroleumsskatteloven § 1](lov/1975-06-13-35/§1), jf. [§ 2](lov/1975-06-13-35/§2),
+3. renter som skattlegges etter [§ 2-3 første ledd b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b), k, l, m, n eller o,
 4. rentebetalinger ved leasing av fysiske eiendeler for selskaper som skattlegges etter [§§ 8-10](lov/1999-03-26-14/§8-10) til [8-20](lov/1999-03-26-14/§8-20), eller
 5. andel av rentebetaling når deltaker i selskap med deltakerfastsetting, jf. første ledd bokstav b, ikke kan skattlegges i Norge for sin del av selskapets inntekt. Skatteplikten reduseres forholdsmessig.
 
-> Tilføyd ved lov [21 des 2020 nr. 164](lov/2020-12-21-164) som endret ved [lov 18 juni 2021 nr. 113](lov/2021-06-18-113) (ikr. 1 juli 2021, se endringsloven del V etter endringen for overgangsregler), endret ved lov [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved lov [21 des 2020 nr. 164](lov/2020-12-21-164) som endret ved [lov 18 juni 2021 nr. 113](lov/2021-06-18-113) (ikr. 1 juli 2021, se endringsloven del V etter endringen for overgangsregler), endret ved lover [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 10-81. Kildeskatt på vederlag for bruk eller rett til å bruke immaterielle rettigheter og visse fysiske eiendeler
 
@@ -3177,9 +3185,8 @@ Nærstående etter denne bestemmelsen er regulert i [§ 10-82](lov/1999-03-26-14
 
 1. som nevnt i [§ 2-2](lov/1999-03-26-14/§2-2) første ledd,
 2. som nevnt i [§ 10-40](lov/1999-03-26-14/§10-40), eller tilsvarende utenlandsk selskap eller innretning, når minst en av deltakerne skattlegges i Norge etter reglene i §[§ 10-40](lov/1999-03-26-14/§10-40) til [10-49](lov/1999-03-26-14/§10-49),
-3. som er skattepliktig etter [petroleumsskatteloven § 1](lov/1975-06-13-35/§1), jf. [§ 2](lov/1975-06-13-35/§2),
-4. som er skattepliktig etter [§ 2-3 første ledd bokstav b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b), når betalingen tilordnes virksomhet som er skattepliktig til Norge, eller
-5. som er skattepliktig etter [§ 2-3 første ledd bokstav k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), [l](lov/1999-03-26-14/§2-3/ledd/1/bokstav/l), [m](lov/1999-03-26-14/§2-3/ledd/1/bokstav/m) eller [n](lov/1999-03-26-14/§2-3/ledd/1/bokstav/n), når betalingen tilordnes virksomhet som er skattepliktig til Norge.
+3. som er skattepliktig etter [§ 2-3 første ledd b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b), når betalingen tilordnes virksomhet som er skattepliktig til Norge, eller
+4. som er skattepliktig etter [§ 2-3 første ledd k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), l, m, n eller o, når betalingen tilordnes virksomhet som er skattepliktig til Norge.
 
 Nærstående etter denne bestemmelsen er regulert i [§ 10-82](lov/1999-03-26-14/§10-82).
 
@@ -3187,11 +3194,11 @@ Nærstående etter denne bestemmelsen er regulert i [§ 10-82](lov/1999-03-26-14
 
 1. selskap eller innretning som er reelt etablert og driver reell økonomisk aktivitet i et EØS-land på tilsvarende vilkår som fastsatt i [§ 10-64](lov/1999-03-26-14/§10-64) bokstav b,
 2. selskap eller innretning der alle deltakerne oppfyller vilkårene for å svare skatt for deltakelse i selskapet etter reglene i [§§ 10-60](lov/1999-03-26-14/§10-60) til [10-68](lov/1999-03-26-14/§10-68),
-3. vederlag som skattlegges etter [§ 2-3 første ledd bokstav a](lov/1999-03-26-14/§2-3/ledd/1/bokstav/a), [b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b), [k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), [l](lov/1999-03-26-14/§2-3/ledd/1/bokstav/l), [m](lov/1999-03-26-14/§2-3/ledd/1/bokstav/m) eller [n](lov/1999-03-26-14/§2-3/ledd/1/bokstav/n) eller [petroleumsskatteloven § 1](lov/1975-06-13-35/§1), jf. [§ 2](lov/1975-06-13-35/§2),
+3. vederlag som skattlegges etter [§ 2-3 første ledd a](lov/1999-03-26-14/§2-3/ledd/1/bokstav/a), b, k, l, m, n eller o,
 4. vederlag for bruk eller retten til å bruke skip og fartøyer mottatt fra selskap som skattlegges etter bestemmelsene i [§§ 8-10](lov/1999-03-26-14/§8-10) til 8-20, eller
 5. andel av vederlag når deltaker i selskap med deltakerfastsetting, jf. første ledd bokstav b, ikke kan skattlegges i Norge her for sin del av selskapets inntekt. Skatteplikten reduseres forholdsmessig.
 
-> Tilføyd ved lov [21 des 2020 nr. 164](lov/2020-12-21-164) som endret ved [lov 18 juni 2021 nr. 113](lov/2021-06-18-113) (ikr. 1 juli 2021, se endringsloven del V etter endringen for overgangsregler), endret ved lov [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved lov [21 des 2020 nr. 164](lov/2020-12-21-164) som endret ved [lov 18 juni 2021 nr. 113](lov/2021-06-18-113) (ikr. 1 juli 2021, se endringsloven del V etter endringen for overgangsregler), endret ved lover [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 10-82. Nærstående selskap eller innretning
 
@@ -3486,7 +3493,7 @@ Har begge ektefellene personinntekt, skal personinntekten fastsettes særskilt f
 
 (2) Adgangen til å fremføre negativ beregnet personinntekt faller bort i den utstrekning skattyteren unnlater fremføring det første året vedkommende har anledning til det.
 
-> Endret ved [lover 17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2006), endret paragrafnummer fra § 12-16, [9 des 2011 nr. 52](lov/2011-12-09-52) (f o m inntektsåret 2012, tidligere § 12-14).
+> Endret ved [lover 17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2006, tidligere § 12-16), [9 des 2011 nr. 52](lov/2011-12-09-52) (f o m inntektsåret 2012, tidligere § 12-14).
 
 ### Fullmaktshjemmel
 
@@ -3587,7 +3594,7 @@ Denne paragraf gjelder selskap eller sammenslutning som nevnt i [§ 2-2](lov/199
 
 1. Forskudd på godtgjørelse for arbeid her i landet som er utbetalt til skattyteren før innflytting, skattlegges som om det var utbetalt på innflyttingstidspunktet.
 2. Opptjent godtgjørelse for arbeid her i landet som skattyteren på utflyttingstidspunktet ikke har fått utbetalt eller fått oppgjør for, men som vedkommende før utflytting har ervervet en ubetinget rett til, skattlegges som om den var utbetalt på utflyttingstidspunktet.
-3. Bokstav a og b gjelder tilsvarende for arbeidsinntekt som omfattes av [§ 2-3 første ledd bokstav d](lov/1999-03-26-14/§2-3/ledd/1/bokstav/d), [h](lov/1999-03-26-14/§2-3/ledd/1/bokstav/h), [k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), [l](lov/1999-03-26-14/§2-3/ledd/1/bokstav/l), [m](lov/1999-03-26-14/§2-3/ledd/1/bokstav/m) eller [n](lov/1999-03-26-14/§2-3/ledd/1/bokstav/n) og [annet ledd](lov/1999-03-26-14/§2-3/ledd/2), og for arbeidsinntekt som er skattepliktig etter [lov om skattlegging av undersjøiske petroleumsforekomster mv.](lov/1975-06-13-35) så langt bestemmelsene passer.
+3. Bokstav a og b gjelder tilsvarende for arbeidsinntekt som omfattes av [§ 2-3 første ledd d](lov/1999-03-26-14/§2-3/ledd/1/bokstav/d), h, k, l, m, n eller o og annet ledd, så langt bestemmelsene passer.
 4. Kostnad til erverv av inntekt som nevnt i a og b fradras på det tidspunkt skattyteren trer ut av norsk beskatningsområde. Er slik kostnad utredet før innflytting, fradras den på innflyttingstidspunktet.
 
 (5) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf. Departementet kan også gi forskrift om tidfesting av og beregning av det enkelte års skattepliktige inntekt for
@@ -3595,7 +3602,7 @@ Denne paragraf gjelder selskap eller sammenslutning som nevnt i [§ 2-2](lov/199
 1. etterbetaling av offentlig eller privat pensjon, samt av trygdeytelse som utbetales av trygdemyndighetene i henhold til lov,
 2. åremålstilsatte i Forsvaret og flygere som kontraktsmessig tjenestegjør i Luftforsvaret ut over plikttjenesten.
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2007), [19 juni 2009 nr. 58](lov/2009-06-19-58) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](forskrift/2009-11-06-1347)), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), [15 des 2006 nr. 81](lov/2006-12-15-81) (f o m inntektsåret 2007), [14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2007), [19 juni 2009 nr. 58](lov/2009-06-19-58) (ikr. 1 jan 2010 iflg. [res. 6 nov 2009 nr. 1347](forskrift/2009-11-06-1347)), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 14-4. Tidfesting for regnskapspliktige
 
@@ -3660,7 +3667,7 @@ Denne paragraf gjelder selskap eller sammenslutning som nevnt i [§ 2-2](lov/199
 
 (1) Det gis fradrag for underskudd som omfattes av [§ 6-3](lov/1999-03-26-14/§6-3) første ledd, som skattyteren har hatt i et forutgående år. Underskudd i et tidligere år skal være fratrukket i sin helhet før det gis fradrag for underskudd i et senere år.
 
-(2) Hvis skattyter åpner offentlig akkordforhandling eller oppnår underhåndsakkord med en eller flere av sine kreditorer, kan underskudd for inntektsåret og tidligere år bare kreves fratrukket for den del som overstiger det ettergitte gjeldsbeløpet.
+(2) Hvis skattyter åpner rekonstruksjonsforhandling eller forhandling om tvangsakkord under konkurs eller oppnår underhåndsakkord med en eller flere av sine kreditorer, kan underskudd for inntektsåret og tidligere år bare kreves fratrukket for den del som overstiger det ettergitte gjeldsbeløpet.
 
 (3) Blir skattyters bo behandlet som konkursbo, kan underskudd for inntektsåret og tidligere år bare kreves fratrukket med inntil det beløp skattyter tilbakebetaler til kreditorene av udekket gjeld etter konkursen.
 
@@ -3668,7 +3675,7 @@ Denne paragraf gjelder selskap eller sammenslutning som nevnt i [§ 2-2](lov/199
 
 (5) Retten til fradrag for underskudd faller bort for den del det er mottatt konsernbidrag for etter [§ 10-4](lov/1999-03-26-14/§10-4) tredje ledd.
 
-> Endret ved [lover 10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2005), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2012), [19 des 2014 nr. 80](lov/2014-12-19-80) (f o m inntektsåret 2015, se dens X), [20 des 2016 nr. 111](lov/2016-12-20-111) (med virkning fra inntektsåret 2017), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved [lover 10 des 2004 nr. 77](lov/2004-12-10-77) (f o m inntektsåret 2005), [17 juni 2005 nr. 74](lov/2005-06-17-74) (f o m inntektsåret 2005), [9 des 2005 nr. 113](lov/2005-12-09-113) (f o m inntektsåret 2006), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2012), [19 des 2014 nr. 80](lov/2014-12-19-80) (f o m inntektsåret 2015, se dens X), [20 des 2016 nr. 111](lov/2016-12-20-111) (med virkning fra inntektsåret 2017), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 14-7. Tilbakeføring av underskudd
 
@@ -3945,7 +3952,7 @@ Gevinst ved realisasjon og uttak av driftsmidler i virksomhet som ikke kan saldo
 
 ### § 14-60. Anvendelsesområde for bestemmelsene om driftsmiddel som tas inn i og ut av norsk beskatningsområde
 
-(1) Bestemmelsene i [§§ 14-60](lov/1999-03-26-14/§14-60) til [14-66](lov/1999-03-26-14/§14-66) får virkning for driftsmiddel som tas inn i og ut av norsk beskatningsområde. Bestemmelsene gjelder ikke for driftsmiddel som omfattes av [petroleumsskatteloven § 3](lov/1975-06-13-35/§3) første ledd b.
+(1) Bestemmelsene i [§§ 14-60](lov/1999-03-26-14/§14-60) til [14-66](lov/1999-03-26-14/§14-66) får virkning for driftsmiddel som tas inn i og ut av norsk beskatningsområde. Bestemmelsene gjelder ikke for driftsmiddel som omfattes av [§ 20-12](lov/1999-03-26-14/§20-12).
 
 (2) Med driftsmiddel som tas inn i norsk beskatningsområde, menes driftsmiddel som etter anskaffelsen får slik tilknytning til Norge at norsk skattelovgivning får virkning for inntekter og kostnader knyttet til driftsmidlet.
 
@@ -3955,7 +3962,7 @@ Gevinst ved realisasjon og uttak av driftsmidler i virksomhet som ikke kan saldo
 2. driftsmiddel som tilhører skattepliktig etter [§ 2-3](lov/1999-03-26-14/§2-3), når skattyterens skatteplikt opphører etter denne bestemmelsen eller etter skatteavtale med fremmed stat, eller når driftsmidlets tilknytning til riket eller til virksomhet i riket som nevnt i [§ 2-3](lov/1999-03-26-14/§2-3) opphører, og
 3. driftsmiddel som tilhører utenlandsk selskap eller innretning hvor deltakerne skattlegges etter [§ 10-61](lov/1999-03-26-14/§10-61), når norsk kontroll av selskapet eller innretningen opphører.
 
-Med skatteplikt som nevnt under a og b likestilles skatteplikt etter [petroleumsskatteloven § 2](lov/1975-06-13-35/§2). Selv om vilkårene under a, b eller c er oppfylt, anses et driftsmiddel ikke for tatt ut av norsk beskatningsområde dersom det samtidig gis slik tilknytning som nevnt i annet ledd.
+Selv om vilkårene under a, b eller c er oppfylt, anses et driftsmiddel ikke for tatt ut av norsk beskatningsområde dersom det samtidig gis slik tilknytning som nevnt i annet ledd.
 
 Driftsmiddel som tilhører selskap som nevnt i [§ 10-40](lov/1999-03-26-14/§10-40) anses tatt ut av norsk beskatningsområde
 
@@ -3974,7 +3981,7 @@ Driftsmiddel som nevnt i foregående punktum anses tatt ut av beskatningsområde
 
 (6) Bestemmelsene i [§ 14-63](lov/1999-03-26-14/§14-63) og [§ 14-64](lov/1999-03-26-14/§14-64) gjelder ikke for driftsmiddel tilhørende skattytere som er skattepliktige til riket etter [skatteloven §§ 2-1](lov/1999-03-26-14/§2-1) eller [2-2](lov/1999-03-26-14/§2-2), eller som anses hjemmehørende i en annen EØS-stat etter skatteavtale.
 
-> Endret ved [lover 14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2008), [22 juni 2012 nr. 40](lov/2012-06-22-40), [21 juni 2013 nr. 69](lov/2013-06-21-69) (ikr. 21 juni 2013 med virkning for uttak fra norsk beskatningsområde fra og med 22 juni 2012). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 14 des 2007 nr. 107](lov/2007-12-14-107) (f o m inntektsåret 2008), [22 juni 2012 nr. 40](lov/2012-06-22-40), [21 juni 2013 nr. 69](lov/2013-06-21-69) (ikr. 21 juni 2013 med virkning for uttak fra norsk beskatningsområde fra og med 22 juni 2012), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 14-61. Fastsetting av inntaksverdi
 
@@ -4180,11 +4187,11 @@ Stortinget fastsetter hvert år satser for skatt til staten av formue og inntekt
 2. har begrenset skatteplikt for arbeid utført i riket etter [§ 2-3 første ledd](lov/1999-03-26-14/§2-3/ledd/1) bokstav d og annet ledd, eller
 3. er skattepliktig for arbeidsinntekt etter [§ 2-3 første ledd bokstav h](lov/1999-03-26-14/§2-3/ledd/1/bokstav/h), [k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), [l](lov/1999-03-26-14/§2-3/ledd/1/bokstav/l), [m](lov/1999-03-26-14/§2-3/ledd/1/bokstav/m) eller [n](lov/1999-03-26-14/§2-3/ledd/1/bokstav/n).
 
-(5) Har skattyteren vært bosatt i riket bare en del av året, reduseres personfradraget slik at det gis personfradrag svarende til det antall hele eller påbegynte måneder skattyteren har vært bosatt i riket. Tilsvarende gjelder for person som har begrenset skatteplikt for arbeid utført i riket etter [§ 2-3 første ledd](lov/1999-03-26-14/§2-3/ledd/1) d og annet ledd ved opphold i riket en del av året, og for utenlandsk arbeidstaker som er skattepliktig etter [§ 2-3 første ledd bokstav h](lov/1999-03-26-14/§2-3/ledd/1/bokstav/h), [k](lov/1999-03-26-14/§2-3/ledd/1/bokstav/k), [l](lov/1999-03-26-14/§2-3/ledd/1/bokstav/l), [m](lov/1999-03-26-14/§2-3/ledd/1/bokstav/m) eller [n](lov/1999-03-26-14/§2-3/ledd/1/bokstav/n), bare en del av året.
+(5) Har skattyteren vært bosatt i riket bare en del av året, reduseres personfradraget slik at det gis personfradrag svarende til det antall hele eller påbegynte måneder skattyteren har vært bosatt i riket. Tilsvarende gjelder for person som har begrenset skatteplikt for arbeid utført i riket etter [§ 2-3 første ledd d](lov/1999-03-26-14/§2-3/ledd/1/bokstav/d) og annet ledd ved opphold i riket en del av året, og for utenlandsk arbeidstaker som er skattepliktig etter [§ 2-3 første ledd h](lov/1999-03-26-14/§2-3/ledd/1/bokstav/h), k, l, m, n eller o, bare en del av året.
 
 (6) Personer og boer som ikke har krav på personfradrag, skal settes i skatteklasse 0.
 
-> Endret ved lover [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [25 juni 2010 nr. 38](lov/2010-06-25-38) (f o m inntektsåret 2009), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2013), [19 juni 2015 nr. 52](lov/2015-06-19-52), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved lover [12 des 2008 nr. 99](lov/2008-12-12-99) (f o m inntektsåret 2009), [25 juni 2010 nr. 38](lov/2010-06-25-38) (f o m inntektsåret 2009), [7 des 2012 nr. 76](lov/2012-12-07-76) (f o m inntektsåret 2013), [19 juni 2015 nr. 52](lov/2015-06-19-52), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [21 juni 2017 nr. 78](lov/2017-06-21-78), [19 des 2017 nr. 121](lov/2017-12-19-121) (ikr. 1 jan 2018 med virkning fra inntektsåret 2018), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149), [20 des 2024 nr. 86](lov/2024-12-20-86) (i kraft 1 jan 2025, med virkning fra inntektsåret 2025), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 15-5. Særskilt fradrag i alminnelig inntekt i Finnmark og Nord-Troms
 
@@ -4274,7 +4281,7 @@ Stortinget fastsetter hvert år satser for skatt til staten av formue og inntekt
 1. inntekt med kilde i fremmed stat, eller
 2. formue i fremmed stat,
 
-kan kreve fradrag i norsk skatt for endelig fastsatt inntektsskatt eller formuesskatt eller tilsvarende skatt som godtgjøres å være ilagt skattyteren og betalt i vedkommende fremmede stat hvor inntekten har kilde eller formuen er. I norsk skatt ilagt virksomhet som er skattepliktig etter [petroleumsskatteloven §§ 3](lov/1975-06-13-35/§3) og 5, kan det bare kreves fradrag for skatt ilagt og betalt i fremmed stat av inntekt som er skattepliktig i Norge etter de nevnte bestemmelsene. Det gis ikke fradrag for skatt betalt i fremmed stat av inntekt som er skattepliktig etter [§ 2-38](lov/1999-03-26-14/§2-38) sjette ledd. Skattyter som etter skatteavtale skal anses som skattemessig bosatt eller hjemmehørende i fremmed stat, kan ikke kreve fradrag i norsk skatt etter bestemmelsene i denne paragraf.
+kan kreve fradrag i norsk skatt for endelig fastsatt inntektsskatt eller formuesskatt eller tilsvarende skatt som godtgjøres å være ilagt skattyteren og betalt i vedkommende fremmede stat hvor inntekten har kilde eller formuen er. I norsk skatt ilagt virksomhet som er skattepliktig etter [§ 20-3](lov/1999-03-26-14/§20-3), kan det bare kreves fradrag for skatt ilagt og betalt i fremmed stat av inntekt som er skattepliktig i Norge etter den nevnte bestemmelsen. Det gis ikke fradrag for skatt betalt i fremmed stat av inntekt som er skattepliktig etter [§ 2-38 sjette ledd](lov/1999-03-26-14/§2-38/ledd/6). Skattyter som etter skatteavtale skal anses som skattemessig bosatt eller hjemmehørende i fremmed stat, kan ikke kreve fradrag i norsk skatt etter bestemmelsene i denne paragraf.
 
 (2) Skattyter som nevnt i første ledd som må svare skatt av inntekt eller formue for deltakelse i selskap som nevnt i [§§ 10-40](lov/1999-03-26-14/§10-40) til [10-47](lov/1999-03-26-14/§10-47) og [10-60](lov/1999-03-26-14/§10-60) til [10-68](lov/1999-03-26-14/§10-68), kan kreve fradrag i norsk skatt for en forholdsmessig del av den skatten som selskapet har betalt. For så vidt gjelder skatt som selskapet har betalt til andre stater enn den staten selskapet er hjemmehørende i, gis det ikke fradrag for et større beløp enn det Norge ville vært forpliktet til å gi fradrag for ved direkte anvendelse av skatteavtale mellom Norge og vedkommende tredjestat.
 
@@ -4282,7 +4289,7 @@ kan kreve fradrag i norsk skatt for endelig fastsatt inntektsskatt eller formues
 
 (4) Første ledd gjelder ikke suppleringsskatt ilagt av utenlandsk skattemyndighet etter en kvalifisert skatteinkluderingsregel eller en kvalifisert skattefordelingsregel basert på Inclusive Framework sitt modellregelverk, jf. [suppleringsskatteloven](lov/2024-01-12-1).
 
-> Endret ved [lover 15 juni 2007 nr. 23](lov/2007-06-15-23) (f o m inntektsåret 2007), [19 juni 2009 nr. 54](lov/2009-06-19-54) (med virkning fra 1 jan 2009), [20 des 2024 nr. 86](lov/2024-12-20-86) (med virkning fra inntektsåret 2024). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 15 juni 2007 nr. 23](lov/2007-06-15-23) (f o m inntektsåret 2007), [19 juni 2009 nr. 54](lov/2009-06-19-54) (med virkning fra 1 jan 2009), [20 des 2024 nr. 86](lov/2024-12-20-86) (med virkning fra inntektsåret 2024), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 16-21. Begrensninger i fradragsretten – maksimalt kreditfradrag
 
@@ -4313,9 +4320,9 @@ Fradraget er også begrenset til den inntektsskatten som skattyteren har betalt 
 
 (1) Inntekt av arbeid om bord på norske skip i utenriks fart anses ikke å ha kilde i fremmed stat.
 
-(2) Inntekt vunnet ved og formue som knytter seg til virksomhet som nevnt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1) første ledd i område som nevnt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1) første ledd a, b og d, anses ikke som inntekt med kilde i eller formue i fremmed stat. Inntekt vunnet ved og formue som knytter seg til virksomhet som nevnt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1) første ledd i område som nevnt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1) første ledd c, anses som inntekt med kilde i eller formue i fremmed stat.
+(2) Inntekt vunnet ved og formue som knytter seg til virksomhet som nevnt i [§ 2-3 første ledd o](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o) i område som nevnt i [§ 2-3 første ledd o nr. 1](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o/nummer/1), [2](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o/nummer/2) og [4](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o/nummer/4), anses ikke som inntekt med kilde i eller formue i fremmed stat. Inntekt vunnet ved og formue som knytter seg til virksomhet som nevnt i [§ 2-3 første ledd o](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o) i område som nevnt i [§ 2-3 første ledd o nr. 3](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o/nummer/3), anses som inntekt med kilde i eller formue i fremmed stat.
 
-> Tilføyd ved [lov 15 juni 2007 nr. 23](lov/2007-06-15-23) (f o m inntektsåret 2007). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 15 juni 2007 nr. 23](lov/2007-06-15-23) (f o m inntektsåret 2007), endret ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 16-24. Fradrag etter andre regler
 
@@ -4412,19 +4419,21 @@ Ved fradrag i skatt etter bestemmelsene i [§§ 16-30](lov/1999-03-26-14/§16-30
 
 (2) Det gis fradrag for skattyters kostnader til egenutført og innkjøpt forsknings- og utviklingsprosjekt, begrenset til 25 millioner kroner i inntektsåret. Prosjektet må være godkjent av Norges forskningsråd. Kostnadene må være fradragsberettiget etter [kapittel 6](lov/1999-03-26-14/kap6).
 
-(3) Det kan også gis fradrag etter annet ledd ved samarbeidsprosjekter mellom flere skattytere når prosjektet er godkjent av Norges forskningsråd. Ved slike prosjekter gjelder kostnadsrammen pr. prosjekt, fordelt på deltakerne etter deltakerandel.
+(3) Det gis ikke fradrag for kostnader pådratt før godkjenning av prosjektet. Kostnadsrammen i annet ledd reduseres forholdsmessig i oppstarts- og avslutningsåret for prosjektet etter antallet måneder prosjektet har pågått.
 
-(4) For selskap som nevnt i [§ 2-2](lov/1999-03-26-14/§2-2) annet ledd gjelder kostnadsrammen også for selskapet.
+(4) Det kan også gis fradrag etter annet ledd ved samarbeidsprosjekter mellom flere skattytere når prosjektet er godkjent av Norges forskningsråd. Ved slike prosjekter gjelder kostnadsrammen pr. prosjekt, fordelt på deltakerne etter deltakerandel.
 
-(5) I konsern etter [aksjeloven § 1-3](lov/1997-06-13-44/§1-3) og [allmennaksjeloven § 1-3](lov/1997-06-13-45/§1-3) skal prosjekter med innbyrdes sammenheng behandles som ett prosjekt. Fradragsgrunnlaget behandles da som i tredje ledd annet punktum.
+(5) For selskap som nevnt i [§ 2-2](lov/1999-03-26-14/§2-2) annet ledd gjelder kostnadsrammen også for selskapet.
 
-(6) Overstiger fastsatt fradrag den utliknede skatt, skal det overskytende beløp utbetales ved avregningsoppgjøret etter skattebetalingsloven.
+(6) I konsern gjelder kostnadsrammen etter annet ledd samlet for alle konsernselskapene, fordelt forholdsmessig etter konsernselskapenes kostnadsandel.
 
-(7) Det gis kun fradrag for kostnader ved kjøp av FoU-tjenester fra foretak innenfor EØS og land som Norge har skatteavtale eller informasjonsutvekslingsavtale med.
+(7) Overstiger fastsatt fradrag den utliknede skatt, skal det overskytende beløp utbetales ved avregningsoppgjøret etter skattebetalingsloven.
 
-(8) Departementet kan gi forskrift til gjennomføring og utfylling av denne paragraf, herunder gi regler om godkjennelse av prosjekter og institusjoner, om hva som regnes som forsknings- og utviklingskostnader og om saksbehandlings- og klageregler for godkjenningsordningen. Departementet kan gi forskrift om utveksling av opplysninger tilknyttet et forsknings- og utviklingsprosjekt mellom Norges forskningsråd og skattemyndighetene uavhengig av taushetsplikt, og gi forskrift om sanksjoner ved brudd på vilkårene for godkjenning av prosjekt.
+(8) Det gis ikke fradrag for kostnader til forsknings- og utviklingsprosjekt som utføres i, eller kjøpes fra foretak som er hjemmehørende i et land utenfor EØS som Norge ikke har skatteavtale eller informasjonsutvekslingsavtale med.
 
-> Tilføyd ved [lov 21 des 2001 nr. 113](lov/2001-12-21-113) (f o m inntektsåret 2002. Tidligere § 16-40 ble § 16-50), endret ved [lover 20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2002, og ny ordlyd f o m inntektsåret 2003), [27 feb 2009 nr. 9](lov/2009-02-27-9) (ikr. 19 aug 2009 iflg. [vedtak 19 aug 2009 nr. 1079](forskrift/2009-08-19-1079)), [24 juni 2011 nr. 23](lov/2011-06-24-23) (ikr. 1 juli 2011), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014), [19 des 2014 nr. 80](lov/2014-12-19-80) (f o m inntektsåret 2015), [18 des 2015 nr. 115](lov/2015-12-18-115) (f o m inntektsåret 2016), [20 des 2016 nr. 111](lov/2016-12-20-111) (med virkning fra inntektsåret 2017), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [20 des 2019 nr. 94](lov/2019-12-20-94) (ikr. 1 jan 2020 med virkning fra inntektsåret 2020). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027, se endringsloven [del III](lov/2026-12-21-95/kapIII) for overgangsregler).
+(9) Departementet kan gi forskrift til gjennomføring og utfylling av denne paragraf, herunder gi regler om godkjennelse av prosjekter og institusjoner, om hvilke selskaper som skal regnes som konsern etter sjette ledd, om hva som regnes som forsknings- og utviklingskostnader og om saksbehandlings- og klageregler for godkjenningsordningen. Departementet kan gi forskrift om utveksling av opplysninger mellom Norges forskningsråd og skattemyndighetene uavhengig av taushetsplikt, og gi forskrift om sanksjoner ved brudd på vilkårene for godkjenning av prosjekt.
+
+> Tilføyd ved [lov 21 des 2001 nr. 113](lov/2001-12-21-113) (f o m inntektsåret 2002), endret ved [lover 20 des 2002 nr. 99](lov/2002-12-20-99) (f o m inntektsåret 2002, og ny ordlyd f o m inntektsåret 2003), [27 feb 2009 nr. 9](lov/2009-02-27-9) (ikr. 19 aug 2009 iflg. [vedtak 19 aug 2009 nr. 1079](forskrift/2009-08-19-1079)), [24 juni 2011 nr. 23](lov/2011-06-24-23) (ikr. 1 juli 2011), [13 des 2013 nr. 117](lov/2013-12-13-117) (f o m inntektsåret 2014), [19 des 2014 nr. 80](lov/2014-12-19-80) (f o m inntektsåret 2015), [18 des 2015 nr. 115](lov/2015-12-18-115) (f o m inntektsåret 2016), [20 des 2016 nr. 111](lov/2016-12-20-111) (med virkning fra inntektsåret 2017), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [20 des 2019 nr. 94](lov/2019-12-20-94) (ikr. 1 jan 2020 med virkning fra inntektsåret 2020), [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027, se endringsloven [del III](lov/2026-12-21-95/kapIII) for overgangsregler).
 
 ### § 16-41. (Opphevet)
 
@@ -4446,19 +4455,19 @@ Ved fradrag i skatt etter bestemmelsene i [§§ 16-30](lov/1999-03-26-14/§16-30
 
 (1) Bestemmelsene i [§§ 16-61](lov/1999-03-26-14/§16-61) til [16-64](lov/1999-03-26-14/§16-64) gjelder for selskap mv. som nevnt i [§ 2-2](lov/1999-03-26-14/§2-2) første ledd.
 
-(2) Bestemmelsene gjelder også for selskap mv. som tilsvarer selskap mv. som nevnt i [§ 2-2](lov/1999-03-26-14/§2-2) første ledd, og som er skattepliktig etter [§ 2-3](lov/1999-03-26-14/§2-3) første ledd bokstav b eller etter [petroleumsskatteloven § 2](lov/1975-06-13-35/§2), jf. [§ 1](lov/1975-06-13-35/§1).
+(2) Bestemmelsene gjelder også for selskap mv. som tilsvarer selskap mv. som nevnt i [§ 2-2 første ledd](lov/1999-03-26-14/§2-2/ledd/1), og som er skattepliktig etter [§ 2-3 første ledd b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b) eller o.
 
 (3) Bestemmelsene gjelder ikke for selskap som er stiftet i inntektsåret etter bestemmelsene om skattefri omdanning av virksomhet, jf. [§ 11-20](lov/1999-03-26-14/§11-20).
 
 (4) Bestemmelsene gjelder ikke for selskap mv. som er oppløst i inntektsåret.
 
-> Tilføyd ved [lov 27 feb 2009 nr. 9](lov/2009-02-27-9) (med virkning for inntektsårene 2008 og 2009), tilføyd igjen ved [lov 10 des 2010 nr. 67](lov/2010-12-10-67) (f o m inntektsåret 2011, se dens VI for overgangsregel), endret ved [lover 24 juni 2011 nr. 23](lov/2011-06-24-23) (f o m inntektsåret 2011), [27 mars 2020 nr. 9](lov/2020-03-27-9) (med virkning for inntektsåret 2020). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 27 feb 2009 nr. 9](lov/2009-02-27-9) (med virkning for inntektsårene 2008 og 2009), tilføyd igjen ved [lov 10 des 2010 nr. 67](lov/2010-12-10-67) (f o m inntektsåret 2011, se dens VI for overgangsregel), endret ved [lover 24 juni 2011 nr. 23](lov/2011-06-24-23) (f o m inntektsåret 2011), [27 mars 2020 nr. 9](lov/2020-03-27-9) (med virkning for inntektsåret 2020), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
 ### § 16-61. Skattefradrag for underskudd for inntektsåret 2020
 
 (1) Det gis fradrag i skatt for 22 prosent av underskudd for inntektsåret 2020 som omfattes av [§ 6-3](lov/1999-03-26-14/§6-3) første ledd, dersom skattyter ikke krever unntak fra denne bestemmelsen.
 
-(2) Hvis skattyter åpner offentlig akkordforhandling eller oppnår underhåndsakkord med én eller flere av sine kreditorer, skal skattefradrag som nevnt i første ledd bare gis for den del av underskuddet som overstiger det ettergitte gjeldsbeløpet.
+(2) Hvis skattyter åpner rekonstruksjonsforhandling eller forhandling om tvangsakkord under konkurs eller oppnår underhåndsakkord med én eller flere av sine kreditorer, skal skattefradrag som nevnt i første ledd bare gis for den del av underskuddet som overstiger det ettergitte gjeldsbeløpet.
 
 (3) Det gis ikke fradrag i skatt som nevnt i første ledd for underskudd fastsatt etter bestemmelsene i [§ 10-65](lov/1999-03-26-14/§10-65).
 
@@ -4466,7 +4475,7 @@ Ved fradrag i skatt etter bestemmelsene i [§§ 16-30](lov/1999-03-26-14/§16-30
 
 (5) For selskap som svarer finansskatt, jf. Stortingets skattevedtak for inntektsåret 2020 [§ 3-3](forskrift/2019-12-13-1820/§3-3) annet ledd, gis fradrag i skatt for 25 prosent av underskudd for inntektsåret 2020 som omfattes av [§ 6-3](lov/1999-03-26-14/§6-3) første ledd, dersom skattyter ikke krever unntak fra denne bestemmelsen.
 
-> Tilføyd ved [lov 27 feb 2009 nr. 9](lov/2009-02-27-9) (med virkning for inntektsårene 2008 og 2009), endret ved [lov 27 mars 2020 nr. 9](lov/2020-03-27-9) (med virkning for inntektsåret 2020). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Tilføyd ved [lov 27 feb 2009 nr. 9](lov/2009-02-27-9) (med virkning for inntektsårene 2008 og 2009), endret ved lover [27 mars 2020 nr. 9](lov/2020-03-27-9) (med virkning for inntektsåret 2020), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 16-62. Maksimalt fradragsbeløp
 
@@ -4959,11 +4968,11 @@ Stortinget vedtar hvert år et bunnfradrag. Ved beregningen av grunnrenteinntekt
 
 > Tilføyd ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (med virkning fra inntektsåret 2023).
 
-### § 19-9. Produksjonsavgift
+### § 19-9. Avgift på oppdrettsfisk
 
-Produksjonsavgift på produksjon av fisk fastsatt i medhold av [særavgiftsloven](lov/1933-05-19-11) kan kreves fratrukket i fastsatt grunnrenteskatt til staten. Ubenyttet produksjonsavgift til fratrekk for aksjeselskap samt likestilt selskap og sammenslutning, jf. [§ 10-1](lov/1999-03-26-14/§10-1) første ledd, kan trekkes fra i fastsatt grunnrenteskatt etter samme bestemmelser som i [§ 10-4](lov/1999-03-26-14/§10-4), i et annet selskap som tilhører samme konsern, ved utgangen av inntektsåret. En grunnrenteskattepliktig kan ikke få negativt fastsatt grunnrenteskatt som følge av fratrukket produksjonsavgift. Produksjonsavgift som ikke kan trekkes fra i inntektsårets grunnrenteskatt, kan ikke kreves fratrukket i grunnrenteskatt i et fremtidig inntektsår. Produksjonsavgift kan ikke trekkes fra i alminnelig inntekt.
+Avgift på oppdrettsfisk etter tillatelse som nevnt i [§ 19-1](lov/1999-03-26-14/§19-1) kan trekkes fra i fastsatt grunnrenteskatt til staten. Ubenyttet avgift til fratrekk for aksjeselskap samt likestilt selskap og sammenslutning, jf. [§ 10-1 første ledd](lov/1999-03-26-14/§10-1/ledd/1), kan trekkes fra i fastsatt grunnrenteskatt etter samme bestemmelser som i [§ 10-4](lov/1999-03-26-14/§10-4), i et annet selskap som tilhører samme konsern, ved utgangen av inntektsåret. Fastsatt grunnrenteskatt kan ikke bli negativ som følge av fratrukket avgift. Avgiften kan kun trekkes fra i fastsatt grunnrenteskatt for samme inntektsår. Avgift som nevnt i første punktum kan ikke trekkes fra i alminnelig inntekt.
 
-> Tilføyd ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (med virkning fra inntektsåret 2023). **Endres** ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
+> Tilføyd ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (med virkning fra inntektsåret 2023), endret ved lov [21 des 2026 nr. 95](lov/2026-12-21-95) (i kraft 1 jan 2027 med virkning fra inntektsåret 2027).
 
 ### § 19-10. Behandling av underskudd eller tap i andre inntektskilder
 
@@ -4979,63 +4988,364 @@ Beregningsgrunnlaget for grunnrenteinntekt ved realisasjon eller opphør av havb
 2. For havbruksvirksomhet som overdras til ny eier i løpet av inntektsåret, skal grunnrenteinntekt fastsettes forholdsmessig for overdrager og erverver etter den enkeltes forhold og eiertid.
 3. Dersom det ved opphør av grunnrenteskattepliktig virksomhet foreligger negativ grunnrenteinntekt, kan grunnrenteskattepliktig kreve skatteverdien utbetalt fra staten.
 
-## Kapittel 20. Særregler om skattlegging av utenlandske arbeidstakere mv. (kildeskatteordning)
+## Kapittel 20. Særregler ved skattlegging av petroleumsvirksomhet
 
-> Kapittel tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere kapittel 19, med virkning fra inntektsåret 2023). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), blir kapittel 21).
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
 
-### § 20-1. Anvendelsesområde
+### Alminnelige bestemmelser
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-1. Saklig og geografisk virkeområde
+
+(1) Bestemmelsene i dette kapittelet gjelder for skattlegging av utvinning av undersjøiske petroleumsforekomster og rørledningstransport av utvunnet petroleum
+
+1. i indre norsk farvann, på norsk sjøterritorium og på kontinentalsokkelen,
+2. i tilstøtende havområder for petroleumsforekomster som strekker seg utover midtlinjen i forhold til annen stat, i den utstrekning utvinningen er forbeholdt Norge etter avtale med annen stat,
+3. utenfor riket eller havområder som nevnt i a, for ilandføring av petroleum, i den utstrekning Norges rett til å skattlegge virksomhet som nevnt, følger av alminnelig folkerett eller av særskilt avtale med annen stat,
+4. i riket for transport av petroleum ved rørledning fra områder som nevnt i a, b eller c, og annen virksomhet ved mottaks- og utskipningsanlegg som ledd i utvinning og rørledningstransport av slik petroleum.
+
+(2) Bestemmelsene i dette kapittelet gjelder også behandling av petroleum ved innretninger benyttet til utvinning eller rørledningstransport i område som nevnt i første ledd, uten hensyn til om petroleumen er utvunnet i slikt område.
+
+(3) Departementet kan bestemme at visse arter virksomhet ikke skal omfattes av bestemmelsene i dette kapittelet, og kan treffe vedtak om nærmere avgrensning av skatteplikten etter første ledd d.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-2. Definisjoner
+
+I dette kapittelet forstås med
+
+1. petroleumsforekomst, en ansamling av petroleum i en geologisk enhet, avgrenset av bergarttyper ved strukturelle eller stratigrafiske grenser, kontaktflate mellom petroleum og vann i formasjonen, eller en kombinasjon av disse, slik at den petroleum som omfattes, overalt er i trykkommunikasjon gjennom væske eller gass
+2. kontinentalsokkelen, Norges kontinentalsokkel som fastsatt i [lov 18. juni 2021 nr. 89](lov/2021-06-18-89)
+3. rørledning, anlegg for transport av petroleum fra produksjonsanlegg på den norske kontinentalsokkelen til land. Departementet kan gi forskrift om hva som skal anses som rørledning etter denne bokstav, herunder den nærmere avgrensningen av rørledning på land.
+4. petroleumsvirksomhet, utvinning, behandling og rørledningstransport av petroleum i områdene som er nevnt i [§ 20-1 første ledd](lov/1999-03-26-14/§20-1/ledd/1)
+5. petroleumsskattepliktig, skattyter som driver petroleumsvirksomhet
+6. sokkeldistriktet, skattestedet for inntekt av petroleumsvirksomhet
+7. landdistriktet, det alminnelige skattestedet for den petroleumsskattepliktige
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-3. Skatter til staten
+
+(1) Av inntekt av petroleumsvirksomhet skal svares
+
+1. skatt på alminnelig inntekt i sokkeldistriktet
+2. særskatt
+
+(2) Inntekt og fradrag fordeles mellom sokkeldistriktet og landdistriktet etter bestemmelsene i [§§ 20-20](lov/1999-03-26-14/§20-20) til [20-22](lov/1999-03-26-14/§20-22).
+
+(3) Skatt av inntekt av petroleumsvirksomhet fastsettes etter bestemmelsene i lovgivningen for øvrig om skatt av inntekt, med de unntakene som følger av dette kapittelet og Stortingets vedtak om skatt til staten.
+
+(4) Av inntekt av petroleumsvirksomhet svares skatt bare til staten. Skatten beregnes etter satser som for det enkelte året fastsettes av Stortinget.
+
+(5) Skattene nevnt i første ledd, trer i stedet for annen inntektsskatt etter denne lov.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### Skatt på alminnelig inntekt i sokkeldistriktet
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-10. Normpris ved skattefastsettingen
+
+(1) Bruttoinntekt og lagerbeholdninger av petroleum verdsettes til normpris når slik er fastsatt etter tredje ledd. Ved skattefastsettingen benyttes den normprisen som gjaldt da petroleumen passerte det stedet som det enkelte normprisvedtaket forutsetter som leveringssted (normprispunktet).
+
+(2) Bruttoinntekten etter første ledd anses innvunnet og tas til inntekt når petroleumen passerer normprispunktet. Det gis ikke fradrag i sokkeldistriktet for kostnader etter normprispunktet.
+
+(3) Departementet kan med bindende virkning fastsette en normpris for petroleum som utvinnes i de områdene som er nevnt i [§ 20-1 første ledd a](lov/1999-03-26-14/§20-1/ledd/1/bokstav/a) og b. Normprisen kan fastsettes generelt eller for det enkelte tilfellet. Det kan treffes bestemmelse om foreløpig fastsetting av normpriser med senere avregning og renteberegning når endelig fastsetting foreligger.
+
+(4) Normprisen skal svare til hva petroleum kunne ha vært omsatt for mellom uavhengige parter i et fritt marked. Med uavhengige parter menes kjøpere og selgere som innbyrdes ikke har slike felles interesser at det kunne ha påvirket en avtalt pris. Normprisen kan fastsettes som felles pris for petroleum som utvinnes i et bestemt tidsrom. Departementet kan fastsette nærmere retningslinjer som skal følges ved prisfastsettingen, og kan i det enkelte tilfelle bestemme at fastsatt normpris ikke skal gjelde.
+
+(5) Berørte parter skal varsles og gis anledning til å uttale seg før normpris fastsettes. Hvis departementet har delegert prisfastsettingen til et underordnet organ, har hver av partene rett til å kreve at fastsatt normpris overprøves av departementet. Før departementet treffer sin avgjørelse, kan partene kreve at prisfastsettingen forelegges et utvalg av sakkyndige til uttalelse av om de fastsatte normpriser er åpenbart urimelige.
+
+(6) For øvrig gjelder [forvaltningsloven](lov/1967-02-10) ved behandlingen av saker etter tredje til femte ledd. Departementet kan gi forskrift om saksbehandlingen og oppnevning av sakkyndig utvalg og kan herunder gjøre nødvendige unntak fra [forvaltningslovens](lov/1967-02-10) alminnelige bestemmelser.
+
+(7) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf, herunder om bruk av normpriser ved skattefastsettingen og verdsetting av petroleum i rørledning.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-11. Salgsprovisjoner mv.
+
+(1) Det gis ikke fradrag for salgsprovisjoner, rabatt eller kostnader ved overdragelse av petroleum mellom virksomheter med fast tilknytning til hverandre.
+
+(2) Virksomheter skal anses å ha fast tilknytning til hverandre når
+
+1. en virksomhet deltar direkte eller indirekte i ledelsen, kontrollen eller kapitalen i en annen virksomhet, eller
+2. samme person deltar direkte eller indirekte i ledelsen, kontrollen eller kapitalen i begge virksomheter.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-12. Avskrivninger mv.
+
+(1) Kostnader til erverv av rørledning og produksjonsinnretning med installasjoner som er en del av eller tilknyttet slik innretning, kan avskrives med inntil 16 2/3 prosent per år fra og med det året kostnaden er pådratt.
+
+(2) Kostnader til erverv av driftsmidler som nevnt i første ledd, kan avskrives med inntil 33 1/3 prosent per år fra og med det året kostnaden er pådratt, når formålet i henhold til godkjent plan for utbygging og drift og særskilt tillatelse til anlegg og drift etter [petroleumsloven](lov/1996-11-29-72) er produksjon, rørledningstransport og behandling av gass som skal nedkjøles til flytende form i nytt storskala nedkjølingsanlegg som ligger i Finnmark fylke eller kommunene Kåfjord, Skjervøy, Nordreisa eller Kvænangen i Troms fylke.
+
+(3) Ved aktivering av rentekostnader som del av kostpris for driftsmidler som nevnt i første og annet ledd, kan beløp som aktiveres, ikke overstige netto finanskostnader som kommer til fradrag i sokkeldistriktet etter [§ 20-22 annet ledd](lov/1999-03-26-14/§20-22/ledd/2).
+
+(4) Kostnader til undersøkelse som kan foretas med tillatelse gitt av norsk myndighet, herunder kostnader til undersøkelsesboring, kreves ikke aktivert.
+
+(5) Det gis ikke fradrag for avskrivning av forretningsverdi (goodwill), jf. [§ 6-10 annet ledd](lov/1999-03-26-14/§6-10/ledd/2).
+
+(6) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-13. Avsetninger for fjerningskostnader
+
+Det gis ikke fradrag for avsetninger til dekning av fremtidige kostnader til fjerning av innretninger brukt i petroleumsvirksomhet.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-14. Økonomisk ansvar etter petroleumsloven § 5-3 tredje ledd
+
+Det gis ikke fradrag for kostnader til å dekke et økonomisk ansvar etter [petroleumsloven § 5-3 tredje ledd](lov/1996-11-29-72/§5-3/ledd/3). Mottatt oppgjør etter [petroleumsloven § 5-3 tredje ledd](lov/1996-11-29-72/§5-3/ledd/3) tas ikke til inntekt.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-15. Realisasjon og uttak av driftsmiddel mv.
+
+(1) Gevinst og tap ved realisasjon av driftsmiddel som er anskaffet til bruk i petroleumsvirksomhet, regnes som inntekt av slik virksomhet.
+
+(2) Gevinst ved realisasjon av driftsmiddel som nevnt i [§ 20-12 første ledd](lov/1999-03-26-14/§20-12/ledd/1), inntektsføres med minst 16 2/3 prosent per år. Tilsvarende tap er fradragsberettiget med inntil 16 2/3 prosent per år. Ved realisasjon av driftsmiddel som nevnt i [§ 20-12 annet ledd](lov/1999-03-26-14/§20-12/ledd/2), skal gevinst inntektsføres med minst 33 1/3 prosent per år og tap være tilsvarende fradragsberettiget. Bestemmelsen i [§ 14-70](lov/1999-03-26-14/§14-70) gjelder tilsvarende.
+
+(3) Bestemmelsen i annet ledd gjelder tilsvarende for andel i tillatelse til leting etter eller utvinning av petroleum i område som angitt i [§ 20-1 første ledd](lov/1999-03-26-14/§20-1/ledd/1) a.
+
+(4) Uttak av driftsmiddel fra petroleumsvirksomhet likestilles med realisasjon etter første ledd. Tilsvarende gjelder når driftsmiddelet for øvrig ikke lenger kvalifiserer til avskrivninger etter [§ 20-12](lov/1999-03-26-14/§20-12). Gevinsten eller tapet settes til det beløpet som ville ha blitt medregnet som skattepliktig inntekt ved en gjennomføring av transaksjonen til omsetningsverdi.
+
+(5) Gjenværende kostpris for driftsmiddel som mister sin bruksverdi ved avslutning av produksjon fra petroleumsforekomst, kan fradras i avslutningsåret.
+
+(6) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-16. Underskudd ved fastsettingen av alminnelig inntekt i sokkeldistriktet
+
+(1) Underskudd i alminnelig inntekt i sokkeldistriktet kan fradras i senere år ved fastsettingen av alminnelig inntekt i sokkeldistriktet og landdistriktet.
+
+(2) Underskudd i alminnelig inntekt i sokkeldistriktet kan reserveres til fradrag i senere år. Det gjelder selv om den petroleumsskattepliktige i inntektsåret har inntekt fra inntektskilder i landdistriktet.
+
+(3) Det gis fradrag bare for en halvpart av tap eller underskudd som i det enkelte året fremkommer ved annen virksomhet enn petroleumsvirksomhet. Det gis ikke fradrag for tap eller underskudd som fremkommer ved virksomhet utenfor områdene nevnt i [§ 20-1 første ledd](lov/1999-03-26-14/§20-1/ledd/1) eller utenfor riket.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### Fordeling av inntekt og fradrag mellom sokkeldistriktet og landdistriktet
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-20. Fordeling av inntekt og fradrag mellom petroleumsvirksomhet og annen virksomhet
+
+(1) Når petroleumsskattepliktig også driver annen virksomhet, skal inntekt og fradrag fordeles slik at inntekt av petroleumsvirksomheten fastsettes som om denne virksomheten var drevet av et frittstående foretak.
+
+(2) Departementet kan gi forskrift om fordeling av inntekt og fradrag mellom virksomhet som omfattes av dette kapittelet og annen virksomhet.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-21. Stedbunden skattlegging av fast eiendom eller anlegg i petroleumsvirksomheten
+
+(1) Det fastsettes en beregnet inntekt i landdistriktet av fast eiendom eller anlegg som ligger i riket. Beregnet stedbunden inntekt fastsettes ved skjønn til antatt markedsleie av eiendommen eller anlegget. Et beløp tilsvarende den beregnede inntekten av den faste eiendommen eller anlegget fradras i alminnelig inntekt i sokkeldistriktet.
+
+(2) Inntekt av rørledning og anlegg som nevnt i [§ 20-1 første ledd d](lov/1999-03-26-14/§20-1/ledd/1/bokstav/d), skattlegges likevel i sokkeldistriktet.
+
+(3) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-22. Fordeling av netto finanskostnader mv. mellom sokkeldistriktet og landdistriktet
+
+(1) Det gis fradrag for netto finanskostnader påløpt på rentebærende gjeld. I dette inngår summen av rentekostnader og valutatap fratrukket valutagevinster på gjelden.
+
+(2) Fradraget for netto finanskostnader i sokkeldistriktet settes til en andel av selskapets netto finanskostnader. Andelen svarer til 50 prosent av forholdet mellom skattemessig nedskrevet verdi i særskattegrunnlaget per 31. desember i inntektsåret av formuesobjekter tilordnet sokkeldistriktet, og gjennomsnittlig rentebærende gjeld gjennom inntektsåret. Hvis valutagevinster overstiger summen av rentekostnader og valutatap på rentebærende gjeld, skal en tilsvarende andel av netto finansinntekter tas til inntekt. Årets aktiverte rentekostnader medregnes ikke i skattemessig nedskrevet verdi per 31. desember i inntektsåret av formuesobjekter tilordnet sokkeldistriktet.
+
+(3) Ved anvendelsen av annet ledd skal følgende formuesobjekter tilordnes sokkeldistriktet når de er anskaffet eller pådratt som ledd i, eller senere tatt i bruk i, petroleumsvirksomhet og per 31. desember i inntektsåret ikke er realisert eller tatt ut av slik virksomhet:
+
+1. driftsmiddel som nevnt i [§ 20-12](lov/1999-03-26-14/§20-12),
+2. driftsmiddel som nevnt i [§ 14-40 første ledd a](lov/1999-03-26-14/§14-40/ledd/1/bokstav/a), og kostnader som er pådratt til erverv av slikt driftsmiddel per 31. desember i inntektsåret,
+3. kostnader til egen forskning og utvikling knyttet til konkrete prosjekter som kan bli eller er blitt til driftsmidler, jf. [§ 6-25](lov/1999-03-26-14/§6-25),
+4. annet ervervet immaterielt formuesobjekt enn ervervet forretningsverdi.
+
+(4) Selskapets overskytende netto finanskostnader påløpt på rentebærende gjeld som ikke kommer til fradrag i sokkeldistriktet etter bestemmelsene foran, fradras i landdistriktet. Overskytende netto finansinntekter tas tilsvarende til inntekt i landdistriktet.
+
+(5) Hvis det etter tredje ledd ikke foreligger formuesobjekter tilordnet sokkeldistriktet, fradras selskapets netto finanskostnader påløpt på rentebærende gjeld i landdistriktet. Netto finansinntekter tas tilsvarende til inntekt i landdistriktet.
+
+(6) Renteinntekter og andre finansielle inntekter, øvrige valutagevinster og valutatap og finansielle ytelser som ikke kan henføres til noen bestemt inntektskilde, tas til inntekt eller fradras i landdistriktet.
+
+(7) Netto finanskostnader som etter annet til sjette ledd skal fradras i landdistriktet, men som ikke kan fradras i landdistriktet fordi det ikke er inntekt å føre fradraget mot i inntektsåret, kan fradras ved fastsetting av alminnelig inntekt i sokkeldistriktet. Bestemmelsen i [§ 20-16 første ledd](lov/1999-03-26-14/§20-16/ledd/1) gjelder tilsvarende for underskudd som skriver seg fra kostnader som etter denne bestemmelsen er tilordnet sokkeldistriktet. Fradraget etter første punktum i alminnelig inntekt i sokkeldistriktet gis før fradrag for underskudd etter [§ 20-16 tredje ledd](lov/1999-03-26-14/§20-16/ledd/3).
+
+(8) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### Særskatt
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-30. Fastsetting av grunnlaget for særskatt
+
+(1) Særskatt fastsettes på den inntekten av virksomheten som ligger til grunn for fastsetting av skatt på alminnelig inntekt i sokkeldistriktet, med mindre annet er bestemt.
+
+(2) Kostnader til erverv av rørledning og produksjonsinnretning med de installasjonene som er en del av eller tilknyttet slik innretning, jf. [§ 20-12](lov/1999-03-26-14/§20-12), fradras i det året kostnadene pådras.
+
+(3) Gevinst ved realisasjon av driftsmiddel som nevnt i annet ledd, inntektsføres i realisasjonsåret. Tilsvarende tap er fradragsberettiget. Uttak av driftsmiddel fra petroleumsvirksomhet likestilles med realisasjon. Det samme gjelder når driftsmiddelet for øvrig ikke lenger kvalifiserer til fradragsføring etter annet ledd. Gevinsten eller tapet beregnes etter driftsmiddelets omsetningsverdi på realisasjonstidspunktet.
+
+(4) Det gis ikke fradrag for tilskudd etter [§ 6-42](lov/1999-03-26-14/§6-42).
+
+(5) Det gis ikke fradrag for finanskostnader som henføres til sokkeldistriktet etter [§ 20-22 syvende ledd](lov/1999-03-26-14/§20-22/ledd/7).
+
+(6) Det gis ikke fradrag for tap eller underskudd som fremkommer ved annen virksomhet enn petroleumsvirksomhet.
+
+(7) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-31. Fradrag for beregnet selskapsskatt
+
+(1) En beregnet selskapsskatt for petroleumsvirksomheten fradras i grunnlaget for særskatt. Skattesatsen settes til satsen for alminnelig inntekt i inntektsåret.
+
+(2) I beregningen inngår de samme inntektene og kostnadene som inngår i særskattegrunnlaget. Kostnader til driftsmidler som fradras i det året kostnadene pådras etter [§ 20-30 annet ledd](lov/1999-03-26-14/§20-30/ledd/2), skal likevel avskrives etter reglene i [§ 20-12](lov/1999-03-26-14/§20-12) i grunnlaget for beregnet selskapsskatt. Gevinst og tap som nevnt i [§ 20-30 tredje ledd](lov/1999-03-26-14/§20-30/ledd/3), skal behandles etter reglene i [§ 20-15](lov/1999-03-26-14/§20-15) og inntektsføres eller fradras i grunnlaget for beregnet selskapsskatt.
+
+(3) Beregnet negativ selskapsskatt fremføres til fradrag i beregnet selskapsskatt for senere inntektsår. Hvis underskudd i alminnelig inntekt i sokkeldistriktet fradras ved fastsettingen av alminnelig inntekt i landdistriktet i inntektsåret, skal det av dette underskuddet beregnes en negativ selskapsskatt som inntektsføres i særskattegrunnlaget. Negativ selskapsskatt i annet punktum er begrenset til beregnet negativ selskapsskatt etter første punktum.
+
+(4) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-32. Utbetaling av underskudd
+
+(1) Skatteverdien av underskudd i særskattegrunnlaget utbetales fra staten. Skatteverdien av underskuddet fastsettes ved å multiplisere udekket underskudd i særskattegrunnlaget med gjeldende sats i inntektsåret. Beløpet fastsettes av skattemyndighetene for det inntektsåret underskuddet er oppstått.
+
+(2) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-33. Behandling av særskatt i annen inntekt
+
+Det gis ikke fradrag for særskatt etter dette kapittelet ved fastsetting av annen inntektsskatt.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### Forskjellige bestemmelser
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-40. Samtykke til skattevirkninger av overdragelse eller interesseoverføring mv.
+
+(1) Overdragelse eller interesseoverføring som nevnt i [petroleumsloven § 10-12](lov/1996-11-29-72/§10-12), kan ikke skje uten at departementet har gitt samtykke til de skattemessige virkningene.
+
+(2) Departementet kan ved samtykket også lempe den skattleggingen som ellers følger av skattelovgivningen. Departementet kan sette vilkår for samtykket. Vilkårene kan fravike bestemmelser i skattelovgivningen. Vedtak som treffes, må ha en naturlig tilknytning til overdragelsen eller overføringen.
+
+(3) Ved samordning eller omfordeling av andeler i petroleumsforekomster som omfattes av flere utvinningstillatelser med tilhørende driftsmidler, kan departementet fravike bestemmelser i skattelovgivningen.
+
+(4) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-41. Regnskap mv.
+
+(1) Petroleumsskattepliktig skal nytte kalenderåret som regnskapsår.
+
+(2) Departementet kan gi forskrift om regnskap for petroleumsskattepliktige.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-42. Filial mv. av selskap hjemmehørende i utlandet
+
+(1) For selskap hjemmehørende i utlandet som driver virksomhet skattepliktig til Norge etter [§ 20-3](lov/1997-06-13-44/§20-3), gjelder [aksjeloven § 8-1](lov/1997-06-13-44/§8-1) og [allmennaksjeloven § 8-1](lov/1997-06-13-45/§8-1) tilsvarende for denne virksomheten.
+
+(2) Selskap som nevnt i første ledd, kan ikke overføre overskudd fra petroleumsvirksomheten i Norge før det tidspunktet et norsk aksjeselskap eller allmennaksjeselskap tidligst kan utdele utbytte.
+
+(3) For selskap som nevnt, skal skattepliktig inntekt settes til det den ville ha utgjort om virksomheten i Norge var drevet av norsk aksjeselskap eller allmennaksjeselskap. Dette gjelder ikke dersom selskapet har fulgt bestemmelsene i første og annet ledd.
+
+(4) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### Midlertidige bestemmelser
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+### § 20-50. Midlertidige bestemmelser om avskrivning og friinntekt
+
+(1) Kostnader pådratt i inntektsårene 2020 og 2021 til erverv av rørledning og produksjonsinnretning med installasjoner som er en del av eller tilknyttet slik innretning, jf. [§ 20-12 første ledd](lov/1999-03-26-14/§20-12/ledd/1), tillagt en friinntekt på 24 prosent, kan fradras i grunnlaget for særskatt i det året kostnadene pådras.
+
+(2) Kostnader til erverv av rørledning og produksjonsinnretning med installasjoner som er en del av eller tilknyttet slik innretning, jf. [§ 20-12 første ledd](lov/1999-03-26-14/§20-12/ledd/1), tillagt en friinntekt på 12,4 prosent, kan fradras i grunnlaget for særskatt i det året kostnadene pådras, dersom de er omfattet av følgende plan, søknad eller underretning:
+
+1. plan for utbygging og drift etter [petroleumsloven § 4-2](lov/1996-11-29-72/§4-2) innkommet til Olje- og energidepartementet før 1. januar 2023 og godkjent før 1. januar 2024, eller
+2. plan for anlegg og drift etter [petroleumsloven § 4-3](lov/1996-11-29-72/§4-3) innkommet til Olje- og energidepartementet før 1. januar 2023 og godkjent før 1. januar 2024, eller
+3. søknad om fritak for plan etter [petroleumsloven § 4-2 sjette ledd](lov/1996-11-29-72/§4-2/ledd/6) og [§ 4-3 fjerde ledd](lov/1996-11-29-72/§4-3/ledd/4), jf. [§ 4-2 sjette ledd](lov/1996-11-29-72/§4-2/ledd/6), innkommet til Olje- og energidepartementet før 1. januar 2023 og godkjent før 1. januar 2024, eller
+4. skriftlig underretning (søknad) om vesentlig avvik eller endring av forutsetningene for fremlagt eller godkjent plan og vesentlige endringer av innretninger etter [petroleumsloven § 4-2 syvende ledd](lov/1996-11-29-72/§4-2/ledd/7), eller etter [§ 4-3 fjerde ledd](lov/1996-11-29-72/§4-3/ledd/4), jf. [§ 4-2 syvende ledd](lov/1996-11-29-72/§4-2/ledd/7), innkommet til Olje- og energidepartementet før 1. januar 2023 og godkjent før 1. januar 2024.
+
+(3) Plan, søknad eller underretning etter annet ledd må være godkjent av Olje- og energidepartementet etter 12. mai 2020.
+
+(4) Annet ledd gjelder bare kostnader pådratt senest i året for planlagt produksjonsstart for petroleumsforekomsten eller året for planlagt driftsstart for innretningen, som angitt i de dokumenter som er godkjent av Olje- og energidepartementet etter annet ledd a til d. Hvis plan eller søknad etter annet ledd gjelder tilleggsinvestering på petroleumsforekomst som allerede er i produksjon, omfatter annet ledd bare kostnader pådratt senest i året for planlagt driftsstart for tilleggsinvesteringen slik det er angitt i planen eller søknaden.
+
+(5) Ved realisasjon av driftsmiddel som nevnt i første og annet ledd, skal skattyter beregne friinntekt som tas til inntekt eller føres til fradrag i realisasjonsåret ved beregning av særskatt. Grunnlaget for beregning av friinntekt ved realisasjon settes lik realisasjonsvederlaget. Friinntekten settes til 12,4 prosent av beregningsgrunnlaget. Hvis beregningsgrunnlaget er negativt, skal friinntekten fradragsføres ved beregning av særskatt. Uttak av driftsmiddel som nevnt fra petroleumsvirksomheten, likestilles med realisasjon. Tilsvarende gjelder når driftsmiddelet ikke lenger kvalifiserer til avskrivninger etter [§ 20-12](lov/1999-03-26-14/§20-12). Ved anvendelse av femte og sjette punktum settes realisasjonsvederlaget på uttakstidspunktet til omsetningsverdi. Friinntekt beregnes ikke av gjenværende kostpris som fradragsføres etter [§ 20-15 femte ledd](lov/1999-03-26-14/§20-15/ledd/5).
+
+(6) Friinntekt beregnet etter denne paragraf skal ikke inngå i grunnlaget for beregnet selskapsskatt etter [§ 20-31](lov/1999-03-26-14/§20-31).
+
+(7) Skatteverdien av ubenyttet friinntekt beregnet etter denne paragraf utbetales fra staten. Skatteverdien av ubenyttet friinntekt fastsettes ved å multiplisere ubenyttet friinntekt med gjeldende særskattesats i inntektsåret. Beløpet fastsettes av skattemyndighetene for det inntektsåret ubenyttet friinntekt er oppstått. [Skattebetalingsloven § 10-1 tredje ledd første punktum](lov/2005-06-17-67/§10-1/ledd/3/setning/1) gjelder tilsvarende for krav på utbetaling av skatteverdien for ubenyttet friinntekt etter dette leddet.
+
+(8) Departementet kan gi forskrift til utfylling og gjennomføring av denne paragraf, herunder fastsette hva som skal regnes som produksjonsstart eller driftsstart etter fjerde ledd for plan eller søknad som omfatter flere trinn eller petroleumsforekomster. Videre kan departementet gi forskrift om skattlegging ved realisasjon og uttak når kostpris for driftsmiddelet er omfattet av første og annet ledd.
+
+> Tilføyd ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+
+## Kapittel 21. Særregler om skattlegging av utenlandske arbeidstakere mv. (kildeskatteordning)
+
+> Kapittel tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lover [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere kapittel 19, med virkning fra inntektsåret 2023), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere kapittel 20).
+
+### § 21-1. Anvendelsesområde
 
 Bestemmelsene i dette kapittel gjelder beskatning av person for inntekt som er skattepliktig etter [§ 2-3](lov/1999-03-26-14/§2-3) første ledd d-f eller [§ 2-3](lov/1999-03-26-14/§2-3) annet ledd.
 
-> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-1, med virkning fra inntektsåret 2023). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lover [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-1, med virkning fra inntektsåret 2023), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere § 20-1).
 
-### § 20-2. Fradrag
+### § 21-2. Fradrag
 
 Det gis ingen fradrag i inntekt som skattlegges etter bestemmelsene i dette kapittel. Det gis heller ingen fradrag i fastsatt skatt.
 
-> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-2, med virkning fra inntektsåret 2023). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lover [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-2, med virkning fra inntektsåret 2023), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere § 20-2).
 
-### § 20-3. Inntektstak
+### § 21-3. Inntektstak
 
-Har skattyter årlig brutto arbeidsinntekt, jf. [§ 20-1](lov/1999-03-26-14/§20-1), over et fastsatt inntektstak, skal skattlegging skje etter [skattelovens](lov/1999-03-26-14) alminnelige regler for hele inntekten.
+Har skattyter årlig brutto arbeidsinntekt, jf. [§ 21-1](lov/1999-03-26-14/§21-1), over et fastsatt inntektstak, skal skattlegging skje etter [skattelovens](lov/1999-03-26-14) alminnelige regler for hele inntekten.
 
-> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-3, med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lover [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-3, med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere § 20-3).
 
-### § 20-4. Andre inntekter
+### § 21-4. Andre inntekter
 
-Har skattyter andre skattepliktige inntekter enn nevnt i [§ 20-1](lov/1999-03-26-14/§20-1), skal vedkommende skattlegges etter [skattelovens](lov/1999-03-26-14) alminnelige regler for alle inntekter. Skattlegging etter bestemmelsene i dette kapittel kan likevel kombineres med skatteplikt for kildeskatt på pensjon mv. jf. [§ 2-3](lov/1999-03-26-14/§2-3) fjerde ledd, kildeskatt på utbytte jf. [§ 10-13](lov/1999-03-26-14/§10-13) og med inntekt som skattlegges etter artistskatteloven.
+Har skattyter andre skattepliktige inntekter enn nevnt i [§ 21-1](lov/1999-03-26-14/§21-1), skal vedkommende skattlegges etter [skattelovens](lov/1999-03-26-14) alminnelige regler for alle inntekter. Skattlegging etter bestemmelsene i dette kapittel kan likevel kombineres med skatteplikt for kildeskatt på pensjon mv. jf. [§ 2-3](lov/1999-03-26-14/§2-3) fjerde ledd, kildeskatt på utbytte jf. [§ 10-13](lov/1999-03-26-14/§10-13) og med inntekt som skattlegges etter artistskatteloven.
 
-> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lover [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-4, med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lover [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-4, med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere § 20-4).
 
-### § 20-5. Forholdet til bostedsreglene
+### § 21-5. Forholdet til bostedsreglene
 
 Skattyter i ordningen som blir bosatt i riket jf. [§ 2-1](lov/1999-03-26-14/§2-1), skattlegges etter skattelovens alminnelige regler, men først for inntektsåret etter det inntektsår vilkårene i [§ 2-1](lov/1999-03-26-14/§2-1) er oppfylt. Første punktum gjelder ikke hvis skattyter har kapitalinntekt over et fastsatt beløp.
 
-> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-5, med virkning fra inntektsåret 2023). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lover [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-5, med virkning fra inntektsåret 2023), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere § 20-5).
 
-### § 20-6. Valgadgang
+### § 21-6. Valgadgang
 
 Skattyter kan i stedet velge å bli skattlagt etter skattelovens alminnelige regler.
 
-> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-6, med virkning fra inntektsåret 2023). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lover [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-6, med virkning fra inntektsåret 2023), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere § 20-6).
 
-### § 20-7. Forskrift
+### § 21-7. Forskrift
 
-Departementet kan gi forskrift om skattesubjektene i ordningen, jf. [§ 20-1](lov/1999-03-26-14/§20-1), inntektstak for arbeidsinntekt, jf. [§ 20-3](lov/1999-03-26-14/§20-3), inntektstak for kapitalinntekt, jf. [§ 20-5 annet punktum](lov/1999-03-26-14/§20-5/setning/2) og vilkår for valgadgang, jf. [§ 20-6](lov/1999-03-26-14/§20-6).
+Departementet kan gi forskrift om skattesubjektene i ordningen, jf. [§ 21-1](lov/1999-03-26-14/§21-1), inntektstak for arbeidsinntekt, jf. [§ 21-3](lov/1999-03-26-14/§21-3), inntektstak for kapitalinntekt, jf. [§ 21-5 annet punktum](lov/1999-03-26-14/§21-5/setning/2) og vilkår for valgadgang, jf. [§ 21-6](lov/1999-03-26-14/§21-6).
 
-> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 19-7, med virkning fra inntektsåret 2023), [20 des 2023 nr. 98](lov/2023-12-20-98). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Tilføyd ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019), endret ved lover [16 juni 2023 nr. 44](lov/2023-06-16-44) (med virkning fra inntektsåret 2023, tidligere § 19-7), [20 des 2023 nr. 98](lov/2023-12-20-98), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere § 20-7).
 
-## Kapittel 21. Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
+## Kapittel 22. Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
 
-> Overskriften endret ved [lov 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), endret ved [lov 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019, tidligere kapittel 19), endret ved lov [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere kapittel 20, med virkning fra inntektsåret 2023). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), blir kapittel 22).
+> Overskriften endret ved [lov 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), endret ved lover [22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019, tidligere kapittel 19), [16 juni 2023 nr. 44](lov/2023-06-16-44) (med virkning fra inntektsåret 2023, tidligere kapittel 20), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere kapittel 21).
 
-### § 21-1. Ikrafttredelse
+### § 22-1. Ikrafttredelse
 
 Denne lov trer i kraft 1. januar 2000. Fra samme dato blir [lov av 18. august 1911 nr. 8](lov/1911-08-18-8) om skatt av formue og inntekt opphevet.
 
-> Endret ved [lover 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-1), [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 20-1, med virkning fra inntektsåret 2023). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-1), [16 juni 2023 nr. 44](lov/2023-06-16-44) (med virkning fra inntektsåret 2023, tidligere § 20-1), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere § 21-1).
 
-### § 21-2. Overgangsbestemmelser
+### § 22-2. Overgangsbestemmelser
 
 (1) Til bestemmelsene i [kapittel 9](lov/1999-03-26-14/kap9) Særregler om gevinst og tap ved realisasjon mv., gjelder følgende overgangsbestemmelser:
 
@@ -5074,12 +5384,19 @@ Denne lov trer i kraft 1. januar 2000. Fra samme dato blir [lov av 18. august 19
 
 (5) – – –
 
-(6) Departementet kan gi forskrift til utfylling og gjennomføring av overgangsbestemmelsene.
+(6) Til bestemmelsene i [kapittel 20](lov/1999-03-26-14/kap20) Særregler ved skattlegging av petroleumsvirksomhet gjelder følgende overgangsbestemmelser:
 
-> Tilføyd ved [lov 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), endret ved [lover 23 juni 2000 nr. 45](lov/2000-06-23-45) (f o m inntektsåret 2000), [15 des 2000 nr. 95](lov/2000-12-15-95) (f o m inntektsåret 2000), [15 juni 2001 nr. 46](lov/2001-06-15-46) (opphevet (4), ikr. 15 juni 2001, annet ledd, a, nr. 1 f o m inntektsåret 2001), [21 des 2001 nr. 113](lov/2001-12-21-113) (f o m inntektsåret 2002), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [19 des 2017 nr. 121](lov/2017-12-19-121). [22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-2), [20 des 2022 nr. 105](lov/2022-12-20-105), [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 20-2, med virkning fra inntektsåret 2023). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+1. Friinntekten for pådratte investeringer til og med inntektsåret 2019 settes til 4,06 prosent av kostpris for driftsmiddel som nevnt i [petroleumsskatteloven § 3](lov/1975-06-13-35/§3) b. Friinntekten for investeringer nevnt i første punktum, som er omfattet av overgangsbestemmelse til [lov 21. juni 2013 nr. 66](lov/2013-06-21-66) om endringer i [petroleumsskatteloven](lov/1975-06-13-35), settes til 5,85 prosent. Kostprisen for driftsmiddelet medregnes i grunnlaget for særskatt, jf. [petroleumsskatteloven § 5 annet ledd](lov/1975-06-13-35/§5/ledd/2), i fire år fra og med det året det er påbegynt avskrevet. Friinntekten fradragsføres ved beregningen av særskatt.
+2. Ved realisasjon av driftsmiddel som nevnt i bokstav a, skal skattyter beregne friinntekt som tas til inntekt eller føres til fradrag ved beregning av særskatt. Grunnlaget for beregning av friinntekt ved realisasjon settes lik realisasjonsvederlaget fratrukket historisk kostpris multiplisert med en justeringsfaktor. Justeringsfaktoren settes til forholdet mellom gjenværende friinntektsperiode og samlet friinntektsperiode på fire år. Friinntekten settes til 4,06 prosent av beregningsgrunnlaget og medregnes i fire år fra og med realisasjonsåret. Hvis beregningsgrunnlaget er negativt, skal friinntekten fradragsføres ved beregning av særskatt. Uttak av driftsmiddel som nevnt fra særskattepliktig virksomhet, likestilles med realisasjon. Tilsvarende gjelder når driftsmiddelet ikke lenger kvalifiserer til avskrivninger etter [skatteloven § 20-12](lov/1999-03-26-14/§20-12). Ved anvendelse av sjette og syvende punktum settes realisasjonsvederlaget på uttakstidspunktet til omsetningsverdi. Friinntekt beregnes ikke av gjenværende kostpris som fradragsføres etter [skatteloven § 20-15 femte ledd](lov/1999-03-26-14/§20-15/ledd/5).
+3. Friinntekt beregnet etter bokstav a og b skal ikke inngå i grunnlaget for beregnet selskapsskatt etter [skatteloven § 20-31](lov/1999-03-26-14/§20-31).
+4. Skatteverdien av ubenyttet friinntekt beregnet etter bokstav a og b utbetales fra staten. Skatteverdien fastsettes ved å multiplisere ubenyttet friinntekt med gjeldende særskattesats i inntektsåret. Beløpet fastsettes av skattemyndighetene for det inntektsåret ubenyttet friinntekt er oppstått. [Skattebetalingsloven § 10-1 tredje ledd første punktum](lov/2005-06-17-67/§10-1/ledd/3/setning/1) gjelder tilsvarende for krav på utbetaling av skatteverdien for ubenyttet friinntekt etter dette leddet.
 
-### § 21-3. Endringer i andre lover
+(7) Departementet kan gi forskrift til utfylling og gjennomføring av overgangsbestemmelsene.
+
+> Tilføyd ved [lov 17 des 1999 nr. 94](lov/1999-12-17-94) (f o m inntektsåret 2000), endret ved [lover 23 juni 2000 nr. 45](lov/2000-06-23-45) (f o m inntektsåret 2000), [15 des 2000 nr. 95](lov/2000-12-15-95) (f o m inntektsåret 2000), [15 juni 2001 nr. 46](lov/2001-06-15-46) (opphevet (4), ikr. 15 juni 2001, annet ledd, a, nr. 1 f o m inntektsåret 2001), [21 des 2001 nr. 113](lov/2001-12-21-113) (f o m inntektsåret 2002), [27 mai 2016 nr. 14](lov/2016-05-27-14) (ikr. 1 jan 2017 iflg. [res. 27 mai 2016 nr. 531](forskrift/2016-05-27-531)), [19 des 2017 nr. 121](lov/2017-12-19-121). [22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-2), [20 des 2022 nr. 105](lov/2022-12-20-105), [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 20-2, med virkning fra inntektsåret 2023), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere § 21-2).
+
+### § 22-3. Endringer i andre lover
 
 Fra den tid loven trer i kraft, gjøres følgende endringer i andre lover: – – –
 
-> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (tidligere § 19-2), [22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-3), [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 20-3, med virkning fra inntektsåret 2023). **Endres** ved lov [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984)).
+> Endret ved [lover 17 des 1999 nr. 94](lov/1999-12-17-94) (tidligere § 19-2), [22 juni 2018 nr. 57](lov/2018-06-22-57) (ikr. 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-3), [16 juni 2023 nr. 44](lov/2023-06-16-44) (tidligere § 20-3, med virkning fra inntektsåret 2023), [18 des 2026 nr. 87](lov/2026-12-18-87) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2984](forskrift/2026-12-18-2984), tidligere § 21-3).
