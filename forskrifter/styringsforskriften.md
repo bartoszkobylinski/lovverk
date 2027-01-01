@@ -11,13 +11,13 @@ ministry:
   - "Helse- og omsorgsdepartementet"
   - "Klima- og miljødepartementet"
 date_in_force: "2011-01-01"
-last_change_in_force: "2025-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "0b3339757f25bf60702fc385232c3f80eeb756fb2b97fe1dadb58c8c76796879"
+xml_hash: "4d3cac1c759967f27ebf006da5841c5ee6590c2b063a1b4a1749cf48f888513d"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -205,7 +205,8 @@ Risikoanalyser skal utføres og inngå som en del av beslutningsgrunnlaget, blan
 4. klassifisere systemer og utstyr, jf. [aktivitetsforskriften § 46](forskrift/2010-04-29-613/§46),
 5. vise at hovedsikkerhetsfunksjonene ivaretas,
 6. fastsette operasjonelle betingelser og begrensninger,
-7. velge definerte fare- og ulykkessituasjoner.
+7. velge definerte fare- og ulykkessituasjoner,
+8. identifisere behovet for og funksjonen til nødvendige IKT-sikkerhetstiltak for å ivareta anleggets eller innretningens tekniske robusthet og integritet.
 
 For større utslipp av olje eller kondensat, skal det gjennomføres drifts- og spredningssimuleringer.
 
@@ -217,7 +218,7 @@ Beredskapsanalyser skal utføres og inngå som en del av beslutningsgrunnlaget b
 
 De miljørettede risiko- og beredskapsanalysene skal oppdateres ved vesentlige endringer som påvirker miljørisikoen eller beredskapssituasjonen. Behov for oppdatering skal uansett vurderes hvert femte år. Vurderingen skal dokumenteres og kunne fremlegges på forespørsel fra Miljødirektoratet.
 
-> Endret ved [forskrifter 23 des 2013 nr. 1714](forskrift/2013-12-23-1714) (i kraft 1 jan 2014), [18 des 2015 nr. 1797](forskrift/2015-12-18-1797) (i kraft 1 jan 2016), [18 des 2017 nr. 2373](forskrift/2017-12-18-2373) (i kraft 1 jan 2018). **Endres** ved forskrift [17 des 2026 nr. 3015](forskrift/2026-12-17-3015) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 23 des 2013 nr. 1714](forskrift/2013-12-23-1714) (i kraft 1 jan 2014), [18 des 2015 nr. 1797](forskrift/2015-12-18-1797) (i kraft 1 jan 2016), [18 des 2017 nr. 2373](forskrift/2017-12-18-2373) (i kraft 1 jan 2018), [17 des 2026 nr. 3015](forskrift/2026-12-17-3015) (i kraft 1 jan 2027).
 
 ### § 18. Analyse av arbeidsmiljøet
 
@@ -313,8 +314,9 @@ Operatøren må ha samtykke
 
 1. før innretninger, landanlegg eller deler av disse tas i bruk,
 2. før utføring av større ombygginger eller endring av bruksformål hvis ikke disse er dekket i godkjent plan for utbygging og drift (PUD),
-3. før vesentlige endringer i aktiviteter som følge av nye krav eller tillatelser fra andre myndigheter, og
-4. før bruk av innretninger og landanlegg ut over den levetiden og de forutsetningene som er lagt til grunn for godkjennelse av PUD, PAD eller hovedsøknad. Når det er besluttet å starte en prosess for eventuell levetidsforlengelse av en innretning, skal Havindustritilsynet informeres. Slik søknad om samtykke må sendes inn ett år før den planlagte levetiden utløper.
+3. før vesentlige endringer i aktiviteter som følge av nye krav eller tillatelser fra andre myndigheter,
+4. før bruk av innretninger og landanlegg ut over den levetiden og de forutsetningene som er lagt til grunn for godkjennelse av PUD, PAD eller hovedsøknad. Når det er besluttet å starte en prosess for eventuell levetidsforlengelse av en innretning, skal Havindustritilsynet informeres. Slik søknad om samtykke må sendes inn ett år før den planlagte levetiden utløper,
+5. før gjennomføring av metningsdykkeoperasjoner på landanlegg.
 
 For petroleumsvirksomheten til havs må operatøren i tillegg ha samtykke
 
@@ -326,7 +328,7 @@ For petroleumsvirksomheten til havs må operatøren i tillegg ha samtykke
 6. før fjerning eller flytting av en innretning som har en vesentlig sikkerhetsmessig funksjon, og som ikke omfattes av et disponeringsvedtak etter [petroleumsloven § 5-3](lov/1996-11-29-72/§5-3),
 7. før fjerning eller endring av bruken av et fartøy som har en vesentlig sikkerhetsmessig funksjon i petroleumsvirksomheten.
 
-> Endret ved [forskrifter 16 des 2014 nr. 1752](forskrift/2014-12-16-1752) (i kraft 1 jan 2015), [26 april 2019 nr. 542](forskrift/2019-04-26-542) (i kraft 1 mai 2019), [18 des 2023 nr. 2155](forskrift/2023-12-18-2155) (i kraft 1 jan 2024). **Endres** ved forskrift [17 des 2026 nr. 3015](forskrift/2026-12-17-3015) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 16 des 2014 nr. 1752](forskrift/2014-12-16-1752) (i kraft 1 jan 2015), [26 april 2019 nr. 542](forskrift/2019-04-26-542) (i kraft 1 mai 2019), [18 des 2023 nr. 2155](forskrift/2023-12-18-2155) (i kraft 1 jan 2024), [17 des 2026 nr. 3015](forskrift/2026-12-17-3015) (i kraft 1 jan 2027).
 
 ### § 26. Innhold i søknad om samtykke
 
@@ -405,7 +407,9 @@ Ved fare- og ulykkessituasjoner som nevnt i første ledd bokstav b til og med e,
 
 ### § 29a. Varsling til sektorvist responsmiljø for digitale angrep og cyberhendelser
 
-> **Tilføyes** ved forskrift [17 des 2026 nr. 3015](forskrift/2026-12-17-3015) (i kraft 1 jan 2027).
+Operatøren skal ha rutiner for å varsle om digitale angrep, cyberhendelser, tekniske indikatorer og konsekvenser til operativt sektorvist responsmiljø.
+
+> Tilføyd ved forskrift [17 des 2026 nr. 3015](forskrift/2026-12-17-3015) (i kraft 1 jan 2027).
 
 ### § 30. Informasjon om oppfølging av fare- og ulykkessituasjoner
 
@@ -458,10 +462,11 @@ Operatøren skal sende en aktivitetsrapport om bemannede undervannsoperasjoner t
 
 Operatøren skal sende følgende materiale og opplysninger til Miljødirektoratet:
 
-1. resultater fra overvåking av det ytre miljøet, jf. [aktivitetsforskriften kapittel X](forskrift/2010-04-29-613/kapx). Resultatene skal sendes inn i henhold til retningslinjer for overvåking av petroleumsvirksomheten til havs (M-300). Frist for å sende inn kvalitetssikrede utkast til rapporter fra overvåking av bunnhabitater (sediment og fauna), grunnlagsundersøkelser, og vannsøyleovervåking er 1. april året etter at undersøkelsene ble gjennomført. Frist for levering av endelig rapporter er 1. oktober. Betydelige avvik fra den forventete tilstand eller utviklingen, skal rapporteres til Miljødirektoratet så snart som mulig. Øvrige resultater fra overvåking skal sendes inn så snart de foreligger,
+1. resultater fra overvåking av det ytre miljøet, jf. [aktivitetsforskriften kapittel X](forskrift/2010-04-29-613/kapx). Resultatene skal sendes inn i henhold til Retningslinjer for miljøovervåking av petroleumsvirksomheten til havs (M-300), sist revidert 25. august 2026. Frist for å sende inn kvalitetssikrede utkast til rapporter fra overvåking av bunnhabitater (sediment og fauna), grunnlagsundersøkelser, og vannsøyleovervåking er 1. april året etter at undersøkelsene ble gjennomført. Frist for levering av endelig rapporter er 1. oktober. Betydelige avvik fra den forventete tilstand eller utviklingen, skal rapporteres til Miljødirektoratet så snart som mulig. Øvrige resultater fra overvåking skal sendes inn så snart de foreligger,
 2. opplysninger om endringer i risiko for forurensning. Opplysningene skal omfatte årsakene til endringen og iverksatte korrigerende tiltak,
-3. årlig rapport i henhold til Miljødirektoratets retningslinjer for rapportering fra petroleumsvirksomhet til havs (M-107). Fristen for rapportering er 15. mars påfølgende år. Rapporteringen skal skje ved bruk av Footprint. Ferdig kvalitetssikrede rapporter og underliggende data skal være tilgjengelige for Miljødirektoratet innen rapporteringsfristen,
+3. årlig rapport i henhold til Retningslinjer for rapportering fra petroleumsvirksomhet til havs (M-107), sist revidert november 2025.
 4. Planer for miljøovervåking av bunnhabitater, som nevnt i [aktivitetsforskriften § 54](forskrift/2010-04-29-613/§54), skal sendes Miljødirektoratet innen 1. mars det året overvåkingen skal gjennomføres. Planer for miljøovervåking av vannsøylen, som nevnt i [aktivitetsforskriften § 55](forskrift/2010-04-29-613/§55), skal sendes innen 1. april det året overvåkingen skal gjennomføres.
+5. avslutningsrapport innen 12 måneder etter at alle avslutningsaktiviteter på et nedstengt felt er ferdigstilt. Rapporten skal vise at avslutningsaktivitetene er gjennomført i henhold til krav i forskrifter gitt med hjemmel i [forurensningsloven § 9](lov/1981-03-13-6/§9) og tillatelser etter [forurensningsloven kapittel 3](lov/1981-03-13-6/kap3). Miljødirektoratet kan i det enkelte tilfelle sette en annen frist enn 12 måneder for innsending av avslutningsrapport.
 
 Operatøren skal sende følgende materiale og opplysninger til Direktoratet for strålevern og atomsikkerhet:
 
@@ -469,7 +474,7 @@ Operatøren skal sende følgende materiale og opplysninger til Direktoratet for 
 2. resultater fra overvåking av det ytre miljøet, jf. [aktivitetsforskriften kapittel X](forskrift/2010-04-29-613/kapX). Resultatene skal sendes inn i henhold til Retningslinjer for overvåking av petroleumsvirksomheten til havs (M-300). Frist for å sende inn kvalitetssikrede utkast til rapporter fra overvåking av bunnhabitater (sediment), grunnlagsundersøkelser, og vannsøyleovervåking er 1. april året etter at undersøkelsene ble gjennomført. Frist for levering av endelig rapporter er 1. oktober. Betydelige avvik fra den forventete tilstand eller utviklingen skal rapporteres til Direktoratet for strålevern og atomsikkerhet så snart som mulig,
 3. planer for miljøovervåking av bunnhabitater, som nevnt i [aktivitetsforskriften § 54](forskrift/2010-04-29-613/§54), skal sendes Direktoratet for strålevern og atomsikkerhet innen 1. mars det året overvåkingen skal gjennomføres. Planer for miljøovervåking av vannsøylen, som nevnt i [aktivitetsforskriften § 55](forskrift/2010-04-29-613/§55), skal sendes innen 1. april det året overvåkingen skal gjennomføres.
 
-> Endret ved [forskrifter 15 mars 2013 nr. 284](forskrift/2013-03-15-284) (i kraft 1 juli 2013), [23 des 2013 nr. 1714](forskrift/2013-12-23-1714) (i kraft 1 jan 2014), [16 des 2014 nr. 1752](forskrift/2014-12-16-1752) (i kraft 1 jan 2015), [18 des 2015 nr. 1797](forskrift/2015-12-18-1797) (i kraft 1 jan 2016), [18 des 2017 nr. 2373](forskrift/2017-12-18-2373) (i kraft 1 jan 2018), [26 april 2019 nr. 542](forskrift/2019-04-26-542) (i kraft 1 mai 2019), [19 des 2022 nr. 2486](forskrift/2022-12-19-2486) (i kraft 1 jan 2023). **Endres** ved forskrift [17 des 2026 nr. 3015](forskrift/2026-12-17-3015) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 15 mars 2013 nr. 284](forskrift/2013-03-15-284) (i kraft 1 juli 2013), [23 des 2013 nr. 1714](forskrift/2013-12-23-1714) (i kraft 1 jan 2014), [16 des 2014 nr. 1752](forskrift/2014-12-16-1752) (i kraft 1 jan 2015), [18 des 2015 nr. 1797](forskrift/2015-12-18-1797) (i kraft 1 jan 2016), [18 des 2017 nr. 2373](forskrift/2017-12-18-2373) (i kraft 1 jan 2018), [26 april 2019 nr. 542](forskrift/2019-04-26-542) (i kraft 1 mai 2019), [19 des 2022 nr. 2486](forskrift/2022-12-19-2486) (i kraft 1 jan 2023), [17 des 2026 nr. 3015](forskrift/2026-12-17-3015) (i kraft 1 jan 2027).
 
 ### § 35. Rapportering av bemannede undervannsoperasjoner
 
