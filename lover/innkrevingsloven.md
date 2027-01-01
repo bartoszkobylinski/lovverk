@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-01-01"
 last_change_in_force: "2026-12-21"
 last_updated: "2026-09-18"
-xml_hash: "06abea346b90750c4ebbd160ee274fca889fb26ad4b44baef02a17dc8e25db13"
+xml_hash: "8f4799e3cbce8e87a7e5c7776af2ab41c6a36efe486190561e2a02e4a84eb7da"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -218,8 +218,6 @@ Departementet kan i forskrift bestemme hvilken dekningsrekkefølge som skal gjel
 (6) Motregning foretatt av Innkrevingsmyndigheten kan påklages etter [tvangsfullbyrdelsesloven § 5-16](lov/1992-06-26-86/§5-16). Klagefristen og frist for krav om beslagsfrihet er en måned etter at skyldneren ble underrettet om motregningen. [Tvangsfullbyrdelsesloven § 2-7](lov/1992-06-26-86/§2-7) gjelder tilsvarende.
 
 (7) En kommune kan dekke krav som nevnt i [tvangsfullbyrdelsesloven § 2-14](lov/1992-06-26-86/§2-14) ved motregning etter reglene i første og sjette ledd. Departementet kan gi forskrift om Innkrevingsmyndighetens gjennomføring av motregning på vegne av annen offentlig myndighet, herunder hvilken dekningsrekkefølge som skal gjelde, og saksbehandlingen i saker om beslagsfrihet.
-
-1 I kraft 1 jan 2027 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967).
 
 ### § 22. Avregning
 
