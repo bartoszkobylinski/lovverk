@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2024-10-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "7749c00a5e3b230ffd9bfb3cf0757fa9dedcf99d39a147325b01480486661f16"
+xml_hash: "4f4c95d0759485e11abb6ce206dfc31ce5b25791e79f18fb428a9d5eafb24631"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32014R1286"
@@ -79,13 +79,23 @@ Departementet fastsetter de øvre grensene for overtredelsesgebyr for fysiske og
 
 > **Endres** ved lov [18 des 2026 nr. 83](lov/2026-12-18-83) (i kraft fra den tid Kongen bestemmer).
 
-## § 8. Straff
+## § 8. Forbud mot å ha ledelsesfunksjon
+
+Finanstilsynet kan treffe vedtak om at styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i foretak med tillatelse til å drive virksomhet som omfattes av loven, ikke kan ha ledelsesfunksjon i slike foretak dersom vedkommende må anses uskikket til dette på grunn av overtredelse eller medvirkning til overtredelse av bestemmelser gitt i eller i medhold av loven her.
+
+Et vedtak etter første ledd kan gis med varighet på inntil fem år.
+
+Departementet kan i forskrift gi regler som utfyller reglene i paragrafen her.
+
+> Tilføyd ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
+
+## § 9. Straff
 
 Med bøter eller fengsel inntil ett år straffes den som forsettlig eller uaktsomt overtrer bestemmelser som angitt i [§ 7 første ledd](lov/2024-06-21-40/§7/ledd/1).
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 9).
+> Endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), tidligere § 8).
 
-## § 9. Taushetsplikt
+## § 10. Taushetsplikt
 
 Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet, har taushetsplikt overfor uvedkommende om identiteten til personer som har gitt meldinger, tips eller liknende opplysninger om overtredelser av loven og tilhørende forskrifter, og om andre opplysninger som kan gjøre identiteten kjent, med mindre bruk av opplysningene er nødvendig som ledd i ytterligere undersøkelser av overtredelsen eller etterfølgende rettsforfølgning av saken. Taushetsplikten etter første punktum gjelder også identiteten til den fysiske personen opplysningene gjelder. Taushetsplikten gjelder også overfor sakens parter og deres representanter.
 
@@ -93,18 +103,18 @@ Enhver som utfører arbeid eller tjeneste for Finanstilsynet eller departementet
 
 Departementet kan i forskrift gi regler som utfyller reglene i første og annet ledd.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 10).
+> Endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), tidligere § 9).
 
-## § 10. Ikrafttredelse og overgangsregler
+## § 11. Ikrafttredelse og overgangsregler
 
 Loven gjelder fra den tid[^1] Kongen bestemmer. Kongen kan sette i kraft de enkelte bestemmelser til forskjellig tid. Departementet kan gi overgangsregler.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 11).
+> Endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), tidligere § 10).
 
 1 Fra 1. oktober 2024 iflg. [res. 9 aug 2024 nr. 1912](forskrift/2024-08-09-1912).
 
-## § 11. Endringer i andre lover
+## § 12. Endringer i andre lover
 
 Fra den tid Kongen bestemmer gjøres følgende endringer i andre lover: – – –
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), blir § 12).
+> Endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988), tidligere § 11).
