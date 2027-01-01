@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2025-07-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "ab7539545fecf1156e9ded2a98a1bb12c0c7c9fa29794341413d01c9f4ff2cc6"
+xml_hash: "d6a5c98fb86a09d5af7eeebace96628330f9bc7afdc5a63a42125e27c5cc19ff"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32023R1114"
@@ -109,9 +109,11 @@ Finanstilsynet fører tilsyn med foretak som har tillatelse til å drive virksom
 
 (1) Dersom styremedlemmer, andre tillitsvalgte, oppdragstakere eller ansatte i en kryptoeiendelstjenesteyter har overtrådt eller medvirket til overtredelse av bestemmelser gitt i eller i medhold av loven her, kan Finanstilsynet fatte vedtak om at vedkommende ikke kan ha ledelsesfunksjon i en kryptoeiendelstjenesteyter dersom overtredelsen eller medvirkningen til denne medfører at vedkommende må anses uskikket til å ha slik ledelsesfunksjon.
 
-(2) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+(2) Et vedtak etter første ledd kan gis for et tidsrom av inntil fem år.
 
-> **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
+(3) Departementet kan fastsette utfyllende forskrifter til bestemmelsen her.
+
+> Endret ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ## § 11. Administrativ inndragning
 
