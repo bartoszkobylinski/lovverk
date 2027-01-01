@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2027-01-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "d6a8e2e512f0fc6d411134103eb507b1e53b26386dab1c62039c9511cbbd17be"
+xml_hash: "c0f36f77290711afe055afd3fb4d5509cd85815944f7c900df53b84be5aa038c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -75,9 +75,9 @@ Med utleiekjøretøy menes motorvogn som er stilt til rådighet for leietaker mo
 
 Bruken skal meldes til skattemyndighetene før den starter. Bruken skal meldes av den eller de personer som står oppført i leiekontrakten.
 
-Motorvognen skal utføres av leietaker eller leveres til utleiers representant her i landet før den innmeldte perioden utløper. Representanten skal i så fall sørge for gjenutførsel.
+Motorvognen skal utføres av leietaker eller leveres til utleiers representant her i landet før den innmeldte perioden utløper. Representanten skal i så fall sørge for utførsel.
 
-> **Endres** ved forskrift [21 des 2026 nr. 3140](forskrift/2026-12-21-3140) (i kraft 1 jan 2027).
+> Endret ved forskrift [21 des 2026 nr. 3140](forskrift/2026-12-21-3140) (i kraft 1 jan 2027).
 
 ## § 8. Personer med fast opphold i Norge – kortvarig bruk
 
@@ -89,13 +89,13 @@ Motorvognen skal utføres til utlandet før den innmeldte perioden utløper.
 
 ## § 9. Personer med fast opphold i Norge – firmabil
 
-Den som har fast opphold i Norge, kan bruke utenlandsregistrert firmabil i Norge i inntil 182 dager i løpet av en tolvmånedersperiode. Det er et vilkår at motorvognen i samme tolvmånedersperiode brukes mer ervervsmessig i utlandet enn privat og ervervsmessig i Norge, målt i antall kilometer.
+Den som har fast opphold i Norge, kan bruke utenlandsregistrert firmabil i Norge dersom bruken ikke er varig og vesentlig. Med varig menes at kjøretøyet i løpet av en tolvmåneders periode brukes i Norge i 183 dager eller mer. Med vesentlig menes at kjøretøyet i samme tolvmånedersperiode brukes mer privat og ervervsmessig i Norge enn ervervsmessig i utlandet, målt i antall kilometer.
 
 Motorvognen må være stilt til rådighet av en arbeids- eller oppdragsgiver som er etablert utenfor Norge. Motorvognen må være nødvendig for å utføre arbeidet.
 
 Søknad om bruk sendes til skattemyndighetene før bruken starter.
 
-> **Endres** ved forskrift [21 des 2026 nr. 3140](forskrift/2026-12-21-3140) (i kraft 1 jan 2027).
+> Endret ved forskrift [21 des 2026 nr. 3140](forskrift/2026-12-21-3140) (i kraft 1 jan 2027).
 
 ## § 10. Personer med fast opphold i Norge – privatlånt kjøretøy
 
