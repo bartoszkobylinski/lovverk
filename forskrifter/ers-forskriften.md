@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2009-12-21"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-01-17"
-xml_hash: "8c978854d378d42fa5343980f51c3452548384d24e5deac7c117891f21d475ec"
+xml_hash: "0373265d508cd1ac7dc76aba58d8c5dda17d8587c1928b6551f15cd9c6ef6385"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-10T19:19:11.230559+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -506,27 +506,36 @@ Fiskeridirektoratet kan for bestemte grupper av norske fiske- og fangstfartøy g
 
 ### § 21. Saklig og stedlig virkeområde for rapportering til Havforskningsinstituttet
 
-Bestemmelsene i dette kapittelet gjelder for norske fiske- og fangstfartøy på eller over 15 meter største lengde som nevnt i [§ 10](forskrift/2009-12-21-1743/§10), som deltar i fiske etter følgende arter:
+Bestemmelsene i dette kapittelet gjelder for norske fiske- og fangstfartøy som nevnt i [§ 10](forskrift/2009-12-21-1743/§10):
 
-| *Art* | *FAO kode* | *Latinsk navn* |
-| --- | --- | --- |
-| Sild | HER | *Clupea harengus* |
-| Kolmule | WHB | *Micromesistius poutassou* |
-| Makrell | MAC | *Scomber scombrus* |
-| Brisling | SPR | *Sprattus sprattus* |
-| Øyepål | NOP | *Trisopterus esmarkii* |
-| Hestmakrell | HOM | *Trachurus trachurus* |
-| Lodde | CAP | *Mallotus villosus* |
-| Strømsild/vassild | ARG | *Argentina spp.* |
-| Vassild | ARU | *Argentina silus* |
-| Strømsild | ARY | *Argentina sphyraena* |
-| Tobis og annen sil | SAN | *Ammodytes* |
+1. på eller over 15 meter største lengde, som deltar i fiske etter følgende arter:
+
+   | *Art* | *FAO-kode* | *Latinsk navn* |
+   | --- | --- | --- |
+   | Sild | HER | *Clupea harengus* |
+   | Kolmule | WHB | *Micromesistius poutassou* |
+   | Makrell | MAC | *Scomber scombrus* |
+   | Brisling | SPR | *Sprattus sprattus* |
+   | Øyepål | NOP | *Trisopterus esmarkii* |
+   | Hestmakrell | HOM | *Trachurus trachurus* |
+   | Lodde | CAP | *Mallotus villosus* |
+   | Strømsild/vassild | ARG | *Argentina* spp. |
+   | Vassild | ARU | *Argentina silus* |
+   | Strømsild | ARY | *Argentina sphyraena* |
+   | Tobis og annen sil | SAN | *Ammodytes* |
+2. uavhengig av størrelse, som har torsketråltillatelse og deltar i fiske etter følgende arter:
+
+   | *Art* | *FAO-kode* | *Latinsk navn* |
+   | --- | --- | --- |
+   | Torsk | COD | *Gadus morhua* |
+   | Hyse | HAD | *Melanogrammus aeglefinus* |
+   | Sei | POK | *Pollachius virens* |
 
 Meldinger angitt i dette kapittelet sendes via det elektroniske rapporteringssystemet (ERS), jf. [§ 5](forskrift/2009-12-21-1743/§5), med Havforskningsinstituttet som meldingsmottaker.
 
 Fiske- og fangstfartøy som omfattes av kapittelet, plikter å rette seg etter det Havforskningsinstituttet til enhver tid bestemmer når det gjelder ulike typer utstyr som fartøyet skal ha med om bord under fiskeoperasjoner. Havforskningsinstituttet bærer kostnadene ved det aktuelle utstyret, og eventuelle kostnader ved ombygging, dersom Havforskningsinstituttet krever dette.
 
-> Tilføyd ved forskrift [3 jan 2021 nr. 44](forskrift/2021-01-03-44) (i kraft 15 jan 2021), endret ved forskrifter [14 april 2023 nr. 539](forskrift/2023-04-14-539) (i kraft 1 juli 2023), [28 juni 2024 nr. 1521](forskrift/2024-06-28-1521). **Endres** ved forskrift [8 des 2026 nr. 2692](forskrift/2026-12-08-2692) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [3 jan 2021 nr. 44](forskrift/2021-01-03-44) (i kraft 15 jan 2021), endret ved forskrifter [14 april 2023 nr. 539](forskrift/2023-04-14-539) (i kraft 1 juli 2023), [28 juni 2024 nr. 1521](forskrift/2024-06-28-1521), [8 des 2026 nr. 2692](forskrift/2026-12-08-2692) (i kraft 1 jan 2027).
 
 ### § 22. Melding om havneavgang til Havforskningsinstituttet
 
@@ -613,9 +622,18 @@ Melding om fangst til Havforskningsinstituttet skal inneholde opplysninger angit
 
 ### § 24. Plikt til å foreta prøvetaking
 
-Fartøy som nevnt i [§ 21](forskrift/2009-12-21-1743/§21) skal sette til side en prøve på om lag 15 kilo fra fiskeoperasjonen. Dersom fartøyet mottar returmelding på HIF-melding om at det skal tas prøve, skal prøven straks pakkes i emballasje fra Havforskningsinstituttet, og fryses inn. Dersom fartøyet ikke har mulighet til å fryse inn prøven, skal denne oppbevares på slik måte som Havforskningsinstituttet bestemmer i det enkelte tilfellet. Prøver som er tatt, skal leveres til det norske mottaksanlegget som fartøyet lander ved, dersom det ikke avtales annet mellom fartøyet og Havforskningsinstituttet.
+Fartøy som nevnt i [§ 21](forskrift/2009-12-21-1743/§21) skal ta en prøve fra hver fiskeoperasjon det skal sendes melding om etter [§ 23](forskrift/2009-12-21-1743/§23). Prøven skal sendes inn dersom fartøyet mottar returmelding på HIF-melding om det. Prøven skal tas og sendes inn som følger:
 
-> Tilføyd ved forskrift [3 jan 2021 nr. 44](forskrift/2021-01-03-44) (i kraft 15 jan 2021). **Endres** ved forskrift [8 des 2026 nr. 2692](forskrift/2026-12-08-2692) (i kraft 1 jan 2027).
+| *Art* | *Prøve som skal tas* | *Ved returmelding om innsending* |
+| --- | --- | --- |
+| Arter som nevnt i [§ 21 første ledd bokstav a](forskrift/2009-12-21-1743/§21/ledd/1/bokstav/a) | Omtrent 15 kilo fra fiskeoperasjonen | Prøven skal straks pakkes i emballasje fra Havforskningsinstituttet og fryses. Dersom fartøyet ikke har mulighet til å fryse inn prøven, skal denne oppbevares på slik måte som Havforskningsinstituttet bestemmer i det enkelte tilfellet. |
+| Arter som nevnt i [§ 21 første ledd bokstav b](forskrift/2009-12-21-1743/§21/ledd/1/bokstav/b) | 21 fisk i rund tilstand, plukket ut fra fiskeoperasjonen | Otolittene skal tas ut og sendes til Havforskningsinstituttet, med opplysning om hvilken fiskeoperasjon prøven er tatt fra. |
+
+Prøver av arter som nevnt i [§ 21 første ledd bokstav a](forskrift/2009-12-21-1743/§21/ledd/1/bokstav/a) skal leveres til det norske mottaksanlegget som fartøyet lander ved, dersom det ikke avtales annet mellom fartøyet og Havforskningsinstituttet.
+
+Havforskningsinstituttet gir nærmere veiledning om gjennomføringen av prøvetakingen.
+
+> Tilføyd ved forskrift [3 jan 2021 nr. 44](forskrift/2021-01-03-44) (i kraft 15 jan 2021), endret ved forskrift [8 des 2026 nr. 2692](forskrift/2026-12-08-2692) (i kraft 1 jan 2027).
 
 ### § 25. Melding om prøver til Havforskningsinstituttet
 
