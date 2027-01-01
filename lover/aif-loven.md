@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2014-07-01"
-last_change_in_force: "2026-04-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-03-24"
-xml_hash: "8d86832337bac2fb7ec8262500706bc74fea7f2b844134f5f7871a7ca3734d9f"
+xml_hash: "d84e3563e30da363b1f9b1d31c1ea1f18ce19a84572bb5a6db2d17542e3b9da1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32011L0061"
@@ -235,7 +235,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 (1) En forvalter skal ha en ansvarlig kapital som utgjør et beløp i norske kroner som:
 
 1. minst svarer til summen av kravet til startkapital som nevnt i [§ 2-6](lov/2014-06-20-28/§2-6) første ledd og et beløp som svarer til 0,02 prosent av forvalters forvaltningskapital ut over 250 millioner euro, begrenset oppad til et beløp i norske kroner tilsvarende 10 millioner euro, og
-2. slik at den ansvarlige kapitalen til enhver tid minst skal tilsvare en fjerdedel av foretakets faste kostnader i det foregående år.
+2. slik at den ansvarlige kapitalen til enhver tid minst skal tilsvare en fjerdedel av foretakets faste kostnader i det foregående år, beregnet i samsvar med forordning [(EU) 2019/2033](eu/32019r2033) artikkel 13.
 
 (2) Inntil halvparten av kravet til ansvarlig kapital etter første ledd bokstav a som overstiger startkapitalkravet, kan oppfylles ved garanti fra bank eller forsikringsselskap.
 
@@ -247,7 +247,7 @@ Næringsorganisasjon eller tilknyttet juridisk enhet som gir opplæring til og a
 
 (6) Departementet kan i forskrift gi nærmere regler om krav til ansvarlig kapital, herunder stille krav om høyere kapital.
 
-> **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
+> Endret ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 2-8. Varslingsplikt og endringer i forutsetningene for tillatelsen
 
@@ -498,7 +498,7 @@ Forvalteren skal sørge for at det utpekes en depotmottaker for hvert alternativ
 (1) Depotmottakeren skal være:
 
 1. kredittinstitusjon etablert i en EØS-stat,
-2. verdipapirforetak etablert i en EØS-stat, med tillatelse til å yte tilknyttet tjeneste som nevnt i [verdipapirhandelloven § 2-6](lov/2007-06-29-75/§2-6) første ledd nr. 1 og som har en ansvarlig kapital som minst utgjør et beløp i norske kroner tilsvarende 730 000 euro, eller
+2. verdipapirforetak etablert i en EØS-stat, med tillatelse til å yte tilknyttet tjeneste som nevnt i [verdipapirhandelloven § 2-6 første ledd nr. 1](lov/2007-06-29-75/§2-6/ledd/1/nummer/1) og som har en ansvarlig kapital som minst utgjør et beløp i norske kroner tilsvarende 750 000 euro, eller
 3. for alternative investeringsfond etablert i annen EØS-stat, andre kategorier av foretak som kan utpekes som depotmottaker for UCITS i det alternative investeringsfondets hjemstat.
 
 (2) Forvalteren kan ikke utpekes som depotmottaker.
@@ -509,7 +509,7 @@ Forvalteren skal sørge for at det utpekes en depotmottaker for hvert alternativ
 
 (5) Departementet kan i forskrift gi adgang til å utpeke andre foretak enn dem som er nevnt i første ledd som depotmottaker, samt gi adgang til å utpeke depotmottaker som er etablert utenfor EØS.
 
-> Endret ved [lov 15 mars 2019 nr. 6](lov/2019-03-15-6) (ikr. 1 jan 2020 iflg. [res. 6 des 2019 nr. 1656](forskrift/2019-12-06-1656)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
+> Endret ved [lover 15 mars 2019 nr. 6](lov/2019-03-15-6) (ikr. 1 jan 2020 iflg. [res. 6 des 2019 nr. 1656](forskrift/2019-12-06-1656)), [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ### § 5-3. Depotmottakerens oppgaver
 
@@ -597,7 +597,7 @@ Departementet kan i forskrift gi nærmere regler om markedsføring av alternativ
 
 ### § 6-6 a. Markedssondering
 
-(1) En forvalter kan foreta markedssondering etter de regler som følger av denne paragraf og § 6-7, uten at fondet er meldt for markedsføring etter [§ 6-1](lov/2014-06-20-28/§6-1) eller [§ 6-2](lov/2014-06-20-28/§6-2). Forvalter kan benytte verdipapirforetak, tilknyttede agenter av verdipapirforetak, kredittinstitusjoner, forvaltningsselskaper eller andre forvaltere av alternative investeringsfond til å utføre markedssonderinger. Kravene til markedssondering gjelder tilsvarende for disse foretakene.
+(1) En forvalter kan foreta markedssondering etter de regler som følger av denne paragraf og [§ 6-7](lov/2014-06-20-28/§6-7), uten at fondet er meldt for markedsføring etter [§ 6-1](lov/2014-06-20-28/§6-1) eller [§ 6-2](lov/2014-06-20-28/§6-2). Forvalter kan benytte verdipapirforetak, tilknyttede agenter av verdipapirforetak, kredittinstitusjoner, forvaltningsselskaper eller andre forvaltere av alternative investeringsfond til å utføre markedssonderinger. Kravene til markedssondering gjelder tilsvarende for disse foretakene.
 
 (2) Informasjon som benyttes ved markedssonderingen, skal ikke
 
@@ -613,7 +613,7 @@ Departementet kan i forskrift gi nærmere regler om markedsføring av alternativ
 
 (6) Markedssonderingen skal dokumenteres på en slik måte at Finanstilsynet kan kontrollere at reglene om markedssondering er fulgt.
 
-(7) Dersom et alternativt investeringsfond tidligere har vært markedsført i en annen EØS-stat etter [§ 6-2](lov/2014-06-20-28/§6-2), kan en forvalter ikke utføre markedssondering for det samme fondet eller fond med lignende investeringsstrategier i den aktuelle staten før 36 måneder etter at melding om opphør av markedsføring ble sendt etter § 6-9 annet ledd.
+(7) Dersom et alternativt investeringsfond tidligere har vært markedsført i en annen EØS-stat etter [§ 6-2](lov/2014-06-20-28/§6-2), kan en forvalter ikke utføre markedssondering for det samme fondet eller fond med lignende investeringsstrategier i den aktuelle staten før 36 måneder etter at melding om opphør av markedsføring ble sendt etter [§ 6-9](lov/2014-06-20-28/§6-9) annet ledd.
 
 (8) Forvaltere etablert i tredjeland kan ikke foreta markedssondering i Norge. Det kan heller ikke foretas markedssondering i Norge av et fond som enten er etablert eller planlegges etablert i et tredjeland, eller av norske tilføringsfond til slike fond.
 
@@ -631,7 +631,7 @@ Departementet kan i forskrift gi nærmere regler om markedsføring av alternativ
 
 (1) Ved opphør av markedsføring av et alternativt investeringsfond etablert i EØS som forvaltes av forvalter etablert i annen EØS-stat, skal det fremsettes individuelt tilbud om vederlagsfri innløsning eller gjenkjøp av andeler til alle investorer i Norge med kjent identitet, enten direkte eller gjennom tredjeparter. Dette gjelder ikke for alternative investeringsfond som ikke gir andelseierne innløsningsrett og europeiske langsiktige investeringsfond. Tilbudet må være fremsatt og offentlig tilgjengelig i minimum 30 virkedager. Informasjon om avvikling av markedsføringen må gjøres kjent på egnet måte, herunder ved bruk av elektronisk kommunikasjon.
 
-(2) Direkte og indirekte tilbud om investering i fondet skal opphøre senest på tidspunktet for Finanstilsynets oversendelse av melding som nevnt i § 6-7 annet ledd. Avtaler med tredjeparter om distribusjon av fondsandeler skal være endret eller terminert senest på samme tidspunkt.
+(2) Direkte og indirekte tilbud om investering i fondet skal opphøre senest på tidspunktet for Finanstilsynets oversendelse av melding som nevnt i [§ 6-7](lov/2014-06-20-28/§6-7) annet ledd. Avtaler med tredjeparter om distribusjon av fondsandeler skal være endret eller terminert senest på samme tidspunkt.
 
 (3) Gjenværende investorer i fondet skal motta informasjon som nevnt i lovens [kapittel 4](lov/2014-06-20-28/kap4) med forskrifter.
 
@@ -808,7 +808,7 @@ Finanstilsynet fører tilsyn med overholdelse av denne lovs bestemmelser etter r
 
 ### § 9-4. Endring, tilbakekall og bortfall av tillatelse
 
-(1) Forvalterens tillatelse til å drive virksomhet faller bort hvis forvalteren kommer under konkurs- eller offentlig akkordforhandling.
+(1) Forvalterens tillatelse til å drive virksomhet faller bort hvis forvalteren kommer under konkurs- eller rekonstruksjonsforhandling.
 
 (2) Finanstilsynet kan helt eller delvis endre, sette nye vilkår for eller tilbakekalle tillatelsen til forvalteren, dersom forvalteren:
 
@@ -824,7 +824,7 @@ Finanstilsynet fører tilsyn med overholdelse av denne lovs bestemmelser etter r
 
 (4) Dersom tillatelsen til en forvalter som driver virksomhet i en annen EØS-stat, bortfaller eller blir kalt tilbake, skal Finanstilsynet underrette tilsynsmyndighetene i vertsstaten.
 
-> Endret ved [lover 21 juni 2019 nr. 41](lov/2019-06-21-41) (ikr. 21 juli 2019 iflg. [res. 21 juni 2019 nr. 802](forskrift/2019-06-21-802)), [20 des 2024 nr. 93](lov/2024-12-20-93) (i kraft 1 jan 2025 iflg. [res. 20 des 2024 nr. 3303](forskrift/2024-12-20-3303)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved [lover 21 juni 2019 nr. 41](lov/2019-06-21-41) (ikr. 21 juli 2019 iflg. [res. 21 juni 2019 nr. 802](forskrift/2019-06-21-802)), [20 des 2024 nr. 93](lov/2024-12-20-93) (i kraft 1 jan 2025 iflg. [res. 20 des 2024 nr. 3303](forskrift/2024-12-20-3303)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 9-4 a. Oppnevning av administrator
 
@@ -870,7 +870,7 @@ Finanstilsynet fører tilsyn med overholdelse av denne lovs bestemmelser etter r
 
 (4) Fysiske personer kan bare ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser.
 
-(5) Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, har begått en overtredelse som nevnt i første eller andre ledd.
+(5) Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, forsettlig eller uaktsomt har begått en overtredelse som nevnt i første eller annet ledd.
 
 (6) For foretak kan det fastsettes overtredelsesgebyr på inntil 42 millioner kroner eller inntil 10 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap. For et morforetak eller et datterforetak av et morforetak som skal utarbeide konsernregnskap etter direktiv [2013/34/EU](eu/32013l0034), er det den totale årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver etter siste tilgjengelige konsoliderte årsregnskap godkjent av ledelsen i det overordnede morforetaket, som skal regnes som samlet årsomsetning etter første punktum.
 
@@ -882,7 +882,7 @@ Finanstilsynet fører tilsyn med overholdelse av denne lovs bestemmelser etter r
 
 (10) Departementet kan fastsette forskrift om renter ved forsinket betaling av overtredelsesgebyr.
 
-> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)), endret ved lover [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), gjelder første ledd bokstav d), [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), gjelder første ledd bokstav e), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](forskrift/2024-06-25-1214), gjelder første ledd ny bokstav g), [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](forskrift/2024-08-09-1913)), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 april 2025 iflg. [res. 21 mars 2025 nr. 481](forskrift/2025-03-21-481), gjelder første ledd bokstav f). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
+> Tilføyd ved lov [18 juni 2021 nr. 101](lov/2021-06-18-101) (ikr. 1 aug 2021 iflg. [res. 18 juni 2021 nr. 1985](forskrift/2021-06-18-1985)), endret ved lover [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), gjelder første ledd bokstav d), [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), gjelder første ledd bokstav e), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](forskrift/2024-06-25-1214), gjelder første ledd ny bokstav g), [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](forskrift/2024-08-09-1913)), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 april 2025 iflg. [res. 21 mars 2025 nr. 481](forskrift/2025-03-21-481), gjelder første ledd bokstav f), [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 9-7. Momenter ved ileggelse av overtredelsesgebyr
 
