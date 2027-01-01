@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2022-01-01"
-last_change_in_force: "2026-10-02"
+last_change_in_force: "2027-01-01"
 last_updated: "2024-01-16"
-xml_hash: "d8e72accb57c0de84a91d976e8beac2ab7f9bc59894d54b66efbd564bd265248"
+xml_hash: "051da2f4a92f702bcb9b41537572899d6fe157c8987febb1386622210d942a45"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -701,6 +701,7 @@ Det er forbudt å fiske fisk mindre enn:
 |  |  | a. | Nord for 62° N |  | 11 cm |
 |  |  | b. | I fiskerisonen ved Jan Mayen |  | 12 cm |
 |  | 11. | Lomre |  |  | 25 cm |
+|  | 11a. | Lyr |  |  | 45 cm |
 |  | 12. | Lysing |  |  | 30 cm |
 |  | 13. | Makrell |  |  | 30 cm |
 |  | 14. | Makrellstørje |  |  | 115 cm og 30 kg |
@@ -745,7 +746,7 @@ Det er forbudt å fiske fisk mindre enn:
 |  |  | a. | Gulål |  | 40 cm |
 |  |  | b. | Blankål |  | 37 cm |
 
-> Endret ved forskrifter [1 mars 2022 nr. 321](forskrift/2022-03-01-321), [24 mai 2023 nr. 726](forskrift/2023-05-24-726) (i kraft 1 juni 2023), [21 des 2023 nr. 2288](forskrift/2023-12-21-2288) (i kraft 1 jan 2024), [12 juni 2025 nr. 1040](forskrift/2025-06-12-1040). **Endres** ved forskrift [21 des 2026 nr. 3142](forskrift/2026-12-21-3142) (i kraft 1 jan 2027).
+> Endret ved forskrifter [1 mars 2022 nr. 321](forskrift/2022-03-01-321), [24 mai 2023 nr. 726](forskrift/2023-05-24-726) (i kraft 1 juni 2023), [21 des 2023 nr. 2288](forskrift/2023-12-21-2288) (i kraft 1 jan 2024), [12 juni 2025 nr. 1040](forskrift/2025-06-12-1040), [21 des 2026 nr. 3142](forskrift/2026-12-21-3142) (i kraft 1 jan 2027).
 
 ### § 48. Unntak fra minstemålbestemmelsene
 
