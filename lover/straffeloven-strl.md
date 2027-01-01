@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2015-10-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-01-12"
-xml_hash: "1a4b67f84d6f90646646318bc4bc16f32c81f2d5c22c23f4e9e4617c287472a8"
+xml_hash: "4cb940e3b2e77025a1df19b8682d13efd031b72360b68a8724e53f2365175434"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -46,7 +46,7 @@ Er fullbyrdingen av en reaksjon begynt, tas det ikke hensyn til at adgangen til 
 
 Ved domfellelse etter gjenåpning anvendes samme lovgivning som ved den opprinnelige avgjørelsen.
 
-> Endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3), [7 mars 2008 nr. 4](lov/2008-03-07-4), [19 juni 2015 nr. 65](lov/2015-06-19-65).
+> Endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), [7 mars 2008 nr. 4](lov/2008-03-07-4), [19 juni 2015 nr. 65](lov/2015-06-19-65).
 
 ### § 4. Straffelovgivningens anvendelse på handlinger i Norge og på norske jurisdiksjonsområder mv.
 
@@ -792,7 +792,7 @@ Kongen kan gi forskrift om at [helse- og omsorgstjenesteloven kapittel 9](lov/20
 
 Kongen gir forskrift med nærmere bestemmelser om gjennomføringen av tvungen omsorg, herunder bestemmelser om hvilke vedtak som kan overprøves etter reglene i [tvisteloven kapittel 36](lov/2005-06-17-90/kap36).
 
-> Endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3), [24 juni 2011 nr. 30](lov/2011-06-24-30) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1252](forskrift/2011-12-16-1252)).
+> Endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), [24 juni 2011 nr. 30](lov/2011-06-24-30) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1252](forskrift/2011-12-16-1252)).
 
 ### § 65. Opphør av reaksjonene
 
@@ -828,8 +828,6 @@ Ved verdiinndragning, jf. første ledd annet punktum, kan det bestemmes at formu
 
 ### § 68. Utvidet inndragning
 
-Med utvidet inndragning menes inndragning av utbytte fra straffbare handlinger uten at det påvises hvilken straffbar handling utbyttet stammer fra.
-
 Utvidet inndragning kan foretas når lovbryteren finnes skyldig i straffbar handling som etter sin art kan gi betydelig utbytte, og lovbryteren har foretatt
 
 1. en eller flere straffbare handlinger som samlet kan medføre straff av fengsel i 6 år eller mer,
@@ -840,7 +838,7 @@ Forhøyelse av strafferammen etter [§ 79](lov/2005-05-20-28/§79) bokstav b og 
 
 Ved vurderingen av om det skal foretas utvidet inndragning, skal det særlig legges vekt på sannsynligheten for at lovbryterens formue er ervervet ved straffbar virksomhet.
 
-Ved utvidet inndragning kan ett, flere eller samtlige av lovbryterens formuesgoder inndras hvis lovbryteren ikke sannsynliggjør at formuesgodene er ervervet på lovlig måte. I stedet for inndragning av formuesgodet kan hele eller deler av verdien av formuesgodet inndras. Ved slik verdiinndragning kan det bestemmes at formuesgodet hefter til sikkerhet for inndragningsbeløpet.
+Utvidet inndragning kan foretas uten at det påvises hvilken straffbar handling utbyttet stammer fra. Ett, flere eller samtlige av lovbryterens formuesgoder kan inndras hvis lovbryteren ikke sannsynliggjør at formuesgodene er ervervet på lovlig måte. I stedet for inndragning av formuesgodet kan hele eller deler av verdien av formuesgodet inndras. Ved slik verdiinndragning kan det bestemmes at formuesgodet hefter til sikkerhet for inndragningsbeløpet.
 
 Ved utvidet inndragning overfor lovbryteren kan også verdien av alle formuesgoder som tilhører lovbryterens nåværende eller tidligere ektefelle, inndras hvis ikke
 
@@ -850,11 +848,19 @@ Ved utvidet inndragning overfor lovbryteren kan også verdien av alle formuesgod
 
 Når to personer bor fast sammen under ekteskapsliknende forhold, likestilles det med ekteskap.
 
-> Endret ved lover [19 juni 2009 nr. 74](lov/2009-06-19-74), [8 april 2022 nr. 22](lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](forskrift/2022-04-08-547)). **Endres** ved lov [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
+> Endret ved lover [19 juni 2009 nr. 74](lov/2009-06-19-74), [8 april 2022 nr. 22](lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](forskrift/2022-04-08-547)), [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
 
 ### § 68 a. Selvstendig inndragning
 
-> **Tilføyes** ved lov [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
+Formuesgode som mest sannsynlig stammer fra lovbrudd, kan inndras uten at det er påvist et bestemt lovbrudd (selvstendig inndragning). Selvstendig inndragning skal ikke foretas i den utstrekning det vil være uforholdsmessig ut fra konsekvensene for eieren av formuesgodet og eventuelle andre berørte og omstendighetene for øvrig.
+
+Hvis inndragning av formuesgodet vil være uforholdsmessig eller andre særlige grunner taler for det, kan i stedet hele eller deler av formuesgodets verdi inndras. Ved slik verdiinndragning kan det bestemmes at formuesgodet hefter til sikkerhet for inndragningsbeløpet.
+
+Selvstendig inndragning kan foretas av formuesgode som befinner seg i Norge. Inndragning kan også foretas av formuesgode som befinner seg utenfor Norge, dersom saken har tilstrekkelig tilknytning til Norge.
+
+Reglene i denne paragrafen kommer til anvendelse uavhengig av når formuesgodet er ervervet.
+
+> Tilføyd ved lov [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
 
 ### § 69. Inndragning av produktet av, gjenstanden for og redskapet til en straffbar handling
 
@@ -894,7 +900,7 @@ Inndragning etter [§ 70](lov/2005-05-20-28/§70) foretas overfor den som besitt
 
 ### § 72. Forholdet til erververe
 
-Er utbytte, jf. [§ 67](lov/2005-05-20-28/§67), eller ting som nevnt i [§ 69](lov/2005-05-20-28/§69), etter handlingstidspunktet overdratt fra noen som det kan foretas inndragning overfor, kan det overdratte eller verdien av det inndras overfor mottakeren dersom overdragelsen har skjedd som gave eller mottakeren forstod eller burde ha forstått sammenhengen mellom det overdratte og en straffbar handling.
+Er utbytte, jf. [§ 67](lov/2005-05-20-28/§67), eller ting som nevnt i [§ 69](lov/2005-05-20-28/§69), etter handlingstidspunktet overdratt fra noen som det kan foretas inndragning overfor, kan det overdratte eller verdien av det inndras overfor mottakeren dersom overdragelsen har skjedd som gave eller mottakeren mest sannsynlig forsto eller burde ha forstått sammenhengen mellom det overdratte og en straffbar handling.
 
 Kan det foretas utvidet inndragning etter [§ 68](lov/2005-05-20-28/§68), og lovbryteren har overdratt et formuesgode til en av sine nærmeste, kan formuesgodet eller verdien av det inndras overfor mottakeren hvis påtalemyndigheten sannsynliggjør at det er ervervet ved at lovbryteren har begått et lovbrudd. Dette gjelder likevel ikke for formuesgoder som ble overdratt mer enn 5 år før den handling som danner grunnlag for inndragningen, ble begått, eller formuesgoder som er mottatt til vanlig underhold fra en som plikter å yte slikt underhold.
 
@@ -908,19 +914,20 @@ Annet ledd gjelder tilsvarende ved overdragelse til et foretak dersom lovbrytere
 
 Tilsvarende gjelder for rettighet som etter handlingstidspunktet er stiftet i tingen av noen som det kan foretas inndragning overfor når rettigheten ikke er stiftet ved utleggspant, arrest eller legalpant.
 
-> Endret ved lov [8 april 2022 nr. 22](lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](forskrift/2022-04-08-547)). **Endres** ved lov [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
+> Endret ved lover [8 april 2022 nr. 22](lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](forskrift/2022-04-08-547)), [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
 
 ### § 73. Forholdet til rettighetshavere
 
 En rettighet som er rettsgyldig sikret i et formuesgode som inndras, kan helt eller delvis besluttes bortfalt overfor en rettighetshaver
 
 1. som selv har foretatt den straffbare handlingen,
-2. som lovbryteren har handlet på vegne av, eller
-3. som da rettigheten ble rettsgyldig sikret på annen måte enn ved utleggspant, arrest eller legalpant, forsto eller burde ha forstått at tingen skulle brukes ved en straffbar handling, eller at den kunne inndras.
+2. som lovbryteren har handlet på vegne av,
+3. som da rettigheten ble rettsgyldig sikret på annen måte enn ved utleggspant, arrest eller legalpant, forsto eller burde ha forstått at tingen skulle brukes ved en straffbar handling, eller
+4. som da rettigheten ble rettsgyldig sikret på annen måte enn ved utleggspant, arrest eller legalpant, mest sannsynlig forsto eller burde ha forstått at tingen kunne inndras.
 
 [§ 67](lov/2005-05-20-28/§67) første ledd tredje punktum gjelder tilsvarende.
 
-> **Endres** ved lov [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
+> Endret ved lov [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
 
 ### § 74. Fellesregler om inndragning av utbytte og ting som ikke tilhører lovbryteren
 
@@ -932,7 +939,9 @@ Har verken lovbryteren eller besitteren kjent oppholdssted i Norge, kan tingrett
 
 Disse regler gjelder tilsvarende ved inndragning av rettigheter etter [§ 72](lov/2005-05-20-28/§72) femte ledd og [§ 73](lov/2005-05-20-28/§73).
 
-> Endret ved lover [19 juni 2009 nr. 74](lov/2009-06-19-74), [8 april 2022 nr. 22](lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](forskrift/2022-04-08-547)). **Endres** ved lov [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
+Sak om selvstendig inndragning etter [§ 68 a](lov/2005-05-20-28/§68a) reises etter reglene i [straffeprosessloven kapittel 28](lov/1981-05-22-25/kap28).
+
+> Endret ved lover [19 juni 2009 nr. 74](lov/2009-06-19-74), [8 april 2022 nr. 22](lov/2022-04-08-22) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 547](forskrift/2022-04-08-547)), [18 des 2026 nr. 89](lov/2026-12-18-89) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2983](forskrift/2026-12-18-2983)).
 
 ### § 75. Hvem inndragning kan skje til fordel for
 
@@ -1122,11 +1131,11 @@ Fristen for foreldelse av straffansvaret for foretak beregnes ut fra strafferamm
 
 Avbrytes fristen overfor noen som har handlet på vegne av et foretak, gjelder avbrytelsen også overfor foretaket.
 
-### § 90. Suspensjon av foreldelse under konkurs og gjeldsforhandling
+### § 90. Suspensjon av foreldelse under konkurs og rekonstruksjonsforhandling
 
-Foreldelsesfristen for overtredelse av [§§ 392](lov/2005-05-20-28/§392) til [394](lov/2005-05-20-28/§394) og kapittel [31](lov/2005-05-20-28/§31) om kreditorvern løper ikke under konkurs eller gjeldsforhandling etter loven. Fristen kan likevel ikke forlenges med mer enn 5 år etter denne paragraf.
+Foreldelsesfristen for overtredelse av [§§ 392](lov/2005-05-20-28/§392) til [394](lov/2005-05-20-28/§394) og kapittel [31](lov/2005-05-20-28/§31) om kreditorvern løper ikke under konkurs eller rekonstruksjonsforhandling etter loven. Fristen kan likevel ikke forlenges med mer enn 5 år etter denne paragraf.
 
-> Endret ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [19 juni 2009 nr. 74](lov/2009-06-19-74), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 91. Straffansvar som ikke foreldes
 
@@ -1138,9 +1147,9 @@ Har noen i samme handling begått flere lovbrudd hvorav ett ikke foreldes etter 
 
 ### § 92. Foreldelsesfristen for inndragningsansvar
 
-For foreldelse av inndragningsansvar gjelder foreldelsesfristene i [§ 86](lov/2005-05-20-28/§86), men fristen skal ikke være kortere enn 5 år. For inndragning etter [§§ 67](lov/2005-05-20-28/§67) og [68](lov/2005-05-20-28/§68) skal fristen ikke være kortere enn 10 år.
+For foreldelse av inndragningsansvar gjelder foreldelsesfristene i [§ 86](lov/2005-05-20-28/§86), men fristen skal ikke være kortere enn 5 år. For inndragning etter [§§ 67](lov/2005-05-20-28/§67) og [68](lov/2005-05-20-28/§68) skal fristen ikke være kortere enn 10 år. For selvstendig inndragning etter [§ 68 a](lov/2005-05-20-28/§68a) gjelder det ingen foreldelsesfrist.
 
-> **Endres** ved lov [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
+> Endret ved lov [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
 
 ### § 93. Foreldelsesfristen for idømt frihetsstraff, samfunnsstraff og ungdomsstraff
 
@@ -1212,9 +1221,11 @@ Foreldelse av inndragningen er uten betydning for utleggspant eller annen sikker
 
 Straffansvar faller bort ved den skyldiges død.
 
-Inndragningsansvar faller bort ved den ansvarliges død. Gjelder det inndragning av utbytte, herunder inndragning etter [§ 68](lov/2005-05-20-28/§68) og [§ 72](lov/2005-05-20-28/§72) annet ledd, kan sak likevel fremmes, og ilagt inndragning kan fullbyrdes dersom det blir besluttet ved kjennelse av den retten som har pådømt saken i første instans, eller av den tingrett som saken hører under etter [straffeprosessloven § 12](lov/1981-05-22-25/§12) når inndragningen er vedtatt ved forelegg. Retten kan beslutte inndragning av et beløp istedenfor en ting.
+Sak om inndragning av utbytte, herunder inndragning etter [§ 68](lov/2005-05-20-28/§68) og [§ 72 annet ledd](lov/2005-05-20-28/§72/ledd/2), kan fremmes selv om den ansvarlige er død. For øvrig faller inndragningsansvar bort ved den ansvarliges død.
 
-> **Endres** ved lov [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
+Ilagt inndragning av utbytte kan fullbyrdes etter den ansvarliges død, dersom det blir besluttet ved kjennelse av den retten som har pådømt saken i første instans, eller av den tingrett som saken hører under etter [straffeprosessloven § 12](lov/1981-05-22-25/§12) når inndragningen er vedtatt ved forelegg. Retten kan beslutte inndragning av et beløp istedenfor en ting.
+
+> Endret ved lov [12 juni 2026 nr. 28](lov/2026-06-12-28) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2980](forskrift/2026-12-18-2980)).
 
 ## Annen del. De straffbare handlingene
 
@@ -2653,7 +2664,7 @@ Den som alvorlig eller gjentatte ganger unndrar en mindreårig eller holder denn
 
 Grov omsorgsunndragelse straffes med fengsel inntil 6 år. Ved avgjørelsen av om omsorgsunndragelsen er grov skal det særlig legges vekt på hvilken belastning den har påført barnet.
 
-> Tilføyd ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74), endret ved lover [11 mai 2012 nr. 26](lov/2012-05-11-26), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endret ved lov [5 apr 2013 nr. 12](lov/2013-04-05-12), [18 des 2015 nr. 126](lov/2015-12-18-126) (ikr. 1 jan 2016 iflg. [res. 18 des 2015 nr. 1625](forskrift/2015-12-18-1625)), [18 juni 2021 nr. 97](lov/2021-06-18-97) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](forskrift/2022-10-14-1739)), [22 des 2025 nr. 115](lov/2025-12-22-115) (i kraft 15 april 2026 iflg. [res. 23 jan 2026 nr. 68](forskrift/2026-01-23-68)).
+> Tilføyd ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74), endret ved lover [11 mai 2012 nr. 26](lov/2012-05-11-26), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endret ved lov [5 apr 2013 nr. 12](lov/2013-04-05-12)), [18 des 2015 nr. 126](lov/2015-12-18-126) (ikr. 1 jan 2016 iflg. [res. 18 des 2015 nr. 1625](forskrift/2015-12-18-1625)), [18 juni 2021 nr. 97](lov/2021-06-18-97) (i kraft 1 jan 2023 iflg. [res. 14 okt 2022 nr. 1739](forskrift/2022-10-14-1739)), [22 des 2025 nr. 115](lov/2025-12-22-115) (i kraft 15 april 2026 iflg. [res. 23 jan 2026 nr. 68](forskrift/2026-01-23-68)).
 
 ### § 262. Brudd på ekteskapsloven mv.
 
@@ -3896,25 +3907,25 @@ Grovt uaktsom formuesforringelse straffes med bot eller fengsel inntil 2 år.
 
 > Tilføyd ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74).
 
-### § 407. Unnlatelse av å begjære gjeldsforhandling eller oppbud
+### § 407. Unnlatelse av å begjære rekonstruksjonsforhandling eller oppbud
 
-Med bot eller fengsel inntil 2 år straffes en insolvent skyldner som forsettlig eller grovt uaktsomt unnlater å begjære åpning av gjeldsforhandling etter konkursloven eller konkurs, dersom
+Med bot eller fengsel inntil 2 år straffes en insolvent skyldner som forsettlig eller grovt uaktsomt unnlater å begjære åpning av rekonstruksjonsforhandling etter konkursloven eller konkurs, dersom
 
 1. unnlatelsen medfører at en disposisjon eller et utlegg ikke kan omstøtes, og dette forringer fordringshavernes dekningsutsikt betydelig, eller
 2. skyldnerens næringsvirksomhet klart går med tap, og skyldneren må innse at han ikke vil kunne gi fordringshaverne oppgjør innen rimelig tid.
 
-Unnlatelse av å begjære gjeldsforhandling eller konkurs er likevel straffri dersom skyldneren har opptrådt i forståelse med fordringshavere som representerer en vesentlig del av fordringsmassen med hensyn til beløp og antall.
+Unnlatelse av å begjære rekonstruksjonsforhandling eller konkurs er likevel straffri dersom skyldneren har opptrådt i forståelse med fordringshavere som representerer en vesentlig del av fordringsmassen med hensyn til beløp og antall.
 
-> Tilføyd ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Tilføyd ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74), endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 408. Boforringelse under fellesforfølgning
 
-Med bot eller fengsel inntil 2 år straffes en skyldner som under konkurs eller gjeldsforhandling etter loven
+Med bot eller fengsel inntil 2 år straffes en skyldner som under konkurs eller rekonstruksjonsforhandling etter loven
 
 1. opptrer på en måte som er egnet til å hindre at et formuesgode tjener til dekning eller utnyttelse for fordringshaverne, eller
 2. uriktig oppgir eller vedkjenner seg forpliktelser.
 
-> Tilføyd ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Tilføyd ved lov [19 juni 2009 nr. 74](lov/2009-06-19-74), endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 409. Grov boforringelse under fellesforfølgning
 
@@ -3940,10 +3951,10 @@ Loven trer i kraft 1. oktober 2015. Fra samme tid oppheves [straffeloven 22. mai
 
 [Kapittel](lov/2005-05-20-28/kap16) 16 kan settes i kraft fra den tid Kongen bestemmer.[^1] Fra samme tid som [kapittel 16](lov/2005-05-20-28/kap16) settes i kraft, gjelder første del i straffeloven 2005 for bestemmelsene i [kapittel 16](lov/2005-05-20-28/kap16). Alminnelig del i straffeloven 1902 gjelder ikke for [kapittel 16](lov/2005-05-20-28/kap16). Fra den tid [kapittel 16](lov/2005-05-20-28/kap16) tar til å gjelde,[^1] gjøres følgende endringer i andre lover: – – –
 
-> Endret ved lover [7 mars 2008 nr. 4](lov/2008-03-07-4), tidligere § 101, [19 juni 2009 nr. 74](lov/2009-06-19-74), tidligere § 401, [19 juni 2015 nr. 65](lov/2015-06-19-65).
+> Endret ved lover [7 mars 2008 nr. 4](lov/2008-03-07-4) (tidligere § 101), [19 juni 2009 nr. 74](lov/2009-06-19-74) (tidligere § 401), [19 juni 2015 nr. 65](lov/2015-06-19-65).
 
 1 Fra 7 mars 2008 iflg. [res. 7 mars 2008 nr. 225](forskrift/2008-03-07-225).
 
 ### § 412. (Opphevet)
 
-> Endret ved lover [7 mars 2008 nr. 4](lov/2008-03-07-4), tidligere § 102, [19 juni 2009 nr. 74](lov/2009-06-19-74), tidligere § 402, [7 mai 2010 nr. 15](lov/2010-05-07-15) (ikr. 11 juni 2010 iflg. [res. 7 mai 2010 nr. 653](forskrift/2010-05-07-653)), [16 sep 2011 nr. 41](lov/2011-09-16-41) (ikr. 1 jan 2012 iflg. [res. 16 sep 2011 nr. 949](forskrift/2011-09-16-949)), opphevet ved lov [19 juni 2015 nr. 65](lov/2015-06-19-65).
+> Endret ved lover [7 mars 2008 nr. 4](lov/2008-03-07-4) (tidligere § 102), [19 juni 2009 nr. 74](lov/2009-06-19-74) (tidligere § 402), [7 mai 2010 nr. 15](lov/2010-05-07-15) (ikr. 11 juni 2010 iflg. [res. 7 mai 2010 nr. 653](forskrift/2010-05-07-653)), [16 sep 2011 nr. 41](lov/2011-09-16-41) (ikr. 1 jan 2012 iflg. [res. 16 sep 2011 nr. 949](forskrift/2011-09-16-949)), opphevet ved lov [19 juni 2015 nr. 65](lov/2015-06-19-65).
