@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Kultur- og likestillingsdepartementet"
 date_in_force: "1988-01-01"
-last_change_in_force: "2022-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-26"
-xml_hash: "8f4ede336de6c5219387b39535d77ea2fea73646c209746638c946dee276a899"
+xml_hash: "ed8ca6aa25f72d2415efb08d9dac6efa401193906fd3140880f2041fae6bb870"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-01T12:17:33.824154+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -56,11 +56,9 @@ Departementet kan i forskrift gjere unntak frå kravet om løyve.
 
 Den som driv framsyning av film og videogram i næring, skal betale ei avgift til staten på 2,5 % av bruttoomsetninga. Dei avgiftspliktige skal føre særskild rekneskap for slik framsyning.
 
-Den som driv omsetning av film og videogram i næring, skal betale ei avgift til staten per videogram. Stortinget fastset satsane.
-
 Departementet fastset i forskrift nærmare retningsliner om avgiftsgrunnlag, utrekning og innkrevjing av avgifter, bruken av midlane og kan gjere unntak frå kravet om avgift.
 
-> Endra med lover [28 mai 1998 nr. 33](lov/1998-05-28-33) (ikr. 1 jan 2000 iflg. [res. 17 des 1999 nr. 1343](forskrift/1999-12-17-1343)), [18 des 2015 nr. 129](lov/2015-12-18-129) (ikr. 1 jan 2016), [22 des 2021 nr. 168](lov/2021-12-22-168) (ikr. 1 jan 2022). **Vert endra** ved lov [28 feb 2025 nr. 2](lov/2025-02-28-2) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2510](forskrift/2026-11-27-2510)).
+> Endra med lover [28 mai 1998 nr. 33](lov/1998-05-28-33) (ikr. 1 jan 2000 iflg. [res. 17 des 1999 nr. 1343](forskrift/1999-12-17-1343)), [18 des 2015 nr. 129](lov/2015-12-18-129) (ikr. 1 jan 2016), [22 des 2021 nr. 168](lov/2021-12-22-168) (ikr. 1 jan 2022), [28 feb 2025 nr. 2](lov/2025-02-28-2) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2510](forskrift/2026-11-27-2510)).
 
 ## Kapittel III. (Oppheva)
 
