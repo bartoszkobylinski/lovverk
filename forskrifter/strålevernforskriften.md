@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-08-10"
-xml_hash: "35b81ec2bdd410d4ee45997ec216503d70632677277df478b0b94dffd2473fc9"
+xml_hash: "2b945f59154071464510de66f7fd9247fb1fe2a0eb6ae241e5369d5de2d74651"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -750,9 +750,9 @@ Direktoratet for strålevern og atomsikkerhet velger selv hvem av virksomhetens 
 
 Direktoratet for strålevern og atomsikkerhet skal gi virksomheten skriftlig rapport etter tilsynet.
 
-Direktoratet for strålevern og atomsikkerhets tilsynsmyndighet for solarier, herunder myndighet til å treffe nødvendige enkeltvedtak, delegeres til kommunene, jf. [lov 12. mai 2000 nr. 36](lov/2000-05-12-36) om strålevern [§ 18](lov/2000-05-12-36/§18).
+Direktoratet for strålevern og atomsikkerhets tilsynsmyndighet for solarier, herunder myndighet til å treffe nødvendige enkeltvedtak, tildeles kommunene, jf. [lov 12. mai 2000 nr. 36 om strålevern § 18](lov/2000-05-12-36/§18). Kommunene skal føre tilsyn med solarier så ofte som behovet tilsier. Kommunene kan kreve en årlig tilsynsavgift fra solarievirksomheter på 0,04 ganger folketrygdens grunnbeløp (G).
 
-> Endret ved [forskrifter 15 sep 2017 nr. 1396](forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](forskrift/2018-12-20-2067) (i kraft 1 jan 2019). **Endres** ved forskrift [14 des 2026 nr. 2797](forskrift/2026-12-14-2797) (i kraft 1 jan 2027).
+> Endret ved forskrifter [15 sep 2017 nr. 1396](forskrift/2017-09-15-1396), [20 des 2018 nr. 2067](forskrift/2018-12-20-2067) (i kraft 1 jan 2019), [14 des 2026 nr. 2797](forskrift/2026-12-14-2797) (i kraft 1 jan 2027).
 
 ### § 60a. Overtredelsesgebyr
 
