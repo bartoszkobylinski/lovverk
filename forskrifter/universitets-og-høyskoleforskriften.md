@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2024-08-01"
-last_change_in_force: "2026-08-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2025-12-03"
-xml_hash: "0bfa8e8f0dea48b6fd400b2ff7d705f7fb8877bb734d735b18658c6b8cee713c"
+xml_hash: "c981a9de825683407e3333a7525ca99550338b37105c6b46f7d2799aa8f4579a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -406,11 +406,12 @@ Bachelorgrad har normert studietid tre år, 180 studiepoeng. Dette er den ordin�
 Utvidet bachelorgrad har normert studietid fire år, 240 studiepoeng, og kan bare gis på disse fagområdene:
 
 1. utøvende og skapende musikk
-2. nautikk.
+2. nautikk
+3. militære ingeniørfag og ledelse.
 
 I en bachelorgrad skal det inngå enten fordypning i emne eller emnegruppe på minst 80 studiepoeng innenfor et fagområde, eller helhetlig yrkes- eller profesjonsrettet utdanning på minst 120 studiepoeng.
 
-> Tilføyd ved forskrift [4 juli 2025 nr. 1452](forskrift/2025-07-04-1452) (i kraft 1 aug 2025). **Endres** ved forskrift [13 des 2026 nr. 2854](forskrift/2026-12-13-2854) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [4 juli 2025 nr. 1452](forskrift/2025-07-04-1452) (i kraft 1 aug 2025), endret ved forskrift [13 des 2026 nr. 2854](forskrift/2026-12-13-2854) (i kraft 1 jan 2027).
 
 ### § 2-6. Mastergrad
 
@@ -1041,11 +1042,13 @@ Universiteter og høyskoler skal gjøre skikkethetsvurdering etter [universitets
 38. utdanning i skolefritidspedagogikk
 39. helse- og treningsfysiologiutdanning
 40. utdanning i fritidspedagogikk
-41. utdanninger ved Høgskolen for kriminalomsorg.
+41. utdanninger ved Høgskolen for kriminalomsorg
+42. Utdanning i læring og psykologi
+43. Arbeids- og velferdsfagutdanning.
 
 Institusjonene skal også gjøre skikkethetsvurderinger i master- og videreutdanninger som fører til en spesialisering, og som bygger på én eller flere av utdanningene som er nevnt i første ledd.
 
-> Endret ved forskrifter [12 des 2025 nr. 2609](forskrift/2025-12-12-2609) (i kraft 1 jan 2026, endringene i nr. 39 og 40 gjelder for utdanninger som starter opp etter 1. august 2026), [19 juni 2026 nr. 1251](forskrift/2026-06-19-1251) (i kraft 1 aug 2026). **Endres** ved forskrift [13 des 2026 nr. 2854](forskrift/2026-12-13-2854) (i kraft 1 jan 2027).
+> Endret ved forskrifter [12 des 2025 nr. 2609](forskrift/2025-12-12-2609) (i kraft 1 jan 2026, endringene i nr. 39 og 40 gjelder for utdanninger som starter opp etter 1. august 2026), [19 juni 2026 nr. 1251](forskrift/2026-06-19-1251) (i kraft 1 aug 2026), [13 des 2026 nr. 2854](forskrift/2026-12-13-2854) (i kraft 1 jan 2027).
 
 ### § 7-2. Formålet med skikkethetsvurdering
 
@@ -1378,7 +1381,7 @@ Begrensningene i [§ 12-3](forskrift/2024-06-28-1392/§12-3) i studenters rett t
 
 ## Vedlegg I. Institusjonenes rett til å gi grader og yrkesutdanninger med beskyttet tittel
 
-> Vedlegg I tilføyd ved forskrift [4 juli 2025 nr. 1452](forskrift/2025-07-04-1452) (i kraft 1 aug 2025). **Endres** ved forskrift [13 des 2026 nr. 2854](forskrift/2026-12-13-2854) (i kraft 1 jan 2027).
+> Vedlegg I tilføyd ved forskrift [4 juli 2025 nr. 1452](forskrift/2025-07-04-1452) (i kraft 1 aug 2025), endret ved forskrift [13 des 2026 nr. 2854](forskrift/2026-12-13-2854) (i kraft 1 jan 2027).
 
 Universiteter og høyskoler har rett til å gi følgende grader og yrkesutdanninger med tilhørende beskyttet tittel, jf. § 2-13:
 
@@ -1446,10 +1449,13 @@ OsloMet – storbyuniversitetet kan tildele følgende grader som gir rett til ti
 4. master, erfaringsbasert
 5. master, integrert
 6. philosophiae doctor (ph.d.).
+7. doctor philosophiae (dr.philos).
 
 OsloMet – storbyuniversitetet kan gi følgende yrkesutdanninger:
 
 1. grunnskolelærerutdanningene for 1.–7. trinn og 5.–10. trinn, normert studietid 4 år.
+
+> Endret ved forskrift [13 des 2026 nr. 2854](forskrift/2026-12-13-2854) (i kraft 1 jan 2027).
 
 ### Universitetet i Agder
 
@@ -1714,11 +1720,11 @@ Forsvarets høgskole kan tildele følgende grader som gir rett til tilsvarende t
 
 1. høgskolekandidat
 2. bachelor
-3. bachelor, utvidet, i militære studier med fordypning i sjømilitær ledelse og navigasjon
+3. bachelor, utvidet, i militære studier med fordypning i sjømilitær ledelse og navigasjon, og i militære ingeniørfag og ledelse
 4. master
 5. master, erfaringsbasert.
 
-> Endret ved forskrift [19 juni 2026 nr. 1251](forskrift/2026-06-19-1251) (i kraft 1 aug 2026).
+> Endret ved forskrifter [19 juni 2026 nr. 1251](forskrift/2026-06-19-1251) (i kraft 1 aug 2026), [13 des 2026 nr. 2854](forskrift/2026-12-13-2854) (i kraft 1 jan 2027).
 
 ### Politihøgskolen
 
@@ -1777,6 +1783,9 @@ VID vitenskapelige høgskole kan tildele følgende grader som gir rett til tilsv
 3. master, erfaringsbasert
 4. candidata/candidatus theologiae (cand.theol.)
 5. philosophiae doctor (ph.d.).
+6. doctor philosophiae (dr.philos.).
+
+> Endret ved forskrift [13 des 2026 nr. 2854](forskrift/2026-12-13-2854) (i kraft 1 jan 2027).
 
 ### Akkrediterte høyskoler
 
@@ -1869,11 +1878,7 @@ Barratt Due musikkinstitutt kan tildele følgende grad som gir rett til tilsvare
 
 ### Ekko Digitale AS
 
-Ekko Digitale AS kan tildele følgende grad som gir rett til tilsvarende tittel:
-
-1. bachelor.
-
-> Tilføyd ved forskrift [12 des 2025 nr. 2609](forskrift/2025-12-12-2609) (i kraft 1 jan 2026).
+> Tilføyd ved forskrift [12 des 2025 nr. 2609](forskrift/2025-12-12-2609) (i kraft 1 jan 2026), opphevet ved forskrift [13 des 2026 nr. 2854](forskrift/2026-12-13-2854) (i kraft 1 jan 2027).
 
 ### Høgskulen for grøn utvikling
 
