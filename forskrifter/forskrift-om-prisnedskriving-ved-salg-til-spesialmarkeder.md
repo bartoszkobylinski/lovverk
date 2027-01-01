@@ -4,18 +4,18 @@ slug: "forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder"
 type: "forskrift"
 ref_id: "forskrift/2020-06-22-1400"
 title: "Forskrift om prisnedskriving ved salg til spesialmarkeder"
-short_title: "Forskrift om prisnedskriving ved salg til spesialmarkeder"
+short_title: null
 language: "no"
 ministry:
   - "Landbruks- og matdepartementet"
 date_in_force: "2021-01-01"
-last_change_in_force: "2026-06-22"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "6a1401267d9c1c733173d1e32957823ef4a56cf76c91505f6a95102376c173b0"
+xml_hash: "bd5652972377b88aabbc5bd45006d45711f63a56492d7215f6813b364a1072d9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -113,15 +113,15 @@ Forslaget til satser for melkeprodukter skal ha grunnlag i differansen mellom ma
 
 Forslaget til satser for kjøttprodukter skal ha grunnlag i differansen mellom markedsregulators veiledende industripris for varen og varens salgspris. Markedsregulator skal også vurdere behovet for satser ut fra markedssituasjonen, herunder prognosert reguleringslager.
 
-Frist for innsending av forslag etter første ledd er 25. august året før det kalenderåret satsene skal gjelde for.
+Frist for innsending av forslag etter første ledd er 15. mai året før det kalenderåret satsene skal gjelde for.
 
-Omsetningsrådet fastsetter satsene forskuddsvis en gang per år med grunnlag i satsene foreslått i henhold til første ledd. Satser for prisnedskriving ved salg til spesialmarkeder i perioden 1. januar 2026–31. desember 2026 skal være som følger:
+Omsetningsrådet fastsetter satsene forskuddsvis en gang per år med grunnlag i satsene foreslått i henhold til første ledd. Satser for prisnedskriving ved salg til spesialmarkeder i perioden 1. januar 2027–31. desember 2027 skal være som følger:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | Egg | kr | 3,00 | per kg |
 | Eggprodukter | kr | 0,00 | per kg |
-| Naturell yoghurt | kr | 5,50 | per kg |
+| Naturell yoghurt | kr | 0,00 | per kg |
 | Hvitost | kr | 33,00 | per kg |
 | Smør | kr | 0,00 | per kg |
 | Svin indrefilet | kr | 0,00 | per kg |
@@ -135,24 +135,24 @@ Omsetningsrådet fastsetter satsene forskuddsvis en gang per år med grunnlag i 
 | Lam lår u/bein | kr | 0,00 | per kg |
 | Lam bog m/bein | kr | 0,00 | per kg |
 | Lam bog u/bein | kr | 0,00 | per kg |
-| Sau grytekjøtt m/bein | kr | 35,00 | per kg |
-| Sau grytekjøtt u/bein | kr | 55,00 | per kg |
-| Sau indrefilet | kr | 85,00 | per kg |
-| Sau ytrefilet | kr | 75,00 | per kg |
-| Sau 25 % | kr | 40,00 | per kg |
+| Sau grytekjøtt m/bein | kr | 0,00 | per kg |
+| Sau grytekjøtt u/bein | kr | 0,00 | per kg |
+| Sau indrefilet | kr | 0,00 | per kg |
+| Sau ytrefilet | kr | 0,00 | per kg |
+| Sau 25 % | kr | 0,00 | per kg |
 | Storfe mørbrad | kr | 0,00 | per kg |
 | Storfe 5 % | kr | 0,00 | per kg |
 | Storfe 14 % | kr | 0,00 | per kg |
 
-> Endret ved forskrifter [25 sep 2020 nr. 3309](forskrift/2020-09-25-3309) (i kraft 1 jan 2021), [14 sep 2021 nr. 2937](forskrift/2021-09-14-2937) (i kraft 1 jan 2022), [6 des 2021 nr. 3416](forskrift/2021-12-06-3416) (i kraft 1 jan 2022), [21 sep 2022 nr. 1665](forskrift/2022-09-21-1665) (i kraft 1 jan 2023), [14 sep 2023 nr. 1920](forskrift/2023-09-14-1920) (i kraft 1 jan 2024), [19 sep 2024 nr. 2636](forskrift/2024-09-19-2636) (i kraft 1 jan 2025), [7 nov 2024 nr. 2700](forskrift/2024-11-07-2700) (i kraft 1 jan 2025), [18 sep 2025 nr. 2581](forskrift/2025-09-18-2581) (i kraft 1 jan 2026). **Endres** ved forskrifter [22 juni 2026 nr. 1391](forskrift/2026-06-22-1391) (i kraft 1 jan 2027), [14 sep 2026 nr. 2907](forskrift/2026-09-14-2907) (i kraft 1 jan 2027).
+> Endret ved forskrifter [25 sep 2020 nr. 3309](forskrift/2020-09-25-3309) (i kraft 1 jan 2021), [14 sep 2021 nr. 2937](forskrift/2021-09-14-2937) (i kraft 1 jan 2022), [6 des 2021 nr. 3416](forskrift/2021-12-06-3416) (i kraft 1 jan 2022), [21 sep 2022 nr. 1665](forskrift/2022-09-21-1665) (i kraft 1 jan 2023), [14 sep 2023 nr. 1920](forskrift/2023-09-14-1920) (i kraft 1 jan 2024), [19 sep 2024 nr. 2636](forskrift/2024-09-19-2636) (i kraft 1 jan 2025), [7 nov 2024 nr. 2700](forskrift/2024-11-07-2700) (i kraft 1 jan 2025), [18 sep 2025 nr. 2581](forskrift/2025-09-18-2581) (i kraft 1 jan 2026), [22 juni 2026 nr. 1391](forskrift/2026-06-22-1391) (i kraft 1 jan 2027), [14 sep 2026 nr. 2907](forskrift/2026-09-14-2907) (i kraft 1 jan 2027).
 
 ## § 7. Prognoser
 
-For å motta prisnedskriving ved salg til spesialmarkeder må søker innen 1. september foregående år ha sendt prognose for året det søkes om prisnedskriving for.
+For å motta prisnedskriving ved salg til spesialmarkeder må søker innen 25. september foregående år ha sendt prognose for året det søkes om prisnedskriving for.
 
 Prognosene sendes til Omsetningsrådet og skal inneholde en oversikt over budsjettert salgskvantum neste kalenderår, spesifisert per varetype eller produktgruppe.
 
-> **Endres** ved forskrift [22 juni 2026 nr. 1391](forskrift/2026-06-22-1391) (i kraft 1 jan 2027).
+> Endret ved forskrift [22 juni 2026 nr. 1391](forskrift/2026-06-22-1391) (i kraft 1 jan 2027).
 
 ## § 8. Søknad og frister
 
