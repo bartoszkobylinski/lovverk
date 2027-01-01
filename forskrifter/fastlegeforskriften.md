@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2026-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "dcd6b36683d577e9ca154826c4ae4e2cf24c5aa986bad6b96df7f082feaebf72"
+xml_hash: "ef3e69cf153b0b2c39881ae93879c3a372ea51c7964631bb4e0e997a3f8555f9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-29T10:35:40.473961+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -122,13 +122,13 @@ Kommunen og næringsdrivende fastlege kan si opp avtalen med en frist på seks m
 
 For ansatte fastleger gjelder alminnelige arbeidsrettslige regler om oppsigelsesfrist.
 
-Den individuelle avtalen opphører uten oppsigelse når legen fyller 70 år. Kommunen og legen kan inngå en tidsbegrenset avtale om fastlegevirksomhet ut over fylte 70 år, likevel ikke etter at legen er fylt 80 år.
+Den individuelle avtalen opphører uten oppsigelse når legen fyller 72 år. Kommunen og legen kan inngå en tidsbegrenset avtale om fastlegevirksomhet ut over fylte 72 år, likevel ikke etter at legen er fylt 80 år.
 
 Avtalen bortfaller med umiddelbar virkning ved rettskraftig vedtak om tap av autorisasjon som lege, eller ved begrenset autorisasjon som medfører at fastlegen ikke kan overholde bestemmelsene i denne forskriften eller i [forskrift om pasient- og brukerrettigheter i fastlegeordningen](forskrift/2012-08-29-843).
 
 Når legens autorisasjon er suspendert, eller i påvente av en overprøving av vedtak om tap av autorisasjon, kan næringsdrivende lege innta vikar inntil saken er avgjort av klage- og tilsynsmyndighetene.
 
-> **Endres** ved forskrift [23 sep 2026 nr. 1891](forskrift/2026-09-23-1891) (i kraft 1 jan 2027).
+> Endret ved forskrift [23 sep 2026 nr. 1891](forskrift/2026-09-23-1891) (i kraft 1 jan 2027).
 
 ### § 13. Økonomisk vederlag til næringsdrivende fastlege m.m.
 
@@ -480,13 +480,13 @@ Bestemmelsen er i all hovedsak en videreføring av tidligere [fastlegeforskrift 
 
 *Annet ledd* fastslår at for ansatte leger gjelder alminnelige arbeidsrettslige regler om oppsigelsesfrist.
 
-Det fremgår av *tredje ledd* at den individuelle avtalen opphører uten oppsigelse når legen fyller 70 år. Det innebærer at fastlegen ikke kan kreve å få fortsette avtalen utover fylte 70 år. Dette er imidlertid ikke til hinder for kommunen og fastlegen inngår en tidsbegrenset avtale utover fylte 70 år, men da ikke lenger enn til fylte 80 år. Formålet med aldersgrense er å sikre at grunnleggende hensyn til kvalitet, pasientsikkerhet og tillit til helsepersonellet og helse- og omsorgstjenesten blir ivaretatt i de tilfellene helsepersonell ønsker å videreføre pasientrettet virksomhet etter å ha oppnådd en særlig høy alder. Kommunen må ved forlengelse av avtalen sikre at det ytes fortsatt forsvarlige tjenester.
+Det fremgår av *tredje ledd* at den individuelle avtalen opphører uten oppsigelse når legen fyller 72 år. Det innebærer at fastlegen ikke kan kreve å få fortsette avtalen utover fylte 72 år. Dette er imidlertid ikke til hinder for kommunen og fastlegen inngår en tidsbegrenset avtale utover fylte 72 år, men da ikke lenger enn til fylte 80 år. Formålet med aldersgrense er å sikre at grunnleggende hensyn til kvalitet, pasientsikkerhet og tillit til helsepersonellet og helse- og omsorgstjenesten blir ivaretatt i de tilfellene helsepersonell ønsker å videreføre pasientrettet virksomhet etter å ha oppnådd en særlig høy alder. Kommunen må ved forlengelse av avtalen sikre at det ytes fortsatt forsvarlige tjenester.
 
 I medhold av *fjerde ledd* faller avtalen mellom kommunen og fastlegen bort med umiddelbar virkning når legen ikke lenger har autorisasjon som lege. Det kreves ingen aktivitet fra kommunens side når fastlegen mister autorisasjonen. Det presiseres i bestemmelsen at avtalen først faller bort når vedtaket om tilbakekall av autorisasjon er endelig. En fastlege som mister autorisasjonen kan ikke selv arbeide som fastlege i påvente av klagebehandlingen, men har rett til å ta inn vikar, jf. under. Tilsvarende faller avtalen bort når det fattes vedtak om å begrense fastlegens autorisasjon på en slik måte at fastlegen ikke kan overholde bestemmelsene i fastlegeforskriften. Et eksempel vil være begrensninger i legens mulighet til å ha pasientkontakt. Det vises for øvrig til [helsepersonelloven § 59a](lov/1999-07-02-64/§59a), jf. [§ 57](lov/1999-07-02-64/§57). For ansatte leger er det avtale om å være fastlege som faller bort. Arbeidsrettslige følger for ansettelsesforholdet for øvrig vil måtte vurderes konkret i det enkelte tilfelle.
 
 Det følger av *femte ledd* at når legens autorisasjon er suspendert kan næringsdrivende lege ta inn vikar inntil saken er avgjort av tilsynsmyndigheten. Tilsvarende gjelder dersom fastlegen påklager vedtak om tap av eller betydelige begrensninger i autorisasjonen. Vikaren kan ikke utvide fastlegepraksisen i vikarperioden, jf. [forskrift om rett til trygderefusjon for leger, spesialister i klinisk psykologi og fysioterapeuter § 6](forskrift/1998-06-18-590/§6).
 
-> **Endres** ved forskrift [23 sep 2026 nr. 1891](forskrift/2026-09-23-1891) (i kraft 1 jan 2027).
+> Endret ved forskrift [23 sep 2026 nr. 1891](forskrift/2026-09-23-1891) (i kraft 1 jan 2027).
 
 ### Til [§ 13](forskrift/2025-12-02-2405/§13) Økonomisk vederlag til næringsdrivende fastlege m.m.
 
