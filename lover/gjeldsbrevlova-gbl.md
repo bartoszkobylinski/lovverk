@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1940-01-01"
-last_change_in_force: "2013-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-07-01"
-xml_hash: "482c04ec6bc8ccabcd9729275729860fac0bd83687d9f2e9b4b4eaafa12cbcc1"
+xml_hash: "4c74c33aa6a1697513a96af47692bdfd59fc504c55b523ce50b0049535889d4c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -121,7 +121,7 @@ Avhender legitimasjonshavaren (jfr. [§ 13](lov/1939-02-17-1/§13)) eit omsetnin
 
 Avhender legitimasjonshavaren eit omsetningsgjeldsbrev til eige eller pant, og mottakaren får det i hende, kan utgjevaren ikkje gjera gjeldande
 
-- at kravet er ugildt etter reglane i §§ 29-33 eller 36 i avtalelova, eller § 2 i [pristiltakslova,](lov/1993-06-11-66/§2) eller at gjeldsbrevet er utgjeve utan hans vilje etter at han skreiv under det,
+- at kravet er ugildt etter reglane i [§§ 29](lov/1918-05-31-4/§29)-[33](lov/1918-05-31-4/§33) eller [36 i avtalelova](lov/1918-05-31-4/§36), eller [§ 2 i pristiltakslova,](lov/1993-06-11-66/§2) eller at gjeldsbrevet er utgjeve utan hans vilje etter at han skreiv under det,
 - at han ikkje har fått det vederlaget som var avtala, eller har andre motsegner frå det rettshøvet som var grunnlag for gjeldsbrevet,
 - at kravet er betala før gjeldsbrevet vart avhendt eller at det er bortfalle eller brigda med avtale, motrekningsfråsegn eller oppseiing eller i dom.
 
@@ -137,9 +137,9 @@ Same regelen gjeld faste tidvisse summar som blir betala etter gjeldsbrevet og i
 
 ### § 17
 
-Utgjevaren kann likeins gjera gjeldande at gjeldsbrevet er falskt eller forfalska, underskrive på hans vegner utan fullmakt eller ugildt på grunn av grov tvang (§ 28 i avtalelova), manglande rettsleg handleevne eller sinnssjukdom, at gjeldsbrevet er sagt maktlaust, eller at kravet er bortfalle eller brigda etter reglane om deponering, forelding, preklusjon eller tvangsakkord.
+Utgjevaren kann likeins gjera gjeldande at gjeldsbrevet er falskt eller forfalska, underskrive på hans vegner utan fullmakt eller ugildt på grunn av grov tvang ([§ 28 i avtalelova](lov/1918-05-31-4/§28)), manglande rettsleg handleevne eller sinnssjukdom, at gjeldsbrevet er sagt maktlaust, eller at kravet er bortfalle eller brigda etter reglane om deponering, forelding, preklusjon, tvangsakkord eller rekonstruksjonsforhandling.
 
-> Endret ved [lov 26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lover [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endra ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 18
 
