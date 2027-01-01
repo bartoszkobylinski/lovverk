@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2014-01-01"
-last_change_in_force: "2025-06-26"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-09-06"
-xml_hash: "4e1f6a9effac236ee28af017a3718b6e320f5a5f8a908f2cf33e2563b9c62b2f"
+xml_hash: "56078cca20c56babe48a219d14ec8d4f7300e190ac92f6074a3fc3877d2829f5"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -42,15 +42,8 @@ I denne forskrift betyr:
 6. «nytt fartøy»: fartøy hvor byggekontrakt eller kontrakt om omfattende ombygging inngås eller selve utførelsen påbegynnes, ved kjølstrekking eller tilsvarende, etter 1. juli 2014
 7. «Nordisk Båt Standard (1990)»: Nordisk Båt Standard for yrkesbåter under 15 meter (1990)
 8. «typegodkjent»: utstyr som er typegodkjent av teknisk kontrollorgan og merket i henhold til [forskrift 30. august 2016 nr. 1042](forskrift/2016-08-30-1042) om skipsutstyr eller godkjent, typegodkjent av Sjøfartsdirektoratet, med unntak av radioutstyr som skal være godkjent i tråd med bestemmelsene i [§ 67](forskrift/2013-11-22-1404/§67).
-9. «løfteutstyr»:
 
-   - løfteinnretninger inkludert laste- og losseinnretninger
-   - løfteredskap inkludert laste- og losseredskap
-   - løftekomponenter
-
-   brukt sammen eller enkeltvis.
-
-> Endret ved [forskrifter 20 des 2017 nr. 2379](forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 20 des 2017 nr. 2379](forskrift/2017-12-20-2379) (i kraft 1 jan 2018), [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022), [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## 2. Konstruksjon
 
@@ -74,18 +67,7 @@ I denne forskrift betyr:
 
 (4) Fartøy beregnet på fart i is skal være skrogforsterket i samsvar med de forventede seilingsforhold, jf. Nordisk Båt Standard (1990) Y33.
 
-(5) Løfteutstyr med løftekapasitet på mer enn 500 kg eller mer enn to tonn meter skal uavhengig av fartøyets byggeår oppfylle kravene i [forskrift 17. januar 1978 nr. 4](forskrift/1978-01-17-4) og sertifiseres av sakkyndig person. Løfteutstyr som skal brukes i åpent farvann, skal sertifiseres i samsvar med [forskrift 13. januar 1986 nr. 31 om kraner som brukes til lasting og lossing på skip i åpent farvann](forskrift/1986-01-13-31).
-
-(6) Løfteutstyr med løftekapasitet til og med 500 kg eller mer enn to tonn meter skal oppfylle følgende vilkår uavhengig av om løfteutstyret er maskinelt drevet eller ikke, og uavhengig av fartøyets byggeår:
-
-1. Løfteutstyr er varig merket med tillatt arbeidsbelastning (SWL) basert på opplysninger fra produsent eller beregninger utført av kompetent person.
-2. Overlastprøve av løfteinnretningen tilsvarende 1,25 x SWL skal være utført.
-3. Løfteutstyret skal være dimensjonert på grunnlag av løfteutstyrets maksimale løftekapasitet med en sikkerhetsfaktor mot brudd på 4,5.
-4. Ståltau, kroker, sjakler, blokker, svivler, ringer osv. skal dimensjoneres med en sikkerhetsfaktor mot brudd på 5.
-5. Tau skal ha en sikkerhetsfaktor mot brudd på 7.
-6. Tau kan brukes som mantel/heisetau når dette er spesifisert av kranprodusenten. Tau skal være egnet til formålet og følge leverandørens retningslinjer for bruk og kassering.
-
-> Endret ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Endret ved forskrifter [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022), [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 5. Krav til lasterom for føring av fisk i vann og i bulk
 
@@ -99,13 +81,13 @@ I denne forskrift betyr:
 
 (1) Arrangement med tilhørende komponenter og utstyr skal være arrangert og dimensjonert slik god erfaring tilsier, og under rettledning av en person som er kyndig på og har erfaring med den aktuelle redskapstypen.
 
-(2) Fra 1. januar 2023 skal godkjent foretak kontrollere at blokker, sjakler og annet løst utstyr er dimensjonert i samsvar med [forskrift om laste- og losseinnretninger på skip](forskrift/1978-01-17-4). Kravet gjelder i forbindelse med førstegangskontroll av fartøy og deretter hvert 5. år for fiskefartøy med største lengde 9 meter eller mer.
+(2) Blokker, sjakler og annet løst utstyr skal være dimensjonert i samsvar med [forskrift om løfteinnretninger, løst løfteutstyr og løfteoperasjoner på skip](forskrift/20261208-2754).
 
 (3) På arrangement installert etter 1. januar 2023 skal trålvinsjer være anordnet slik at ønsket trekkraft kan justeres, og trålvaier skal slakke ut dersom den innstilte trekkraften overskrides. Trålvaier skal ikke kunne låses under tråling.
 
 (4) På arrangement installert etter 1. januar 2023 skal hydraulisk manøvrerbart opphengningsarrangement for kraftblokk være slik anordnet at svikt i oljetilførsel, slangebrudd e.l. ikke forårsaker at arrangementet faller ned på en ukontrollert måte.
 
-> Tilføyd ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022), endret ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 6. Skansekledninger, rekkverk og beskyttelsesanordninger
 
@@ -1129,13 +1111,9 @@ Alle fartøy med største lengde 10,67 til 15 meter skal
 
 > Endret ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022).
 
-### § 99a. Kontroll av løfteutstyr
+### § 99a. (Opphevet)
 
-(1) På fartøy med største lengde 9 meter eller mer skal løfteutstyr med løftekapasitet til og med 500 kg og til og med 2 tonn meter godkjennes av godkjent foretak i samsvar med kravene i denne forskriften i forbindelse med førstegangskontroll og periodiske kontroller. Dette kravet gjelder også fartøy med største lengde 8 inntil 9 meter som skal sertifiseres første gang som fiskefartøy etter 1. januar 2023. Alternativt kan godkjenning av kran gjennomføres av sakkyndig person i samsvar med [forskrift 17. januar 1978 nr. 4 om laste- og losseinnretninger på skip](forskrift/1978-01-17-4).
-
-(2) Det skal gjennomføres et årlig ettersyn av løfteutstyret. Det årlige ettersynet skal omfatte funksjonstest og visuell kontroll for å avdekke strekk, slitasje, tæring, brudd og sprekkdannelser mv. Det årlige ettersynet kan gjennomføres av verksted, godkjent foretak eller annen virksomhet, eller av person med kompetanse til å utføre dette.
-
-> Tilføyd ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Oppheves** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022), opphevet ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 100. Kontroll av det elektriske anlegget ved akseptert elektroforetak
 
@@ -1162,7 +1140,7 @@ Ved bygging eller ombygging av fartøy med største lengde 8 til 15 meter skal t
 
 1. for fartøy med største lengde 6 til 8 meter skal det foreligge installasjonsbevis for elektriske anlegg.
 2. for fartøy med største lengde 8 til 15 meter skal det foreligge kontrollskjema for elektriske anlegg utstedt av akseptert elektroforetak. For eksisterende fartøy med største lengde 8 til 9 meter godtas gyldig installasjonsbevis som dokumentasjon for det elektriske anlegget. Dersom Direktoratet for samfunnssikkerhet og beredskap aksepterer det kan kontrollskjema og installasjonsbevis erstattes av en tilsynserklæring.
-3. for fartøy med største lengde 6 til 15 meter skal det bli oppbevart kontrollbok for laste- og losseinnretninger som nevnt i [forskrift 17. januar 1978 nr. 4](forskrift/1978-01-17-4) om laste- og losseinnretninger på skip.
+3. for fartøy med største lengde 6 til 15 meter skal det bli oppbevart kontrollbok og annen dokumentasjon om bord i samsvar med [forskrift om løfteinnretninger, løst løfteutstyr og løfteoperasjoner på skip](forskrift/20261208-2754).
 4. for nye og eksisterende fartøy bygget etter 1. juli 2014 med største lengde 6 til 8 meter skal det oppbevares en byggebekreftelse.
 5. for eksisterende fartøy over 8 meter bygget etter 1. juli 2014 skal det oppbevares en byggebekreftelse til det er gjennomført en fullstendig kontroll ved godkjent foretak etter [§ 95](forskrift/2013-11-22-1404/§95) og [§ 96](forskrift/2013-11-22-1404/§96).
 
@@ -1178,7 +1156,7 @@ Ved bygging eller ombygging av fartøy med største lengde 8 til 15 meter skal t
 
 (8) Dokumentasjon for trykkprøving/tetthetsprøving av redningsdrakt skal oppbevares om bord.
 
-> Endret ved [forskrifter 4 mai 2015 nr. 445](forskrift/2015-05-04-445) (i kraft 6 mai 2015), [26 okt 2020 nr. 2142](forskrift/2020-10-26-2142), [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 4 mai 2015 nr. 445](forskrift/2015-05-04-445) (i kraft 6 mai 2015), [26 okt 2020 nr. 2142](forskrift/2020-10-26-2142), [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022), [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## 10. Avsluttende bestemmelser
 
@@ -1253,24 +1231,21 @@ EPIRB uten innebygd posisjonsangivelse, som er anskaffet før dato 1. juli 2014 
 
 ## Vedlegg 2. Liste over dokumentasjon som skal oppbevares om bord på fartøyet
 
-> Endret ved forskrift [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
-
-(Se også kapittel 8 for dokumentasjon av radioutstyr.)
+> Endret ved forskrifter [6 des 2021 nr. 3415](forskrift/2021-12-06-3415) (i kraft 1 jan 2022), [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 | *Fartøystørrelse* | *Hjemmel* | *Dokumenttype* | *Merknad* |
 | --- | --- | --- | --- |
 | Alle fartøy under 15 meter |  |  |  |
 |  | § 102 | Installasjonsbevis, tilsynserklæring eller kontrollskjema for elektriske anlegg | Avhengig av fartøystørrelse og tidspunkt for første fullstendige kontroll hos godkjent foretak. |
-|  | § 102 | Kontrollbok for laste- og losseinnretninger | Dersom slikt utstyr finnes om bord |
+|  | § 102 | Kontrollbok for dekkskraner, offshorekraner, andre løfteinnretninger og løst løfteutstyr på skip | Dersom slikt utstyr finnes om bord |
 |  | § 102 | Installasjonsbevis for gassfyrte anlegg | Dersom slikt utstyr finnes om bord |
 |  | § 102 | Beskrivelse av brannslokkingsanlegget med instruks for bruk og vedlikehold | Dersom slikt utstyr finnes om bord |
 |  | § 36 | Plakater eller oppslag med opplysninger om plassering, behandling og bruk av redningsvestene |  |
 |  | § 102 | Dokumentasjon for trykkprøving/tetthetsprøving av redningsdrakter | Dersom slikt utstyr finnes om bord |
 |  | § 102 | Samsvarserklæring for redningsflåte fra produsenten. | Dersom slikt utstyr finnes om bord |
 | 6 til 8 meter | § 102 | Byggebekreftelse | Gjelder nye fartøy og eksisterende fartøy bygget etter 1. juli 2014 |
-| 6 til 15 meter | § 102 | Stabilitetsdokumentasjon | Dersom det er krav om stabilitetsberegninger i henhold til § 26 |
+| 6 til 15 meter | § 102 | Stabilitets­dokumentasjon | Dersom det er krav om stabilitets­beregninger i henhold til § 26 |
 | 8 til 15 meter | § 92 | Gyldig fartøyinstruks |  |
-|  |  |  |  |
 |  | § 102 | Skjema for fullstendig kontroll |  |
 | 9 til 10,67 meter | § 102 | Skjema for periodisk egenkontroll |  |
 
