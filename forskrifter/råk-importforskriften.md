@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Landbruks- og matdepartementet"
 date_in_force: "2013-01-01"
-last_change_in_force: "2026-10-31"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "6c4b42c06135ac313560d69f9edca12bfae9b83787de3b34d27dd5b413dd932b"
+xml_hash: "1d281081d8c35f0bb19704c3420f612cf91f866f6e58b21fa640c917f1e290d7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -101,9 +101,9 @@ Vedlegg 4: Omregningsfaktorer for matriseberegning
 For ferdigvarer omfattet av vedlegget fastsettes tollavgiftssatser etter matrise, deklarasjon og fast nedsatt tollavgiftssats, som anvist i tabellen nedenfor.
 
 - *MX1:* Tollavgiftssats etter matrise, jf. [§ 2 andre ledd](forskrift/2012-12-20-1424/§2/ledd/2), for opprinnelse tredjeland og GSP. Se [vedlegg 2](forskrift/2012-12-20-1424/vedlegg2), [3](forskrift/2012-12-20-1424/vedlegg3) og [4](forskrift/2012-12-20-1424/vedlegg4).
-- *MX2:* Tollavgiftssats etter matrise, jf. [§ 2 andre ledd](forskrift/2012-12-20-1424/§2/ledd/2), for opprinnelse Albania, Bosnia-Hercegovina, Canada, Chile, Colombia, Costa Rica, Ecuador, EFTA, EØS, EU, Filippinene, Georgia, GCC (Samarbeidsrådet for Gulf-statene), GSP+ (lavere mellominntektsland), Hongkong SAR, India, Indonesia, Israel, Jordan, Kosovo, Libanon, Marokko, MERCOSUR, Moldova, Montenegro, Panama, Peru, Republikken Nord-Makedonia, SACU (Den sørafrikanske tollunion), Serbia, Singapore, Storbritannia, Sør-Korea, Tunisia, Tyrkia, Ukraina og Vestbredden/Gazastripen. Se [vedlegg 2](forskrift/2012-12-20-1424/vedlegg2), [3](forskrift/2012-12-20-1424/vedlegg3) og [4](forskrift/2012-12-20-1424/4).
+- *MX2:* Tollavgiftssats etter matrise, jf. [§ 2 andre ledd](forskrift/2012-12-20-1424/§2/ledd/2), for opprinnelse Albania, Bosnia-Hercegovina, Canada, Chile, Colombia, Costa Rica, Ecuador, EFTA, EØS, EU, Filippinene, Georgia, GCC (Samarbeidsrådet for Gulf-statene), GSP+ (lavere mellominntektsland), Hongkong SAR, India, Indonesia, Israel, Jordan, Kosovo, Libanon, Marokko, MERCOSUR, Moldova, Montenegro, Panama, Peru, Republikken Nord-Makedonia, SACU (Den sørafrikanske tollunion), Serbia, Singapore, Storbritannia, Sør-Korea, Thailand, Tunisia, Tyrkia, Ukraina og Vestbredden/Gazastripen. Se [vedlegg 2](forskrift/2012-12-20-1424/vedlegg2), [3](forskrift/2012-12-20-1424/vedlegg3) og [4](forskrift/2012-12-20-1424/vedlegg4).
 - *D1:* Tollavgiftssats etter deklarasjon, jf. [§ 2 tredje ledd](forskrift/2012-12-20-1424/§2/ledd/3), for opprinnelse tredjeland og GSP. Se [vedlegg 2](forskrift/2012-12-20-1424/vedlegg2).
-- *D2:* Tollavgiftssats etter deklarasjon, jf. [§ 2 tredje ledd](forskrift/2012-12-20-1424/§2/ledd/3), for opprinnelse Albania, Bosnia-Hercegovina, Canada, Chile, Colombia, Costa Rica, Ecuador, EFTA, EØS, EU, Filippinene, Georgia, GCC (Samarbeidsrådet for Gulf-statene), GSP+ (lavere mellominntektsland), Hongkong SAR, India, Indonesia, Israel, Jordan, Kosovo, Libanon, Marokko, MERCOSUR, Moldova, Montenegro, Panama, Peru, Republikken Nord-Makedonia, SACU (Den sørafrikanske tollunion), Serbia, Singapore, Storbritannia, Sør-Korea, Tunisia, Tyrkia, Ukraina og Vestbredden/Gazastripen. Se [vedlegg 2](forskrift/2012-12-20-1424/vedlegg2).
+- *D2:* Tollavgiftssats etter deklarasjon, jf. [§ 2 tredje ledd](forskrift/2012-12-20-1424/§2/ledd/3), for opprinnelse Albania, Bosnia-Hercegovina, Canada, Chile, Colombia, Costa Rica, Ecuador, EFTA, EØS, EU, Filippinene, Georgia, GCC (Samarbeidsrådet for Gulf-statene), GSP+ (lavere mellominntektsland), Hongkong SAR, India, Indonesia, Israel, Jordan, Kosovo, Libanon, Marokko, MERCOSUR, Moldova, Montenegro, Panama, Peru, Republikken Nord-Makedonia, SACU (Den sørafrikanske tollunion), Serbia, Singapore, Storbritannia, Sør-Korea, Thailand, Tunisia, Tyrkia, Ukraina og Vestbredden/Gazastripen. Se [vedlegg 2](forskrift/2012-12-20-1424/vedlegg2).
 
 | *1* | *2* | *3* | *4* | *5* |
 | --- | --- | --- | --- | --- |
@@ -207,7 +207,7 @@ For ferdigvarer omfattet av vedlegget fastsettes tollavgiftssatser etter matrise
 
 1 Tollavgiftssats fra tredjeland gjelder for import av varer fra land ikke omfattet av Norges frihandelsavtaler eller GSP-ordningen.
 
-2 Tollavgiftssats for EØS/EFTA gjelder for varer med opprinnelse Albania, Bosnia-Hercegovina, Canada, Chile, Colombia, Costa Rica, Ecuador, EFTA, EØS, EU, Filippinene, Georgia, GCC (Samarbeidsrådet for Gulf-statene), GSP+ (lavere mellominntektsland), Hongkong SAR, India, Indonesia, Israel, Kosovo, Libanon, MERCOSUR, Moldova, Montenegro, Panama, Peru, Republikken Nord-Makedonia, SACU (Den sørafrikanske tollunion), Serbia, Singapore, Storbritannia, Sør-Korea, Tunisia, Tyrkia, Ukraina og Vestbredden/Gazastripen.
+2 Tollavgiftssats for EØS/EFTA gjelder for varer med opprinnelse Albania, Bosnia-Hercegovina, Canada, Chile, Colombia, Costa Rica, Ecuador, EFTA, EØS, EU, Filippinene, Georgia, GCC (Samarbeidsrådet for Gulf-statene), GSP+ (lavere mellominntektsland), Hongkong SAR, India, Indonesia, Israel, Kosovo, Libanon, MERCOSUR, Moldova, Montenegro, Panama, Peru, Republikken Nord-Makedonia, SACU (Den sørafrikanske tollunion), Serbia, Singapore, Storbritannia, Sør-Korea, Thailand, Tunisia, Tyrkia, Ukraina og Vestbredden/Gazastripen.
 
 3 Tollavgiftsats for FTA gjelder for varer med opprinnelse Jordan og Marokko.
 
@@ -227,7 +227,7 @@ For ferdigvarer omfattet av vedlegget fastsettes tollavgiftssatser etter matrise
 
 11 Ved import fra Jordan, Marokko og Mexico er tollavgiftssatsen fastsatt til 1,36 kr/kg.
 
-12 Ved import fra Mexico og Moldova under varenummer 20.06.0031 er tollavgiftssatsen fastsatt til 0 kr/kg.
+12 Ved import fra Mexico, Moldova og Thailand under varenummer 20.06.0031 er tollavgiftssatsen fastsatt til 0 kr/kg.
 
 13 Ved import fra Albania, Chile, Canada, Filippinene, Georgia, Hongkong SAR, Indonesia, Montenegro, MERCOSUR, SACU (Den sørafrikanske tollunion), Serbia, Tyrkia og Ukraina er tollavgiftssatsen fastsatt lik ordinær tollavgiftssats.
 
@@ -243,13 +243,13 @@ For ferdigvarer omfattet av vedlegget fastsettes tollavgiftssatser etter matrise
 
 19 Ved import fra MERCOSUR under varenumrene 17.04.9010, 19.02.4000, 20.06.0031 og 21.03.2021 er tollavgiftssatsen fastsatt til 0 kr/kg.
 
-20 Ved import fra India under varenummer 17.04.1000 og 17.04.9010 er tollavgiftssatsen fastsatt til 0 kr/kg.
+20 Ved import fra India og Thailand under varenummer 17.04.1000 og 17.04.9010 er tollavgiftssatsen fastsatt til 0 kr/kg.
 
 21 Ved import fra Filippinene, India, Indonesia, Kosovo, MERCOSUR, Moldova og Storbritannia under varenummer 21.06.1002 er tollavgiftssatsen fastsatt til 0 kr/kg.
 
-22 Ved import fra Filippinene, Indonesia, MERCOSUR, Moldova og Storbritannia under varenummer 21.06.9094 er tollavgiftssatsen fastsatt til 0 kr/kg.
+22 Ved import fra Filippinene, Indonesia, MERCOSUR, Moldova, Storbritannia og Thailand under varenummer 21.06.9094 er tollavgiftssatsen fastsatt til 0 kr/kg.
 
-> Endret ved [forskrifter 28 aug 2013 nr. 1252](forskrift/2013-08-28-1252) (i kraft 1 sep 2013), [11 des 2014 nr. 1581](forskrift/2014-12-11-1581) (i kraft 1 jan 2015), [2 sep 2015 nr. 1020](forskrift/2015-09-02-1020) (i kraft 1 sep 2015), [27 sep 2016 nr. 1207](forskrift/2016-09-27-1207) (i kraft 1 sep 2016), [20 mars 2018 nr. 387](forskrift/2018-03-20-387) (i kraft 1 sep 2017), [12 feb 2019 nr. 211](forskrift/2019-02-12-211) (i kraft 1 juni 2018), [12 feb 2019 nr. 211](forskrift/2019-02-12-211) (i kraft 1 sep 2018), [12 feb 2019 nr. 211](forskrift/2019-02-12-211) (i kraft 1 jan 2019), [4 des 2020 nr. 2778](forskrift/2020-12-04-2778) (i kraft 1 sep 2020), [4 des 2020 nr. 2778](forskrift/2020-12-04-2778) (i kraft 1 nov 2020), [15 des 2020 nr. 2901](forskrift/2020-12-15-2901) (i kraft 1 jan 2021), [15 des 2020 nr. 2901](forskrift/2020-12-15-2901) (i kraft 1 jan 2021, jf. meddelelse [29 des 2020 nr. 3176](forskrift/2020-12-29-3176)), [16 nov 2021 nr. 3234](forskrift/2021-11-16-3234) (i kraft 1 aug 2021), [16 nov 2021 nr. 3234](forskrift/2021-11-16-3234) (i kraft 1 sep 2021), [16 nov 2021 nr. 3234](forskrift/2021-11-16-3234) (i kraft 1 okt 2021), [16 nov 2021 nr. 3234](forskrift/2021-11-16-3234) (i kraft 1 nov 2021), [14 des 2021 nr. 3533](forskrift/2021-12-14-3533) (i kraft 1 jan 2022), [14 des 2021 nr. 3537](forskrift/2021-12-14-3537) (i kraft 1 jan 2022), [15 des 2021 nr. 3604](forskrift/2021-12-15-3604) (i kraft 1 jan 2022), [24 aug 2022 nr. 1488](forskrift/2022-08-24-1488) (i kraft 1 sep 2022), [15 des 2022 nr. 2320](forskrift/2022-12-15-2320) (i kraft 1 jan 2023), [25 okt 2023 nr. 1740](forskrift/2023-10-25-1740) (i kraft 1 sep 2023), [6 feb 2024 nr. 196](forskrift/2024-02-06-196), [5 des 2024 nr. 2942](forskrift/2024-12-05-2942), [17 des 2025 nr. 2646](forskrift/2025-12-17-2646), [31 okt 2026 nr. 2221](forskrift/2026-10-31-2221).
+> Endret ved [forskrifter 28 aug 2013 nr. 1252](forskrift/2013-08-28-1252) (i kraft 1 sep 2013), [11 des 2014 nr. 1581](forskrift/2014-12-11-1581) (i kraft 1 jan 2015), [2 sep 2015 nr. 1020](forskrift/2015-09-02-1020) (i kraft 1 sep 2015), [27 sep 2016 nr. 1207](forskrift/2016-09-27-1207) (i kraft 1 sep 2016), [20 mars 2018 nr. 387](forskrift/2018-03-20-387) (i kraft 1 sep 2017), [12 feb 2019 nr. 211](forskrift/2019-02-12-211) (i kraft 1 juni 2018), [12 feb 2019 nr. 211](forskrift/2019-02-12-211) (i kraft 1 sep 2018), [12 feb 2019 nr. 211](forskrift/2019-02-12-211) (i kraft 1 jan 2019), [4 des 2020 nr. 2778](forskrift/2020-12-04-2778) (i kraft 1 sep 2020), [4 des 2020 nr. 2778](forskrift/2020-12-04-2778) (i kraft 1 nov 2020), [15 des 2020 nr. 2901](forskrift/2020-12-15-2901) (i kraft 1 jan 2021), [15 des 2020 nr. 2901](forskrift/2020-12-15-2901) (i kraft 1 jan 2021, jf. meddelelse [29 des 2020 nr. 3176](forskrift/2020-12-29-3176)), [16 nov 2021 nr. 3234](forskrift/2021-11-16-3234) (i kraft 1 aug 2021), [16 nov 2021 nr. 3234](forskrift/2021-11-16-3234) (i kraft 1 sep 2021), [16 nov 2021 nr. 3234](forskrift/2021-11-16-3234) (i kraft 1 okt 2021), [16 nov 2021 nr. 3234](forskrift/2021-11-16-3234) (i kraft 1 nov 2021), [14 des 2021 nr. 3533](forskrift/2021-12-14-3533) (i kraft 1 jan 2022), [14 des 2021 nr. 3537](forskrift/2021-12-14-3537) (i kraft 1 jan 2022), [15 des 2021 nr. 3604](forskrift/2021-12-15-3604) (i kraft 1 jan 2022), [24 aug 2022 nr. 1488](forskrift/2022-08-24-1488) (i kraft 1 sep 2022), [15 des 2022 nr. 2320](forskrift/2022-12-15-2320) (i kraft 1 jan 2023), [25 okt 2023 nr. 1740](forskrift/2023-10-25-1740) (i kraft 1 sep 2023), [6 feb 2024 nr. 196](forskrift/2024-02-06-196), [5 des 2024 nr. 2942](forskrift/2024-12-05-2942), [17 des 2025 nr. 2646](forskrift/2025-12-17-2646), [31 okt 2026 nr. 2221](forskrift/2026-10-31-2221), [21 des 2026 nr. 3173](forskrift/2026-12-21-3173) (i kraft 1 jan 2027).
 
 ### Vedlegg 2 – Satser for beregning av råvareavhengig toll (matrise- og deklarasjonsberegning)
 
