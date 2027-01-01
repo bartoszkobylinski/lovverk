@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2025-01-01"
-last_change_in_force: "2024-12-13"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "c600fb30954a5d98eb4a7133f73b73d04c223854c7380b2996459315731c805b"
+xml_hash: "f944a613098fd91d2e860f4780f425182edf0ba692098425395e2fd508793c02"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -76,9 +76,9 @@ Norsk naturskadepool skal
 8. holde løpende kontakt med Landbruksdirektoratet
 9. bistå med kunnskap og informasjon i arbeidet med å unngå eller begrense naturskader.
 
-Poolens medlemmer har ikke eiendomsrett til poolens naturskadekapital. Det kan ikke åpnes konkurs- eller akkordforhandlinger i poolen.
+Poolens medlemmer har ikke eiendomsrett til poolens naturskadekapital. Det kan ikke åpnes konkurs- eller rekonstruksjonsforhandling i poolen.
 
-> **Endres** ved forskrift [13 nov 2026 nr. 2342](forskrift/2026-11-13-2342) (i kraft 1 jan 2027).
+> Endret ved forskrift [13 nov 2026 nr. 2342](forskrift/2026-11-13-2342) (i kraft 1 jan 2027).
 
 ### § 9. Medlemmene i poolen
 
