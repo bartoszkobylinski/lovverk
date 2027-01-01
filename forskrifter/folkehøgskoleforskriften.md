@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2025-08-21"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: "2025-11-12"
-xml_hash: "7e572e2fbba5ca094c688b641893f86eb176cdb2e7e5756819316422f0867dcf"
+xml_hash: "c13feba61ec2e621ab9bbe242961c1a2bcd0875f64850803f01829e97b9d9702"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -169,23 +169,30 @@ Skolene skal føre regnskap. Regnskapsføringen skal være i samsvar med reglene
 
 Skoler som eies av en fylkeskommune og som drives i henhold til [kommuneloven](lov/2018-06-22-83), kan føre regnskap etter bestemmelsene i [kommuneloven](lov/2018-06-22-83).
 
-Årsregnskapet skal inneholde en note som opplyser om inntekter fra offentlige finansieringskilder, fordelt på ulike typer kilder.
+Skolen skal i note til årsregnskapet gi særskilte opplysninger om:
+
+1. inntekter fra offentlige finansieringskilder, fordelt på ulike typer kilder
+2. opptjent egenkapital. Spesifiseringen skal vise opptjent egenkapital fra og med 1. januar 2021, fordelt på skolevirksomhet og frie midler. Skolen skal også oppgi opptjent egenkapital som ikke er spesifisert etter denne fordelingen.
 
 Skolen skal føre avdelingsregnskap hvor det skilles mellom virksomhet etter [folkehøgskoleloven](lov/2025-06-20-99), forskrifter gitt med hjemmel i loven og vilkår gitt i godkjenningen, og øvrig virksomhet. Dersom skolen driver øvrig virksomhet, skal skolen vise hvordan felleskostnadene er fordelt på avdelingene.
 
-Årsregnskap, årsberetning og revisors beretning skal uten oppfordring sendes departementet innen 1. juni året etter regnskapsåret. Dersom skolen driver øvrig virksomhet, skal skolen også sende inn avdelingsregnskap.
+Skolen skal hvert år innen en frist fastsatt av departementet, sende inn årsregnskap, årsberetning, revisjonsberetning og opplysninger som underbygger skolens regnskap til departementet. Dersom skolen driver øvrig virksomhet, skal skolen også sende inn avdelingsregnskap. Rapporteringen skal skje på et standardisert skjema fastsatt av departementet.
 
-> **Endres** ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
+> Endret ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
 
 ### § 16. Revisjon
 
-Revisjon skal utføres av statsautorisert revisor i samsvar med [revisorloven](lov/2020-11-20-128). Skoler som fører regnskap etter [kommuneloven](lov/2018-06-22-83), jf. [§ 15 andre ledd](lov/2018-06-22-83/§15/ledd/2), kan benytte revisor i tråd med [kommuneloven](lov/2018-06-22-83).
+Revisjon skal utføres av statsautorisert revisor i samsvar med [revisorloven](lov/2020-11-20-128). Skoler som fører regnskap etter [kommuneloven](lov/2018-06-22-83), jf. [§ 15 andre ledd](forskrift/2025-08-21-1693/§15/ledd/2), kan benytte revisor i tråd med [kommuneloven](lov/2018-06-22-83).
 
 Revisor skal i tillegg til regnskapsrevisjon bekrefte elevtallet på skolen, herunder kontrollere om elevtallet er dokumentert i henhold til [§§ 12](forskrift/2025-08-21-1693/§12), [14](forskrift/2025-08-21-1693/§14) og [17](forskrift/2025-08-21-1693/§17). Bekreftelsen skal gis med standardtekst som departementet fastsetter.
 
-Styret skal gjøre revisor kjent med [folkehøgskoleloven](lov/2025-06-20-99), forskrift til folkehøgskoleloven og andre relevante dokumenter.
+Revisor skal sende revisors brev med påpekninger fra regnskapsrevisjonen til Utdanningsdirektoratet.
 
-> **Endres** ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
+Dersom revisor sier fra seg revisjonsoppdraget for en skole som følge av at revisoren under sitt arbeid har påpekt vesentlige brudd på gjeldende lovkrav og den reviderte ikke iverksetter tiltak for å rette på forholdene, jf. [revisorloven § 9-6](lov/2020-11-20-128/§9-6), skal revisor uten ugrunnet opphold varsle Utdanningsdirektoratet. Det skal begrunnes hvorfor revisor sier fra seg oppdraget.
+
+Styret skal gjøre revisor kjent med [folkehøgskoleloven](lov/2025-06-20-99), [forskrift til folkehøgskoleloven](forskrift/2025-08-21-1693) og andre relevante dokumenter.
+
+> Endret ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
 
 ### § 17. Folkehøgskolens kontroll
 
