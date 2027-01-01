@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1936-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-04-28"
-xml_hash: "ec92b323d3d44dd87ac8966239859d9b31ae5def88c62ce019478b96085dfcc8"
+xml_hash: "426bc11c50e79ce49466e547b2b5ebf78990bc4b5c2644075f8425a45e98b3e7"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -50,7 +50,7 @@ Avgjørelser av registerføreren kan ankes av enhver som har rettslig interesse.
 
 For anke etter første ledd gjelder reglene i tvisteloven og domstolloven dersom ikke annet følger av [§ 10](lov/1935-06-07-2/§10). Anken hører under lagmannsretten i det lagdømme der registerføreren har sete, og behandles etter reglene om anke over kjennelser og beslutninger. Reglene i [tvisteloven § 29-3](lov/2005-06-17-90/§29-3) om begrensninger i ankegrunnene gjelder ikke.
 
-> Endret ved lover [9 mars 1962 nr. 1](lov/1962-03-09-1), [7 apr 1972 nr. 13](lov/1972-04-07-13), [29 juni 1990 nr. 47](lov/1990-06-29-47), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved lover [9 mars 1962 nr. 1](lov/1962-03-09-1), [7 apr 1972 nr. 13](lov/1972-04-07-13), [29 juni 1990 nr. 47](lov/1990-06-29-47), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ## Kapitel 2. Fremgangsmåten ved tinglysing.
 
@@ -106,19 +106,19 @@ Blir et dokument nektet tinglyst, gjøres anmerkning om det i grunnboken. Den so
 
 Underretning som nevnt i første ledd skal gis også i andre tilfelle hvor noen har forlangt en forretning og ikke fått medhold ved registerførerens avgjørelse.
 
-> Endret ved lover [7 apr 1972 nr. 13](lov/1972-04-07-13), [29 juni 1990 nr. 47](lov/1990-06-29-47), [9 jan 1998 nr. 5](lov/1998-01-09-5), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3), [20 juni 2014 nr. 45](lov/2014-06-20-45) (ikr. 18 apr 2017 iflg. [res. 31 mars 2017 nr. 414](forskrift/2017-03-31-414), se loven del IV og res. for overgangsbestemmelser).
+> Endret ved lover [7 apr 1972 nr. 13](lov/1972-04-07-13), [29 juni 1990 nr. 47](lov/1990-06-29-47), [9 jan 1998 nr. 5](lov/1998-01-09-5), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), [20 juni 2014 nr. 45](lov/2014-06-20-45) (ikr. 18 apr 2017 iflg. [res. 31 mars 2017 nr. 414](forskrift/2017-03-31-414), se loven del IV og res. for overgangsbestemmelser).
 
 ### § 10
 
 For den som har fått underretning etter [§ 9](lov/1935-06-07-2/§9), er fristen for å anke en måned fra den dag da underretningen ble sendt. For andre er fristen en måned fra den dag da vedkommende har fått eller burde ha skaffet seg kjennskap til avgjørelsen, jf. likevel [§§ 10 a](lov/1935-06-07-2/§10a) og [10 b](lov/1935-06-07-2/§10b).
 
-Om oversitting av ankefristen gjelder [forvaltningsloven § 31](lov/1967-02-10/§31) tilsvarende, jf. likevel §§ 10 a og 10 b.
+Om oversitting av ankefristen gjelder [forvaltningsloven § 31](lov/1967-02-10/§31) tilsvarende, jf. likevel [§§ 10 a](lov/1935-06-07-2/§10a) og [10 b](lov/1935-06-07-2/§10b).
 
 Registerføreren skal tilrettelegge saken for ankedomstolen og gi slik redegjørelse for saken som er nødvendig for ankedomstolen.
 
 Om dekning av sakskostnader av det offentlige gjelder [forvaltningsloven § 36](lov/1967-02-10/§36) første ledd og tredje ledd første og annet punktum tilsvarende.
 
-> Endret ved lover [9 mars 1962 nr. 1](lov/1962-03-09-1), [19 juni 1969 nr. 54](lov/1969-06-19-54), [7 apr 1972 nr. 13](lov/1972-04-07-13), [29 juni 1990 nr. 47](lov/1990-06-29-47), [12 jan 1995 nr. 4](lov/1995-01-12-4) (ikr. 1 apr 1995), [28 apr 2000 nr. 34](lov/2000-04-28-34) (ikr. 1 juli 2000 iflg. [res. 28 apr 2000 nr. 366](forskrift/2000-04-28-366)), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved lover [9 mars 1962 nr. 1](lov/1962-03-09-1), [19 juni 1969 nr. 54](lov/1969-06-19-54), [7 apr 1972 nr. 13](lov/1972-04-07-13), [29 juni 1990 nr. 47](lov/1990-06-29-47), [12 jan 1995 nr. 4](lov/1995-01-12-4) (ikr. 1 apr 1995), [28 apr 2000 nr. 34](lov/2000-04-28-34) (ikr. 1 juli 2000 iflg. [res. 28 apr 2000 nr. 366](forskrift/2000-04-28-366)), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 10 a
 
@@ -126,7 +126,7 @@ Erklæres anke over at et dokument er nektet tinglyst etter utløpet av fristen 
 
 Er det senere registrerte dokument en pantobligasjon som følger reglene for omsetningsgjeldsbrev, kan en anke heller ikke tas til følge dersom dette kan medføre tap for noen som i god tro har ervervet obligasjonen etter utløpet av fristen i [§ 10](lov/1935-06-07-2/§10) første ledd første punktum. Innehaveren av en slik pantobligasjon som er registrert etter det dokument som anken gjelder, plikter etter pålegg av registerføreren å innlevere obligasjonen til påtegning om anken eller til oppbevaring under saken. Registerføreren kan nedlegge forbud mot at innehaveren avhender obligasjonen før påtegning er gitt eller anken er endelig avgjort. Anken kan ikke tas til følge uten at obligasjonen er gitt påtegning eller oppbevares hos registerføreren eller på annen betryggende måte.
 
-> Tilføyd ved lov [7 apr 1972 nr. 13](lov/1972-04-07-13), endret ved lover [29 juni 1990 nr. 47](lov/1990-06-29-47), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3), [20 juni 2014 nr. 45](lov/2014-06-20-45) (ikr. 18 apr 2017 iflg. [res. 31 mars 2017 nr. 414](forskrift/2017-03-31-414), se loven del IV og res. for overgangsbestemmelser).
+> Tilføyd ved lov [7 apr 1972 nr. 13](lov/1972-04-07-13), endret ved lover [29 juni 1990 nr. 47](lov/1990-06-29-47), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), [20 juni 2014 nr. 45](lov/2014-06-20-45) (ikr. 18 apr 2017 iflg. [res. 31 mars 2017 nr. 414](forskrift/2017-03-31-414), se loven del IV og res. for overgangsbestemmelser).
 
 ### § 10 b
 
@@ -134,7 +134,7 @@ Anke over at en pantobligasjon som følger reglene for omsetningsgjeldsbrev, er 
 
 Innehaveren av obligasjonen plikter etter pålegg av registerføreren å innlevere den til påtegning om anken eller til oppbevaring under saken. [§ 10 a](lov/1935-06-07-2/§10a) annet ledd tredje og fjerde punktum gjelder tilsvarende.
 
-> Tilføyd ved lov [7 apr 1972 nr. 13](lov/1972-04-07-13), endret ved lover [29 juni 1990 nr. 47](lov/1990-06-29-47), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Tilføyd ved lov [7 apr 1972 nr. 13](lov/1972-04-07-13), endret ved lover [29 juni 1990 nr. 47](lov/1990-06-29-47), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved lov [26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 10 c. (Opphevet)
 
@@ -278,11 +278,11 @@ Bestemmelsene i [§ 20](lov/1935-06-07-2/§20) får ikke anvendelse:
 
 ### § 23
 
-For at en rett som er stiftet ved avtale, skal kunne stå seg overfor konkurs, må rettsstiftelsen utenfor de tilfeller som er nevnt i [§ 21](lov/1935-06-07-2/§21) tredje ledd og [§ 22](lov/1935-06-07-2/§22), være registrert senest dagen før konkursåpningen. Har det vært åpnet forhandling om tvangsakkord under en umiddelbart forutgående gjeldsforhandling, jf. [lov om fordringshavernes dekningsrett § 1-4](lov/1984-06-08-59/§1-4) sjette ledd, må rettsstiftelsen være registrert senest dagen før åpningen av forhandling om tvangsakkord. Når rettsstiftelsen er foretatt med samtykke av gjeldsnemnda, er likevel dens gyldighet overfor konkursboet ikke avhengig av tinglysing.
+For at en rett som er stiftet ved avtale, skal kunne stå seg overfor konkurs, må rettsstiftelsen utenfor de tilfeller som er nevnt i [§ 21 tredje ledd](lov/1935-06-07-2/§21/ledd/3) og [§ 22](lov/1935-06-07-2/§22), være registrert senest dagen før konkursåpningen. Har det vært åpnet konkurs etter en umiddelbart forutgående rekonstruksjonsforhandling, jf. [lov om fordringshavernes dekningsrett § 1-4](lov/1984-06-08-59/§1-4) femte ledd, må rettsstiftelsen være registrert senest dagen før åpningen av rekonstruksjonsforhandlingen. Når rettsstiftelsen er foretatt med samtykke av rekonstruksjonsutvalget, er likevel dens gyldighet overfor konkursboet ikke avhengig av tinglysing.
 
-For at en rett som er stiftet ved avtale, skal kunne stå seg ved tvangsakkord, må rettsstiftelsen utenfor de tilfeller som er nevnt i [§ 21](lov/1935-06-07-2/§21) tredje ledd og [§ 22](lov/1935-06-07-2/§22), være registrert senest dagen før åpningen av forhandling om tvangsakkord.
+For at en rett som er stiftet ved avtale, skal kunne stå seg ved en rekonstruksjonsforhandling, må rettsstiftelsen utenfor de tilfeller som er nevnt i [§ 21 tredje ledd](lov/1935-06-07-2/§21/ledd/3) og [§ 22](lov/1935-06-07-2/§22), være registrert senest dagen før åpningen av rekonstruksjonsforhandlingen.
 
-> Endret ved lover [8 juni 1984 nr. 60](lov/1984-06-08-60), [20 juni 2014 nr. 45](lov/2014-06-20-45) (ikr. 18 apr 2017 iflg. [res. 31 mars 2017 nr. 414](forskrift/2017-03-31-414), se loven del IV og res. for overgangsbestemmelser). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [8 juni 1984 nr. 60](lov/1984-06-08-60), [20 juni 2014 nr. 45](lov/2014-06-20-45) (ikr. 18 apr 2017 iflg. [res. 31 mars 2017 nr. 414](forskrift/2017-03-31-414), se loven del IV og res. for overgangsbestemmelser), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 24
 
@@ -360,13 +360,13 @@ En heftelse skal slettes av grunnboken når det tinglyses bevis for at den er fa
 
 For at en pantobligasjon som følger reglene for omsetningsgjeldsbrev, eller en panterett som er knyttet til et innløsningspapir som ikke er et omsetningsgjeldsbrev, skal kunne slettes etter bestemmelsen i første ledd, må når ikke annet er bestemt ved lov, kvittering eller samtykke være skrevet på dokumentet eller dette må leveres inn til registerføreren til påtegning om utslettelsen. Dette gjelder likevel ikke når det i dokumentet er tatt forbehold om at det ikke kan overdras. Dette gjelder heller ikke når den berettigede etter grunnboken er en bank som har konsesjon som bank etter [finansforetaksloven § 2-7](lov/2015-04-10-17/§2-7), en bank med filial i Norge og hovedsete i en annen EØS-stat som har rett til å drive virksomhet som bank i Norge etter [finansforetaksloven § 5-2](lov/2015-04-10-17/§5-2), eller en institusjon som nevnt i [finansforetaksloven § 1-6](lov/2015-04-10-17/§1-6) første ledd, og banken eller institusjonen ber om sletting uten fremleggelse av originaldokumentet. I slike tilfeller er banken eller institusjonen ansvarlig for ethvert tap som måtte oppstå som følge av at dokumentet verken tilintetgjøres eller gis påtegning om at det er slettet av grunnboken.
 
-En heftelse som er falt bort ved tvangssalg eller salg etter [konkursloven § 117a](lov/1984-06-08-58/§117a), skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres skjøte som viser at heftelsen er falt bort. En pantheftelse som er falt bort ved tvangsakkord, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres en stadfestelseskjennelse etter [konkursloven § 52](lov/1984-06-08-58/§52), jf. [§ 53](lov/1984-06-08-58/§53), som viser at heftelsen er falt bort.
+En heftelse som er falt bort ved tvangssalg eller salg etter [konkursloven § 117a](lov/1984-06-08-58/§117a), skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres skjøte som viser at heftelsen er falt bort. En pantheftelse som er falt bort ved rekonstruksjonsforhandling, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres en stadfestelseskjennelse etter [konkursloven § 49](lov/1984-06-08-58/§49), jf. [§ 56](lov/1984-06-08-58/§56), som viser at heftelsen er falt bort.
 
 Er det bevis som forlanges tinglyst, ikke tilstrekkelig til at heftelsen kan slettes, skal tinglysing nektes.
 
 For nedkvittering, prioritetsvikelse eller andre disposisjoner som begrenser omfanget eller verdien av en tinglyst heftelse, gjelder første til fjerde ledd tilsvarende.
 
-> Endret ved lover 18 des 1959 nr. 2, [7 apr 1972 nr. 13](lov/1972-04-07-13), [13 juni 1975 nr. 38](lov/1975-06-13-38), [26 juni 1992 nr. 86](lov/1992-06-26-86), [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [31 mars 2017 nr. 14](lov/2017-03-31-14) (ikr. 18 april 2017 iflg. [res. 31 mars 2017 nr. 414](forskrift/2017-03-31-414), se denne for overgangsbestemmelser). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover 18 des 1959 nr. 2, [7 apr 1972 nr. 13](lov/1972-04-07-13), [13 juni 1975 nr. 38](lov/1975-06-13-38), [26 juni 1992 nr. 86](lov/1992-06-26-86), [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [12 sep 2003 nr. 93](lov/2003-09-12-93) (ikr. 1 jan 2004 iflg. [res. 12 sep 2003 nr. 1136](forskrift/2003-09-12-1136)), [31 mars 2017 nr. 14](lov/2017-03-31-14) (ikr. 18 april 2017 iflg. [res. 31 mars 2017 nr. 414](forskrift/2017-03-31-414), se denne for overgangsbestemmelser), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 32 a
 
