@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2025-07-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "90710d22fa344b3a41cb0e55dc2d89918629bfc10bba213ef626a0caf8412d80"
+xml_hash: "6e5a62b16612e6195536197133cc2f5d732022be80cedd057c4cc91995f598be"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-04-29T11:20:30.048320+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -38,7 +38,9 @@ Kostnadene med saksbehandlingen omfatter tid til forberedelse, dokumentgjennomga
 
 ## § 4. Prinsipper for søknadsgebyrer og tidspunkt for fakturering
 
-Søkeren plikter å betale gebyr for behandling av søknaden på kr 1 510 per time frem til saken er avsluttet. Statens jernbanetilsyn sender faktura til søkeren når behandlingen av saken er avsluttet.
+Søkeren plikter å betale gebyr for behandling av søknaden på kr 1 630 per time frem til saken er avsluttet. Statens jernbanetilsyn sender faktura til søkeren når behandlingen av saken er avsluttet.
+
+> Endret ved forskrift [21 des 2026 nr. 3196](forskrift/2026-12-21-3196) (i kraft 1 jan 2027).
 
 ## § 5. Estimat for gebyr
 
