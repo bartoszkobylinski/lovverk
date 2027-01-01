@@ -11,13 +11,13 @@ ministry:
   - "Landbruks- og matdepartementet"
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2009-08-18"
-last_change_in_force: "2026-09-28"
+last_change_in_force: "2027-01-01"
 last_updated: "2013-07-25"
-xml_hash: "c69732e84a0c7d197ed835e34915430805f3a6c1024fc905b1e550805e1d6e3c"
+xml_hash: "2f23a339d28363e8f0b4cacaefaf244723a768f27c0846413fca2860c9ec6df1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-01T10:53:16.759325+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,11 +34,9 @@ eu_basis: []
 
 EØS-avtalen vedlegg II kapittel XII nr. 54zzd (forordning [(EF) nr. 645/2000](eu/32000r0645)) om fastsettelse av nærmere gjennomføringsregler som er nødvendige for riktig anvendelse av visse bestemmelser i artikkel 7 i rådsdirektiv [86/362/EØF](eu/31986l0362) og i artikkel 4 i rådsdirektiv [90/642/EØF](eu/31990l0642) om kontroll av grenseverdier for rester av plantevernmidler på og i henholdsvis korn og visse produkter av vegetabilsk opprinnelse, herunder frukt og grønnsaker gjelder som forskrift med de tilpasninger som følger av vedlegg II, protokoll 1 til avtalen og avtalen for øvrig.
 
-## § 3. Direktiv 2002/63/EF
+## § 3. (Opphevet)
 
-EØS-avtalen vedlegg II kapittel XII nr. 54zz (direktiv [2002/63/EF](eu/32002l0063)) om fastsettelse av fellesskapsmetoder for prøvetaking ved offentlig kontroll av rester av plantevernmidler i og på produkter av vegetabilsk og animalsk opprinnelse og om oppheving av direktiv [79/700/EØF](eu/31979l0700) gjelder som forskrift med de tilpasninger som følger av vedlegg II, protokoll 1 til avtalen og avtalen for øvrig.
-
-> Oppheves ved forskrift [13 juli 2026 nr. 1558](forskrift/2026-07-13-1558) (i kraft 1 jan 2027).
+> Opphevet ved forskrift [13 juli 2026 nr. 1558](forskrift/2026-07-13-1558) (i kraft 1 jan 2027).
 
 ## § 4. Innhold av rester av plantevernmidler i barnemat mv.
 
