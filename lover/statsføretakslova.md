@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Digitaliserings- og forvaltningsdepartementet"
 date_in_force: "2026-01-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "86e04bad5b4ea9c0f50cef5d297fd7beb21a481dd050b1754b2e216f4325cbfe"
+xml_hash: "2fb203719f4c04c724722fb095b380dbcbbcb956f808539da495f9376467ae0c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -392,11 +392,11 @@ Føretaksmøtet fastset godtgjersle til styremedlemer, varamedlemer og observat�
 
 ### § 5-16. Krav om gjelds- og konkurshandsaming
 
-(1) Krav om gjeldsforhandling eller konkursforhandling for føretaket kan berre setjast fram av styret.
+(1) Krav om rekonstruksjonsforhandling eller konkursforhandling for føretaket kan berre setjast fram av styret.
 
 (2) Under konkurshandsaming representerer styret føretaket som konkursskuldnar.
 
-> **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 5-17. Sakshandsaminga til styret
 
