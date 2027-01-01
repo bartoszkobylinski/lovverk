@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2009-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "bc6804a217a34508af3148bdc75586f4988374285d83f1e403ca9edf2e6447a6"
+xml_hash: "2cc67cf46d12513ed14ea97ebe46ddae67491dadbc717dc561d48de5da923d3a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -119,13 +119,13 @@ Dokumentasjonen skal oppbevares i minst tre år, og være tilgjengelig for Finan
 
 ### § 9. Internrevisjon
 
-Foretak som nevnt i [§ 1](forskrift/2008-09-22-1080/§1) første ledd nr. 1, 4 og 5 skal ha internrevisjon. Det samme gjelder foretak som nevnt i [§ 1](forskrift/2008-09-22-1080/§1) første ledd som i mer enn 12 måneder har hatt en samlet forvaltningskapital for egen og kunders regning på mer enn 10 milliarder kroner eller inngår i finanskonsern med samlet forvaltningskapital som overstiger dette.
+Foretak som nevnt i [§ 1 første ledd nr. 1](forskrift/2008-09-22-1080/§1/ledd/1/nummer/1) skal ha internrevisjon. Det samme gjelder foretak som nevnt i [§ 1](forskrift/2008-09-22-1080/§1) første ledd som i mer enn 12 måneder har hatt en samlet forvaltningskapital for egen og kunders regning på mer enn 10 milliarder kroner eller inngår i finanskonsern med samlet forvaltningskapital som overstiger dette.
 
 Leder av internrevisjonen skal tilsettes og avskjediges av styret, ha rett til å møte i styremøtene, samt avgi rapport om risikostyringen og internkontrollen minimum én gang pr. år. Styret skal godkjenne internrevisjonens ressurser og planer på årlig basis.
 
 Internrevisjonen skal gjennomføres i henhold til anerkjente standarder og løpende følge foretakets virksomhet.
 
-> Endret ved [forskrifter 9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [22 juni 2022 nr. 1139](forskrift/2022-06-22-1139) (i kraft 1 jan 2023), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ### § 10. Uavhengig bekreftelse
 
