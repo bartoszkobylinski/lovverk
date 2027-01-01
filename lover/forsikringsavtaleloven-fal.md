@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1990-07-01"
-last_change_in_force: "2025-04-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-03-01"
-xml_hash: "1f68fdaf7a3639f8c77f5f9baf9531f9ebe095402fd783bfa779df98a0ea59be"
+xml_hash: "606242796426421c1d10f6838021ffd60e50416a5edf34201a1fcb77e8e169b8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -473,7 +473,7 @@ I tvilstilfeller avgjør Kongen om en forsikring er skadeforsikring.
 
 Bestemmelsene i lovens tredje del gjelder ikke for avtaler om kreditt og kausjonsforsikring.
 
-> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 1-1.
+> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 1-1).
 
 ### § 2-2. (definisjoner)
 
@@ -488,7 +488,7 @@ I lovens tredje del betyr
    2. at sikrede eller andre ved bruk, oppbevaring eller vedlikehold av forsikringsgjenstanden skal ha bestemte kvalifikasjoner eller sertifikater,
    3. at sikrede eller andre ved bruk, oppbevaring eller vedlikehold av forsikringsgjenstanden skal gå fram på bestemte angitte måter.
 
-> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 1-2.
+> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 1-2).
 
 ### § 2-3. (adgangen til å fravike lovens tredje del)
 
@@ -496,7 +496,7 @@ Når ikke annet er sagt, kan bestemmelsene i tredje del ikke fravikes til skade 
 
 Med unntak for ansvarsforsikring etter [§ 7-8](lov/1989-06-16-69/§7-8) kan bestemmelsene likevel fravikes ved avtale om store risikoer, jf. [§ 1-3](lov/1989-06-16-69/§1-3) annet ledd, eller ved forsikring i tilknytning til næringsvirksomhet når virksomheten hovedsakelig foregår i utlandet.
 
-> Endret ved lover [24 juni 1994 nr. 39](lov/1994-06-24-39) (ikr. 1 okt 1994), [17 juli 1998 nr. 56](lov/1998-07-17-56) (ikr. 1 jan 1999), [27 juni 2008 nr. 65](lov/2008-06-27-65) (ikr. 1 jan 2009 iflg. [res. 27 juni 2008 nr. 750](forskrift/2008-06-27-750)), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 1-3.
+> Endret ved lover [24 juni 1994 nr. 39](lov/1994-06-24-39) (ikr. 1 okt 1994), [17 juli 1998 nr. 56](lov/1998-07-17-56) (ikr. 1 jan 1999), [27 juni 2008 nr. 65](lov/2008-06-27-65) (ikr. 1 jan 2009 iflg. [res. 27 juni 2008 nr. 750](forskrift/2008-06-27-750)), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 1-3).
 
 ### § 2-4. (anvendelse av lovens tredje del for forsikringsformidlere og andre)
 
@@ -540,7 +540,7 @@ Har forsikringstakeren sendt en anmodning i et skriftlig dokument om en bestemt 
 
 Skal forsikringsforetakets ansvar begynne å løpe en bestemt dag uten at tidspunktet er angitt, begynner ansvaret kl 0000. Gjelder en forsikring til en bestemt dag uten at tidspunktet er angitt, opphører ansvaret kl 2400.
 
-> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 3-1.
+> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 3-1).
 
 ### § 3-2. (automatisk fornyelse)
 
@@ -590,13 +590,13 @@ Oppsigelsen må foretas uten ugrunnet opphold etter at forsikringsforetaket ble 
 
 Det som er bestemt om oppsigelse i første ledd annet punktum, gjelder tilsvarende for forbehold om at forsikringen skal opphøre dersom en bestemt hendelse inntreffer.
 
-> Endret ved lover [29 apr 2005 nr. 22](lov/2005-04-29-22) (ikr. 1 jan 2006 iflg. [res. 29 apr 2005 nr. 366](forskrift/2005-04-29-366)), tidligere § 3-3, [27 juni 2008 nr. 65](lov/2008-06-27-65) (ikr. 1 jan 2009 iflg. [res. 27 juni 2008 nr. 750](forskrift/2008-06-27-750)), [17 juni 2016 nr. 29](lov/2016-06-17-29) (ikr. 1 juli 2016 iflg. [res. 17 juni 2016 nr. 703](forskrift/2016-06-17-703)), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
+> Endret ved lover [29 apr 2005 nr. 22](lov/2005-04-29-22) (ikr. 1 jan 2006 iflg. [res. 29 apr 2005 nr. 366](forskrift/2005-04-29-366), tidligere § 3-3), [27 juni 2008 nr. 65](lov/2008-06-27-65) (ikr. 1 jan 2009 iflg. [res. 27 juni 2008 nr. 750](forskrift/2008-06-27-750)), [17 juni 2016 nr. 29](lov/2016-06-17-29) (ikr. 1 juli 2016 iflg. [res. 17 juni 2016 nr. 703](forskrift/2016-06-17-703)), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
 
 ### § 3-8. (endring av vilkårene i forsikringstiden)
 
 Forsikringsforetaket kan ikke ta forbehold om å endre vilkårene i forsikringstiden.
 
-> Endret ved lover [29 apr 2005 nr. 22](lov/2005-04-29-22) (ikr. 1 jan 2006 iflg. [res. 29 apr 2005 nr. 366](forskrift/2005-04-29-366)), tidligere § 3-4, [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
+> Endret ved lover [29 apr 2005 nr. 22](lov/2005-04-29-22) (ikr. 1 jan 2006 iflg. [res. 29 apr 2005 nr. 366](forskrift/2005-04-29-366), tidligere § 3-4), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
 
 ### § 3-9. (oppgjøret når forsikringsforholdet blir avbrutt i forsikringstiden)
 
@@ -606,7 +606,7 @@ Premien som skal godskrives forsikringstakeren, skal utgjøre en forholdsmessig 
 
 Forsikringsforetaket kan ikke kreve gebyr for kostnader ved at forsikringen opphører i forsikringstiden.
 
-> Endret ved lover [29 apr 2005 nr. 22](lov/2005-04-29-22) (ikr. 1 jan 2006 iflg. [res. 29 apr 2005 nr. 366](forskrift/2005-04-29-366)), tidligere § 3-5, [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
+> Endret ved lover [29 apr 2005 nr. 22](lov/2005-04-29-22) (ikr. 1 jan 2006 iflg. [res. 29 apr 2005 nr. 366](forskrift/2005-04-29-366), tidligere § 3-5), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
 
 ### Kapittel 4. Alminnelige forutsetninger for forsikringsforetakets ansvar etter forsikringsavtalen
 
@@ -1054,7 +1054,7 @@ Forsikringsforetakets plikter etter lovens fjerde del gjelder så langt de passe
 
 Når det er nødvendig som følge av avtale med fremmed stat,[^1] kan Kongen gi supplerende bestemmelser til [del B](lov/1989-06-16-69/delb).
 
-> Tilføyd ved lov [27 nov 1992 nr. 113](lov/1992-11-27-113), endret ved lover [24 juni 1994 nr. 40](lov/1994-06-24-40), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 10-4.
+> Tilføyd ved lov [27 nov 1992 nr. 113](lov/1992-11-27-113), endret ved lover [24 juni 1994 nr. 40](lov/1994-06-24-40), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 10-4).
 
 1 Jf. [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9).
 
@@ -1077,7 +1077,7 @@ Dersom det i forbindelse med tegningen er oppnevnt begunstiget, skal forsikrings
 
 Har forsikringsforetaket forsømt sin plikt til å gi informasjon i samsvar med annet ledd bokstavene a til c, kan det bare påberope seg vedkommende bestemmelse dersom forsikringstakeren likevel var kjent med vilkåret.
 
-> Endret ved lover [24 jan 1997 nr. 14](lov/1997-01-24-14), [13 juni 1997 nr. 46](lov/1997-06-13-46), [17 juni 2016 nr. 29](lov/2016-06-17-29) (ikr. 1 juli 2016 iflg. [res. 17 juni 2016 nr. 703](forskrift/2016-06-17-703)), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 11-2.
+> Endret ved lover [24 jan 1997 nr. 14](lov/1997-01-24-14), [13 juni 1997 nr. 46](lov/1997-06-13-46), [17 juni 2016 nr. 29](lov/2016-06-17-29) (ikr. 1 juli 2016 iflg. [res. 17 juni 2016 nr. 703](forskrift/2016-06-17-703)), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 11-2).
 
 ### § 11-2. (informasjon til forsikringstaker)
 
@@ -1087,7 +1087,7 @@ Gjelder forsikringen for ett år eller mindre, skal informasjon etter første le
 
 Forsikringsforetaket skal på anmodning fra tidligere medlemmer av kollektive pensjonsordninger og andre sikrede etter slike ordninger gi informasjon om verdien av opptjente pensjonsrettigheter og vilkårene for forvaltning og regulering av pensjonsrettighetene.
 
-> Endret ved lover [13 des 2019 nr. 79](lov/2019-12-13-79) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1778](forskrift/2019-12-13-1778)), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 11-3.
+> Endret ved lover [13 des 2019 nr. 79](lov/2019-12-13-79) (ikr. 1 jan 2020 iflg. [res. 13 des 2019 nr. 1778](forskrift/2019-12-13-1778)), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 11-3).
 
 ### § 11-3. (personlig anbefaling om forsikringsbaserte investeringsprodukter)
 
@@ -1189,7 +1189,7 @@ Er gjenkjøpsverdien av en individuell livsforsikring utbetalt til forsikringsta
 
 Forsikringsforetaket skal, senest i forbindelse med utbetalingen av gjenkjøpsverdien, varsle forsikringstakeren om retten til fortsatt forsikring. Krav om slik forsikring må settes fram innen 6 måneder etter at varslet ble sendt.
 
-> Endret ved lover [29 apr 2005 nr. 22](lov/2005-04-29-22) (ikr. 1 jan 2006 iflg. [res. 29 apr 2005 nr. 366](forskrift/2005-04-29-366)), tidligere § 12-8, [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
+> Endret ved lover [29 apr 2005 nr. 22](lov/2005-04-29-22) (ikr. 1 jan 2006 iflg. [res. 29 apr 2005 nr. 366](forskrift/2005-04-29-366), tidligere § 12-8), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
 
 ### § 12-11. (midlertidig dekning ved livsforsikring)
 
@@ -1201,7 +1201,7 @@ Den midlertidige dekning skal ha samme omfang som den forsikring det er søkt om
 
 Har forsikringsforetaket ikke senest samtidig med at søknad om en bestemt forsikring er mottatt, gjort forsikringstakeren oppmerksom på muligheten for å få midlertidig dekning, svarer foretaket som om slik dekning var avtalt.
 
-> Endret ved lover [29 apr 2005 nr. 22](lov/2005-04-29-22) (ikr. 1 jan 2006 iflg. [res. 29 apr 2005 nr. 366](forskrift/2005-04-29-366)), tidligere § 12-9, [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
+> Endret ved lover [29 apr 2005 nr. 22](lov/2005-04-29-22) (ikr. 1 jan 2006 iflg. [res. 29 apr 2005 nr. 366](forskrift/2005-04-29-366), tidligere § 12-9), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
 
 ### Kapittel 13. Alminnelige forutsetninger for forsikringsforetakets ansvar etter forsikringsavtalen
 
@@ -1219,7 +1219,7 @@ Forsikringsforetaket kan be om opplysninger som kan ha betydning for dets vurder
 
 Så lenge forsikringsforetaket ikke har påtatt seg å dekke forsikringen, skal forsikringstakeren og den forsikrede svare på de spørsmålene som foretaket stiller for å kunne vurdere risikoen. Forsikringstakeren og den forsikrede skal gi riktige og fullstendige svar på foretakets spørsmål. På oppfordring fra foretaket skal forsikringstakeren og den forsikrede gi opplysninger om særlige forhold som de må forstå er av vesentlig betydning for foretakets vurdering av risikoen.
 
-> Endret ved lover [27 juni 2008 nr. 65](lov/2008-06-27-65) (ikr. 1 jan 2009 iflg. [res. 27 juni 2008 nr. 750](forskrift/2008-06-27-750)), tidligere § 13-1, [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
+> Endret ved lover [27 juni 2008 nr. 65](lov/2008-06-27-65) (ikr. 1 jan 2009 iflg. [res. 27 juni 2008 nr. 750](forskrift/2008-06-27-750), tidligere § 13-1), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
 
 ### § 13-1 b. (tidsgrense for helseopplysninger)
 
@@ -1392,7 +1392,7 @@ Har flere personer tegnet forsikring i fellesskap, og forsikringssummen kommer t
 
 En forsikringssum som forfaller ved en annen begivenhet enn forsikringstakerens død, tilfaller forsikringstakeren.
 
-> Endret ved lover [4 juli 1991 nr. 47](lov/1991-07-04-47), [19 des 2008 nr. 112](lov/2008-12-19-112) (ikr. 1 juli 2009 iflg. [res. 19 des 2008 nr. 1528](forskrift/2008-12-19-1528)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
+> Endret ved lover [4 juli 1991 nr. 47](lov/1991-07-04-47), [19 des 2008 nr. 112](lov/2008-12-19-112) (ikr. 1 juli 2009 iflg. [res. 19 des 2008 nr. 1528](forskrift/2008-12-19-1528)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)).
 
 ### § 15-2. (oppnevnelse av begunstiget)
 
@@ -1421,7 +1421,7 @@ Dersom ikke annet er bestemt eller følger av forholdet, gjelder følgende:
 5. Er den forsikredes arvinger oppnevnt, omfatter dette også arvinger etter testament.
 6. Er forsikringen pantsatt ved forsikringstakerens død, gjelder [arveloven § 58](lov/2019-06-14-21/§58) bokstav d tilsvarende i forholdet mellom dødsboet og den begunstigede.
 
-> Endret ved lov [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149).
+> Endret ved lov [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)).
 
 ### § 15-5. (retten etter forsikringsavtalen når det er oppnevnt en begunstiget)
 
@@ -1461,7 +1461,7 @@ Er forsikringen pantsatt ved den forsikredes død, og blir pantekravet dekket av
 
 Reglene i [arveloven § 72](lov/2019-06-14-21/§72) gjelder tilsvarende for den som har rett til en forsikringssum etter bestemmelsene i dette kapitlet. Dette gjelder også for forsikringsytelser som utløses av invaliditet som er en følge av handlingen. Ved forsikring på fremmed liv tilfaller ytelser som frakjennes forsikringstakeren, den forsikrede, eller hvis den forsikrede er død, den forsikredes etterlatte etter reglene i [§ 15-1](lov/1989-06-16-69/§15-1) annet og tredje ledd.
 
-> Endret ved lov [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149).
+> Endret ved lov [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)).
 
 ### § 15-10. (livrenteforsikring)
 
@@ -1483,7 +1483,7 @@ Ved livrenteforsikring kan rentenyterens fordringshavere søke dekning i den lø
 
 ### § 16-2. (omstøtelse av premiebetaling ved konkurs o l)
 
-Forsikringstakerens konkursbo, tvangsakkordbo eller insolvente dødsbo kan kreve vederlag av forsikringsforetaket for premiebetaling som er skjedd i de siste tre år før fristdagen, jf [lov 8 juni 1984 nr. 59](lov/1984-06-08-59) om fordringshavernes dekningsrett [§ 1-2](lov/1984-06-08-59/§1-2), i den utstrekning premiebetalingen da den skjedde var åpenbart urimelig, hensett til forsikringstakerens økonomiske stilling og forholdene ellers. Vederlaget utgjør den økning i forsikringens verdi som skyldes den urimelige premiebetalingen. Dersom boet vil gjøre vederlagskrav gjeldende mot forsikringsforetaket, skal det også varsle forsikringstaker en og den som har krav på forsikringssummen ved forfall.
+Forsikringstakerens konkursbo, rekonstruksjonsforhandlingsbo eller insolvente dødsbo kan kreve vederlag av forsikringsforetaket for premiebetaling som er skjedd i de siste tre år før fristdagen, jf. [lov 8 juni 1984 nr. 59](lov/1984-06-08-59) om fordringshavernes dekningsrett [§ 1-2](lov/1984-06-08-59/§1-2), i den utstrekning premiebetalingen da den skjedde var åpenbart urimelig, hensett til forsikringstakerens økonomiske stilling og forholdene ellers. Vederlaget utgjør den økning i forsikringens verdi som skyldes den urimelige premiebetalingen. Dersom boet vil gjøre vederlagskrav gjeldende mot forsikringsforetaket, skal det også varsle forsikringstaker en og den som har krav på forsikringssummen ved forfall.
 
 Dersom forsikringssummen er utbetalt, kan boet kreve et beløp som nevnt i første ledd tilbakeført fra den som har fått forsikringssummen utbetalt. [§ 15-6](lov/1989-06-16-69/§15-6) siste ledd gjelder i så fall tilsvarende.
 
@@ -1493,7 +1493,7 @@ Har den begunstigede eller noen som har vern etter [§ 16-1](lov/1989-06-16-69/�
 
 Betaling av premie for pensjonsforsikring i den utstrekning premiene var eller kunne ha vært fradragsberettiget ved beregningen av forsikringstakerens skattbare inntekt, skal ikke regnes som urimelig etter reglene i første ledd.
 
-> Endret ved lover [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), [20 des 2023 nr. 110](lov/2023-12-20-110) (i kraft 24 mai 2024 iflg. [res. 24 mai 2024 nr. 811](forskrift/2024-05-24-811)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), [20 des 2023 nr. 110](lov/2023-12-20-110) (i kraft 24 mai 2024 iflg. [res. 24 mai 2024 nr. 811](forskrift/2024-05-24-811)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### Kapittel 17. Registrering av livsforsikring.
 
@@ -1512,11 +1512,11 @@ Et tidligere registrert rettserverv kan kreves slettet dersom det legges fram be
 
 En gjenkallelig oppnevnelse av en begunstiget kan registreres eller slettes bare etter begjæring fra den som ifølge registeret er forsikringstaker. Melding fra forsikringstakeren etter [§ 15-3](lov/1989-06-16-69/§15-3) første ledd anses som begjæring om registrering eller sletting.
 
-Er det åpnet offentlig skifte av forsikringstakerens bo, skal dette registreres dersom det begjæres av tingretten, jf [arveloven § 91](lov/2019-06-14-21/§91) annet ledd. Er det åpnet offentlige forhandlinger om tvangsakkord, eller er konkurs åpnet i forsikringstakerens bo, skal dette registreres på begjæring av gjeldsnemnda, eventuelt bostyreren eller tingretten, jf [konkursloven §§ 36](lov/1984-06-08-58/§36) og [79](lov/1984-06-08-58/§79). Tilsvarende gjelder dersom forsikringstakeren blir fratatt rettslig handleevne, jf. [vergemålsloven § 77](lov/2010-03-26-9/§77) første ledd bokstav b.
+Er det åpnet offentlig skifte av forsikringstakerens bo, skal dette registreres dersom det begjæres av tingretten, jf [arveloven § 91](lov/2019-06-14-21/§91) annet ledd. Er det åpnet rekonstruksjonsforhandling, eller er konkurs åpnet i forsikringstakerens bo, skal dette registreres på begjæring av rekonstruktøren, eventuelt bostyreren eller tingretten, jf [konkursloven §§ 6](lov/1984-06-08-58/§6) og [79](lov/1984-06-08-58/§79). Tilsvarende gjelder dersom forsikringstakeren blir fratatt rettslig handleevne, jf. [vergemålsloven § 77](lov/2010-03-26-9/§77) første ledd bokstav b.
 
 En begjæring om registrering skal føres inn i en journal samme dag som den kommer til forsikringsforetaket, og innføres i registeret snarest mulig.
 
-> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)), [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 17-2. (utskrift)
 
@@ -1556,7 +1556,7 @@ Har forsikringsforetaket i god tro utbetalt forsikringssummen eller gjenkjøpsve
 
 Overfor den som i god tro har registrert en rettighet stiftet ved avtale med den som ifølge registeret er forsikringstaker, kan det ikke gjøres gjeldende at vedkommendes råderett bygger på et ugyldig rettserverv. Dette gjelder likevel ikke dersom ugyldigheten skyldes falsk, forfalskning, sinnssykdom, grov tvang som nevnt i [avtaleloven § 28](lov/1918-05-31-4/§28), mindreårighet eller vergemål med fratakelse av rettslig handleevne.
 
-> Endret ved [lov 26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12).
+> Endret ved [lov 26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endret ved [lov 5 apr 2013 nr. 12](lov/2013-04-05-12)).
 
 ### § 17-7. (hva som menes med forsikringstaker)
 
@@ -1887,7 +1887,7 @@ Loven trer i kraft fra den tid Kongen bestemmer.[^1] Kongen kan bestemme at de e
 
 Fra lovens ikrafttredelse oppheves [forsikringsavtaleloven av 6 juni 1930 nr. 20](lov/1930-06-06-20).
 
-> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 21-1.
+> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 21-1).
 
 1 Fra 1 juli 1990 iflg. [res. 15 des 1989 nr. 1241](forskrift/1989-12-15-1241).
 
@@ -1895,22 +1895,22 @@ Fra lovens ikrafttredelse oppheves [forsikringsavtaleloven av 6 juni 1930 nr. 20
 
 Loven gjelder fullt ut for forsikringsavtaler som blir inngått etter lovens ikrafttredelse. For eldre forsikringsavtaler gjelder loven med de unntak og særregler som følger av [§§ 24-3](lov/1989-06-16-69/§24-3) og [24-4](lov/1989-06-16-69/§24-4).
 
-> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 21-2.
+> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 21-2).
 
 ### § 24-3
 
 For avtaler om skadeforsikring som er inngått før lovens ikrafttredelse, gjelder følgende unntak og særregler: – – –
 
-> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 21-3.
+> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 21-3).
 
 ### § 24-4
 
 For avtaler om personforsikring som er inngått før lovens ikrafttredelse, gjelder følgende unntak og særregler: – – –
 
-> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 21-4.
+> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 21-4).
 
 ### § 24-5. Endringer i andre lover
 
 Fra den tid loven tar til å gjelde, gjøres følgende endringer i andre lover: – – –
 
-> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324)), tidligere § 21-5.
+> Endret ved lov [18 feb 2022 nr. 5](lov/2022-02-18-5) (i kraft 1 juli 2022 iflg. [res. 4 mars 2022 nr. 324](forskrift/2022-03-04-324), tidligere § 21-5).
