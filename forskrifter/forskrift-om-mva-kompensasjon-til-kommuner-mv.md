@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2004-01-01"
-last_change_in_force: "2023-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "5a699b40a5bdf58e943ee6fc05139905934aa56ab6f188a08f76b53d89791a1c"
+xml_hash: "a5bb290d9c6aa6de06891b2adb4ae83cd67780677151ddcc6b2228f8c2a5cd75"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,15 +34,9 @@ eu_basis: []
 
 > Endret ved [forskrift 27 jan 2011 nr. 103](forskrift/2011-01-27-103), opphevet ved [forskrift 9 des 2016 nr. 1509](forskrift/2016-12-09-1509) (i kraft 1 jan 2017).
 
-## § 4. Attestering av revisor
+## § 4. (Opphevet)
 
-Som underlagsdokumentasjon i regnskapet skal det ved innsending av skattemeldingen være underskrevet attest fra revisor som inneholder erklæring om at:
-
-1. Enheten er omfattet av kompensasjonsordningen
-2. Oppgitt beløp er kompensasjonsberettiget
-3. Opplysninger er kontrollert i henhold til god revisjonsskikk, jf. ISA 805 «Særlige hensyn ved revisjon av enkeltstående regnskapsoppstillinger og spesifikke elementer, kontoer eller poster i en regnskapsoppstilling».
-
-> Endret ved [forskrifter 27 jan 2011 nr. 103](forskrift/2011-01-27-103), [20 sep 2011 nr. 951](forskrift/2011-09-20-951), [9 des 2016 nr. 1509](forskrift/2016-12-09-1509) (i kraft 1 jan 2017).
+> Endret ved [forskrifter 27 jan 2011 nr. 103](forskrift/2011-01-27-103), [20 sep 2011 nr. 951](forskrift/2011-09-20-951), [9 des 2016 nr. 1509](forskrift/2016-12-09-1509) (i kraft 1 jan 2017), opphevet ved forskrift [21 des 2026 nr. 3143](forskrift/2026-12-21-3143) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra samme dato).
 
 ## § 5. Omtvistede krav – tilvirkningskontrakter
 
