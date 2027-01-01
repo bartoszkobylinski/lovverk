@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2024-03-26"
 last_change_in_force: "2026-12-21"
 last_updated: "2024-10-07"
-xml_hash: "d1fd2c96d4a1782af07271bc02c6455e607dadf433a0e57367acd331db6a6497"
+xml_hash: "3ecfdd51e2dedf55d8b7e83f8103ffde41b66dcd122db5c41ec29eae38151723"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-29T12:03:56.822859+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -741,7 +741,7 @@ Denne paragrafen regulerer ukrevd avsetning, jf. [suppleringsskatteloven § 4-2 
 
 (7) Med «poster som er unntatt ved beregningen av justert resultat etter bestemmelsene i [kapittel 3](lov/2024-01-12-1/kap3)» i [suppleringsskatteloven § 4-3 tredje ledd](lov/2024-01-12-1/§4-3/ledd/3) menes også utsatte skattefordeler oppstått som følge av ekstra skattemessig fradrag utover den regnskapsmessige inntekten eller kostnaden som er unntatt ved beregningen av justert resultat etter [suppleringsskatteloven kapittel 3](lov/2024-01-12-1/kap3) eller skattefordeler som gir tilsvarende effekt, hvis de utsatte skattefordelene er opparbeidet på grunnlag av en transaksjon, herunder myndighetsarrangement eller lignende ordning som finner sted etter 30. november 2021.
 
-(8) Utsatt skattefordel som oppstår på grunnlag av et myndighetsarrangement inngått eller endret etter 30. november 2021, som gir konsernenheten en spesifikk rett til skattefradrag eller annen skattelette, herunder oppskrivning av skattemessig grunnlag, som ikke oppstår uavhengig av arrangementet, skal ikke tas med ved beregningen etter [suppleringsskatteloven § 4-3 første ledd](lov/2024-01-12-1/§4-3/ledd/1) Forrige punktum gjelder i den utstrekning offentlig myndighet utøver skjønn ved inngåelse eller endring av arrangementet. Med myndighetsarrangement menes enhver avtale, avgjørelse, dekret, tilskudd eller lignende arrangement med offentlig myndighet.
+(8) Utsatt skattefordel som oppstår på grunnlag av et myndighetsarrangement inngått eller endret etter 30. november 2021, som gir konsernenheten en spesifikk rett til skattefradrag eller annen skattelette, herunder oppskrivning av skattemessig grunnlag, som ikke oppstår uavhengig av arrangementet, skal ikke tas med ved beregningen etter [suppleringsskatteloven § 4-3 første ledd](lov/2024-01-12-1/§4-3/ledd/1). Forrige punktum gjelder i den utstrekning offentlig myndighet utøver skjønn ved inngåelse eller endring av arrangementet. Med myndighetsarrangement menes enhver avtale, avgjørelse, dekret, tilskudd eller lignende arrangement med offentlig myndighet.
 
 (9) Utsatt skattefordel som oppstår på grunnlag av valg eller beslutning, som en konsernenhet har truffet eller endret etter 30. november 2021 og som i ettertid endrer den skattemessige behandlingen av en transaksjon som har betydning for beregning av skattepliktig inntekt for et tidligere inntektsår, når skattemelding var levert eller skattemyndighetene har gjennomført skattefastsetting for det aktuelle inntektsåret, skal ikke tas med ved beregningen etter [suppleringsskatteloven § 4-3 første ledd](lov/2024-01-12-1/§4-3/ledd/1).
 
@@ -906,7 +906,7 @@ I [suppleringsskatteloven § 5-6](lov/2024-01-12-1/§5-6) menes med:
 
 For regnskapsår som ikke er lengre enn tolv måneder, og som begynner senest 31. desember 2025 og avsluttes senest 3. januar 2027, skal skattefordelingsbeløpet som er beregnet for det øverste morselskapets jurisdiksjon, settes til null for hvert regnskapsår dersom den nominelle selskapsskattesatsen i det øverste morselskapets jurisdiksjon er minst 20 prosent.
 
-> Tilføyd ved forskrift [20 des 2024 nr. 3408](forskrift/2024-12-20-3408) (i kraft straks med virkning fra inntektsåret 2025 for regnskapsår som begynner etter 31 des 2024), endret ved forskrift [21 des 2026 nr. 3194](forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2025, for regnskapsår som begynner etter 31 des 2024). Opphevet ved forskrift [21 des 2026 nr. 3194](forskrift/2026-12-21-3194) (i kraft 4 jan 2027).
+> Tilføyd ved forskrift [20 des 2024 nr. 3408](forskrift/2024-12-20-3408) (i kraft straks med virkning fra inntektsåret 2025 for regnskapsår som begynner etter 31 des 2024), endret ved forskrift [21 des 2026 nr. 3194](forskrift/2026-12-21-3194) (i kraft straks med virkning fra og med inntektsåret 2025, for regnskapsår som begynner etter 31 des 2024). Oppheves ved forskrift [21 des 2026 nr. 3194](forskrift/2026-12-21-3194) (i kraft 4 jan 2027).
 
 ## Kapittel 6. Omorganiseringer og holdingstrukturer mv.
 
