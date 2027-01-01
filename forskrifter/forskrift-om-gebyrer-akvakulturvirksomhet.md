@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2002-01-01"
-last_change_in_force: "2026-01-14"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "e7013b0fa2eeee8efaee8be04d9945b4c7253f2fdccaa3c36fcae15911691900"
+xml_hash: "bdf4ed3398424e300dce43edd9536e643b229a223f773ec41a2edc75c69d41da"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -28,13 +28,13 @@ Forskriften gjelder for oppgaver som gjøres av offentlige myndigheter i henhold
 
 ## § 2. Gebyr til statskassen for søknader
 
-For behandling av søknad etter lov nevnt i [§ 1](forskrift/2001-12-21-1597/§1), skal søker betale gebyr til statskassen på kr 28 552.
+For behandling av søknad etter lov nevnt i [§ 1](forskrift/2001-12-21-1597/§1), skal søker betale gebyr til statskassen på kr 38 117.
 
-Ved behandling av søknader om tillatelse til fiskepark etter [forskrift 7. november 2022 nr. 1929 om tillatelse til akvakultur for laks, ørret og regnbueørret kapittel 6](forskrift/2022-11-07-1929/kap6) og fangstbasert akvakultur etter [forskrift 15. desember 2014 nr. 1831 om fangstbasert akvakultur](forskrift/2014-12-15-1831), skal søker betale gebyr til statskassen på kr 7 138. Det skal ikke betales gebyr for søknad etter [forskrift 17. juni 2008 nr. 822 om drift av akvakulturanlegg (akvakulturdriftsforskriften) § 48](forskrift/2008-06-17-822/§48).
+Ved behandling av søknader fra søkere som nevnt i [forskrift 22. desember 2004 nr. 1799 om tillatelse til akvakultur av andre arter enn laks, ørret og regnbueørret § 10 tredje ledd](forskrift/2004-12-22-1799/§10/ledd/3) og [§ 12 fjerde ledd](forskrift/2004-12-22-1799/§12/ledd/4), skal søker betale gebyr til statskassen på kr 9 529. Det samme gjelder for søkere som søker om tillatelse til fiskepark og fangstbasert akvakultur. Det skal ikke betales gebyr for søknad etter [forskrift 17. juni 2008 nr. 822 om drift av akvakulturanlegg (akvakulturdriftsforskriften) § 48](forskrift/2008-06-17-822/§48).
 
 Dersom kostnadene ved å behandle en søknad som nevnt i første ledd, i vesentlig grad overstiger gebyret for søknadsbehandlingen, kan Fiskeridirektoratet fastsette at søker skal betale gebyr som tilsvarer kostnadene ved å behandle søknaden, herunder kostnader ved innhenting av ekstern vurdering. Før det påløper kostnader som vil overstige det ordinære saksbehandlingsgebyret må Fiskeridirektoratet orientere søker om dette og søker må akseptere å betale kostnadene ved å få behandlet søknaden.
 
-> Endret ved [forskrifter 18 des 2009 nr. 1704](forskrift/2009-12-18-1704) (i kraft 1 jan 2010), [15 des 2014 nr. 1831](forskrift/2014-12-15-1831) (i kraft 1 jan 2015), [19 nov 2015 nr. 1350](forskrift/2015-11-19-1350), [29 des 2020 nr. 3177](forskrift/2020-12-29-3177) (i kraft 1 jan 2021), [31 jan 2023 nr. 116](forskrift/2023-01-31-116), [8 jan 2024 nr. 47](forskrift/2024-01-08-47), [6 jan 2026 nr. 11](forskrift/2026-01-06-11), [14 jan 2026 nr. 45](forskrift/2026-01-14-45). **Endres** ved forskrift [14 des 2026 nr. 3085](forskrift/2026-12-14-3085) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 18 des 2009 nr. 1704](forskrift/2009-12-18-1704) (i kraft 1 jan 2010), [15 des 2014 nr. 1831](forskrift/2014-12-15-1831) (i kraft 1 jan 2015), [19 nov 2015 nr. 1350](forskrift/2015-11-19-1350), [29 des 2020 nr. 3177](forskrift/2020-12-29-3177) (i kraft 1 jan 2021), [31 jan 2023 nr. 116](forskrift/2023-01-31-116), [8 jan 2024 nr. 47](forskrift/2024-01-08-47), [6 jan 2026 nr. 11](forskrift/2026-01-06-11), [14 jan 2026 nr. 45](forskrift/2026-01-14-45), [14 des 2026 nr. 3085](forskrift/2026-12-14-3085) (i kraft 1 jan 2027).
 
 ## § 2a. (Opphevet)
 
