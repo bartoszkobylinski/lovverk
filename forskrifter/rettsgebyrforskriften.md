@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1983-03-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "3c9a0a92cc2c7533bc8a18a5190d7d0a2a95366eb3c76e7e7d752ec0c287ce2d"
+xml_hash: "320c8abb607f5016cbe9404e5909cf1912e2820062ad8b565f238583be3a185b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -28,7 +28,7 @@ eu_basis: []
 
 ### § 1-1
 
-Godtgjørelsen settes til kr 750 for hver dag eller del av dag som går med til møte på rettsstedet i saken for meddommer som trekkes i henhold til [domstolloven § 85](lov/1915-08-13-5/§85) første ledd.
+Godtgjørelsen settes til 773 kroner for hver dag eller del av dag som går med til møte på rettsstedet i saken for meddommer som trekkes i henhold til [domstolloven § 85 første ledd](lov/1915-08-13-5/§85/ledd/1).
 
 Det skal ikke foretas reduksjon i godtgjørelsen som følge av at saken faller bort eller blir utsatt.
 
@@ -36,7 +36,7 @@ Strekker tjenestegodtgjøringen seg utover 5 dager, kan retten i særlige tilfel
 
 Godtgjørelse etter første eller tredje ledd gis ikke til personer som beholder lønn fra arbeidsgiver under permisjon som gis for tjenestegodtgjøring etter første ledd.
 
-> Endret ved forskrifter [4 mars 1998 nr. 174](forskrift/1998-03-04-174) (i kraft 1 april 1998), [15 juni 2001 nr. 688](forskrift/2001-06-15-688) (i kraft 1 juli 2001), [14 okt 2002 nr. 1151](forskrift/2002-10-14-1151) (i kraft 1 nov 2002), [11 okt 2002 nr. 1094](forskrift/2002-10-11-1094) (i kraft 1 jan 2003), [20 des 2007 nr. 1724](forskrift/2007-12-20-1724) (i kraft 1 jan 2008), [4 juni 2013 nr. 580](forskrift/2013-06-04-580) (i kraft 1 juli 2013), [19 sep 2022 nr. 1662](forskrift/2022-09-19-1662), [22 juni 2023 nr. 1019](forskrift/2023-06-22-1019) (i kraft 1 juli 2023).
+> Endret ved forskrifter [4 mars 1998 nr. 174](forskrift/1998-03-04-174) (i kraft 1 april 1998), [15 juni 2001 nr. 688](forskrift/2001-06-15-688) (i kraft 1 juli 2001), [14 okt 2002 nr. 1151](forskrift/2002-10-14-1151) (i kraft 1 nov 2002), [11 okt 2002 nr. 1094](forskrift/2002-10-11-1094) (i kraft 1 jan 2003), [20 des 2007 nr. 1724](forskrift/2007-12-20-1724) (i kraft 1 jan 2008), [4 juni 2013 nr. 580](forskrift/2013-06-04-580) (i kraft 1 juli 2013), [19 sep 2022 nr. 1662](forskrift/2022-09-19-1662), [22 juni 2023 nr. 1019](forskrift/2023-06-22-1019) (i kraft 1 juli 2023), [18 des 2026 nr. 3097](forskrift/2026-12-18-3097) (i kraft 1 jan 2027).
 
 ### § 1-2
 
@@ -58,9 +58,9 @@ Strekker tjenestegodtgjøringen seg utover 5 dager, kan departementet etter søk
 
 ### § 1-3
 
-Godtgjørelsen til rettsvitne settes til kr 100 for hver dag eller del av dag som vedkommende gjør tjeneste. Tjenestemann ved det kontor forretningen hører under, skal ikke ha slik godtgjørelse.
+Godtgjørelsen til rettsvitne settes til 103 kroner for hver dag eller del av dag som vedkommende gjør tjeneste. Tjenestemann ved det kontor forretningen hører under, skal ikke ha slik godtgjørelse.
 
-> Endret ved [forskrift 20 des 1994 nr. 1141](forskrift/1994-12-20-1141).
+> Endret ved [forskrifter 20 des 1994 nr. 1141](forskrift/1994-12-20-1141), [18 des 2026 nr. 3097](forskrift/2026-12-18-3097) (i kraft 1 jan 2027).
 
 ### § 1-4
 
@@ -88,9 +88,9 @@ For tjenestegjøring som nevnt i [§§ 1-1](forskrift/1983-02-15-86/§1-1), [1-2
 
 ### § 2-1
 
-Rettsgebyret er 1 345 kroner.
+Rettsgebyret er 1 380 kroner.
 
-> Tilføyd ved [forskrift 22 des 2016 nr. 1870](forskrift/2016-12-22-1870) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2017 nr. 2309](forskrift/2017-12-20-2309) (i kraft 1 jan 2018), [20 des 2018 nr. 2198](forskrift/2018-12-20-2198) (i kraft 1 jan 2019), [17 des 2019 nr. 2108](forskrift/2019-12-17-2108) (i kraft 1 jan 2020), [19 des 2020 nr. 3043](forskrift/2020-12-19-3043) (i kraft 1 jan 2021), [17 des 2021 nr. 3743](forskrift/2021-12-17-3743) (i kraft 1 jan 2022), [13 des 2022 nr. 2257](forskrift/2022-12-13-2257) (i kraft 1 jan 2023), [12 des 2023 nr. 2016](forskrift/2023-12-12-2016) (i kraft 1 jan 2024), [20 des 2024 nr. 3388](forskrift/2024-12-20-3388) (i kraft 1 jan 2025), [17 des 2025 nr. 2649](forskrift/2025-12-17-2649) (i kraft 1 jan 2026).
+> Tilføyd ved [forskrift 22 des 2016 nr. 1870](forskrift/2016-12-22-1870) (i kraft 1 jan 2017), endret ved forskrifter [20 des 2017 nr. 2309](forskrift/2017-12-20-2309) (i kraft 1 jan 2018), [20 des 2018 nr. 2198](forskrift/2018-12-20-2198) (i kraft 1 jan 2019), [17 des 2019 nr. 2108](forskrift/2019-12-17-2108) (i kraft 1 jan 2020), [19 des 2020 nr. 3043](forskrift/2020-12-19-3043) (i kraft 1 jan 2021), [17 des 2021 nr. 3743](forskrift/2021-12-17-3743) (i kraft 1 jan 2022), [13 des 2022 nr. 2257](forskrift/2022-12-13-2257) (i kraft 1 jan 2023), [12 des 2023 nr. 2016](forskrift/2023-12-12-2016) (i kraft 1 jan 2024), [20 des 2024 nr. 3388](forskrift/2024-12-20-3388) (i kraft 1 jan 2025), [17 des 2025 nr. 2649](forskrift/2025-12-17-2649) (i kraft 1 jan 2026), [18 des 2026 nr. 3097](forskrift/2026-12-18-3097) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Etterskuddsvis innkreving av gebyr.
 
