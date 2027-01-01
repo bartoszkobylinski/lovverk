@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2009-07-01"
-last_change_in_force: "2025-06-27"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-02-01"
-xml_hash: "0e3f287d5c86ce815981d1ae3bac84e149016993884e559a35a57e9c5aeb21be"
+xml_hash: "b6e9497449b3f70690533d60bf1f2baa7b1cd4ec4ac81e4f66e16754a014454f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -32,7 +32,7 @@ Forskriften har som formål å verne liv, helse, miljø og materielle verdier mo
 
 Forskriften regulerer forberedelse til, gjennomføring og avslutning av enhver landtransport av farlig gods, herunder forflytting til eller fra en annen transportmåte, samt krav til kontroll- og opplæringsordninger.
 
-ADR og RID er en del av forskriften.
+2027-utgavene av ADR og RID gjelder som forskrift.
 
 ADR og RID gjelder likevel ikke for:
 
@@ -42,13 +42,13 @@ ADR og RID gjelder likevel ikke for:
 4. politiets transport av farlig gods ved kontroll og annen myndighetsutøvelse
 5. tollvesenets transport av farlig gods ved kontroll og annen myndighetsutøvelse.
 
-> Endret ved [forskrifter 14 nov 2016 nr. 1311](forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](forskrift/2018-11-22-1733) (i kraft 1 jan 2019). **Endres** ved forskrift [21 des 2026 nr. 3147](forskrift/2026-12-21-3147) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 14 nov 2016 nr. 1311](forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](forskrift/2018-11-22-1733) (i kraft 1 jan 2019), [21 des 2026 nr. 3147](forskrift/2026-12-21-3147) (i kraft 1 jan 2027).
 
 ### § 3. Definisjoner
 
 I forskriften skal følgende forstås slik:
 
-*ADR* – den til enhver tid gjeldende utgave av den europeiske avtale om internasjonal veitransport av farlig gods, inngått 30. september 1957, med bilag A og B.
+*ADR* – den til enhver tid gjeldende utgave av den europeiske avtale om internasjonal veitransport av farlig gods, inngått 30. september 1957, med bilag A og B. .
 
 *Farlig gods* – gods klassifisert som farlig i henhold til ADR/RID, og som inndeles i følgende
 klasser:
@@ -71,11 +71,11 @@ klasser:
 
 *Kjøretøy* – enhver motorvogn beregnet for bruk på vei, som har minst fire hjul og er konstruert for en maksimal hastighet på over 25 km/t og enhver tilhenger, med unntak av kjøretøy som går på skinner, og mobile maskiner, samt landbruks- og skogbrukstraktorer som ikke kjører raskere enn 40 km/t ved transport av farlig gods.
 
-*RID* – den til enhver tid gjeldende utgave av det internasjonale reglement for transport av farlig gods på jernbane, som fremgår av vedlegg C i konvensjonen om internasjonal jernbanetransport (COTIF).
+*RID*: reglementet om internasjonal transport av farlig gods på jernbane, som utgjør vedlegg C til konvensjonen om internasjonal jernbanetransport (COTIF)
 
 *Tom, ikke rengjort tank* – tank, inklusiv stasjonær tank, som inneholder mindre væske eller gass i væskefase enn 15 prosent av tankens volum, og maksimalt 1500 kg.
 
-> Endret ved [forskrifter 13 jan 2014 nr. 26](forskrift/2014-01-13-26), [14 nov 2016 nr. 1311](forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](forskrift/2018-11-22-1733) (i kraft 1 jan 2019). **Endres** ved forskrift [21 des 2026 nr. 3147](forskrift/2026-12-21-3147) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 13 jan 2014 nr. 26](forskrift/2014-01-13-26), [14 nov 2016 nr. 1311](forskrift/2016-11-14-1311) (i kraft 1 jan 2017), [22 nov 2018 nr. 1733](forskrift/2018-11-22-1733) (i kraft 1 jan 2019), [21 des 2026 nr. 3147](forskrift/2026-12-21-3147) (i kraft 1 jan 2027).
 
 ## Kapittel 2 – Alminnelige bestemmelser
 
