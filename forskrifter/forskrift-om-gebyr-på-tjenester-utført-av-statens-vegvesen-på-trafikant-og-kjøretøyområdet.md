@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2023-10-10"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "3fbc17dfeb8aa8904aa2f55454b225b7e81ac6025ae1b65dce7ee493a76ac402"
+xml_hash: "006e0bd726d34be2bc11b0bcbef0f3de0327ae613370e3426d89ba57bfa8e6cc"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,28 +34,28 @@ Denne forskriften gjelder gebyr på tjenester utført av Statens vegvesen på tr
 
 Gebyrsatsene er som følger:
 
-1. Teoretisk prøve: kr 480,–
-2. Praktisk prøve, klasse B, C, CE, C1, C1E, D, DE, D1, D1E: kr 1 540,–
-3. Praktisk prøve, klasse A1, A2, A: kr 2 240,–
-4. Praktisk prøve, klasse BE, T, B (fjerne kode 78): kr 1 390,–
-5. Praktisk prøve, utrykningskompetanse: kr 1 540,–
-6. Produksjon av førerkort/kompetansebevis: kr 270-
-7. Fotografering: kr 100,–.
+1. Teoretisk prøve kr 500,–
+2. Praktisk prøve, klasse B, C, CE, C1, C1E, D, DE, D1, D1E kr 1 600,–
+3. Praktisk prøve, klasse A1, A2, A kr 2 320,–
+4. Praktisk prøve, klasse BE, T, B (fjerne kode 78) kr 1 440,–
+5. Praktisk prøve, utrykningskompetanse kr 1 600,–
+6. Produksjon av førerkort/kompetansebevis kr 280-
+7. Fotografering kr 100,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ### § 2-2. Gebyr for førerprøver, førerkort og kompetansebevis ved bruk av selvbetjening
 
 Gebyrsatsene er som følger:
 
-1. Teoretisk prøve: kr 420,–
-2. Praktisk prøve, klasse B, C, CE, C1, C1E, D, DE, D1, D1E: kr 1 490,–
-3. Praktisk prøve, klasse A1, A2, A: kr 2 190,–
-4. Praktisk prøve, klasse BE, T, B (fjerne kode 78): kr 1 340,–
-5. Praktisk prøve, utrykningskompetanse: kr 1 490,–
-6. Produksjon av førerkort/kompetansebevis: kr 160,–.
+1. Teoretisk prøve kr 440,–
+2. Praktisk prøve, klasse B, C, CE, C1, C1E, D, DE, D1, D1E kr 1 550,–
+3. Praktisk prøve, klasse A1, A2, A kr 2 270,–
+4. Praktisk prøve, klasse BE, T, B (fjerne kode 78) kr 1 390,–
+5. Praktisk prøve, utrykningskompetanse kr 1 550,–
+6. Produksjon av førerkort/kompetansebevis kr 170,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Utstedelse av dagsprøvekjennemerke og gebyr for å få tilbake kjennemerker [(forskrift om bruk av kjøretøy)](forskrift/1990-01-25-92)
 
@@ -63,36 +63,37 @@ Gebyrsatsene er som følger:
 
 Gebyrsatsene er som følger:
 
-- Utstedelse av dagsprøvekjennemerke: kr 340,–.
+- Utstedelse av dagsprøvekjennemerke kr 350,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ### § 3-2. Gebyr ved utlevering av kjennemerke inndratt etter begjæring i perioden:
 
-- 1\. februar 2026–31. desember 2026: kr 490,–
-- 1\. januar 2025–31. januar 2026: kr 440,–
-- 1\. januar 2024–31. desember 2024: kr 1 930,–
-- 1\. januar 2023–31. desember 2023: kr 1 850,–
-- 1\. januar 2022–31. desember 2022: kr 1 790,–
-- 1\. januar 2021–31. desember 2021: kr 1 730,–
-- 1\. januar 2020–31. desember 2020: kr 1 680,–
-- 1\. januar 2019–31. desember 2019: kr 1 630,–
-- 1\. januar 2018–31. desember 2018: kr 1 585,–
-- 1\. januar 2017–31. desember 2017: kr 1 540,–
-- 1\. januar 2016–31. desember 2016: kr 1 500,–
-- 1\. januar 2015–31. desember 2015: kr 1 460,–
-- 1\. januar 2014–31. desember 2014: kr 1 410,–
-- 1\. januar 2013–31. desember 2013: kr 1 360,–
-- 1\. januar 2012–31. desember 2012: kr 1 320,–
-- 1\. januar 2011–31. desember 2011: kr 1 280,–
-- 1\. juli 2004–31. desember 2010: kr 1 200,–
-- 1\. februar 2004–30. juni 2004: kr 1 150,–
-- 1\. mars 2003–31. januar 2004: kr 1 110,–
-- 1\. januar 1996–28. februar 2003: kr 900,–
-- 1\. januar 1995–31. desember 1995: kr 600,–
-- 1\. juli 1994–31. desember 1994: kr 300,–.
+- 1\. januar 2027–31 desember 2027 kr 510,–
+- 1\. februar 2026–31. desember 2026 kr 490,–
+- 1\. januar 2025–31. januar 2026 kr 440,–
+- 1\. januar 2024–31. desember 2024 kr 1 930,–
+- 1\. januar 2023–31. desember 2023 kr 1 850,–
+- 1\. januar 2022–31. desember 2022 kr 1 790,–
+- 1\. januar 2021–31. desember 2021 kr 1 730,–
+- 1\. januar 2020–31. desember 2020 kr 1 680,–
+- 1\. januar 2019–31. desember 2019 kr 1 630,–
+- 1\. januar 2018–31. desember 2018 kr 1 585,–
+- 1\. januar 2017–31. desember 2017 kr 1 540,–
+- 1\. januar 2016–31. desember 2016 kr 1 500,–
+- 1\. januar 2015–31. desember 2015 kr 1 460,–
+- 1\. januar 2014–31. desember 2014 kr 1 410,–
+- 1\. januar 2013–31. desember 2013 kr 1 360,–
+- 1\. januar 2012–31. desember 2012 kr 1 320,–
+- 1\. januar 2011–31. desember 2011 kr 1 280,–
+- 1\. juli 2004–31. desember 2010 kr 1 200,–
+- 1\. februar 2004–30. juni 2004 kr 1 150,–
+- 1\. mars 2003–31. januar 2004 kr 1 110,–
+- 1\. januar 1996–28. februar 2003 kr 900,–
+- 1\. januar 1995–31. desember 1995 kr 600,–
+- 1\. juli 1994–31. desember 1994 kr 300,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 4. Enkeltgodkjenning av kjøretøy [(kjøretøyforskriften)](forskrift/1994-10-04-918)
 
@@ -100,11 +101,14 @@ Gebyrsatsene er som følger:
 
 Gebyrsatsene for enkeltgodkjenning av kjøretøy er som følger:
 
-1. Kjøretøy med tillatt totalvekt til og med 3 500 kg: kr 1 750,–
-2. Kjøretøy med tillatt totalvekt fra 3 501 kg til og med 7 500 kg: kr 1 990,–
-3. Kjøretøy med tillatt totalvekt over 7 500 kg: kr 2 060,–.
+1. Kjøretøy med tillatt totalvekt til og med 3 500 kg kr 1 810,–
+2. Kjøretøy med tillatt totalvekt fra 3 501 kg til og med 7 500 kg kr 2 060,–
+3. Kjøretøy med tillatt totalvekt over 7 500 kg kr 2 140,–
+4. Kjøretøy under 1), fornyet søknad med begrenset kontroll kr 1 560,–
+5. Kjøretøy under 2), fornyet søknad med begrenset kontroll kr 1 700,–
+6. Kjøretøy under 2), fornyet søknad med begrenset kontroll kr 1 860,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 5. Enkeltgodkjenning og godkjenning av bil og tilhenger [(bilforskriften)](forskrift/2022-06-28-1233)
 
@@ -112,20 +116,20 @@ Gebyrsatsene for enkeltgodkjenning av kjøretøy er som følger:
 
 Gebyrsatsene er som følger:
 
-1. Bil og tilhenger til bil med tillatt totalvekt til og med 3 500 kg: kr 1 750,–
-2. Bil og tilhenger til bil med tillatt totalvekt fra 3 501 kg til og med 7 500 kg: kr 1 990,–
-3. Bil og tilhenger til bil med tillatt totalvekt over 7 500 kg: kr 2 060,–
-4. Bil og tilhenger til bil under 1), fornyet søknad med begrenset kontroll: kr 1 500,–
-5. Bil og tilhenger til bil under 2), fornyet søknad med begrenset kontroll: kr 1 640,–
-6. Bil og tilhenger til bil under 3), fornyet søknad med begrenset kontroll: kr 1 790,–.
+1. Bil og tilhenger til bil med tillatt totalvekt til og med 3 500 kg kr 1 810,–
+2. Bil og tilhenger til bil med tillatt totalvekt fra 3 501 kg til og med 7 500 kg kr 2 060,–
+3. Bil og tilhenger til bil med tillatt totalvekt over 7 500 kg kr 2 140,–
+4. Bil og tilhenger til bil under 1), fornyet søknad med begrenset kontroll kr 1 560,–
+5. Bil og tilhenger til bil under 2), fornyet søknad med begrenset kontroll kr 1 700,–
+6. Bil og tilhenger til bil under 3), fornyet søknad med begrenset kontroll kr 1 860,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ### § 5-2. Prototyper
 
-Gebyr for prototyper etter [bilforskriften](forskrift/2022-06-28-1233) og tilhenger til bil er: kr 6 160,–.
+Gebyr for prototyper etter [bilforskriften](forskrift/2022-06-28-1233) og tilhenger til bil er: kr 6 390,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 6. Enkeltgodkjenning og godkjenning av traktor [(traktorforskriften)](forskrift/2016-06-01-561)
 
@@ -133,14 +137,14 @@ Gebyr for prototyper etter [bilforskriften](forskrift/2022-06-28-1233) og tilhen
 
 Gebyrsatsene er som følger:
 
-1. Traktor og tilhenger til traktor med tillatt totalvekt til og med 3 500 kg: kr 1 600,–
-2. Traktor og tilhenger til traktor med tillatt totalvekt fra 3 501 kg til og med 7 500 kg: kr 1 830,–
-3. Traktor og tilhenger til traktor med tillatt totalvekt over 7 500 kg: kr 1 900,–
-4. Traktor og tilhenger til traktor under 1), fornyet søknad med begrenset kontroll: kr 1 350,–
-5. Traktor og tilhenger til traktor under 2), fornyet søknad med begrenset kontroll: kr 1 480,–
-6. Traktor og tilhenger til traktor under 3), fornyet søknad med begrenset kontroll: kr 1 630,–.
+1. Traktor og tilhenger til traktor med tillatt totalvekt til og med 3 500 kg kr 1 660,–
+2. Traktor og tilhenger til traktor med tillatt totalvekt fra 3 501 kg til og med 7 500 kg kr 1 900,–
+3. Traktor og tilhenger til traktor med tillatt totalvekt over 7 500 kg kr 1 970,–
+4. Traktor og tilhenger til traktor under 1), fornyet søknad med begrenset kontroll kr 1 400,–
+5. Traktor og tilhenger til traktor under 2), fornyet søknad med begrenset kontroll kr 1 530,–
+6. Traktor og tilhenger til traktor under 3), fornyet søknad med begrenset kontroll kr 1 690,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 7. Enkeltgodkjenning og godkjenning av motorsykkel [(motorsykkelforskriften)](forskrift/2016-06-01-560)
 
@@ -148,10 +152,10 @@ Gebyrsatsene er som følger:
 
 Gebyrsatsene er som følger:
 
-1. Kjøretøy i gruppe L: kr 1 600,–
-2. Kjøretøy i gruppe L, fornyet søknad med begrenset kontroll: kr 1 350,–.
+1. Kjøretøy i gruppe L kr 1 660,–
+2. Kjøretøy i gruppe L, fornyet søknad med begrenset kontroll kr 1 400,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 8. Typegodkjenninger av kjøretøy ([kjøretøyforskriften](forskrift/1994-10-04-918), [bilforskriften](forskrift/2022-06-28-1233), [traktorforskriften](forskrift/2016-06-01-561) og [motorsykkelforskriften](forskrift/2016-06-01-560))
 
@@ -159,14 +163,14 @@ Gebyrsatsene er som følger:
 
 Gebyrsatsene for typegodkjenninger av kjøretøy er som følger:
 
-- Typegodkjenning av kjøretøy inklusiv 10 varianter/versjoner: kr 7 650,–
-- Tillegg per variant/versjon utover 10 stk.: kr 460,–
-- Fabrikantkontroll: kr 25 410,–
-- Utvidelse av typegodkjenning inklusiv 10 varianter/versjoner: kr 4 220,–
-- Tillegg per variant/versjon utover 10 stk. ved utvidelse: kr 250,–
-- For EU-typegodkjenning av komponenter og deler til kjøretøy: kr 2 260,–.
+- Typegodkjenning av kjøretøy inklusiv 10 varianter/versjoner kr 7 930,–
+- Tillegg per variant/versjon utover 10 stk. kr 480,–
+- Fabrikantkontroll kr 26 350,–
+- Utvidelse av typegodkjenning inklusiv 10 varianter/versjoner kr 4 380,–
+- Tillegg per variant/versjon utover 10 stk. ved utvidelse kr 260,–
+- For EU-typegodkjenning av komponenter og deler til kjøretøy kr 2 340,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 9. Søknad om igangsetting av byggeprosjekt for motorsykkel og bil [(forskrift om amatørbygde kjøretøy)](forskrift/2013-10-10-1217)
 
@@ -174,10 +178,10 @@ Gebyrsatsene for typegodkjenninger av kjøretøy er som følger:
 
 Gebyrsatsene er som følger:
 
-1. Motorsykkel: kr 11 330,–
-2. Bil: kr 13 850,–.
+1. Motorsykkel kr 11 750,–
+2. Bil kr 14 360,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 10. Godkjenning av trafikkskole, kursarrangør, trafikklærer og faglig leder [(trafikkopplæringsforskriften)](forskrift/2004-10-01-1339)
 
@@ -185,16 +189,16 @@ Gebyrsatsene er som følger:
 
 Gebyrsatsene for behandling av søknad er som følger:
 
-1. Godkjenning som trafikkskole eller kursarrangør: kr 2 940,–
-2. Godkjenning som trafikklærer eller faglig leder: kr 2 940,–
-3. Utvidelse av godkjenning som trafikklærer: kr 2 940,–
-4. Vurdering av yrkeskvalifikasjoner: kr 3 870,–
-5. Prøveperiode for trafikklærer: kr 7 230,–
-6. Prøveperiode for faglig leder: kr 4 820,–
-7. Regodkjenning av trafikklærer: kr 2 390,–
-8. Godkjenning som kursarrangør eller kurstilbyder: kr 2 940,–.
+1. Godkjenning som trafikkskole eller kursarrangør kr 3 050,–
+2. Godkjenning som trafikklærer eller faglig leder kr 3 050,–
+3. Utvidelse av godkjenning som trafikklærer kr 3 050,–
+4. Vurdering av yrkeskvalifikasjoner kr 4 010,–
+5. Prøveperiode for trafikklærer kr 7 500,–
+6. Prøveperiode for faglig leder kr 5 000,–
+7. Regodkjenning av trafikklærer kr 2 480,–
+8. Godkjenning som kursarrangør eller kurstilbyder kr 3 050,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [22 juni 2026 nr. 1185](forskrift/2026-06-22-1185) (i kraft 1 juli 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [22 juni 2026 nr. 1185](forskrift/2026-06-22-1185) (i kraft 1 juli 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 11. Søknad om godkjenning som kursarrangør, utrykningsinstruktør og undervisningsansvarlig [(utrykningsforskriften)](forskrift/2009-06-12-637)
 
@@ -202,12 +206,12 @@ Gebyrsatsene for behandling av søknad er som følger:
 
 Gebyrsatsene er som følger:
 
-1. Godkjenning som kursarrangør: kr 8 520,–
-2. Fornyelse av godkjenning som kursarrangør: kr 5 730,–
-3. Godkjenning som utrykningsinstruktør: kr 3 870,–
-4. Godkjenning som undervisningsansvarlig: kr 2 940,–.
+1. Godkjenning som kursarrangør kr 8 840,–
+2. Fornyelse av godkjenning som kursarrangør kr 5 940,–
+3. Godkjenning som utrykningsinstruktør kr 4 010,–
+4. Godkjenning som undervisningsansvarlig kr 3 050,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 12. Søknad om godkjenning som opplæringsvirksomhet [(kontrollopplæringsforskriften)](forskrift/2018-05-22-741)
 
@@ -215,9 +219,9 @@ Gebyrsatsene er som følger:
 
 Gebyrsatsen er som følger:
 
-1. Godkjenning og utvidelse av godkjenning som opplæringsvirksomhet for opplæring i periodisk kontroll av kjøretøy: kr 27 500,–.
+1. Godkjenning og utvidelse av godkjenning som opplæringsvirksomhet for opplæring i periodisk kontroll av kjøretøy kr 28 520,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 13. Søknad om godkjenning som kontrollorgan, teknisk leder og kontrollør ([forskrift om periodisk kjøretøykontroll](forskrift/2009-05-13-591) – PKK)
 
@@ -225,11 +229,11 @@ Gebyrsatsen er som følger:
 
 Gebyrsatsene er som følger:
 
-1. Godkjenning og utvidelse av godkjenning som kontrollorgan: kr 15 430,–
-2. Godkjenning og utvidelse av godkjenning som teknisk leder: kr 6 130,–
-3. Godkjenning og utvidelse av godkjenning som kontrollør: kr 7 070,–.
+1. Godkjenning og utvidelse av godkjenning som kontrollorgan kr 16 000,–
+2. Godkjenning og utvidelse av godkjenning som teknisk leder kr 6 360,–
+3. Godkjenning og utvidelse av godkjenning som kontrollør kr 7 330,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 14. Søknad om godkjenning som verksted, særlig arbeidstillatelse og teknisk leder eller stedforsteder (verkstedforskriften)
 
@@ -237,11 +241,11 @@ Gebyrsatsene er som følger:
 
 Gebyrsatsene er som følger:
 
-1. Godkjenning og utvidelse av godkjenning som verksted: kr 15 430,–
-2. Godkjenning av særlig arbeidstillatelse: kr 15 430,–
-3. Godkjenning og utvidelse av godkjenning som teknisk leder eller stedforsteder: kr 7 070,–.
+1. Godkjenning og utvidelse av godkjenning som verksted kr 16 000,–
+2. Godkjenning av særlig arbeidstillatelse kr 16 000,–
+3. Godkjenning og utvidelse av godkjenning som teknisk leder eller stedforsteder kr 7 330,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 15. Søknad om godkjenning og tilsyn med fartsskriververksted [(forskrift om fartsskriververksteder)](forskrift/2018-09-26-1467)
 
@@ -249,10 +253,10 @@ Gebyrsatsene er som følger:
 
 Gebyrsatsene er som følger:
 
-1. Godkjenning som fartsskriververksted: kr 18 200,–
-2. Tilsyn med fartsskriververksted: kr 11 710,–.
+1. Godkjenning som fartsskriververksted kr 18 870,–
+2. Tilsyn med fartsskriververksted kr 12 140,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 16. Søknad om godkjenning av alkolåsverksted ([forskrift om alkolås, alkolåsverksteder mv](forskrift/2018-05-30-777).)
 
@@ -260,9 +264,9 @@ Gebyrsatsene er som følger:
 
 Gebyrsatsen er som følger:
 
-1. Godkjenning som alkolåsverksted: kr 15 430,–.
+1. Godkjenning som alkolåsverksted kr 16 000,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 17. Gebyr for parkeringsvirksomhet og opplæringstilbydere [(gebyrforskriften)](forskrift/2016-12-06-1456)
 
@@ -270,25 +274,25 @@ Gebyrsatsen er som følger:
 
 Gebyrsatsene er som følger:
 
-1. Årlig gebyr per betalingsplass: kr 6,–
-2. Årlig gebyr per gratisplass: kr 3,–.
+1. Årlig gebyr per betalingsplass kr 6,–
+2. Årlig gebyr per gratisplass kr 3,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ### § 17-2. Gebyr for tilsyn
 
 Gebyrsatsene er som følger:
 
-1. Årlig gebyr for tilsyn: kr 11 440,–
-2. Daglig gebyr for risikobaserte tilsyn: kr 6 970,–.
+1. Årlig gebyr for tilsyn kr 11 860,–
+2. Daglig gebyr for risikobaserte tilsyn kr 7 230,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ### § 17-3. Gebyr for godkjenninger
 
-1. Gebyr for søknad om godkjenning av undervisningsplan: kr 34 830,–.
+1. Gebyr for søknad om godkjenning av undervisningsplan kr 36 120,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 18. Gebyr kompetansebevis for vakter under sykkelritt [(forskrift om sykkelritt på veg)](forskrift/2016-06-17-699)
 
@@ -296,9 +300,9 @@ Gebyrsatsene er som følger:
 
 Gebyrsatsene er som følger:
 
-Gebyr ved utstedelse av kompetansebevis for vakter under sykkelritt: kr 70,–.
+Gebyr ved utstedelse av kompetansebevis for vakter under sykkelritt kr. 75,–.
 
-> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026). **Endres** ved forskrift [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2023 nr. 2257](forskrift/2023-12-08-2257) (i kraft 1 jan 2024), [18 des 2024 nr. 3381](forskrift/2024-12-18-3381) (i kraft 1 jan 2025), [16 jan 2026 nr. 54](forskrift/2026-01-16-54) (i kraft 1 feb 2026), [17 des 2026 nr. 2994](forskrift/2026-12-17-2994) (i kraft 1 jan 2027).
 
 ## Kapittel 19. Ikrafttredelse
 
