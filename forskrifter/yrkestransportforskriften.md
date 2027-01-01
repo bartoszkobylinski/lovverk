@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2003-04-01"
-last_change_in_force: "2026-02-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2015-01-07"
-xml_hash: "42cdb75ec9853e0c01b3dabebf29800a698b381e9ded24b04cbfb6e9e782ca2e"
+xml_hash: "5baa3a337974907a7d5eab079d63b7e828dfd663cecfd3094d06f5376624f330"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -227,10 +227,10 @@ Følgende gebyrsatser gjelder for behandling av søknad om løyve mv.:
 
 | *Tjeneste* | *Ordinær betalingsmåte, kr* | *Betaling ved bruk av selvbetjeningsløsning, kr* | *Betalingsmottaker* |
 | --- | --- | --- | --- |
-| Løyve for godstransport, turvogn og internasjonalt varebilløyve | 2 290 | – | Løyvemyndigheten |
-| Attestert kopi av løyve for godstransport, turvognløyve og internasjonalt varebilløyve | 1 520 | – | Løyvemyndigheten |
-| Attestert kopi av løyve for godstransport, turvognløyve og internasjonalt varebilløyve ved tapt løyve | – | 1 520 | Løyvemyndigheten |
-| Nasjonalt varebilløyve | 960 | – | Løyvemyndigheten |
+| Løyve for godstransport, turvogn og internasjonalt varebilløyve | 2 370 | – | Løyvemyndigheten |
+| Attestert kopi av løyve for godstransport, turvognløyve og internasjonalt varebilløyve | 1 580 | – | Løyvemyndigheten |
+| Attestert kopi av løyve for godstransport, turvognløyve og internasjonalt varebilløyve ved tapt løyve | – | 1 580 | Løyvemyndigheten |
+| Nasjonalt varebilløyve | 1000 | – | Løyvemyndigheten |
 | Drosjeløyve | 3700 | – | Løyvemyndigheten |
 | Duplikatdokument for drosjeløyve | 3700 | – | Løyvemyndigheten |
 | Sentralløyve | 3700 | – | Løyvemyndigheten |
@@ -240,17 +240,17 @@ Følgende gebyrsatser gjelder for gjennomføring av eksamen mv.:
 
 | *Tjeneste* | *Ordinær betalingsmåte, kr* | *Betaling ved bruk av selvbetjeningsløsning, kr* | *Betalingsmottaker* |
 | --- | --- | --- | --- |
-| Løyveeksamen for gods-, persontransport og internasjonalt varebilløyve | 1 200 | 1 100 | Statens vegvesen |
+| Løyveeksamen for gods-, persontransport og internasjonalt varebilløyve | 1 240 | 1 140 | Statens vegvesen |
 | Utstedelse av bevis for bestått løyveeksamen for gods-, persontransport og internasjonalt varebilløyve | 120 | – | Statens vegvesen |
-| Løyveeksamen for nasjonalt varebilløyve | 610 | – | Statens vegvesen |
-| Løyveeksamen for drosje | 470 | – | Statens vegvesen |
-| Teoretisk førereksamen for drosje | 460 | 400 | Statens vegvesen |
+| Løyveeksamen for nasjonalt varebilløyve | 630 | – | Statens vegvesen |
+| Løyveeksamen for drosje | 490 | – | Statens vegvesen |
+| Teoretisk førereksamen for drosje | 480 | 410 | Statens vegvesen |
 
 Vegdirektoratet kan fastsette behandlingsgebyr for utstedelse av de øvrige tillatelser og kontrolldokumenter for internasjonal transport, herunder kabotasje.
 
 I særlige tilfeller kan Samferdselsdepartementet dispensere fra gebyrkravene.
 
-> Endret ved forskrifter [25 feb 2005 nr. 170](forskrift/2005-02-25-170) (i kraft 1 april 2005), [21 nov 2014 nr. 1453](forskrift/2014-11-21-1453) (i kraft 1 jan 2015, se denne for overgangsbestemmelser), [21 des 2015 nr. 1852](forskrift/2015-12-21-1852) (i kraft 1 jan 2016), [22 des 2016 nr. 1764](forskrift/2016-12-22-1764) (i kraft 1 jan 2017), [3 nov 2017 nr. 1733](forskrift/2017-11-03-1733) (i kraft 1 jan 2018), [18 des 2017 nr. 2150](forskrift/2017-12-18-2150) (i kraft 1 jan 2018), [20 des 2018 nr. 2196](forskrift/2018-12-20-2196) (i kraft 1 jan 2019), [17 des 2019 nr. 1875](forskrift/2019-12-17-1875) (i kraft 1 jan 2020), [6 des 2019 nr. 1646](forskrift/2019-12-06-1646) som endret ved [forskrift 23 juni 2020 nr. 1355](forskrift/2020-06-23-1355) (i kraft 1 nov 2020, se endringsforskriften for overgangsbestemmelser), [27 jan 2020 nr. 83](forskrift/2020-01-27-83) som endret ved [forskrift 23 juni 2020 nr. 1356](forskrift/2020-06-23-1356) (i kraft 1 nov 2020), [18 des 2020 nr. 3039](forskrift/2020-12-18-3039) (i kraft 1 jan 2021), [21 des 2021 nr. 3839](forskrift/2021-12-21-3839) (i kraft 1 jan 2022), [22 des 2022 nr. 2476](forskrift/2022-12-22-2476) (i kraft 1 jan 2023), [4 jan 2023 nr. 8](forskrift/2023-01-04-8), [13 jan 2023 nr. 43](forskrift/2023-01-13-43), [25 mai 2023 nr. 734](forskrift/2023-05-25-734) (i kraft 1 juni 2023, se endringsforskriften for overgangsbestemmelser), [31 mai 2023 nr. 755](forskrift/2023-05-31-755) (i kraft 1 juni 2023), [20 des 2023 nr. 2237](forskrift/2023-12-20-2237) (i kraft 1 jan 2024), [2 juli 2024 nr. 1547](forskrift/2024-07-02-1547) (i kraft 1 sep 2024), [19 des 2024 nr. 3281](forskrift/2024-12-19-3281) (i kraft 1 jan 2025), [30 juni 2025 nr. 1417](forskrift/2025-06-30-1417) (i kraft 1 aug 2025), [29 jan 2026 nr. 108](forskrift/2026-01-29-108) (i kraft 1 feb 2026).
+> Endret ved forskrifter [25 feb 2005 nr. 170](forskrift/2005-02-25-170) (i kraft 1 april 2005), [21 nov 2014 nr. 1453](forskrift/2014-11-21-1453) (i kraft 1 jan 2015, se denne for overgangsbestemmelser), [21 des 2015 nr. 1852](forskrift/2015-12-21-1852) (i kraft 1 jan 2016), [22 des 2016 nr. 1764](forskrift/2016-12-22-1764) (i kraft 1 jan 2017), [3 nov 2017 nr. 1733](forskrift/2017-11-03-1733) (i kraft 1 jan 2018), [18 des 2017 nr. 2150](forskrift/2017-12-18-2150) (i kraft 1 jan 2018), [20 des 2018 nr. 2196](forskrift/2018-12-20-2196) (i kraft 1 jan 2019), [17 des 2019 nr. 1875](forskrift/2019-12-17-1875) (i kraft 1 jan 2020), [6 des 2019 nr. 1646](forskrift/2019-12-06-1646) som endret ved [forskrift 23 juni 2020 nr. 1355](forskrift/2020-06-23-1355) (i kraft 1 nov 2020, se endringsforskriften for overgangsbestemmelser), [27 jan 2020 nr. 83](forskrift/2020-01-27-83) som endret ved [forskrift 23 juni 2020 nr. 1356](forskrift/2020-06-23-1356) (i kraft 1 nov 2020), [18 des 2020 nr. 3039](forskrift/2020-12-18-3039) (i kraft 1 jan 2021), [21 des 2021 nr. 3839](forskrift/2021-12-21-3839) (i kraft 1 jan 2022), [22 des 2022 nr. 2476](forskrift/2022-12-22-2476) (i kraft 1 jan 2023), [4 jan 2023 nr. 8](forskrift/2023-01-04-8), [13 jan 2023 nr. 43](forskrift/2023-01-13-43), [25 mai 2023 nr. 734](forskrift/2023-05-25-734) (i kraft 1 juni 2023, se endringsforskriften for overgangsbestemmelser), [31 mai 2023 nr. 755](forskrift/2023-05-31-755) (i kraft 1 juni 2023), [20 des 2023 nr. 2237](forskrift/2023-12-20-2237) (i kraft 1 jan 2024), [2 juli 2024 nr. 1547](forskrift/2024-07-02-1547) (i kraft 1 sep 2024), [19 des 2024 nr. 3281](forskrift/2024-12-19-3281) (i kraft 1 jan 2025), [30 juni 2025 nr. 1417](forskrift/2025-06-30-1417) (i kraft 1 aug 2025), [29 jan 2026 nr. 108](forskrift/2026-01-29-108) (i kraft 1 feb 2026), [21 des 2026 nr. 3101](forskrift/2026-12-21-3101) (i kraft 1 jan 2027).
 
 ### § 13. Kontrolldokument
 
