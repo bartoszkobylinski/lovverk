@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2014-09-15"
-last_change_in_force: "2026-11-25"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-01-21"
-xml_hash: "00d7d545ce78112fe73769ba843a6a0d3ccfb379350704285e52c80b67c48347"
+xml_hash: "0f0a04e8372e60c7d1b59a3ff13ac2a822715ece85bb1fbbec0132b3e0641c17"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -129,19 +129,17 @@ Passasjerskip i innenriksfart med største lengde under 15 meter som bygges, dim
 
 (2) Når fergens størrelse eller type tilsier det, kan Sjøfartsdirektoratet kreve at fortøyningsarrangementet blir dimensjonert for høyere fortøyningskraft enn 30 vekttonn.
 
-### § 10. Atkomst til lasterom, tanker og dekk, heiser og skansekledning eller rekkverk på skip og lektere
+### § 10. Atkomst til lasterom, tanker og dekk, skansekledning eller rekkverk på skip og lektere
 
 (1) På skip og lektere skal atkomsten til lasterom, tanker og til dekk med last bestå av en permanent trapp, eller hvor dette ikke er mulig, en fast leider eller stigtrinn med passende dimensjoner, tilstrekkelig styrke og egnet konstruksjon.
 
 (2) Atkomsten skal så langt det er praktisk mulig være atskilt fra lukeåpninger.
 
-(3) Vare- og personheiser skal i tillegg til kravene etter [§ 3](forskrift/2014-07-01-1072/§3) eller [§ 4](forskrift/2014-07-01-1072/§4), utformes, bygges, installeres, utrustes og testes etter internasjonal standard (ISO) 8383 «Lifts on Ships – Specific Requirements».
+(3) I stedet for krav som følger av et anerkjent klassifikasjonsselskaps regler om skansekledning og rekkverk jf. § 3 eller § 4, kan Sjøfartsdirektoratet godta at skip med største lengde under 15 meter har 750 millimeter høyde på skansekledninger eller tilsvarende faste rekkverk på alle utsatte deler av fribords- og overbygningsdekk, når det godtgjøres at kompenserende tiltak vil opprettholde samme sikkerhetsnivå.
 
-(4) I stedet for krav som følger av et anerkjent klassifikasjonsselskaps regler om skansekledning og rekkverk jf. [§ 3](forskrift/2014-07-01-1072/§3) eller [§ 4](forskrift/2014-07-01-1072/§4), kan Sjøfartsdirektoratet godta at skip med største lengde under 15 meter har 750 millimeter høyde på skansekledninger eller tilsvarende faste rekkverk på alle utsatte deler av fribords- og overbygningsdekk, når det godtgjøres at kompenserende tiltak vil opprettholde samme sikkerhetsnivå.
+(4) En bemannet lekter skal ha fast rekkverk på utsatte steder hvor personer ferdes.
 
-(5) En bemannet lekter skal ha fast rekkverk på utsatte steder hvor personer ferdes.
-
-> **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Endret ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 11. Sikkerhetstiltak på støttefartøy
 
