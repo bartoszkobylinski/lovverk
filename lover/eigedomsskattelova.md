@@ -11,11 +11,11 @@ ministry:
 date_in_force: "1976-01-01"
 last_change_in_force: "2026-01-01"
 last_updated: "2021-08-24"
-xml_hash: "cbac3b517e6569ade007cad677b9b509b39424223e7b0b9848982414ca568a6c"
+xml_hash: "f8468ce289dd4bdf74665b64950ffa5c198717197f4712fbfc9a984b9b35e0f6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-09T08:55:12.118049+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -396,7 +396,7 @@ Av eigedomsskatt som ikkje er oppgjord seinast rette betalingsdagen, eller vert 
 
 Forfalt eigedomsskatt er sikra med lovpant i eigedomen etter [pantelova § 6-1](lov/1980-02-08-2/§6-1). Kravet er også tvangsgrunnlag for utlegg.
 
-> Endra med lover [8 feb 1980 nr. 2](lov/1980-02-08-2), [26 juni 1992 nr. 86](lov/1992-06-26-86), [17 juni 2005 nr. 67](lov/2005-06-17-67) (ikr. 1 jan 2009 iflg. [res. 21 des 2007 nr. 1616](forskrift/2007-12-21-1616)), [20 des 2019 nr. 88](lov/2019-12-20-88) (ikr. 1 nov 2020 iflg. [res. 30 okt 2020 nr. 2181](forskrift/2020-10-30-2181)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med unntak i saker om utlegg, se [ikrafttredelsesvedtaket](forskrift/2025-06-10-967) bokstav a).
+> Endra med lover [8 feb 1980 nr. 2](lov/1980-02-08-2), [26 juni 1992 nr. 86](lov/1992-06-26-86), [17 juni 2005 nr. 67](lov/2005-06-17-67) (ikr. 1 jan 2009 iflg. [res. 21 des 2007 nr. 1616](forskrift/2007-12-21-1616)), [20 des 2019 nr. 88](lov/2019-12-20-88) (ikr. 1 nov 2020 iflg. [res. 30 okt 2020 nr. 2181](forskrift/2020-10-30-2181)), [25 april 2025 nr. 12](lov/2025-04-25-12) (i kraft 1 jan 2026 iflg. [res. 10 juni 2025 nr. 967](forskrift/2025-06-10-967), med gradvis anvendelse i saker om utlegg).
 
 ## 8. kapitlet. – Ymse føresegner.
 
