@@ -11,13 +11,13 @@ ministry:
   - "Helse- og omsorgsdepartementet"
   - "Klima- og miljødepartementet"
 date_in_force: "2011-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2020-12-23"
-xml_hash: "db42481f53b5111a7af4409c8fbcd10e6187d938a8217e146b0d5741d41f78a0"
+xml_hash: "092b6f51880798337b2ce4d169fa37b6854f31a713d2890fd66ca265faf31fd8"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -75,7 +75,7 @@ I denne forskriften menes med:
 8. løfteredskap, komponenter eller utstyr som brukes mellom løfteinnretningen og lasten eller på lasten for å gripe denne, og som ikke er en integrert del av løfteinnretningen,
 9. rørledningssystemer, undervannsrørledninger og stigerør som transporterer hydrokarboner og andre fluider, med tilhørende sikringssystemer, ventiler, sluser, korrosjonsbeskyttelsessystemer og lignende,
 10. hovedområde, område på en innretning med en spesifikk oppgave eller funksjon,
-11. brannområde, et område som er adskilt fra andre områder med enten brann-/eksplosjonsskille eller tilstrekkelig avstand, slik at designlast for brann eller eksplosjon ikke medfører spredning til et annet brannområde,
+11. brannområde, et område som er adskilt fra andre områder med brann- eller eksplosjonsskille slik at designlast for brann eller eksplosjon ikke medfører spredning til et annet brannområde,
 12. brannskille av klasse A, et skille utført i ubrennbare materialer som oppfyller følgende kriterier:
 
     1. det er tilstrekkelig avstivet,
@@ -116,7 +116,7 @@ I denne forskriften menes med:
 23. funksjonslaster, laster som har sin årsak i fysisk eksistens, bruk og behandling av innretningen,
 24. naturlaster, laster som forårsakes av naturforhold.
 
-> Endret ved [forskrifter 16 des 2014 nr. 1754](forskrift/2014-12-16-1754) (i kraft 1 jan 2015), [26 april 2019 nr. 544](forskrift/2019-04-26-544) (i kraft 1 mai 2019), [19 des 2022 nr. 2442](forskrift/2022-12-19-2442) (i kraft 1 jan 2023), [17 des 2025 nr. 2643](forskrift/2025-12-17-2643) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 3065](forskrift/2026-12-17-3065) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 16 des 2014 nr. 1754](forskrift/2014-12-16-1754) (i kraft 1 jan 2015), [26 april 2019 nr. 544](forskrift/2019-04-26-544) (i kraft 1 mai 2019), [19 des 2022 nr. 2442](forskrift/2022-12-19-2442) (i kraft 1 jan 2023), [17 des 2025 nr. 2643](forskrift/2025-12-17-2643) (i kraft 1 jan 2026), [17 des 2026 nr. 3065](forskrift/2026-12-17-3065) (i kraft 1 jan 2027).
 
 ## Kap. II. Generelle bestemmelser
 
@@ -155,7 +155,7 @@ Det skal fastsettes krav til ytelse for den enkelte barrieren, jf. [styringsfors
 
 Tiltak for å beskytte innretninger mot fare- og ulykkessituasjoner skal ha sin basis i en strategi, jf. [styringsforskriften § 5](forskrift/2010-04-29-611/§5).
 
-Innretninger skal inndeles i hovedområder. Hovedområder skal adskilles med brann- og eksplosjonsskiller eller tilstrekkelig fysisk avstand for å forhindre eskalering. Alternativt kan det benyttes en kombinasjon av fysiske skiller og tilstrekkelig avstand. Områder skal, uavhengig av om de er definert som hovedområde eller ikke, ha en utstyrsplassering og et arrangement som bidrar til gode iboende sikkerhetsegenskaper, og som reduserer risiko forbundet med de fare- og ulykkessituasjoner som kan oppstå.
+Innretninger skal inndeles i hovedområder. Hovedområder skal avskilles med brann- og eksplosjonsskiller for å forhindre eskalering. Områder skal, uavhengig av om de er definert som hovedområde eller ikke, ha en utstyrsplassering og et arrangement som bidrar til gode iboende sikkerhetsegenskaper, og som reduserer risiko forbundet med de fare- og ulykkessituasjoner som kan oppstå.
 
 Områder der det kan forekomme eksplosjonsfarlig atmosfære, skal klassifiseres.
 
@@ -165,7 +165,7 @@ Området for oppbevaring av brannfarlig og eksplosiv vare skal utformes slik at 
 
 Innretninger med overflatekompletterte brønner uten borevæskeanlegg skal ha installert eller lagt til rette for pumpe- og væskekapasitet, som skal kunne kontrollere brønntrykket.
 
-> Endret ved [forskrifter 23 des 2013 nr. 1694](forskrift/2013-12-23-1694) (i kraft 1 jan 2014), [16 des 2014 nr. 1754](forskrift/2014-12-16-1754) (i kraft 1 jan 2015). **Endres** ved forskrift [17 des 2026 nr. 3065](forskrift/2026-12-17-3065) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 23 des 2013 nr. 1694](forskrift/2013-12-23-1694) (i kraft 1 jan 2014), [16 des 2014 nr. 1754](forskrift/2014-12-16-1754) (i kraft 1 jan 2015), [17 des 2026 nr. 3065](forskrift/2026-12-17-3065) (i kraft 1 jan 2027).
 
 ### § 6. Utforming av enklere innretninger
 
@@ -241,7 +241,11 @@ Utstyr og sikkerhetssystemer som skal være i drift under unormale situasjoner d
 
 ### § 10b. Industrielle IKT-systemer
 
-> **Tilføyes** ved forskrift [17 des 2026 nr. 3065](forskrift/2026-12-17-3065) (i kraft 1 jan 2027).
+For å beskytte innretningens industrielle IKT-systemer og tilhørende digital infrastruktur mot feil-, fare- og ulykkessituasjoner skal det foretas en systematisk kartlegging av innretningens tekniske robusthet mot IKT-relaterte farer. Det skal iverksettes tekniske, operasjonelle og organisatoriske beskyttelsestiltak som reduserer muligheten for at digitale angrep og cyberhendelser gir uakseptable konsekvenser.
+
+Kontroll-, sikkerhets- og kommunikasjonssystemer som skal være i drift under unormale situasjoner, skal fungere uavhengig av øvrige IT-systemer.
+
+> Tilføyd ved forskrift [17 des 2026 nr. 3065](forskrift/2026-12-17-3065) (i kraft 1 jan 2027).
 
 ### § 11. Laster, lastvirkninger og motstand
 
