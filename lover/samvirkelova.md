@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2008-01-01"
-last_change_in_force: "2024-11-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-07-02"
-xml_hash: "ceead67c01273ce42ba64b4201801476e758f95bf782f53271416f7d8e9b0e5c"
+xml_hash: "de45b5b91d36ec3090b6aee9c5dae95d2e3c021fc8ab46ae418032302b42b8a6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -73,7 +73,7 @@ Føresegnene i denne lova kan fråvikast når det er særskilt fastsett i lova e
 1. har så mange aksjar eller andelar i eit anna foretak at dei representerer fleirtalet av stemmene i det andre foretaket, eller
 2. har rett til å velje eller avsetje eit fleirtal av medlemmane i styret til det andre foretaket.
 
-(3) Eit foretak som står i forhold som nemnt i andre ledd til eit morforetak, er eit dotterforetak. Eit samvirkeforetak etter § 1 i lova her kan ikkje vere dotterforetak.
+(3) Eit foretak som står i forhold som nemnt i andre ledd til eit morforetak, er eit dotterforetak. Eit samvirkeforetak etter [§ 1](lov/2007-06-29-81/§1) i lova her kan ikkje vere dotterforetak.
 
 (4) Ved fastsetjinga av stemmerettar og rettar til å velje eller avsetje styremedlemmar skal ein rekne med rettar som morforetaket og dotterforetaka til morforetaket har. Det same gjeld rettar som høyrer til nokon som handlar i eige namn, men for rekninga til morforetaket eller dotterforetaket.
 
@@ -105,7 +105,7 @@ Med møte er meint i denne lova møte kor dei som deltar anten er fysisk til sta
 
 (3) Stiftarane daterer og signerer eit stiftingsdokument. Når alle stiftarane har signert stiftingsdokumentet, er medlemskapane teikna og foretaket stifta.
 
-> Endra med lover [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endra med lov [5 apr 2013 nr. 12](lov/2013-04-05-12), [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lover [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endra ved lov [5 apr 2013 nr. 12](lov/2013-04-05-12)), [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 9. Krav til innhaldet i stiftingsdokumentet
 
@@ -146,7 +146,7 @@ Vedtektene skal minst innehalde føresegner om:
 
 (2) Opningsbalansen skal tidlegast vere datert fire veker før stiftinga, jf. [§ 8](lov/2007-06-29-81/§8) tredje ledd. Opningsbalansen skal leggjast ved stiftingsdokumentet.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 12. Melding av foretaket til Foretaksregisteret
 
@@ -156,7 +156,7 @@ Vedtektene skal minst innehalde føresegner om:
 
 (3) Er foretaket ikkje meldt til Foretaksregisteret innan fristen, kan foretaket ikkje registrerast. I så fall fell stiftinga bort, og eventuelle krav på innskot er ikkje lenger bindande. Det same gjeld dersom registrering blir nekta på grunn av feil som ikkje kan rettast.
 
-> Endra med lover [10 apr 2015 nr. 17](lov/2015-04-10-17) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](forskrift/2015-04-10-350)), [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lover [10 apr 2015 nr. 17](lov/2015-04-10-17) (ikr. 1 jan 2016 iflg. [res. 10 apr 2015 nr. 350](forskrift/2015-04-10-350)), [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 13. Verknader av registreringa
 
@@ -194,7 +194,7 @@ Vedtektene skal minst innehalde føresegner om:
 
 (3) Ved overgang av medlemskap, jf. [§ 20](lov/2007-06-29-81/§20), kan avhendaren utøve medlemsrettar inntil desse har gått over på ervervaren, dersom ikkje vedtektene fastset at medlemsrettane til avhendaren skal falle bort tidlegare.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 16. Medlemsplikter
 
@@ -310,7 +310,7 @@ Eit samvirkeforetak skal behandle alle medlemmar likt. Forskjellsbehandling krev
 
 (3) Etterbetaling kan berre skje av den delen av årsoverskotet som står att etter at det er gjort frådrag for udekka underskot og i tilfelle den delen av årsoverskotet som etter vedtektene skal avsetjast til fond o.a. Det kan ikkje betalast ut meir enn det som vil vere i samsvar med forsiktig og god forretningsskikk.
 
-> Endra med lov [21 juni 2013 nr. 75](lov/2013-06-21-75) (ikr. 1 jan 2014 iflg. [res. 21 juni 2013 nr. 726](forskrift/2013-06-21-726)).
+> Endra ved lov [21 juni 2013 nr. 75](lov/2013-06-21-75) (ikr. 1 jan 2014 iflg. [res. 21 juni 2013 nr. 726](forskrift/2013-06-21-726)).
 
 ### § 28. Etterbetalingsfond
 
@@ -386,7 +386,7 @@ Eit samvirkeforetak skal behandle alle medlemmar likt. Forskjellsbehandling krev
 
 (3) Kvar medlem kan delta med ein rådgivar, som årsmøtet kan gi talerett. Første punktum kan fråvikast i vedtektene.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 37. Utsendingar
 
@@ -396,7 +396,7 @@ Eit samvirkeforetak skal behandle alle medlemmar likt. Forskjellsbehandling krev
 
 (3) Utsendingar kan ikkje delta ved fullmektig, men kvar utsending kan delta med ein rådgivar, som årsmøtet kan gi talerett. Første punktum kan fråvikast i vedtektene.
 
-> Endra med lover [21 juni 2013 nr. 75](lov/2013-06-21-75) (ikr. 1 jan 2014 iflg. [res. 21 juni 2013 nr. 726](forskrift/2013-06-21-726)), [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lover [21 juni 2013 nr. 75](lov/2013-06-21-75) (ikr. 1 jan 2014 iflg. [res. 21 juni 2013 nr. 726](forskrift/2013-06-21-726)), [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 38. Røysterett
 
@@ -406,7 +406,7 @@ Eit samvirkeforetak skal behandle alle medlemmar likt. Forskjellsbehandling krev
 
 (3) Vedtektene kan fastsetje at medlemmane skal kunne røyste skriftleg, også ved bruk av elektronisk kommunikasjon, i ein periode før årsmøtet. For slik røysting skal det nyttast ein forsvarleg metode for å autentisere avsendaren. Vedtektene kan fastsetje nærmare krav til slik røysting.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 39. Inhabilitet ved røysting på årsmøtet
 
@@ -418,7 +418,7 @@ Ingen kan sjølv eller ved fullmektig, som fullmektig eller som utsending røyst
 
 (2) Styremedlemmane og dagleg leiar har rett til å uttale seg på årsmøtet.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### II. Årsmøte
 
@@ -446,7 +446,7 @@ Ingen kan sjølv eller ved fullmektig, som fullmektig eller som utsending røyst
 
 (4) Saka skal leggjast fram for eit årsmøte som blir halde som møte, dersom dette blir kravd av ein styremedlem eller ein medlem innan fristen for å røyste skriftleg.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 44. Gjennomføring av årsmøte
 
@@ -475,7 +475,7 @@ Ingen kan sjølv eller ved fullmektig, som fullmektig eller som utsending røyst
 
 (2) Dersom styret eller det organet vedtektene fastset, ikkje kallar inn årsmøte som skal haldast etter lova, vedtektene eller tidlegare vedtak av årsmøtet, skal tingretten gjere dette snarast råd om det blir kravd av ein styremedlem, dagleg leiar, revisor eller ein medlem av foretaket. Har foretaket representantskap, kan leiaren av representantskapet setje fram eit slikt krav. Foretaket skal dekkje utgiftene.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667), tidlegare § 44).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667), tidlegare § 44).
 
 ### § 46. Krav til innkallinga
 
@@ -487,7 +487,7 @@ Ingen kan sjølv eller ved fullmektig, som fullmektig eller som utsending røyst
 
 (4) Innkallinga skal oppgi klart dei sakene som årsmøtet skal behandle. Framlegg til vedtektsendringar skal takast inn i innkallinga. Styret skal lage framlegg til sakliste i samsvar med lov og vedtekter.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 47. Rett til å få saker opp på årsmøtet
 
@@ -501,13 +501,13 @@ Ein medlem har rett til å få tatt opp saker på årsmøtet. Eventuelle saker m
 
 (2) Årsmøtet skal velje ein møteleiar, som ikkje treng vere medlem eller utsending. Vedtektene kan fastsetje kven som skal eller kan vere møteleiar, eller at eit anna organ enn årsmøtet skal velje møteleiaren. Blir årsmøtet halde som fysisk møte, skal møteleiaren delta fysisk. Vel årsmøtet møteleiar, må denne veljast blant dei som er fysisk til stades på årsmøtet.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 49. Liste over medlemmane på møtet
 
 Den som opnar møtet, skal før første røysting setje opp ei liste over dei medlemmane som deltar, anten sjølve eller ved fullmektig. Dersom nokon av medlemmane har meir enn ei røyst, skal det gå fram av lista kor mange røyster desse har. Lista skal nyttast til den måtte bli endra av årsmøtet.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 50. Saker utanom saklista
 
@@ -539,7 +539,7 @@ Den som opnar møtet, skal før første røysting setje opp ei liste over dei me
 
 (3) Møteleiaren og minst ein annan person som årsmøtet skal velje mellom dei som deltek, skal signere protokollen. Protokollen skal haldast tilgjengeleg for medlemmane av foretaket og skal takast forsvarleg vare på.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### V. Fleirtalskrav o.a.
 
@@ -614,7 +614,7 @@ Ein medlem av foretaket, ein styremedlem eller dagleg leiar kan reise søksmål 
 
 (4) Retten skal fastsetje godtgjersle for granskarane. Kostnadene ved granskinga skal berast av foretaket. Retten kan fastsetje at foretaket skal deponere ein høveleg sum på førehand.
 
-> Endra med lov [20 des 2022 nr. 122](lov/2022-12-20-122).
+> Endra ved lov [20 des 2022 nr. 122](lov/2022-12-20-122).
 
 ### § 61. Granskingsrapporten
 
@@ -688,7 +688,7 @@ Ein medlem av foretaket, ein styremedlem eller dagleg leiar kan reise søksmål 
 
 (4) Kongen kan fastsetje at paragrafen her berre skal gjelde for delar av eit konsern, eit føderativt samvirke eller ei anna gruppe som nemnd i tredje ledd.
 
-> Endra med lov [20 juni 2014 nr. 25](lov/2014-06-20-25) (ikr. 1 juli 2014).
+> Endra ved lov [20 juni 2014 nr. 25](lov/2014-06-20-25) (ikr. 1 juli 2014).
 
 ### § 69. Krav til kjønnssamansetjinga i styret
 
@@ -714,7 +714,7 @@ Ein medlem av foretaket, ein styremedlem eller dagleg leiar kan reise søksmål 
 
 (6) Departementet kan gi forskrift med nærmare reglar om kva som skal reknast som driftsinntekter og finansinntekter etter første ledd nr. 1.
 
-> Endra med lov [20 des 2023 nr. 114](lov/2023-12-20-114) (i kraft 1 jan 2024).
+> Endra ved lov [20 des 2023 nr. 114](lov/2023-12-20-114) (i kraft 1 jan 2024).
 
 ### § 69 a. Krav til kjønnssamansetjing for styremedlemmar valde av og mellom dei tilsette
 
@@ -746,7 +746,7 @@ Ein medlem av foretaket, ein styremedlem eller dagleg leiar kan reise søksmål 
 
 (2) Høyrer valet under årsmøtet, kan det vente til neste ordinære årsmøte dersom styret framleis er vedtaksført.
 
-> Endra med lov [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endra med lov [5 apr 2013 nr. 12](lov/2013-04-05-12).
+> Endra ved lov [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endra ved lov [5 apr 2013 nr. 12](lov/2013-04-05-12)).
 
 ### § 73. Varamedlemmar og observatørar
 
@@ -760,7 +760,7 @@ Eventuell godtgjersle til styremedlemmar, varamedlemmar og observatørar skal fa
 
 Dagleg leiar og minst halvdelen av styremedlemmane skal vere busette i ein EØS-stat, Det sameinte kongeriket Storbritannia og Nord-Irland eller Konføderasjonen Sveits. Departementet kan ved enkeltvedtak gjere unntak frå første punktum.
 
-> Endra med lover [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 des 2021 iflg. meddelelse [1 des 2021 nr. 3309](forskrift/2021-12-01-3309), jf. [res. 23. juni 2021 nr. 2064](forskrift/2021-06-23-2064)), [16 juni 2023 nr. 67](lov/2023-06-16-67) (i kraft 1 juli 2023 iflg. [res. 16 juni 2023 nr. 905](forskrift/2023-06-16-905)).
+> Endra ved lover [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 des 2021 iflg. meddelelse [1 des 2021 nr. 3309](forskrift/2021-12-01-3309), jf. [res. 23. juni 2021 nr. 2064](forskrift/2021-06-23-2064)), [16 juni 2023 nr. 67](lov/2023-06-16-67) (i kraft 1 juli 2023 iflg. [res. 16 juni 2023 nr. 905](forskrift/2023-06-16-905)).
 
 ### II. Oppgåver for leiinga. Saksbehandling o.a.
 
@@ -806,11 +806,11 @@ Styret skal føre tilsyn med den daglege leiinga og verksemda i foretaket elles.
 
 ### § 81. Kravsmål om gjelds- og konkursbehandling
 
-(1) Kravsmål om gjeldsforhandling eller konkursbehandling for foretaket kan berre setjast fram av styret.
+(1) Kravsmål om rekonstruksjonsforhandling eller konkursbehandling for foretaket kan berre setjast fram av styret.
 
 (2) Styret representerer foretaket som konkursskyldnar.
 
-> **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 82. Saksbehandlinga i styret
 
@@ -824,7 +824,7 @@ Styret skal føre tilsyn med den daglege leiinga og verksemda i foretaket elles.
 
 (5) Føresegnene i denne paragrafen kan fråvikast i vedtektene.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 83. Krav om styrebehandling o.a.
 
@@ -886,7 +886,7 @@ Styreleiaren skal syte for behandling av aktuelle saker som høyrer under styret
 
 (3) Protokollen skal signerast av styremedlemmane som har vore med på styrebehandlinga. Har styret minst fem medlemmar, og er vedtak gjort i møte, kan styret velje to til å signere. I så fall skal utskrift sendast til alle styremedlemmane med frist for merknader, som i tilfelle kan krevjast tekne inn i protokollen.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### III. Tilhøvet utetter
 
@@ -946,7 +946,7 @@ Revisor skal gi revisjonsmelding til årsmøtet for kvart rekneskapsår. Revisjo
 
 (2) Revisor kan delta elektronisk på årsmøtet. Dersom årsmøtet blir halde som fysisk møte, kan styret krevje at revisor deltek fysisk.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 101 a. Møte med revisor
 
@@ -1039,7 +1039,7 @@ Når fusjonsplanen er ferdig, skal styret i kvart foretak utarbeide ein skriftle
 
 Styret i eit overdragande foretak skal gi opplysingar til sitt årsmøte og til styra i andre foretak som er med på fusjonen, om vesentlege endringar i eigedelar, rettar og skyldnader som har funne stad i tida mellom signeringa av fusjonsplanen og behandlinga av fusjonsplanen på årsmøtet. Dersom det overtakande foretaket er eit eksisterande foretak, har styret i dette ei tilsvarande opplysingsplikt.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 112. Søknad til Stiftelsestilsynet
 
@@ -1059,7 +1059,7 @@ Styret i eit overdragande foretak skal gi opplysingar til sitt årsmøte og til 
 
 Foretaksregisteret skal kunngjere vedtaka om fusjon i Brønnøysundregistra sin elektroniske kunngjeringspublikasjon og varsle kreditorane i foretaket om at motsegner mot fusjonen må meldast til vedkomande foretak innan seks veker frå kunngjeringa.
 
-> Endra med lov [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
+> Endra ved lov [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
 
 ### § 115. Motsegn frå kreditor
 
@@ -1085,7 +1085,7 @@ Foretaksregisteret skal kunngjere vedtaka om fusjon i Brønnøysundregistra sin 
 4. det eller dei overdraganda foretaka har overført eigedelar, rettar og skyldnader til det overtakande foretaket,
 5. andre verknader som følgjer av fusjonsplanen.
 
-(4) Det overtakande foretaket skal ta vare på rekneskapsmateriale og bøker frå det eller dei overdragande foretaka i samsvar med bokføringslova § 13 i minst ti år etter at fusjonen er registrert. Registrerte rekneskapsopplysingar i det overdragande foretaket på fusjonstidspunktet skal kunne bli gjengitt i samsvar med bokføringslova § 6 i minst ti år etter at fusjonen er registrert.
+(4) Det overtakande foretaket skal ta vare på rekneskapsmateriale og bøker frå det eller dei overdragande foretaka i samsvar med [bokføringslova § 13](lov/2004-11-19-73/§13) i minst ti år etter at fusjonen er registrert. Registrerte rekneskapsopplysingar i det overdragande foretaket på fusjonstidspunktet skal kunne bli gjengitt i samsvar med [bokføringslova § 6](lov/2004-11-19-73/§6) i minst ti år etter at fusjonen er registrert.
 
 ### § 117. Ugyldig fusjon
 
@@ -1099,7 +1099,7 @@ Foretaksregisteret skal kunngjere vedtaka om fusjon i Brønnøysundregistra sin 
 
 (5) Når vedtaket til årsmøtet blir kjent ugyldig, heftar foretaket solidarisk med dei andre foretaka som er med på fusjonen, for skyldnader frå tida etter at fusjonen skulle ha hatt verknad, og fram til kunngjeringa av dommen etter fjerde ledd.
 
-> Endra med lov [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
+> Endra ved lov [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
 
 ### § 118. Fusjon mellom samvirkeforetak og heileigd dotterselskap
 
@@ -1138,13 +1138,13 @@ Foretaksregisteret skal kunngjere vedtaka om fusjon i Brønnøysundregistra sin 
 
 (4) Føresegnene i [§§ 105](lov/2007-06-29-81/§105) til [110](lov/2007-06-29-81/§110) gjeld tilsvarande.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 122. Opplysingsplikt
 
 Styret i det foretaket som skal delast, skal gi opplysingar til sitt årsmøte og til styret i eit eksisterande overtakande foretak om vesentlege endringar i eigedelar, rettar og skyldnader som har funne stad i tida mellom signeringa av fisjonsplanen og behandlinga av fisjonsplanen på årsmøtet. Styret i eit eksisterande overtakande foretak har ei tilsvarande opplysingsplikt overfor sitt årsmøte og overfor styret i andre foretak som er med på fisjonen.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 123. Søknad til Stiftelsestilsynet, melding til Foretaksregisteret, kreditorvarsel o.a.
 
@@ -1202,7 +1202,7 @@ Vedtak om å løyse opp foretaket skal meldast til Foretaksregisteret straks avv
 
 (2) Alle kreditorar med kjend adresse skal så vidt mogleg varslast særskilt av foretaket.
 
-> Endra med lov [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
+> Endra ved lov [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
 
 ### § 131. Stillinga for foretaket under avviklinga
 
@@ -1248,7 +1248,7 @@ Eigedelane og rettane til foretaket skal gjerast om i pengar så langt dette er 
 
 (2) Føresegnene om skadebot i [§§ 155](lov/2007-06-29-81/§155) til [157](lov/2007-06-29-81/§157) gjeld også etter endeleg oppløysing.
 
-(3) Avviklingsstyret skal syte for at rekneskapsmateriale blir tatt vare på etter bokføringslova § 13 i minst ti år etter den endelege oppløysinga. Det same gjeld bøkene til foretaket. Registrerte rekneskapsopplysingar skal kunne bli gjengitt i samsvar med bokføringslova § 6 i minst ti år etter den endelege oppløysinga.
+(3) Avviklingsstyret skal syte for at rekneskapsmateriale blir tatt vare på etter [bokføringslova § 13](lov/2004-11-19-73/§13) i minst ti år etter den endelege oppløysinga. Det same gjeld bøkene til foretaket. Registrerte rekneskapsopplysingar skal kunne bli gjengitt i samsvar med [bokføringslova § 6](lov/2004-11-19-73/§6) i minst ti år etter den endelege oppløysinga.
 
 ### § 137. Etterutlodding
 
@@ -1279,11 +1279,11 @@ Det som måtte tilfalle foretaket av summar som er sette av etter [§ 135](lov/2
 
 (2) Styret eller i tilfelle avviklingsstyret skal få høve til å uttale seg før avgjerda blir tatt. Foretaksregisteret skal gi tingretten melding om at fristen etter første ledd nr. 1 er ute.
 
-(3) Har tingretten overtatt avviklinga, skal den vidare avviklinga skje etter reglane i [§ 144](lov/2007-06-29-81/§144). Orskurden har verknad som ein orskurd om konkursopning etter [konkurslova kapittel VIII](lov/1984-06-08-58/kapviii).
+(3) Har tingretten overtatt avviklinga, skal den vidare avviklinga skje etter reglane i [§ 144](lov/2007-06-29-81/§144). Orskurden har verknad som ein orskurd om konkursopning etter [konkurslova kapittel XI](lov/1984-06-08-58/kapxi).
 
 (4) Er foretaket oppløyst på grunn av føresegner i lov eller vedtekter, kan buet leverast tilbake til foretaket etter [konkurslova § 136](lov/1984-06-08-58/§136) dersom oppløysingsgrunnen ikkje lenger er til stades. [§ 139](lov/1984-06-08-58/§139) andre ledd gjeld tilsvarande.
 
-> **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 141. Oppløysing etter orskurd frå tingretten
 
@@ -1305,17 +1305,17 @@ Det som måtte tilfalle foretaket av summar som er sette av etter [§ 135](lov/2
 
 (3) Dersom det er tenleg, kan tingretten gi varsel etter føresegna her.
 
-> Endra med lover [24 juni 2011 nr. 33](lov/2011-06-24-33) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 647](forskrift/2011-06-24-647)), [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
+> Endra ved lover [24 juni 2011 nr. 33](lov/2011-06-24-33) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 647](forskrift/2011-06-24-647)), [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
 
 ### § 143. Orskurden frå tingretten
 
 (1) Er varsel til foretaket kunngjort etter [§ 142](lov/2007-06-29-81/§142) andre ledd, og har foretaket ikkje halde fristen i kunngjeringa, skal Foretaksregisteret eller Rekneskapsregisteret varsle tingretten om dette.
 
-(2) Tingretten skal utan vidare varsel ved orskurd vedta foretaket som oppløyst etter [§ 141](lov/2007-06-29-81/§141), dersom ikkje vedtak om oppløysing allereie er gjort av årsmøtet. Orskurden har verknad som orskurd om konkursopning etter [konkurslova kapittel VIII](lov/1984-06-08-58/kapviii).
+(2) Tingretten skal utan vidare varsel ved orskurd vedta foretaket som oppløyst etter [§ 141](lov/2007-06-29-81/§141), dersom ikkje vedtak om oppløysing allereie er gjort av årsmøtet. Orskurden har verknad som orskurd om konkursopning etter [konkurslova kapittel XI](lov/1984-06-08-58/kapxi).
 
 (3) Dersom vesentlege samfunnsmessige omsyn tilseier det, kan Kongen av eige tiltak gjere vedtak om at foretaket kan drive vidare, og at saka likevel ikkje skal sendast til tingretten for tvangsoppløysing, men at foretaket skal få ein ytterlegare frist før tvangsoppløysing blir gjennomført. Kongen skal gjere vedtak om at foretaket i så fall skal betale ei løpande tvangsmulkt til staten frå ein frist som blir sett og fram til forholdet er retta.
 
-> Endra med lov [24 juni 2011 nr. 33](lov/2011-06-24-33) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 647](forskrift/2011-06-24-647)). **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lover [24 juni 2011 nr. 33](lov/2011-06-24-33) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 647](forskrift/2011-06-24-647)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 144. Avvikling av foretaket
 
@@ -1355,7 +1355,7 @@ Det som måtte tilfalle foretaket av summar som er sette av etter [§ 135](lov/2
 
 (3) Fordelinga av aksjar skal skje etter føresegnene i [§ 135](lov/2007-06-29-81/§135) femte ledd andre og tredje punktum.
 
-> Endra med lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
+> Endra ved lov [28 mai 2021 nr. 51](lov/2021-05-28-51) (ikr. 1 juni 2021 iflg. [res. 28 mai 2021 nr. 1667](forskrift/2021-05-28-1667)).
 
 ### § 148. Vedlegg til omdanningsplanen
 
@@ -1405,11 +1405,11 @@ Skadebotansvar etter [§ 153](lov/2007-06-29-81/§153) kan lempast etter [skades
 
 ### § 155. Vedtak om å fremje krav
 
-(1) Årsmøtet avgjer om foretaket skal fremje skadebotkrav etter [§ 153](lov/2007-06-29-81/§153). Er det opna gjeldsforhandling eller konkurs, gjeld føresegnene i konkurslova.
+(1) Årsmøtet avgjer om foretaket skal fremje skadebotkrav etter [§ 153](lov/2007-06-29-81/§153). Er det opna rekonstruksjonsforhandling eller konkurs, gjeld føresegnene i konkurslova.
 
 (2) Første ledd gjeld tilsvarande for inngåing av førehandsavtale mellom foretaket og nokon som er nemnd i [§ 153](lov/2007-06-29-81/§153), som regulerer eller avgrensar skadebotansvaret deira.
 
-> **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 156. Krav på vegner av foretaket
 
@@ -1433,7 +1433,7 @@ Medlemmar, kreditorar eller andre som har lide tap fordi foretaket er påført t
 
 Føresegnene i [§§ 156](lov/2007-06-29-81/§156) og [157](lov/2007-06-29-81/§157) gjeld tilsvarande for krav foretaket har på tilbakeføring etter [§ 31](lov/2007-06-29-81/§31) andre ledd.
 
-> Endra med lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570)).
+> Endra ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570)).
 
 ## Kapittel 13. Rettargangsreglar
 
@@ -1449,7 +1449,7 @@ I saker mellom foretaket og styret eller enkelte styremedlemmar skal årsmøtet 
 
 (3) Ein anke kan ikkje grunnast på at orskurden eller avgjerda er utenleg eller uheldig. Dette gjeld ikkje orskurd etter [§§ 59](lov/2007-06-29-81/§59) til [61](lov/2007-06-29-81/§61).
 
-> Endra med lov [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endra med lov [18 des 2020 nr. 149](lov/2020-12-18-149).
+> Endra ved lov [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endra ved lov [18 des 2020 nr. 149](lov/2020-12-18-149).
 
 ## Kapittel 14. Iverksetjing og overgangsreglar. Endringar i andre lover
 
@@ -1478,4 +1478,4 @@ Lova gjeld frå den tid Kongen fastset.[^1] Dei einskilde føresegnene kan setja
 
 Frå den tid lova blir sett i verk, blir det gjort følgjande endringar i andre lover: – – –
 
-> Endra med lov [14 des 2007 nr. 114](lov/2007-12-14-114).
+> Endra ved lov [14 des 2007 nr. 114](lov/2007-12-14-114).
