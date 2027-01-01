@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "2bdd317514722fdb313a9797c1e43299194b47c0c9ef2e3d70ef9910e3a996d9"
+xml_hash: "d309bcea75e10853a6a1d04401bfe60766ee0f4b83880fc2132e9f5bef43b1e6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,9 +34,7 @@ Det er forbudt for virksomheter å tilby solarier til kosmetisk formål ved salg
 
 Virksomheten skal informere den enkelte kunde om relevante risikofaktorer hver gang kunden skal ta solarium, og før betaling skjer.
 
-[§ 60 fjerde ledd](forskrift/2016-12-16-1659/§60/ledd/4) skal lyde:
-
-Direktoratet for strålevern og atomsikkerhets tilsynsmyndighet for solarier, herunder myndighet til å treffe nødvendige enkeltvedtak, tildeles kommunene, jf. [lov 12. mai 2000 nr. 36 om strålevern § 18](lov/2000-05-12-36/§18). Kommunene skal føre tilsyn med solarier så ofte som behovet tilsier. Kommunene kan kreve en årlig tilsynsavgift fra solarievirksomheter på 0,04 ganger folketrygdens grunnbeløp (G).
+– – –
 
 ## II
 
