@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2022-06-20"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: "2025-01-17"
-xml_hash: "8779ee27e3c43f40a1f26b36af1bf40c465fb451489594ed9a5df1c367aa9dca"
+xml_hash: "79e4d2e0fbe36abe9dc6ed93960933d3703f3a4ed52e6104daecfd701a407f17"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -32,7 +32,7 @@ Formålet med forskriften er å sikre nødvendig adgang til deling og annen beha
 
 ## § 3. Deling av taushetsbelagte opplysninger
 
-Når det er nødvendig for å løse oppgaver som er lagt til mottaker- eller avsenderorganet, og som gjelder å forebygge, avdekke, forhindre eller sanksjonere lovbrudd som kan gi dårligere arbeidsvilkår, krenke arbeidstakeres rettigheter, skade konkurransen i næringslivet eller medføre misbruk av skatte-, avgifts- eller velferdsordninger, kan følgende organer dele opplysninger med hverandre uten hinder av taushetsplikt etter [forvaltningsloven § 13](lov/1967-02-10/§13):
+For å løse oppgaver som er lagt til mottaker- eller avsenderorganet, og som gjelder å forebygge, avdekke, forhindre eller sanksjonere lovbrudd som kan gi dårligere arbeidsvilkår, krenke arbeidstakeres rettigheter, skade konkurransen i næringslivet eller medføre misbruk av skatte-, avgifts- eller velferdsordninger, kan følgende organer dele opplysninger med hverandre uten hinder av taushetsplikt etter [forvaltningsloven § 13](lov/1967-02-10/§13):
 
 1. Arbeids- og velferdsetaten
 2. Arbeidstilsynet
@@ -44,18 +44,17 @@ Når det er nødvendig for å løse oppgaver som er lagt til mottaker- eller avs
 8. Sjøfartsdirektoratet
 9. Statens vegvesen
 10. Utlendingsdirektoratet
-11. Statens innkrevingssentral, Innkrevingssentralen for bidrag og tilbakebetalingskrav og øvrige innkrevingsmyndigheter under Skatteetaten når de er underlagt taushetsplikt etter [forvaltningsloven](lov/1967-02-10)
-12. Politiet når de utfører forvaltningsoppgaver eller sivile gjøremål.
+11. Politiet når de utfører forvaltningsoppgaver eller sivile gjøremål.
 
 Organene nevnt i første punktum kan på samme vilkår dele slike opplysninger med Skatteetaten, Tolletaten, politiet og medarbeidere i Nasjonalt tverretatlig analyse- og etterretningssenter.
 
-I forbindelse med konkrete saker om forebygging, avdekking, avverging eller sanksjonering av lovbrudd som nevnt i første ledd kan organene nevnt i første ledd første punktum, så langt det er nødvendig, også dele taushetsbelagte opplysninger med enheter og personer i andre fylkeskommuner eller kommuner som er berørt av sakene. De aktuelle fylkeskommunene og kommunene kan på tilsvarende vilkår dele slike opplysninger med de nevnte organene og med hverandre.
+I konkrete saker om forebygging, avdekking, avverging eller sanksjonering av lovbrudd som nevnt i første ledd kan organene nevnt i første ledd første punktum også dele taushetsbelagte opplysninger med enheter og personer i andre fylkeskommuner eller kommuner som er berørt av sakene. De aktuelle fylkeskommunene og kommunene kan på tilsvarende vilkår dele slike opplysninger med de nevnte organene og med hverandre.
 
-Ved vurderingen av hva som er nødvendig etter første ledd, skal det foretas en forholdsmessighetsvurdering, der det blant annet skal legges vekt på formålet med delingen, det aktuelle lovbruddets karakter og alvorlighet, konsekvensene for den enkelte arbeidstaker, arbeidslivet eller velferdssystemet og opplysningenes sensitivitet.
+Opplysninger kan likevel ikke deles etter første eller andre ledd dersom delingen vil utgjøre et uforholdsmessig inngrep overfor den opplysningene gjelder.
 
 Opplysningene skal deles skriftlig eller gjennom registrering i det felles IKT-systemet, med mindre tidsmessige eller praktiske grunner gjør det nødvendig å dele muntlig. Dersom opplysningene deles utenfor det felles IKT-systemet, skal det nedtegnes hvilke opplysninger som deles, og hvem som mottar opplysningene. Deles opplysninger som ikke er verifiserte, skal dette opplyses til mottakeren og nedtegnes.
 
-> **Endres** ved forskrift [18 des 2026 nr. 2981](forskrift/2026-12-18-2981) ( kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 2981](forskrift/2026-12-18-2981) ( kraft 1 jan 2027).
 
 ## § 4. Bruk og tilgang til et felles IKT-system
 
@@ -65,19 +64,21 @@ Ansatte i Arbeidstilsynet, Arbeids- og velferdsetaten, Skatteetaten, Tolletaten 
 
 ## § 5. Sammenstilling
 
-Organene nevnt i [§ 3](forskrift/2022-06-17-1045/§3) første ledd kan sammenstille personopplysninger som er delt for å løse oppgaver som nevnt i [§ 3](forskrift/2022-06-17-1045/§3) første ledd, når dette er nødvendig for å
+Organene nevnt i [§ 3 første ledd](forskrift/2022-06-17-1045/§3/ledd/1) kan sammenstille personopplysninger som er delt for å løse oppgaver som nevnt i [§ 3 første ledd](forskrift/2022-06-17-1045/§3/ledd/1), for å
 
-1. avdekke relevant informasjon om lovbrudd som nevnt i [§ 3](forskrift/2022-06-17-1045/§3) første ledd
-2. utarbeide analyser og rapporter om aktører, miljøer, utviklingstrekk og aktiviteter knyttet til lovbrudd som nevnt i [§ 3](forskrift/2022-06-17-1045/§3) første ledd, eller
+1. avdekke relevant informasjon om lovbrudd som nevnt i [§ 3 første ledd](forskrift/2022-06-17-1045/§3/ledd/1)
+2. utarbeide analyser og rapporter om aktører, miljøer, utviklingstrekk og aktiviteter knyttet til lovbrudd som nevnt i [§ 3 første ledd](forskrift/2022-06-17-1045/§3/ledd/1), eller
 3. utarbeide evalueringer og beslutningsgrunnlag for styring, prioriteringer, valg av kontrollobjekter og bruk av virkemidler.
+
+Opplysninger kan likevel ikke sammenstilles etter første ledd dersom sammenstillingen vil utgjøre et uforholdsmessig inngrep overfor den opplysningene gjelder.
 
 Sammenstillingen kan skje gjennom bruk av et felles IKT-system og ved bruk av helautomatiserte analyseverktøy.
 
-> **Endres** ved forskrift [18 des 2026 nr. 2981](forskrift/2026-12-18-2981) ( kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 2981](forskrift/2026-12-18-2981) ( kraft 1 jan 2027).
 
 ## § 6. Opplysninger som kan behandles
 
-Når det er nødvendig for å løse oppgaver som nevnt i [§ 3](forskrift/2022-06-17-1045/§3) første ledd, kan blant annet opplysninger om følgende forhold behandles:
+For å løse oppgaver som nevnt i [§ 3 første ledd](forskrift/2022-06-17-1045/§3/ledd/1), kan blant annet opplysninger om følgende forhold behandles:
 
 1. navn og eventuelle alias
 2. adresse, kjønn, sivil status, fødested og fødselsnummer
@@ -101,9 +102,9 @@ Når det er nødvendig for å løse oppgaver som nevnt i [§ 3](forskrift/2022-0
 20. budsjett- og regnskap, inntekt og formue, skattefastsetting og -beregning, rapporteringspliktig eller innrapportert skatt, gebyr eller avgift og innkreving
 21. stønader, ytelser, trygder, pensjon, arbeidsmarkedstiltak, ytelser etter [forsikringsavtaleloven](lov/1989-06-16-69) og andre subsidie- tilskudds- og støtteordninger, lønns- og trekkoppgaver, refusjoner, og opplysninger om forhold som ligger til grunn for disse
 22. konkurs- og bobehandling
-23. tidligere kontroller og ilagte administrative sanksjoner.
+23. tidligere kontroller og ilagte administrative sanksjoner
 
-> **Endres** ved forskrift [18 des 2026 nr. 2981](forskrift/2026-12-18-2981) ( kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 2981](forskrift/2026-12-18-2981) ( kraft 1 jan 2027).
 
 ## § 7. Behandling av særlige kategorier av personopplysninger og opplysninger om straffedommer og lovovertredelser
 
