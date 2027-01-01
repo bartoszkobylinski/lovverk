@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2018-09-01"
-last_change_in_force: "2026-05-18"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-04-26"
-xml_hash: "9d923fd0270d31daa8126b3c06161ab7e45ff20ba55328a0d4f1b3c7221d171e"
+xml_hash: "ec83d09f07e16284fa27d725d0c12c1d0102321c0d371a6dbade9878b223b5ff"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -279,8 +279,9 @@ I tillegg til dei krava [rekneskapslova](lov/1998-07-17-56) stiller til rekneska
 3. disponering av overskot. Utrekninga skal vise kor mykje skolen har disponert i forhold til totalt inntektsgrunnlag, både i kronebeløp og i prosent av inntektsgrunnlaget.
 4. handel med eigarane til skolen eller deira nærståande. Spesifiseringa skal vise kven skolen handlar med, kva slags vare eller teneste som er kjøpt og totalbeløpa for dei ulike varene og tenestene. Skolar som ikkje har hatt handel med eigarar eller nærståande, skal spesifisere dette.
 5. tilleggsverksemd. Driv skolen tilleggsverksemd etter [§ 2-2](forskrift/2018-09-01-1295/§2-2) og [§ 7-1](forskrift/2018-09-01-1295/§7-1), skal skolen vise korleis felleskostnadene er fordelte på avdelingane.
+6. opptent eigenkapital. Spesifiseringa skal vise opptent eigenkapital frå og med 1. januar 2017, fordelt på skoleverksemd, tilleggsverksemd og frie midlar. Skolen skal også oppgi opptent eigenkapital som ikkje er spesifisert etter denne fordelinga.
 
-> **Vert endra** ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
+> Endra ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
 
 ### § 8-3. Krav til revisor og revisjon
 
@@ -292,11 +293,11 @@ Revisor skal stadfeste elevtalet på skolen og samstundes kontrollere om elevtal
 
 Revisor skal sende revisor sitt brev med påpeikingar frå rekneskapsrevisjonen til Utdanningsdirektoratet samstundes med at brevet blir sendt til skolen.
 
-Dersom revisor seier frå seg revisjonsoppdraget for ein privatskole som følgje av at revisoren har avdekt vesentlege brot på lov og forskrifter, jf. [revisorloven § 7-1](lov/2020-11-20-128/§7-1), skal revisor utan ugrunna opphald varsle Utdanningsdirektoratet. Det skal grunngjevast kvifor revisor seier frå seg oppdraget.
+Dersom revisor seier frå seg revisjonsoppdraget for ein privatskole som følgje av at revisoren under sitt arbeid har peikt på vesentlege brot på gjeldande lovkrav og den reviderte ikkje set i verk tiltak for å rette opp i forholda, jf. [revisorloven § 9-6](lov/2020-11-20-128/§9-6), skal revisor utan ugrunna opphald varsle Utdanningsdirektoratet. Det skal grunngjevast kvifor revisor seier frå seg oppdraget.
 
 Utdanningsdirektoratet kan også krevje andre stadfestingar eller opplysningar frå revisor enn dei som er nemnde i denne paragrafen.
 
-> Endra ved forskrifter [11 des 2020 nr. 2746](forskrift/2020-12-11-2746), [11 nov 2025 nr. 2261](forskrift/2025-11-11-2261). **Vert endra** ved forskrift [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
+> Endra ved forskrifter [11 des 2020 nr. 2746](forskrift/2020-12-11-2746), [11 nov 2025 nr. 2261](forskrift/2025-11-11-2261), [14 des 2026 nr. 2806](forskrift/2026-12-14-2806) (i kraft 1 jan 2027).
 
 ### § 8-5. Skolen si informasjonsplikt overfor revisor
 
