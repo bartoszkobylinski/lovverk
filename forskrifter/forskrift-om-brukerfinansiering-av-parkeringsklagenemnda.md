@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "e26b684dcdfc187670688ad6a3b6d09ef746dd215b06d182b4e393e552cf88b0"
+xml_hash: "fd3a1eca399fcdbd77001eeda2374b0e02ae5d12c1489fa3d5e1076d10a0ce41"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-08T15:15:13.254033+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -37,13 +37,13 @@ Følgende skal bidra til å finansiere Parkeringsklagenemnda:
 
 ## § 3. Bidragets størrelse
 
-Bidraget til Parkeringsklagenemnda skal være 6 kroner for hver ilagt sanksjon, jf. [parkeringsforskriften § 58 første ledd](forskrift/2016-03-18-260/§58/ledd/1), samt 500 kroner for hver sak som påklages til Parkeringsklagenemnda og som omhandler klage på kontrollsanksjon. For saker som omhandler fjerning av kjøretøy skal det betales et bidrag på 3000 kroner for hver sak som påklages til Parkeringsklagenemnda. Saker som omhandler fjerning fra parkeringsplasser reservert for forflytningshemmede faktureres med 500 kroner for hver sak som påklages til Parkeringsklagenemnda.
+Bidraget til Parkeringsklagenemnda skal være 8 kroner for hver ilagt sanksjon, jf. [parkeringsforskriften § 58 første ledd](forskrift/2016-03-18-260/§58/ledd/1), samt 500 kroner for hver sak som påklages til Parkeringsklagenemnda og som omhandler klage på kontrollsanksjon. For saker som omhandler fjerning av kjøretøy skal det betales et bidrag på 3000 kroner for hver sak som påklages til Parkeringsklagenemnda. Saker som omhandler fjerning fra parkeringsplasser reservert for forflytningshemmede faktureres med 500 kroner for hver sak som påklages til Parkeringsklagenemnda.
 
-Det skal i tillegg innbetales 1000 kroner for hver sak som omhandler kontrollsanksjon og som trekkes av andre grunner enn forhold hos klageren, og 3500 kroner for hver sak som omhandler kontrollsanksjon og som tapes til Parkeringsklagenemnda, jf. [parkeringsforskriften § 58 andre ledd](forskrift/2016-03-18-260/§58/ledd/2). For saker som omhandler fjerning av kjøretøy er satsen for trukket sak 3000 kroner og satsen for tapt sak 7000 kroner. Kravet forbundet med tapt eller trukket sak oppstår på det tidspunktet saken ble avgjort, slik at det er beløpet gjeldende på dette tidspunktet som skal faktureres virksomheten. Beløp for tapt sak skal innbetales uavhengig av om saken senere bringes inn for domstolene.
+Det skal i tillegg innbetales 2000 kroner for hver sak som omhandler kontrollsanksjon og som frafalles (trekkes) av virksomheten og som skyldes andre grunner enn utelukkende forhold hos klageren. Det skal i tillegg innbetales 3500 kroner for hver sak som omhandler kontrollsanksjon og som tapes av virksomheten til Parkeringsklagenemnda, jf. [parkeringsforskriften § 58 andre ledd](forskrift/2016-03-18-260/§58/ledd/2). For saker som omhandler fjerning av kjøretøy er satsen for trukket sak / krav frafalt / minnelig løsning 3000 kroner og satsen for tapt sak 7000 kroner. Kravet forbundet med tapt eller trukket sak oppstår på det tidspunktet saken ble avgjort, slik at det er beløpet gjeldende på dette tidspunktet som skal faktureres virksomheten. Beløp for tapt sak skal innbetales uavhengig av om saken senere bringes inn for domstolene.
 
-I saker der klager gis delvis medhold, ansees saken som tapt. Det er den innklagede virksomheten som skal betale gebyr for behandlet, trukket eller tapt sak. Dette gjelder også der klager trekker saken som følge av at virksomheten har informert om at kravet skal frafalles, og kravet ikke er frafalt før saken ble bragt inn for Parkeringsklagenemnda.
+I saker der klager gis delvis medhold, ansees saken som tapt. Det er den innklagede virksomheten som skal betale gebyr for behandlet, trukket (krav frafalt) eller tapt sak. Dette gjelder også der klager trekker saken som følge av at virksomheten har informert om at kravet skal frafalles, og kravet ikke er frafalt før saken ble bragt inn for Parkeringsklagenemnda.
 
-> Endret ved forskrifter [21 des 2017 nr. 2359](forskrift/2017-12-21-2359) (i kraft 1 jan 2018), [19 des 2018 nr. 2175](forskrift/2018-12-19-2175) (i kraft 1 jan 2019), [13 nov 2019 nr. 1508](forskrift/2019-11-13-1508) (i kraft 1 jan 2020), [14 sep 2020 nr. 1983](forskrift/2020-09-14-1983) (i kraft 1 jan 2021), [27 nov 2023 nr. 1955](forskrift/2023-11-27-1955) (i kraft 1 jan 2024), [14 juni 2024 nr. 1047](forskrift/2024-06-14-1047) (i kraft 1 juli 2024), [21 nov 2025 nr. 2400](forskrift/2025-11-21-2400) (i kraft 1 jan 2026). **Endres** ved forskrift [17 sep 2026 nr. 2636](forskrift/2026-09-17-2636) (i kraft 1 jan 2027).
+> Endret ved forskrifter [21 des 2017 nr. 2359](forskrift/2017-12-21-2359) (i kraft 1 jan 2018), [19 des 2018 nr. 2175](forskrift/2018-12-19-2175) (i kraft 1 jan 2019), [13 nov 2019 nr. 1508](forskrift/2019-11-13-1508) (i kraft 1 jan 2020), [14 sep 2020 nr. 1983](forskrift/2020-09-14-1983) (i kraft 1 jan 2021), [27 nov 2023 nr. 1955](forskrift/2023-11-27-1955) (i kraft 1 jan 2024), [14 juni 2024 nr. 1047](forskrift/2024-06-14-1047) (i kraft 1 juli 2024), [21 nov 2025 nr. 2400](forskrift/2025-11-21-2400) (i kraft 1 jan 2026), [17 sep 2026 nr. 2636](forskrift/2026-09-17-2636) (i kraft 1 jan 2027).
 
 ## § 4. Innrapportering av antallet ilagte kontrollsanksjoner
 
