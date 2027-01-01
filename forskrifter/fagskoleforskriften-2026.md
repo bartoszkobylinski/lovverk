@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2027-01-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "0cec862b02d63934d4e778bf6d694629c1e06c3a3ee1e848c56a235c3ab8b1aa"
+xml_hash: "6ef0f4137dc495ce3b6dcb41698c0d1585e25c4daf338ad8e0b7ed1f3f5db21c"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -597,14 +597,14 @@ Fagskolene kan fatte vedtak ved helt eller delvis automatisert saksbehandling i 
 
 ### § 9-1. Ikrafttredelse og oppheving av forskrifter
 
-Denne forskriften trer i kraft 1. august 2027, med unntak av [kapittel 2](forskrift/2026-10-26-2162/kap2) som trer i kraft 1. januar 2027. Fra 1. januar 2027 oppheves [forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning (fagskoleforskriften) kapittel 2](forskrift/2019-07-11-1005/kap2) og [3](forskrift/2019-07-11-1005/kap3).
+Denne forskriften trer i kraft 1. august 2027, med unntak av [kapittel 2](forskrift/2026-10-26-2162/kap2) og [§ 9-2](forskrift/2026-10-26-2162/§9-2) som trer i kraft 1. januar 2027. Fra 1. januar 2027 oppheves [forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning (fagskoleforskriften) kapittel 2](forskrift/2019-07-11-1005/kap2) og [3](forskrift/2019-07-11-1005/kap3).
 
 Fra 1. august 2027 oppheves [forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning (fagskoleforskriften)](forskrift/2019-07-11-1005) og [forskrift 23. april 2020 nr. 853 om akkreditering av og tilsyn med høyere yrkesfaglig utdanning (fagskoletilsynsforskriften)](forskrift/2020-04-23-853).
 
-> **Endres** ved forskrift [26 okt 2026 nr. 2238](forskrift/2026-10-26-2238) (i kraft 1 jan 2027).
+> Endret ved forskrift [26 okt 2026 nr. 2238](forskrift/2026-10-26-2238) (i kraft 1 jan 2027).
 
 ### § 9-2. Overgangsregler
 
-Opptak til utdanninger som har studiestart før 1. august 2027 og ikke inngår i det samordnede opptaket, skal gjennomføres etter reglene i [forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning kapittel 2](forskrift/2019-07-11-1005/kap2) og [3](forskrift/2019-07-11-1005/kap3). Det samordnede opptaket for studieåret 2027–2028 skal gjennomføres etter reglene i denne forskriften.
+Opptak til utdanninger som har studiestart før 1. august 2027 og ikke inngår i det samordnede opptaket, skal gjennomføres etter reglene i [forskrift 11. juli 2019 nr. 1005 om høyere yrkesfaglig utdanning kapittel 2](forskrift/2019-07-11-1005/kap2) og [3](forskrift/2019-07-11-1005/kap3). Det samordnede opptaket for studieåret 2027–2028 skal gjennomføres etter reglene i forskriften her.
 
-> **Endres** ved forskrift [26 okt 2026 nr. 2238](forskrift/2026-10-26-2238) (i kraft 1 jan 2027).
+> Endret ved forskrift [26 okt 2026 nr. 2238](forskrift/2026-10-26-2238) (i kraft 1 jan 2027).
