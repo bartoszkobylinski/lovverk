@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2025-08-01"
-last_change_in_force: "2026-01-14"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "35dc3fd80f8fea4fa83e5b1d9c26300bc88b1deec7ba2dad5695620871a1f723"
+xml_hash: "216dbe3139a28fcec87ae1f40d4575733301767bc5dd4e89a4a5823b7cd79665"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -85,9 +85,9 @@ Ytelsen gis til deltakere som gjennomfører ungdomsprogrammet. For å få ytelse
 
 Ytelsen gis for fem dager per uke. Dagsatsen er den årlige ytelsen delt på 260.
 
-Det gis et barnetillegg på 38 kroner for hvert barn under 18 år som deltakeren forsørger. Barnetillegget gis per barn for fem dager per uke.
+Det gis et barnetillegg på 39 kroner for hvert barn under 18 år som deltakeren forsørger. Barnetillegget gis per barn for fem dager per uke.
 
-> Endret ved forskrift [14 jan 2026 nr. 32](forskrift/2026-01-14-32).
+> Endret ved forskrifter [14 jan 2026 nr. 32](forskrift/2026-01-14-32), [21 des 2026 nr. 3115](forskrift/2026-12-21-3115) (i kraft 1 jan 2027).
 
 ### § 10. Utbetaling av ytelsen
 
