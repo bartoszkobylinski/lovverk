@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2018-10-01"
-last_change_in_force: "2026-06-08"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-01-25"
-xml_hash: "1b237ee61842e80471947d3f408bab63aad2d1d15b67cab88ded4bdab8f927cd"
+xml_hash: "378f5bed7e5267732bb7cb6fbcf057ff31f44872d5025c1174be3ab50e8ebb4a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-26T09:17:45.512481+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -201,7 +201,7 @@ Kvalitetsstyringssystemet skal dokumenteres skriftlig. Dokumentasjonen skal til 
 
 ### § 17. Krav og rutiner vedrørende verkstedkort
 
-Statens vegvesen utsteder verkstedkort med PIN-kode som definert i forordning [(EU) nr. 165/2014](eu/32014r0165) artikkel 2. Søknad om verkstedkort skal skrives på fastsatt skjema, og gyldig legitimasjon skal fremlegges. Verkstedkort skal bare utstedes til godkjent fartsskriververksted (korteier), og skal bare benyttes av mekaniker (kortbruker) utpekt av verkstedet. Mekaniker som arbeider for flere verksteder, skal ha ett verkstedkort for hvert verksted. Verkstedkort er kun tillatt brukt når det er gyldig etter denne forskriften. Verkstedkortets gyldighetstid er ett år.
+Statens vegvesen utsteder verkstedkort med PIN-kode som definert i forordning [(EU) nr. 165/2014](eu/32014r0165) artikkel 2. Søknad om verkstedkort skal skrives på fastsatt skjema, og akseptabel legitimasjon skal fremlegges, jf. [førerkortforskriften § 2-4](forskrift/2004-01-19-298/§2-4). Verkstedkort skal bare utstedes til godkjent fartsskriververksted (korteier), og skal bare benyttes av mekaniker (kortbruker) utpekt av verkstedet. Mekaniker som arbeider for flere verksteder, skal ha ett verkstedkort for hvert verksted. Verkstedkort er kun tillatt brukt når det er gyldig etter denne forskriften. Verkstedkortets gyldighetstid er ett år.
 
 Korteier og kortbruker er ansvarlig for at kortet brukes i overensstemmelse med forordning [(EU) 2016/799](eu/32016r0799) og forordning [(EØF) nr. 3821/85](eu/31985r3821) vedlegg IB. Kort og PIN-kode må oppbevares atskilt og på en sikker måte. PIN-koden er personlig for kortbruker og skal ikke oppgis til andre, heller ikke andre på verkstedet. Kortbruker er ansvarlig for at verken kort eller kode kommer uvedkommende i hende. Verkstedkortet skal oppbevares nedlåst i sikkerhetsskap eller lignende i tilknytning til verkstedet når det ikke er i bruk. Verkstedkort kan tas ut fra verkstedet ved ambulerende verkstedsvirksomhet jf. [§ 5 annet ledd](forskrift/2018-09-26-1467/§5/ledd/2) og ved behov for gjennomføring av nødreparasjon langs veg.
 
@@ -213,7 +213,7 @@ Kortbruker er ansvarlig for nedlastingen og de nedlastete data fra kortet inntil
 
 Statens vegvesen fører register over utstedte, stjålne, tapte og defekte verkstedkort.
 
-> Endret ved [forskrifter 19 des 2019 nr. 2054](forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [22 des 2023 nr. 2339](forskrift/2023-12-22-2339) (i kraft 5 jan 2024). **Endres** ved forskrift [16 sep 2026 nr. 1888](forskrift/2026-09-16-1888) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 19 des 2019 nr. 2054](forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [22 des 2023 nr. 2339](forskrift/2023-12-22-2339) (i kraft 5 jan 2024), [16 sep 2026 nr. 1888](forskrift/2026-09-16-1888) (i kraft 1 jan 2027).
 
 ### § 18. Verkstedkort i kvalitetsstyringssystemet
 
