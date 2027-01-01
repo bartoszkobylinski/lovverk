@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Energidepartementet"
 date_in_force: "2020-02-26"
-last_change_in_force: "2025-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "16164b91b293367251a50d8c66381b6222fbdd26ce99e71df241b7599475e1f5"
+xml_hash: "6d7bb579f642d08cd4e9412033d606d9e11370413235c9d8611313ecf0d23026"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -118,9 +118,9 @@ Bestemmelsene som gjelder sikkerhet og arbeidsmiljø i [rammeforskriften kapitte
 
 ### § 9. Varsling og melding
 
-Krav til varsling og melding som gjelder sikkerhet og arbeidsmiljø i [styringsforskriften kapittel VIII](forskrift/2010-04-29-611/kapviii), gjelder tilsvarende på denne forskriftens virkeområde.
+Krav til varsling og melding som gjelder sikkerhet og arbeidsmiljø i [styringsforskriften kapittel VIII](forskrift/2010-04-29-611/kapVIII) med unntak av [§ 33](forskrift/2010-04-29-611/§33), gjelder tilsvarende på denne forskriftens virkeområde.
 
-> **Endres** ved forskrift [17 des 2026 nr. 3067](forskrift/2026-12-17-3067) (i kraft 1 jan 2027).
+> Endret ved forskrift [17 des 2026 nr. 3067](forskrift/2026-12-17-3067) (i kraft 1 jan 2027).
 
 ### § 10. Rapportering og informasjon
 
