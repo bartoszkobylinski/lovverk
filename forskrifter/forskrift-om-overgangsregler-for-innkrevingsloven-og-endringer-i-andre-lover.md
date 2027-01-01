@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2026-01-01"
-last_change_in_force: "2026-02-10"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "b4c4cad5d7f0c131259771a63d7d28a7676392781e02f2599975d5ddfdf69b92"
+xml_hash: "60752a770d1f2da6d01dc51ee15324e41c511111449485dfd81c17b4393e8671"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -28,13 +28,13 @@ eu_basis: []
 
 (1) Nytt regelverk om utlegg mv. skal gjelde for saker der begjæring om utlegg, eller begjæring om fortsettelse etter [tvangsfullbyrdelsesloven § 7-7 tredje ledd](lov/1992-06-26-86/§7-7/ledd/3), er innregistrert av alminnelig namsmann etter at reglene er kommet til anvendelse for skyldneren etter nærmere bestemmelser fastsatt av Skattedirektoratet, jf. [innkrevingsloven § 40](lov/2025-04-25-12/§40), jf. [kongelig resolusjon 10. juni 2025 nr. 968](forskrift/2025-06-10-968) og [delegeringsvedtak 12. juni 2025 nr. 1053](forskrift/2025-06-12-1053). For Innkrevingsmyndigheten er tilsvarende skjæringstidspunkt utsendelse av varsel om utlegg. Hvis det ikke er sendt et slikt varsel, er det tidspunktet Innkrevingsmyndigheten skal ta beslutning om utleggspant, utleggstrekk eller intet til utlegg som er skjæringstidspunktet.
 
-(2) For saker hos kommunal namsmyndighet, samt saker om sikringstrekk etter [gjeldsordningsloven § 3-3](lov/1992-07-17-99/§3-3) og inntrekking etter [dekningsloven § 2-11](lov/1984-06-08-59/§2-11), gjelder nytt regelverk om utlegg mv. først fra det tidspunkt alminnelig namsmann eller Innkrevingsmyndigheten har etablert ett utleggstrekk mot skyldner etter nytt regelverk. Nytt regelverk gjelder likevel for alle saker om utlegg hos kommunal namsmyndighet hvor beslutning tas etter 31. desember 2026. Tilsvarende gjelder for avgjørelse om sikringstrekk eller inntrekking som tas etter 31. desember 2026.
+(2) For saker hos kommunal namsmyndighet, samt saker om sikringstrekk etter [gjeldsordningsloven § 3-3](lov/1992-07-17-99/§3-3) og inntrekking etter [dekningsloven § 2-11](lov/1984-06-08-59/§2-11), gjelder nytt regelverk om utlegg mv. først fra det tidspunkt alminnelig namsmann eller Innkrevingsmyndigheten har etablert ett utleggstrekk mot skyldner etter nytt regelverk. Nytt regelverk gjelder likevel for alle saker om utlegg hos kommunal namsmyndighet hvor beslutning tas etter 31. august 2027. Tilsvarende gjelder for avgjørelse om sikringstrekk eller inntrekking som tas etter 31. august 2027.
 
 (3) Hvis det er en utleggssak under behandling hos alminnelig namsmann eller Innkrevingsmyndigheten etter nytt regelverk, skal andre utleggssaker mot samme skyldner som oppstår hos disse myndighetene mens saken er under behandling, også følge nytt regelverk.
 
 (4) Hvis det blir etablert ett utleggstrekk etter nytt regelverk før en annen pågående sak etter tidligere regelverk er avsluttet, skal beslutning om utleggstrekk i sistnevnte sak gjennomføres ved at kravet meldes inn i trekket etter [innkrevingsloven § 23 andre ledd andre punktum](lov/2025-04-25-12/§23/ledd/2/setning/2), [tvangsfullbyrdelsesloven §§ 2-17](lov/1992-06-26-86/§2-17) eller [7-20 første ledd](lov/1992-06-26-86/§7-20/ledd/1). Krav som meldes inn i trekket etter denne bestemmelsen skal behandles etter nytt regelverk.
 
-> Endret ved forskrift [10 des 2025 nr. 2487](forskrift/2025-12-10-2487) (i kraft 1 jan 2026).
+> Endret ved forskrifter [10 des 2025 nr. 2487](forskrift/2025-12-10-2487) (i kraft 1 jan 2026), [21 des 2026 nr. 3103](forskrift/2026-12-21-3103) (i kraft 1 jan 2027).
 
 ### § 2. Omgjøringsadgang ved ugyldig beslutning om utleggstrekk
 
@@ -150,9 +150,15 @@ Endringen i [vegtrafikkloven § 31a tredje ledd](lov/1965-06-18-4/§31a/ledd/3) 
 
 Bøter som er besluttet dekket ved trekk etter gammel trekkordning, kan delta i trekket ut trekkperioden, men ikke utover 31. desember 2028 selv om boten foreldes i mellomtiden. Bøter som er besluttet dekket ved trekk etter ny trekkordning, kan delta i trekket frem til 31. desember 2028 selv om boten foreldes i mellomtiden.
 
-### § 22. Prioritet for regresskrav etter forskotteringsloven ved utleggstrekk
+### § 22. Prioritet for tilbakekrevd bidrag mv. ved utleggstrekk
 
-Folketrygdens regresskrav etter [forskotteringsloven § 10](lov/1989-02-17-2/§10) skal frem til og med 31. desember 2026 fortsatt ha prioritet etter [dekningsloven § 2-8 første ledd bokstav a](lov/1984-06-08-59/§2-8/ledd/1/bokstav/a).
+Frem til 1. januar 2030 kan den forholdsmessige fordelingen mellom følgende krav med prioritet etter [dekningsloven § 2-8 første ledd bokstav e](lov/1984-06-08-59/§2-8/ledd/1/bokstav/e) skje basert på gjenstående beløp på fordelingstidspunktet:
+
+- tilbakekreving av for mye utbetalt bidragsforskudd etter [forskotteringslova § 8](lov/1989-02-17-2/§8)
+- tilbakekreving av feilutbetalt bidrag etter [bidragsinnkrevingsloven § 26](lov/2005-04-29-20/§26)
+- gebyr for fastsetting eller endring av bidrag etter [forskrift om gebyr for offentlig fastsettelse av barnebidrag § 1](forskrift/2001-11-04-1250/§1).
+
+> Endret ved forskrift [21 des 2026 nr. 3103](forskrift/2026-12-21-3103) (i kraft 1 jan 2027).
 
 ### § 23. Skjæringstidspunkt for endringene i tinglysingsloven
 
