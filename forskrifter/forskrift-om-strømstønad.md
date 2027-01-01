@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Energidepartementet"
 date_in_force: "2025-09-15"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "6118120f755cbf48177d3a576a1b20a1732d563f1aa41aedd5709bc319c87f36"
+xml_hash: "7b1144f424103c36ca445721a231c9d23a3556764167d499da1577ce70e2347b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -61,9 +61,9 @@ Ved uenighet mellom nettselskap og nettkunde om rett til å bli omfattet av ordn
 
 Stønad skal beregnes etter [lov om Norgespris og strømstønad til husholdninger § 6](lov/2025-06-20-44/§6) første til fjerde ledd.
 
-For forbruk fra og med 15. september 2025 til og med 31. desember 2025 er terskelverdien 75 øre per kWh eksklusiv merverdiavgift, og stønadsgrad 90 prosent. For forbruk fra og med 1. januar 2026 til og med 31. desember 2026 er terskelverdien 77 øre per kWh eksklusiv merverdiavgift, og stønadsgrad 90 prosent. Det skal beregnes strømstønad for de første 5 000 kWh per måned per målepunkt.
+For forbruk fra og med 1. januar 2027 til og med 31. desember 2027 er terskelverdien 79 øre per kWh eksklusiv merverdiavgift, og stønadsgrad 90 prosent. Det skal beregnes strømstønad for de første 5 000 kWh per måned per målepunkt.
 
-> Endret ved forskrift [18 des 2025 nr. 2721](forskrift/2025-12-18-2721) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2909](forskrift/2026-12-15-2909) (i kraft 1 jan 2027).
+> Endret ved forskrifter [18 des 2025 nr. 2721](forskrift/2025-12-18-2721) (i kraft 1 jan 2026), [15 des 2026 nr. 2909](forskrift/2026-12-15-2909) (i kraft 1 jan 2027).
 
 ### § 6. Beregning av stønad for nettkunder uten timesmåling
 
