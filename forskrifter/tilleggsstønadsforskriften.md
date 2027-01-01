@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2016-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "e2e3896be1f8f46d049ed0f9e881b91018d56e21a9be5a989c450ab4de954a73"
+xml_hash: "02aff9de75e24d999345505d2ff00a6e75bdd21c6b7862dc10549da25faef5d0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -73,11 +73,11 @@ Arbeids- og velferdsdirektoratet kan gi nærmere retningslinjer om prioriteringe
 
 Stønad til reise etter [§ 3](forskrift/2015-07-02-867/§3) og [§ 4](forskrift/2015-07-02-867/§4) skal dekke kostnadene ved den billigste reisemåten med et rutegående transportmiddel.
 
-Dersom det ikke er praktisk mulig å bruke et rutegående transportmiddel, dekkes bruk av privat bil med 2,94 kroner per kilometer og andre nødvendige utgifter som bompenger mv.
+Dersom det ikke er praktisk mulig å bruke et rutegående transportmiddel, dekkes bruk av privat bil med 3,02 kroner per kilometer og andre nødvendige utgifter som bompenger mv.
 
 Dersom det ikke er praktisk mulig å bruke et rutegående transportmiddel eller privat bil, dekkes utgiftene til drosje.
 
-> Endret ved [forskrifter 21 des 2015 nr. 1826](forskrift/2015-12-21-1826) (i kraft 1 jan 2016), [13 des 2017 nr. 2098](forskrift/2017-12-13-2098) (i kraft 1 jan 2018), [13 des 2018 nr. 1913](forskrift/2018-12-13-1913) (i kraft 1 jan 2019), [10 des 2019 nr. 1712](forskrift/2019-12-10-1712) (i kraft 1 jan 2020, se endringsforskriften romertall II for overgangsbestemmelser), [17 des 2020 nr. 2919](forskrift/2020-12-17-2919) (i kraft 1 jan 2021), [22 des 2021 nr. 3849](forskrift/2021-12-22-3849) (i kraft 1 jan 2022), [20 des 2022 nr. 2375](forskrift/2022-12-20-2375) (i kraft 1 jan 2023), [19 des 2023 nr. 2205](forskrift/2023-12-19-2205) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 21 des 2015 nr. 1826](forskrift/2015-12-21-1826) (i kraft 1 jan 2016), [13 des 2017 nr. 2098](forskrift/2017-12-13-2098) (i kraft 1 jan 2018), [13 des 2018 nr. 1913](forskrift/2018-12-13-1913) (i kraft 1 jan 2019), [10 des 2019 nr. 1712](forskrift/2019-12-10-1712) (i kraft 1 jan 2020, se endringsforskriften romertall II for overgangsbestemmelser), [17 des 2020 nr. 2919](forskrift/2020-12-17-2919) (i kraft 1 jan 2021), [22 des 2021 nr. 3849](forskrift/2021-12-22-3849) (i kraft 1 jan 2022), [20 des 2022 nr. 2375](forskrift/2022-12-20-2375) (i kraft 1 jan 2023), [19 des 2023 nr. 2205](forskrift/2023-12-19-2205) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026), [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
 
 ## § 6. Stønad til flytting
 
@@ -108,11 +108,11 @@ Stønaden gis til dekning av deltakerens
 
 ## § 9. Beregning av stønad til bolig eller overnatting
 
-Stønaden dekker faktiske kostnader oppad begrenset til 5 062 kroner per måned. De som av helsemessige årsaker har høyere utgifter til bolig på stedet der det arbeidsrettede tiltaket, utdanningen eller den arbeidsrettede utredningen gjennomføres enn andre i samme situasjon, får dekket de faktiske merutgiftene.
+Stønaden dekker faktiske kostnader oppad begrenset til 5 199 kroner per måned. De som av helsemessige årsaker har høyere utgifter til bolig på stedet der det arbeidsrettede tiltaket, utdanningen eller den arbeidsrettede utredningen gjennomføres enn andre i samme situasjon, får dekket de faktiske merutgiftene.
 
 Det gis ikke stønad til boutgifter til deltakere som har rett til støtte til dekning av de samme boutgiftene etter [lov 24. august 2012 nr. 64](lov/2012-08-24-64) om bustøtte.
 
-> Endret ved [forskrifter 21 des 2015 nr. 1826](forskrift/2015-12-21-1826) (i kraft 1 jan 2016), [13 des 2017 nr. 2098](forskrift/2017-12-13-2098) (i kraft 1 jan 2018), [13 des 2018 nr. 1913](forskrift/2018-12-13-1913) (i kraft 1 jan 2019), [10 des 2019 nr. 1712](forskrift/2019-12-10-1712) (i kraft 1 jan 2020, se endringsforskriften romertall II for overgangsbestemmelser), [17 des 2020 nr. 2919](forskrift/2020-12-17-2919) (i kraft 1 jan 2021), [22 des 2021 nr. 3849](forskrift/2021-12-22-3849) (i kraft 1 jan 2022), [20 des 2022 nr. 2375](forskrift/2022-12-20-2375) (i kraft 1 jan 2023), [19 des 2023 nr. 2205](forskrift/2023-12-19-2205) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 21 des 2015 nr. 1826](forskrift/2015-12-21-1826) (i kraft 1 jan 2016), [13 des 2017 nr. 2098](forskrift/2017-12-13-2098) (i kraft 1 jan 2018), [13 des 2018 nr. 1913](forskrift/2018-12-13-1913) (i kraft 1 jan 2019), [10 des 2019 nr. 1712](forskrift/2019-12-10-1712) (i kraft 1 jan 2020, se endringsforskriften romertall II for overgangsbestemmelser), [17 des 2020 nr. 2919](forskrift/2020-12-17-2919) (i kraft 1 jan 2021), [22 des 2021 nr. 3849](forskrift/2021-12-22-3849) (i kraft 1 jan 2022), [20 des 2022 nr. 2375](forskrift/2022-12-20-2375) (i kraft 1 jan 2023), [19 des 2023 nr. 2205](forskrift/2023-12-19-2205) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026), [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
 
 ## § 10. Stønad til tilsyn for barn
 
@@ -145,9 +145,9 @@ Personer med nedsatt arbeidsevne som deltar på et arbeidsrettet tiltak og gjenl
 
 ## § 13. Beregning av stønad til læremidler
 
-Stønad til læremidler er 461 kroner per måned for utdanning eller opplæringstiltak på videregående skoles nivå og 921 kroner per måned for utdanning eller opplæringstiltak på universitets-, høyskole- eller fagskolenivå. Er utdanningen eller opplæringstiltaket normert til femti prosent eller mindre, gis det halv sats. De som har særlig store utgifter til læremidler på grunn av en funksjonshemming får dekket de faktiske utgiftene.
+Stønad til læremidler er 473 kroner per måned for utdanning eller opplæringstiltak på videregående skoles nivå og 946 kroner per måned for utdanning eller opplæringstiltak på universitets-, høyskole- eller fagskolenivå. Er utdanningen eller opplæringstiltaket normert til femti prosent eller mindre, gis det halv sats. De som har særlig store utgifter til læremidler på grunn av en funksjonshemming får dekket de faktiske utgiftene.
 
-> Endret ved [forskrifter 21 des 2015 nr. 1826](forskrift/2015-12-21-1826) (i kraft 1 jan 2016), [13 des 2017 nr. 2098](forskrift/2017-12-13-2098) (i kraft 1 jan 2018), [13 des 2018 nr. 1913](forskrift/2018-12-13-1913) (i kraft 1 jan 2019), [10 des 2019 nr. 1712](forskrift/2019-12-10-1712) (i kraft 1 jan 2020, se endringsforskriften romertall II for overgangsbestemmelser), [17 des 2020 nr. 2919](forskrift/2020-12-17-2919) (i kraft 1 jan 2021), [28 jan 2021 nr. 248](forskrift/2021-01-28-248), [22 des 2021 nr. 3849](forskrift/2021-12-22-3849) (i kraft 1 jan 2022), [20 des 2022 nr. 2375](forskrift/2022-12-20-2375) (i kraft 1 jan 2023), [19 des 2023 nr. 2205](forskrift/2023-12-19-2205) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 21 des 2015 nr. 1826](forskrift/2015-12-21-1826) (i kraft 1 jan 2016), [13 des 2017 nr. 2098](forskrift/2017-12-13-2098) (i kraft 1 jan 2018), [13 des 2018 nr. 1913](forskrift/2018-12-13-1913) (i kraft 1 jan 2019), [10 des 2019 nr. 1712](forskrift/2019-12-10-1712) (i kraft 1 jan 2020, se endringsforskriften romertall II for overgangsbestemmelser), [17 des 2020 nr. 2919](forskrift/2020-12-17-2919) (i kraft 1 jan 2021), [28 jan 2021 nr. 248](forskrift/2021-01-28-248), [22 des 2021 nr. 3849](forskrift/2021-12-22-3849) (i kraft 1 jan 2022), [20 des 2022 nr. 2375](forskrift/2022-12-20-2375) (i kraft 1 jan 2023), [19 des 2023 nr. 2205](forskrift/2023-12-19-2205) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026), [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
 
 ## § 14. Fravær fra fastsatt aktivitet
 
