@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2027-01-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "79ca223dec196fe18e431ffd4ca8d8aa8172fa4b414e1423088ece049bb224db"
+xml_hash: "1a7c04edc20b771952c1a67b8c47ff9f3076f46356112da7bd97ffa6dc6358b0"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -353,11 +353,13 @@ Følgende definisjoner gjelder for dette kapittelet:
 2. forflytning av tomt tømmervogntog
 3. transport av returgods på tømmervogntog, der den forutgående tømmertransporten dokumenteres med fraktbrev eller lignende.
 
-(2) Slepvogn som inngår i tømmervogntog kan ha større lengder enn det som er gitt i [kapittel 3](forskrift/2026-11-30-2619/kap3).
+(2) Når motorvognen er godkjent med førerhus i henhold til artikkel 9a i direktiv [96/53/EF](eu/31996l0053), som endret ved direktiv [(EU) 2015/719](eu/32015l0719), tillates lengden som angitt i bokstav a oversteget med 30 centimeter.
 
-(3) Tømmervogntog med vogntoglengde over 19,50 meter skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](forskrift/2026-11-30-2619/KAPITTEL_14-1-1).
+(3) Slepvogn som inngår i tømmervogntog, kan ha større lengder enn det som er gitt i [kapittel 3](forskrift/2026-11-30-2619/kap3).
 
-> **Endres** ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
+(4) Tømmervogntog med vogntoglengde over 19,50 meter skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](forskrift/2026-11-30-2619/KAPITTEL_14-1-1).
+
+> Endret ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
 
 ### § 4-5. Høydebegrensninger ved utvidede lengder for tømmertransport
 
@@ -386,15 +388,17 @@ Tømmeret kan maksimalt stikke ut 1,00 meter når tømmervogntoget har lengde me
 
 ### § 4-9. Utvidede lengder for modulvogntog
 
-(1) Tillatt vogntoglengde for modulvogntog er 25,25 meter på vegstrekninger som er tillatt for slike vogntog.
+(1) Tillatt vogntoglengde for modulvogntog på vegstrekninger som er tillatt for slike vogntog er
+
+1. 25,25 meter
+2. Når motorvognen er godkjent med førerhus i henhold til artikkel 9a i direktiv [96/53/EF](eu/31996l0053), som endret ved direktiv [(EU) 2015/719](eu/32015l0719), tillates lengden som angitt i bokstav a oversteget med 30 centimeter.
 
 (2) Modulvogntog skal oppfylle følgende sporingskrav:
 
-1. Modulvogntog type 1 og 2 skal oppfylle sporingskrav klasse 5 som angitt i [Tabell 1.1](forskrift/2026-11-30-2619/KAPITTEL_14-1-1) på vegstrekninger som inngår i vegliste for modulvogntog. Fra 1. januar 2027 skal slike modulvogntog oppfylle sporingskrav klasse 2.
-2. Modulvogntog type 1 og 2 skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](forskrift/2026-11-30-2619/KAPITTEL_14-1-1) på vegstrekninger som er tillatt for modulvogntog i vegliste for tømmertransport.
-3. Modulvogntog type 3 skal oppfylle sporingskrav klasse 3 som angitt i [Tabell 1.1](forskrift/2026-11-30-2619/KAPITTEL_14-1-1) på vegstrekninger som inngår i vegliste for modulvogntog.
+1. Modulvogntog type 1 og 2 skal oppfylle sporingskrav klasse 2 som angitt i [Tabell 1.1](forskrift/2026-11-30-2619/KAPITTEL_14-1-1) på vegstrekninger som inngår i vegliste for modulvogntog.
+2. Modulvogntog type 3 skal oppfylle sporingskrav klasse 3 som angitt i [Tabell 1.1](forskrift/2026-11-30-2619/KAPITTEL_14-1-1) på vegstrekninger som inngår i vegliste for modulvogntog.
 
-> **Endres** ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
+> Endret ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
 
 ### § 4-10. Utvidede vekter for modulvogntog
 
@@ -409,7 +413,10 @@ Tømmeret kan maksimalt stikke ut 1,00 meter når tømmervogntoget har lengde me
 
 ### § 4-11. Utvidede lengder for 24-metersvogntog
 
-(1) Tillatt vogntoglengde for 24-metersvogntog er 24,00 meter.
+(1) Tillatt vogntoglengde for 24-metersvogntog på vegstrekninger som er tillatt for slike vogntog, er
+
+1. 24,00 meter
+2. Når motorvognen er godkjent med førerhus i henhold til artikkel 9a i direktiv [96/53/EF](eu/31996l0053), som endret ved direktiv [(EU) 2015/719](eu/32015l0719), tillates lengden som angitt i bokstav a oversteget med 30 centimeter.
 
 (2) Slepvogn som inngår i 24-metersvogntog kan ha større lengder enn det som er gitt i [kapittel 3](forskrift/2026-11-30-2619/kap3).
 
@@ -417,7 +424,7 @@ Tømmeret kan maksimalt stikke ut 1,00 meter når tømmervogntoget har lengde me
 
 (4) Gods kan stikke ut maksimalt 2,50 meter bak slepvognens bakerste punkt.
 
-> **Endres** ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
+> Endret ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
 
 ### § 4-12. Utvidede vekter for 24-metersvogntog
 
@@ -706,11 +713,11 @@ Motorvognen må ha bredde mellom 2,30 og 2,55 meter dersom den skal trekke tilhe
 (6) Dersom godset transporteres på motorvogn, slepvogn eller påhengsvogn, gjelder følgende:
 
 1. Motorvognen, slepvognen eller påhengsvognen kan ikke være lenger enn 12,00 meter inkludert gods.
-2. Ved transport på både motorvogn og slepvogn eller påhengsvogn, skal tillatte lastlengder i [§ 3-5 annet ledd](forskrift/2026-11-30-2619/§3-5/ledd/2) overholdes.
+2. Ved transport på både motorvogn og slepvogn eller påhengsvogn, skal tillatte lastlengder i [§ 3-6 annet ledd](forskrift/2026-11-30-2619/§3-6/ledd/2) overholdes.
 
 (7) Ved transport av gods etter denne paragrafen kan godset plasseres i høyden, så langt det er forsvarlig.
 
-> **Endres** ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
+> Endret ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
 
 ### § 8-5. Utvidede lengder og bredder for vogntog for spesialtransport og ordinært vogntog med dispensasjon med tidsbegrensning
 
@@ -975,7 +982,7 @@ Kjøring med lengde over 2,00 meter mer enn tillatt i [kapittel 3](forskrift/202
 
 1. bredde over 3,00 meter
 2. lengde over 23,50 meter eller mer enn 6,00 meter mer enn tillatt i [kapittel 3](forskrift/2026-11-30-2619/kap3)
-3. lengde over 20,00 meter der kjøretøyet eller transporten ikke oppfyller sporingskrav klasse 6 som gitt i [Tabell 1.1](forskrift/2026-11-30-2619/KAPITTEL_14-1-1). Dette gjelder likevel ikke dersom transporten utføres med dispensasjon med tidsbegrensning
+3. lengde over 20,00 meter der kjøretøyet eller transporten ikke oppfyller sporingskrav klasse 5 som gitt i [Tabell 1.1](forskrift/2026-11-30-2619/KAPITTEL_14-1-1). Dette gjelder likevel ikke dersom transporten utføres med dispensasjon med tidsbegrensning
 4. mobilkran, betongpumpebil og liftbil som er lenger enn 16,00 meter og bredere enn 2,75 meter, eller som er lenger enn 18,00 meter uavhengig av bredde.
 
 (2) Antall ledsagerbiler fastsettes ved utstedelse av dispensasjon. Dersom kjøringen skjer uten dispensasjon, skal transporten følges av én ledsagerbil.
@@ -987,7 +994,7 @@ Kjøring med lengde over 2,00 meter mer enn tillatt i [kapittel 3](forskrift/202
 1. Transportøren plikter å sørge for at alle berørte politidistrikter er informert om transporten.
 2. Politiet skal vurdere om det på grunn av transportens størrelse, trafikkforholdene eller andre forhold på vegruten skal overvåke eller lede transporten.
 
-> **Endres** ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
+> Endret ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
 
 ### § 10-7. Krav til ledsagerbilen
 
@@ -1243,10 +1250,10 @@ Denne forskrift trer i kraft 1. januar 2027.
 2. klasse 1 for buss som gitt i [§ 3-3](forskrift/2026-11-30-2619/§3-3)
 3. klasse 1 for vogntog som gitt i [§ 3-6](forskrift/2026-11-30-2619/§3-6)
 4. klasse 2 for tømmervogntog som gitt i [§ 4-4](forskrift/2026-11-30-2619/§4-4)
-5. klasse 2, 3 eller 5 for modulvogntog som gitt i [§ 4-9](forskrift/2026-11-30-2619/§4-9)
+5. klasse 2 eller 3 for modulvogntog som gitt i [§ 4-9](forskrift/2026-11-30-2619/§4-9)
 6. klasse 2 for 24-metersvogntog som gitt i [§ 4-11](forskrift/2026-11-30-2619/§4-11)
 7. klasse 4 for mobilkran, betongpumpebil eller liftbil som gitt i [§ 7-5](forskrift/2026-11-30-2619/§7-5)
-8. klasse 6 for kjøretøy eller transporter som ikke utløser krav om ledsagerbil etter [§ 10-6](forskrift/2026-11-30-2619/§10-6).
+8. klasse 5 for kjøretøy eller transporter som ikke utløser krav om ledsagerbil etter [§ 10-6](forskrift/2026-11-30-2619/§10-6).
 
    | *Klasse* | *Ytre diameter i meter* | *Indre diameter i meter* | *Vinkel av sirkelbue i °* |
    | --- | --- | --- | --- |
@@ -1254,10 +1261,9 @@ Denne forskrift trer i kraft 1. januar 2027.
    | 2 | 12,50 | 2,00 | 360 |
    | 3 | 13,00 | 2,00 | 180 |
    | 4 | 15,00 | 7,00 | 360 |
-   | 5 | 12,50 | 2,00 | 180 |
-   | 6 | 14,50 | 6,50 | 120 |
+   | 5 | 14,50 | 6,50 | 120 |
 
-> **Endres** ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
+> Endret ved forskrift [14 des 2026 nr. 2856](forskrift/2026-12-14-2856) (i kraft 1 jan 2027).
 
 ### Tabeller til [kapittel 2](forskrift/2026-11-30-2619/kap2)
 
