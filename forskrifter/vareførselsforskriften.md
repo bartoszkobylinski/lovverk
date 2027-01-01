@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2023-01-01"
-last_change_in_force: "2026-11-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2024-07-30"
-xml_hash: "789d8990666e3de3ed47b0c230e3efbb3cf49fe28e03d7928b527f17550dc53b"
+xml_hash: "00baa9a063af014230f95bc8de6d0fd3f84945b7ac959ef354ff6831d290872e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -660,13 +660,13 @@ Tollmyndighetene kan kreve at den deklarasjonspliktige dekker omkostninger knytt
 
 (1) Den som ankommer tollområdet fra utlandet, Svalbard og Jan Mayen kan deklarere følgende varer (reisegods) muntlig eller ved bruk av tollapplikasjon mv.:
 
-1. Tobakksvarer, e-væske og andre nikotinvarer som kan avgiftsberegnes etter [særavgiftsforskriften § 3-1-2 sjette](forskrift/2001-12-11-1451/§3-1-2/ledd/6) og [syvende ledd](forskrift/2001-12-11-1451/§3-1-2/ledd/7) og [merverdiavgiftsforskriften § 5-1-1](forskrift/2009-12-15-1540/§5-1-1) første ledd. Vilkår for deklarering av tobakksvarer, e-væske og andre nikotinvarer er at den reisende er fylt 18 år.
-2. Alkoholholdige drikkevarer som kan avgiftsberegnes etter [særavgiftsforskriften § 3-2-2 fjerde](forskrift/2001-12-11-1451/§3-2-2/ledd/4) og [femte ledd](forskrift/2001-12-11-1451/§3-2-2/ledd/5) og merverdiavgiftsforskriften § 5-1-1 første ledd. Vilkår for deklarering av alkoholholdige drikkevarer er at den reisende er fylt 18 år. For varer med alkoholstyrke over 22 volumprosent må den reisende være fylt 20 år.
-3. Andre varer enn de som er nevnt i bokstav a eller b med samlet verdi under 20 000 norske kroner og som kan avgiftsberegnes etter merverdiavgiftsforskriften § 5-1-1 annet ledd. Dette gjelder ikke næringsmidler, særavgiftspliktige varer, varer som er avhengige av tillatelser fra andre myndigheter og landbruksvarer. Med næringsmidler menes enhver mat- eller drikkevare og enhver annen vare som er bestemt til å konsumeres av mennesker. Med landbruksvarer menes varer som hører under kapittel 1 til 24 og posisjonene 35.01, 35.02, 35.05 og 38.23 i tolltariffen.
+1. Tobakksvarer, e-væske og andre nikotinvarer som kan avgiftsberegnes etter [særavgiftsforskriften § 3-1-4 første ledd](forskrift/2026-11-30-2613/§3-1-4/ledd/1) og [merverdiavgiftsforskriften § 5-1-1 første ledd](forskrift/2009-12-15-1540/§5-1-1/ledd/1). Vilkår for deklarering av tobakksvarer, e-væske og andre nikotinvarer er at den reisende er fylt 18 år.
+2. Alkoholholdige drikkevarer som kan avgiftsberegnes etter [særavgiftsforskriften § 4-1-4 første ledd](forskrift/2026-11-30-2613/§4-1-4/ledd/1) og [merverdiavgiftsforskriften § 5-1-1 første ledd](forskrift/2009-12-15-1540/§5-1-1/ledd/1). Vilkår for deklarering av alkoholholdige drikkevarer er at den reisende er fylt 18 år. For varer med alkoholstyrke over 22 volumprosent må den reisende være fylt 20 år.
+3. Andre varer enn de som er nevnt i bokstav a eller b med samlet verdi under 20 000 norske kroner og som kan avgiftsberegnes etter [merverdiavgiftsforskriften § 5-1-1 annet ledd](forskrift/2009-12-15-1540/§5-1-1/ledd/2). Dette gjelder ikke næringsmidler, særavgiftspliktige varer, varer som er avhengige av tillatelser fra andre myndigheter og landbruksvarer. Med næringsmidler menes enhver mat- eller drikkevare og enhver annen vare som er bestemt til å konsumeres av mennesker. Med landbruksvarer menes varer som hører under kapittel 1 til 24 og posisjonene 35.01, 35.02, 35.05 og 38.23 i tolltariffen.
 
 (2) Første ledd gjelder for varer som reisende innfører utover avgiftsfri kvote og som er til personlig bruk. Første ledd gjelder ikke for varer som innføres for videresalg eller annet ervervsmessig formål og heller ikke for varer som er kjøpt ved ankomst i tollavgiftsfritt utsalg (taxfree) på lufthavn.
 
-> Endret ved [forskrifter 20 des 2022 nr. 2346](forskrift/2022-12-20-2346), [1 juni 2023 nr. 788](forskrift/2023-06-01-788), [21 des 2023 nr. 2280](forskrift/2023-12-21-2280) (i kraft 1 jan 2024), [24 mai 2024 nr. 821](forskrift/2024-05-24-821) (i kraft 1 juni 2024).
+> Endret ved [forskrifter 20 des 2022 nr. 2346](forskrift/2022-12-20-2346), [1 juni 2023 nr. 788](forskrift/2023-06-01-788), [21 des 2023 nr. 2280](forskrift/2023-12-21-2280) (i kraft 1 jan 2024), [24 mai 2024 nr. 821](forskrift/2024-05-24-821) (i kraft 1 juni 2024), [22 des 2026 nr. 3217](forskrift/2026-12-22-3217) (i kraft 1 jan 2027).
 
 ### § 4-1-8. Forenklede ordninger for flyfrakt
 
@@ -1348,9 +1348,17 @@ Ved innførsel av vare til reparasjon kan vilkåret om gjenutførsel av den repa
 
 Tollmyndighetene kan etter begrunnet søknad forlenge gjenutførselsfristen med inntil ett år av gangen. Det må foreligge et konkret behov for fristforlengelse. Søknad må fremsettes innen utløpet av fristen.
 
-### § 4-7-4. Unntak fra kravet om at eieren av varen må være bosatt eller hjemmehørende i utlandet
+### § 4-7-4. Unntak fra kravet om varens eierskap
 
-Vilkåret om at eieren av varen må være bosatt eller hjemmehørende i utlandet kan fravikes dersom varen tilhører norsk skip i utenriks fart, eller varen gjenutføres til bruk i forbindelse med utforskning og utnyttelse av undersjøiske naturforekomster i havområder utenfor tollområdet.
+(1) Vilkåret om at eieren av varen må være bosatt eller hjemmehørende i utlandet gjelder ikke dersom:
+
+1. varen tilhører norsk skip i utenriksfart,
+2. varen gjenutføres til bruk i forbindelse med utforskning og utnyttelse av undersjøiske naturforekomster i havområder utenfor tollområdet, eller
+3. varen omfattes av en varekode angitt i [forskrift 27. november 2026 nr. 2556 om justering av karbonpris ved import av varer til EØS (CBAM-forskriften) vedlegg 1](forskrift/2026-11-27-2556/vedlegg1).
+
+(2) En vare omfattet av første ledd bokstav c kan skifte eier mens varen er underlagt prosedyren etter [vareførselsloven § 4-7](lov/2022-03-11-9/§4-7).
+
+> Endret ved forskrift [22 des 2026 nr. 3217](forskrift/2026-12-22-3217) (i kraft 1 jan 2027).
 
 ### § 4-7-5. Destruksjon
 
@@ -1836,14 +1844,15 @@ Personer som skal reise til utlandet kan kjøpe varer som ikke har gått over i 
 33. [frihandelsavtalen EFTA–Singapore vedlegg I](https://www.toll.no/globalassets/00-upload/avtaler/frihandelsavtaler/singapore/sg-no-vedlegg-1roo.pdf)
 34. [frihandelsavtalen Norge-Storbritannia vedlegg I](https://www.toll.no/contentassets/969794f45891449fa98e45ef6007f228/frihandelsavtale-med-storbritannia---vedlegg-i---opprinnelsesregler.pdf)
 35. [frihandelsavtalen EFTA–Sør-Korea vedlegg I](https://www.toll.no/globalassets/00-upload/avtaler/frihandelsavtaler/sor-korea/2-vedlegg-i-opprinnelsesregler-og-tollprosedyrer-norsk.pdf)
-36. [frihandelsavtalen EFTA-Tunisia protokoll B](https://www.efta.int/sites/default/files/uploads/2024-10/EFTA-Tunisia%20-%202nd%20Joint%20Committee%20meeting%20Decision%201-2024%20%289%20October%202024%29.pdf)
-37. [frihandelsavtalen EFTA–Tyrkia vedlegg I](https://www.efta.int/sites/default/files/documents/legal-texts/free-trade-relations/turkey/Goods%2BCustoms/EFTA-Turkey%20-%20Annex%20I%20-%20Rules%20of%20Origin%20and%20Methods%20of%20Administrative%20Cooperation.pdf)
-38. [frihandelsavtalen EFTA–Ukraina protokoll om opprinnelsesregler](https://www.toll.no/globalassets/00-upload/avtaler/frihandelsavtaler/ukraina/vedlegg-1--protokoll_opprinnelsesregler.pdf)
-39. [frihandelsavtalen Norge-Færøyene vedlegg 3](https://www.toll.no/files/752d23495e2f7669213ba7cadc9832f6349d9f7f.pdf)
+36. [frihandelsavtalen EFTA-Thailand Vedlegg I](https://www.toll.no/files/9fb48e60728cdcc3176cab60001bef7e27e0d3be.pdf)
+37. [frihandelsavtalen EFTA-Tunisia protokoll B](https://www.efta.int/sites/default/files/uploads/2024-10/EFTA-Tunisia%20-%202nd%20Joint%20Committee%20meeting%20Decision%201-2024%20%289%20October%202024%29.pdf)
+38. [frihandelsavtalen EFTA–Tyrkia vedlegg I](https://www.efta.int/sites/default/files/documents/legal-texts/free-trade-relations/turkey/Goods%2BCustoms/EFTA-Turkey%20-%20Annex%20I%20-%20Rules%20of%20Origin%20and%20Methods%20of%20Administrative%20Cooperation.pdf)
+39. [frihandelsavtalen EFTA–Ukraina protokoll om opprinnelsesregler](https://www.toll.no/globalassets/00-upload/avtaler/frihandelsavtaler/ukraina/vedlegg-1--protokoll_opprinnelsesregler.pdf)
+40. [frihandelsavtalen Norge-Færøyene vedlegg 3](https://www.toll.no/files/752d23495e2f7669213ba7cadc9832f6349d9f7f.pdf)
 
 (2) Bilaterale landbruksavtaler som er inngått i henhold til frihandelsavtalene, kan inneholde avvikende regler. Disse vil i tilfelle gjelde foran bestemmelsene i første ledd. Vilkårene i henhold til første ledd gjelder også for bilaterale avtaler om landbruksvarer, i den utstrekning disse ikke inneholder egne vilkår.
 
-> Endret ved forskrifter [24 nov 2023 nr. 1921](forskrift/2023-11-24-1921) (med virkning fra 1 sep 2023), [24 nov 2023 nr. 1921](forskrift/2023-11-24-1921) (i kraft 1 des 2023), [24 sep 2025 nr. 1918](forskrift/2025-09-24-1918) (i kraft 1 okt 2025), [19 des 2025 nr. 2803](forskrift/2025-12-19-2803) (i kraft 1 jan 2026), [19 des 2025 nr. 2803](forskrift/2025-12-19-2803) (i kraft 1 feb 2026), [17 feb 2026 nr. 229](forskrift/2026-02-17-229) (i kraft 1 mars 2026), [21 aug 2026 nr. 1660](forskrift/2026-08-21-1660) (i kraft 1 sep 2026), [15 okt 2026 nr. 2076](forskrift/2026-10-15-2076) (i kraft 1 nov 2026). **Endres** ved forskrift [15 des 2026 nr. 2809](forskrift/2026-12-15-2809) (i kraft 1 jan 2027).
+> Endret ved forskrifter [24 nov 2023 nr. 1921](forskrift/2023-11-24-1921) (med virkning fra 1 sep 2023), [24 nov 2023 nr. 1921](forskrift/2023-11-24-1921) (i kraft 1 des 2023), [24 sep 2025 nr. 1918](forskrift/2025-09-24-1918) (i kraft 1 okt 2025), [19 des 2025 nr. 2803](forskrift/2025-12-19-2803) (i kraft 1 jan 2026), [19 des 2025 nr. 2803](forskrift/2025-12-19-2803) (i kraft 1 feb 2026), [17 feb 2026 nr. 229](forskrift/2026-02-17-229) (i kraft 1 mars 2026), [21 aug 2026 nr. 1660](forskrift/2026-08-21-1660) (i kraft 1 sep 2026), [15 okt 2026 nr. 2076](forskrift/2026-10-15-2076) (i kraft 1 nov 2026), [15 des 2026 nr. 2809](forskrift/2026-12-15-2809) (i kraft 1 jan 2027).
 
 ### § 5-11-2. Krav til fysisk eller bokføringsmessig atskillelse – frihandelsavtale
 
@@ -2564,8 +2573,9 @@ Avgitt forhåndsuttalelse etter [§ 7-6-1](forskrift/2022-10-27-1901/§7-6-1) ti
 11. til offentlige myndigheter som nevnt i [a-kriminformasjonsforskriften § 3](forskrift/2022-06-17-1045/§3) for å forebygge, avdekke, forhindre eller sanksjonere arbeidslivskriminalitet
 12. til offentlig myndighet som kan ha bruk for dem i sitt arbeid med tilsyn etter arbeidsmiljølovgivningen
 13. til landbruksmyndighetene til bruk for arbeid med markedsovervåking av handelen med landbruksvarer.
+14. til offentlige myndigheter som nevnt i [ø-kriminformasjonsforskriften § 2](forskrift/2026-12-18-2981/§2), og på samme vilkår, i arbeidet mot økonomisk kriminalitet.
 
-> Endret ved [forskrift 2 des 2022 nr. 2088](forskrift/2022-12-02-2088) (i kraft 1 jan 2023).
+> Endret ved forskrifter [2 des 2022 nr. 2088](forskrift/2022-12-02-2088) (i kraft 1 jan 2023), [21 des 2026 nr. 3117](forskrift/2026-12-21-3117) (i kraft 1 jan 2027).
 
 ## Kapittel 8. Kontroll
 
