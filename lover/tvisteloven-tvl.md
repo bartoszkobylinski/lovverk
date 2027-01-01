@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2008-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2025-09-24"
-xml_hash: "33dbc86b632908d2ec85bc7ba41e4dcdf1d38a7a51074b69897ccf15034c0517"
+xml_hash: "d3fcb617227fd087b11521b7ae2fe3365119be33a11800a5dc5707334e6a5270"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -348,7 +348,7 @@ Partene skal undersøke om det er mulig å løse tvisten i minnelighet før sak 
 
 1. familiesaker, unntatt saker som bare gjelder deling av reisekostnader ved samvær,
 2. saker mot offentlig myndighet, institusjon eller tjenestemann om forhold som ikke er av utelukkende privatrettslig art,
-3. saker om patenter, kretsmønstre til integrerte kretser, planteforedlerretter, varemerker og design,
+3. saker om patenter, kretsmønstre til integrerte kretser, planteforedlerretter, varemerker, design og opphavsrett og nærstående rettigheter, herunder kollektiv forvaltning av opphavsrett mv.,
 4. saker om gyldigheten av en voldgiftsdom eller et rettsforlik,
 5. saker avgjort av en nemnd når det er bestemt ved lov at nemndas vedtak er bindende for partene hvis saken ikke bringes inn for domstolene, eller
 6. andre saker hvor det er bestemt i lov at mekling i forliksrådet ikke finner sted.
@@ -360,7 +360,7 @@ Partene skal undersøke om det er mulig å løse tvisten i minnelighet før sak 
 3. tvisten er blitt realitetsbehandlet i klage- eller reklamasjonsnemnd etter samtykke fra den annen part eller i en slik nemnd som er offentlig godkjent etter særskilt lovbestemmelse, eller
 4. det etter reglene i [§§ 15-1](lov/2005-06-17-90/§15-1) til [15-3](lov/2005-06-17-90/§15-3) bringes inn et nytt krav eller en ny part i saken.
 
-> Endret ved lover [26 jan 2007 nr. 3](lov/2007-01-26-3), [12 des 2008 nr. 85](lov/2008-12-12-85) (ikr. 1 jan 2009 iflg. [res. 12 des 2008 nr. 1354](forskrift/2008-12-12-1354)), [17 april 2020 nr. 26](lov/2020-04-17-26) (ikr. 1 juli 2020 iflg. [res. 17 april 2020 nr. 807](forskrift/2020-04-17-807), se denne for overgangsbestemmelser), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)), [11 mai 2023 nr. 13](lov/2023-05-11-13) (i kraft 1 jan 2024 iflg. [res. 11 mai 2023 nr. 683](forskrift/2023-05-11-683)). **Endres** ved lov [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft 1 jan 2027 iflg. res. [18 des 2026 nr. 2989](forskrift/2026-12-18-2989)).
+> Endret ved lover [26 jan 2007 nr. 3](lov/2007-01-26-3), [12 des 2008 nr. 85](lov/2008-12-12-85) (ikr. 1 jan 2009 iflg. [res. 12 des 2008 nr. 1354](forskrift/2008-12-12-1354)), [17 april 2020 nr. 26](lov/2020-04-17-26) (ikr. 1 juli 2020 iflg. [res. 17 april 2020 nr. 807](forskrift/2020-04-17-807), se denne for overgangsbestemmelser), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endret ved lov [18 des 2020 nr. 149](lov/2020-12-18-149)), [11 mai 2023 nr. 13](lov/2023-05-11-13) (i kraft 1 jan 2024 iflg. [res. 11 mai 2023 nr. 683](forskrift/2023-05-11-683)), [18 des 2026 nr. 91](lov/2026-12-18-91) (i kraft 1 jan 2027 iflg. res. [18 des 2026 nr. 2989](forskrift/2026-12-18-2989)).
 
 ### § 6-3. Forliksklage
 
@@ -604,7 +604,7 @@ Partene skal undersøke om det er mulig å løse tvisten i minnelighet før sak 
 
 ### § 8-3. Rettsmekling
 
-(1) Retten skal beslutte at det skal foretas rettsmekling etter [§§ 8-4](lov/2005-06-17-90/§8-4) til [8-6](lov/2005-06-17-90/§8-6) når den finner at saken egner seg for det. Rettsmekling kan foretas i stedet for eller i tillegg til mekling etter § 8-2.
+(1) Retten skal beslutte at det skal foretas rettsmekling etter [§§ 8-4](lov/2005-06-17-90/§8-4) til [8-6](lov/2005-06-17-90/§8-6) når den finner at saken egner seg for det. Rettsmekling kan foretas i stedet for eller i tillegg til mekling etter [§ 8-2](lov/2005-06-17-90/§8-2).
 
 (2) Ved avgjørelsen legges det vekt på partenes holdning til rettsmekling og mulighetene for å oppnå et forlik eller en forenkling i saken. Det legges videre vekt på om ulikt styrkeforhold mellom partene, kostnadene ved rettsmekling, tidligere meklingsforsøk eller andre forhold gjør rettsmekling betenkelig.
 
@@ -2427,7 +2427,7 @@ For gjennomføringen av bevissikring gjelder reglene om tilgang til realbevis og
 
 ### § 28 A-2. Krav til forholdsmessighet m.m.
 
-(1) Informasjonspålegg kan bare gis når opplysningene kan ha betydning for håndhevingen av en rettighet som nevnt i § 28A-1, og rettighetshaverens interesse i å få opplysningene veier tyngre enn ulempene for den som pålegget retter seg mot og andre motstående interesser.
+(1) Informasjonspålegg kan bare gis når opplysningene kan ha betydning for håndhevingen av en rettighet som nevnt i [§ 28A-1](lov/2005-06-17-90/§28A-1), og rettighetshaverens interesse i å få opplysningene veier tyngre enn ulempene for den som pålegget retter seg mot og andre motstående interesser.
 
 (2) Bestemmelsene om bevisforbud og bevisfritak i [§§ 22-3](lov/2005-06-17-90/§22-3), [22-5](lov/2005-06-17-90/§22-5) og [22-7](lov/2005-06-17-90/§22-7) til [22-12](lov/2005-06-17-90/§22-12) gjelder tilsvarende for plikten til å gi opplysninger etter dette kapitlet.
 
@@ -2441,7 +2441,7 @@ For gjennomføringen av bevissikring gjelder reglene om tilgang til realbevis og
 
 (3) Begjæringen skal angi den som det kreves opplysninger fra som motpart. Når begjæringen fremmes i et inngrepssøksmål og retter seg mot en annen enn motparten i søksmålet, skal begge angis som motpart. Det skal redegjøres for hva slags opplysninger som kreves og begrunnelsen for det.
 
-(4) I et inngrepssøksmål kan begjæring om informasjonspålegg fremmes inntil saken tas opp til doms. Fremmes begjæringen under hovedforhandlingen, kan den bare rette seg mot motparten eller et vitne. Er begjæringen rettet mot et vitne, må den fremmes før vitnets forklaring er avsluttet. Etter at saksforberedelsen er avsluttet, kan det ikke tilbys nye vitnebevis med sikte på at vitnet skal pålegges å gi opplysninger om opprinnelse og distribusjonsnettverk som er uten betydning for avgjørelsen av inngrepssøksmålet. Dersom vitnet også skal forklare seg om forhold som kan være av betydning ved avgjørelsen av søksmålet, gjelder [§ 9-16](lov/2005-06-17-90/§9-16). Hvis det er aktuelt å begjære at et vitne skal pålegges å gi opplysninger etter § 28A-1, skal det opplyses om det når beviset tilbys.
+(4) I et inngrepssøksmål kan begjæring om informasjonspålegg fremmes inntil saken tas opp til doms. Fremmes begjæringen under hovedforhandlingen, kan den bare rette seg mot motparten eller et vitne. Er begjæringen rettet mot et vitne, må den fremmes før vitnets forklaring er avsluttet. Etter at saksforberedelsen er avsluttet, kan det ikke tilbys nye vitnebevis med sikte på at vitnet skal pålegges å gi opplysninger om opprinnelse og distribusjonsnettverk som er uten betydning for avgjørelsen av inngrepssøksmålet. Dersom vitnet også skal forklare seg om forhold som kan være av betydning ved avgjørelsen av søksmålet, gjelder [§ 9-16](lov/2005-06-17-90/§9-16). Hvis det er aktuelt å begjære at et vitne skal pålegges å gi opplysninger etter [§ 28A-1](lov/2005-06-17-90/§28A-1), skal det opplyses om det når beviset tilbys.
 
 (5) Den begjæringen retter seg mot skal ha anledning til å uttale seg før den avgjøres.
 
@@ -2449,7 +2449,7 @@ For gjennomføringen av bevissikring gjelder reglene om tilgang til realbevis og
 
 ### § 28 A-4. Rettens avgjørelse
 
-(1) Tvist om det skal gis opplysninger etter § 28 A-1 avgjøres ved kjennelse.
+(1) Tvist om det skal gis opplysninger etter [§ 28 A-1](lov/2005-06-17-90/§28A-1) avgjøres ved kjennelse.
 
 (2) I et inngrepssøksmål bestemmer retten om begjæringen skal avgjøres ved særskilt kjennelse, eller om avgjørelsen skal utstå til den dom eller kjennelse som avslutter saken. Avgjørelsen kan i begge tilfeller påankes særskilt.
 
@@ -3088,7 +3088,7 @@ Retten kan ilegge sakskostnader også i en sak som avgjøres uten innkalling til
 
 ### § 33-8. Særregler om arrest i luftfartøy
 
-Sjøloven § 95 annet og tredje ledd gjelder tilsvarende ved arrest i luftfartøy. Dette gjelder likevel ikke dersom luftfartøyet er satt inn i regelmessig rute som er åpen for allmennheten, eller dersom luftfartøyet ellers nyttes til befordring av personer eller gods mot betaling når luftfartøyet er klart til avgang og arrestkravet ikke gjelder krav som er stiftet til gjennomføring av reisen.
+[Sjøloven § 95](lov/1994-06-24-39/§95) annet og tredje ledd gjelder tilsvarende ved arrest i luftfartøy. Dette gjelder likevel ikke dersom luftfartøyet er satt inn i regelmessig rute som er åpen for allmennheten, eller dersom luftfartøyet ellers nyttes til befordring av personer eller gods mot betaling når luftfartøyet er klart til avgang og arrestkravet ikke gjelder krav som er stiftet til gjennomføring av reisen.
 
 ### § 33-9. Opphevelse av arrest m.m.
 
@@ -3200,7 +3200,7 @@ Foruten etter bortfallsgrunnene i [§ 33-10](lov/2005-06-17-90/§33-10) første 
 
 ### § 34-7. Særregler om midlertidige forføyninger til sikring av immaterialrettigheter
 
-(1) Retten kan som midlertidig forføyning mot mottakeren eller dennes representant, beslutte at tollmyndighetene skal holde tilbake varer som er under deres kontroll, når innførsel eller utførsel av varene vil utgjøre et inngrep i en immaterialrettighet som nevnt i tvisteloven § 28 A-1 tredje ledd første punktum. Retten kan beslutte dette selv om mottakeren eller dennes representant er ukjent. Forføyningen skal i så fall besluttes uten innkalling til muntlig forhandling, og det skal ikke fastsettes en frist for saksøkeren til å reise søksmål om kravet. Fra det tidspunkt tollmyndighetene holder varer tilbake i samsvar med forføyningen, får mottakeren eller dennes representant stilling som saksøkt.
+(1) Retten kan som midlertidig forføyning mot mottakeren eller dennes representant, beslutte at tollmyndighetene skal holde tilbake varer som er under deres kontroll, når innførsel eller utførsel av varene vil utgjøre et inngrep i en immaterialrettighet som nevnt i [tvisteloven § 28 A-1](lov/2005-06-17-90/§28A-1) tredje ledd første punktum. Retten kan beslutte dette selv om mottakeren eller dennes representant er ukjent. Forføyningen skal i så fall besluttes uten innkalling til muntlig forhandling, og det skal ikke fastsettes en frist for saksøkeren til å reise søksmål om kravet. Fra det tidspunkt tollmyndighetene holder varer tilbake i samsvar med forføyningen, får mottakeren eller dennes representant stilling som saksøkt.
 
 (2) For midlertidige forføyninger etter paragrafen her gjelder i tillegg til loven her reglene i [vareførselsloven §§ 10-3](lov/2022-03-11-9/§10-3) til [10-6](lov/2022-03-11-9/§10-6) og [§§ 10-9](lov/2022-03-11-9/§10-9) og [10-10](lov/2022-03-11-9/§10-10). [§ 34-4](lov/2005-06-17-90/§34-4) gjelder ikke.
 
