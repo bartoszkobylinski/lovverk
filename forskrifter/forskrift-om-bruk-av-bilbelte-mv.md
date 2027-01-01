@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "1979-10-01"
-last_change_in_force: "2024-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "629fe5a9246c0c2a11cd434efe25627e6a47ff0c1f48a9bf627adf0fd5cd85bb"
+xml_hash: "07d411a7a21f006d6d264f33376cf7df7e3ef964f846944792041b7f25be21d3"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-05T11:51:28.204067+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -108,15 +108,24 @@ Påbudet gjelder likevel ikke:
 
 ## § 2a. Påbud om bruk av styrthjelm på traktor
 
-> **Tilføyes** ved forskrift [3 nov 2026 nr. 2260](forskrift/2026-11-03-2260) (i kraft 1 jan 2027).
+Enhver skal bruke godkjent styrthjelm under kjøring med traktor som ikke er utstyrt med godkjent førervern eller setebelte, dersom traktoren har en maksimal konstruktiv hastighet over 30 km/t.
+
+Påbudet gjelder likevel ikke:
+
+1. når kjøretøyet står stille,
+2. under kjøring i garasje, på parkeringsplass, bensinstasjon, verkstedområde eller lignende avgrenset område,
+3. under kjøring i militære avdelinger når Forsvarets hjelm benyttes eller
+4. under kjøring utenfor offentlig veg i forbindelse med reindrift, skogbruk, landbruk, vedlikehold og ettersyn av kraftgater/-linjer, eller for fører, pasient og andre med transportbehov i forbindelse med rekvirert eller definert redningsoppdrag.
+
+> Tilføyd ved forskrift [3 nov 2026 nr. 2260](forskrift/2026-11-03-2260) (i kraft 1 jan 2027).
 
 ## § 3. Hvem som skal ilegges reaksjon etter disse forskrifter
 
-Den som har fylt 15 år og som unnlater å bruke verneutstyr som er påbudt etter [§ 1](forskrift/1979-09-21-7/§1), [§ 1a](forskrift/1979-09-21-7/§1a) eller [§ 2](forskrift/1979-09-21-7/§2), kan ilegges gebyr.
+Den som har fylt 15 år og som unnlater å bruke verneutstyr som er påbudt etter [§ 1](forskrift/1979-09-21-7/§1), [§ 1a](forskrift/1979-09-21-7/§1a), [§ 2](forskrift/1979-09-21-7/§2) eller [§ 2a](forskrift/1979-09-21-7/§2a), kan ilegges gebyr.
 
 Fører av motorvogn er ansvarlig for at passasjerer under 15 år bruker påbudt verneutstyr, og kan straffeforfølges, jf. [forskrift 29. juni 1990 nr. 492](forskrift/1990-06-29-492) om forenklet forelegg i vegtrafikksaker, når slike passasjerer er usikret.
 
-> Endret ved [forskrifter 20 mai 2011 nr. 510](forskrift/2011-05-20-510) (i kraft 1 juli 2011), [3 juli 2023 nr. 1228](forskrift/2023-07-03-1228) (i kraft 1 aug 2023). **Endres** ved forskrift [3 nov 2026 nr. 2260](forskrift/2026-11-03-2260) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 20 mai 2011 nr. 510](forskrift/2011-05-20-510) (i kraft 1 juli 2011), [3 juli 2023 nr. 1228](forskrift/2023-07-03-1228) (i kraft 1 aug 2023), [3 nov 2026 nr. 2260](forskrift/2026-11-03-2260) (i kraft 1 jan 2027).
 
 ## § 4. Påbud om bruk av sykkelhjelm
 
