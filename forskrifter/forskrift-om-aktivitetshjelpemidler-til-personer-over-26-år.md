@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2014-07-01"
-last_change_in_force: "2024-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "be2639b2eb41b03afb439214761235f22f1ae3d3a86a0315cbff0b4031f96e06"
+xml_hash: "adf923ae9ae05022f648eb65e0e631399df42e6eda17630b21dc98d578fc1dac"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-04-29T11:20:30.048320+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -36,15 +36,15 @@ Med *aktivitetshjelpemiddel* menes et hjelpemiddel som er spesielt utviklet for 
 
 Det kan også lånes ut hjelpemidler som er spesielt utviklet for å aktivisere bevegelsesapparatet dersom personen ikke er i stand til å benytte seg av ordinære aktivitetshjelpemidler. Det lånes ikke ut konkurranseutstyr, vanlig sportsutstyr eller hjelpemidler til hobbyaktiviteter.
 
-> Endret ved [forskrifter 12 des 2014 nr. 1592](forskrift/2014-12-12-1592) (i kraft 1 jan 2015), [22 des 2014 nr. 1896](forskrift/2014-12-22-1896) (i kraft 1 jan 2015), [30 des 2023 nr. 2343](forskrift/2023-12-30-2343) (i kraft 1 jan 2024).
+> Endret ved forskrifter [12 des 2014 nr. 1592](forskrift/2014-12-12-1592) (i kraft 1 jan 2015), [22 des 2014 nr. 1896](forskrift/2014-12-22-1896) (i kraft 1 jan 2015), [30 des 2023 nr. 2343](forskrift/2023-12-30-2343) (i kraft 1 jan 2024).
 
 ## § 3. Utlånsordning
 
-Aktivitetshjelpemidler lånes ut gjennom hjelpemiddelsentralen. Hjelpemidlet er statens eiendom og skal leveres tilbake når det ikke lenger er i bruk.
+Aktivitetshjelpemidler lånes ut gjennom hjelpemiddelsentralen. Medlemmet kan bare ha ett aktivitetshjelpemiddel på utlån etter denne forskriften. Nytt lån kan likevel innvilges på vilkår om at tidligere utlånte aktivitetshjelpemidler etter denne forskriften leveres tilbake innen en frist fastsatt av Arbeids- og velferdsetaten. Hjelpemidlet er statens eiendom og skal leveres tilbake når det ikke lenger er i bruk.
 
 Utgifter til innkjøp og reparasjon dekkes av staten innenfor en årlig budsjettramme fastsatt av Stortinget.
 
-> Endret ved forskrift [30 des 2023 nr. 2343](forskrift/2023-12-30-2343) (i kraft 1 jan 2024).
+> Endret ved forskrifter [30 des 2023 nr. 2343](forskrift/2023-12-30-2343) (i kraft 1 jan 2024), [21 des 2026 nr. 3198](forskrift/2026-12-21-3198) (i kraft 1 jan 2027).
 
 ## § 4. Egenandel
 
