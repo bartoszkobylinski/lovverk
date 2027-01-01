@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-12-11"
 last_change_in_force: null
 last_updated: null
-xml_hash: "3745b59d29c90ce093e057f7888ff553f29a79a97122a715a5888b63055b1c69"
+xml_hash: "9864f78804dcda6de9641b8d9eb806f5a436dfe39c113ddd08d16c1f11158a23"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32014L0040"
@@ -33,7 +33,7 @@ Endringer i følgende lover:
 
 I [lov 9. mars 1973 nr. 14 om vern mot tobakksskader](lov/1973-03-09-14) gjøres følgende endringer:
 
-[§ 2](lov/1973-03-09-14/§2) skal lyde:
+– – –
 
 [§ 15 annet ledd](lov/1973-03-09-14/§15/ledd/2) skal lyde:
 
@@ -52,23 +52,7 @@ Departementet kan gi forskrift om satser for og innbetaling av gebyrer og avgift
 
 Departementet kan i forskrift fastsette gebyrer for myndighetenes arbeid med og kontroll av ingredienser og utslippsmålinger som ikke dekkes av avgiften i [§ 15 annet ledd bokstav a](lov/1973-03-09-14/§15/ledd/2/bokstav/a).
 
-[§ 34 d](lov/1973-03-09-14/§34d) skal lyde:
-
-[§ 38 syvende ledd](lov/1973-03-09-14/§38/ledd/7) oppheves.
-
-[§ 41](lov/1973-03-09-14/§41) skal lyde:
-
-[§ 42](lov/1973-03-09-14/§42) nytt annet ledd skal lyde:
-
-Departementet kan også forby produksjon av produktkategorier som er forbudt å innføre og selge i medhold av første ledd.
-
-[§ 44 første](lov/1973-03-09-14/§44/ledd/1) og [annet ledd](lov/1973-03-09-14/§44/ledd/2) skal lyde:
-
-Den som forsettlig eller uaktsomt overtrer forbud eller påbud gitt i eller i medhold av denne lov, straffes med bøter eller fengsel inntil seks måneder. Forsøk straffes på samme måte.
-
-Dersom overtredelsen er særlig grov, er straffen bøter eller fengsel inntil 2 år. Ved avgjørelsen skal det legges vekt på om overtredelsen har stort omfang, eller om det foreligger andre omstendigheter av særlig skjerpende art.
-
-Nåværende annet og tredje ledd blir tredje og nytt fjerde ledd.
+– – –
 
 ## II
 
