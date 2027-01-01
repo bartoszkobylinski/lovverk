@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "1998-10-01"
-last_change_in_force: "2026-09-24"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-03-09"
-xml_hash: "d7dc7f95f014cfe1d9bc76650d34dd350cbd539e62d309681b7752c8548b5d86"
+xml_hash: "f75a1b6f1689dc60c37b0c874b8a314aea022b041e57e97ae6840d215540c3fc"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -92,7 +92,9 @@ Forskutterte dagpenger etter [§ 2-1](forskrift/1998-09-16-890/§2-1) innberette
 
 > Tilføyd ved [forskrift 13 nov 1998 nr. 1072](forskrift/1998-11-13-1072) (i kraft 1 jan 1999).
 
-### § 2-4. (Opphevet ved forskrift 2 aug 2004 nr. 1143.)
+### § 2-4. (Opphevet)
+
+> Tilføyd ved forskrift [23 mars 2004 nr. 586](forskrift/2004-03-23-586), opphevet ved forskrift [2 aug 2004 nr. 1143](forskrift/2004-08-02-1143).
 
 ## Kapittel 3. Arbeidsmarkedstiltak
 
@@ -346,9 +348,9 @@ For medlemmer som deltar i arbeidsmarkedstiltaket varig lønnstilskudd etter for
 
 ### § 7-1. (stønadens størrelse)
 
-Barnetillegg ytes med 38 kroner per dag for hvert barn, for fem dager i uka.
+Barnetillegg ytes med 39 kroner per dag for hvert barn, for fem dager i uka.
 
-> Endret ved forskrifter [21 des 2022 nr. 2446](forskrift/2022-12-21-2446) (i kraft 1 feb 2023), [21 des 2023 nr. 2261](forskrift/2023-12-21-2261) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026). **Endres** ved forskrift [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
+> Endret ved forskrifter [21 des 2022 nr. 2446](forskrift/2022-12-21-2446) (i kraft 1 feb 2023), [21 des 2023 nr. 2261](forskrift/2023-12-21-2261) (i kraft 1 jan 2024), [18 des 2024 nr. 3267](forskrift/2024-12-18-3267) (i kraft 1 jan 2025), [17 des 2025 nr. 2713](forskrift/2025-12-17-2713) (i kraft 1 jan 2026), [17 des 2026 nr. 2970](forskrift/2026-12-17-2970) (i kraft 1 jan 2027).
 
 ### § 7-2. (unntak fra bostedskravet)
 
