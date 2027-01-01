@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Kommunal- og distriktsdepartementet"
 date_in_force: "1996-01-01"
-last_change_in_force: "2025-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "3211d5f8e0dfcb0b61c686d64a7c9f69baa7f3335cf932bd71059b882ac82273"
+xml_hash: "df9c359152b7fbae63e260a7c9d61789aaec85c0ea4b5d2df6a402d791cc78ae"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -61,13 +61,13 @@ Ved papirbasert tinglysing av følgende dokumenttyper som skal registreres i Lø
 9. tvangsforretning
 10. skifteutlegg
 11. ektepakt
-12. gjeldsordning og gjeldsforhandling.
+12. gjeldsordning og rekonstruksjonsforhandling.
 
 Oppsett kan omfatte krav om opplysninger som skal føres i matrikkelen eller som skal rapporteres til Statistisk sentralbyrå av hensyn til offentlig statistikk.
 
 I særlige tilfeller kan det godtas at standardisert oppsett eller blankett som nevnt i annet og tredje ledd ikke er benyttet.
 
-> Endret ved [forskrifter 18 juli 2001 nr. 845](forskrift/2001-07-18-845) (i kraft 1 okt 2001), [24 jan 2006 nr. 68](forskrift/2006-01-24-68) (i kraft 1 juli 2006, jf. [forskrift 26 juni 2006 nr. 725](forskrift/2006-06-26-725)), [22 des 2010 nr. 1820](forskrift/2010-12-22-1820) (i kraft 1 jan 2011), [8 mars 2017 nr. 297](forskrift/2017-03-08-297) (i kraft 18 april 2017).
+> Endret ved [forskrifter 18 juli 2001 nr. 845](forskrift/2001-07-18-845) (i kraft 1 okt 2001), [24 jan 2006 nr. 68](forskrift/2006-01-24-68) (i kraft 1 juli 2006, jf. [forskrift 26 juni 2006 nr. 725](forskrift/2006-06-26-725)), [22 des 2010 nr. 1820](forskrift/2010-12-22-1820) (i kraft 1 jan 2011), [8 mars 2017 nr. 297](forskrift/2017-03-08-297) (i kraft 18 april 2017), [21 des 2026 nr. 3212](forskrift/2026-12-21-3212) (i kraft 1 jan 2027).
 
 ### § 3. Innsending av dokumenter, underskrift og bekreftelse av underskrift
 
