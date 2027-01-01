@@ -1,32 +1,32 @@
 ---
 id: "sf-19931228-1257"
-slug: "forskrift-om-finanstilsyn-i-eøs"
+slug: "forskrift-om-tilsyn-med-finansforetak-verdipapirforetak-og-forvaltningsselskap-som-har-hovedsete-i-annen-eøs-stat-og-som-driver-virksomhet-i-norge-mv"
 type: "forskrift"
 ref_id: "forskrift/1993-12-28-1257"
-title: "Forskrift om tilsyn med finansforetak og forvaltningsselskap som har hovedsete i annen EØS-stat og som driver virksomhet i Norge mv."
-short_title: "Forskrift om finanstilsyn i EØS"
+title: "Forskrift om tilsyn med finansforetak, verdipapirforetak og forvaltningsselskap som har hovedsete i annen EØS-stat og som driver virksomhet i Norge mv."
+short_title: null
 language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "1994-01-01"
-last_change_in_force: "2023-11-03"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "dc57e6a47ce0c87524aab341db25d040c9643226ae0209332fd9c86a3e1df300"
+xml_hash: "39e218255312b26c834c88ee3d92662b11dc61137032118337bb907d6a9f8abf"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
 
-# Forskrift om tilsyn med finansforetak og forvaltningsselskap som har hovedsete i annen EØS-stat og som driver virksomhet i Norge mv.
+# Forskrift om tilsyn med finansforetak, verdipapirforetak og forvaltningsselskap som har hovedsete i annen EØS-stat og som driver virksomhet i Norge mv.
 
 ## § 1. Tilsyn fra Finanstilsynet
 
-Finanstilsynet fører tilsyn med livsforsikringsforetak, skadeforsikringsforetak, gjenforsikringsforetak, pensjonsforetak, kredittinstitusjoner, forvaltningsselskap, e-pengeforetak, betalingsforetak og opplysningsfullmektiger som har hovedsete i annen EØS-stat og driver virksomhet i Norge. Tilsynet føres i overensstemmelse med de direktiver som omfattes av EØS-avtalen vedlegg IX, direktiv (EU) [2015/2366](eu/32015l2366*) og lovgivningen for øvrig.
+Finanstilsynet fører tilsyn med livsforsikringsforetak, skadeforsikringsforetak, gjenforsikringsforetak, pensjonsforetak, kredittinstitusjoner, verdipapirforetak, forvaltningsselskap, e-pengeforetak, betalingsforetak og opplysningsfullmektiger som har hovedsete i annen EØS-stat og driver virksomhet i Norge. Tilsynet føres i overensstemmelse med de direktiver som omfattes av EØS-avtalen vedlegg IX, direktiv (EU) [2015/2366](eu/32015l2366*) og lovgivningen for øvrig.
 
-> Endret ved [forskrifter 19 des 1996 nr. 1321](forskrift/1996-12-19-1321), [30 juni 2006 nr. 864](forskrift/2006-06-30-864), [3 mai 2007 nr. 467](forskrift/2007-05-03-467), [27 juni 2008 nr. 768](forskrift/2008-06-27-768), [18 des 2009 nr. 1726](forskrift/2009-12-18-1726) (i kraft 21 des 2009), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 19 des 1996 nr. 1321](forskrift/1996-12-19-1321), [30 juni 2006 nr. 864](forskrift/2006-06-30-864), [3 mai 2007 nr. 467](forskrift/2007-05-03-467), [27 juni 2008 nr. 768](forskrift/2008-06-27-768), [18 des 2009 nr. 1726](forskrift/2009-12-18-1726) (i kraft 21 des 2009), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017), [15 feb 2019 nr. 147](forskrift/2019-02-15-147) (i kraft 1 april 2019), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
 
 ## § 2. Tilsyn fra vedkommende myndigheter i hjemlandet
 
@@ -64,8 +64,14 @@ Finanstilsynet kan etter anmodning fra tilsynsmyndigheten i foretakets hjemland 
 
 > Tilføyd ved [forskrift 9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017).
 
-## § 7. Ikrafttredelse
+## § 7. Tilbakekalt tillatelse
+
+Dersom tilsynsmyndigheten i foretakets hjemland gir Finanstilsynet melding om at tillatelsen til en kredittinstitusjon som har etablert filial eller driver grensekryssende virksomhet i Norge er tilbakekalt, skal Finanstilsynet treffe egnede tiltak for å hindre at den berørte kredittinstitusjonen foretar ytterligere transaksjoner i Norge og for å verne innskyternes interesser.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+
+## § 8. Ikrafttredelse
 
 Denne forskriften trer i kraft samtidig med at Avtalen om Det europeiske økonomiske samarbeidsområde trer i kraft.
 
-> Endret ved [forskrifter 19 des 1996 nr. 1321](forskrift/1996-12-19-1321) (tidligere § 4), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017, tidligere § 5), [5 juli 2023 nr. 1244](forskrift/2023-07-05-1244) (tidligere § 7), [3 nov 2023 nr. 1776](forskrift/2023-11-03-1776) (tidligere § 8). **Endres** ved forskrift [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 19 des 1996 nr. 1321](forskrift/1996-12-19-1321) (tidligere § 4), [9 des 2016 nr. 1528](forskrift/2016-12-09-1528) (i kraft 1 jan 2017, tidligere § 5), [5 juli 2023 nr. 1244](forskrift/2023-07-05-1244) (tidligere § 7), [3 nov 2023 nr. 1776](forskrift/2023-11-03-1776) (tidligere § 8), [18 des 2026 nr. 3087](forskrift/2026-12-18-3087) (i kraft 1 jan 2027, tidligere § 7, omnummerering av paragrafen utført uten grunnlag i endringsforskriften, Lovdatas redaksjon).
