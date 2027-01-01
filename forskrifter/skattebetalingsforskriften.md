@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2008-01-01"
-last_change_in_force: "2026-06-26"
+last_change_in_force: "2027-01-01"
 last_updated: "2024-09-04"
-xml_hash: "2bc2c734b08a35c84444663bb4b4ac2134b65bd25267c3421951a3195e80d474"
+xml_hash: "394fd77209325450992bc6f7974bc72500b6ba411229aab6bdb0cf2c402d6112"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-26T07:34:37.973776+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1444,14 +1444,13 @@ Hvis en personlig skattyter under ordningen dør, skal det anses som uttreden.
 (1) Skatte- og avgiftskrav samt tilgodebeløp, inkludert eventuelle gebyrer og renter etter [skattebetalingsloven § 11-2](lov/2005-06-17-67/§11-2), [§ 11-4](lov/2005-06-17-67/§11-4) og [§ 11-5](lov/2005-06-17-67/§11-5), som alene utgjør under 100 kroner, betales eller tilbakebetales ikke. Dette gjelder likevel ikke for:
 
 1. sjømenn som er skattepliktig etter [skatteloven § 2-3](lov/1999-03-26-14/§2-3) første ledd, hvor beløpsgrensen er 2 000 kroner,
-2. betaling av krav på tollavgift, merverdiavgift og særavgifter som kreves opp ved innførsel, jf. [skattebetalingsloven § 10-41](lov/2005-06-17-67/§10-41), hvor beløpsgrensen er 50 kroner, unntatt for alkoholholdig drikk og tobakk, hvor det ikke gjelder noen beløpsgrense. Det gjelder heller ingen beløpsgrense for betaling av krav på merverdiavgift og særavgifter fra andre enn næringsdrivende og offentlig virksomhet.
-3. betaling av vektårsavgift med døgnsats etter bestemmelsene om korttidsbruk av tilhenger jf. [forskrift 29. juni 2000 nr. 688](forskrift/2000-06-29-688) om vektårsavgift [§ 7](forskrift/2000-06-29-688/§7),
-4. engangsavgift på motorvogner, hvor beløpsgrensen er 200 kroner, og
-5. tilleggsavgift for forsinket betaling av årsavgift med redusert sats, hvor beløpsgrensen er 50 kroner.
+2. betaling av krav på tollavgift, merverdiavgift og særavgifter som kreves opp ved innførsel, jf. [skattebetalingsloven §§ 10-30 andre ledd](lov/2005-06-17-67/§10-30/ledd/2), [10-31 andre ledd](lov/2005-06-17-67/§10-31/ledd/2) eller [10-32](lov/2005-06-17-67/§10-32), hvor beløpsgrensen er 50 kroner, unntatt for alkoholholdig drikk og tobakk, hvor det ikke gjelder noen beløpsgrense. Det gjelder heller ingen beløpsgrense for betaling av krav på merverdiavgift og særavgifter fra andre enn næringsdrivende og offentlig virksomhet,
+3. betaling av avgift på tunge kjøretøy etter bestemmelsene om korttidsbruk av tilhenger jf. [særavgiftsforskriften § 24-1-7](forskrift/2026-11-30-2613/§24-1-7),
+4. engangsavgift på motorvogner mv. jf. [særavgiftsforskriften kapittel 22](forskrift/2026-11-30-2613/kap22), hvor beløpsgrensen er 200 kroner.
 
 (2) For skatte- og avgiftskrav som betales i terminer eller i henhold til nærmere fastsatt avgiftspesifikasjon eller deklarasjon, gjelder beløpsgrensen for den enkelte termin, spesifikasjon eller deklarasjon.
 
-> Endret ved [forskrifter 25 mars 2010 nr. 462](forskrift/2010-03-25-462) (i kraft 1 april 2010), [19 des 2019 nr. 2036](forskrift/2019-12-19-2036) (i kraft 1 jan 2020), [22 des 2022 nr. 2488](forskrift/2022-12-22-2488) (i kraft 1 jan 2023). **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 25 mars 2010 nr. 462](forskrift/2010-03-25-462) (i kraft 1 april 2010), [19 des 2019 nr. 2036](forskrift/2019-12-19-2036) (i kraft 1 jan 2020), [22 des 2022 nr. 2488](forskrift/2022-12-22-2488) (i kraft 1 jan 2023), [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ###### § 10-4-2. Beløpsgrense for renter og rentegodtgjørelse
 
@@ -1583,13 +1582,13 @@ For konkurs- og administrasjonsbo som nevnt i [skattebetalingsloven § 4-1](lov/
 
 > Endret ved [forskrift 19 des 2008 nr. 1487](forskrift/2008-12-19-1487), opphevet ved [forskrift 26 juni 2020 nr. 1392](forskrift/2020-06-26-1392).
 
-### Innenlands merverdiavgift og arveavgift
+### Merverdiavgift, særavgifter og tollavgift
 
-> **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Overskrift endret ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
-### § 10-30. Innenlands merverdiavgift
+### § 10-30. Merverdiavgift
 
-> **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Overskrift endret ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### § 10-30-1. Forfallsfrist ved forsinket skattemelding og fastsetting ved skjønn
 
@@ -1597,37 +1596,55 @@ Bestemmelsen i [skattebetalingsloven § 10-30](lov/2005-06-17-67/§10-30) gjelde
 
 > Endret ved [forskrifter 21 jan 2010 nr. 45](forskrift/2010-01-21-45), [9 des 2016 nr. 1537](forskrift/2016-12-09-1537) (i kraft 1 jan 2017).
 
+### § 10-31. Særavgifter
+
+> Overskrift tilføyd ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+
+### § 10-31-1. Forfall for avgift på tunge kjøretøy
+
+(1) For korttidsbruk av tilhenger etter [særavgiftsforskriften § 24-1-7](forskrift/2026-11-30-2613/§24-1-7) skal avgiften være betalt før kjøring finner sted. Skattekontoret kan gjøre unntak fra kravet.
+
+(2) Krav på avgift på tunge kjøretøy som registreres i Kjøretøyregisteret etter 1. januar eller 1. juli, forfaller til betaling tre uker etter at melding om kravet er sendt.
+
+> Tilføyd ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+
+### § 10-31-2. Forfall ved forsinket skattemelding for særavgift
+
+[Skattebetalingsloven § 10-31 første ledd](lov/2005-06-17-67/§10-31/ledd/1) gjelder også for særavgifter som er innrapportert på skattemelding etter [skatteforvaltningsloven § 8-4 første ledd](lov/2016-05-27-14/§8-4/ledd/1) og som ikke er levert innen leveringsfristen.
+
+> Tilføyd ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+
 ### Innenlands særavgifter, tollavgift og merverdiavgift og særavgifter som oppstår ved innførsel
 
 > Endret ved forskrift [22 des 2022 nr. 2488](forskrift/2022-12-22-2488) (i kraft 1 jan 2023).
 
-### § 10-40. Innenlands særavgifter
+### § 10-40. (Opphevet)
 
-> **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Overskrift opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
-### § 10-40-1. Forfall for vektårsavgift for korttidsbruk av tilhenger
+### § 10-40-1. (Opphevet)
 
-For korttidsbruk av tilhenger skal avgiften være betalt før kjøring finner sted. Skattekontoret kan gjøre unntak fra dette kravet.
+> Endret ved [forskrift 15 des 2015 nr. 1602](forskrift/2015-12-15-1602) (i kraft 1 jan 2016), opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
-> Endret ved [forskrift 15 des 2015 nr. 1602](forskrift/2015-12-15-1602) (i kraft 1 jan 2016). **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+### § 10-40-2. (Opphevet)
 
-### § 10-40-2. Forfall for årsavgift ved registrering mv. etter 1. januar
+> Opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
-Krav om årsavgift etter § 3 i [forskrift 4. juli 1986 nr. 1433](forskrift/1986-07-04-1433) om årsavgift for motorvogn forfaller til betaling tre uker etter at kravet er utskrevet og melding om kravet er sendt.
+### § 10-40-3. (Opphevet)
 
-> **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
-
-### § 10-40-3. Forfall ved forsinket skattemelding for særavgift
-
-Bestemmelsen i [skattebetalingsloven § 10-40](lov/2005-06-17-67/§10-40) andre ledd gjelder også særavgifter innrapportert på skattemelding som ikke er levert innen leveringsfristen.
-
-> Tilføyd ved [forskrift 25 mars 2010 nr. 462](forskrift/2010-03-25-462) (i kraft 1 april 2010), endret ved [forskrift 9 des 2016 nr. 1537](forskrift/2016-12-09-1537) (i kraft 1 jan 2017). **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 25 mars 2010 nr. 462](forskrift/2010-03-25-462) (i kraft 1 april 2010), endret ved [forskrift 9 des 2016 nr. 1537](forskrift/2016-12-09-1537) (i kraft 1 jan 2017), opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### § 10-51. Andre skatte- og avgiftskrav
 
 ### § 10-51-1. (Opphevet)
 
 > Endret ved [forskrifter 19 des 2008 nr. 1487](forskrift/2008-12-19-1487), [21 jan 2010 nr. 45](forskrift/2010-01-21-45), opphevet ved [forskrift 9 des 2016 nr. 1537](forskrift/2016-12-09-1537) (i kraft 1 jan 2017).
+
+### § 10-51-2. Forfall ved bruksendringer mv. etter merverdiavgiftskompensasjonsloven § 16
+
+Dersom det oppstår et krav om betaling som følge av bruksendringer mv. etter [merverdiavgiftskompensasjonsloven § 16](lov/2003-12-12-108/§16), skal beløpet betales senest tre uker etter leveringsfristen i [skatteforvaltningsforskriften § 8-7-2 første ledd annet punktum](forskrift/2016-11-23-1360/§8-7-2/ledd/1/setning/2).
+
+> Tilføyd ved forskrift [21 des 2026 nr. 3123](forskrift/2026-12-21-3123) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra samme dato).
 
 ### § 10-60. Tilgodebeløp
 
@@ -1637,17 +1654,19 @@ Dersom et tilgodebeløp til registrert næringsdrivende etter [merverdiavgiftslo
 
 > Endret ved [forskrifter 21 jan 2010 nr. 45](forskrift/2010-01-21-45), [9 des 2016 nr. 1537](forskrift/2016-12-09-1537) (i kraft 1 jan 2017).
 
+### § 10-60-2. Forfall ved reduksjon av merverdiavgiftskompensasjon
+
+Dersom merverdiavgiftskompensasjon reduseres som følge av kontroll før utbetaling, regnes skattemelding som mottatt når skatte- eller avgiftsmyndigheten har godkjent beløpet til utbetaling.
+
+> Tilføyd ved forskrift [21 des 2026 nr. 3123](forskrift/2026-12-21-3123) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra samme dato).
+
 ### Kapittel 11. Renter
 
 ### § 11-1. Renter ved forsinket betaling
 
-### § 11-1-1. Unntak for årsavgift og tilleggsavgift for forsinket betaling
+### § 11-1-1. (Opphevet)
 
-(1) Det skal ikke svares forsinkelsesrenter av årsavgift. I stedet forhøyes kravet med et tillegg for forsinket betaling fastsatt i Stortingets avgiftsvedtak. Tilleggsavgiften for forsinket betaling kreves i alminnelighet opp i forbindelse med utsendelsen av påkrav på skyldig avgift.
-
-(2) For kjøretøy som registreres på ny eier i perioden fra avgiftsplikten oppstår frem til forfall, forhøyes skyldig avgift med tilleggsavgift for forsinket betaling først ved utløpet av fristen for betaling av påkravet.
-
-> **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### § 11-1-2. Utsettelse med forsinkelsesrenteberegning av forskuddsskatt
 
@@ -1703,15 +1722,13 @@ Ved økning av merverdiavgift som følge av kontroll av skattemelding som viser 
 
 ### § 11-2-5. Renter av arveavgift betalt etter ordinært forfall
 
-Det skal ikke betales rente etter [skattebetalingsloven § 11-2](lov/2005-06-17-67/§11-2) når arveavgift i medhold av [skattebetalingsloven § 10-31](lov/2005-06-17-67/§10-31) fjerde ledd først blir betalt senere enn forfallstidspunktene i [skattebetalingsloven § 10-31](lov/2005-06-17-67/§10-31) første eller annet ledd, i den utstrekning dette skyldes forhold på avgiftsmyndighetens side.
+Det skal ikke betales rente etter [skattebetalingsloven § 11-2](lov/2005-06-17-67/§11-2) når arveavgift i medhold av [skattebetalingsloven § 10-40 fjerde ledd](lov/2005-06-17-67/§10-40/ledd/4) først blir betalt senere enn forfallstidspunktene i [skattebetalingsloven § 10-40](lov/2005-06-17-67/§10-40) første eller annet ledd, i den utstrekning dette skyldes forhold på avgiftsmyndighetens side.
 
-> **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Endret ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
-### § 11-2-6. Unntak for årsavgift
+### § 11-2-6. (Opphevet)
 
-Det skal ikke svares renter når det treffes vedtak om endring av årsavgift.
-
-> Tilføyd ved [forskrift 25 mars 2010 nr. 462](forskrift/2010-03-25-462) (i kraft 1 april 2010). **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 25 mars 2010 nr. 462](forskrift/2010-03-25-462) (i kraft 1 april 2010), opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### § 11-3. Rentegodtgjørelse ved forsinket utbetaling
 
@@ -1733,11 +1750,9 @@ Rente etter [skattebetalingsloven § 11-3](lov/2005-06-17-67/§11-3) skal beregn
 
 Har avgiftspliktige ikke krav på renter ved tilbakebetaling av merverdiavgift pga. forhold som omhandlet i [skattebetalingsloven § 11-3](lov/2005-06-17-67/§11-3) annet ledd ytes renter for denne perioden etter reglene i [skattebetalingsloven § 11-4](lov/2005-06-17-67/§11-4).
 
-### § 11-3-4. Unntak for årsavgift
+### § 11-3-4. (Opphevet)
 
-Det ytes ikke renter ved forsinket utbetaling av årsavgift.
-
-> Tilføyd ved [forskrift 25 mars 2010 nr. 462](forskrift/2010-03-25-462) (i kraft 1 april 2010). **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 25 mars 2010 nr. 462](forskrift/2010-03-25-462) (i kraft 1 april 2010), opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### § 11-4. Rentegodtgjørelse ved utbetaling etter vedtak om endring mv. og egenretting
 
@@ -1773,11 +1788,9 @@ Ved beregning av renter etter vedtak om endring og egenretting, skal renter bere
 
 > Endret ved [forskrifter 12 juni 2012 nr. 521](forskrift/2012-06-12-521) (i kraft 1 juli 2012), [17 des 2013 nr. 1566](forskrift/2013-12-17-1566) (i kraft 1 jan 2014), [15 des 2015 nr. 1602](forskrift/2015-12-15-1602) (i kraft 1 jan 2016), opphevet ved forskrift [2 mars 2026 nr. 319](forskrift/2026-03-02-319).
 
-### § 11-4-6. Unntak for årsavgift
+### § 11-4-6. (Opphevet)
 
-Det ytes ikke renter ved tilbakebetaling av årsavgift, herunder tilleggsavgift ved forsinket betaling.
-
-> **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### § 11-4-7. Unntak ved tilbakebetaling av forskuddstrekket eller forskuddsskatt før første ordinære skatteoppgjør for inntektsåret
 
@@ -1785,13 +1798,19 @@ Det ytes ikke rentegodtgjørelse etter [skattebetalingsloven § 11-4](lov/2005-0
 
 > Tilføyd ved [forskrift 19 des 2008 nr. 1487](forskrift/2008-12-19-1487).
 
-### § 11-4-8. Renter ved refusjon av engangsavgift ved utførsel av leiede-, leasede- og lånte motorvogner
+### § 11-4-8. Renter ved tilbakebetaling av engangsavgift ved utførsel av leiede-, leasede- og lånte motorvogner
 
-Det skal ytes renter etter [skattebetalingsloven § 11-4](lov/2005-06-17-67/§11-4) ved refusjon av engangsavgift etter § 7-1 til § 7-4 i [forskrift 19. mars 2001 nr. 268](forskrift/2001-03-19-268) om engangsavgift på motorvogner, ved utførsel av leide og leasede motorvogner som er eller har vært registrert i Norge og som har vært benyttet i Norge i et avgrenset tidsrom på bakgrunn av en tidsbegrenset leie- eller leasingkontrakt. Dette gjelder også motorvogner som er lånt fra personer eller foretak hjemmehørende utenfor Norge og som tilbakeføres til utlåneren etter endt bruksperiode.
+Det skal ytes renter etter [skattebetalingsloven § 11-4](lov/2005-06-17-67/§11-4) ved tilbakebetaling av engangsavgift etter [særavgiftsforskriften § 22-3-1](forskrift/2026-11-30-2613/§22-3-1) til § 22-3-4, ved utførsel av leide og leasede motorvogner som er eller har vært registrert i Norge og som har vært benyttet i Norge i et avgrenset tidsrom på bakgrunn av en tidsbegrenset leie- eller leasingkontrakt. Dette gjelder også motorvogner som er lånt fra personer eller foretak hjemmehørende utenfor Norge og som tilbakeføres til utlåneren etter endt bruksperiode.
 
-Det skal ytes renter etter [skattebetalingsloven § 11-4](lov/2005-06-17-67/§11-4) ved refusjon av engangsavgift etter § 7-9 i [forskrift 19. mars 2001 nr. 268](forskrift/2001-03-19-268) om engangsavgift på motorvogner.
+Det skal ytes renter etter [skattebetalingsloven § 11-4](lov/2005-06-17-67/§11-4) ved tilbakebetaling av engangsavgift etter [særavgiftsforskriften § 22-1-16](forskrift/2026-11-30-2613/§22-1-16).
 
-> Tilføyd ved [forskrift 22 des 2008 nr. 1583](forskrift/2008-12-22-1583) (i kraft 1 jan 2009), opphevet ved [forskrift 21 des 2016 nr. 1796](forskrift/2016-12-21-1796) (i kraft 1 jan 2017), tilføyd igjen ved [forskrift 26 juni 2019 nr. 914](forskrift/2019-06-26-914) (i kraft 1 juli 2019). **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 22 des 2008 nr. 1583](forskrift/2008-12-22-1583) (i kraft 1 jan 2009), opphevet ved [forskrift 21 des 2016 nr. 1796](forskrift/2016-12-21-1796) (i kraft 1 jan 2017), tilføyd ved [forskrift 26 juni 2019 nr. 914](forskrift/2019-06-26-914) (i kraft 1 juli 2019), endret ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+
+### § 11-4-9. Rente ved kontroll av skattemelding for merverdiavgiftskompensasjon
+
+Ved vedtak om reduksjon av merverdiavgiftskompensasjon som følge av kontroll, ytes det renter på det godkjente beløpet fra tre uker etter mottak av skattemeldingen for vedkommende skattleggingsperiode, til tre uker etter beløpet er godkjent til utbetaling.
+
+> Tilføyd ved forskrift [21 des 2026 nr. 3123](forskrift/2026-12-21-3123) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra samme dato).
 
 ### § 11-5. Rentegodtgjørelse og rentetillegg ved skatteavregningen
 
@@ -1840,21 +1859,21 @@ Ved beregning av renter etter [skattebetalingsloven § 11-5](lov/2005-06-17-67/�
 
 > Opphevet ved [forskrift 2 feb 2011 nr. 108](forskrift/2011-02-02-108).
 
-### § 11-5-8. Rentetillegg av restskatt ved ordinær avregning etter petroleumsskatteloven
+### § 11-5-8. Rentetillegg av restskatt ved ordinær avregning etter skattebetalingsloven § 7-1 første ledd annet punktum
 
 (1) Rentetillegg beregnes fra 1. januar i året etter inntektsåret og frem til forfallstidspunktet for restskatten.
 
 (2) Rentesatsen skal tilsvare satsen i [skattebetalingsloven § 11-6](lov/2005-06-17-67/§11-6) annet ledd første punktum.
 
-> Tilføyd ved [forskrift 22 des 2008 nr. 1583](forskrift/2008-12-22-1583) (i kraft 1 jan 2009).
+> Tilføyd ved [forskrift 22 des 2008 nr. 1583](forskrift/2008-12-22-1583) (i kraft 1 jan 2009), endret ved forskrift [21 des 2026 nr. 3113](forskrift/2026-12-21-3113) (i kraft 1 jan 2027).
 
-### § 11-5-9. Rentegodtgjørelse ved ordinær avregning etter petroleumsskatteloven
+### § 11-5-9. Rentegodtgjørelse ved ordinær avregning etter skattebetalingsloven § 7-1 første ledd annet punktum
 
 (1) Rentegodtgjørelse ytes fra 1. januar i året etter inntektsåret og frem til forfallstidspunktet for tilgodebeløpet.
 
 (2) Rentesatsen skal tilsvare satsen i [skattebetalingsloven § 11-6](lov/2005-06-17-67/§11-6) annet ledd annet punktum.
 
-> Tilføyd ved [forskrift 22 des 2008 nr. 1583](forskrift/2008-12-22-1583) (i kraft 1 jan 2009).
+> Tilføyd ved [forskrift 22 des 2008 nr. 1583](forskrift/2008-12-22-1583) (i kraft 1 jan 2009), endret ved forskrift [21 des 2026 nr. 3113](forskrift/2026-12-21-3113) (i kraft 1 jan 2027).
 
 ### § 11-6. Rentesatser
 
@@ -1894,19 +1913,17 @@ Skattedirektoratet og Tolldirektoratet kan sette ned eller frafalle renter etter
 
 (2) Er innkrevingen av sanksjon som nevnt i første ledd stilt i bero i medhold av instruks 11. desember 2015 fra Finansdepartementet til Skattedirektoratet, svares rente tilsvarende satsen i [skattebetalingsloven § 11-6](lov/2005-06-17-67/§11-6) annet ledd første punktum fra forfall for kravet og frem til klagen er avgjort eller endelig rettsavgjørelse foreligger. Endelig renteberegning skal først skje etter at hovedkravet er innfridd.
 
-(3) Denne paragraf gjelder ikke tilleggsavgift som ilegges ved forsinket betaling av krav om årsavgift.
-
-> Tilføyd ved [forskrift 11 des 2015 nr. 1463](forskrift/2015-12-11-1463), endret ved [forskrifter 13 des 2016 nr. 1573](forskrift/2016-12-13-1573) (i kraft 1 jan 2017), [22 des 2022 nr. 2488](forskrift/2022-12-22-2488) (i kraft 1 jan 2023), [23 des 2025 nr. 2867](forskrift/2025-12-23-2867) (i kraft 1 jan 2026), [26 juni 2026 nr. 1385](forskrift/2026-06-26-1385). **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 11 des 2015 nr. 1463](forskrift/2015-12-11-1463), endret ved [forskrifter 13 des 2016 nr. 1573](forskrift/2016-12-13-1573) (i kraft 1 jan 2017), [22 des 2022 nr. 2488](forskrift/2022-12-22-2488) (i kraft 1 jan 2023), [23 des 2025 nr. 2867](forskrift/2025-12-23-2867) (i kraft 1 jan 2026), [26 juni 2026 nr. 1385](forskrift/2026-06-26-1385), [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### § 11-7-6. Renter ved endring av utskrevet terminskatt
 
-(1) Dersom det på grunn av endringer i utskrevet terminskatt eller innbetalinger etter [petroleumsskatteloven § 7 nr. 4](lov/1975-06-13-35/§7/nummer/4), er forskjell på innbetalingene av de fem første og de fem siste terminene, skal det svares renter av halvparten av forskjellen. Rentene forfaller til betaling eller godskrives skattyteren sammen med betaling av de siste fem terminene.
+(1) Dersom det på grunn av endringer i utskrevet terminskatt eller tilleggsinnbetalinger etter [skattebetalingsloven § 6a-1](lov/2005-06-17-67/§6a-1), er forskjell på innbetalingene av de fem første og de fem siste terminene, skal det svares renter av halvparten av forskjellen. Rentene forfaller til betaling eller godskrives skattyteren sammen med betaling av de siste fem terminene.
 
-(2) Vedtak etter [forskrift 5. september 1980 nr. 4 om utskriving, betaling og avregning av terminskatt m.v. § 1 nr. 1](forskrift/1980-09-05-4/§1/nummer/1), om at terminene ikke skal være like store, får virkning for beregning av terminskatt, slik at det ikke skal svares renter av den fastsatte forskjellen mellom de ti terminene.
+(2) Vedtak etter [skattebetalingsloven § 6a-1 annet ledd tredje punktum](lov/2005-06-17-67/§6a-1/ledd/2/setning/3), om at terminene ikke skal være like store, får virkning for beregning av terminskatt, slik at det ikke skal svares renter av den fastsatte forskjellen mellom de ti terminene.
 
 (3) Rentesatsen ved rentetillegg etter første ledd skal tilsvare halvparten av satsen i [skattebetalingsloven § 11-6](lov/2005-06-17-67/§11-6) annet ledd første punktum. Rentesatsen ved rentegodtgjørelse etter første ledd skal tilsvare halvparten av satsen i [skattebetalingsloven § 11-6](lov/2005-06-17-67/§11-6) annet ledd annet punktum.
 
-> Tilføyd ved [forskrift 26 juni 2020 nr. 1392](forskrift/2020-06-26-1392) (med virkning for betaling av terminskatt for inntektsår fra og med 2020), endret ved forskrift [23 des 2025 nr. 2897](forskrift/2025-12-23-2897) (med virkning for terminskatt for inntektsår fra og med 2025).
+> Tilføyd ved [forskrift 26 juni 2020 nr. 1392](forskrift/2020-06-26-1392) (med virkning for betaling av terminskatt for inntektsår fra og med 2020), endret ved forskrifter [23 des 2025 nr. 2897](forskrift/2025-12-23-2897) (med virkning for terminskatt for inntektsår fra og med 2025), [21 des 2026 nr. 3113](forskrift/2026-12-21-3113) (i kraft 1 jan 2027).
 
 ### Kapittel 12. Foreldelse
 
@@ -2008,13 +2025,13 @@ Skattekontoret kan kreve dekket omkostninger knyttet til gjennomføring av tvang
 
 ### § 14-11-1. Vedtak om stansning
 
-(1) Varsel om stansning sendes sist registrerte eier. Med registrert eier forstås den som står som registrert eier av kjøretøyet i motorvognregisteret eller er ny eier i henhold til gyldig salgsmelding.
+(1) Varsel om stansning sendes sist registrerte eier. Med registrert eier forstås den som står som registrert eier av kjøretøyet i Kjøretøyregisteret eller er ny eier i henhold til gyldig salgsmelding.
 
 (2) Varsel om stansning kan gis samtidig med utsendelse av påkrav.
 
 (3) Vedtak om stansning kan tidligst treffes ved utløpet av den frist som er satt i varslet etter første ledd.
 
-> **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Endret ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### § 14-11-2. Inndragning av kjennemerker
 
@@ -2026,21 +2043,21 @@ Skattekontoret kan kreve dekket omkostninger knyttet til gjennomføring av tvang
 
 ### § 14-11-3. Betaling i forbindelse med inndragningsarbeidet
 
-(1) Skyldig avgift, tilleggsavgift for forsinket betaling og renter kan betales til den som foretar inndragningen ved frammøte i forbindelse med inndragningsarbeidet, dersom det er lagt til rette for dette.
+(1) Skyldig avgift og renter kan betales til den som foretar inndragningen ved frammøte i forbindelse med inndragningsarbeidet, dersom det er lagt til rette for dette.
 
-(2) I tillegg til skyldig avgift, tilleggsavgift for forsinket betaling og renter, må det betales et gebyr for å forhindre inndragning av kjennemerkene.
+(2) I tillegg til skyldig avgift og renter, må det betales et gebyr for å forhindre inndragning av kjennemerkene.
 
 (3) Gebyret utgjør kr 915.
 
 (4) Ved betaling på stedet skal det gis kvittering for innbetalt beløp.
 
-> Endret ved forskrift [22 mars 2021 nr. 946](forskrift/2021-03-22-946). **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Endret ved forskrifter [22 mars 2021 nr. 946](forskrift/2021-03-22-946), [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### § 14-11-4. Utlevering av inndratte kjennemerker
 
-Statens vegvesen utleverer inndratte kjennemerker. Kjennemerkene kan bare utleveres dersom skyldig avgift, tilleggsavgift for forsinket betaling, renter og gebyr jf. [forskrift 25. januar 1990 nr. 92](forskrift/1990-01-25-92) om bruk av kjøretøy [§ 2-11](forskrift/1990-01-25-92/§2-11) er betalt.
+Statens vegvesen utleverer inndratte kjennemerker. Kjennemerkene kan bare utleveres dersom skyldig avgift, renter og gebyr jf. [forskrift 25. januar 1990 nr. 92 om bruk av kjøretøy § 2-34](forskrift/1990-01-25-92/§2-34) er betalt.
 
-> Endret ved forskrift [19 des 2022 nr. 2291](forskrift/2022-12-19-2291) (i kraft 1 jan 2023). **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Endret ved forskrifter [19 des 2022 nr. 2291](forskrift/2022-12-19-2291) (i kraft 1 jan 2023), [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### § 14-11-5. Medvirkning ved inndragningen
 
@@ -2196,35 +2213,58 @@ Skattedirektoratet kan gi nærmere bestemmelser til presisering, utfylling og gj
 
 > Tilføyd ved forskrift [19 des 2023 nr. 2198](forskrift/2023-12-19-2198) (i kraft 1 jan 2024).
 
-### § 14-21. Sikkerhetsstillelse for særavgiftene
+### § 14-21. Kreditt for engangsavgift
 
-> **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Overskrift endret ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
-### § 14-21-1. Sikkerhetsstillelse for registrerte engangsavgiftspliktige
+### § 14-21-1. Kreditt for engangsavgift
 
-(1) Sikkerhet skal stilles i form av selvskyldnerkausjon fra bank, forsikringsselskap eller annet finansforetak som er gitt tillatelse til å drive virksomhet i og er underlagt myndighetstilsyn i Norge eller en annen stat som omfattes av Det europeiske økonomiske samarbeidsområde, eller annet kredittselskap som er godkjent av Skattedirektoratet.
+(1) Virksomheter som melder motorvogner til registrering kan søke skattekontoret om å få innvilget kreditt.
 
-(2) De nærmere krav til sikkerheten, herunder sikkerhetens omfang, fastsettes av skattekontoret. Normalt skal sikkerheten til enhver tid dekke avgiftskravet for en måned. Dersom nye omstendigheter eller opplysninger tilsier det, kan skattekontoret stille ytterligere krav til sikkerhet.
+(2) Det er et vilkår for kreditt at virksomheten er registrert i Foretaksregisteret og Merverdiavgiftsregisteret. Skattekontoret kan dispensere fra kravet om registrering når særlige omstendigheter tilsier det.
 
-(3) Avgiftspliktige som er en institusjon som nevnt i først ledd, skal ikke avkreves sikkerhet.
+(3) Søknad om kreditt skal inneholde opplysninger om forventet kredittbehov samt de opplysninger skattekontoret finner er nødvendige for å identifisere søkeren og vurdere dennes kredittverdighet.
 
-> Endret ved [forskrift 15 des 2015 nr. 1602](forskrift/2015-12-15-1602) (i kraft 1 jan 2016). **Endres** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+(4) Skattekontoret kan kredittvurdere foretaket, herunder dets styre og ledelse.
 
-### § 14-21-2. Sikkerhetsstillelse for særavgiftene
+(5) Skattekontoret kan nekte eller trekke tilbake kreditten dersom:
 
-(1) Skattekontoret kan kreve at virksomheter som er registrert som avgiftspliktige etter særavgiftsloven stiller sikkerhet for fremtidig skyldig avgift. Krav om sikkerhetsstillelse kan stilles ved registrering av virksomheten eller senere.
+1. virksomheten, styret eller ledelsen ikke kan anses kredittverdig,
+2. virksomheten har uoppgjorte restanser med hensyn til skatter eller avgifter, eller har overtrådt skatte-, avgifts- eller vareførselsregelverket,
+3. virksomheten overskrider fastsatt kredittgrense,
+4. virksomheten ikke overholder bestemmelsene i sjette til åttende ledd.
+
+(6) Endringer om forhold som nevnt i tredje ledd skal meddeles umiddelbart til skattekontoret.
+
+(7) Virksomheten vil bli tilsendt månedlige avgiftsspesifikasjoner over de motorvogner som virksomheten har belastet kreditten. Dersom spesifikasjonen avviker fra virksomhetens egen oversikt, skal det gis melding om dette til skattekontoret.
+
+(8) Sikkerhet skal stilles i form av selvskyldnerkausjon fra bank, forsikringsselskap eller annet finansforetak som er gitt tillatelse til å drive virksomhet i og er underlagt myndighetstilsyn i Norge eller en annen stat som omfattes av Det europeiske økonomiske samarbeidsområde, eller annet kredittselskap som er godkjent av Skattedirektoratet. Sikkerheten, herunder sikkerhetens omfang, må tilfredsstille de krav som fastsettes av skattekontoret. Normalt skal sikkerheten til enhver tid dekke avgiftskravet for en måned. Dersom nye omstendigheter eller opplysninger tilsier det, kan skattekontoret stille ytterligere krav til sikkerheten. Avgiftspliktige som er en institusjon som nevnt i første punktum, skal ikke avkreves sikkerhet.
+
+> Endret ved forskrifter [15 des 2015 nr. 1602](forskrift/2015-12-15-1602) (i kraft 1 jan 2016), [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+
+### § 14-21-2. (Opphevet)
+
+> Endret ved [forskrift 15 des 2015 nr. 1602](forskrift/2015-12-15-1602) (i kraft 1 jan 2016), opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+
+### § 14-22. Sikkerhetsstillelse for særavgiftene
+
+> Overskrift tilføyd ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+
+### § 14-22-1. Sikkerhetsstillelse for særavgiftene
+
+(1) Skattekontoret kan kreve at virksomheter som er registrert i Særavgiftsregisteret stiller sikkerhet for fremtidig skyldig avgift. Krav om sikkerhetsstillelse kan stilles ved registrering eller senere.
 
 (2) Ved vurderingen av om sikkerhet skal kreves, skal det blant annet tas hensyn til
 
 1. om virksomheten gjentatte ganger har betalt avgiften for sent eller for øvrig har overtrådt avgiftsbestemmelsene,
-2. om virksomheten har uoppgjorte restanser med hensyn til skatter, avgifter og toll,
+2. om virksomheten har uoppgjorte restanser med hensyn til skatter og avgifter,
 3. om virksomheten, styret eller ledelsen kan anses kredittverdig.
 
-(3) I de tilfeller der sikkerhet kreves gjelder bestemmelsene i [§ 14-20-4](forskrift/2007-12-21-1766/§14-20-4) annet ledd tilsvarende.
+(3) I de tilfeller der sikkerhet kreves gjelder bestemmelsene i [§ 14-20-4 annet ledd](forskrift/2007-12-21-1766/§14-20-4/ledd/2) tilsvarende.
 
-(4) De nærmere krav til sikkerheten, herunder sikkerhetens omfang, fastsettes av skattekontoret. Som hovedregel skal sikkerheten til enhver tid dekke avgiftskravet for to terminer. Dersom nye omstendigheter eller opplysninger tilsier det, kan skattekontoret stille ytterligere krav til sikkerheten.
+(4) Som hovedregel skal sikkerheten til enhver tid dekke avgiftskravet for to terminer. Dersom nye omstendigheter eller opplysninger tilsier det, kan skattekontoret stille ytterligere krav til sikkerheten. De nærmere krav til sikkerheten, herunder sikkerhetens omfang, fastsettes av skattekontoret.
 
-> Endret ved [forskrift 15 des 2015 nr. 1602](forskrift/2015-12-15-1602) (i kraft 1 jan 2016). **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### Kapittel 15. (Opphevet)
 
@@ -2280,25 +2320,13 @@ Skattedirektoratet kan gi nærmere bestemmelser til presisering, utfylling og gj
 
 ### Ansvar for særavgifter
 
-### § 16-42. Ansvar ved avgiftsfri levering av varer og tjenester
+### § 16-42. (Opphevet)
 
-> **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Overskrift opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
-### § 16-42-1. Særlige regler om ansvar for særavgift
+### § 16-42-1. (Opphevet)
 
-(1) Ved levering av
-
-1. naturgass og LPG etter [særavgiftsforskriften § 3-6-9](forskrift/2001-12-11-1451/§3-6-9), [§ 3-6-11](forskrift/2001-12-11-1451/§3-6-11), [§ 3-21-5](forskrift/2001-12-11-1451/§3-21-5) og [§ 3-21-6](forskrift/2001-12-11-1451/§3-21-6),
-2. elektrisk kraft etter [særavgiftsforskriften § 3-12-4](forskrift/2001-12-11-1451/§3-12-4) til [§ 3-12-8](forskrift/2001-12-11-1451/§3-12-8) og [§ 3-12-12](forskrift/2001-12-11-1451/§3-12-12) til [§ 3-12-16](forskrift/2001-12-11-1451/§3-12-16),
-3. mineralolje, smøreolje, naturgass og LPG etter [særavgiftsforskriften § 4-3-1](forskrift/2001-12-11-1451/§4-3-1) og [§ 4-4-1](forskrift/2001-12-11-1451/§4-4-1) til [§ 4-4-3](forskrift/2001-12-11-1451/§4-4-3),
-
-er mottaker ansvarlig for innbetaling av avgiften dersom vedkommende ikke oppfyller vilkårene for avgiftsfritak. I den utstrekning leverandøren visste eller burde ha visst at kravene for fritak ikke var oppfylt, kan krav rettes mot denne.
-
-(2) Ved levering av avgiftsfri teknisk etanol, er mottaker ansvarlig for innbetaling av avgiften dersom vedkommende ikke oppfyller vilkårene for avgiftsfritak.
-
-(3) Ved levering av elektrisk kraft etter [særavgiftsforskriften § 3-12-18](forskrift/2001-12-11-1451/§3-12-18), er produsenten ansvarlig for innbetaling av avgiften dersom vilkårene for avgiftsfritak ikke er oppfylt. I den utstrekning leverandøren visste eller burde ha visst at kravene for fritak ikke var oppfylt, kan krav rettes mot denne.
-
-> Endret ved [forskrifter 15 des 2009 nr. 1528](forskrift/2009-12-15-1528) (i kraft 1 jan 2010), [24 aug 2010 nr. 1212](forskrift/2010-08-24-1212) (i kraft 1 sep 2010), [12 juni 2012 nr. 521](forskrift/2012-06-12-521) (i kraft 1 juli 2012), [13 des 2012 nr. 1286](forskrift/2012-12-13-1286) (i kraft 1 jan 2013), [17 des 2015 nr. 1713](forskrift/2015-12-17-1713) (i kraft 1 jan 2016), [16 mars 2017 nr. 326](forskrift/2017-03-16-326), [10 jan 2018 nr. 21](forskrift/2018-01-10-21), [14 des 2018 nr. 2007](forskrift/2018-12-14-2007) (i kraft 1 jan 2019), [19 des 2019 nr. 2006](forskrift/2019-12-19-2006) (i kraft 1 jan 2020), [16 des 2020 nr. 2905](forskrift/2020-12-16-2905) (i kraft 1 jan 2021), [19 des 2022 nr. 2291](forskrift/2022-12-19-2291) (i kraft 1 jan 2023), [23 des 2025 nr. 2867](forskrift/2025-12-23-2867) (i kraft 1 jan 2026), [2 mars 2026 nr. 319](forskrift/2026-03-02-319). **Oppheves** ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 15 des 2009 nr. 1528](forskrift/2009-12-15-1528) (i kraft 1 jan 2010), [24 aug 2010 nr. 1212](forskrift/2010-08-24-1212) (i kraft 1 sep 2010), [12 juni 2012 nr. 521](forskrift/2012-06-12-521) (i kraft 1 juli 2012), [13 des 2012 nr. 1286](forskrift/2012-12-13-1286) (i kraft 1 jan 2013), [17 des 2015 nr. 1713](forskrift/2015-12-17-1713) (i kraft 1 jan 2016), [16 mars 2017 nr. 326](forskrift/2017-03-16-326), [10 jan 2018 nr. 21](forskrift/2018-01-10-21), [14 des 2018 nr. 2007](forskrift/2018-12-14-2007) (i kraft 1 jan 2019), [19 des 2019 nr. 2006](forskrift/2019-12-19-2006) (i kraft 1 jan 2020), [16 des 2020 nr. 2905](forskrift/2020-12-16-2905) (i kraft 1 jan 2021), [19 des 2022 nr. 2291](forskrift/2022-12-19-2291) (i kraft 1 jan 2023), [23 des 2025 nr. 2867](forskrift/2025-12-23-2867) (i kraft 1 jan 2026), [2 mars 2026 nr. 319](forskrift/2026-03-02-319), opphevet ved forskrift [23 nov 2026 nr. 2460](forskrift/2026-11-23-2460) (i kraft 1 jan 2027).
 
 ### Ansvar for privat oppdragsgiver
 
