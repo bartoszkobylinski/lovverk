@@ -1,26 +1,26 @@
 ---
 id: "sf-20020301-0213"
-slug: "forskr-om-ansatterepresentasjon-i-vinmonopolet"
+slug: "forskrift-om-ansattes-rett-til-representasjon-i-as-vinmonopolets-styre-og-bedriftsforsamling"
 type: "forskrift"
 ref_id: "forskrift/2002-03-01-213"
-title: "Forskrift om ansattes rett til representasjon i AS Vinmonopolets styre og bedriftsforsamling."
-short_title: "Forskr. om ansatterepresentasjon i Vinmonopolet"
+title: "Forskrift om ansattes rett til representasjon i AS Vinmonopolets styre og bedriftsforsamling"
+short_title: null
 language: "no"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2002-03-01"
-last_change_in_force: "2006-01-10"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "48cacd5d925dfefa7fb0afbecb559dd9d66fae456d52fca3ca8b34c95d3cfe5d"
+xml_hash: "f606914dff46c642defa49ac6e6e6788c0a28791ec7b5dd0f1882142574b7c77"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
 
-# Forskrift om ansattes rett til representasjon i AS Vinmonopolets styre og bedriftsforsamling.
+# Forskrift om ansattes rett til representasjon i AS Vinmonopolets styre og bedriftsforsamling
 
 ## Kapittel I. Definisjoner
 
@@ -55,9 +55,9 @@ Alle som på valgdagen har vært ansatt i selskapet sammenhengende i minst 3 må
 
 Medlem av bedriftsforsamlingen og administrerende direktør kan ikke være medlem av styret.
 
-For å kunne velges til medlem av selskapets styre, må vedkommende være myndig og ikke i konkurskarantene etter [lov om gjeldsforhandling og konkurs § 142](lov/1984-06-08-58/§142) og [§ 143](lov/1984-06-08-58/§143). Den som velges må ha vært ansatt i selskapet sammenhengende i minst ett år før valgdagen.
+For å kunne velges til medlem av selskapets styre, må vedkommende være myndig og ikke i konkurskarantene etter [konkursloven § 142](lov/1984-06-08-58/§142) og [§ 143](lov/1984-06-08-58/§143). Den som velges må ha vært ansatt i selskapet sammenhengende i minst ett år før valgdagen.
 
-> **Endres** ved forskrift [18 des 2026 nr. 2992](forskrift/2026-12-18-2992) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 2992](forskrift/2026-12-18-2992) (i kraft 1 jan 2027).
 
 ### § 5. Valgstyre
 
