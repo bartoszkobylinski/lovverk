@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Energidepartementet"
 date_in_force: "2018-01-01"
-last_change_in_force: "2024-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-01-03"
-xml_hash: "48bf86221171f3aa6032af1c4a2e22dbcf3934006cd6f8fd1b4d6e6ffc0c4b91"
+xml_hash: "7e94edd0d6204dd9d3c78616a7b53261a08ea04fd97aeaa3ee1184dbb7f8de04"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -46,27 +46,26 @@ I denne forskrift forstås med:
 4. Brønn: hull som bores for å finne eller avgrense en petroleumsforekomst eller for å produsere petroleum eller vann, injisere gass, vann eller annet medium, eller for å undersøke reservoarforhold, overvåke brønnparametere, undersøke bergartenes karakteristika eller utføre geotekniske undersøkelser for plassering av innretninger. En brønn kan bestå av en eller flere brønnbaner og kan ha ett eller flere endepunkt
 5. *Brønnaktivitet:* tilrettelegging og gjennomføring av operasjoner i tilknytning til komplettering, datainnsamling, overvåking, kontroll, overhaling, modifisering og tilbakeplugging av eksisterende brønner
 6. *Brønnbane:* brønnens beliggenhet fra ett endepunkt til brønnhodet
-7. *Brønnmål:* den eller de geologiske enhet(er) brønnen skal bores inn i (geologisk brønnmål), og brønnbanens endepunkt, inkluderer geografiske koordinater og dyp i meter (boreteknisk brønnmål)
-8. *Båt-km:* et seismikkfartøys seilingsdistanse
+7. *Brønnbanemål:* den eller de geologiske enhet(er) brønnbanen skal bores inn i (geologisk(e) brønnbanemål), og brønnbanens endepunkt (boreteknisk brønnbanemål), inkludert geografiske koordinater og dyp målt i meter
+8. *Båt-km:* et fartøys seilingsdistanse når seismisk eller elektromagnetisk kilde er aktivert
 9. *Felt:* en petroleumsforekomst, eller flere petroleumsforekomster samlet, som omfattes av godkjent plan for utbygging og drift (PUD) eller innvilget fritak fra PUD
 10. *Formasjonstest:* test av en enkelt brønns produksjons- eller injeksjonsegenskaper i maksimalt 10 strømningsdøgn
-11. *Formasjonstestlogging:* repetert trykk-/testmåling i en brønn (RFT)
+11. *Formasjonstestlogging:* repetert trykkmåling og væskeprøvetaking i en brønn (for eksempel RFT eller MDT)
 12. *Funn:* en petroleumsforekomst, eller flere petroleumsforekomster samlet, som er oppdaget i samme brønnbane, og som gjennom testing, prøvetaking eller logging er sannsynliggjort å ha bevegelig petroleum
 13. *Injeksjonsbrønn:* utvinningsbrønn eller prøveutvinningsbrønn som benyttes til injeksjon av gass, vann eller annet medium
 14. *Kompletteringsaktivitet:* enhver installering av produksjonsrør, pakninger og annet utstyr, samt perforering av, stimulering og opprensking i og dreping av utvinningsbrønner. Avstengning av reservoarsoner eller tidligere perforerte intervaller, samt tilleggsperforeringer betraktes også som kompletteringsaktivitet
-15. *Letebrønn:* brønn som bores for å påvise mulig forekomst av petroleum eller skaffe informasjon for å avgrense en påvist forekomst. Letebrønn er en fellesbetegnelse for undersøkelses- og avgrensningsbrønner
-16. *Letemål:* den eller de geologiske enhet(er) brønnen skal bores inn i for å påvise en mulig petroleumsforekomst som ikke er omfattet av godkjent plan for utbygging og drift (PUD) eller fritak fra PUD og dermed ikke er inkludert i ressursgrunnlaget for et felt
+15. *Letebrønn:* letebrønn er en fellesbetegnelse for undersøkelses- og avgrensningsbrønner
+16. *Letemål:* den eller de geologiske enhet(er) brønnen skal bores inn i for å påvise en mulig petroleumsforekomst
 17. *Observasjonsbrønn:* utvinningsbrønn eller prøveutvinningsbrønn som benyttes til å måle spesifikke brønnparametere eller undersøke reservoarforhold
 18. *Produksjonsbrønn:* utvinningsbrønn eller prøveutvinningsbrønn som benyttes til produksjon av petroleum eller av vann
-19. *Prospekt:* en mulig petroleumsfelle med et kartleggbart, avgrenset bergartsvolum
-20. *Prospektmulighet:* en mulig petroleumsfelle der tilgjengelig datadekning og kvalitet ikke er tilstrekkelig for å kartlegge eller avgrense bergartsvolumet
+19. *Prospekt:* en mulig petroleumsforekomst med et kartleggbart, avgrenset bergartsvolum
+20. *Prospektmulighet:* en mulig petroleumsforekomst der tilgjengelig datadekning og kvalitet ikke er tilstrekkelig for å kartlegge eller avgrense bergartsvolumet
 21. *Undersøkelsesbrønn:* letebrønn som bores for å undersøke om det finnes petroleum i en mulig forekomst
 22. *Utvinningsbrønn:* fellesbetegnelse for brønner som benyttes til utvinning av petroleum: produksjonsbrønner, injeksjonsbrønner og observasjonsbrønner og mulige kombinasjoner av disse
-23. *Utvinningsbrønn med letemål:* utvinningsbrønn som har et letemål som definert i [§ 3](forskrift/2017-12-13-2004/§3) bokstav p.
 
 Definisjoner i [petroleumsloven](lov/1996-11-29-72) og [petroleumsforskriften](forskrift/1997-06-27-653) gjelder for denne forskrift.
 
-> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
 
 ### § 4. Format og måleenheter
 
@@ -90,69 +89,69 @@ Rettighetshaver plikter å påse at enhver som utfører arbeid for seg, enten pe
 
 ### § 6. Melding i forbindelse med undersøkelser
 
-Rettighetshaver skal melde undersøkelser i medhold av undersøkelsestillatelse og utvinningstillatelse til Sokkeldirektoratet, Fiskeridirektoratet, Havforskningsinstituttet og Forsvaret i Sokkeldirektoratets meldesystem for undersøkelser. Dette gjelder også for trasé- og andre grunnundersøkelser.
+Rettighetshaver skal melde undersøkelsesaktiviteter i medhold av undersøkelsestillatelse og utvinningstillatelse til Sokkeldirektoratet, Fiskeridirektoratet, Havforskningsinstituttet og Forsvaret i Sokkeldirektoratets meldesystem for undersøkelser. Dette gjelder også for trasé- og andre grunnundersøkelser.
 
 Følgende opplysninger skal meldes inn senest fem uker før undersøkelsesaktiviteten starter:
 
 1. betegnelse på undersøkelsen
-2. hvilke(n) undersøkelses- og utvinningstillatelse(r) undersøkelsen skal foretas i medhold av
+2. hvilke(n) undersøkelses- eller utvinningstillatelse(r) undersøkelsen skal foretas i medhold av
 3. navn på rettighetshaver
 4. hvilke undersøkelsesaktiviteter som skal utføres
-5. tidspunkt for planlagt oppstart og avslutning
+5. dato for planlagt oppstart og avslutning
 6. undersøkelsesområde som inkluderer areal for nødvendig kalibrering og testing av utstyr i forbindelse med undersøkelsesaktiviteten samt området som kreves for å snu fartøyet
 7. vurdering av om undersøkelsesaktiviteten kan skade særlig sårbare miljøressurser.
 
-Undersøkelsesaktiviteten kan ikke starte opp tidligere enn fem uker etter at den er meldt inn etter annet ledd bokstav e. Rettighetshaver skal når undersøkelsen starter melde inn oppstartstidspunkt.
+Rettighetshaver skal melde om oppstart når undersøkelsesaktiviteten starter. Undersøkelsesaktiviteten kan ikke starte opp tidligere enn fem uker etter at den er meldt inn etter andre ledd bokstav e.
 
-Dersom undersøkelsesaktiviteten starter opp etter det tidspunkt som er innmeldt etter annet ledd bokstav e, skal rettighetshaver så snart som mulig melde endret oppstartstidspunkt.
+Dersom undersøkelsesaktiviteten starter opp etter det tidspunkt som er innmeldt etter andre ledd bokstav e, skal rettighetshaver så snart som mulig melde endret oppstartstidspunkt.
 
-Dersom undersøkelsesaktiviteten skal starte opp tidligere enn det tidspunkt som er innmeldt etter annet ledd bokstav e, må nytt oppstartstidspunkt meldes senest fem virkedager før ny planlagt oppstartsdato.
+Dersom undersøkelsesaktiviteten skal starte opp tidligere enn det tidspunkt som er innmeldt etter andre ledd bokstav e, må nytt oppstartstidspunkt meldes senest fem virkedager før ny planlagt oppstartsdato.
 
-Dersom undersøkelsesaktiviteten avlyses eller stanses midlertidig, skal rettighetshaver snarest melde fra om dette.
+Rettighetshaver skal melde avlysning eller stanset aktivitet så snart som mulig. Gjenopptakelse av stanset aktivitet skal meldes.
 
-Dersom undersøkelsesaktiviteten ønskes gjennomført ut over innmeldt tidspunkt for avslutning, må rettighetshaver sende ny melding om undersøkelsen som angitt i annet ledd. Frist for ny melding vil i slike tilfeller være fem virkedager før opprinnelig innmeldt tidspunkt for avslutning. Tilsvarende gjelder ved ønske om endring av innmeldt undersøkelsesområde etter annet ledd bokstav f.
+Dersom rettighetshaver ønsker undersøkelsesaktiviteten gjennomført ut over innmeldt dato for avslutning etter andre ledd bokstav e, skal dette meldes snarest og senest fem virkedager før tidligere innmeldt dato for avslutning. Rettighetshaver skal snarest melde endringer av innmeldt undersøkelsesområde etter andre ledd bokstav f.
 
-Følgende opplysninger skal meldes inn så snart som mulig, men senest før oppstartstidspunktet:
+Følgende tilleggsopplysninger skal meldes inn så snart som mulig, men senest før oppstartstidspunktet:
 
 1. navn på den som skal utføre undersøkelsen
 2. undersøkelsens planlagte omfang, både båt-km og kvadratkilometer
 3. antall og type signalkilder og samlet volum i den grad det er relevant
 4. beskrivelse av hvordan de geofysiske sensorer er plassert under datainnsamlingen samt slepets lengde
-5. navn på fartøy, fartøyenes kallesignal, IMO-nummer (International Maritime Organization sitt identifikasjonssystem for skip) og nasjonalitet
+5. navn på fartøy, fartøyenes kjenningssignal, IMO-nummer (International Maritime Organization sitt identifikasjonssystem for skip) og nasjonalitet
 6. eventuelt anløp av indre norske farvann
 7. navn på og kontaktinformasjon til fiskerikyndig person
 8. rettighetshavers vurdering av om resultatene mv. fra undersøkelsen skal være omsettelige.
 
-Følgende opplysninger skal meldes inn ukentlig mens undersøkelsesaktiviteten pågår:
+Mens undersøkelsesaktiviteten pågår, skal følgende opplysninger meldes inn ukentlig eller oftere i de tilfeller Sokkeldirektoratet krever det:
 
 1. betegnelse på undersøkelsen
 2. hvilke(n) undersøkelses- eller utvinningstillatelse(r) undersøkelsen skal foretas i medhold av
 3. navn på rettighetshaver
 4. status for undersøkelsesaktiviteten, herunder antall kilometer innsamlet totalt og i løpet av siste uke, både båt-km og kvadratkilometer
 5. informasjon om planlagt aktivitet i kommende uke, herunder informasjon om innsamlingsområde
-6. navn på fartøy, fartøyenes kallesignal, IMO-nummer (International Maritime Organization sitt identifikasjonssystem for skip) og nasjonalitet
+6. navn på fartøy, fartøyenes kjenningssignal, IMO-nummer (International Maritime Organization sitt identifikasjonssystem for skip) og nasjonalitet
 7. eventuelt anløp av indre norske farvann
 8. navn på fiskerikyndig person.
 
-Rettighetshaver skal sende sluttmelding så snart undersøkelsen er avsluttet.
+Rettighetshaver skal melde fra så snart undersøkelsesaktiviteten er avsluttet.
 
 Sokkeldirektoratet kan gjøre unntak fra fristene angitt ovenfor.
 
-> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
 
 ### § 7. Betegnelse på og klassifisering av undersøkelser
 
-Sokkeldirektoratet fastsetter betegnelse på og klassifisering av undersøkelser, herunder trasé- og andre grunnundersøkelser.
+Sokkeldirektoratet fastsetter betegnelse på og klassifisering av undersøkelser i medhold av undersøkelsestillatelse og utvinningstillatelse. Dette gjelder også for trasé- og andre grunnundersøkelser.
 
-> Endret ved forskrift [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
 
 ### § 8. Krav ved gjennomføring av seismisk undersøkelse
 
-Ved oppstart av seismisk undersøkelse skal det gjøres en gradvis oppstart av lydkilden for å gi fisk og marine pattedyr mulighet til å forlate nærområdet for undersøkelsen. Kravet til gradvis oppstart kan kun fravikes ved bruk av mindre kildevolum og begrensede undersøkelser med èn lydkilde, der det ikke er teknisk mulig å regulere lydvolum.
+Ved oppstart av seismisk undersøkelse skal det gjøres en gradvis oppstart av lydkilden for å gi fisk og marine pattedyr mulighet til å forlate nærområdet for undersøkelsen. Kravet til gradvis oppstart kan kun fravikes ved bruk av kilder med lav effekt eller ved begrensede undersøkelser med én lydkilde som det ikke er teknisk mulig å regulere lydvolum for.
 
 Fartøy som foretar seismisk undersøkelse, skal holde forsvarlig avstand til fartøy som driver fiske og til faststående og flytende fiskeredskap. Særlig aktsomhet skal utvises når større ansamlinger av fiskefartøy observeres.
 
-> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
 
 ### § 8a. Følgefartøy ved geofysiske undersøkelser
 
@@ -160,7 +159,7 @@ Følgefartøy som bistår fartøy som foretar geofysiske undersøkelser skal ha 
 
 > Tilføyd ved [forskrift 23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023).
 
-### § 9. Krav om fiskerikyndig person om bord i fartøy som foretar geofysisk undersøkelse
+### § 9. Gjennomføring av oppdrag som fiskerikyndig person
 
 Fartøy som foretar geofysisk undersøkelse, skal ha fiskerikyndig person om bord når det er nødvendig av hensyn til fiskerivirksomheten i området. I tvilstilfeller har Sokkeldirektoratet i samråd med Fiskeridirektoratet avgjørende myndighet.
 
@@ -168,9 +167,13 @@ Den fiskerikyndige bør være til stede på oppstartsmøtet for undersøkelsen f
 
 Den fiskerikyndige skal ha en rådgivende funksjon for undersøkelsen innenfor sitt fagområde og skal sikres en fri og uavhengig stilling. Oppdraget som fiskerikyndig skal gjennomføres objektivt og upartisk i forholdet mellom oppdragsgiver og fiskeriinteresser.
 
+Den fiskerikyndige skal føre separat logg etter fastsatt mal for hver undersøkelse for den perioden vedkommende er om bord i fartøyet. Loggen skal etter endt undersøkelse oppbevares hos rettighetshaver i to år. Loggen skal innen to uker etter endt undersøkelse sendes til Sokkeldirektoratet og Fiskeridirektoratet.
+
+Den fiskerikyndige har plikt til å gjøre seg kjent med innholdet i undersøkelses- eller utvinningstillatelsen og melding om undersøkelsen etter [§ 6](forskrift/2017-12-13-2004/§6) i denne forskrift. Manual med informasjon for den fiskerikyndige fastsettes av Sokkeldirektoratet og skal medbringes under hvert oppdrag.
+
 Rettighetshaver og den som står for driften av fartøyet skal gjøre relevant regelverk, dokumenter og data tilgjengelig for den fiskerikyndige. Regelverk og dokumenter skal foreligge på både norsk og engelsk. Det skal også legges til rette for at den fiskerikyndige har tilgang til internett og andre nødvendige hjelpemidler.
 
-> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
 
 ### § 10. Posisjonsrapportering i forbindelse med geofysisk undersøkelse
 
@@ -188,21 +191,17 @@ Rapportering om posisjon skal inneholde følgende opplysninger:
 
 > Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024).
 
-### § 11. Krav til fiskerikyndig person om bord i fartøy som foretar geofysisk undersøkelse
+### § 11. Kvalifikasjonskrav for fiskerikyndig person
 
 Den som skal praktisere som fiskerikyndig skal ha gjennomført og bestått prøve for godkjent kurs. Sokkeldirektoratet fastsetter det faglige innholdet, tid og sted for slikt kurs og utsteder kursbevis. Det kan kreves egenandel for deltakelse på kurset.
 
 Den som skal delta på kurset må beherske norsk og engelsk og dokumentere at vedkommende i løpet av de siste fem årene har vært aktiv fisker eller hatt tilsvarende relevant erfaring i minst tolv måneder til sammen. Vedkommende må også dokumentere kunnskap om fiskeriaktiviteten i de farvann hvor det fartøyet som foretar geofysisk undersøkelse skal operere, differensiert etter sør for 62 grader nord og nord for 62 grader nord. Vedkommende skal minst ha navigasjonssertifikat for fiskeskipper klasse B eller D 5 uten begrensninger. I tillegg kreves det ett års erfaring som skipper eller styrmann.
 
-Den fiskerikyndige må hvert femte år etter bestått kurs dokumentere at han i løpet av de siste fem årene har vært aktiv fisker eller fiskerikyndig person i minst tolv måneder til sammen. Aktivitetsperioden beregnes i henhold til [forskrift 22. desember 2011 nr. 1523 om kvalifikasjoner og sertifikater for sjøfolk § 16](forskrift/2011-12-22-1523/§16).
+Den fiskerikyndige må hvert femte år etter bestått kurs dokumentere at vedkommende i løpet av de siste fem årene har vært aktiv fisker eller fiskerikyndig person i minst tolv måneder til sammen. Aktivitetsperioden beregnes i henhold til [forskrift 22. desember 2011 nr. 1523 om kvalifikasjoner og sertifikater for sjøfolk § 16](forskrift/2011-12-22-1523/§16).
 
 Sokkeldirektoratet har oversikt over personer som har bestått kurs og utsteder bekreftelse på retten til å praktisere som fiskerikyndig. Bekreftelsen har en gyldighetstid på fem år og må deretter fornyes. Sokkeldirektoratet kan bestemme at den som ikke oppfyller aktivitetsplikten som aktiv fisker eller fiskerikyndig, eller på annen måte ikke oppfyller sine plikter som fiskerikyndig, kan miste retten til å praktisere som fiskerikyndig person.
 
-Den fiskerikyndige skal føre separat logg etter fastsatt mal for hver undersøkelse for den perioden vedkommende er om bord i fartøyet. Loggen skal etter endt undersøkelse oppbevares hos rettighetshaver i to år. Loggen skal innen to uker etter endt undersøkelse sendes til Sokkeldirektoratet, Fiskeridirektoratet og Fiskeridirektoratets regionskontor i det aktuelle området.
-
-Den fiskerikyndige har plikt til å gjøre seg kjent med innholdet i undersøkelses- eller utvinningstillatelsen og melding om undersøkelsen etter [§ 6](forskrift/2017-12-13-2004/§6) i denne forskrift. Manual med informasjon for den fiskerikyndige fastsettes av Sokkeldirektoratet og skal medbringes under hvert oppdrag.
-
-> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
 
 ### § 12. Traséundersøkelser og andre grunnundersøkelser
 
@@ -216,19 +215,19 @@ Før traséundersøkelser påbegynnes, skal rettighetshaver sende kart til Sokke
 
 ## Kapittel 3. Bore- og brønnaktivitet mv.
 
-### § 13. Registrering av brønner, tillatelse til leteboring og boreprogram
+### § 13. Registrering av brønnbaner, tillatelse til leteboring og boreprogram
 
-Sokkeldirektoratet fastsetter betegnelse, klassifisering og registreringsnummer for brønner med planlagt dyp mer enn 25 meter under havbunnen.
+Sokkeldirektoratet fastsetter betegnelse, klassifisering og registreringsnummer for brønnbaner med planlagt dyp mer enn 25 meter under havbunnen.
 
-Søknad om betegnelse og klassifisering for hver brønn skal sendes Sokkeldirektoratet senest to uker før planlagt borestart.
+Forespørsel om fastsettelse av betegnelse og klassifisering for hver brønnbane skal sendes Sokkeldirektoratet senest to uker før planlagt borestart.
 
 Ved behov for reklassifisering skal rettighetshaver sende opplysninger til Sokkeldirektoratet som fastsetter ny klassifisering.
 
-Leteboring krever tillatelse fra Sokkeldirektoratet. For letebrønner og utvinningsbrønner med letemål skal søknad om tillatelse til leteboring og boreprogram sendes til Sokkeldirektoratet senest to uker før planlagt borestart.
+Boring av letebrønner og andre brønnbaner med letemål krever tillatelse fra Sokkeldirektoratet. Søknad om tillatelse og boreprogram sendes senest to uker før planlagt borestart.
 
-For utvinningsbrønner og andre brønner skal boreprogram sendes Sokkeldirektoratet senest to virkedager før planlagt borestart.
+For utvinningsbrønner og andre brønner skal boreprogram sendes senest to virkedager før planlagt borestart.
 
-> Endret ved [forskrifter 16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
 
 ### § 14. (Opphevet)
 
@@ -240,22 +239,25 @@ For utvinningsbrønner og andre brønner skal boreprogram sendes Sokkeldirektora
 
 ### § 16. Geologisk og reservoarteknisk datainnsamling i forbindelse med bore- og brønnaktivitet
 
-Rettighetshaver skal sikre at nødvendige borekaksprøver, konvensjonelle kjerner, sideveggskjerner, væske- og gassprøver, logger og testdata blir samlet inn. Sokkeldirektoratet kan fastsette krav til datainnsamling, bearbeidelse og analyser i det enkelte tilfellet.
+Rettighetshaver skal sikre at nødvendige borekaksprøver, konvensjonelle kjerner, sideveggskjerner, væske- og gassprøver, logger og testdata blir samlet inn. Innsamlingen inkluderer følgende:
 
-Dersom ikke annet blir angitt, er standardkravene fra Sokkeldirektoratet følgende:
+1. Borekaksprøver skal tas fra de geologiske formasjoner som blir boret med følgende presiseringer:
 
-1. I letebrønner skal det tas borekaksprøver av alle bergartstyper fra alle geologiske formasjoner som blir boret. Prøvetakingen skal begynne straks det er etablert retur av borevæske.
-2. I et representativt utvalg av utvinningsbrønner skal det tas borekaksprøver av alle bergartstyper fra alle geologiske formasjoner i reservoarintervallet.
-3. Mellomrommet mellom borekaksprøvene bør ikke overstige 10 meter.
-4. Mellomrommet mellom borekaksprøvene i mulige petroleumsførende lag i letebrønner bør ikke overstige tre meter dersom det ikke tas konvensjonelle kjerner.
-5. I undersøkelsesbrønner skal det tas minst en konvensjonell kjerne i alle petroleumsførende soner. Videre bør det tas nødvendige kjerner av potensielle kildebergarter og reservoarbergarter.
-6. I utvalgte avgrensningsbrønner og utvinningsbrønner bør det tas konvensjonelle kjerner fra hele reservoarintervallet.
-7. Sideveggskjerner tas i den utstrekning det er nødvendig.
-8. I forbindelse med formasjonstesting og formasjonstestlogging skal det tas væskeprøver.
-9. I alle brønner/brønnbaner skal det tas nødvendige brønnlogger.
-10. I letebrønner bør det tas formasjonstestlogger som fastslår trykkgradient og type væsker i en formasjon samt formasjonens evne til å produsere.
+   - i letebrønner skal prøvetakingen begynne straks det er etablert retur av borevæske.
+   - i et representativt utvalg av utvinningsbrønner skal prøver tas fra alle formasjoner i reservoarintervallet.
+   - mellomrommet mellom borekaksprøvene bør ikke overstige ti meter.
+   - dersom det ikke tas konvensjonelle kjerner, skal mellomrommet mellom borekaksprøvene i mulige petroleumsførende lag i letebrønner, ikke overstige tre meter.
+2. Minst en konvensjonell kjerne skal tas i alle petroleumsførende soner i undersøkelsesbrønner. I tillegg bør det tas kjerner av potensielle kildebergarter og reservoarbergarter.
+3. Konvensjonelle kjerner fra hele reservoarintervallet bør tas i utvalgte avgrensningsbrønner og utvinningsbrønner.
+4. Sideveggskjerner skal tas i den utstrekning det er nødvendig.
+5. Væskeprøver i petroleumsførende soner skal tas i forbindelse med formasjonstesting og bør tas i forbindelse med formasjonstestlogging. I tillegg bør det tas vannprøver.
+6. Brønnlogger skal tas fra alle brønner/brønnbaner.
+7. Måling av formasjonstrykk i det potensielle reservoarintervallet skal gjennomføres i alle undersøkelsesbrønner og bør gjennomføres i avgrensningsbrønner.
+8. Formasjonens evne til å produsere bør testes ved funn.
 
-> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+Sokkeldirektoratet kan fastsette andre krav til datainnsamling, bearbeidelse og analyser i det enkelte tilfellet.
+
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
 
 ### § 17. Informasjon om formasjonstest
 
@@ -269,11 +271,9 @@ Rettighetshaver skal daglig rapportere bore- og brønnaktiviteter til Sokkeldire
 
 > Endret ved [forskrifter 16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024).
 
-### § 19. Klassifisering av petroleumsressurser på norsk kontinentalsokkel
+### § 19. (Opphevet)
 
-Petroleumsressursene skal klassifiseres i henhold til Sokkeldirektoratets ressursklassifikasjonssystem.
-
-> Endre ved forskrift [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Oppheves** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endre ved forskrift [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), opphevet ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
 
 ### § 20. Betegnelse på funn
 
@@ -350,47 +350,45 @@ Rettighetshaver skal fortløpende sende Sokkeldirektoratet opplysninger om endri
 
 ### § 29. Innsendelse av prøver og preparater fra brønner
 
-Rettighetshaver skal sende prøver, preparater og annet materiale fra den enkelte brønn/brønnbane til Sokkeldirektoratet. Innsamlet materiale skal sendes Sokkeldirektoratet så snart som mulig og senest innen seks måneder etter at brønnen er ferdig boret. Dersom ikke annet blir angitt, er standardmengden som angitt nedenfor:
+Rettighetshaver skal sende prøver, preparater og annet materiale fra den enkelte brønn/brønnbane til Sokkeldirektoratet, i samsvar med Sokkeldirektoratets angivelse. Innsamlet materiale skal sendes så snart som mulig og senest innen seks måneder etter at brønnen er ferdig boret. Dersom ikke annet blir angitt skal følgende sendes til Sokkeldirektoratet:
 
-For borekaks gjelder følgende:
+Borekaks:
 
-1. Fra letebrønner skal det sendes borekaksprøver av alle bergartstyper i alle geologiske formasjoner der prøver er samlet inn.
-2. Fra den første utvinningsbrønnen på feltet skal det sendes borekaksprøver fra hele reservoarintervallet. Dersom det senere bores i formasjoner som ikke er omfattet av den første utvinningsbrønnen, sendes det borekaksprøver fra hele reservoarintervallet i disse brønnene.
-3. Uvaskede borekaksprøver skal sendes inn med minst ett kg tørket materiale fra hvert prøveintervall. Uvaskede borekaksprøver tørkes ved 40 °C eller lavere. Dersom mengden av borekaksprøver er begrenset, skal minst halvparten av innsamlede borekaksprøver sendes, begrenset oppad til ett kg.
-4. Vaskede borekaksprøver skal sendes med ett riggsett.
-5. Fra letebrønner skal det sendes inn digitale fargefotografier av alle borekaksprøver som samles inn. Fotografiene skal tas etter vasking og tørking av prøvene, og vise brønnbanebetegnelse, dyp og målestokk.
-6. Fra letebrønner skal det sendes inn måleresultat fra røntgenfluorescens-spektrometri (XRF) av alle borekaksprøver som samles inn. Dersom andre analyser blir foretatt, skal resultatet fra disse sendes Sokkeldirektoratet.
+1. Fra letebrønner:
 
-For kjerner gjelder følgende:
+   - Borekaksprøver av alle bergartstyper i alle geologiske formasjoner der prøver er samlet inn.
+   - Digitale fargefotografier av alle borekaksprøver som samles inn.
+   - Måleresultat fra røntgenfluorescens-spektrometri (XRF) av alle borekaksprøver som samles inn samt resultatene fra andre analyser som foretas.
+2. Fra den første utvinningsbrønnen på feltet:
 
-1. Fra letebrønner skal et fullstendig lengdesnitt av innsamlede konvensjonelle kjerner med en fjerdedel av kjernen sendes Sokkeldirektoratet. Dersom kjernediameteren er mindre enn 7,6 cm (3 tommer), skal det sendes minst en halvdel av kjernen.
-2. Fra den første utvinningsbrønnen som kjernetas på et felt, skal Sokkeldirektoratet motta et fullstendig lengdesnitt av innsamlede konvensjonelle kjerner med en fjerdedel av kjernen. Dersom det senere tas kjerner i formasjoner som ikke er kjernetatt tidligere, skal Sokkeldirektoratet motta kjerner også fra disse brønnene.
-3. Ved behov for spesielle kjerneanalyser kan rettighetshaver søke om at enkelte kjerneintervaller beholdes som full diameter kjerne. Når slike analyser er foretatt, skal resultatet sendes Sokkeldirektoratet. Halvparten av restmaterialet skal sendes Sokkeldirektoratet.
-4. Digitale fargefotografier av kjernene sendes samtidig med konvensjonelle kjerner. Fotografiene skal tas like etter oppdeling, og vise brønnbanebetegnelse, kjernenummer, dyp, orientering og målestokk.
+   - Borekaksprøver fra hele reservoarintervallet. Dersom det senere bores i formasjoner som ikke er omfattet av den første utvinningsbrønnen, skal det sendes borekaksprøver fra hele reservoarintervallet i disse brønnene.
 
-For væskeprøver fra formasjonstesting og formasjonstestlogging gjelder følgende:
+Kjerner:
 
-1. Det skal sendes inn 2 x 0,5 liter av hver enkelt væske (olje/kondensat/formasjonsvann) fra hvert intervall eller sett av intervaller som testes. Dersom en test gir mindre enn 2 x 0,5 liter kan det innsendes mindre mengder.
-2. For alle testtyper skal væsken prøvetas ved vanlige omgivelsesbetingelser på overflaten, dvs. ca. 101,3 kPa (1 Atm) og 20 °C. Dette innebærer at de letteste komponentene damper av, men for øvrig skal prøvetakingen utføres på en måte som sikrer at prøven er mest mulig representativ for formasjonsvæsken.
-3. Standard prøveflasker skal anvendes og fylles opp til maksimalt ca. 85 % av flaskens totale volum.
+1. Fra letebrønner:
 
-For palynologiske preparater gjelder følgende:
+   - Et fullstendig lengdesnitt av innsamlede konvensjonelle kjerner med en fjerdedel av kjernen. Dersom kjernediameteren er mindre enn 7,6 cm (3 tommer) skal det sendes minst en halvdel av kjernen.
+2. Fra den første utvinningsbrønnen som kjernetas på et felt:
 
-1. Det skal sendes palynologiske preparater fra borekaks, sideveggskjerner og konvensjonelle kjerner fra alle prøvedyp.
-2. Innholdet i preparatene skal være representativt for prøven.
-3. Preparatene lages med et permanent monteringsmedium.
+   - Et fullstendig lengdesnitt av innsamlede konvensjonelle kjerner med en fjerdedel av kjernen. Dersom det senere tas kjerner i formasjoner som ikke er kjernetatt tidligere, skal det sendes kjerner også fra disse brønnene.
+3. Ved behov for spesielle kjerneanalyser kan rettighetshaver søke om at enkelte kjerneintervaller beholdes som full diameter kjerne. Når slike analyser er foretatt, skal resultatet og halvparten av restmaterialet sendes inn.
+4. Digitale fargefotografier av kjernene. Disse sendes samtidig med konvensjonelle kjerner.
 
-For petrografiske tynnslip skal det sendes et ekstra sett av petrografiske tynnslip fra samme prøve.
+Væskeprøver fra formasjonstesting og formasjonstestlogging: 2 × 0,5 liter av hver enkelt væske (olje/kondensat/formasjonsvann) fra hvert intervall eller sett av intervaller som testes. Dersom en test gir mindre enn 2 × 0,5 liter kan det sendes inn mindre mengder.
 
-For format, emballasje og merking av prøver som sendes gjelder følgende:
+Palynologiske preparater:
 
-1. Samtlige prøver merkes tydelig og vannbestandig med navn på rettighetshaver (operatør), dato for prøvetaking, navn på prøvetakeren, brønnens betegnelse og det dyp, eventuelt det dypintervall, de er tatt fra.
-2. Prøver fra formasjonstester og formasjonstestlogging merkes i tillegg med testnummer, testtype, strømningsperiode og væsketype.
-3. Væskeprøver leveres i 0,6–0,7 liter aluminiumsflasker med skrukork og pakning av en type som gir lavest mulig tap av væske (standard prøveflaske).
-4. Borekaksprøver pakkes i tette poser av god kvalitet, eller i høytetthets polyetylen-beholdere (HDPE-beholdere). Hver enkelt prøve skal merkes godt. HDPE-beholdere skal benyttes til uvaskede prøver fra intervaller med oljebasert borevæske. De pakkede prøvene leveres i kasser med følgende utvendige mål: høyde 14 cm, bredde 27 cm, lengde 90–110 cm.
-5. Konvensjonelle kjerner leveres i solide, formstabile kasser, med følgende utvendige mål: høyde 10 cm, bredde 40 cm, lengde 90–110 cm.
+1. Dersom det fremstilles palynologiske preparater, skal det fremstilles ett preparat for innsending fra den samme prøven.
+2. Dersom preparatene digitaliseres ved bruk av en mikroskopskanner, skal det sendes en digital kopi av hvert digitaliserte preparat.
 
-> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+Petrografiske tynnslip:
+
+1. Dersom det fremstilles petrografiske tynnslip, skal det fremstilles ett tynnslip for innsending fra den samme prøven.
+2. Dersom tynnslipene digitaliseres ved bruk av en mikroskopskanner, skal det sendes en digital kopi av hvert digitaliserte tynnslip.
+
+Format, emballasje og merking av prøver skal være i samsvar med Sokkeldirektoratets krav.
+
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
 
 ### § 30. Brønndata
 
@@ -434,38 +432,44 @@ Rettighetshaver skal sende Sokkeldirektoratet opplysninger om produksjon per kal
 
 > Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023).
 
-### § 36. Varsling og rapportering
+### § 36. Klassifisering av petroleumsressurser på norsk kontinentalsokkel
+
+Ved rapportering til nasjonalbudsjettprosessen etter [petroleumsforskriften § 50a](forskrift/1997-06-27-653/§50a) skal rettighetshaver klassifisere prosjektene i henhold til Sokkeldirektoratets ressursklassifikasjonssystem.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+
+### § 37. Varsling og rapportering
 
 Ved varsling og rapportering til Sokkeldirektoratet i henhold til [petroleumsforskriften § 79a](forskrift/1997-06-27-653/§79a) kan Sokkeldirektoratet kreve ytterligere opplysninger når dette anses nødvendig.
 
-> Endret ved [forskrifter 16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027, tidligere § 36).
 
-### § 37. Uttak fra Sokkeldirektoratets geologiske prøvemateriale
+### § 38. Uttak fra Sokkeldirektoratets geologiske prøvemateriale
 
-Sokkeldirektoratet kan, etter søknad, gi rett til uttak av geologisk prøvemateriale fra Sokkeldirektoratets geologiske prøvemateriale.
+Sokkeldirektoratet kan, etter søknad, gi rett til uttak fra Sokkeldirektoratets geologiske prøvemateriale.
 
-Den som får utlevert geologisk prøvemateriale skal, innen seks måneder etter uttak, sende Sokkeldirektoratet fullstendig sluttrapport og analyseresultater fra alle studier, samt ett sett produserte tynnslip, mikropaleontologiske og palynologiske preparater.
+Den som får utlevert geologisk prøvemateriale etter første ledd skal, innen seks måneder etter uttak, sende Sokkeldirektoratet fullstendig sluttrapport og analyseresultater fra alle studier. Dersom petrografiske tynnslip, mikropaleontologiske eller palynologiske preparater har blitt produsert som del av studiene, skal et sett av slike oversendes Sokkeldirektoratet. Dersom det lages digitale kopier av tynnslipene eller preparatene ved bruk av en mikroskopskanner, skal et digitalt eksemplar sendes Sokkeldirektoratet.
 
-> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021), [23 des 2022 nr. 2504](forskrift/2022-12-23-2504) (i kraft 1 jan 2023), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027, tidligere § 37).
 
 ## Kapittel 5. Alminnelige bestemmelser
 
-### § 38. Tilsynsmyndighet og enkeltvedtak
+### § 39. Tilsynsmyndighet og enkeltvedtak
 
 Sokkeldirektoratet fører tilsyn med at bestemmelsene som er gitt i denne forskrift eller vedtak som er fattet i medhold av den, blir overholdt.
 
 Sokkeldirektoratet kan fatte nødvendige enkeltvedtak for å gjennomføre bestemmelsene i denne forskriften.
 
-> Endret ved [forskrifter 16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 37), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 37), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027, tidligere § 38).
 
-### § 39. Dispensasjon
+### § 40. Dispensasjon
 
 Sokkeldirektoratet kan i særlige tilfeller dispensere fra bestemmelsene i denne forskriften.
 
-> Endret ved [forskrifter 16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 38), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 38), [19 des 2023 nr. 2181](forskrift/2023-12-19-2181) (i kraft 1 jan 2024), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027, tidligere § 39).
 
-### § 40. Ikrafttredelse mv.
+### § 41. Ikrafttredelse mv.
 
 Denne forskrift trer i kraft 1. januar 2018. Fra samme tid oppheves [forskrift 18. juni 2001 nr. 749 for ressursforvaltning i petroleumsvirksomheten](forskrift/2001-06-18-749).
 
-> Endret ved [forskrift 16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 39). **Endres** ved forskrift [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2020 nr. 2948](forskrift/2020-12-16-2948) (i kraft 1 jan 2021, tidligere § 39), [18 des 2026 nr. 3139](forskrift/2026-12-18-3139) (i kraft 1 jan 2027, tidligere § 40).
