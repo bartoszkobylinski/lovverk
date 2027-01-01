@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Landbruks- og matdepartementet"
 date_in_force: "2010-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-01-05"
-xml_hash: "ca3b425218d054c73219358f49104be7c0b3b94b4d1bb56b7424b2dffcfc226b"
+xml_hash: "1c2e2947babd7e752ea47b2aca6dc8ebaa6bf8329e19eb2977a94b49d9335f7e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -129,39 +129,45 @@ Forskriften trer i kraft 1. januar 2010. Fra samme tidspunkt gjøres følgende e
 
 | *Jordbruksråvarer* | *Råvarenr.* | *Råvarenavn* | *PNS-sats (kr/kg)* |
 | --- | --- | --- | --- |
-| *Melk* | 1100 | Helmelk flytende | 4,70 |
-|  | 1200 | Skummet melk flytende | 4,70 |
-|  | 1300 | Yoghurt | 8,40 |
-|  | 1500 | Kondensert melk fet | 4,70 |
-|  | 1550 | Kondensert melk mager | 6,10 |
-|  | 1599 | Helmelkpulver 20–42 % | 1,00 |
+| *Melk* | 1100 | Helmelk flytende | 2,90 |
+|  | 1101 | Helmelk flytende til iskrem | 0,00 |
+|  | 1200 | Skummet melk flytende | 1,90 |
+|  | 1201 | Skummet melk flytende til iskrem | 0,00 |
+|  | 1300 | Yoghurt | 8,20 |
+|  | 1301 | Yoghurt til iskrem | 0,00 |
+|  | 1500 | Kondensert melk fet | 16,20 |
+|  | 1501 | Kondensert melk fet til iskrem | 0,00 |
+|  | 1550 | Kondensert melk mager | 0,00 |
+|  | 1551 | Kondensert melk mager til iskrem | 0,00 |
+|  | 1599 | Helmelkpulver 20–42 % | 2,30 |
 |  | 1601 | HMP 28 % til iskrem | 0,00 |
 |  | 1651 | Melkepulver 20 % til iskrem | 0,00 |
-|  | 1700 | Skummetmelkpulver | 25,70 |
+|  | 1700 | Skummetmelkpulver | 12,70 |
 |  | 1701 | SMP til iskrem | 0,00 |
-|  | 1750 | Yoghurtpulver | 23,30 |
-|  | 2100 | Fløte | 6,40 |
+|  | 1750 | Yoghurtpulver | 0,00 |
+|  | 2100 | Fløte | 7,70 |
 |  | 2101 | Fløte til iskrem | 0,00 |
-|  | 2300 | Rømme | 8,80 |
-|  | 3200 | Mysepulver | 7,40 |
+|  | 2102 | Fløte til iskremblanding | 3,20 |
+|  | 2300 | Rømme | 12,30 |
+|  | 3200 | Mysepulver | 0,70 |
 |  | 3201 | Mysepulver til iskrem | 0,00 |
-|  | 5100 | Smør[^1] | 0,00 |
+|  | 5100 | Smør[^1] | 21,10 |
 |  | 5101 | Smør til iskrem | 0,00 |
-|  | 5300 | Smørolje[^2] | 0,00 |
-|  | 6100 | Ost[^3] | 21,20 |
-| *Egg* | 11100 | Heleggmasse | 0,00 |
-|  | 11200 | Heleggpulver | 19,70 |
+|  | 5300 | Smørolje[^2] | 12,60 |
+|  | 6100 | Ost[^3] | 34,80 |
+| *Egg* | 11100 | Heleggmasse | 10,00 |
+|  | 11200 | Heleggpulver | 52,00 |
 |  | 12100 | Eggeplomme konservert | 0,00 |
 |  | 12200 | Eggeplommepulver | 0,00 |
-| *Potet* | 30100 | Poteter | 0,00 |
-|  | 31200 | Flak og granulat av potet | 18,30 |
-|  | 32100 | Potetmel/potetstivelse | 5,40 |
-|  | 40200 | Våt glukose | 5,70 |
-| *Kjøtt* | 70750 | Svinekjøttsortering 23 % | 7,80 |
-|  | 71400 | Storfekjøttsortering 14 % | 0,00 |
+| *Potet* | 30100 | Poteter | 1,10 |
+|  | 31200 | Flak og granulat av potet | 25,80 |
+|  | 32100 | Potetmel/potetstivelse | 7,00 |
+|  | 40200 | Våt glukose | 6,20 |
+| *Kjøtt* | 70750 | Svinekjøttsortering 23 % | 24,00 |
+|  | 71400 | Storfekjøttsortering 14 % | 30,20 |
 |  | 73000 | Fårekjøttsortering 25 % | 0,00 |
-|  | 74000 | MUK-fjørfe[^4] | 4,10 |
-|  | 74200 | Fjørfe, annet enn MUK-fjørfe | 8,30 |
+|  | 74000 | MUK-fjørfe[^4] | 5,30 |
+|  | 74200 | Fjørfe, annet enn MUK-fjørfe | 9,90 |
 
 1 PNS gis kun til råvaren smør som benyttes i ferdigvarer tariffert på varenummer ex 19.01.9098 med varebetegnelse desserter, puddinger, vaniljesaus, vaniljekrem, rømmedressing, iskremblanding, produkter til bakeri, glutenfri diettmat og laktoseredusert diettmat.
 
@@ -171,7 +177,7 @@ Forskriften trer i kraft 1. januar 2010. Fra samme tidspunkt gjøres følgende e
 
 4 MUK-fjørfe: Maskinelt utbeinet kjøtt av fjørfe.
 
-> Endret ved forskrifter [8 des 2009 nr. 1483](forskrift/2009-12-08-1483) (i kraft 1 jan 2010), [12 nov 2010 nr. 1427](forskrift/2010-11-12-1427) (i kraft 1 jan 2011), [16 des 2011 nr. 1479](forskrift/2011-12-16-1479) (i kraft 1 jan 2012), [12 des 2012 nr. 1240](forskrift/2012-12-12-1240) (i kraft 1 jan 2013), [16 des 2013 nr. 1772](forskrift/2013-12-16-1772) (i kraft 1 jan 2014), [19 des 2014 nr. 1834](forskrift/2014-12-19-1834) (i kraft 1 jan 2015), [28 aug 2015 nr. 1013](forskrift/2015-08-28-1013) (i kraft 1 juli 2015), [21 des 2015 nr. 1806](forskrift/2015-12-21-1806) (i kraft 1 jan 2016), [21 des 2016 nr. 1887](forskrift/2016-12-21-1887) (i kraft 1 jan 2017), [21 des 2017 nr. 2399](forskrift/2017-12-21-2399) (i kraft 1 jan 2018), [19 des 2018 nr. 2268](forskrift/2018-12-19-2268) (i kraft 1 jan 2019), [20 des 2019 nr. 2081](forskrift/2019-12-20-2081) (i kraft 1 jan 2020), [30 jan 2020 nr. 96](forskrift/2020-01-30-96) (i kraft 1 jan 2020), [30 juni 2020 nr. 1452](forskrift/2020-06-30-1452) (i kraft 1 juli 2020), [15 des 2020 nr. 2789](forskrift/2020-12-15-2789) (i kraft 1 jan 2021), [22 des 2020 nr. 3171](forskrift/2020-12-22-3171) (i kraft 1 jan 2021), [21 des 2021 nr. 3783](forskrift/2021-12-21-3783) (i kraft 1 jan 2022), [20 des 2022 nr. 2427](forskrift/2022-12-20-2427) (i kraft 1 jan 2023), [30 juni 2023 nr. 1199](forskrift/2023-06-30-1199) (i kraft 1 juli 2023), [21 des 2023 nr. 2334](forskrift/2023-12-21-2334) (i kraft 1 jan 2024), [23 des 2024 nr. 3437](forskrift/2024-12-23-3437) (i kraft 1 jan 2025), [19 des 2025 nr. 2891](forskrift/2025-12-19-2891) (i kraft 1 jan 2026).
+> Endret ved forskrifter [8 des 2009 nr. 1483](forskrift/2009-12-08-1483) (i kraft 1 jan 2010), [12 nov 2010 nr. 1427](forskrift/2010-11-12-1427) (i kraft 1 jan 2011), [16 des 2011 nr. 1479](forskrift/2011-12-16-1479) (i kraft 1 jan 2012), [12 des 2012 nr. 1240](forskrift/2012-12-12-1240) (i kraft 1 jan 2013), [16 des 2013 nr. 1772](forskrift/2013-12-16-1772) (i kraft 1 jan 2014), [19 des 2014 nr. 1834](forskrift/2014-12-19-1834) (i kraft 1 jan 2015), [28 aug 2015 nr. 1013](forskrift/2015-08-28-1013) (i kraft 1 juli 2015), [21 des 2015 nr. 1806](forskrift/2015-12-21-1806) (i kraft 1 jan 2016), [21 des 2016 nr. 1887](forskrift/2016-12-21-1887) (i kraft 1 jan 2017), [21 des 2017 nr. 2399](forskrift/2017-12-21-2399) (i kraft 1 jan 2018), [19 des 2018 nr. 2268](forskrift/2018-12-19-2268) (i kraft 1 jan 2019), [20 des 2019 nr. 2081](forskrift/2019-12-20-2081) (i kraft 1 jan 2020), [30 jan 2020 nr. 96](forskrift/2020-01-30-96) (i kraft 1 jan 2020), [30 juni 2020 nr. 1452](forskrift/2020-06-30-1452) (i kraft 1 juli 2020), [15 des 2020 nr. 2789](forskrift/2020-12-15-2789) (i kraft 1 jan 2021), [22 des 2020 nr. 3171](forskrift/2020-12-22-3171) (i kraft 1 jan 2021), [21 des 2021 nr. 3783](forskrift/2021-12-21-3783) (i kraft 1 jan 2022), [20 des 2022 nr. 2427](forskrift/2022-12-20-2427) (i kraft 1 jan 2023), [30 juni 2023 nr. 1199](forskrift/2023-06-30-1199) (i kraft 1 juli 2023), [21 des 2023 nr. 2334](forskrift/2023-12-21-2334) (i kraft 1 jan 2024), [23 des 2024 nr. 3437](forskrift/2024-12-23-3437) (i kraft 1 jan 2025), [19 des 2025 nr. 2891](forskrift/2025-12-19-2891) (i kraft 1 jan 2026), [23 des 2026 nr. 3221](forskrift/2026-12-23-3221) (i kraft 1 jan 2027).
 
 ## Vedlegg 2: Ferdigvarer omfattet av forskriften
 
