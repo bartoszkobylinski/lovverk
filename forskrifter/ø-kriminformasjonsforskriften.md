@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "62992b1691a34cea725177536300402e0dd18dd9dcfa4e2e6bf7eb5df32c09bb"
+xml_hash: "f3aecdbe07f1ef2ede49fc36053a39838ee72e38576ded4d901cc83a7079be8e"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -116,70 +116,4 @@ Forskriften trer i kraft 1. januar 2027.
 
 ## § 6. Endringer i andre forskrifter
 
-Det gjøres følgende endringer i [forskrift 17. juni 2022 nr. 1045 om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet](forskrift/2022-06-17-1045):
-
-[§ 3 første ledd første punktum](forskrift/2022-06-17-1045/§3/ledd/1/setning/1) skal lyde:
-
-For å løse oppgaver som er lagt til mottaker- eller avsenderorganet, og som gjelder å forebygge, avdekke, forhindre eller sanksjonere lovbrudd som kan gi dårligere arbeidsvilkår, krenke arbeidstakeres rettigheter, skade konkurransen i næringslivet eller medføre misbruk av skatte-, avgifts- eller velferdsordninger, kan følgende organer dele opplysninger med hverandre uten hinder av taushetsplikt etter [forvaltningsloven § 13](lov/1967-02-10/§13):
-
-1. Arbeids- og velferdsetaten
-2. Arbeidstilsynet
-3. Det lokale el-tilsyn
-4. Fiskeridirektoratet
-5. Fylkeskommuner eller kommuner som inngår i et etablert a-krimsamarbeid
-6. Kystvakten
-7. Mattilsynet
-8. Sjøfartsdirektoratet
-9. Statens vegvesen
-10. Utlendingsdirektoratet
-11. Politiet når de utfører forvaltningsoppgaver eller sivile gjøremål.
-
-[§ 3 andre ledd første punktum](forskrift/2022-06-17-1045/§3/ledd/2/setning/1) skal lyde:
-
-I konkrete saker om forebygging, avdekking, avverging eller sanksjonering av lovbrudd som nevnt i første ledd kan organene nevnt i første ledd første punktum også dele taushetsbelagte opplysninger med enheter og personer i andre fylkeskommuner eller kommuner som er berørt av sakene.
-
-[§ 3 tredje ledd](forskrift/2022-06-17-1045/§3/ledd/3) skal lyde:
-
-Opplysninger kan likevel ikke deles etter første eller andre ledd dersom delingen vil utgjøre et uforholdsmessig inngrep overfor den opplysningene gjelder.
-
-[§ 5 første ledd](forskrift/2022-06-17-1045/§5/ledd/1) skal lyde:
-
-Organene nevnt i [§ 3 første ledd](forskrift/2022-06-17-1045/§3/ledd/1) kan sammenstille personopplysninger som er delt for å løse oppgaver som nevnt i [§ 3 første ledd](forskrift/2022-06-17-1045/§3/ledd/1), for å
-
-1. avdekke relevant informasjon om lovbrudd som nevnt i [§ 3 første ledd](forskrift/2022-06-17-1045/§3/ledd/1)
-2. utarbeide analyser og rapporter om aktører, miljøer, utviklingstrekk og aktiviteter knyttet til lovbrudd som nevnt i [§ 3 første ledd](forskrift/2022-06-17-1045/§3/ledd/1), eller
-3. utarbeide evalueringer og beslutningsgrunnlag for styring, prioriteringer, valg av kontrollobjekter og bruk av virkemidler.
-
-[§ 5 andre ledd](forskrift/2022-06-17-1045/§5/ledd/2) skal lyde:
-
-Opplysninger kan likevel ikke sammenstilles etter første ledd dersom sammenstillingen vil utgjøre et uforholdsmessig inngrep overfor den opplysningene gjelder.
-
-Nåværende andre ledd blir nytt tredje ledd.
-
-[§ 6](forskrift/2022-06-17-1045/§6) skal lyde:
-
-For å løse oppgaver som nevnt i [§ 3 første ledd](forskrift/2022-06-17-1045/§3/ledd/1), kan blant annet opplysninger om følgende forhold behandles:
-
-1. navn og eventuelle alias
-2. adresse, kjønn, sivil status, fødested og fødselsnummer
-3. statsborgerskap, oppholdsgrunnlag og -status
-4. utlendingsidentifikasjon, identifikasjonsnummer og -kort, misbrukt eller fiktiv identitet
-5. andre folkeregistrerte opplysninger
-6. signalement og bilde
-7. elektronisk kontaktinformasjon og elektroniske profiler på Internett
-8. utdanning, kvalifikasjoner, lisenser, godkjenninger, sertifikater mv.
-9. ansettelsesforhold, yrker og verv
-10. oppdrag, kontrakter og avtaleforhold
-11. tilknytning til virksomheter eller personer som bistår den registrerte eller utsetter vedkommende for arbeidslivskriminalitet og kontaktpersoner
-12. at noen har blitt eller kan bli utsatt for arbeidslivskriminalitet
-13. personer som gir opplysninger om arbeidslivskriminalitet
-14. bevegelsesmønstre og grensepasseringer, inn- og utreise og opphold til inn- og utland, herunder om registrering, identitet, internatopphold, utvisning og grensekontroll
-15. formuesgoder, herunder fast eiendom og tilknyttede eierforhold, rettigheter og løsøre
-16. motorvogn eller annet transportmiddel, identifikasjonsnummer, historikk, bruk og eierforhold
-17. virksomhetsidentifikasjon, herunder navn og organisasjonsnummer
-18. eierskap, formelle og uformelle roller, tilknytninger til andre fysiske eller juridiske personer eller formuesmasse, herunder utenlandsk trust eller tilsvarende juridisk arrangement, overdragelse og omstrukturering
-19. transaksjoner og betalingsopplysninger, bankkonti, finansielle instrumenter, elektroniske valuta og -penger, andre typer finanskonti og kontodisponent
-20. budsjett- og regnskap, inntekt og formue, skattefastsetting og -beregning, rapporteringspliktig eller innrapportert skatt, gebyr eller avgift og innkreving
-21. stønader, ytelser, trygder, pensjon, arbeidsmarkedstiltak, ytelser etter [forsikringsavtaleloven](lov/1989-06-16-69) og andre subsidie- tilskudds- og støtteordninger, lønns- og trekkoppgaver, refusjoner, og opplysninger om forhold som ligger til grunn for disse
-22. konkurs- og bobehandling
-23. tidligere kontroller og ilagte administrative sanksjoner
+Det gjøres følgende endringer i [forskrift 17. juni 2022 nr. 1045 om deling av taushetsbelagte opplysninger og behandling av personopplysninger m.m. i det tverretatlige samarbeidet mot arbeidslivskriminalitet](forskrift/2022-06-17-1045): – – –
