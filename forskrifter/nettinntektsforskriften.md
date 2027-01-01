@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Energidepartementet"
 date_in_force: "2025-02-01"
-last_change_in_force: "2026-09-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "464be2709f1649da293fe25f969929cbbfd35ba848ed0588b64e34ee764bbefb"
+xml_hash: "3d5b1c7b61b9cb5615a7fdd95e4ab9406da9a9f8c1470e6ee5e8ac979f054ceb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -207,15 +207,23 @@ Reguleringsmyndigheten for energi kan etter søknad eller på eget tiltak i sær
 
 Årlig inntektsramme skal kvalitetsjusteres som følge av avbruddskostnader for tilknyttede sluttbrukere. Dette gjelder avbruddskostnader for avbrudd som skyldes feil eller planlagte utkoblinger i høyspenningsanlegg eller feil i fordelingstransformator, avbrudd hvor feil i lavspenningsanlegg medfører utkobling i høyspenningsanlegg samt avbrudd ved samtidig, manuell utkobling av alle lavspenningskurser på samme fordelingstransformator, rapportert i henhold til [forskrift 30. november 2004 nr. 1557 om leveringskvalitet i kraftsystemet](forskrift/2004-11-30-1557).
 
-Nettselskapenes totale avbruddskostnader fremkommer ved å summere kostnadene for alle avbrudd innenfor året. Kostnad for ett enkelt avbrudd fremkommer av [§ 4-2](forskrift/2025-01-14-50/§4-2).
+Nettselskapenes totale avbruddskostnader fremkommer ved å summere kostnadene for alle avbrudd innenfor året. Kostnad for ett enkelt avbrudd fremkommer av [§ 4-2](forskrift/2004-11-30-1557/§4-2).
 
 Avbruddskostnader som følge av systemvernutløsning som kompenseres økonomisk etter vedtak av systemansvarlig, jf. [forskrift 7. mai 2002 nr. 448 om systemansvaret i kraftsystemet](forskrift/2002-05-07-448), inngår ikke i KILE-ordningen.
 
 Avbruddskostnader som følge av rasjonering, jf. [energiloven § 6-2](lov/1990-06-29-50/§6-2), inngår ikke i KILE-ordningen, men skal fremkomme i nettselskapets rapportering til Reguleringsmyndigheten for energi.
 
+Avbruddskostnader som følge av beredskapsøvelser på svartstart, separatdrift eller manuell styring når driftskontrollsystemet er helt eller delvis utilgjengelig, inngår ikke i KILE-ordningen dersom
+
+1. øvelsen er koordinert med systemansvarlig,
+2. sluttbrukere som med rimelighet kan forventes å bli berørt av avbrudd, er varslet på forhånd, og
+3. nettselskapet kan dokumentere øvelsen og oppfyllelsen av kriteriene i bokstav a), b) og c).
+
+Avbruddskostnadene skal likevel fremkomme i nettselskapets rapportering til Reguleringsmyndigheten for energi.
+
 Hvem som er ansvarlig og berørt konsesjonær ved avbrutt effekt, ikke levert energi og KILE er definert i [forskrift 30. november 2004 nr. 1557 om leveringskvalitet i kraftsystemet § 2A-3](forskrift/2004-11-30-1557/§2A-3).
 
-> **Endres** ved forskrift [11 des 2026 nr. 2791](forskrift/2026-12-11-2791) (i kraft 1 jan 2027).
+> Endret ved forskrift [11 des 2026 nr. 2791](forskrift/2026-12-11-2791) (i kraft 1 jan 2027).
 
 ### § 4-2. Avbruddskostnader
 
