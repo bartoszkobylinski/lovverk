@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2012-01-01"
-last_change_in_force: "2025-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2025-01-09"
-xml_hash: "8965ddb29ad36d504b3026d6b51773abf703833b48dd0e61713d67e3b6b80341"
+xml_hash: "873d0a593f8a8fccb75b311257e1195b305e2b41f1f2079df1724dfd473e3974"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32009L0065"
@@ -382,7 +382,7 @@ Forordning [(EU) 2019/1156](eu/32019r1156) om grensekryssende distribusjon av fo
 
 (2) Departementet kan i forskrift gi nærmere regler om hva vedtekter skal inneholde når et verdipapirfond plasserer midler i derivater.
 
-### § 4-5. Lik rett i fondet – andelsklasser
+### § 4-5. Lik rett i fondet
 
 (1) Hver andel i et verdipapirfond gir lik rett i fondet.
 
@@ -390,9 +390,11 @@ Forordning [(EU) 2019/1156](eu/32019r1156) om grensekryssende distribusjon av fo
 
 (3) Dersom et verdipapirfond har andelsklasser, skal ikke andelseiere i én andelsklasse tilgodeses på bekostning av andelseiere i en annen andelsklasse. Kostnader som utelukkende kan henføres til én andelsklasse, skal ikke belastes andelseiere i en annen andelsklasse.
 
-(4) Dersom et verdipapirfond har andelsklasser, skal andelseiere i samme andelsklasse likebehandles. Andeler i samme andelsklasse gir lik rett i fondet
+(4) Dersom et verdipapirfond har andelsklasser, skal andelseiere i samme andelsklasse likebehandles. Andeler i samme andelsklasse gir lik rett i fondet.
 
-> **Endres** ved lov [18 des 2026 nr. 80](lov/2026-12-18-80) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2977](forskrift/2026-12-18-2977)).
+(5) Bestemmelsene i første og fjerde ledd er ikke til hinder for at et forvaltningsselskap kan inngå individuelt forhandlede avtaler om inntektsdeling. Departementet kan gi nærmere regler om krav til inntektsdelingsavtaler i forskrift.
+
+> Endret ved lov [18 des 2026 nr. 80](lov/2026-12-18-80) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2977](forskrift/2026-12-18-2977)).
 
 ### § 4-6. Kostnader
 
@@ -1288,7 +1290,7 @@ Departementet kan i forskrift gi regler om bruk av teknikker for porteføljeforv
 
 ### § 11-5. Tilbakekall og bortfall av tillatelse
 
-(1) Forvaltningsselskapets tillatelse til å drive virksomhet faller bort hvis forvaltningsselskapet kommer under konkurs- eller offentlig akkordforhandling.
+(1) Forvaltningsselskapets tillatelse til å drive virksomhet faller bort hvis forvaltningsselskapet kommer under konkurs- eller rekonstruksjonsforhandling.
 
 (2) Finanstilsynet kan helt eller delvis kalle tilbake tillatelsen dersom forvaltningsselskapet:
 
@@ -1303,7 +1305,7 @@ Departementet kan i forskrift gi regler om bruk av teknikker for porteføljeforv
 
 (4) Dersom tillatelsen til et forvaltningsselskap som driver virksomhet i en annen EØS-stat bortfaller eller blir kalt tilbake, skal tilsynsmyndighetene i vertsstaten underrettes.
 
-> Endret ved lov [20 des 2024 nr. 93](lov/2024-12-20-93) (i kraft 1 jan 2025 iflg. [res. 20 des 2024 nr. 3303](forskrift/2024-12-20-3303)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [20 des 2024 nr. 93](lov/2024-12-20-93) (i kraft 1 jan 2025 iflg. [res. 20 des 2024 nr. 3303](forskrift/2024-12-20-3303)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 11-5 a. Oppnevning av administrator
 
@@ -1336,7 +1338,7 @@ Departementet kan i forskrift gi regler om bruk av teknikker for porteføljeforv
 
 (4) Fysiske personer kan bare ilegges overtredelsesgebyr for forsettlige eller uaktsomme overtredelser.
 
-(5) Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, har begått en overtredelse som nevnt i første eller andre ledd.
+(5) Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, forsettlig eller uaktsomt har begått en overtredelse som nevnt i første eller annet ledd.
 
 (6) For foretak kan det fastsettes overtredelsesgebyr på inntil 42 millioner kroner, eller inntil 10 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap. For et morforetak eller et datterforetak av et morforetak som skal utarbeide konsernregnskap etter direktiv [2013/34/EU](eu/32013l0034), er det den totale årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver etter siste tilgjengelige konsoliderte årsregnskap godkjent av ledelsen i det overordnede morforetaket, som skal regnes som samlet årsomsetning etter første punktum.
 
@@ -1348,7 +1350,7 @@ Departementet kan i forskrift gi regler om bruk av teknikker for porteføljeforv
 
 (10) Departementet kan fastsette forskrift om renter ved forsinket betaling av overtredelsesgebyr.
 
-> Tilføyd ved lov [16 des 2016 nr. 90](lov/2016-12-16-90) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2043](forskrift/2017-12-15-2043)), endret ved lover [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), unntatt første ledd nr. 2), [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), gjelder første ledd nr. 2), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](forskrift/2024-06-25-1214)), [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](forskrift/2024-08-09-1913), gjelder første ledd nr. 3). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
+> Tilføyd ved lov [16 des 2016 nr. 90](lov/2016-12-16-90) (ikr. 1 jan 2018 iflg. [res. 15 des 2017 nr. 2043](forskrift/2017-12-15-2043)), endret ved lover [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 jan 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), unntatt første ledd nr. 2), [18 juni 2021 nr. 101](lov/2021-06-18-101) (i kraft 1 feb 2023 iflg. [res. 16 des 2022 nr. 2265](forskrift/2022-12-16-2265), gjelder første ledd nr. 2), [25 juni 2024 nr. 60](lov/2024-06-25-60) (i kraft 1 aug 2024 iflg. res. [25. juni 2024 nr. 1214](forskrift/2024-06-25-1214)), [22 juni 2022 nr. 79](lov/2022-06-22-79) (i kraft 1 okt 2024 iflg. [res. 9 aug 2024 nr. 1913](forskrift/2024-08-09-1913), gjelder første ledd nr. 3), [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 11-6 a. Momenter ved ileggelse av overtredelsesgebyr
 
