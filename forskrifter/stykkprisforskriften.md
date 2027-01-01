@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2006-01-01"
-last_change_in_force: "2025-10-15"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-07-04"
-xml_hash: "01480690a64faabdfdc376f62cd29cfdf2736f20e6ebb038077499f84f856ce6"
+xml_hash: "f959dbb0d0a8d64410ac7200496c9d9e8d46a499ac4e5a05932b74afbe7fe72a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-09T17:42:05.674472+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -56,34 +56,37 @@ Forsinkelser/ventetid/pauser som er av slik varighet at det ikke med rimelighet 
 
 ### § 5. Stykkpris i fritt rettsrådssaker
 
-Bistand i saker som nevnt i annet og tredje ledd som ikke overstiger 2 timer, betales med 1,5 ganger den offentlige salærsats.
+Bistand i saker som nevnt i annet, tredje og fjerde ledd som ikke overstiger 2 timer, betales med 1,5 ganger den offentlige salærsatsen.
 
 Bistand som overstiger 2 timer betales med:
 
-1. *Utlendingssaker og statsborgerskapssaker, jf. [rettshjelploven § 11](lov/1980-06-13-35/§11) første ledd nr. 1:*
+1. *Utlendingssaker og statsborgerskapssaker, jf. [rettshjelploven § 11 første ledd nr. 1](lov/1980-06-13-35/§11/ledd/1/nummer/1):*
 
    1. I sak om bortvisning, utvisning og tilbakekall av gitt tillatelse:
 
-      - 3 ganger den offentlige salærsats. I saker om utvisning hvor utlendingen har mindreårige barn som er bosatt i Norge og som er norske borgere eller har oppholdstillatelse eller oppholdsrett i Norge, gis det et tillegg med 3 ganger salærsatsen for hvert barn som blir berørt. Når forhåndsvarsel om utvisning gis samtidig med vedtak som fastsetter en utreisefrist, jf. [utlendingsforskriften § 14-5](forskrift/2009-10-15-1286/§14-5) femte ledd, gis det ikke fritt rettsråd.
-      - Ved klage gis et tillegg med 1 gang salærsatsen. Ved klage over vedtak om utvisning i saker der forhåndsvarsel om utvisning ble gitt samtidig med vedtak som fastsetter en utreisefrist, jf. [utlendingsforskriften § 14-5](forskrift/2009-10-15-1286/§14-5) femte ledd, gis det 4 ganger salærsatsen. Ved klage over vedtak om utvisning hvor utlendingen har mindreårige barn som er bosatt i Norge og som er norske borgere eller har oppholdstillatelse eller oppholdsrett i Norge, gis det et tillegg med 2 ganger salærsatsen for hvert barn som blir berørt.
-      - Ved personlig fremmøte i Utlendingsnemnda gis et tillegg med 5 ganger salærsatsen.
+      - 3 ganger den offentlige salærsats. I saker om utvisning hvor utlendingen har mindreårige barn som er bosatt i Norge og som er norske borgere eller har oppholdstillatelse eller oppholdsrett i Norge, gis det et tillegg med 3 ganger salærsatsen for hvert barn som blir berørt. Når forhåndsvarsel om utvisning gis samtidig med vedtak som fastsetter en utreisefrist, jf. [utlendingsforskriften § 14-5 femte ledd](forskrift/2009-10-15-1286/§14-5/ledd/5), gis det ikke fritt rettsråd.
+      - Ved klage gis 1 gang salærsatsen. Ved klage over vedtak om utvisning i saker der forhåndsvarsel om utvisning ble gitt samtidig med vedtak som fastsetter en utreisefrist, jf. [utlendingsforskriften § 14-5 femte ledd](forskrift/2009-10-15-1286/§14-5/ledd/5), gis det 4 ganger salærsatsen. Ved klage over vedtak om utvisning hvor utlendingen har mindreårige barn som er bosatt i Norge og som er norske borgere eller har oppholdstillatelse eller oppholdsrett i Norge, gis det et tillegg med 2 ganger salærsatsen for hvert barn som blir berørt.
+      - Ved personlig fremmøte i Utlendingsnemnda gis 5 ganger salærsatsen.
    2. Ved søknad om asyl fra enslig mindreårig asylsøker, i saker som kan berøre rikets sikkerhet, utenrikspolitiske forhold eller der eksklusjon fra flyktningstatus kan bli utfallet:
 
       - 3 ganger den offentlige salærsats.
-      - Ved klage gis et tillegg med 5 ganger salærsatsen.
-      - Ved personlig fremmøte i Utlendingsnemnda gis et tillegg med 5 ganger salærsatsen.
+      - Ved klage gis 5 ganger salærsatsen.
+      - Ved personlig fremmøte i Utlendingsnemnda gis 5 ganger salærsatsen.
    3. Utlending som klager over negativt vedtak på søknad om asyl:
 
       1. I ordinær asylsak: 5 ganger den offentlige salærsats.
-         Ved personlig fremmøte i Utlendingsnemnda gis et tillegg med 5 ganger salærsatsen.
+
+         Ved personlig fremmøte i Utlendingsnemnda gis 5 ganger salærsatsen.
       2. I asylsak som anses å være åpenbart grunnløs: 3 ganger den offentlige salærsats.
+
          Ved samtykke om utsatt iverksettelse gis et tillegg med 2 ganger salærsatsen.
-         Ved personlig fremmøte i Utlendingsnemnda gis et tillegg med 5 ganger salærsatsen.
+
+         Ved personlig fremmøte i Utlendingsnemnda gis 5 ganger salærsatsen.
       3. I asylsak som behandles etter Dublin III-forordningen og i 1. asyllandsaker: 2 ganger den offentlige salærsats.
 
          Ved samtykke om utsatt iverksettelse gis et tillegg med 3 ganger salærsatsen.
 
-         Ved personlig fremmøte i Utlendingsnemnda gis et tillegg med 5 ganger salærsatsen.
+         Ved personlig fremmøte i Utlendingsnemnda gis 5 ganger salærsatsen.
    4. Ved personlig fremmøte i stornemnd i Utlendingsnemnda, jf. [utlendingsforskriften § 16-4](forskrift/2009-10-15-1286/§16-4) og [§ 17-18 tredje ledd](forskrift/2009-10-15-1286/§17-18/ledd/3):
 
       - 10 ganger den offentlige salærsats. Dette gis som et tillegg dersom det også gis fritt rettsråd i forbindelse med fremsettelse av klage eller omgjøringsanmodning i saken.
@@ -135,11 +138,11 @@ Bistand som overstiger 2 timer betales med:
 12. *Klagesaker etter [konfliktrådsloven § 22e](lov/2014-06-20-49/§22e), jf. [rettshjelpsloven § 11 første ledd nr. 8](lov/1980-06-13-35/§11/ledd/1/nummer/8):*
 
     - 3 ganger den offentlige salærsats.
-13. *Saker etter [straffegjennomføringsloven](lov/2001-05-18-21), jf. [rettshjelpsloven § 11 første ledd nr. 9](lov/1980-06-13-35/§11/ledd/1/nummer/9) og [10](lov/1980-06-13-35/§10):*
+13. *Saker etter [straffegjennomføringsloven](lov/2001-05-18-21), jf. [rettshjelpsloven § 11 første ledd nr. 9](lov/1980-06-13-35/§11/ledd/1/nummer/9) og [10](lov/1980-06-13-35/§11/ledd/1/nummer/10):*
 
     - 3 ganger den offentlige salærsats ved vurdering av klage.
     - Ved klage gis et tillegg med 2 ganger satsen.
-    - Ved vurdering av klage eller klage over vedtak om forlengelse gis et tillegg med 3 ganger satsen.
+    - Ved vurdering av klage eller klage over vedtak om forlengelse gis 3 ganger satsen.
 
 Bistand i saker som ikke omfattes av annet ledd, men som likevel innvilges etter [rettshjelpsloven § 11](lov/1980-06-13-35/§11) første eller annet ledd, betales med en stykkpris på 7 ganger den offentlige salærsats.
 
@@ -147,7 +150,7 @@ Bistand i saker som innvilges etter [rettshjelpsloven § 11 fjerde ledd](lov/198
 
 Overstiger faktisk samlet timeforbruk i ett rettsråd det dobbelte av det timeforbruket som er grunnlag for stykkprissatsen, eller er det på et senere tidspunkt behov for ytterligere bistand i samme sak, gjelder [rettshjelpsforskriften § 15](forskrift/2025-09-26-1961/§15).
 
-> Endret ved forskrifter [21 des 2006 nr. 1592](forskrift/2006-12-21-1592) (i kraft 1 jan 2007), [20 des 2007 nr. 1677](forskrift/2007-12-20-1677) (i kraft 1 jan 2008), [1 juli 2008 nr. 773](forskrift/2008-07-01-773), [19 des 2014 nr. 1859](forskrift/2014-12-19-1859) (i kraft 1 jan 2015), [13 juni 2017 nr. 773](forskrift/2017-06-13-773) (i kraft 1 juli 2017), [3 des 2018 nr. 2071](forskrift/2018-12-03-2071) (i kraft 1 jan 2019, kommer til anvendelse på oppdrag påbegynt etter ikrafttredelsen), [12 mai 2021 nr. 1692](forskrift/2021-05-12-1692) (i kraft 1 juni 2021), [27 juni 2022 nr. 1196](forskrift/2022-06-27-1196) (i kraft 1 juli 2022), [23 aug 2022 nr. 1473](forskrift/2022-08-23-1473), [23 sep 2022 nr. 1636](forskrift/2022-09-23-1636) (i kraft 1 jan 2023), [21 mars 2023 nr. 364](forskrift/2023-03-21-364) (i kraft 1 april 2023), [27 juni 2024 nr. 1364](forskrift/2024-06-27-1364) (i kraft 1 sep 2024), [13 des 2024 nr. 3123](forskrift/2024-12-13-3123) (i kraft 1 jan 2025), [24 juni 2025 nr. 1199](forskrift/2025-06-24-1199) (i kraft 1 juli 2025), [26 sep 2025 nr. 1962](forskrift/2025-09-26-1962) (i kraft 15 okt 2025). **Endres** ved forskrift [7 des 2026 nr. 2679](forskrift/2026-12-07-2679) (i kraft 1 jan 2027).
+> Endret ved forskrifter [21 des 2006 nr. 1592](forskrift/2006-12-21-1592) (i kraft 1 jan 2007), [20 des 2007 nr. 1677](forskrift/2007-12-20-1677) (i kraft 1 jan 2008), [1 juli 2008 nr. 773](forskrift/2008-07-01-773), [19 des 2014 nr. 1859](forskrift/2014-12-19-1859) (i kraft 1 jan 2015), [13 juni 2017 nr. 773](forskrift/2017-06-13-773) (i kraft 1 juli 2017), [3 des 2018 nr. 2071](forskrift/2018-12-03-2071) (i kraft 1 jan 2019, kommer til anvendelse på oppdrag påbegynt etter ikrafttredelsen), [12 mai 2021 nr. 1692](forskrift/2021-05-12-1692) (i kraft 1 juni 2021), [27 juni 2022 nr. 1196](forskrift/2022-06-27-1196) (i kraft 1 juli 2022), [23 aug 2022 nr. 1473](forskrift/2022-08-23-1473), [23 sep 2022 nr. 1636](forskrift/2022-09-23-1636) (i kraft 1 jan 2023), [21 mars 2023 nr. 364](forskrift/2023-03-21-364) (i kraft 1 april 2023), [27 juni 2024 nr. 1364](forskrift/2024-06-27-1364) (i kraft 1 sep 2024), [13 des 2024 nr. 3123](forskrift/2024-12-13-3123) (i kraft 1 jan 2025), [24 juni 2025 nr. 1199](forskrift/2025-06-24-1199) (i kraft 1 juli 2025), [26 sep 2025 nr. 1962](forskrift/2025-09-26-1962) (i kraft 15 okt 2025), [7 des 2026 nr. 2679](forskrift/2026-12-07-2679) (i kraft 1 jan 2027).
 
 ### § 6. Stykkpris i fri sakførselssaker
 
