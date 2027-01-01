@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2007-08-01"
-last_change_in_force: "2026-10-27"
+last_change_in_force: "2027-01-01"
 last_updated: "2020-02-26"
-xml_hash: "cd9cea2456fae6666022cbeef425dbe67b5335c3625017a1eae1d8340525f2f2"
+xml_hash: "6dc937c7d081460cdcd63557f1450ab11ec2771e45be251edc424e6a610a0e27"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-29T10:43:20.895400+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -48,7 +48,7 @@ Forordning [(EF) nr. 561/2006](eu/32006r0561*) artikkel 8 nr. 6 gjelder ikke for
 
 ## § 4. Generelt om fartsskriver og fartsskriverkort
 
-Statens vegvesen utsteder fartsskriverkort. Søknad om fartsskriverkort framsettes på den måten som Statens vegvesen fastsetter.
+Statens vegvesen utsteder fartsskriverkort. Søknad om fartsskriverkort framsettes på den måten som Statens vegvesen fastsetter. Før personlige fartsskriverkort utstedes skal søker fremvise akseptabel legitimasjon, jf. [førerkortforskriften § 2-4](forskrift/2004-01-19-298/§2-4).
 
 Fartsskriverkort utstedt på grunnlag av uriktige opplysninger eller forfalskede dokumenter, skal inndras. Tilsvarende gjelder ved bruk av en annens fartsskriverkort, forfalsket fartsskriverkort eller annen urettmessig bruk. Fartsskriverkort som er inndratt etter urettmessig bruk, skal ikke utleveres igjen, men kan erstattes av nytt kort.
 
@@ -60,11 +60,11 @@ Fartsskriverkort som er meldt tapt eller stjålet og som gjenfinnes, skal ikke b
 
 Statens vegvesen fører register over utstedte, stjålne, tapte og defekte fartsskriverkort. Registeret benyttes av utstedende myndighet, jf. første ledd, og av kontrollmyndighetene, jf. [§ 10](forskrift/2007-07-02-877/§10).
 
-For utstedelse av fartsskriverkort betales ved oppmøte hos Statens vegvesen kr 400,– i gebyr. Gebyr ved bruk av selvbetjeningsløsninger for utstedelse av fartsskriverkort er kr 370,–.
+For utstedelse av fartsskriverkort betales ved oppmøte hos Statens vegvesen kr 410,– i gebyr. Gebyr ved bruk av selvbetjeningsløsninger for utstedelse av fartsskriverkort er kr 380,–.
 
 Periodisk inspeksjon av digital og analog fartsskriver installert i kjøretøy skal utføres minst én gang i løpet av to år (24 måneder) etter siste inspeksjon.
 
-> Endret ved [forskrifter 22 des 2010 nr. 1795](forskrift/2010-12-22-1795) (i kraft 1 jan 2011), [24 mai 2011 nr. 529](forskrift/2011-05-24-529), [20 des 2011 nr. 1410](forskrift/2011-12-20-1410) (i kraft 1 jan 2012), [19 des 2012 nr. 1347](forskrift/2012-12-19-1347) (i kraft 1 jan 2013), [13 des 2013 nr. 1508](forskrift/2013-12-13-1508) (i kraft 1 jan 2014), [10 des 2014 nr. 1556](forskrift/2014-12-10-1556) (i kraft 1 jan 2015), [21 des 2015 nr. 1815](forskrift/2015-12-21-1815) (i kraft 1 jan 2016), [22 des 2016 nr. 1836](forskrift/2016-12-22-1836) (i kraft 1 jan 2017), [18 des 2017 nr. 2149](forskrift/2017-12-18-2149) (i kraft 1 jan 2018), [26 sep 2018 nr. 1476](forskrift/2018-09-26-1476) (i kraft 1 okt 2018), [20 des 2018 nr. 2195](forskrift/2018-12-20-2195) (i kraft 1 jan 2019), [17 des 2019 nr. 1877](forskrift/2019-12-17-1877) (i kraft 1 jan 2020), [19 des 2019 nr. 2044](forskrift/2019-12-19-2044) (i kraft 1 jan 2020), [18 des 2020 nr. 3038](forskrift/2020-12-18-3038) (i kraft 1 jan 2021), [21 des 2021 nr. 3838](forskrift/2021-12-21-3838) (i kraft 1 jan 2022), [7 des 2022 nr. 2217](forskrift/2022-12-07-2217), [22 des 2022 nr. 2477](forskrift/2022-12-22-2477) (i kraft 1 jan 2023), [20 des 2023 nr. 2236](forskrift/2023-12-20-2236) (i kraft 1 jan 2024), [19 des 2024 nr. 3280](forskrift/2024-12-19-3280) (i kraft 1 jan 2025), [29 jan 2026 nr. 109](forskrift/2026-01-29-109) (i kraft 1 feb 2026), **Endres** ved forskrifter [2 okt 2026 nr. 1991](forskrift/2026-10-02-1991) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 22 des 2010 nr. 1795](forskrift/2010-12-22-1795) (i kraft 1 jan 2011), [24 mai 2011 nr. 529](forskrift/2011-05-24-529), [20 des 2011 nr. 1410](forskrift/2011-12-20-1410) (i kraft 1 jan 2012), [19 des 2012 nr. 1347](forskrift/2012-12-19-1347) (i kraft 1 jan 2013), [13 des 2013 nr. 1508](forskrift/2013-12-13-1508) (i kraft 1 jan 2014), [10 des 2014 nr. 1556](forskrift/2014-12-10-1556) (i kraft 1 jan 2015), [21 des 2015 nr. 1815](forskrift/2015-12-21-1815) (i kraft 1 jan 2016), [22 des 2016 nr. 1836](forskrift/2016-12-22-1836) (i kraft 1 jan 2017), [18 des 2017 nr. 2149](forskrift/2017-12-18-2149) (i kraft 1 jan 2018), [26 sep 2018 nr. 1476](forskrift/2018-09-26-1476) (i kraft 1 okt 2018), [20 des 2018 nr. 2195](forskrift/2018-12-20-2195) (i kraft 1 jan 2019), [17 des 2019 nr. 1877](forskrift/2019-12-17-1877) (i kraft 1 jan 2020), [19 des 2019 nr. 2044](forskrift/2019-12-19-2044) (i kraft 1 jan 2020), [18 des 2020 nr. 3038](forskrift/2020-12-18-3038) (i kraft 1 jan 2021), [21 des 2021 nr. 3838](forskrift/2021-12-21-3838) (i kraft 1 jan 2022), [7 des 2022 nr. 2217](forskrift/2022-12-07-2217), [22 des 2022 nr. 2477](forskrift/2022-12-22-2477) (i kraft 1 jan 2023), [20 des 2023 nr. 2236](forskrift/2023-12-20-2236) (i kraft 1 jan 2024), [19 des 2024 nr. 3280](forskrift/2024-12-19-3280) (i kraft 1 jan 2025), [29 jan 2026 nr. 109](forskrift/2026-01-29-109) (i kraft 1 feb 2026), [2 okt 2026 nr. 1991](forskrift/2026-10-02-1991) (i kraft 1 jan 2027), [21 des 2026 nr. 3100](forskrift/2026-12-21-3100) (i kraft 1 jan 2027).
 
 ## § 5. Sjåførkort
 
@@ -154,7 +154,7 @@ Når en sjåfør har overtrådt bestemmelsene på en slik måte at videre kjøri
 
 ## § 14. Straff
 
-Den som overtrer denne forskriften, herunder bestemmelser gjennomført i § 1, kan straffes etter [vegtrafikkloven § 31](lov/1965-06-18-4/§31), dersom forholdet ikke går inn under strengere straffebud. I stedet for straff kan det ilegges gebyr for overtredelser som omfattes av [forskrift 26. mars 2021 nr. 963 om gebyr for visse overtredelser av vegtrafikklovgivningen](forskrift/2021-03-26-963).
+Den som overtrer denne forskriften, herunder bestemmelser gjennomført i [§ 1](forskrift/2007-07-02-877/§1), kan straffes etter [vegtrafikkloven § 31](lov/1965-06-18-4/§31), dersom forholdet ikke går inn under strengere straffebud. I stedet for straff kan det ilegges gebyr for overtredelser som omfattes av [forskrift 26. mars 2021 nr. 963 om gebyr for visse overtredelser av vegtrafikklovgivningen](forskrift/2021-03-26-963).
 
 Overtredelse begått på fremmed stats territorium som oppdages i Norge, straffes her i riket, jf. [vegtrafikkloven § 32](lov/1965-06-18-4/§32) og forordning [(EF) nr. 561/2006](eu/32006r0561*) artikkel 19 nr. 2 første ledd.
 
