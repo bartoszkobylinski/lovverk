@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Kommunal- og distriktsdepartementet"
 date_in_force: "2005-08-15"
-last_change_in_force: "2024-11-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-08-05"
-xml_hash: "fbe7cbad508bb20520601fc6abea714f36b4f4fe67798d3f66f134cc1d503b71"
+xml_hash: "3de23b78d0f696ba81fd4935c2ed4001799327ede4b148defc39fabf84efcf18"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -58,7 +58,7 @@ I vedtektene kan det ikkje setjast vilkår for å vere andelseigar som tek omsyn
 
 (4) Departementet kan i forskrift gi føresegner om krav til meldingar og liknande mellom laget og andelseigarane.
 
-> Endra med lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 april 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
+> Endra ved lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 april 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
 
 ### § 1-6. Utarbeiding og oppbevaring av dokumentasjon
 
@@ -91,13 +91,13 @@ I vedtektene kan det ikkje setjast vilkår for å vere andelseigar som tek omsyn
 
 (2) Namnet på bustadbyggjelaget (føretaksnamnet) skal innehalde ordet bustadbyggjelag eller avkortinga BBL.
 
-> Endra med lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
+> Endra ved lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
 
 ### § 2-3. Minstekrav til stiftingsdokumentet elles
 
 Stiftingsdokumentet skal elles opplyse om namn eller føretaksnamn, adresse og fødsels- eller organisasjonsnummer for stiftarane, tida for innbetaling av andelane og eventuell innskotskapital etter [§ 3-1](lov/2003-06-06-38/§3-1) fjerde ledd om kven som skal vere første styre og første revisor i laget.
 
-> Endra med lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
+> Endra ved lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
 
 ### § 2-4. Føresegner om særskilde rettar
 
@@ -117,7 +117,7 @@ Stiftingsdokumentet skal elles opplyse om namn eller føretaksnamn, adresse og f
 
 Stiftarane skal datere og signere stiftingsdokumentet. Når alle stiftarane har signert stiftingsdokumentet, er andelane teikna og laget stifta. Stiftingsdokumentet kan opprettast på papir eller gjennom elektronisk løysing for stifting av bustadbyggjelag godkjend av Føretaksregisteret.
 
-> Endra med lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
+> Endra ved lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
 
 ### § 2-7. Betaling av andelane
 
@@ -139,7 +139,7 @@ Stiftarane skal datere og signere stiftingsdokumentet. Når alle stiftarane har 
 
 (4) Laget kan ikkje erverve rettar eller pådrage seg plikter før det er registrert.
 
-> Endra med lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
+> Endra ved lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
 
 ### § 2-9. Kravet på innskot
 
@@ -159,7 +159,7 @@ Lagets krav på andelsinnskot eller innskotskapital kan ikkje overdragast. Det k
 
 (5) Med unntak for tilbakebetaling som nemnt i fjerde ledd kan andelskapitalen berre setjast ned dersom det trengst for å dekkje tap som ikkje kan dekkjast på anna vis.
 
-> Endra med lov [21 des 2005 nr. 130](lov/2005-12-21-130).
+> Endra ved lov [21 des 2005 nr. 130](lov/2005-12-21-130).
 
 ### § 3-2. Årspengar
 
@@ -213,7 +213,7 @@ Laget skal alltid ha ein eigenkapital som er forsvarleg ut frå risikoen ved og 
 
 (3) For kvar andelseigar skal det opplysast om talet på andelar og nummer på andelane.
 
-> Endra med lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
+> Endra ved lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
 
 ### § 4-3. Melding om innføring i andelseigarboka
 
@@ -263,7 +263,7 @@ Generalforsamlinga har øvste myndet i laget.
 
 (3) Kvar andelseigar kan ta med ein rådgivar og kan gi talerett til rådgivaren.
 
-> Endra med lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
+> Endra ved lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
 
 ### § 5-3. Delegerte
 
@@ -293,7 +293,7 @@ Styreleiaren og dagleg leiar skal vere til stades på generalforsamlinga. Ved gy
 
 (4) Styret avgjer korleis generalforsamlinga skal gjennomførast. Generalforsamlinga skal gjennomførast som fysisk møte dersom minst ein tjuandedel av andelseigarane krev det. Styret kan setje ein frist for når eit krav om fysisk møte kan fremjast. Fristen kan tidlegast gå frå andelseigarane har blitt informerte om kva saker generalforsamlinga skal behandle, og må vere så lang at andelseigarane får rimeleg tid til å vurdere om dei skal fremje krav om fysisk møte. Dersom generalforsamlinga ikkje blir gjennomført som fysisk møte, må styret syte for ei forsvarleg gjennomføring og at det ligg føre system som sikrar at krava til generalforsamling i lova er oppfylte. Systema må sikre at deltakinga og røystinga kan kontrollerast på ein trygg måte, og det må brukast ein trygg metode for å stadfeste identiteten til deltakarane.
 
-> Endra med lover [10 apr 2019 nr. 13](lov/2019-04-10-13) (ikr. 1 jan 2020 iflg. [res. 10 apr 2019 nr. 474](forskrift/2019-04-10-474)), [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966), se endringsloven del IV for overgangsregel).
+> Endra ved lover [10 apr 2019 nr. 13](lov/2019-04-10-13) (ikr. 1 jan 2020 iflg. [res. 10 apr 2019 nr. 474](forskrift/2019-04-10-474)), [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966), se endringsloven del IV for overgangsregel).
 
 ### § 5-7. Ekstraordinær generalforsamling
 
@@ -303,7 +303,7 @@ Styreleiaren og dagleg leiar skal vere til stades på generalforsamlinga. Ved gy
 
 (3) Føresegna i [§ 5-6](lov/2003-06-06-38/§5-6) fjerde ledd gjeld tilsvarande for ekstraordinære generalforsamlingar.
 
-> Endra med lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
+> Endra ved lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
 
 ### III Innkalling til generalforsamlinga
 
@@ -339,7 +339,7 @@ Generalforsamlinga skal haldast i den kommunen der laget har forretningskontoret
 
 (2) Generalforsamlinga skal velje ein møteleiar, som ikkje treng vere andelseigar eller delegert. Vedtektene kan fastsetje kven som skal vere møteleiar.
 
-> Endra med lov [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endra med lov [26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endra ved lov [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endra med lov [26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 5-13. Liste over andelseigarar eller delegerte på møtet
 
@@ -383,7 +383,7 @@ Den som opnar møtet, skal før første røysting setje opp ei liste over dei an
 
 (3) Møteleiaren og minst ein annan person som generalforsamlinga skal velje mellom dei som er til stades, skal signere protokollen. Protokollen skal haldast tilgjengeleg for andelseigarane hos laget og skal takast forsvarleg vare på.
 
-> Endra med lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
+> Endra ved lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
 
 ### V Fleirtalskrav o.a.
 
@@ -548,7 +548,7 @@ Styret skal tilsetje ein dagleg leiar for laget.
 
 (2) Høyrer valet under generalforsamlinga, kan det vente til neste ordinære generalforsamling dersom styret framleis er vedtaksført.
 
-> Endra med lov [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338)) som endra med lov [5 apr 2013 nr. 12](lov/2013-04-05-12).
+> Endra ved lov [26 mars 2010 nr. 9](lov/2010-03-26-9) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 338](forskrift/2013-04-05-338), endring endra med lov [5 apr 2013 nr. 12](lov/2013-04-05-12)).
 
 ### § 6-8. Varemedlemmer og observatørar
 
@@ -606,11 +606,11 @@ Laget skal melde frå til styret i eit dotterselskap om tilhøve som kan ha noko
 
 ### § 6-16. Kravsmål om gjeldsforhandling eller konkurs
 
-(1) Kravsmål om gjeldsforhandling eller konkursbehandling for laget kan berre setjast fram av styret.
+(1) Kravsmål om rekonstruksjonsforhandling eller konkursbehandling for laget kan berre setjast fram av styret.
 
 (2) Det er styret som representerer laget som konkursskyldnar.
 
-> **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 6-17. Saksbehandlinga i styret
 
@@ -622,7 +622,7 @@ Laget skal melde frå til styret i eit dotterselskap om tilhøve som kan ha noko
 
 (4) Dagleg leiar har rett og plikt til å vere med på saksbehandlinga i styret og til å uttale seg, om ikkje anna er fastsett av styret i den enkelte saka.
 
-> Endra med lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
+> Endra ved lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
 
 ### § 6-18. Krav om styrebehandling o.a.
 
@@ -684,7 +684,7 @@ Styreleiaren skal syte for behandling av aktuelle saker som høyrer under styret
 
 (3) Protokollen skal signerast av styremedlemmene som har vore med på behandlinga i styret. Har styret minst fem medlemmer, og er vedtak gjort i møte, kan styret velje to til å signere. I så fall skal utskrift sendast til alle styremedlemmene med frist for merknader, som i tilfelle kan krevjast tekne inn i protokollen.
 
-> Endra med lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
+> Endra ved lov [26 mars 2021 nr. 16](lov/2021-03-26-16) (ikr. 1 apr 2021 iflg. [res. 26 mars 2021 nr. 966](forskrift/2021-03-26-966)).
 
 ### III Tilhøvet utetter
 
@@ -692,7 +692,7 @@ Styreleiaren skal syte for behandling av aktuelle saker som høyrer under styret
 
 Styret representerer firmaet utetter og teiknar føretaksnamnet.
 
-> Endra med lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
+> Endra ved lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
 
 ### § 6-28. Fullmakt til å teikne lagets føretaksnamn
 
@@ -702,7 +702,7 @@ Styret representerer firmaet utetter og teiknar føretaksnamnet.
 
 (3) Føresegnen om dagleg leiar i [§ 6-24](lov/2003-06-06-38/§6-24) gjeld tilsvarande for føretaksteiknar som ikkje er dagleg leiar eller medlem av styret.
 
-> Endra med lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
+> Endra ved lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
 
 ### § 6-29. Representasjon ved dagleg leiar
 
@@ -823,7 +823,7 @@ Andelseigarane i det overdragande laget skal førast inn i andelseigarboka i det
 
 (4) Dersom to eller fleire lag blir samanslegne ved at det blir stifta eit nytt lag, skal planen innehalde framlegg til stiftingsdokument for det overtakande laget. Reglane i [kapittel 2](lov/2003-06-06-38/kap2) gjeld tilsvarande så langt dei passar.
 
-> Endra med lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
+> Endra ved lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
 
 ### § 9-5. Vedlegg til planen
 
@@ -848,7 +848,7 @@ Seinast ein månad etter at samanslåinga er godkjend i laga, skal vedtaket sama
 
 Føretaksregisteret skal kunngjere vedtaka om samanslåing i Brønnøysundregistra sin elektroniske kunngjeringspublikasjon og varsle kreditorane i laga om at eventuelle motsegner mot samanslåinga må meldast til laget innan seks veker frå siste kunngjering.
 
-> Endra med lover [5 sep 2003 nr. 92](lov/2003-09-05-92) (ikr. 1 jan 2004 iflg. [res. 5 sep 2003 nr. 1119](forskrift/2003-09-05-1119)), [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
+> Endra ved lover [5 sep 2003 nr. 92](lov/2003-09-05-92) (ikr. 1 jan 2004 iflg. [res. 5 sep 2003 nr. 1119](forskrift/2003-09-05-1119)), [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
 
 ### § 9-10. Motsegn frå kreditor
 
@@ -872,7 +872,7 @@ Føretaksregisteret skal kunngjere vedtaka om samanslåing i Brønnøysundregist
 
 (2) Dersom det går fram av planen for samanslåing at det overtakande laget skal overta forvaltninga av eit overdragande lag så snart planen er godkjend av laga, skal det overtakande laget syte for at eignedelane og sakene i det overdragande laget blir haldne for seg til samanslåinga er gjennomført.
 
-(3) Det overtakande laget skal ta vare på rekneskapsmateriale frå det overdragande laget i samsvar med regnskapsloven § 2-7 i minst 10 år etter den endelege oppløysinga. Det same gjeld bøkene til laget. Registrerte rekneskapsopplysningar skal kunne bli gjengitt i samsvar med regnskapsloven § 2-2 i minst ti år etter den endelege oppløysinga.
+(3) Det overtakande laget skal ta vare på rekneskapsmateriale frå det overdragande laget i samsvar med [regnskapsloven § 2-7](lov/1998-07-17-56/§2-7) i minst 10 år etter den endelege oppløysinga. Det same gjeld bøkene til laget. Registrerte rekneskapsopplysningar skal kunne bli gjengitt i samsvar med [regnskapsloven § 2-2](lov/1998-07-17-56/§2-2) i minst ti år etter den endelege oppløysinga.
 
 ### § 9-13. Ugyldig samanslåing
 
@@ -886,7 +886,7 @@ Føretaksregisteret skal kunngjere vedtaka om samanslåing i Brønnøysundregist
 
 (5) Når vedtaket til generalforsamlinga blir kjent ugyldig, heftar laget solidarisk med dei andre laga som er med i samanslåinga, for skyldnader frå tida etter at samanslåinga skulle ha hatt verknad, og fram til kunngjeringa av dommen etter fjerde ledd.
 
-> Endra med lover [5 sep 2003 nr. 92](lov/2003-09-05-92) (ikr. 1 jan 2004 iflg. [res. 5 sep 2003 nr. 1119](forskrift/2003-09-05-1119)), [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
+> Endra ved lover [5 sep 2003 nr. 92](lov/2003-09-05-92) (ikr. 1 jan 2004 iflg. [res. 5 sep 2003 nr. 1119](forskrift/2003-09-05-1119)), [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
 
 ### § 9-14. Fusjon mellom bustadbyggjelag og heileigd dotterselskap
 
@@ -922,7 +922,7 @@ Vedtak om å oppløyse laget skal meldast til Føretaksregisteret straks vedtake
 
 (2) Alle kreditorar med kjend adresse skal så vidt mogleg varslast særleg av laget.
 
-> Endra med lover [5 sep 2003 nr. 92](lov/2003-09-05-92) (ikr. 1 jan 2004 iflg. [res. 5 sep 2003 nr. 1119](forskrift/2003-09-05-1119)), [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
+> Endra ved lover [5 sep 2003 nr. 92](lov/2003-09-05-92) (ikr. 1 jan 2004 iflg. [res. 5 sep 2003 nr. 1119](forskrift/2003-09-05-1119)), [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
 
 ### § 10-5. Stillinga for laget under avviklinga
 
@@ -932,7 +932,7 @@ Vedtak om å oppløyse laget skal meldast til Føretaksregisteret straks vedtake
 
 (3) Under avviklinga skal årsrekneskap avleggjast, reviderast og sendast til Rekneskapsregisteret etter same reglar som elles.
 
-> Endra med lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
+> Endra ved lov [6 juni 2003 nr. 38](lov/2003-06-06-38) (ikr. 1 mars 2004 iflg. [res. 5 sep 2003 nr. 1118](forskrift/2003-09-05-1118), sjå § 13-3 i lova her).
 
 ### § 10-6. Avviklingsbalanse o.a.
 
@@ -964,7 +964,7 @@ Eignedelane til laget skal gjerast om i pengar.
 
 (2) Føresegnene i [§§ 11-3](lov/2003-06-06-38/§11-3) til [11-5](lov/2003-06-06-38/§11-5) om skadebotansvar gjeld etter endeleg oppløysing òg.
 
-(3) Avviklingsstyret skal syte for at rekneskapsmateriale blir teke vare på i samsvar med regnskapsloven § 2-7 i minst ti år etter den endelege oppløysinga. Det same gjeld bøkene til laget. Registrerte rekneskapsopplysningar skal kunne bli gjengitt i samsvar med regnskapsloven § 2-2 i minst ti år etter den endelege oppløysinga.
+(3) Avviklingsstyret skal syte for at rekneskapsmateriale blir teke vare på i samsvar med [regnskapsloven § 2-7](lov/1998-07-17-56/§2-7) i minst ti år etter den endelege oppløysinga. Det same gjeld bøkene til laget. Registrerte rekneskapsopplysningar skal kunne bli gjengitt i samsvar med [regnskapsloven § 2-2](lov/1998-07-17-56/§2-2) i minst ti år etter den endelege oppløysinga.
 
 ### § 10-11. Etterutlodding
 
@@ -987,9 +987,9 @@ Det som måtte tilfalle laget av summar som er sette av etter [§ 10-9](lov/2003
 
 (2) Styret eller i tilfelle avviklingsstyret skal få høve til å uttale seg før avgjerda blir teken. Føretaksregisteret skal gi retten melding om at fristen etter første ledd nr. 1 er ute.
 
-(3) Har retten overteke avviklinga, skal avviklinga vidare skje etter reglane i [§ 10-17](lov/2003-06-06-38/§10-17). Orskurden har verknad som ein orskurd om konkursopning etter [konkursloven kapittel VIII](lov/1984-06-08-58/kapviii).
+(3) Har retten overteke avviklinga, skal avviklinga vidare skje etter reglane i [§ 10-17](lov/2003-06-06-38/§10-17). Orskurden har verknad som ein orskurd om konkursopning etter [konkursloven kapittel XI](lov/1984-06-08-58/kapxi).
 
-> **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 10-14. Oppløysing etter orskurd frå tingretten
 
@@ -1008,15 +1008,15 @@ Dersom ikkje generalforsamlinga vedtek oppløysing, skal tingretten ved orskurd 
 
 (3) Dersom det er tenleg, kan tingretten gi varsel etter føresegna her.
 
-> Endra med lover [5 sep 2003 nr. 92](lov/2003-09-05-92) (ikr. 1 jan 2004 iflg. [res. 5 sep 2003 nr. 1119](forskrift/2003-09-05-1119)), [24 juni 2011 nr. 33](lov/2011-06-24-33) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 647](forskrift/2011-06-24-647)), [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
+> Endra ved lover [5 sep 2003 nr. 92](lov/2003-09-05-92) (ikr. 1 jan 2004 iflg. [res. 5 sep 2003 nr. 1119](forskrift/2003-09-05-1119)), [24 juni 2011 nr. 33](lov/2011-06-24-33) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 647](forskrift/2011-06-24-647)), [14 juni 2013 nr. 41](lov/2013-06-14-41) (ikr. 1 juli 2013 iflg. [res. 14 juni 2013 nr. 638](forskrift/2013-06-14-638)).
 
 ### § 10-16. Orskurden frå tingretten
 
 (1) Er varsel til laget kunngjort etter [§ 10-15](lov/2003-06-06-38/§10-15) andre ledd, og laget ikkje har retta tilhøvet innan fristen i kunngjeringa, skal Føretaksregisteret eller Rekneskapsregisteret varsle tingretten om dette.
 
-(2) Retten skal utan vidare varsel ved orskurd vedta laget oppløyst etter [§ 10-14](lov/2003-06-06-38/§10-14), om ikkje vedtak om oppløysing alt er gjort av generalforsamlinga. Orskurden har verknad som orskurd om konkursopning etter [konkursloven kapittel VIII](lov/1984-06-08-58/kapviii).
+(2) Retten skal utan vidare varsel ved orskurd vedta laget oppløyst etter [§ 10-14](lov/2003-06-06-38/§10-14), om ikkje vedtak om oppløysing alt er gjort av generalforsamlinga. Orskurden har verknad som orskurd om konkursopning etter [konkursloven kapittel XI](lov/1984-06-08-58/kapxi).
 
-> Endra med lov [24 juni 2011 nr. 33](lov/2011-06-24-33) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 647](forskrift/2011-06-24-647)). **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lover [24 juni 2011 nr. 33](lov/2011-06-24-33) (ikr. 1 juli 2011 iflg. [res. 24 juni 2011 nr. 647](forskrift/2011-06-24-647)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 10-17. Avvikling av laget
 
@@ -1036,11 +1036,11 @@ Skadebotansvar etter [§ 11-1](lov/2003-06-06-38/§11-1) kan lempast etter [skad
 
 ### § 11-3. Vedtak om å fremje krav
 
-(1) Generalforsamlinga avgjer om laget skal fremje skadebotkrav etter [§ 11-1](lov/2003-06-06-38/§11-1). Er det opna gjeldsforhandling eller konkurs, gjeld føresegnene i konkursloven.
+(1) Generalforsamlinga avgjer om laget skal fremje skadebotkrav etter [§ 11-1](lov/2003-06-06-38/§11-1). Er det opna rekonstruksjonsforhandling eller konkurs, gjeld føresegnene i konkursloven.
 
 (2) Første ledd gjeld tilsvarande for inngåing av førehandsavtale mellom laget og nokon som er nemnd i [§ 11-1](lov/2003-06-06-38/§11-1), som regulerer eller avgrensar skadebotansvaret deira.
 
-> **Vert endra** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endra ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 11-4. Krav på vegner av laget
 
@@ -1064,7 +1064,7 @@ Andelseigarar, kreditorar eller andre som har lidt tap fordi laget er påført t
 
 Føresegnene i [§§ 11-4](lov/2003-06-06-38/§11-4) og [11-5](lov/2003-06-06-38/§11-5) gjeld tilsvarande for lagets krav på tilbakeføring etter [§ 3-5](lov/2003-06-06-38/§3-5) femte ledd og lagets krav på godtgjersle etter [§ 6-15](lov/2003-06-06-38/§6-15) tredje ledd.
 
-> Endra med lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570)).
+> Endra ved lov [18 juni 2021 nr. 122](lov/2021-06-18-122) (i kraft 1 juli 2022 iflg. [res. 8 april 2022 nr. 570](forskrift/2022-04-08-570)).
 
 ## Kapittel 12. Ymse føresegner
 
@@ -1074,7 +1074,7 @@ Føresegnene i [§§ 11-4](lov/2003-06-06-38/§11-4) og [11-5](lov/2003-06-06-38
 
 (2) Brot på teieplikta kan straffast med bøter. Medverknad blir ikkje straffa.
 
-> Endra med lov [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015).
+> Endra ved lov [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015).
 
 ### § 12-2. Saksbehandlinga i tingretten o.a.
 
@@ -1084,7 +1084,7 @@ Føresegnene i [§§ 11-4](lov/2003-06-06-38/§11-4) og [11-5](lov/2003-06-06-38
 
 (3) Anke etter andre ledd kan ikkje grunnast på at avgjerda er utenleg eller uheldig. Dette gjeld ikkje orskurd etter [§§ 5-24](lov/2003-06-06-38/§5-24) til [5-26](lov/2003-06-06-38/§5-26).
 
-> Endra med lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endra med lov [26 jan 2007 nr. 3](lov/2007-01-26-3), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200)) som endra med lov [18 des 2020 nr. 149](lov/2020-12-18-149).
+> Endra ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endra med lov [26 jan 2007 nr. 3](lov/2007-01-26-3)), [14 juni 2019 nr. 21](lov/2019-06-14-21) (ikr. 1 jan 2021 iflg. [res. 28 feb 2020 nr. 200](forskrift/2020-02-28-200), endring endra med lov [18 des 2020 nr. 149](lov/2020-12-18-149)).
 
 ### § 12-3. Fristrekning
 
