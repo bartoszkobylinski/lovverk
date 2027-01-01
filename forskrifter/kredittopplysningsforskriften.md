@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Barne- og familiedepartementet"
 date_in_force: "2022-07-01"
-last_change_in_force: null
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "676bad8149a8a827829e03051228b129c257baafd461426129cb397a8e0e34d9"
+xml_hash: "1f915c105bea4ca1725c8b68b5cd950e179da2719d850bd4b49b572b3a5069ca"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -52,7 +52,7 @@ Kredittopplysninger fra offentlig tilgjengelige kilder:
 4. rettskraftige dommer
 5. opplysninger om utleggstrekk, jf. [tvangsfullbyrdelsesloven § 7-21](lov/1992-06-26-86/§7-21), samt opplysninger om «intet til utlegg», jf. [tvangsfullbyrdelsesloven § 7-25](lov/1992-06-26-86/§7-25) og [§ 7-29](lov/1992-06-26-86/§7-29)
 6. registrert gjeldsordning, jf. [gjeldsordningsloven § 7-1](lov/1992-07-17-99/§7-1)
-7. konkurs- og akkordopplysninger
+7. opplysninger om konkurs, rekonstruksjonsforhandling og gjeldsforhandling etter [konkursloven](lov/1984-06-08-58)
 8. konkurskarantene
 9. næringsinteresser
 10. åpning av gjeldsforhandling, jf. [gjeldsordningsloven § 7-1](lov/1992-07-17-99/§7-1)
@@ -66,7 +66,7 @@ Kredittopplysninger fra kilder som ikke er offentlig tilgjengelige:
 3. frivillig registrering av sperre mot kredittvurdering
 4. kredittrating av enkeltpersonforetak.
 
-> **Endres** ved forskrift [13 nov 2026 nr. 2342](forskrift/2026-11-13-2342) (i kraft 1 jan 2027).
+> Endret ved forskrift [13 nov 2026 nr. 2342](forskrift/2026-11-13-2342) (i kraft 1 jan 2027).
 
 ## § 3. Opplysninger om juridiske personer som kan behandles i kredittopplysningsvirksomhet
 
@@ -89,7 +89,7 @@ Kredittopplysninger fra offentlig tilgjengelige kilder:
 2. frivillige heftelser i fast eiendom og løsøre
 3. skattefastsetting
 4. rettskraftige dommer
-5. konkurs- og akkordopplysninger
+5. opplysninger om konkurs, rekonstruksjonsforhandling og gjeldsforhandling etter [konkursloven](lov/1984-06-08-58)
 6. konkurskarantene
 7. årsoppgjør
 8. selskapskapital og innbetalingsforhold
@@ -110,7 +110,7 @@ Kredittopplysninger fra kilder som ikke er offentlig tilgjengelige:
 10. kredittvurderingen
 11. frivillig registrering av sperre mot kredittvurdering.
 
-> **Endres** ved forskrift [13 nov 2026 nr. 2342](forskrift/2026-11-13-2342) (i kraft 1 jan 2027).
+> Endret ved forskrift [13 nov 2026 nr. 2342](forskrift/2026-11-13-2342) (i kraft 1 jan 2027).
 
 ## § 4. Kilder opplysninger kan hentes fra
 
