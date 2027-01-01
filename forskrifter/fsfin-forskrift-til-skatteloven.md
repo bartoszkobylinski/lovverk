@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2000-01-01"
-last_change_in_force: "2026-12-21"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-08-03"
-xml_hash: "bb31df1b117249a170a5e1f8e505220cd4f7219eaeda3ff21b496085b164a046"
+xml_hash: "d41739e26d754ebd0ad1c684dc8a2b59be2087e253bb53293af508923d15576b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-27T10:59:41.645716+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -5735,9 +5735,9 @@ Søksmål til prøving av gyldigheten av vedtak om skatteavregningspris kan ikke
 
 (1) Med fastpriskontrakt menes bindende inngått avtale om levering av laks, ørret og regnbueørret med en varighet på minimum én måned.
 
-(2) Med slaktevolum menes kilogram sløyd fisk, omregnet etter [forskrift om særavgifter § 3-24-2](forskrift/2001-12-11-1451/§3-24-2).
+(2) Med slaktevolum menes kilogram sløyd fisk, omregnet etter [særavgiftsforskriften § 19-1-1](forskrift/2026-11-30-2613/§19-1-1).
 
-> Tilføyd ved forskrift [20 des 2023 nr. 2238](forskrift/2023-12-20-2238) (med virkning fra inntektsåret 2024). **Endres** ved forskrift [7 des 2026 nr. 2688](forskrift/2026-12-07-2688) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [20 des 2023 nr. 2238](forskrift/2023-12-20-2238) (med virkning fra inntektsåret 2024), endret ved forskrift [7 des 2026 nr. 2688](forskrift/2026-12-07-2688) (i kraft 1 jan 2027).
 
 ### § 19-7. Rentebestemmelse for skattlegging av havbruksvirksomhet
 
@@ -5749,45 +5749,509 @@ Den risikofrie renten ved fremføring av negativ grunnrenteinntekt, jf. [skattel
 
 > Tilføyd ved forskrift [20 des 2023 nr. 2238](forskrift/2023-12-20-2238) (med virkning fra inntektsåret 2024), endret ved forskrift [12 des 2025 nr. 2585](forskrift/2025-12-12-2585) (med virkning fra inntektsåret 2025).
 
-## Kapittel 20. Særregler om skattlegging av utenlandske arbeidstakere mv. (kildeskatteordning)
+## Kapittel 20. Særregler ved skattlegging av petroleumsvirksomhet
 
-> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrift [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere kapittel 19). **Endres** ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
 
-### § 20-1. Anvendelsesområde
+### Alminnelige bestemmelser
 
-> Endret ved forskrift [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-1).
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
 
-### § 20-1-1. Begrensninger i anvendelsesområdet
+### § 20-2. Definisjoner
 
-Personer som anses bosatt på Svalbard etter [skatteloven § 2-35 annet ledd bokstav a](lov/1999-03-26-14/§2-35/ledd/2/bokstav/a), omfattes ikke av særreglene om skattlegging av utenlandske arbeidstakere i [skatteloven kapittel 20](lov/1999-03-26-14/kap20).
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
 
-> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved [forskrifter 19 des 2019 nr. 2003](forskrift/2019-12-19-2003) (med virkning fra inntektsåret 2019), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-1-1).
+### § 20-2-1. Rørledning
 
-### § 20-3. Inntektstak
+(1) Som rørledning i [skatteloven kapittel 20](lov/1999-03-26-14/kap20) regnes anlegg for transport av petroleum fra produksjonsinnretning på den norske kontinentalsokkelen til land.
 
-> Endret ved forskrift [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-3).
+(2) Rørledning omfatter også mottaksanlegg på land, samt utskipningsanlegg i tilknytning til mottaksanlegget. Anlegg for videre bearbeiding av petroleum, herunder raffinering, anses ikke som en del av rørledningen.
 
-### § 20-3-1. Inntektstakets størrelse
+(3) Rørledningens avgrensing mot annet anlegg på land er den målestasjonen som petroleum passerer etter å ha gjennomgått rensing, stabilisering og midlertidig lagring.
 
-Har skattyter årlig brutto arbeidsinntekt, jf. [skatteloven § 20-1](lov/1999-03-26-14/§20-1), som overstiger trinn 3 i trinnskatten, skal skattlegging skje etter [skattelovens](lov/1999-03-26-14) alminnelige regler for hele inntekten.
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
 
-> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrift [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-3-1).
+### § 20-2-2. Rørsystem og anlegg mv.
 
-### § 20-5. Forholdet til bostedsregler
+(1) Rørsystem for å overføre petroleum mellom forskjellige produksjonsfelt på kontinentalsokkelen, regnes ikke med til det anlegg som omfattes av begrepet rørledning etter [§ 20-2-1](forskrift/1999-11-19-1158/§20-2-1).
 
-> Endret ved forskrift [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-5).
+(2) Rørledningens avgrensing mot annet anlegg på produksjonsfeltet er målestasjon som petroleum passerer før transport til land.
 
-### § 20-5-1. Inntektstak for kapitalinntekter
+(3) Anlegg eller innretning for pumping eller kompresjon som er nødvendig for transporten, regnes å høre til rørledningen.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-2-3. Avtaler inngått med fremmede stater
+
+Bestemmelsene i [§§ 20-2-1](forskrift/1999-11-19-1158/§20-2-1) og [20-2-2](forskrift/1999-11-19-1158/§20-2-2) får ingen virkning for forståelsen av avtaler inngått med fremmede stater.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-2-4. Vedtak
+
+Departementet kan i særlige tilfelle treffe vedtak om annen avgrensing enn nevnt i [§§ 20-2-1](forskrift/1999-11-19-1158/§20-2-1) og [20-2-2](forskrift/1999-11-19-1158/§20-2-2). Slikt vedtak skal treffes etter at eierne har hatt anledning til å uttale seg.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### Skatt på alminnelig inntekt i sokkeldistriktet
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-10. Normpris ved skattefastsettingen
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### A. Fastsetting av normpris
+
+Bestemmelser til utfylling mv. av skatteloven § 20-10 er fastsatt av Energidepartementet. Se [forskrift 18. desember 2026 nr. 3091 om fastsetting av normpriser](forskrift/2026-12-18-3091).
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### B. Bruk av normpris ved skattefastsettingen
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-10-1. Tidspunktet for skattleggingen
+
+Ved lasting eller lossing av skip på det leveringssted som normprisvedtaket forutsetter, anses petroleumen passert normprispunktet idet innlastingen eller utlossingen av hele skipslasten er fullført.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-10-2. For mye eller for lite uttatt petroleum
+
+(1) Drives produksjonen av flere produsenter i fellesskap, skal det kvantum den enkelte faktisk uttar, legges til grunn ved beregning av inntekt etter normpris.
+
+(2) Forpliktelser eller tilgodehavender som skyldes at dette kvantum avviker fra det den enkelte har dekket tilvirkningskostnadene for, skal fastsettes til tilvirkningskost.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-10-3. Regulering av normpris ved avvikende betalingsvilkår
+
+Er det for det enkelte salg innrømmet lengre kredittid enn den som er lagt til grunn ved normprisfastsettingen, skal den fastsatte normpris økes med en rente for hver overskytende dag. Renten fastsettes til (r + 0,5) dividert med 365, hvor r representerer renten for statskasseveksler med 12 måneders løpetid for vedkommende år. Det skal gjøres en tilsvarende reduksjon i normprisen når den faktiske kredittid er kortere, dog slik at innrømmet kredittid aldri regnes å være kortere enn 30 dager. Ved uttak til egen bruk og ved salg på vilkår om kontant betaling forholdes som om 30 dagers kredittid er innrømmet.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-10-4. Tillegg til normprisinntekten for kostnader som ikke er forutsatt fratrukket
+
+Andre fradragsførte kostnader enn de som skyldes avvikende betalingsvilkår, skal tillegges den skattepliktige inntekt når det ved normprisfastsettingen er lagt til grunn at de ikke skal være fradragsberettiget.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-10-5. Lagerbeholdning av petroleum
+
+(1) Med lagerbeholdning av petroleum forstås i § 20-10 petroleum som har passert normprispunktet, uten å være bokført som solgt eller uttatt til egen bruk.
+
+(2) Beholdning av petroleum som det fastsettes normpris for, kan settes til 0 ved skattefastsettingen for så vidt petroleumen ikke har passert normprispunktet. Annen petroleum kan verdsettes til 0 for så vidt den befinner seg i rørledning.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-12. Avskrivninger mv.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-12-1. Kostpris for rørledning og produksjonsinnretning
+
+(1) Til kostprisen for driftsmidler som nevnt i skatteloven § 20-12 første og annet ledd, regnes alle kostnader som påløper i forbindelse med utbygging av petroleumsfelt og rørledningsanlegg.
+
+(2) Rentekostnader vedrørende lån som er opptatt for å finansiere driftsmidler som nevnt i skatteloven § 20-12 første og annet ledd, og som er pådratt før driftsmidlene er tatt i ordinær bruk, kan regnes med i kostprisen med de begrensninger som følger av skatteloven § 20-12 tredje ledd.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### Fordeling av inntekt og fradrag mellom sokkeldistriktet og landdistriktet
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-22. Fordeling av netto finanskostnader mv. mellom alminnelig inntekt i sokkeldistriktet og landdistriktet
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-22-1. Driftsmidler som benyttes både i petroleumsvirksomhet og annen virksomhet
+
+Når et driftsmiddel benyttes dels i petroleumsvirksomhet og dels i annen virksomhet, skal sokkeldistriktet ved anvendelsen av skatteloven § 20-22 annet ledd tilordnes en skattemessig nedskrevet verdi for driftsmidlet basert på en fordelingsnøkkel som er egnet til å reflektere driftsmidlets bruk i henholdsvis petroleumsvirksomhet og annen virksomhet per 31. desember i inntektsåret.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-22-2. Rentebærende gjeld
+
+(1) Med rentebærende gjeld etter skatteloven § 20-22 første og annet ledd menes selskapets samlede gjeld som har gitt opphav til rentekostnader som inngår ved beregningen av netto finansposter etter nevnte bestemmelse. Som rentebærende gjeld regnes blant annet prosjektlån, selskapslån, kassekreditt mv. fra ekstern långiver og tilknyttet selskap. Som rentebærende gjeld regnes ikke leverandørgjeld, daglig kontantbalanse mellom operatør og rettighetshavere, skyldig vederlag og refusjoner ved overdragelse av utvinningstillatelser, utsatt og betalbar skatt, regnskapsmessige avsetninger til framtidige kostnader, erstatningskrav, bøter mv. Som rentebærende gjeld regnes heller ikke økonomiske forpliktelser som er blitt til gjeld, herunder misligholdte krav mv.
+
+(2) Gjennomsnittlig rentebærende gjeld gjennom inntektsåret fastsettes på grunnlag av daglige endringer i gjelden. Gjennomsnittlig rentebærende gjeld gjennom inntektsåret beregnes separat for gjeld i norske kroner og i de enkelte valutaer.
+
+(3) Gjennomsnittlig rentebærende gjeld i de enkelte valutaer regnes om til norske kroner etter en kurs som fastsettes til et veid gjennomsnitt av valutakursene som er benyttet ved omregning til norske kroner av årets rentekostnader og valutaposter knyttet til den rentebærende gjelden. Den veide gjennomsnittskursen fastsettes separat for de enkelte valutaer.
+
+(4) Summen av gjennomsnittlig rentebærende gjeld i norske kroner og gjennomsnittlig rentebærende gjeld i de enkelte valutaer omregnet til norske kroner, inngår som rentebærende gjeld etter skatteloven § 20-22 annet ledd.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-22-3. Omvurderingskontoer
+
+For langsiktig rentebærende gjeld som omfattes av skatteloven § 20-22 første og annet ledd skal det føres en separat omvurderingskonto etter reglene i [skatteloven § 14-5 femte ledd](lov/1999-03-26-14/§14-5/ledd/5), jf. denne forskriften [§ 14-5 C](forskrift/1999-11-19-1158/KAPITTEL_14-1-2-3). Øvrige langsiktige poster i fremmed valuta føres på en alminnelig omvurderingskonto som henføres til landdistriktet etter skatteloven § 20-22 sjette ledd. Ved urealisert tap på begge omvurderingskontoene kan kontoene settes lik tapet. Ved urealisert gevinst på begge omvurderingskontoene kan hver konto settes til null. Urealisert tap på en av kontoene kan føres til fradrag bare i den utstrekning tapet overstiger urealisert gevinst på den andre kontoen.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### Forskjellige bestemmelser
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40. Samtykke til skattevirkninger av overdragelse eller interesseoverføring mv.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### A. Overdragelse av tillatelse eller interesseoverføring
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-1. Anvendelsesområde
+
+(1) Ved overdragelse eller interesseoverføring som Energidepartementet gir samtykke til etter [petroleumsloven § 10-12 første ledd](lov/1996-11-29-72/§10-12/ledd/1), gir Finansdepartementet samtykke til de skattemessige virkningene av overdragelsen etter skatteloven § 20-40 og denne forskriften uten søknad og enkeltvedtak dersom:
+
+1. partenes avtale om overdragelse eller interesseoverføring er i samsvar med forskriftens bestemmelser for den aktuelle transaksjonstypen, og
+2. følgende dokumentasjon er sendt Finansdepartementet med kopi til Oljeskattekontoret:
+
+   1. en redegjørelse for de vesentlige elementene i transaksjonen
+   2. en redegjørelse for hvordan transaksjonen oppfyller kravene i den enkelte forskriftsbestemmelse
+   3. kopi av endelig, signert overdragelsesavtale.
+
+   Forskriften § 20-40 del A gjelder for transaksjon som nevnt i [§§ 20-40-3](forskrift/1999-11-19-1158/§20-40-3) til [20-40-9](forskrift/1999-11-19-1158/§20-40-9), og vilkårene fastsatt i den aktuelle bestemmelsen legges til grunn ved skattefastsettingen for de berørte selskaper.
+
+(2) Søknad om samtykke kan likevel ikke unnlates dersom ett eller flere av selskapene som er part i transaksjonen er stiftet på et senere tidspunkt enn effektiv dato.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-2. Definisjoner
+
+I § 20-40 del A har følgende uttrykk denne betydning:
+
+1. *Effektiv dato:* Datoen transaksjonen får skattemessig virkning.
+2. *Gjennomføringsdato:* Datoen transaksjonen faktisk gjennomføres.
+3. *Samtykkeår:* Året for samtykke etter [petroleumsloven § 10-12](lov/1996-11-29-72/§10-12).
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-3. Overdragelse av andel i utvinningstillatelse mot kontantvederlag
+
+Ved overdragelse av andel i utvinningstillatelse mot kontantvederlag gjelder følgende:
+
+1. Effektiv dato skal være 1. januar i samtykkeåret eller påfølgende år. Effektiv dato kan likevel settes til annen dato enn 1. januar dersom det ikke foreligger grunnlag for skattemessige avskrivninger og friinntekt knyttet til overdratt andel på effektiv dato.
+2. Vederlaget skal være et endelig fastsatt kontantvederlag, eventuelt inflasjonsjustert etter en offentlig tilgjengelig indeks. Ved vederlagsfrie overdragelser anses vederlaget fastsatt til kroner null.
+3. Vederlaget skal være ubetinget, med mindre betingelsen knytter seg til dato for oversendelse eller godkjennelse av plan for utbygging og drift av et funn som omfattes av overdratt utvinningstillatelse.
+4. Vederlaget skal ikke være skattepliktig inntekt for selger og ikke skattemessig fradragsberettiget kostnad for kjøper.
+5. Vederlag i utenlandsk valuta skal for skatteformål omregnes til norske kroner etter betalingsdagens markedskurs.
+6. Kjøper skal overta selgers eventuelle grunnlag for skattemessige avskrivninger og friinntekt knyttet til investeringer på overdratt andel foretatt før effektiv dato. Øvrige skatteposisjoner, som skattemessig underskudd til framføring eller gevinst- og tapskonto, skal beholdes av selger.
+7. Selgers eventuelle skattemessig fradragsførte avsetninger til framtidig nedstengning av felt som omfattes av overdragelsen, skal videreføres hos kjøper for avregning mot framtidige faktiske kostnader. Ved skattefastsettingen for inntektsåret for effektiv dato skal selger øke sin inntekt av petroleumsvirksomhet med et beløp tilsvarende skattemessig fradragsførte nedstengningsavsetninger og kjøper redusere sin inntekt av petroleumsvirksomhet tilsvarende.
+8. Refusjoner mellom partene for inntekter og kostnader knyttet til virksomhet i utvinningstillatelsen mellom effektiv dato og gjennomføringsdato skal behandles etter petroleumsskattelovgivningens alminnelige bestemmelser av den part inntekten endelig tilkommer eller av den part som endelig skal bære kostnaden.
+
+   Ved refusjon knyttet til salg av normprisregulert petroleum skal prisen på petroleum solgt av selger på vegne av kjøper settes til normpris i norske kroner. Ved skattefastsettingen for selger skal det ses bort fra en eventuell differanse mellom bokført salgsinntekt og refundert beløp. Ved skattefastsettingen for kjøper benyttes normpris i norske kroner.
+9. Renter som beregnes mellom partene i forbindelse med overdragelsen skal behandles som ordinære finanselementer.
+10. Øvrige elementer i transaksjonen skal behandles etter petroleumsskattelovgivningens alminnelige bestemmelser.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-4. Overdragelse av andel i utvinningstillatelse mot dekning av framtidige undersøkelseskostnader
+
+Ved overdragelse av andel i utvinningstillatelse mot at en part dekker framtidige undersøkelseskostnader for den annen part gjelder følgende:
+
+1. Vederlaget skal bestå i at en part dekker en endelig fastsatt andel av den annen parts undersøkelseskostnader knyttet til overdratt andel etter effektiv dato, eventuelt begrenset oppad til et endelig fastsatt beløp.
+2. Kostnadene skal være skattemessig fradragsberettigede for det selskapet som endelig dekker kostnadene, og behandles som undersøkelseskostnader etter petroleumsskattelovgivningens alminnelige bestemmelser.
+3. Et eventuelt tilleggsvederlag i kontanter skal behandles etter [§ 20-40-3](forskrift/1999-11-19-1158/§20-40-3) bokstav b til e.
+4. Bestemmelsene i [§ 20-40-3](forskrift/1999-11-19-1158/§20-40-3) bokstavene a og f til j gjelder tilsvarende.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-5. Overdragelse av andel i utvinningstillatelse mot at selger dekker framtidige avslutningskostnader for kjøper
+
+Ved overdragelse av andel i utvinningstillatelse mot at selger dekker framtidige avslutningskostnader for kjøper gjelder følgende:
+
+1. Vederlaget skal bestå i at selger dekker kjøpers kostnader til nedstengning og/eller fjerning av innretninger knyttet til overdratt andel etter effektiv dato, eventuelt begrenset oppad til et endelig fastsatt beløp.
+2. Kostnadene skal være skattemessig fradragsberettigede etter petroleumsskattelovgivningens alminnelige bestemmelser for det selskapet som endelig dekker kostnadene.
+3. Et eventuelt tilleggsvederlag i kontanter skal behandles etter [§ 20-40-3](forskrift/1999-11-19-1158/§20-40-3) bokstavene b til e.
+4. Bestemmelsene i [§ 20-40-3](forskrift/1999-11-19-1158/§20-40-3) bokstavene a og f til j gjelder tilsvarende.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-6. Bytte av andeler i utvinningstillatelser
+
+Ved bytte av andeler i utvinningstillatelser gjelder følgende:
+
+1. Bestemmelsene i [§ 20-40-3](forskrift/1999-11-19-1158/§20-40-3) bokstavene a og f til j gjelder tilsvarende.
+2. Et eventuelt tilleggsvederlag i kontanter skal behandles etter [§ 20-40-3](forskrift/1999-11-19-1158/§20-40-3) bokstavene b til e. Tilleggsvederlag i form av dekning av framtidige undersøkelseskostnader eller avslutningskostnader skal behandles etter henholdsvis [§ 20-40-4](forskrift/1999-11-19-1158/§20-40-4) og [§ 20-40-5](forskrift/1999-11-19-1158/§20-40-5).
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-7. Samlet overdragelse av petroleumsvirksomhet
+
+Ved samlet overdragelse av et selskaps petroleumsvirksomhet, gjelder følgende:
+
+1. Overtakende selskap skal overta skattemessige verdier og øvrige skatteposisjoner knyttet til den overførte virksomheten. For øvrig gjelder bestemmelsen i [§ 20-40-3](forskrift/1999-11-19-1158/§20-40-3) tilsvarende så langt den passer.
+2. Det overdragende selskap skal ikke drive petroleumsvirksomhet etter effektiv dato.
+3. Overdragelsen får ikke betydning for uavklarte skattespørsmål i det overdragende selskap før overdragelsen, og skattemyndighetenes endringsadgang for tidligere år påvirkes ikke. Det overtakende selskap trer fullt ut inn i det overdragende selskaps partsstilling, og hefter for alle skattekrav for inntektsår før overdragelsen.
+4. [Skatteloven § 13-3](lov/1999-03-26-14/§13-3) gjelder tilsvarende ved skattefastsettingen av alminnelig inntekt i sokkeldistriktet selv om det er gitt samtykke til transaksjonen etter denne paragrafen.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-8. Interesseoverføring i selskap som er rettighetshaver i utvinningstillatelse på kontinentalsokkelen, eller i selskap som er eier i slikt selskap
+
+(1) Gevinst ved realisasjon av aksjer i et selskap som er rettighetshaver i utvinningstillatelse på kontinentalsokkelen, og realisasjon av aksjer i et selskap som direkte eller indirekte eier aksjer i slikt selskap, behandles etter skattelovgivningens alminnelige bestemmelser.
+
+(2) Fusjon av selskap som er rettighetshaver i utvinningstillatelse på kontinentalsokkelen behandles etter skattelovgivningens alminnelige bestemmelser når fusjonen er skattefri etter [skatteloven § 11-2](lov/1999-03-26-14/§11-2). Fusjonen får ikke betydning for uavklarte skattespørsmål i det overdragende selskap før fusjonstidspunktet, og skattemyndighetenes endringsadgang for tidligere år påvirkes ikke. Det overtakende selskap trer fullt ut inn i det overdragende selskaps partsstilling, og hefter for alle skattekrav for inntektsår før fusjonen.
+
+(3) Ved fisjon av selskap som er rettighetshaver i utvinningstillatelse på kontinentalsokkelen, får bestemmelsene om fusjon i annet ledd anvendelse så langt de passer.
+
+(4) [Skatteloven § 13-3](lov/1999-03-26-14/§13-3) gjelder tilsvarende ved skattefastsettingen av alminnelig inntekt i sokkeldistriktet selv om det er gitt samtykke til transaksjonen etter denne paragrafen.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-9. Innlemming av transportanlegg i interessentskapet Gassled
+
+Ved transaksjoner som medfører at driftsmidlene i et gasstransportanlegg utenfor Gassled innlemmes i Gassled gjelder følgende:
+
+1. Vederlaget skal bestå i omfordeling av eierandelene i Gassled mellom rettighetshaverne i Gassled og rettighetshaverne i det innlemmede transportanlegget.
+2. Grunnlag for skattemessige avskrivninger og friinntekt knyttet til investeringer i det innlemmede transportanlegget beholdes av selskapene som har foretatt investeringene.
+3. Eventuelle gevinster eller tap som følge av transaksjonen skal ikke gis skattemessig virkning ved skattefastsettingen.
+4. Bestemmelsene i [§ 20-40-3](forskrift/1999-11-19-1158/§20-40-3) bokstavene h til j gjelder tilsvarende.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-10. Opplysningsplikt ved skattefastsettingen
+
+Selskapene skal for inntektsåret for effektiv dato og etterfølgende år der transaksjonen medfører oppgjør mellom partene, vedlegge sine skattemeldinger en oppstilling som viser elementene i oppgjøret. Oppstillingen skal være avstemt selskapene imellom, og skal være fordelt på balanseposter, inntekter, kostnader, renter og valutaelementer, samt vise hvordan beløpene framkommer og hvordan de skattemessig er behandlet. Det skal videre redegjøres for hvordan overdragelsene regnskapsmessig er behandlet og hvordan eventuelle skattemessige korreksjoner er ført.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### B. Samordning og omfordeling av andeler i petroleumsforekomst
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-20. Anvendelsesområde
+
+(1) Dersom petroleumsforekomst som dekkes av flere utvinningstillatelser omfordeles, skal bestemmelsene i § 20-40 del B legges til grunn ved beskatning av deltakerne i det år omfordelingen gjennomføres.
+
+(2) Det samme gjelder dersom det inngås avtale om samordnet utnytting av petroleumsforekomster som dekkes av flere utvinningstillatelser, eller slik samordning bestemmes av offentlig myndighet med hjemmel i [petroleumsloven § 4-7](lov/1996-11-29-72/§4-7).
+
+(3) Med omfordeling etter § 20-40 del B menes en ny fastsetting av deltakernes prosentvise andel av en petroleumsforekomst hvor følgende vilkår er oppfylt:
+
+1. fastsettingen er krevet på grunnlag av forutgående avtale mellom deltakerne, og
+2. fastsettingen skal gis virkning enten for forekomstens levetid eller fra tidspunkt for samordning som nevnt i annet ledd eller fra tidspunkt for siste tidligere omfordeling, og
+3. fastsettingen er basert på den kunnskap om forekomsten som er tilgjengelig på tidspunkt for omfordeling.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-21. Skattemessig virkning ved redusert andel
+
+Den som får redusert sin andel, skal i året for samordningen eller omfordelingen:
+
+1. Redusere grunnlag for avskrivninger og grunnlag for friinntekt med de beløp som forholdsmessig tilsvarer reduksjonen i andelen. For driftsmidler som avskrives etter saldometode, jf. [skatteloven § 14-40](lov/1999-03-26-14/§14-40), skal reduksjonen foretas i det opprinnelige saldogrunnlag.
+2. Redusere akkumulerte avskrivninger og akkumulert friinntekt med de beløp som tilsvarer henholdsvis det som er avskrevet for meget, og det som er gitt for meget i friinntekt i tidligere år basert på grunnlagene etter samordningen eller omfordelingen. Reduksjonene som skal gjøres etter forrige punktum skal tillegges deltakernes respektive inntektsgrunnlag.
+3. Inntektsføre ethvert vederlag som mottas i forbindelse med samordningen eller omfordelingen i den utstrekning det overstiger den reduksjon som gjøres i grunnlaget for avskrivninger etter bokstav a. Hvis det vederlag som mottas er lavere enn den reduksjon som gjøres i grunnlaget for avskrivninger etter bokstav a, skal differansen føres til fradrag.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-22. Skattemessig virkning ved økt andel
+
+Den som får øket sin andel, skal i året for samordningen eller omfordelingen:
+
+1. Øke grunnlaget for avskrivninger og grunnlaget for friinntekt med de beløp som forholdsmessig tilsvarer økningen i andelen. For driftsmidler som avskrives etter saldometode, jf. [skatteloven § 14-40](lov/1999-03-26-14/§14-40), skal økningen foretas i det opprinnelige saldogrunnlag.
+2. Øke avskrivninger og friinntekt med beløp som tilsvarer henholdsvis det som er avskrevet for lite og det som er gitt for lite i friinntekt i tidligere år basert på grunnlagene etter samordningen eller omfordelingen.
+3. Fradragsføre ethvert vederlag som utredes i forbindelse med samordningen eller omfordelingen i den utstrekning det overstiger den økning som gjøres i grunnlaget for avskrivninger etter bokstav a. Hvis det vederlag som utredes er lavere enn den økning som gjøres i grunnlaget for avskrivninger etter bokstav a, skal differansen føres til inntekt.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-23. Effektiv dato
+
+Enhver samordning eller omfordeling som omfattes av [§ 20-40-20](forskrift/1999-11-19-1158/§20-40-20) skal gis skattemessig virkning som om den var foretatt 1. januar i det året samordningen eller omfordelingen er gjennomført. Friinntekt i året for samordningen eller omfordelingen beregnes likevel ut fra grunnlaget for friinntekt etter at samordningen eller omfordelingen er gjennomført.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-24. Tilordning av inntekt til sokkeldistriktet
+
+Beløp som skal fradragsføres og inntektsføres etter § 20-40 del B skal behandles som inntekt av petroleumsvirksomhet uten hensyn til hva beløpene er angitt eller ment å skulle dekke.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-25. Skattemessig behandling av annen samordning og omfordeling
+
+Dersom en samordning eller omfordeling ikke omfattes av [§ 20-40-20](forskrift/1999-11-19-1158/§20-40-20), kan deltakerne i fellesskap søke departementet eller den det gir fullmakt, om at bestemmelsene i § 20-40 del B likevel skal gjøres gjeldende.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-26. Alternativ skattemessig behandling
+
+(1) Dersom samtlige deltakere i en samordning som nevnt i [§ 20-40-20](forskrift/1999-11-19-1158/§20-40-20) annet ledd er enige om at de ønsker en annen skattemessig behandling lagt til grunn enn det som følger av § 20-40 del B, kan de samlet søke departementet om at en konkret, alternativ løsning legges til grunn. Ved vurderingen av en slik søknad skal departementet påse at den samlede skatteeffekten for samordningen ikke blir ufordelaktig for staten i forhold til om reglene i § 20-40 del B var lagt til grunn. Selskapene plikter å legge frem det materialet som blir ansett nødvendig for å ta stilling til søknaden på en ensartet måte for samtlige berørte selskaper i den aktuelle samordningen eller omfordelingen. Departementet kan sette vilkår for samtykket.
+
+(2) Bestemmelsen i første ledd gjelder tilsvarende for de deltakerne som er undergitt norsk beskatning ved samordning eller omfordeling av andeler i petroleumsforekomster som nevnt i [§ 20-40-20](forskrift/1999-11-19-1158/§20-40-20) dersom forekomsten strekker seg over på et annet lands kontinentalsokkel.
+
+(3) Dersom departementet finner at en skattemessig løsning som det er søkt om samtykke til etter denne paragrafen er så omfattende eller teknisk komplisert at det vil medføre vesentlige administrative eller tekniske problemer å vurdere, gjennomføre eller kontrollere de elementer løsningen består av, skal departementet ikke gi samtykke til løsningen.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-40-27. Opplysningsplikt ved skattefastsettingen
+
+(1) De deltakerne som gjennomfører en samordning eller omfordeling etter bestemmelsene i § 20-40 del B skal, sammen eller hver for seg, overlevere et dokument til Finansdepartementet eller den det gir fullmakt som viser de regnskapsmessige og skattemessige effekter og endringer samordningen eller omfordelingen har medført, jf. [§§ 20-40-21](forskrift/1999-11-19-1158/§20-40-21) og [20-40-22](forskrift/1999-11-19-1158/§20-40-22). Dokumentet skal overleveres senest samtidig med levering av skattemeldingen for det år samordningen eller omfordelingen er foretatt.
+
+(2) Hver deltaker som gjennomfører en samordning eller omfordeling etter bestemmelsene i § 20-40 del B, skal levere et eksemplar av dokumentet som er nevnt i første ledd, i original eller kopi til Oljeskattekontoret, sammen med skattemeldingen for det år samordningen eller omfordelingen er foretatt.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41. Regnskap mv.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41-1. Anvendelsesområde
+
+(1) Bestemmelsene i § 20-41 gjelder for enhver som driver petroleumsvirksomhet, i tillegg til de regler som følger av den alminnelige regnskapslovgivning eller andre regler som måtte gjelde.
+
+(2) Skattepliktige som nevnt i første ledd er pliktige til å ha revisjon etter [lov om revisjon og revisorer (revisorloven) av 20. november 2020 nr. 128](lov/2020-11-20-128).
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41-2. Krav til regnskapet når det også drives annen virksomhet
+
+(1) Driver den petroleumsskattepliktige også annen virksomhet, skal regnskapet føres slik at resultatet av og formue i petroleumsvirksomhet fremgår særskilt. Herunder henføres til denne del av virksomheten de inntekter og kostnader som vedrører dem, slik at resultatet fremkommer som for et frittstående foretak.
+
+(2) Hvis petroleumsvirksomhet drives av en filial av et utenlandsk foretak, skal det på begjæring kunne fremlegges årsregnskap for den samlede virksomhet, med redegjørelse for hvordan resultatet av driften av filialen er innpasset i det samlede resultat.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41-3. Sammenstilling av kostnader og inntekter fra samme petroleumsfelt
+
+Driver den petroleumsskattepliktige både rørledningstransport og petroleumsutvinning eller petroleumsutvinning fra flere petroleumsfelt, skal regnskapet innrettes slik at inntekter og kostnader som vedrører det enkelte petroleumsfelt og/eller rørledningsdrift kan spesifiseres.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41-4. Fellesregnskap og betingelser for bruk av rapporter som bilag
+
+Når virksomheten drives av en gruppe skattytere i fellesskap, og en operatør helt eller delvis fører regnskap på vegne av gruppen (fellesregnskap eller felleskontoer), kan de rapporter som utarbeides på grunnlag av fellesregnskapet eller felleskontoene nyttes som bilag for den enkelte deltakers regnskap når følgende forutsetninger er oppfylt:
+
+1. Fellesregnskapet eller det regnskap felleskontoene inngår i, må være ført i samsvar med de regler som gjelder for de enkelte deltakere. Fellesregnskapet må kunne gjøres tilgjengelig på operatørens forretningssted ved kontroll hos deltakerne.
+2. Rapportene må inneholde de spesifikasjoner som er nødvendige for at deltakerne skal kunne føre sine regnskaper under hensyn til de til enhver tid gjeldende regnskaps-, skatte- og avgiftsregler. Rapportene må videre være utarbeidet på en slik måte at det er en klar sammenheng mellom dem og det underliggende fellesregnskap (felleskontoene).
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41-5. Salgs- og beholdningskontoer
+
+(1) Regnskapene skal innrettes slik at bruttoinntekt og verdi av lagerbeholdninger, jf. [§ 20-10-5](forskrift/1999-11-19-1158/§20-10-5), som verdsettes til normpris, kan beregnes.
+
+(2) Følgende skal fremgå av det årsregnskap som vedlegges skattemeldingen:
+
+1. Petroleum som er solgt og/eller uttatt til egen bruk.
+2. Beholdning av petroleum som har passert normprispunktet uten å være solgt eller uttatt til egen bruk.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41-6. Kostnader som skal tillegges normprisinntekten
+
+Kostnader som etter [§ 20-10-4](forskrift/1999-11-19-1158/§20-10-4) skal tillegges normprisinntekten, skal vises særskilt i det årsregnskap som skal vedlegges skattemeldingen.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41-7. Opplysninger om driftsmidler
+
+For hver avskrivningsenhet (driftsmiddel, gruppe av driftsmidler eller andre likestilte aktiverte kostnader som avskrives som en enhet) skal følgende opplysninger fremgå:
+
+1. hva avskrivningsenheten består av,
+2. avskrivningsgrunnlag (kostpris) spesifisert på driftsmidler,
+3. når avskrivningsenheten er påbegynt avskrevet,
+4. avskrivninger og avskrivningsprosent,
+5. nedskrivninger,
+6. ekstraordinære skattemessige betingede av- og nedskrivninger,
+7. hvis avskrivningsenheten er et fellesanlegg, hvilke produksjonsanlegg det betjener.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41-8. Protokoll over friinntektsgrunnlag
+
+(1) Det skal føres egen paginert protokoll over de driftsmidler og likestilte aktiverte kostnader som inngår i grunnlaget for beregning av friinntekt.
+
+(2) Protokollen skal føres slik at det for hvert driftsmiddel, gruppe av driftsmidler eller likestilte aktiverte kostnader fremgår:
+
+1. kostpris spesifisert på driftsmidler,
+2. anskaffelses- eller ferdigstillingstidspunkt,
+3. når avskrivningsenheten er påbegynt avskrevet,
+4. hvis driftsmidler er solgt, utrangert eller overført til annen virksomhet, må for hvert driftsmiddel fremgå:
+
+   1. tidspunkt for salg, utrangering eller overførsel,
+   2. mottatt salgssum,
+5. hvis driftsmidler er tilintetgjort eller skadet, må for hvert driftsmiddel fremgå:
+
+   1. tidspunktet for tilintetgjørelse eller skade,
+   2. mottatt erstatningsbeløp,
+   3. tidspunkt for mottakelse av erstatningsbeløp,
+   4. beløp nyttes til utbedring av skader,
+6. med hvilket beløp driftsmidlet, gruppen av driftsmidler eller likestilte aktiverte kostnader teller med i grunnlaget for friinntekt.
+
+(3) I den utstrekning postene i foregående ledd også føres i det ordinære regnskap, skal det være en henvisning til dette.
+
+(4) På grunnlag av protokollen skal det hvert år settes opp en liste over de driftsmidler og likestilte aktiverte kostnader som er påbegynt avskrevet i løpet av de siste 15 år forut for inntektsåret, og det beløp de inngår i friinntektsgrunnlaget med. Verdien av driftsmidler som inngår i begrepet rørledning skal summeres for seg.
+
+(5) Listen skal avstemmes mot postene for tilsvarende driftsmidler i balansen i årsregnskapet.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41-9. Spesifikasjon av forretningstilfeller og mellomværender med selskap innen samme konsern
+
+Regnskapet skal føres slik at alle økonomiske mellomværende med selskaper innen samme konsern trer klart fram, slik at alle forretningstilfeller som vedrører slike selskaper kan påvises enkeltvis og samlet, og slik at de kan henføres til de petroleumsfelt de vedrører når dette er mulig.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-41-10. Utfyllende regler
+
+Skattedirektoratet kan gi utfyllende regler om regnskapsføringen, og kan gi dispensasjon fra reglene der de ikke passer.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### Midlertidige bestemmelser
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-50. Midlertidige bestemmelser om avskrivning og friinntekt
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+### § 20-50-1. Undersøkelseskostnader og friinntektsgrunnlag
+
+Kostnader som nevnt i skatteloven § 20-12 fjerde ledd kan ikke tas med ved beregningen av friinntekt.
+
+> Tilføyd ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+
+## Kapittel 21. Særregler om skattlegging av utenlandske arbeidstakere mv. (kildeskatteordning)
+
+> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrift [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere kapittel 19), endret ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere kapittel 20).
+
+### § 21-1. Anvendelsesområde
+
+> Endret ved forskrifter [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-1), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 20-1).
+
+### § 21-1-1. Begrensninger i anvendelsesområdet
+
+Personer som anses bosatt på Svalbard etter [skatteloven § 2-35 annet ledd bokstav a](lov/1999-03-26-14/§2-35/ledd/2/bokstav/a), omfattes ikke av særreglene om skattlegging av utenlandske arbeidstakere i [skatteloven kapittel 21](lov/1999-03-26-14/kap21).
+
+> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved [forskrifter 19 des 2019 nr. 2003](forskrift/2019-12-19-2003) (med virkning fra inntektsåret 2019), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-1-1), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 20-1-1).
+
+### § 21-3. Inntektstak
+
+> Endret ved forskrifter [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-3), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 20-3).
+
+### § 21-3-1. Inntektstakets størrelse
+
+Har skattyter årlig brutto arbeidsinntekt, jf. [skatteloven § 21-1](lov/1999-03-26-14/§21-1), som overstiger trinn 3 i trinnskatten, skal skattlegging skje etter [skattelovens](lov/1999-03-26-14) alminnelige regler for hele inntekten.
+
+> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrifter [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-3-1), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 20-3-1).
+
+### § 21-5. Forholdet til bostedsregler
+
+> Endret ved forskrifter [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-5), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 20-5).
+
+### § 21-5-1. Inntektstak for kapitalinntekter
 
 Har skattyter som blir bosatt i riket, jf. skatteloven 2-1, brutto kapitalinntekter som overstiger 10 000 kroner, skal skattlegging skje etter skattelovens alminnelige regler.
 
-> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrift [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-5-1).
+> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrifter [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-5-1), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 20-5-1).
 
-### § 20-6. Valgadgang
+### § 21-6. Valgadgang
 
-> Endret ved forskrift [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-6).
+> Endret ved forskrifter [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-6), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 20-6).
 
-### § 20-6-1. Overgang til alminnelige regler
+### § 21-6-1. Overgang til alminnelige regler
 
 (1) Skattyter kan velge å tre ut av kildeskatteordningen innenfor inntektsåret som kildeskatten blir fastsatt for. Slikt valg tas ved å søke om skattekort for skattlegging etter skattelovens alminnelige regler.
 
@@ -5795,25 +6259,25 @@ Har skattyter som blir bosatt i riket, jf. skatteloven 2-1, brutto kapitalinntek
 
 (3) Skattyter som har valgt skattlegging etter skattelovens alminnelige regler, kan ikke tre inn i kildeskatteordningen innenfor samme inntektsår.
 
-> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrifter [11 jan 2021 nr. 81](forskrift/2021-01-11-81) (med virkning fra 1 jan 2019), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-6-1).
+> Tilføyd ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019), endret ved forskrifter [11 jan 2021 nr. 81](forskrift/2021-01-11-81) (med virkning fra 1 jan 2019), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 19-6-1), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 20-6-1).
 
-## Kapittel 21. Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
+## Kapittel 22. Ikrafttredelse, overgangsbestemmelser og endringer i andre lover
 
-> Endret ved [forskrifter 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere kapittel 19), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere kapittel 20). **Endres** ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere kapittel 19), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere kapittel 20), endret ved forskrift [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere kapittel 21).
 
-### § 21-1. Ikrafttredelse
+### § 22-1. Ikrafttredelse
 
 Denne forskrift trer i kraft 1. januar 2000.
 
-> Endret ved [forskrifter 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-1), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 20-1).
+> Endret ved [forskrifter 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-1), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 20-1), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 21-1).
 
-### § 21-2. Overgangsbestemmelser
+### § 22-2. Overgangsbestemmelser
 
-> Endret ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-2), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 20-2).
+> Endret ved [forskrifter 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-2), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 20-2), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 21-2).
 
 ### Inntekts- og fradragsføring av differanser ved overgang fra brutto- til nettoligning i § 19-2
 
-### § 21-2-1. Alminnelige bestemmelser om differansesaldi (jf. skatteloven § 19-2 annet ledd c)
+### § 22-2-1. Alminnelige bestemmelser om differansesaldi (jf. skatteloven § 19-2 annet ledd c)
 
 (1) Deltaker som fikk en høyere skattemessig verdi på sin andel som følge av overgang fra bruttoligning til nettoligning ved innføring av reglene i den tidligere [selskapsskatteloven av 20. juli 1991 nr. 65 kapittel 6](lov/1991-07-20-65/kap6), skal inntektsføre slike differanser etter reglene i denne paragraf. Deltaker som fikk en lavere skattemessig verdi på sin andel som følge av overgang fra bruttoligning til nettoligning, kan fradragsføre slike differanser etter reglene i denne paragraf.
 
@@ -5857,9 +6321,9 @@ Denne forskrift trer i kraft 1. januar 2000.
 
 (10) Endelig oppgjør av differansesaldi skal skje i inntektsåret 2002. Gjenværende differansesaldi skal gjøres opp eller overføres til deltakerens gevinst- og tapskonto etter reglene i [skatteloven § 14-45](lov/1999-03-26-14/§14-45).
 
-> Endret ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-2-1), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 20-2-1).
+> Endret ved [forskrifter 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-2-1), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 20-2-1), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 21-2-1).
 
-### § 21-2-2. Særlig om differanser i norsk-kontrollerte selskaper hjemmehørende i lavskatteland (jf. skatteloven § 19-2 annet ledd e)
+### § 22-2-2. Særlig om differanser i norsk-kontrollerte selskaper hjemmehørende i lavskatteland (jf. skatteloven § 19-2 annet ledd e)
 
 Aksjonær som fikk andel i høyere eller lavere skattemessige verdier ved innføringen av reglene i den tidligere [selskapsskatteloven av 20. juli 1991 nr. 65 kapittel 7](lov/1991-07-20-65/kap7), inntekts- eller fradragsfører differansen ved overføring til gevinst- og tapskonto, jf. [skatteloven § 14-45](lov/1999-03-26-14/§14-45). Ved realisasjon av aksjene eller ved opphør av skatteplikt etter bestemmelsene i [skatteloven § 10-60](lov/1999-03-26-14/§10-60) til [§ 10-68](lov/1999-03-26-14/§10-68), behandles differansene på følgende måte:
 
@@ -5867,13 +6331,13 @@ Aksjonær som fikk andel i høyere eller lavere skattemessige verdier ved innfø
 2. Realiseres bare en del av aksjene, faller en forholdsmessig del av differansene bort.
 3. Ved realisasjon av aksjer, skal inntektsført differanse legges til aksjenes inngangsverdi. Tilsvarende skal fradragsført differanse trekkes fra inngangsverdien.
 
-> Endret ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-2-2), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 20-2-2).
+> Endret ved [forskrifter 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-2-2), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 20-2-2), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 21-2-2).
 
-### § 21-2-3. Utfyllende bestemmelser til skatteloven § 19-2 tredje ledd e
+### § 22-2-3. Utfyllende bestemmelser til skatteloven § 19-2 tredje ledd e
 
 Reglene i [skatteloven § 19-2](lov/1999-03-26-14/§19-2) tredje ledd e siste punktum om 50 prosent fradrag i inngangsverdien får også virkning for aksjer som ble ervervet i investeringsselskaper og aksjefond som:
 
 1. var skattepliktige til en kommune i et område som pr. 31. desember 1992 var omfattet av [distriktsskatteloven § 10](lov/1969-06-19-72/§10) med forskrift, og
 2. utelukkende har til formål å investere i samme område.
 
-> Endret ved [forskrift 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-2-3), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 20-2-3).
+> Endret ved [forskrifter 18 des 2018 nr. 2130](forskrift/2018-12-18-2130) (i kraft 1 jan 2019 med virkning fra inntektsåret 2019, tidligere § 19-2-3), [18 des 2023 nr. 2098](forskrift/2023-12-18-2098) (tidligere § 20-2-3), [18 des 2026 nr. 3089](forskrift/2026-12-18-3089) (i kraft 1 jan 2027, tidligere § 21-2-3).
