@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "2016-04-01"
-last_change_in_force: "2025-03-07"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "0b138375352dce882d3008295d13045b9277c78c9ede7538bb4d23e6ad323368"
+xml_hash: "0eb6353ff27cc503e08dee6d39ef0b29b2242490479e463e73feaf21d7e81664"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-13T11:51:22.204785+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -74,6 +74,7 @@ I denne instruksen forstås med:
    3. Politihøgskolen (PHS)
    4. Politiets utlendingsenhet (PU)
    5. Utrykningspolitiet (UP).
+   6. Den sentrale enhet for etterforskning og påtale av økonomisk kriminalitet og miljøkriminalitet (Økokrim).
 
 (2) *Operasjonsleder:* Den som er tilsatt i funksjon som operasjonsleder eller midlertidig fungerer som operasjonsleder.
 
@@ -90,11 +91,11 @@ I denne instruksen forstås med:
 
 (6) *Skytevåpen:* Enhånds og tohånds skytevåpen godkjent etter [§ 1-5](forskrift/2015-07-02-1088/§1-5) til bruk i politiet.
 
-(7) *Sprengvåpen*: Sprengmidler til godkjent etter [§ 1-5](forskrift/2015-07-02-1088/§1-5) til bruk i politiet. Haglegevær som brukes som entringsverktøy anses som sprengvåpen.
+(7) *Sprengvåpen:* Sprengmidler godkjent etter [§ 1-5](forskrift/2015-07-02-1088/§1-5) til bruk i politiet. Haglegevær som brukes som entringsverktøy anses som sprengvåpen.
 
 (8) *Ammunisjon:* Ammunisjon til gassvåpen, skytevåpen og sprengvåpen godkjent etter [§ 1-5](forskrift/2015-07-02-1088/§1-5) til bruk i politiet.
 
-> Endret ved [vedtak 3 mai 2016 nr. 460](forskrift/2016-05-03-460), [27 juni 2018 nr. 1094](forskrift/2018-06-27-1094) (i kraft 1 juli 2018), [9 juli 2019 nr. 993](forskrift/2019-07-09-993) (i kraft 1 aug 2019), [28 juni 2021 nr. 2251](forskrift/2021-06-28-2251) (i kraft 1 juli 2021), [11 okt 2021 nr. 2968](forskrift/2021-10-11-2968) (i kraft 1 jan 2022), [24 april 2024 nr. 670](forskrift/2024-04-24-670), [24 feb 2025 nr. 365](forskrift/2025-02-24-365), [7 mars 2025 nr. 386](forskrift/2025-03-07-386). **Endres** ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
+> Endret ved [vedtak 3 mai 2016 nr. 460](forskrift/2016-05-03-460), [27 juni 2018 nr. 1094](forskrift/2018-06-27-1094) (i kraft 1 juli 2018), [9 juli 2019 nr. 993](forskrift/2019-07-09-993) (i kraft 1 aug 2019), [28 juni 2021 nr. 2251](forskrift/2021-06-28-2251) (i kraft 1 juli 2021), [11 okt 2021 nr. 2968](forskrift/2021-10-11-2968) (i kraft 1 jan 2022), [24 april 2024 nr. 670](forskrift/2024-04-24-670), [24 feb 2025 nr. 365](forskrift/2025-02-24-365), [7 mars 2025 nr. 386](forskrift/2025-03-07-386), [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
 
 ### § 1-5. Myndighet etter denne instruksen
 
@@ -105,12 +106,12 @@ I denne instruksen forstås med:
 
 (2) PST:
 
-1. Gir utfyllende bestemmelser i tilknytning til [§ 1-5](forskrift/2015-07-02-1088/§1-5) (2) b) første punktum og gir instruks som nevnt i [§ 1-2](forskrift/2015-07-02-1088/§1-2) (3) bokstav a og [§ 3-3](forskrift/2015-07-02-1088/§3-3) (2) bokstav b. Disse skal ved motstrid gå foran bestemmelser gitt av Politidirektoratet. PST skal informere Politidirektoratet om regelverk som vedtas etter denne bestemmelse.
+1. Gir utfyllende bestemmelser i tilknytning til [§ 1-5 (2) b) første punktum](forskrift/2015-07-02-1088/§1-5/ledd/2/bokstav/b) og gir instruks som nevnt i [§ 1-2 (3) bokstav a](forskrift/2015-07-02-1088/§1-2/ledd/3/bokstav/a) og [§ 3-3 (3)](forskrift/2015-07-02-1088/§3-3/ledd/3). Disse skal ved motstrid gå foran bestemmelser gitt av Politidirektoratet. PST skal informere Politidirektoratet om regelverk som vedtas etter denne bestemmelse.
 2. Godkjenner våpen, ammunisjon og utstyr som bare skal benyttes av PST. Godkjenning skal være innenfor rammen av denne instruksen, jf. [§ 1-4](forskrift/2015-07-02-1088/§1-4). PST skal informere Politidirektoratet om våpen-, ammunisjon- og utstyrstyper som godkjennes etter denne bestemmelse.
 
 (3) Justis- og beredskapsdepartementet godkjenner ny ammunisjon med vesentlig andre egenskaper enn tidligere godkjent ammunisjon.
 
-> **Endres** ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
+> Endret ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
 
 ## Kapittel II. Lagring
 
@@ -150,47 +151,41 @@ Sprengvåpen kan medbringes og oppbevares i beredskapstroppens motoriserte patru
 
 (1) Bare tjenestepersoner med gyldig godkjenning kan bevæpnes, med mindre situasjonen antas å kreve umiddelbar væpnet innsats for å avverge eller stanse voldsanvendelse mot person, og godkjent personell ikke vil være tilgjengelig i tide.
 
-(2) Bevæpnet personell skal normalt være uniformert og skytevåpen skal bæres synlig med mindre tjenestens art eller situasjonen tilsier noe annet.
+(2) Bevæpnet personell skal normalt være uniformert og skytevåpen skal bæres synlig med mindre tjenestens art eller situasjonen tilsier noe annet. Politidirektoratet kan fastsette nærmere bestemmelser om uniformering av bevæpnet personell.
 
-(3) Når bevæpningsordre er gitt skal verneutstyr være tilgjengelig og benyttes, med mindre tjenestens art tilsier noe annet. Politidirektoratet kan fastsette særlige bestemmelser for bruk av verneutstyr ved beslutning om bevæpning i medhold av [§ 3-2](forskrift/2015-07-02-1088/§3-2) tredje, fjerde og femte ledd.
+(3) Når personell er bevæpnet skal verneutstyr være tilgjengelig og benyttes, med mindre tjenestens art eller situasjonen tilsier noe annet. Politidirektoratet kan fastsette nærmere bestemmelser om bruk av verneutstyr.
 
-> Endret ved [vedtak 30 jan 2020 nr. 97](forskrift/2020-01-30-97) (i kraft 1 feb 2020). **Endres** ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
+> Endret ved [vedtak 30 jan 2020 nr. 97](forskrift/2020-01-30-97) (i kraft 1 feb 2020), [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
 
-### § 3-2. Vilkår for bevæpning med skytevåpen
+### § 3-2. Vilkår for bevæpning med skytevåpen i konkrete oppdrag
 
-(1) Bevæpning med skytevåpen kan skje
+(1) Bevæpning med skytevåpen i konkrete oppdrag kan skje
 
 1. når omstendighetene gir grunn til å tro at tjenestepersonene i tjenesteoppdraget kan komme til å stå overfor en situasjon som er særlig farlig for dem eller andre, eller
 2. når det basert på trusselvurderinger og tilgjengelig informasjon anses som nødvendig for å kunne gi personer, objekter eller virksomheter tilstrekkelig beskyttelse.
 
 (2) Politisjef kan gi forhåndsordre om at bevæpning skal skje i spesielle typetilfeller, herunder livvakttjeneste, hvor det må antas at kriteriene i første ledd bokstav a) og b) regelmessig vil være oppfylt.
 
-(3) Politidirektoratet kan etter samtykke fra departementet beslutte bevæpning i den daglige tjenesten for en periode på inntil tre måneder, når det ut fra risiko- og sårbarhetsanalyser vurdert opp mot politiets oppgaveløsning anses nødvendig for å sette politiet i stand til å kunne avverge eller stanse handlinger som vil være særlig farlig for liv og helse eller viktige samfunnsfunksjoner. Departementet kan samtykke til å forlenge bevæpningsadgangen med inntil åtte uker av gangen på de vilkår som er fastsatt i første punktum.
+> Endret ved [vedtak 27 juni 2018 nr. 1094](forskrift/2018-06-27-1094) (i kraft 1 juli 2018), [30 jan 2020 nr. 97](forskrift/2020-01-30-97) (i kraft 1 feb 2020), [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
 
-(4) Politidirektoratet kan etter samtykke fra departementet beslutte bevæpning i den daglige tjenesten ved sårbare objekter for et ubegrenset tidsrom, når det ut fra risiko- og sårbarhetsanalyser vurdert opp mot politiets oppgaveløsning anses nødvendig for å sette politiet i stand til å kunne avverge eller stanse handlinger som vil være særlig farlig for liv og helse eller viktige samfunnsfunksjoner. Politidirektoratet gir retningslinjer om hvilke rutiner som skal følges for å sikre at bevæpningen ikke varer lenger enn nødvendig.
+### § 3-3. Beslutning om bevæpning med skytevåpen i konkrete oppdrag
 
-(5) Dersom det er besluttet bevæpning etter fjerde ledd, kan Politidirektoratet etter samtykke fra departementet beslutte bevæpnet patruljering mellom sårbare objekter i et avgrenset område med inntil ett år av gangen.
+(1) Beslutning om bevæpning med skytevåpen i konkrete oppdrag treffes av:
 
-> Endret ved [vedtak 27 juni 2018 nr. 1094](forskrift/2018-06-27-1094) (i kraft 1 juli 2018), [30 jan 2020 nr. 97](forskrift/2020-01-30-97) (i kraft 1 feb 2020). **Endres** ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
+1. operasjonsleder med godkjenning til å treffe bevæpningsbeslutning, eller politisjef, i tilfeller som nevnt i [§ 3-2 første ledd bokstav a](forskrift/2015-07-02-1088/§3-2/ledd/1/bokstav/a)).
+2. politisjef i tilfeller som nevnt i [§ 3-2 første ledd bokstav b](forskrift/2015-07-02-1088/§3-2/ledd/1/bokstav/b)).
+3. den enkelte tjenesteperson i tilfeller som nevnt i [§ 3-2 første ledd bokstav a](forskrift/2015-07-02-1088/§3-2/ledd/1/bokstav/a)) når situasjonen krever umiddelbar innsats, og det ikke er teknisk mulig, er tid til, eller taktisk tilrådelig å innhente bevæpningsordre fra operasjonsleder. Beslutningen gjelder for tjenestepersonen selv og dennes underordnede.
 
-### § 3-3. Beslutning om bevæpning med skytevåpen
+(2) Beslutning om bevæpning av tjenestepersoner i særorgan treffes:
 
-(1) Beslutning om bevæpning med skytevåpen treffes av:
+1. i tråd med bestemmelsene i [§ 3-3 (1)](forskrift/2015-07-02-1088/§3-3/ledd/1) når tjenestepersonene bistår et politidistrikt.
+2. av politisjef i særorganet når tjenestepersonene utfører oppdrag som hører til særorganets selvstendige ansvar. Operasjonsleder i distriktet hvor oppdraget utføres skal varsles.
 
-1. operasjonsleder med godkjenning til å treffe bevæpningsbeslutning, eller politisjef, i tilfeller som nevnt i [§ 3-2](forskrift/2015-07-02-1088/§3-2) første ledd bokstav a).
-2. politisjef i tilfeller som nevnt i [§ 3-2](forskrift/2015-07-02-1088/§3-2) første ledd bokstav b).
-3. den enkelte tjenesteperson i tilfeller som nevnt i [§ 3-2](forskrift/2015-07-02-1088/§3-2) første ledd bokstav a) når situasjonen krever umiddelbar innsats, og det ikke er teknisk mulig, er tid til, eller taktisk tilrådelig å innhente bevæpningsordre fra operasjonsleder. Beslutningen gjelder for tjenestepersonen selv og dennes underordnede.
+(3) Beslutning om bevæpning av tjenestepersoner i PST treffes av sjef PST i samsvar med utarbeidet instruks. Ved synlig operativ tjeneste skal operasjonsleder i distriktet hvor tjenesteoppdraget utføres, varsles.
 
-(2) Beslutning om bevæpning av tjenestepersoner i:
+> Endret ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
 
-1. Den Kongelige politieskorte (DKP) treffes av politimesteren i Oslo i samsvar med utarbeidet instruks.
-2. PST treffes av sjef PST i samsvar med utarbeidet instruks. Ved synlig operativ tjeneste skal operasjonsleder i distriktet hvor tjenesteoppdraget utføres, varsles.
-3. Kripos treffes av sjef Kripos. Operasjonsleder i distriktet hvor tjenesteoppdraget utføres skal varsles.
-4. UP og PU treffes som hovedregel av operasjonsleder eller politisjef i det distriktet tjenesteoppdraget utføres.
-
-> **Endres** ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
-
-### § 3-4. Beslutning om bevæpning med skytevåpen over distriktsgrenser
+### § 3-4. Beslutning om bevæpning med skytevåpen over distriktsgrenser i konkrete oppdrag
 
 (1) For væpnet politiinnsats som foregår i flere politidistrikter gjelder følgende:
 
@@ -199,7 +194,7 @@ Sprengvåpen kan medbringes og oppbevares i beredskapstroppens motoriserte patru
 
 (2) Når det anses hensiktsmessig kan politidirektøren beslutte bevæpning ved distriktsovergripende hendelser som nevnt i første ledd a og b.
 
-> **Endres** ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
+> Endret ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
 
 ### § 3-5. Gassvåpen
 
@@ -217,11 +212,11 @@ Sprengvåpen kan medbringes og oppbevares i beredskapstroppens motoriserte patru
 1. å bane seg adgang til låst eller sperret rom eller område ved bruk av sprengvåpen eller
 2. å gjøre bruk av sprengvåpen for å forstyrre eller avlede person(er) som skal pågripes eller stanses.
 
-(2) Bevæpning av Beredskapstroppen med granater, jf. [§ 4-5](forskrift/2015-07-02-1088/§4-5) (2), kan skje uten at de formål som nevnt i første ledd bokstav a og b er oppfylt.
+(2) Bevæpning av Beredskapstroppen med sprengvåpen, jf. [§ 4-5 (2)](forskrift/2015-07-02-1088/§4-5/ledd/2), kan skje uten at de formål som nevnt i første ledd bokstav a og b er oppfylt.
 
 (3) Beslutning om bevæpning med sprengvåpen treffes av politisjef. Når situasjonen krever umiddelbar innsats, og det ikke er teknisk mulig, tid til eller taktisk tilrådelig å innhente bevæpningsordre fra politisjef, kan operasjonsleder treffe beslutning om bevæpning med sprengvåpen.
 
-> Endret ved [vedtak 3 mai 2016 nr. 460](forskrift/2016-05-03-460), [27 juni 2018 nr. 1094](forskrift/2018-06-27-1094) (i kraft 1 juli 2018), [30 jan 2020 nr. 97](forskrift/2020-01-30-97) (i kraft 1 feb 2020). **Endres** ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
+> Endret ved [vedtak 3 mai 2016 nr. 460](forskrift/2016-05-03-460), [27 juni 2018 nr. 1094](forskrift/2018-06-27-1094) (i kraft 1 juli 2018), [30 jan 2020 nr. 97](forskrift/2020-01-30-97) (i kraft 1 feb 2020), [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
 
 ## Kapittel IV. Bruk
 
@@ -286,14 +281,14 @@ Sprengvåpen kan medbringes og oppbevares i beredskapstroppens motoriserte patru
 
 (1) Sprengvåpen kan brukes når vilkårene for bruk av skytevåpen i [§ 4-3](forskrift/2015-07-02-1088/§4-3) er tilstede og med det formål
 
-1. å bane seg adgang til låst eller sperret rom eller område,
-2. for å forstyrre eller avlede person(er) som skal anholdes.
+1. å bane seg adgang til låst eller sperret rom eller område, eller
+2. å forstyrre eller avlede person(er) som skal anholdes.
 
-(2) Beredskapstroppen kan benytte granater uten at de formål som nevnt i første ledd bokstav a og b er oppfylt.
+(2) Beredskapstroppen kan benytte sprengvåpen uten at de formål som nevnt i første ledd bokstav a og b er oppfylt.
 
 (3) Beslutning om bruk av sprengvåpen treffes av innsatsleder.
 
-> Endret ved [vedtak 27 juni 2018 nr. 1094](forskrift/2018-06-27-1094) (i kraft 1 juli 2018), [9 juli 2019 nr. 993](forskrift/2019-07-09-993) (i kraft 1 aug 2019). **Endres** ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
+> Endret ved [vedtak 27 juni 2018 nr. 1094](forskrift/2018-06-27-1094) (i kraft 1 juli 2018), [9 juli 2019 nr. 993](forskrift/2019-07-09-993) (i kraft 1 aug 2019), [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
 
 ## Kapittel V. Våpenforvaltning og kontroll
 
@@ -307,11 +302,11 @@ I samsvar med retningslinjer gitt av Politidirektoratet skal politisjef sørge f
 
 ### § 5-2. Oversikt over bevæpning
 
-(1) Politisjef skal sørge for løpende registrering av alle bevæpningsbeslutninger.
+(1) Politisjef skal sørge for løpende registrering av alle bevæpningsbeslutninger og beslutninger om avvæpning.
 
-(2) Politidirektoratet gir nærmere retningslinjer om registreringen og innrapporteringen.
+(2) Politidirektoratet gir nærmere bestemmelser om registreringen og innrapporteringen.
 
-> **Endres** ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
+> Endret ved vedtak [11 nov 2026 nr. 2334](forskrift/2026-11-11-2334) (i kraft 1 jan 2027).
 
 ### § 5-3. Oversikt over bruk
 
