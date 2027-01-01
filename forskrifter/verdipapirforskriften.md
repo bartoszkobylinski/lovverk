@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2007-11-01"
-last_change_in_force: "2026-11-12"
+last_change_in_force: "2027-01-01"
 last_updated: "2024-11-06"
-xml_hash: "4ab4052ac7eeb6f52dd24e519844cee462bb6f272486705df8f9cb74eba64817"
+xml_hash: "0b8a19b3489215734e32d3da4da51d428a427f12594b175f97a75e9e7f9ab2eb"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -1279,13 +1279,13 @@ Følgende skal være medlem i Verdipapirforetakenes sikringsfond:
 
 (1) Sikringsfondet skal ved manglende økonomisk evne hos medlemmene, jf. [§ 9-48](forskrift/2007-06-29-876/§9-48), gi dekning for krav som skyldes medlemmenes behandling av kunders midler og finansielle instrumenter, jf. [§ 9-43](forskrift/2007-06-29-876/§9-43).
 
-(2) Fondet er eget rettssubjekt. Ingen av medlemmene har eiendomsrett til noen del av fondet. Konkurs eller akkordforhandlinger kan ikke åpnes i fondet.
+(2) Fondet er eget rettssubjekt. Ingen av medlemmene har eiendomsrett til noen del av fondet. Konkurs eller rekonstruksjonsforhandling kan ikke åpnes i fondet.
 
 (3) Fondets øverste myndighet er generalforsamlingen, jf. [§ 9-56](forskrift/2007-06-29-876/§9-56). Fondet ledes av et styre, jf. [§ 9-57](forskrift/2007-06-29-876/§9-57). Fondet skal ha vedtekter godkjent av Finansdepartementet. Endringer av vedtektene skal også godkjennes av Finansdepartementet.
 
 (4) Fondet kan pålegge medlemmene rapporteringsplikt og å fremlegge dokumenter og opplysninger som er nødvendig for fondets beregning av avgift, utgifter til garanti eller for dekning av krav, eller som fondet ellers anser nødvendig for sin virksomhet. Finanstilsynets taushetsplikt er ikke til hinder for at Finanstilsynet gir opplysninger som nevnt til fondet.
 
-> Endret ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019). **Endres** ved [forskrift 7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019), [7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027).
 
 ### § 9-43. Dekning fra fondet
 
@@ -1339,13 +1339,13 @@ Fondets samlede ansvarlige kapital skal minst utgjøre 50 millioner norske krone
 
 ### § 9-48. Manglende økonomisk evne
 
-(1) Manglende økonomisk evne skal anses inntrådt når tvangsakkord eller konkurs er åpnet hos medlemmet. Tilsvarende gjelder dersom en kredittinstitusjon som har tillatelse til å yte investeringstjenester eller drive investeringsvirksomhet blir satt under offentlig administrasjon, jf. [finansforetaksloven kapittel 20](lov/2015-04-10-17/kap20).
+(1) Manglende økonomisk evne skal anses inntrådt når rekonstruksjonsforhandling eller konkurs er åpnet hos medlemmet. Tilsvarende gjelder dersom en kredittinstitusjon som har tillatelse til å yte investeringstjenester eller drive investeringsvirksomhet blir satt under offentlig administrasjon, jf. [finansforetaksloven kapittel 20](lov/2015-04-10-17/kap20).
 
 (2) For medlemmer som nevnt i [§ 9-41](forskrift/2007-06-29-876/§9-41) første ledd, skal manglende økonomisk evne anses inntrådt når fondet har mottatt opplysninger fra hjemstatens nasjonale tilsynsmyndigheter om konstateringen eller avgjørelsen som nevnt i direktiv [97/9/EF](eu/31997l0009) artikkel 2 nr. 2.
 
-(3) For medlemmer som nevnt i [§ 9-41](forskrift/2007-06-29-876/§9-41) annet ledd, skal manglende økonomisk evne anses inntrådt når prosesser som tilsvarer tvangsakkord eller konkurs er åpnet i verdipapirforetakets hjemstat. Fondet har ubegrenset rett til å kontrollere at nevnte krav er oppfylt og for øvrig kontrollere en kundes rettigheter i samsvar med ordningens egne normer og fremgangsmåter før den utbetaler erstatning.
+(3) For medlemmer som nevnt i [§ 9-41 annet ledd](forskrift/2007-06-29-876/§9-41/ledd/2), skal manglende økonomisk evne anses inntrådt når prosesser som tilsvarer rekonstruksjonsforhandling eller konkurs er åpnet i verdipapirforetakets hjemstat. Fondet har ubegrenset rett til å kontrollere at nevnte krav er oppfylt og for øvrig kontrollere en kundes rettigheter i samsvar med ordningens egne normer og fremgangsmåter før den utbetaler erstatning.
 
-> Endret ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019). **Endres** ved [forskrift 7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019), [7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027).
 
 ### § 9-49. Dekning av krav og unntak for enkelte kunder
 
@@ -1401,9 +1401,9 @@ Fondet skal på en hensiktsmessig måte underrette kundene om at et medlem har m
 
 ### § 9-54. Fondets rett til å tre inn i kundenes rettigheter
 
-Når fondet utbetaler erstatning, skal fondet ha rett til å tre inn i kundenes rettigheter overfor konkursboet, krav i en tvangsakkord eller krav overfor en kredittinstitusjon der det er gjort vedtak om offentlig administrasjon, i den grad kunden har fått full dekning for sitt krav mot medlemmet.
+Når fondet utbetaler erstatning, skal fondet ha rett til å tre inn i kundenes rettigheter overfor konkursboet, krav i en rekonstruksjonsforhandling eller tvangsakkord eller krav overfor en kredittinstitusjon der det er gjort vedtak om offentlig administrasjon, i den grad kunden har fått full dekning for sitt krav mot medlemmet.
 
-> Tilføyd ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019). **Endres** ved [forskrift 7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019), endret ved forskrift [7 des 2026 nr. 2689](forskrift/2026-12-07-2689) (i kraft 1 jan 2027).
 
 ### § 9-55. Opplysningsplikt til kunder
 
@@ -1441,11 +1441,9 @@ Medlemmet skal, før det gjør forretninger med kunde, informere denne om Verdip
 
 > Tilføyd ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019).
 
-### § 9-58. Unntak fra bufferkrav
+### § 9-58. (Opphevet)
 
-Verdipapirforetak er inntil videre unntatt fra bestemmelsen i [verdipapirhandelloven § 9-42](lov/2007-06-29-75/§9-42) om krav til bevaringsbuffer, systemrisikobuffer, buffer for systemviktige foretak og motsyklisk kapitalbuffer.
-
-> Tilføyd ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019). **Oppheves** ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 16 nov 2018 nr. 1736](forskrift/2018-11-16-1736) (i kraft 1 jan 2019), opphevet ved forskrift [10 des 2026 nr. 2853](forskrift/2026-12-10-2853) (i kraft 1 jan 2027).
 
 ### Kapittel 10. Verdipapirforetakets virksomhet mv.
 
