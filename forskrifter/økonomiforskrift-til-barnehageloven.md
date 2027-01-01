@@ -9,18 +9,22 @@ language: "nb"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2023-01-01"
-last_change_in_force: "2026-01-01"
-last_updated: "2026-07-08"
-xml_hash: "86a52331e5a7a717a404e59f7b6d3da6ff069c72eb07d4d6668b71b00d2fed27"
+last_change_in_force: "2027-01-01"
+last_updated: "2027-01-01"
+xml_hash: "f67202773ddcd5a04b0883e8079aee8e858623ae1178706f9a7f27c25b8406c9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
 
 # Forskrift om regnskapsplikt mv. for private barnehager (økonomiforskrift til barnehageloven)
+
+**Hjemmel:** Fastsatt av Kunnskapsdepartementet 16. desember 2022 med hjemmel i [lov 17. juni 2005 nr. 64 om barnehager (barnehageloven) § 7a](lov/2005-06-17-64/§7a), [§ 23 sjette ledd](lov/2005-06-17-64/§23/ledd/6), [§ 23a andre ledd tredje punktum](lov/2005-06-17-64/§23a/ledd/2/setning/3) og [§ 23c første ledd tredje punktum](lov/2005-06-17-64/§23c/ledd/1/setning/3).
+**Endret** ved forskrifter [14 juni 2024 nr. 1006](forskrift/2024-06-14-1006), [16 des 2024 nr. 3179](forskrift/2024-12-16-3179) (i kraft 1 jan 2025), [1 juli 2025 nr. 1378](forskrift/2025-07-01-1378), [19 des 2025 nr. 2825](forskrift/2025-12-19-2825) (i kraft 1 jan 2026), [26 juni 2026 nr. 1394](forskrift/2026-06-26-1394) (i kraft 1 jan 2027, bl.a. hjemmel).
+**Rettet** 08.07.2026 (hjemmelsfelt), 01.01.2027 (hjemmelsfelt).
 
 ## § 1. Formål
 
@@ -58,11 +62,11 @@ Kravet i [barnehageloven § 7a første ledd](lov/2005-06-17-64/§7a/ledd/1) om a
 
 Barnehager som er pålagt å være et selvstendig rettssubjekt etter [barnehageloven § 7a](lov/2005-06-17-64/§7a) første ledd, skal følge [bokføringsloven](lov/2004-11-19-73) og utarbeide årsregnskap i samsvar med kravene i [regnskapsloven](lov/1998-07-17-56).
 
-Tilleggsvirksomhet etter [§ 3 første ledd](forskrift/2022-12-16-2322/§3/ledd/1) skal føres på en egen avdeling. Avdelingsregnskap skal oppgis i note til årsregnskapet. Transaksjoner som ikke kan føres direkte på barnehage- eller tilleggsvirksomhet, skal fordeles etter fordelingsnøkler anvendt i tråd med de underliggende aktivitetene som forårsaker inntektene eller kostnadene (årsaksprinsippet). Interne transaksjoner mellom avdelingene og hvordan felleskostnadene er fordelt skal oppgis i note til årsregnskapet. Fordelingsnøklene skal være tilfredsstillende dokumentert.
+Tilleggsvirksomhet etter [barnehageloven § 23a andre ledd andre punktum](lov/2005-06-17-64/§23a/ledd/2/setning/2) og denne forskriften [§ 3 første ledd](forskrift/2022-12-16-2322/§3/ledd/1) skal føres på en egen avdeling. Avdelingsregnskap skal oppgis i note til årsregnskapet. Transaksjoner som ikke kan føres direkte på barnehage- eller tilleggsvirksomhet, skal fordeles etter fordelingsnøkler anvendt i tråd med de underliggende aktivitetene som forårsaker inntektene eller kostnadene (årsaksprinsippet). Interne transaksjoner mellom avdelingene og hvordan felleskostnadene er fordelt skal oppgis i note til årsregnskapet. Fordelingsnøklene skal være tilfredsstillende dokumentert.
 
 Ved handel med nærstående, jf. [barnehageloven § 22](lov/2005-06-17-64/§22), skal barnehagen i note til årsregnskapet spesifisere hvem barnehagen har handlet med, hvilke varer og tjenester som er kjøpt og totalbeløpene for de ulike varene og tjenestene. Barnehager som ikke har hatt handel med nærstående, jf. [barnehageloven § 22](lov/2005-06-17-64/§22), skal oppgi dette.
 
-> Endret ved forskrifter [16 des 2024 nr. 3179](forskrift/2024-12-16-3179) (i kraft 1 jan 2025), [19 des 2025 nr. 2825](forskrift/2025-12-19-2825) (i kraft 1 jan 2026). **Endres** ved forskrift [26 juni 2026 nr. 1394](forskrift/2026-06-26-1394) (i kraft 1 jan 2027).
+> Endret ved forskrifter [16 des 2024 nr. 3179](forskrift/2024-12-16-3179) (i kraft 1 jan 2025), [19 des 2025 nr. 2825](forskrift/2025-12-19-2825) (i kraft 1 jan 2026), [26 juni 2026 nr. 1394](forskrift/2026-06-26-1394) (i kraft 1 jan 2027).
 
 ## § 5. Krav til regnskap og bokføring for barnehager som er unntatt fra kravet om å være et selvstendig rettssubjekt
 
