@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Arbeids- og inkluderingsdepartementet"
 date_in_force: "2021-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-03-10"
-xml_hash: "e139618e5ed24840c356ee6d70c1abb1680145ead82f71fa3f0b3819dc1d70e5"
+xml_hash: "5a73862cd207678593eff2138d5ab7543bbc7276d5bb393cf6358d948814da54"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-10-31T10:11:58.876981+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -229,15 +229,15 @@ Deltagere i introduksjonsprogram skal ha én samlet integreringsplan for deltage
 
 > Endret ved lov [20 juni 2025 nr. 35](lov/2025-06-20-35) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1102](forskrift/2025-06-20-1102)).
 
-### § 16. Integreringskontrakt
+### § 16. Integreringserklæring
 
-Kommunen og deltageren skal inngå en integreringskontrakt samtidig som det utarbeides en integreringsplan etter [§ 15](lov/2020-11-06-127/§15). Kontrakten skal angi kommunens og deltagerens gjensidige forpliktelser.
+Deltageren skal signere en integreringserklæring i forbindelse med at det utarbeides en integreringsplan etter [§ 15](lov/2020-11-06-127/§15).
 
-Kommunen skal i kontrakten forplikte seg til å tilby introduksjonsprogram og opplæring i norsk og samfunnskunnskap etter [kapittel 4](lov/2020-11-06-127/kap4) og [6](lov/2020-11-06-127/kap6), slik at deltageren kan oppfylle sitt sluttmål etter [§§ 13](lov/2020-11-06-127/§13) eller [14](lov/2020-11-06-127/§14) og sitt norskmål etter [§ 31](lov/2020-11-06-127/§31).
+Integreringserklæringen skal angi deltagerens forpliktelser som deltager i introduksjonsprogrammet, og sentrale plikter og rettigheter som gjelder for personer som bor i Norge.
 
-Deltageren skal i kontrakten forplikte seg til å følge opp målene og elementene som er fastsatt i integreringsplanen, jf. [§ 15](lov/2020-11-06-127/§15).
+Departementet kan gi forskrift om innholdet i integreringserklæringen.
 
-> Endret ved lov [20 juni 2025 nr. 35](lov/2025-06-20-35) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1102](forskrift/2025-06-20-1102)). **Endres** ved lov [12 juni 2026 nr. 23](lov/2026-06-12-23) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2188](forskrift/2026-10-30-2188)).
+> Endret ved lover [20 juni 2025 nr. 35](lov/2025-06-20-35) (i kraft 1 jan 2026 iflg. [res. 20 juni 2025 nr. 1102](forskrift/2025-06-20-1102)), [12 juni 2026 nr. 23](lov/2026-06-12-23) (i kraft 1 jan 2027 iflg. [res. 30 okt 2026 nr. 2188](forskrift/2026-10-30-2188)).
 
 ### § 17. Fravær og permisjoner
 
