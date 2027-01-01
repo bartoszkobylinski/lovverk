@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1992-08-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "943112324b71998ea2c56349014bf7ea9cdb45919982048f7d8c0e8ac38ef2db"
+xml_hash: "fe803f2521387841939d99124b7f1e58769a824707c19c7d20d7caf5008c0293"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -98,24 +98,24 @@ Ved betaling via bank skal forhåndstrykket blankett med kundeidentifikasjon (KI
 
 Gebyr skal betales i henhold til følgende satser:
 
-- Nyregistrering og bareboatregistrering kr 4 408
-- Registrering av endring eier kr 2 656
-- Endring av andre juridiske roller kr 1 329
-- Endring av skips navn kr 3 531
-- Endring av hjemsted kr 889
-- Registrering av pant kr 3 101
-- Registrering av flåtepant kr 3 101 pr. skip
-- Samtykke/påtegning av pant kr 2 656
-- Sletting av fartøy/bareboatregistrering kr 2 656
-- Bareboat-utflagging kr 2 656
-- Pantattest/utskrift kr 796
-- Hjemmels- og heftelsesattest kr 796
-- Slettelsesattest kr 796
-- Journalbekreftelse kr 796
-- Kopi av dokument kr 308
-- Skipsliste kr 796.
+- Nyregistrering og bareboatregistrering kr 4 540
+- Registrering av endring eier kr 2 735
+- Endring av andre juridiske roller kr 1 369
+- Endring av skips navn kr 3 637
+- Endring av hjemsted kr 916
+- Registrering av pant kr 3 194
+- Registrering av flåtepant kr 3 194 pr. skip
+- Samtykke / påtegning av pant kr 2 736
+- Sletting av fartøy / bareboatregistrering kr 2 736
+- Bareboat-utflagging kr 2 736
+- Pantattest/utskrift kr 819
+- Hjemmels- og heftelsesattest kr 819
+- Slettelsesattest kr 819
+- Journalbekreftelse kr 819
+- Kopi av dokument kr 317
+- Skipsliste kr 819.
 
-> Endret ved [forskrifter 16 des 1994 nr. 1118](forskrift/1994-12-16-1118), [18 des 1998 nr. 1209](forskrift/1998-12-18-1209) (i kraft 1 jan 1999), [17 des 1999 nr. 1353](forskrift/1999-12-17-1353) (i kraft 1 jan 2000), [15 feb 2008 nr. 155](forskrift/2008-02-15-155) (i kraft 1 juli 2008), [11 juli 2008 nr. 805](forskrift/2008-07-11-805), [14 des 2009 nr. 1647](forskrift/2009-12-14-1647) (i kraft 1 jan 2010), [28 april 2010 nr. 632](forskrift/2010-04-28-632) (i kraft 1 juli 2010), [22 des 2010 nr. 1845](forskrift/2010-12-22-1845) (i kraft 1 jan 2011), [5 jan 2012 nr. 18](forskrift/2012-01-05-18), [11 jan 2013 nr. 29](forskrift/2013-01-11-29), [19 des 2013 nr. 1615](forskrift/2013-12-19-1615) (i kraft 1 jan 2014), [19 des 2014 nr. 1854](forskrift/2014-12-19-1854) (i kraft 1 jan 2015), [15 des 2015 nr. 1672](forskrift/2015-12-15-1672) (i kraft 1 jan 2016), [20 des 2016 nr. 1730](forskrift/2016-12-20-1730) (i kraft 1 jan 2017), [18 des 2017 nr. 2198](forskrift/2017-12-18-2198) (i kraft 1 jan 2018), [20 des 2018 nr. 2187](forskrift/2018-12-20-2187) (i kraft 1 jan 2019), [20 des 2019 nr. 2092](forskrift/2019-12-20-2092) (i kraft 1 jan 2020), [26 juni 2020 nr. 1403](forskrift/2020-06-26-1403) (i kraft 1 juli 2020), [27 juli 2020 nr. 1597](forskrift/2020-07-27-1597) (i kraft 1 aug 2020), [23 des 2020 nr. 3160](forskrift/2020-12-23-3160) (i kraft 1 jan 2021), [21 des 2021 nr. 3825](forskrift/2021-12-21-3825) (i kraft 1 jan 2022), [20 des 2022 nr. 2451](forskrift/2022-12-20-2451) (i kraft 1 jan 2023), [22 des 2023 nr. 2315](forskrift/2023-12-22-2315) (i kraft 1 jan 2024), [23 des 2024 nr. 3433](forskrift/2024-12-23-3433) (i kraft 1 jan 2025), [15 jan 2025 nr. 40](forskrift/2025-01-15-40), [10 des 2025 nr. 2850](forskrift/2025-12-10-2850) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 16 des 1994 nr. 1118](forskrift/1994-12-16-1118), [18 des 1998 nr. 1209](forskrift/1998-12-18-1209) (i kraft 1 jan 1999), [17 des 1999 nr. 1353](forskrift/1999-12-17-1353) (i kraft 1 jan 2000), [15 feb 2008 nr. 155](forskrift/2008-02-15-155) (i kraft 1 juli 2008), [11 juli 2008 nr. 805](forskrift/2008-07-11-805), [14 des 2009 nr. 1647](forskrift/2009-12-14-1647) (i kraft 1 jan 2010), [28 april 2010 nr. 632](forskrift/2010-04-28-632) (i kraft 1 juli 2010), [22 des 2010 nr. 1845](forskrift/2010-12-22-1845) (i kraft 1 jan 2011), [5 jan 2012 nr. 18](forskrift/2012-01-05-18), [11 jan 2013 nr. 29](forskrift/2013-01-11-29), [19 des 2013 nr. 1615](forskrift/2013-12-19-1615) (i kraft 1 jan 2014), [19 des 2014 nr. 1854](forskrift/2014-12-19-1854) (i kraft 1 jan 2015), [15 des 2015 nr. 1672](forskrift/2015-12-15-1672) (i kraft 1 jan 2016), [20 des 2016 nr. 1730](forskrift/2016-12-20-1730) (i kraft 1 jan 2017), [18 des 2017 nr. 2198](forskrift/2017-12-18-2198) (i kraft 1 jan 2018), [20 des 2018 nr. 2187](forskrift/2018-12-20-2187) (i kraft 1 jan 2019), [20 des 2019 nr. 2092](forskrift/2019-12-20-2092) (i kraft 1 jan 2020), [26 juni 2020 nr. 1403](forskrift/2020-06-26-1403) (i kraft 1 juli 2020), [27 juli 2020 nr. 1597](forskrift/2020-07-27-1597) (i kraft 1 aug 2020), [23 des 2020 nr. 3160](forskrift/2020-12-23-3160) (i kraft 1 jan 2021), [21 des 2021 nr. 3825](forskrift/2021-12-21-3825) (i kraft 1 jan 2022), [20 des 2022 nr. 2451](forskrift/2022-12-20-2451) (i kraft 1 jan 2023), [22 des 2023 nr. 2315](forskrift/2023-12-22-2315) (i kraft 1 jan 2024), [23 des 2024 nr. 3433](forskrift/2024-12-23-3433) (i kraft 1 jan 2025), [15 jan 2025 nr. 40](forskrift/2025-01-15-40), [10 des 2025 nr. 2850](forskrift/2025-12-10-2850) (i kraft 1 jan 2026), [19 des 2026 nr. 3191](forskrift/2026-12-19-3191) (i kraft 1 jan 2027).
 
 ## Kapittel 2. Fremgangsmåte mv. ved registrering
 
