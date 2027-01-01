@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-08-14"
-xml_hash: "994dd12da84eed5cd1a2bc25828e87f2df768becaf46c4bab8d0fce5560b8389"
+xml_hash: "fdb007d1ceb2edb7da69ae5c401235d2e540110a5fc72e8dd3adaf3192577568"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-10T19:19:11.230559+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -748,10 +748,10 @@ Oppdragsgiveren kan gjennomføre en anskaffelse uten konkurranse dersom
 4. oppdragsgiveren skal inngå en kontrakt om nye tjenester eller bygge- og anleggsarbeider som er en gjentakelse av lignende tjenester eller bygge- og anleggsarbeider som er utført i forbindelse med en tidligere kontrakt mellom oppdragsgiveren og den samme leverandøren. Dette gjelder bare når den tidligere kontrakten er inngått etter en konkurranse som er kunngjort etter [§ 17-2](forskrift/2016-08-12-975/§17-2), og de nye tjenestene eller bygge- og anleggsarbeidene er i samsvar med det prosjektet som denne kontrakten gjaldt. Oppdragsgiveren skal i anskaffelsesdokumentene for den opprinnelige konkurransen angi omfanget av slike nye tjenester eller bygge- og anleggsarbeider, vilkårene for å inngå en ny kontrakt om disse ytelsene, og at han forbeholder seg retten til å inngå kontrakten uten konkurranse. Oppdragsgiveren skal inkludere den anslåtte verdien av de nye tjenestene eller bygge- og anleggsarbeidene i beregningen av verdien av den opprinnelige kontrakten. Oppdragsgiveren kan inngå en slik kontrakt inntil tre år etter at den opprinnelige kontrakten ble inngått;
 5. anskaffelsen gjelder varer som noteres og kjøpes på en varebørs;
 6. oppdragsgiveren kan anskaffe varer til en pris som ligger vesentlig under normale markedspriser, på grunnlag av et usedvanlig fordelaktig tilbud som foreligger i et meget begrenset tidsrom;
-7. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en gjeldsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
+7. anskaffelsen gjelder varer eller tjenester som oppdragsgiveren kan anskaffe på særlig fordelaktige vilkår hos en leverandør som har stanset forretningsførselen, eller hos en forvalter av et konkursbo, en rekonstruksjonsforhandling eller en tilsvarende prosess med hjemmel i lov eller forskrift;
 8. oppdragsgiveren skal inngå en tjenestekontrakt med vinneren av en plan- og designkonkurranse.
 
-> **Endres** ved forskrift [6 des 2026 nr. 2704](forskrift/2026-12-06-2704) (i kraft 1 jan 2027).
+> Endret ved forskrift [6 des 2026 nr. 2704](forskrift/2026-12-06-2704) (i kraft 1 jan 2027).
 
 ### Kapittel 10. Konkurransegrunnlag
 
