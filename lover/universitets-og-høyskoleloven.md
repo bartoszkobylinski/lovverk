@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kunnskapsdepartementet"
 date_in_force: "2024-08-01"
-last_change_in_force: "2026-08-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2025-08-20"
-xml_hash: "e513524327cd94260c0e94fa87134a7e929908fbdf146d31e2844e9520ab3c76"
+xml_hash: "ca82a2ee1dfa4cc92924f1dfbc065a439656c646a01dffb2bc81b5fe9fc0241a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -445,13 +445,13 @@ Departementet kan gi forskrift om institusjonenes rapporteringsplikt og meldepli
 
 ### § 6-6. Krav til regnskap og revisjon
 
-Private universiteter og høyskoler som er små foretak etter [regnskapsloven](lov/1998-07-17-56), skal følge reglene i [regnskapsloven](lov/1998-07-17-56) for mellomstore foretak. Unntaket fra revisjonsplikten i [revisorloven § 2-1](lov/2020-11-20-128/§2-1), jf. [aksjeloven § 7-6](lov/1997-06-13-44/§7-6), gjelder ikke for private universiteter og høyskoler.
+[Regnskapslovens](lov/1998-07-17-56) unntak for små foretak gjelder ikke for private universiteter og høyskoler. Unntaket fra revisjonsplikten i [revisorloven § 2-1](lov/2020-11-20-128/§2-1), jf. [aksjeloven § 7-6](lov/1997-06-13-44/§7-6), gjelder ikke for private universiteter og høyskoler.
 
 Private universiteter og høyskoler skal ha et økonomisk skille mellom de akkrediterte og de ikke-akkrediterte delene av virksomheten. Det skal gå fram av regnskapene at institusjonene opprettholder et slikt skille.
 
 Departementet kan gi forskrift om krav til regnskap, dokumentasjon og revisjon.
 
-> Endret ved lov [10 april 2025 nr. 11](lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](forskrift/2025-06-24-1203)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
+> Endret ved lover [10 april 2025 nr. 11](lov/2025-04-10-11) (i kraft 1 aug 2025 iflg. [res. 24 juni 2025 nr. 1203](forskrift/2025-06-24-1203)), [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 6-7. Pålegg om retting
 
