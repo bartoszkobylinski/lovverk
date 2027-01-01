@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2024-07-01"
-last_change_in_force: "2026-08-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "0a960d843bb47be7b543c33b63a98433227dfd5bf9d212cf20a1296c8dc5ebb1"
+xml_hash: "5dc98caa9df87bfe67e514669a9f69988a44e8559267500126360ce1c28788fa"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -145,9 +145,9 @@ Lege kan søke om viktige legemidler på vegne av pasienten. Takst H1 brukes ved
 
 ## Kapittel II. Takster for allmennlege og privatpraktiserende spesialist
 
-> Kapittel II endret ved forskrifter [19 des 2024 nr. 3289](forskrift/2024-12-19-3289) (i kraft 1 jan 2025), [30 juni 2025 nr. 1416](forskrift/2025-06-30-1416) (i kraft 1 juli 2025), [18 des 2025 nr. 2683](forskrift/2025-12-18-2683) (i kraft 1 jan 2026), [19 des 2025 nr. 2745](forskrift/2025-12-19-2745) (i kraft 1 jan 2026), [25 juni 2026 nr. 1377](forskrift/2026-06-25-1377) (i kraft 1 juli 2026). **Endres** ved forskrifter [28 okt 2026 nr. 2219](forskrift/2026-10-28-2219) (i kraft 1 jan 2027), [17 des 2026 nr. 3011](forskrift/2026-12-17-3011) (i kraft 1 jan 2027).
+> Kapittel II endret ved forskrifter [19 des 2024 nr. 3289](forskrift/2024-12-19-3289) (i kraft 1 jan 2025), [30 juni 2025 nr. 1416](forskrift/2025-06-30-1416) (i kraft 1 juli 2025), [18 des 2025 nr. 2683](forskrift/2025-12-18-2683) (i kraft 1 jan 2026), [19 des 2025 nr. 2745](forskrift/2025-12-19-2745) (i kraft 1 jan 2026), [25 juni 2026 nr. 1377](forskrift/2026-06-25-1377) (i kraft 1 juli 2026), [28 okt 2026 nr. 2219](forskrift/2026-10-28-2219) (i kraft 1 jan 2027), [17 des 2026 nr. 3011](forskrift/2026-12-17-3011) (i kraft 1 jan 2027).
 
-### Takster fra 1. juli 2026
+### Takster fra 1. januar 2027
 
 1. Enkle pasientkontakter
 2. Konsultasjoner og sykebesøk
@@ -178,7 +178,7 @@ Lege kan søke om viktige legemidler på vegne av pasienten. Takst H1 brukes ved
 
 | *Takst* | *Tekst* | *Hon.* | *Ref.* | *Egen.* | *Merk.* | *Rep.* |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2ad | Konsultasjon hos allmennlege.<br>Ugyldig takstkombinasjon: 1, 2ak, 2as, 2at, 2av, 2aft, 2afv, 2aks, 2akt, 2akv, 2sf, 2ss, 2ssd, 3, 4, 11 med unntak av 11f, 11e, 12, 13, 14, 15, 21, 217c, 621, 622, 623, 624. | 194,– | 15,– | 179,– | B1, B2, B6 | 0 |
+| 2ad | Konsultasjon hos allmennlege.<br>Ugyldig takstkombinasjon: 1, 2ak, 2as, 2at, 2av, 2aft, 2afv, 2aks, 2akt, 2akv, 2sf, 2ss, 2ssd, 3, 4, 11 med unntak av 11f, 11e, 12, 13, 14, 15, 21, 217c, 621, 622, 623, 624. | 202,– | 23,– | 179,– | B1, B2, B6 | 0 |
 | 2ak | Konsultasjon hos allmennlege.<br>Ugyldig takstkombinasjon: 1, 2ad, 2as, 2at, 2av, 2aft, 2afv, 2aks, 2akt, 2akv, 2sf, 2ss, 2ssd, 3, 4, 11 med unntak av 11e og 11f, 12, 13, 14, 15, 21, 217c, 621, 622, 623, 624. | 395,– | 94,– | 301,– | B1, B2, B6, D1 | 0 |
 | 2as | Digital konsultasjon, tekst, hos fastlege og på legevakt (dagtid). Hos fastlege kan taksten kun kombineres med H1, 2bd, 2cd, 2cdd, 2dds, 2hd, 2ld, 2p, 2j, 2sm.<br>På legevakt kan taksten kun kombineres med 2cd, 2cdd, 2dd | 179, | 0,– | 179,– | B9, B1 | 0 |
 | 2at | Digital konsultasjon, telefon, hos fastlege og på legevakt (dagtid). Hos fastlege kan taksten kun kombineres med H1, 2bd, 2cd, 2cdd, 2dd, 2hd, 2j, 2ld, 2p, 2sm, 7, 100, 101, 105, 10a, 10b, 10c, 10d, 110, 111, 121a, 129g, 177a, 215, 322, 507c, 507d, 612a, 612b, 615, 616, 617, 618, 701a, 701c, 705a, 705g, 705h, 705k, 706f, 706h, 706l, 707, 708a, 708b, 708c, 708d, 708e, 709, 710, 711, 712.<br>På legevakt kan taksten kun kombineres med 2cd, 2cdd, 2dd, 7, 8, 612a, 612b, 615, 616, 617 | 193,– | 14,– | 179,– | B9, B1, B2 | 0 |
@@ -189,9 +189,9 @@ Lege kan søke om viktige legemidler på vegne av pasienten. Takst H1 brukes ved
 | 2akt | Digital konsultasjon, telefon, på legevakt (kveld).<br>Taksten kan kun kombineres med 2ck, 2dk, 7, 612a, 612b, 615, 616, 617. | 370,– | 69,– | 301,– | B9, B1, D1 | 0 |
 | 2akv | Digital konsultasjon, video, på legevakt (kveld).<br>Taksten kan kun kombineres med 2ck, 2dk, 7, 612a, 612b, 615, 616, 617. | 370,– | 69,– | 301,– | B9, B1, D1 | 0 |
 | 2bd | Tillegg ved konsultasjon hos fastlege for pasient som ikke er tilknyttet fastlegeordningen. Taksten refunderes ikke av trygden. Taksten kan ikke kreves ved øyeblikkelig hjelp, jf. [helsepersonelloven § 7](lov/1999-07-02-64/§7).<br>Ugyldig takstkombinasjon: 1, 2ak, 2ck, 2hd, 3, 4, 11, 12, 13, 14, 15, 21, 621, 622, 623, 624. | 131,– | 0,– | 131,– |  | 0 |
-| 2cd | Tillegg for tidsbruk ved konsultasjonsvarighet utover 20 min. per påbegynt 5 min.<br>Ugyldig takstkombinasjon: 1, 2aft, 2afv, 2aks, 2akt, 2akv 2ak, 2ck, 3, 4, 11 med unntak av 11e, 12, 13, 110, 215, 217c, 621, 622, 623, 624. | 132,– | 132,– | 0,– | B1, B6 | rep. |
+| 2cd | Tillegg for tidsbruk ved konsultasjonsvarighet utover 20 min. per påbegynt 5 min.<br>Ugyldig takstkombinasjon: 1, 2aft, 2afv, 2aks, 2akt, 2akv 2ak, 2ck, 3, 4, 11 med unntak av 11e, 12, 13, 110, 215, 217c, 621, 622, 623, 624. | 148,– | 148,– | 0,– | B1, B6 | rep. |
+| 2cdd | Tillegg for tidsbruk ved konsultasjonsvarighet utover 20 min. per påbegynt 5 min. Kan kun kreves av spesialist i allmennmedisin. Det er et vilkår at spesialistgodkjenningen er oppnådd i løpet av de siste 5 år, eller at legen har fått godkjent etterutdanningsprogram i allmennmedisin i Norge i løpet av de siste 5 år.<br>Ugyldig takstkombinasjon: 1, 2aft, 2afv, 2aks, 2akt, 2akv, 2ak, 2cdl, 2ck, 3, 4, 11 med unntak av 11e, 12, 13, 110, 215, 217c, 621, 622, 623, 624. | 8,– | 8,– | 0,– | B1, B6 | rep. |
 | 2cdl | Tillegg for tidsbruk ved konsultasjonsvarighet utover 20 min. per påbegynt 15 min. Taksten gjelder for legevakt på dagtid.<br>Ugyldig takstkombinasjon: 1, 2cd, 2cdd, 2aft, 2afv, 2aks, 2akt, 2akv 2ak, 2ck, 11, 110, 215, 217c. | 257,– | 257,– | 0,– | B1, B6 | rep. |
-| 2cdd | Tillegg for tidsbruk ved konsultasjonsvarighet utover 20 min. per påbegynt 5 min. Kan kun kreves av spesialist i allmennmedisin. Det er et vilkår at spesialistgodkjenningen er oppnådd i løpet av de siste 5 år, eller at legen har fått godkjent etterutdanningsprogram i allmennmedisin i Norge i løpet av de siste 5 år.<br>Ugyldig takstkombinasjon: 1, 2aft, 2afv, 2aks, 2akt, 2akv, 2ak, 2cdl, 2ck, 3, 4, 11 med unntak av 11e, 12, 13, 110, 215, 217c, 621, 622, 623, 624. | 7,– | 7,– | 0,– | B1, B6 | rep. |
 | 2ck | Tillegg for tidsbruk ved konsultasjonsvarighet utover 20 min. per påbegynt 15 min.<br>Ugyldig takstkombinasjon: 1, 2ad, 2cd, 2as, 2at, 2av, 3, 4, 11 med unntak av 11e og 11f, 12, 13, 110, 215, 217c, 621, 622, 623, 624. | 231,– | 231,– | 0,– | B1, B6, D1 | rep. |
 | 2dd | Tillegg for spesialist i allmennmedisin. Det er et vilkår at spesialistgodkjenningen er oppnådd i løpet av de siste 5 år, eller at legen har fått godkjent etterutdanningsprogram i allmennmedisin i Norge i løpet av de siste 5 år.<br>Ugyldig takstkombinasjon: 1, 2as, 2dk, 2ss, 2ssd, 3, 4, 11 med unntak av 11e, 12, 13, 14, 15, 217c, 621, 622, 623, 624. | 120,– | 64,– | 56,– | B2, B6 | 0 |
 | 2dds | Tillegg for spesialist i allmennmedisin ved digital konsultasjon, tekst, hos fastlege og på legevakt (dagtid). Det er et vilkår at spesialistgodkjenningen er oppnådd i løpet av de siste 5 år, eller at legen har fått godkjent etterutdanningsprogram i allmennmedisin i Norge i løpet av de siste 5 år. Hos fastlege kan taksten kun kombineres med H1, 2as, 2bd, 2cd, 2cdd, 2hd, 2j, 2ld, 2p, 2sm<br>På legevakt (dagtid) kan taksten kun kombineres med 2as, 2cdl. | 83,– | 27,– | 56,– |  |  |
@@ -210,7 +210,7 @@ Lege kan søke om viktige legemidler på vegne av pasienten. Takst H1 brukes ved
 | 2ss | Deltakelse fra fastlege i samkonsultasjon hos lege i spesialisthelsetjenesten når lege i spesialisthelsetjenesten eller fastlegen vurderer at pasienten har behov for samtidig diagnostikk og/eller behandling/oppfølging. Det er en forutsetning at den enkelte samkonsultasjonen er avtalt mellom nivåene på forhånd, og at pasienten er henvist til spesialisthelsetjenesten. Fastlegen kan delta fysisk, via video eller telefon. Taksten kan kun kreves for fastlegens listeinnbyggere av fastlegen eller dennes stedfortreder. Grunnlaget for bruk av taksten må kunne dokumenteres, herunder hvem fastlegen har deltatt i samkonsultasjon med.<br>Taksten kan ikke benyttes:<br>– i legevakt<br>– dersom samkonsultasjonen blir avlyst eller en av deltakerne ikke møter<br>– som fast samarbeidsform mellom leger<br>Ugyldig takstkombinasjon: alle unntatt 2cd, 2cdd, 2ssd, 21, 2p | 343,– | 343,– | 0,– | B1 |  |
 | 2sm | Jobbfokusert samtale.<br>Helserelatert samtale om jobbmestring med sykmeldt pasient. Må omhandle arbeidsevne, funksjon og tilretteleggingsmuligheter i jobb, fortrinnsvis som beskrevet i oppfølgingsplan. Vurderinger og videre plan må dokumenteres i journal. Oppsummering må sendes til Nav som dialogmelding eller i ny sykmeldingsløsning.<br>Kan kreves ved avventende sykmelding, enkeltstående behandlingsdager, gradert sykmelding, ved endring fra full til gradert sykmelding eller friskmelding der dette anses mest hensiktsmessig, eller ved videreføring av full sykmelding.<br><br>Ugyldig takstkombinasjon: 1, 2ak, 2as, 2ck, 2e, 2gd, 2kd, 14, 101, 612a, 612b, 615 | 200,– | 200,– |  |  |  |
 | 2ssd | Tillegg for spesialist i allmennmedisin. Det er et vilkår at spesialistgodkjenningen er oppnådd i løpet av de siste 5 år, eller at legen har fått godkjent etterutdanningsprogram i allmennmedisin i Norge i løpet av de siste 5 år.<br>Taksten kan ikke benyttes:<br>– i legevakt<br>– dersom samkonsultasjonen blir avlyst eller en av deltakerne ikke møter<br>– som fast samarbeidsform mellom leger<br>Ugyldig takstkombinasjon: alle unntatt 2cd, 2cdd, 2ss, 21, 2p | 120,– | 120,– | 0,– | B1 | 0 |
-| \*3ad | Konsultasjon hos spesialist.<br>Ugyldig takstkombinasjon: 1, 2, 3sf, 3ss, 11, 12, 13, 14, 15, 217c, 621, 622, 623. | 474,– | 31,– | 443,– | B1, B2, B3 | 0 |
+| \*3ad | Konsultasjon hos spesialist.<br>Ugyldig takstkombinasjon: 1, 2, 3sf, 3ss, 11, 12, 13, 14, 15, 217c, 621, 622, 623. | 474,– | 31,– | 443,– | B1, B2, B3, I1 | 0 |
 | \*3ae | Digitalkonsultasjon hos spesialist.<br>Ugyldig takstkombinasjon: 1, 2, 3sf, 3ss, 4a1, 4b1, 4c1, 4c2, 4e, 11, 12, 13, 14, 15, 217c, 620, 621, 622, 623. | 476,– | 33,– | 443,– | B1, B2, B3 | 0 |
 | \*3bd | Tillegg for tidsbruk ved konsultasjon hos spesialist utover 20 min. per påbegynt 15 min. Taksten kan bare benyttes av spesialister som er oppført under takstene 4a1 og 4c1.<br>Ugyldig takstkombinasjon: 1, 2, 4, 11, 12, 13, 101, 102, 110, 215, 217c, 612, 615, 621, 622, 623, 624, 651. | 197,– | 197,– | 0,– | B1 | rep. |
 | \*3c | Tillegg for pasient som ikke har henvisning fra lege, kiropraktor, manuellterapeut, optiker, tannlege eller psykolog. Taksten refunderes ikke av folketrygden.<br>Ugyldig takstkombinasjon: alle unntatt 3a. | 189,– | 0,– | 189,– | B3 |  |
@@ -426,8 +426,6 @@ Typeinndeling:
 | 149a | Lokalbedøvelse og triggerpunktanestesi. Taksten kan ikke repeteres for flere stikk i samme lokasjon.<br>Ugyldig takstkombinasjon: 149b og 155. | 34,– | E2 | rep. 50 % |
 | \*149b | OVA i urethra ved skopi eller terapeutisk blokking.<br>Ugyldig takstkombinasjon: 149a og 155. | 50,– | E2 | 0 |
 | \*150 | Tillegg til konsultasjon for nyhenviste pasienter hos anestesilege tilknyttet multidisiplinær smerteklinikk. Regionalt helseforetak må ha godkjent klinikken for bruk av taksten, basert på dokumentasjon av flerfaglighet og internasjonale retningslinjer (IASP) Ugyldig takstkombinasjon: 4e. | 120,– | E2 | 0 |
-| \*151a | Narkose / sedasjon med intravenøse narkosemidler inntil 30 min. For nødvendige forundersøkelser kan takst 3 og ev. takst 4b benyttes. Ved tannbehandling gjelder takstene for anestesi kun når behandlingen godtgjøres av trygden. Taksten gjelder for spesialist i anestesiologi. | 600,– | E2 | 0 |
-| \*151b | Tillegg for tidsbruk per påbegynt 15 min utover 30 min. ved narkose/sedasjon og spinal/epiduralanestesi. Ved tannbehandling gjelder takstene for anestesi kun når behandlingen godtgjøres av trygden. Taksten gjelder for spesialist i anestesiologi. | 250,– | E2 | rep. |
 | \*151c | Legetilsyn ved farmakologisk uttesting av medikament ved smertebehandling. | 150,– | E2 | 0 |
 | \*152 | Bruk av elektronisk overvåkingsutstyr i forbindelse med intervensjonell smertebehandling. | 325,– | E2 | 0 |
 | \*153b | BLS (epidural og spinal). Taksten gjelder kun for spesialister i anestesiologi og nevrologi. | 355,– | E2 | 0 |
@@ -437,6 +435,7 @@ Typeinndeling:
 | \*155 | Annen injeksjon av lokalanestesi. Taksten gjelder kun for spesialister i anestesiologi, nevrologi, reumatologi og fysikalsk medisin.<br>Ugyldig takstkombinasjon: 149. | 50,– | E2 | rep. 1 |
 | \*156 | Vurdering og oppfølging av opiodbehandling ved smertebehandling. Det forutsettes nært samarbeid med fastlege. | 200,– | E2 | 0 |
 | \*157 | Pulset radiofrekvensbehandling ved smertebehandling. | 455,– | E2 | 0 |
+| \*158 | Utredning eller behandling av pasienter med langvarige, ikke-maligne smerter i muskel/skjelettsystemet i tråd med prinsippene innen det godkjente kompetanseområdet smertemedisin. Kan ikke tas ved injeksjons- eller infusjonsbehandling. Taksten kan ikke tas ved delegering av oppgaver til annet helsepersonell. Taksten kan kreves av spesialister i anestesiologi, fysikalsk medisin og rehabilitering eller nevrologi med avtalepraksis i smertemedisin og som innehar godkjenning i Legeforeningens kompetanseområde i smertemedisin.<br>Taksten kan benyttes inntil 4 ganger per kalenderår per pasient.<br>Ugyldig takstkombinasjon: Alle unntatt 3ad og 617. | 600 | E2 | 0 |
 
 ### Allergologi
 
@@ -503,8 +502,8 @@ Typeinndeling:
 | \*301b | Vestibularisundersøkelser / taking ved video-nystagmografi. | 120,– | E2 | 0 |
 | \*301c | Vestibularisundersøkelser / tyding ved video-nystagmografi. | 100,– | E2 | 0 |
 | \*301d | Video-nystagmo-okulografi. | 270,– | E2 | 0 |
-| \*302 | Tilpassing av tinnitusmaskerer (herunder tinnituspute) inkludert veiledning av pasient. | 170,– | E2 | 0 |
-| \*303 | Avstøpning av øregang. | 71,– | E2 | 50 % |
+| \*302 | Tilpassing av tinnitusmaskerer (herunder tinnituspute) inkludert veiledning av pasient. | 170,– | E2, I1 | 0 |
+| \*303 | Avstøpning av øregang. | 71,– | E2, I1 | 50 % |
 | \*306 | Punksjon av antrum. | 150,– | E2 | 50 % |
 | \*307 | Mindre, kirurgiske prosedyrer i nesen. F.eks. radiofrekvens, conchareduksjoner, fjerning av små polypper uten samtidig bihuleinngrep, diagnostiske inngrep med biopsier fra nesecavitet. | 930,– | E2 | 50 % |
 | 310 | Epistaxis, behandling av pågående blødning med bakre tamponade. | 228,– | E2 | 0 |
@@ -521,18 +520,19 @@ Typeinndeling:
 
 | *Takst* | *Tekst* | *Hon./ref.* | *Merk.* | *Rep.* |
 | --- | --- | --- | --- | --- |
-| \*321 | Toneaudiometri med luft- og beinledning. | 139,– | E2 | 0 |
-| 322 | Toneaudiometri med luftledning. | 60,– | E2 | 0 |
-| \*323 | Taleaudiometri med tre-tall-prøve og enstavelsesord. | 155,– | E2 | 0 |
-| \*324a | Utprøving og tilpassing av høreapparat.<br>Ugyldig takstkombinasjon: 324b. | 600,– | E2 | 0 |
-| \*324b | Utprøving og tilpassing av mer enn ett høreapparat.<br>Ugyldig takstkombinasjon: 324a. | 950,– | E2 | 0 |
-| \*324c | Instruksjon i bruk av høreapparat.<br>Ugyldig takstkombinasjon: 324e. | 338,– | E2 | 0 |
-| \*324d | Bestemmelse av nytten av høreapparat ved taleaudiometri i fritt felt, kvantitativt med tallprøven, kvalitativt med enstavelse-D.B.-ordlister. | 140,– | E2 | 0 |
-| \*324e | Oppfølgende kontroll og ytterligere instruksjon i bruken / eventuell justering av høreapparat.<br>Ugyldig takstkombinasjon: 324c. | 364,– | E2 | 0 |
-| 325 | Undersøkelse av ett eller begge ører for:<br>– recruitment diplakusi; terskelvandring<br>– impedanseendring tympanometri bekesyaudiometri. Taksten kan repeteres dersom flere typer undersøkelser foretas. | 93,– | E2 | rep. 50 % |
-| \*326a | Uformelle prøver og lekeaudiometri på barn. | 160,– | E2 | 0 |
-| \*326b | Uformelle prøver på barn (screeningaudiometri refunderes ikke av trygden). | 61,– | E2 | 0 |
-| \*328a | Elektrisk reponsaudiometri ERA / lydtrykksmåling in situ / otoakustiske emisjoner. | 123,– | E2 | 0 |
+| 320 | Taksten kan kreves av fastlege eller dennes stedfortreder ved audiometri utført som del av utredning av mistenkt hørselstap. Utredningen skal i tillegg omfatte relevant sykehistorie, motivasjon for bruk av høreapparat, otoskopi og vurdering av behov for videre henvisning. Resultatet av audiometrien skal dokumenteres i journal og følge henvisningen ved behov for videre utredning i spesialisthelsetjenesten. | 300,– | E2 | 0 |
+| \*321 | Toneaudiometri med luft- og beinledning. | 139,– | E2, I1 | 0 |
+| \*322 | Toneaudiometri med luftledning. | 60,– | E2,I1 | 0 |
+| \*323 | Taleaudiometri med tre-tall-prøve og enstavelsesord. | 155,– | E2, I1 | 0 |
+| \*324a | Utprøving og tilpassing av høreapparat.<br>Ugyldig takstkombinasjon: 324b. | 600,– | E2, I1 | 0 |
+| \*324b | Utprøving og tilpassing av mer enn ett høreapparat.<br>Ugyldig takstkombinasjon: 324a. | 950,– | E2, I1 | 0 |
+| \*324c | Instruksjon i bruk av høreapparat.<br>Ugyldig takstkombinasjon: 324e. | 338,– | E2, I1 | 0 |
+| \*324d | Bestemmelse av nytten av høreapparat ved taleaudiometri i fritt felt, kvantitativt med tallprøven, kvalitativt med enstavelse-D.B.-ordlister. | 140,– | E2, I1 | 0 |
+| \*324e | Oppfølgende kontroll og ytterligere instruksjon i bruken / eventuell justering av høreapparat.<br>Ugyldig takstkombinasjon: 324c. | 364,– | E2, I1 | 0 |
+| 325 | Undersøkelse av ett eller begge ører for: – recruitment diplakusi; terskelvandring – impedanseendring tympanometri bekesyaudiometri. Taksten kan repeteres dersom flere typer undersøkelser foretas. | 93,– | E2, I1 | rep. 50 % |
+| \*326a | Uformelle prøver og lekeaudiometri på barn. | 160,– | E2, I1 | 0 |
+| \*326b | Uformelle prøver på barn (screeningaudiometri refunderes ikke av trygden). | 61,– | E2, I1 | 0 |
+| \*328a | Elektrisk reponsaudiometri ERA / lydtrykksmåling in situ / otoakustiske emisjoner. | 123,– | E2, I1 | 0 |
 
 ### Øyesykdommer
 
@@ -851,8 +851,8 @@ Typeinndeling:
 
 | *Takst* | *Tekst* | *Hon./ref.* | *Merk.* | *Rep.* |
 | --- | --- | --- | --- | --- |
-| S322 | Toneaudiometri med luftledning. | 60,– | E2 | 0 |
-| S325 | Undersøkelse av ett eller begge ører for:<br>– recruitment diplakusi; terskelvandring<br>– impedanseendring tympanometri bekesyaudiometri. Taksten kan repeteres dersom flere typer undersøkelser foretas. | 76,– | E2 | rep. 50 % |
+| S320 | Taksten kan kreves av fastlege eller dennes stedfortreder ved audiometri utført som del av utredning av mistenkt hørselstap. Utredningen skal i tillegg omfatte relevant sykehistorie, motivasjon for bruk av høreapparat, otoskopi og vurdering av behov for videre henvisning. Resultatet av audiometrien skal dokumenteres i journal og følge henvisningen ved behov for videre utredning i spesialisthelsetjenesten. | 300 | E2 | 0 |
+| S325 | Undersøkelse av ett eller begge ører for:<br>- recruitment diplakusi; terskelvandring<br>- impedanseendring tympanometri bekesyaudiometri.<br>Taksten kan repeteres dersom flere typer undersøkelser foretas. | 76,– | E2 | rep. 50 % |
 
 ### Lungesykdommer
 
@@ -1142,6 +1142,10 @@ I tillegg til takstene 800–870 kan legen beregne en egenandel fra pasienten, j
 Taksten honoreres én gang for hver enkelt refusjonskode, uavhengig av antall søknader og legemidler det søkes om.
 
 Taksten er ikke gjenstand for forhandlinger med Den norske legeforening, men reguleres ensidig av Helse- og omsorgsdepartementet eller det organ departementet bestemmer.
+
+*Merknad I1*
+
+Taksten kan også kreves refundert med grunnlag i arbeid utført av audiograf ansatt ved legekontoret etter delegering fra legespesialist.
 
 ## Kapittel III. Tilskudd til fellesformål for leger
 
