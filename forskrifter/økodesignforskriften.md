@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Klima- og miljødepartementet"
 date_in_force: "2011-03-01"
-last_change_in_force: "2026-07-24"
+last_change_in_force: "2027-01-01"
 last_updated: "2018-05-09"
-xml_hash: "413fc2b2a5788ea8b8f43d1564fd5257b67671d04e938f60a99aa4ea3bdbd059"
+xml_hash: "2b6d6dd3060b14e8ac89c13f3bb1f4d771d73fac17c6be19e41075a4a33ba0cc"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -118,9 +118,12 @@ Et produkt som er miljømerket i tråd med [lov 18. desember 1981 nr. 90](lov/19
 
 ### § 10. Elektriske og elektroniske husholdningsapparater og kontorutstyr med hensyn til energiforbruk i hviletilstand og avslått tilstand
 
-Forordning [(EU) 2023/826](eu/32023r0826) om krav til miljøvennlig utforming av elektriske og elektroniske husholdningsapparater og kontorutstyr med hensyn til effektforbruk i avslått tilstand, hviletilstand og nettverkstilkoblet hviletilstand (hviletilstandsforordningen) i henhold til direktiv [2009/125/EF](eu/32009l0125), som inntatt i [EØS-avtalen vedlegg II kap. IV](avtale/avt-1992-05-02-1-v2/kapIV) nr. 6za, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg II](avtale/avt-1992-05-02-1-v2), protokoll 1 til avtalen og avtalen for øvrig, og med endringene som følger av forordning [(EU) 2023/1670](eu/32023r1670).
+Forordning [(EU) 2023/826](eu/32023r0826) om miljøvennlig utforming av elektriske og elektroniske husholdningsapparater og kontorutstyr med hensyn til effektforbruk i avslått tilstand, hviletilstand og nettverkstilkoblet hviletilstand (hviletilstandsforordningen), som inntatt i [EØS-avtalen vedlegg II kap. IV](avtale/avt-1992-05-02-1-v2/kapIV) nr. 6za og [vedlegg IV](avtale/avt-1992-05-02-1-v4) nr. 26zb, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg II](avtale/avt-1992-05-02-1-v2), [vedlegg IV](avtale/avt-1992-05-02-1-v4), [protokoll 1](avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig, og med endringene som følger av
 
-> Endret ved [forskrifter 18 des 2015 nr. 1781](forskrift/2015-12-18-1781), [2 nov 2017 nr. 1710](forskrift/2017-11-02-1710), [12 feb 2025 nr. 231](forskrift/2025-02-12-231), [19 des 2025 nr. 2799](forskrift/2025-12-19-2799) (i kraft 1 jan 2026). **Endres** ved forskrift [11 des 2026 nr. 2790](forskrift/2026-12-11-2790) (i kraft 1 jan 2027).
+- forordning [(EU) 2023/1670](eu/32023r1670)
+- forordning [(EU) 2023/2533](eu/32023r2533).
+
+> Endret ved forskrifter [18 des 2015 nr. 1781](forskrift/2015-12-18-1781), [2 nov 2017 nr. 1710](forskrift/2017-11-02-1710), [12 feb 2025 nr. 231](forskrift/2025-02-12-231), [19 des 2025 nr. 2799](forskrift/2025-12-19-2799) (i kraft 1 jan 2026), [11 des 2026 nr. 2790](forskrift/2026-12-11-2790) (i kraft 1 jan 2027).
 
 ### § 11. (Opphevet)
 
@@ -144,7 +147,9 @@ Forordning [(EU) 2023/826](eu/32023r0826) om krav til miljøvennlig utforming av
 
 [EØS-avtalen vedlegg IV](avtale/avt-1992-05-02-1-v4) nr. 26u (forordning [(EU) 2019/1782](eu/32019r1782)) om fastsettelse av krav til miljøvennlig utforming av eksterne strømkilder i henhold til europaparlaments- og rådsdirektiv [2009/125/EF](eu/32009l0125), og om oppheving av kommisjonsforordning [(EF) nr. 278/2009](eu/32009r0278), gjelder som forskrift med de tilpasninger som følger av [vedlegg IV](avtale/avt-1992-05-02-1-v4), protokoll 1 til avtalen og avtalen for øvrig.
 
-> Endret ved [forskrifter 5 sep 2013 nr. 1061](forskrift/2013-09-05-1061) (tidligere § 14), [2 nov 2017 nr. 1710](forskrift/2017-11-02-1710), [6 okt 2020 nr. 1977](forskrift/2020-10-06-1977), [12 feb 2025 nr. 231](forskrift/2025-02-12-231). **Endres** ved forskrift [11 des 2026 nr. 2790](forskrift/2026-12-11-2790) (i kraft 1 jan 2027).
+Forordning [(EU) 2025/2052](eu/32025r2052) om miljøvennlig utforming av eksterne strømkilder, trådløse ladere, trådløse ladeplater, batteriladere for bærbare batterier ment til alminnelig bruk og USB Type C-kabler, som inntatt i [EØS-avtalen vedlegg II kap. IV](avtale/avt-1992-05-02-1-v2/kapIV) nr. 6ze og [vedlegg IV](avtale/avt-1992-05-02-1-v4) nr. 26zf, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg II](avtale/avt-1992-05-02-1-v2), [vedlegg IV](avtale/avt-1992-05-02-1-v4), [protokoll 1](avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig.
+
+> Endret ved forskrifter [5 sep 2013 nr. 1061](forskrift/2013-09-05-1061) (tidligere § 14), [2 nov 2017 nr. 1710](forskrift/2017-11-02-1710), [6 okt 2020 nr. 1977](forskrift/2020-10-06-1977), [12 feb 2025 nr. 231](forskrift/2025-02-12-231), [11 des 2026 nr. 2790](forskrift/2026-12-11-2790) (i kraft 1 jan 2027).
 
 ### § 16. Elektriske motorer og turtallsregulatorer
 
@@ -202,9 +207,9 @@ EØS-avtalen vedlegg IV nr. 26g (forordning [(EU) nr. 547/2012](eu/32012r0547), 
 
 ### § 25. Tørketromler
 
-EØS-avtalen vedlegg IV nr. 26f (forordning [(EU) nr. 932/2012](eu/32012r0932), som endret ved forordning [(EU) 2016/2282](eu/32016r2282)) om gjennomføring av europaparlaments- og rådsdirektiv [2009/125/EF](eu/32009l0125) når det gjelder krav til miljøvennlig utforming av tørketromler gjelder som forskrift med de tilpasninger som følger av vedlegg IV, protokoll 1 til avtalen og avtalen for øvrig.
+Forordning [(EU) 2023/2533](eu/32023r2533) om miljøvennlig utforming av husholdningstørketromler, som inntatt i [EØS avtalen vedlegg II kap. IV](avtale/avt-1992-05-02-1-v2/kapIV) nr. 6zd og [vedlegg IV](avtale/avt-1992-05-02-1-v4) nr. 26ze, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg II](avtale/avt-1992-05-02-1-v2), [vedlegg IV](avtale/avt-1992-05-02-1-v4), [protokoll 1](avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig.
 
-> Tilføyd ved [forskrift 31 mai 2013 nr. 557](forskrift/2013-05-31-557) (i kraft 1 juli 2013), endret ved [forskrifter 5 sep 2013 nr. 1061](forskrift/2013-09-05-1061) (tidligere § 24), [2 nov 2017 nr. 1710](forskrift/2017-11-02-1710). **Endres** ved forskrift [11 des 2026 nr. 2790](forskrift/2026-12-11-2790) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 31 mai 2013 nr. 557](forskrift/2013-05-31-557) (i kraft 1 juli 2013), endret ved forskrifter [5 sep 2013 nr. 1061](forskrift/2013-09-05-1061) (tidligere § 24), [2 nov 2017 nr. 1710](forskrift/2017-11-02-1710), [11 des 2026 nr. 2790](forskrift/2026-12-11-2790) (i kraft 1 jan 2027).
 
 ### § 26. Krafttransformatorer
 
@@ -485,4 +490,12 @@ For å lese forordning [(EU) 2024/1834](eu/32024r1834) se her: [pdf-fil](static/
 
 Uoffisiell norsk oversettelse.
 
-> Forordninger tilføyd uten kunngjøring 1 april 2013, 10 okt 2013, 1 sept 2015, 11 feb 2016, tilføyd eller erstattet 23 mars 2016, tilføyd 1 juli 2016, forklarende overskrifter til forordninger fjernet 1 okt 2016, oppdatert med to off. versjoner 25 aug 2017, forordninger tilføyd uten kunngjøring 8 mai 2018. Endret ved forskrifter [19 des 2025 nr. 2799](forskrift/2025-12-19-2799) (i kraft 1 jan 2026), [5 mars 2026 nr. 354](forskrift/2026-03-05-354) (i kraft 24 juli 2026). **Endres** ved forskrift [11 des 2026 nr. 2790](forskrift/2026-12-11-2790) (i kraft 1 jan 2027).
+For å lese forordning [(EU) 2023/2533](eu/32023r2533) se her: [pdf-fil](static/SF/32023r2533u-01.pdf).
+
+Uoffisiell norsk oversettelse.
+
+For å lese forordning [(EU) 2025/2052](eu/32025r2052) se her: [pdf-fil](static/SF/32025r2052u-01.pdf).
+
+Uoffisiell norsk oversettelse.
+
+> Forordninger tilføyd uten kunngjøring 1 april 2013, 10 okt 2013, 1 sept 2015, 11 feb 2016, tilføyd eller erstattet 23 mars 2016, tilføyd 1 juli 2016, forklarende overskrifter til forordninger fjernet 1 okt 2016, oppdatert med to off. versjoner 25 aug 2017, forordninger tilføyd uten kunngjøring 8 mai 2018. Endret ved forskrifter [19 des 2025 nr. 2799](forskrift/2025-12-19-2799) (i kraft 1 jan 2026), [5 mars 2026 nr. 354](forskrift/2026-03-05-354) (i kraft 24 juli 2026), [11 des 2026 nr. 2790](forskrift/2026-12-11-2790) (i kraft 1 jan 2027).
