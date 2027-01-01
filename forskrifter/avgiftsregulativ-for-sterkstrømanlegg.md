@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1988-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "dbe7b7efb9e793312a5747900ce0351f65b1837e1daf217f3f9f3ec70a95274a"
+xml_hash: "f361a2cfe1fcf34466d8faf462c695d30a8e0c81dfbefefa14f12f48e9de427a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -30,69 +30,69 @@ For første besiktigelse (godkjennelse) av et elektrisk sterkstrømanlegg i land
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ytelse inntil | 100 | kVA |  |  | pr. stk. kr | 702,– |
-| Ytelse over | 100 | kVA inntil | 500 | kVA | pr. stk. kr | 912,– |
-| Ytelse over | 500 | kVA inntil | 1 000 | kVA | pr. stk. kr | 1207,– |
-| Ytelse over | 1 000 | kVA inntil | 2 000 | kVA | pr. stk. kr | 1599,– |
-| Ytelse over | 2 000 | kVA inntil | 5 000 | kVA | pr. stk. kr | 2034,– |
-| Ytelse over | 5 000 | kVA inntil | 10 000 | kVA | pr. stk. kr | 2694,– |
-| Ytelse over | 10 000 | kVA inntil | 20 000 | kVA | pr. stk. kr | 3508,– |
-| Ytelse over | 20 000 | kVA inntil | 50 000 | kVA | pr. stk. kr | 4504,– |
-| Ytelse over | 50 000 | kVA inntil | 100 000 | kVA | pr. stk. kr | 5402,– |
-| Ytelse over | 100 000 | kVA |  |  | pr. stk. kr | 6300,– |
+| Ytelse inntil | 100 | kVA |  |  | pr. stk. kr | 727,– |
+| Ytelse over | 100 | kVA inntil | 500 | kVA | pr. stk. kr | 946,– |
+| Ytelse over | 500 | kVA inntil | 1 000 | kVA | pr. stk. kr | 1251,– |
+| Ytelse over | 1 000 | kVA inntil | 2 000 | kVA | pr. stk. kr | 1659,– |
+| Ytelse over | 2 000 | kVA inntil | 5 000 | kVA | pr. stk. kr | 2110,– |
+| Ytelse over | 5 000 | kVA inntil | 10 000 | kVA | pr. stk. kr | 2794,– |
+| Ytelse over | 10 000 | kVA inntil | 20 000 | kVA | pr. stk. kr | 3637,– |
+| Ytelse over | 20 000 | kVA inntil | 50 000 | kVA | pr. stk. kr | 4670,– |
+| Ytelse over | 50 000 | kVA inntil | 100 000 | kVA | pr. stk. kr | 5602,– |
+| Ytelse over | 100 000 | kVA |  |  | pr. stk. kr | 6533,– |
 
 *Omformere, fasekompensatorer, likerettere, elektrokjeler e.l.:*
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ytelse inntil | 1 000 | kVA |  |  | pr. stk. kr | 519,– |
-| Ytelse over | 1 000 | kVA inntil | 2 000 | kVA | pr. stk. kr | 912,– |
-| Ytelse over | 2 000 | kVA inntil | 5 000 | kVA | pr. stk. kr | 1375,– |
-| Ytelse over | 5 000 | kVA inntil | 10 000 | kVA | pr. stk. kr | 1684,– |
-| Ytelse over | 10 000 | kVA inntil | 20 000 | kVA | pr. stk. kr | 2259,– |
-| Ytelse over | 20 000 | kVA inntil | 50 000 | kVA | pr. stk. kr | 2694,– |
-| Ytelse over | 50 000 | kVA inntil | 100 000 | kVA | pr. stk. kr | 3045,– |
-| Ytelse over | 100 000 | kVA |  |  | pr. stk. kr | 3522,– |
+| Ytelse inntil | 1 000 | kVA |  |  | pr. stk. kr | 538,– |
+| Ytelse over | 1 000 | kVA inntil | 2 000 | kVA | pr. stk. kr | 946,– |
+| Ytelse over | 2 000 | kVA inntil | 5 000 | kVA | pr. stk. kr | 1426,– |
+| Ytelse over | 5 000 | kVA inntil | 10 000 | kVA | pr. stk. kr | 1746,– |
+| Ytelse over | 10 000 | kVA inntil | 20 000 | kVA | pr. stk. kr | 2342,– |
+| Ytelse over | 20 000 | kVA inntil | 50 000 | kVA | pr. stk. kr | 2794,– |
+| Ytelse over | 50 000 | kVA inntil | 100 000 | kVA | pr. stk. kr | 3157,– |
+| Ytelse over | 100 000 | kVA |  |  | pr. stk. kr | 3652,– |
 
-Luftledninger med spenning over 1000 V: pr. km. kr 49,11.
+*Luftledninger med spenning over 1000 V: pr. km. kr 50,92*
 
 *Transformatorer med apparatanlegg:*
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ytelse inntil | 50 | kVA |  |  | pr. stk. kr | 239,– |
-| Ytelse over | 50 | kVA inntil | 100 | kVA | pr. stk. kr | 379,– |
-| Ytelse over | 100 | kVA inntil | 250 | kVA | pr. stk. kr | 519,– |
-| Ytelse over | 250 | kVA inntil | 500 | kVA | pr. stk. kr | 702,– |
-| Ytelse over | 500 | kVA inntil | 1 000 | kVA | pr. stk. kr | 912,– |
-| Ytelse over | 1 000 | kVA inntil | 2 000 | kVA | pr. stk. kr | 1235,– |
-| Ytelse over | 2 000 | kVA inntil | 5 000 | kVA | pr. stk. kr | 1501,– |
-| Ytelse over | 5 000 | kVA inntil | 10 000 | kVA | pr. stk. kr | 2034,– |
-| Ytelse over | 10 000 | kVA inntil | 20 000 | kVA | pr. stk. kr | 2343,– |
-| Ytelse over | 20 000 | kVA inntil | 50 000 | kVA | pr. stk. kr | 3045,– |
-| Ytelse over | 50 000 | kVA inntil | 100 000 | kVA | pr. stk. kr | 4504,– |
-| Ytelse over | 100 000 | kVA |  |  | pr. stk. kr | 6300,– |
+| Ytelse inntil | 50 | kVA |  |  | pr. stk. kr | 247,– |
+| Ytelse over | 50 | kVA inntil | 100 | kVA | pr. stk. kr | 393,– |
+| Ytelse over | 100 | kVA inntil | 250 | kVA | pr. stk. kr | 538,– |
+| Ytelse over | 250 | kVA inntil | 500 | kVA | pr. stk. kr | 727,– |
+| Ytelse over | 500 | kVA inntil | 1 000 | kVA | pr. stk. kr | 946,– |
+| Ytelse over | 1 000 | kVA inntil | 2 000 | kVA | pr. stk. kr | 1280,– |
+| Ytelse over | 2 000 | kVA inntil | 5 000 | kVA | pr. stk. kr | 1557,– |
+| Ytelse over | 5 000 | kVA inntil | 10 000 | kVA | pr. stk. kr | 2110,– |
+| Ytelse over | 10 000 | kVA inntil | 20 000 | kVA | pr. stk. kr | 2430,– |
+| Ytelse over | 20 000 | kVA inntil | 50 000 | kVA | pr. stk. kr | 3157,– |
+| Ytelse over | 50 000 | kVA inntil | 100 000 | kVA | pr. stk. kr | 4670,– |
+| Ytelse over | 100 000 | kVA |  |  | pr. stk. kr | 6533,– |
 
 *Fordeling for høy og lav spenning:*
 
 |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
-| Ytelse inntil | 50 | kVA |  |  | pr. stk. kr | 351,– |
-| Ytelse over | 50 | kVA inntil | 100 | kVA | pr. stk. kr | 702,– |
-| Ytelse over | 100 | kVA inntil | 250 | kVA | pr. stk. kr | 1375,– |
-| Ytelse over | 250 | kVA inntil | 500 | kVA | pr. stk. kr | 2034,– |
-| Ytelse over | 500 | kVA inntil | 1 000 | kVA | pr. stk. kr | 3002,– |
-| Ytelse over | 1 000 | kVA inntil | 2 000 | kVA | pr. stk. kr | 4504,– |
-| Ytelse over | 2 000 | kVA inntil | 5 000 | kVA | pr. stk. kr | 6300,– |
-| Ytelse over | 5 000 | kVA inntil | 10 000 | kVA | pr. stk. kr | 8110,– |
-| Ytelse over | 10 000 | kVA inntil | 20 000 | kVA | pr. stk. kr | 10803,– |
-| Ytelse over | 20 000 | kVA inntil | 50 000 | kVA | pr. stk. kr | 14409,– |
-| Ytelse over | 50 000 | kVA inntil | 100 000 | kVA | pr. stk. kr | 17706,– |
-| Ytelse over | 100 000 | kVA |  |  | pr. stk. kr | 26700,– |
+| Ytelse inntil | 50 | kVA |  |  | pr. stk. kr | 364,– |
+| Ytelse over | 50 | kVA inntil | 100 | kVA | pr. stk. kr | 727,– |
+| Ytelse over | 100 | kVA inntil | 250 | kVA | pr. stk. kr | 1426,– |
+| Ytelse over | 250 | kVA inntil | 500 | kVA | pr. stk. kr | 2110,– |
+| Ytelse over | 500 | kVA inntil | 1 000 | kVA | pr. stk. kr | 3114,– |
+| Ytelse over | 1 000 | kVA inntil | 2 000 | kVA | pr. stk. kr | 4670,– |
+| Ytelse over | 2 000 | kVA inntil | 5 000 | kVA | pr. stk. kr | 6533,– |
+| Ytelse over | 5 000 | kVA inntil | 10 000 | kVA | pr. stk. kr | 8410,– |
+| Ytelse over | 10 000 | kVA inntil | 20 000 | kVA | pr. stk. kr | 11203,– |
+| Ytelse over | 20 000 | kVA inntil | 50 000 | kVA | pr. stk. kr | 14942,– |
+| Ytelse over | 50 000 | kVA inntil | 100 000 | kVA | pr. stk. kr | 18361,– |
+| Ytelse over | 100 000 | kVA |  |  | pr. stk. kr | 27688,– |
 
 Avgiftssatsene reguleres årlig i samsvar med justeringene i de årlige statsbudsjetter for lønns- og prisvekst.
 
-> Endret ved [forskrifter 21 des 2004 nr. 1741](forskrift/2004-12-21-1741) (i kraft 1 jan 2005), [18 des 2006 nr. 1472](forskrift/2006-12-18-1472) (i kraft 1 jan 2007), [17 des 2007 nr. 1447](forskrift/2007-12-17-1447) (i kraft 1 jan 2008), [15 des 2008 nr. 1408](forskrift/2008-12-15-1408) (i kraft 1 jan 2009), [15 des 2009 nr. 1651](forskrift/2009-12-15-1651) (i kraft 1 jan 2010), [15 des 2010 nr. 1691](forskrift/2010-12-15-1691) (i kraft 1 jan 2011), [19 des 2011 nr. 1407](forskrift/2011-12-19-1407) (i kraft 1 jan 2012), [19 nov 2012 nr. 1082](forskrift/2012-11-19-1082) (i kraft 1 jan 2013), [12 des 2013 nr. 1493](forskrift/2013-12-12-1493) (i kraft 1 jan 2014), [15 des 2014 nr. 1764](forskrift/2014-12-15-1764) (i kraft 1 jan 2015), [9 des 2015 nr. 1454](forskrift/2015-12-09-1454) (i kraft 1 jan 2016), [13 des 2016 nr. 1570](forskrift/2016-12-13-1570) (i kraft 1 jan 2017), [21 des 2017 nr. 2368](forskrift/2017-12-21-2368) (i kraft 1 jan 2018), [19 des 2018 nr. 2140](forskrift/2018-12-19-2140) (i kraft 1 jan 2019), [18 des 2019 nr. 1890](forskrift/2019-12-18-1890) (i kraft 1 jan 2020). [23 des 2020 nr. 3164](forskrift/2020-12-23-3164) (i kraft 1 jan 2021), [30 des 2021 nr. 3950](forskrift/2021-12-30-3950) (i kraft 1 jan 2022), [19 des 2022 nr. 2330](forskrift/2022-12-19-2330) (i kraft 1 jan 2023), [21 des 2023 nr. 2267](forskrift/2023-12-21-2267) (i kraft 1 jan 2024), [23 des 2024 nr. 3438](forskrift/2024-12-23-3438) (i kraft 1 jan 2025), [22 des 2025 nr. 2859](forskrift/2025-12-22-2859) (i kraft 1 jan 2026).
+> Endret ved [forskrifter 21 des 2004 nr. 1741](forskrift/2004-12-21-1741) (i kraft 1 jan 2005), [18 des 2006 nr. 1472](forskrift/2006-12-18-1472) (i kraft 1 jan 2007), [17 des 2007 nr. 1447](forskrift/2007-12-17-1447) (i kraft 1 jan 2008), [15 des 2008 nr. 1408](forskrift/2008-12-15-1408) (i kraft 1 jan 2009), [15 des 2009 nr. 1651](forskrift/2009-12-15-1651) (i kraft 1 jan 2010), [15 des 2010 nr. 1691](forskrift/2010-12-15-1691) (i kraft 1 jan 2011), [19 des 2011 nr. 1407](forskrift/2011-12-19-1407) (i kraft 1 jan 2012), [19 nov 2012 nr. 1082](forskrift/2012-11-19-1082) (i kraft 1 jan 2013), [12 des 2013 nr. 1493](forskrift/2013-12-12-1493) (i kraft 1 jan 2014), [15 des 2014 nr. 1764](forskrift/2014-12-15-1764) (i kraft 1 jan 2015), [9 des 2015 nr. 1454](forskrift/2015-12-09-1454) (i kraft 1 jan 2016), [13 des 2016 nr. 1570](forskrift/2016-12-13-1570) (i kraft 1 jan 2017), [21 des 2017 nr. 2368](forskrift/2017-12-21-2368) (i kraft 1 jan 2018), [19 des 2018 nr. 2140](forskrift/2018-12-19-2140) (i kraft 1 jan 2019), [18 des 2019 nr. 1890](forskrift/2019-12-18-1890) (i kraft 1 jan 2020). [23 des 2020 nr. 3164](forskrift/2020-12-23-3164) (i kraft 1 jan 2021), [30 des 2021 nr. 3950](forskrift/2021-12-30-3950) (i kraft 1 jan 2022), [19 des 2022 nr. 2330](forskrift/2022-12-19-2330) (i kraft 1 jan 2023), [21 des 2023 nr. 2267](forskrift/2023-12-21-2267) (i kraft 1 jan 2024), [23 des 2024 nr. 3438](forskrift/2024-12-23-3438) (i kraft 1 jan 2025), [22 des 2025 nr. 2859](forskrift/2025-12-22-2859) (i kraft 1 jan 2026), [22 des 2026 nr. 3203](forskrift/2026-12-22-3203) (i kraft 1 jan 2027).
 
 ## § 2.
 
