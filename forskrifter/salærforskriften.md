@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1998-01-01"
-last_change_in_force: "2026-05-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-07-04"
-xml_hash: "3dc3271ecdbe6753a651ea884aa9f0d13d5b9f82909362c210558173eefbd9af"
+xml_hash: "7ed13c61cbf5491d1bf369e3a7a3a1b234cfad24646ac6a625c08bc187038b33"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-09T17:42:05.674472+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -50,13 +50,13 @@ Prosessfullmektig som ikke er advokat/advokatfullmektig og som er oppnevnt i med
 
 Den salærberettigede har krav på salær etter forskriften fra det tidspunkt oppnevnelsen gjelder.
 
-Ved salærfastsettelsen skal salæroppgaven honoreres etter den timesats som gjaldt da arbeidet ble avsluttet.
+Ved salærfastsettelsen skal salæroppgaven honoreres etter den timesatsen som gjaldt da arbeidet ble avsluttet. Forskuddsbetaling etter [§ 6 tredje ledd](forskrift/1997-12-03-1441/§6/ledd/3) skal betales med den timesatsen som gjaldt på tidspunktet for utbetaling av forskuddet.
 
 Den salærberettigede har ikke krav på noe tillegg til det salær han er berettiget til etter salærforskriftene selv om vedkommende p.g.a. oppdraget går glipp av sin faste lønn eller andre oppdrag eller må betale vikar for den tid oppdraget gjelder.
 
 Den salærberettigede har ikke krav på godtgjøring for ventetid mellom hovedforhandling og domsavsigelse hvor domsavsigelsen finner sted samme dag.
 
-> **Endres** ved forskrift [7 des 2026 nr. 2679](forskrift/2026-12-07-2679) (i kraft 1 jan 2027).
+> Endret ved forskrift [7 des 2026 nr. 2679](forskrift/2026-12-07-2679) (i kraft 1 jan 2027).
 
 ## § 4. Hvem som fastsetter salæret
 
