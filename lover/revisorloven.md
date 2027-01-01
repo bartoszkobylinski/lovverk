@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2021-01-01"
-last_change_in_force: "2025-04-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2024-12-02"
-xml_hash: "327dbb2ebb98e14881184c4d496708263eff657223421f54f36cc79cd2d16862"
+xml_hash: "fba0ec22271e85c4ff18564c2e4ad7a1ebde3763296d208400d6020421c400b2"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32006L0043"
@@ -457,9 +457,9 @@ Revisor kan ikke avtale betinget honorar. Honoraret kan heller ikke være helt e
 
 (1) Før et revisjonsforetak påtar seg et oppdrag om lovfestet revisjon eller attestasjon av pliktig bærekraftsrapportering, skal revisjonsforetaket be den revidertes forrige revisor opplyse om det foreligger forhold som tilsier at en ny revisor ikke bør påta seg oppdraget. Den forrige revisoren skal uten hinder av taushetsplikten gi opplysninger som nevnt og opplyse om begrunnelsen for sin fratreden. Opplysningene skal gis skriftlig hvis revisjonsforetaket ber om det. Disse bestemmelsene gjelder på samme måte hvis bærekraftsrapporteringen tidligere ble attestert av en uavhengig tilbyder av attestasjonstjenester, jf. [§ 1-3](lov/2020-11-20-128/§1-3).
 
-(2) Før et revisjonsforetak påtar seg eller fortsetter en lovfestet revisjon av et foretak som er et mellomstort eller stort foretak etter [regnskapsloven § 1-5](lov/1998-07-17-56/§1-5) eller påtar seg eller fortsetter attestasjon av pliktig bærekraftsrapportering etter [regnskapsloven § 2-3](lov/1998-07-17-56/§2-3), skal det vurderes om revisjonsforetaket har nødvendig tilgang på kompetente personer, tid og ressurser til å utføre oppdraget og om den oppdragsansvarlige revisoren har nødvendig godkjenning. Ved lovfestet revisjon av foretak av allmenn interesse skal revisor i tillegg vurdere de forholdene som er angitt i revisjonsforordningen artikkel 6.
+(2) Før et revisjonsforetak påtar seg eller fortsetter en lovfestet revisjon av et foretak som ikke er et lite foretak etter [regnskapsloven § 1-5](lov/1998-07-17-56/§1-5), eller påtar seg eller fortsetter attestasjon av pliktig bærekraftsrapportering etter [regnskapsloven § 2-3](lov/1998-07-17-56/§2-3), skal det vurderes om revisjonsforetaket har nødvendig tilgang på kompetente personer, tid og ressurser til å utføre oppdraget og om den oppdragsansvarlige revisoren har nødvendig godkjenning. Ved lovfestet revisjon av foretak av allmenn interesse skal revisor i tillegg vurdere de forholdene som er angitt i revisjonsforordningen artikkel 6.
 
-> Endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
+> Endret ved lover [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)), [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 9-3. Oppdragsansvarlig revisor
 
@@ -555,17 +555,19 @@ Revisor har plikt til å trekke seg fra et oppdrag om lovfestet revisjon eller a
 
 1. navngi foretaket som har utarbeidet bærekraftsrapporteringen, og angi hvilken bærekraftsrapportering som er attestert og hvilket regelverk som er anvendt ved utarbeidelsen av bærekraftsrapporteringen,
 2. gi en beskrivelse av hva attestasjonen har omfattet, der det minst skal opplyses hvilke attestasjonsstandarder som er anvendt,
-3. gi uttrykk for en mening på grunnlag av et attestasjonsoppdrag som skal gi moderat eller betryggende sikkerhet, om
+3. gi uttrykk for en mening på grunnlag av et attestasjonsoppdrag som skal gi moderat sikkerhet, om
 
    1. bærekraftsrapporteringen er i samsvar med kravene i [regnskapsloven kapittel 2](lov/1998-07-17-56/kap2), inkludert standardene for bærekraftsrapportering, og i samsvar med rapporteringskravene i taksonomiforordningen artikkel 8,
    2. prosessen som foretaket har gjennomført for å identifisere informasjonen som er rapportert i henhold til standardene, og
    3. overholdelsen av kravet om å merke bærekraftsrapporteringen i samsvar med kravene til elektronisk rapporteringsformat etter [regnskapsloven § 2-7](lov/1998-07-17-56/§2-7).
 
-(4) Attestasjonsuttalelsen kan inntas i revisjonsberetningen eller gis som en separat uttalelse.
+(4) Revisor skal ta hensyn til retten for foretak i verdikjeden til den reviderte med færre enn 1 000 årsverk til å ikke gi informasjon etter reglene i [regnskapsloven § 2-4 a femte ledd](lov/1998-07-17-56/§2-4a/ledd/5).
 
-(5) Der attestasjonen er utført av mer enn én revisor, skal revisorene bli enige om resultatet av attestasjonen av bærekraftsrapporteringen og avgi en felles attestasjonsuttalelse. Hvis revisorene ikke blir enige, skal revisorene gi uttrykk for en mening om bærekraftsrapporteringen i hvert sitt avsnitt i attestasjonsuttalelsen og angi årsaken til uenigheten.
+(5) Attestasjonsuttalelsen kan inntas i revisjonsberetningen eller gis som en separat uttalelse.
 
-> Tilføyd ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
+(6) Der attestasjonen er utført av mer enn én revisor, skal revisorene bli enige om resultatet av attestasjonen av bærekraftsrapporteringen og avgi en felles attestasjonsuttalelse. Hvis revisorene ikke blir enige, skal revisorene gi uttrykk for en mening om bærekraftsrapporteringen i hvert sitt avsnitt i attestasjonsuttalelsen og angi årsaken til uenigheten.
+
+> Tilføyd ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)), endret ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ### § 9-8. Særlige krav ved revisjon av konsernregnskaper og attestasjon av pliktig konsolidert bærekraftsrapportering mv.
 
@@ -721,9 +723,9 @@ Ved revisjon av foretak av allmenn interesse er perioden etter [§ 8-8](lov/2020
 
 (6) Bestemmelsene om reaksjoner og sanksjoner i §[§ 14-3](lov/2020-11-20-128/§14-3) til [14-8](lov/2020-11-20-128/§14-8) gjelder for revisjonsforetaket og den oppdragsansvarlige revisoren.
 
-(7) Departementet kan fastsette forskrift om registrering og tilsyn med registrerte revisjonsforetak.
+(7) Departementet kan fastsette forskrift om registrering og tilsyn med registrerte revisjonsforetak og kan i forskriften gi unntak fra første til sjette ledd.
 
-> Endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)). **Endres** ved lov [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
+> Endret ved lover [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)), [18 des 2026 nr. 79](lov/2026-12-18-79) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2979](forskrift/2026-12-18-2979)).
 
 ## Kapittel 13 Kvalitetskontroll mv.
 
@@ -809,7 +811,7 @@ Finanstilsynet har overordnet ansvar for tilsyn med fastsetting av standarder om
 8. artikkel 8 om gjennomgang av revisjonsoppdraget av en revisor som ikke har deltatt i revisjonen
 9. vedtak fattet med hjemmel i [§ 14-3](lov/2020-11-20-128/§14-3) eller [§ 14-4](lov/2020-11-20-128/§14-4).
 
-(2) Fysiske personer kan ilegges overtredelsesgebyr bare for forsettlige eller uaktsomme overtredelser. Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, har overtrådt bestemmelsene nevnt i første ledd.
+(2) Fysiske personer kan ilegges overtredelsesgebyr bare for forsettlige eller uaktsomme overtredelser. Foretak kan ilegges overtredelsesgebyr når foretaket eller noen som har handlet på foretakets vegne, forsettlig eller uaktsomt har overtrådt bestemmelsene nevnt i første ledd.
 
 (3) For juridiske personer kan det fastsettes overtredelsesgebyr på inntil 10 millioner kroner, eller opptil 2 prosent av den samlede årsomsetningen etter siste godkjente årsregnskap. For et morselskap eller et datterselskap av et morselskap som skal utarbeide konsernregnskap etter direktiv [2013/34/EU](eu/32013l0034), skal den relevante samlede omsetningen være den samlede årsomsetningen, eller tilsvarende inntekt etter relevante regnskapsdirektiver, etter siste godkjente konsernregnskap.
 
@@ -817,7 +819,7 @@ Finanstilsynet har overordnet ansvar for tilsyn med fastsetting av standarder om
 
 (5) Departementet kan i forskrift gi nærmere bestemmelser om kvalifisert skyldkrav for å ilegge overtredelsesgebyr.
 
-> Endret ved lov [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)). **Endres** ved lov [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
+> Endret ved lover [21 juni 2024 nr. 42](lov/2024-06-21-42) (i kraft 1 nov 2024 iflg. [res. 11 okt 2024 nr. 2454](forskrift/2024-10-11-2454)), [19 juni 2026 nr. 40](lov/2026-06-19-40) (i kraft 1 jan 2027 iflg. [res. 18 des 2026 nr. 2988](forskrift/2026-12-18-2988)).
 
 ### § 14-6. Momenter ved vedtak om overtredelsesgebyr
 
@@ -882,7 +884,7 @@ Fra 1. mai 2021 for [§ 16-3](lov/2020-11-20-128/§16-3) nr. 10, endringene i [l
 
 (1) En person som ved lovens ikrafttredelse er godkjent som registrert revisor, jf. [lov 15. januar 1999 nr. 2 om revisjon og revisorer kapittel 3](lov/1999-01-15-2/kap3), er fra dette tidspunktet statsautorisert revisor.
 
-(2) En person som ved lovens ikrafttredelse er godkjent revisor, men ikke ansvarlig revisor, jf. [lov 15. januar 1999 nr. 2 om revisjon og revisorer § 3-7](lov/1999-01-15-2/§3-7), må oppfylle kravene til etterutdanning i [§ 5-1](lov/2020-11-20-128/§5-1) fra og med det tredje årsskiftet etter lovens ikrafttredelse. Vedkommende kan bare utpekes som oppdragsansvarlig revisor eller påta seg oppdrag om lovfestet revisjon eller revisorbekreftelser hvis kravene i [§ 5-1](lov/2020-11-20-128/§5-1) første og annet ledd er oppfylt, og vedkommende har dokumentert dette overfor Finanstilsynet etter reglene i § 5-1 fjerde og femte ledd. Personer som ikke har dokumentert fullført etterutdanning etter fristen i denne paragrafen er ikke godkjent som statsautorisert revisor etter fristens utløp. Disse kan søke om godkjenning i henhold til reglene i [§ 3-8](lov/2020-11-20-128/§3-8).
+(2) En person som ved lovens ikrafttredelse er godkjent revisor, men ikke ansvarlig revisor, jf. [lov 15. januar 1999 nr. 2 om revisjon og revisorer § 3-7](lov/1999-01-15-2/§3-7), må oppfylle kravene til etterutdanning i [§ 5-1](lov/2020-11-20-128/§5-1) fra og med det tredje årsskiftet etter lovens ikrafttredelse. Vedkommende kan bare utpekes som oppdragsansvarlig revisor eller påta seg oppdrag om lovfestet revisjon eller revisorbekreftelser hvis kravene i [§ 5-1](lov/2020-11-20-128/§5-1) første og annet ledd er oppfylt, og vedkommende har dokumentert dette overfor Finanstilsynet etter reglene i [§ 5-1](lov/2020-11-20-128/§5-1) fjerde og femte ledd. Personer som ikke har dokumentert fullført etterutdanning etter fristen i denne paragrafen er ikke godkjent som statsautorisert revisor etter fristens utløp. Disse kan søke om godkjenning i henhold til reglene i [§ 3-8](lov/2020-11-20-128/§3-8).
 
 (3) Departementet kan gi overgangsregler.
 
