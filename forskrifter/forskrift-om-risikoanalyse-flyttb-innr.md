@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1994-01-01"
-last_change_in_force: "2022-01-24"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-01-27"
-xml_hash: "ebf6854ceb6df16f4d4576e3be13b14d6717b7b2dafdfbc60ab707b9aa86e8f1"
+xml_hash: "b269f33d35605b4c5679deb4c361121cd3ede63e1385c2e89ab63351f36ec86a"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-03T03:31:10.400978+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -288,11 +288,15 @@ Rederiet skal i risikoanalysen innarbeide pålitelighets-/sårbarhetsanalyse fra
 
 ## Kapittel V: (Opphevet)
 
-> (Opphevet ved [forskrift 11 april 2003 nr. 501](forskrift/2003-04-11-501), i kraft 1 juli 2003.)
+> Opphevet ved forskrift [11 april 2003 nr. 501](forskrift/2003-04-11-501) (i kraft 1 juli 2003).
 
-### §§ 17 – 18. (Opphevet)
+### § 17. (Opphevet)
 
-> Opphevet ved [forskrift 11 april 2003 nr. 501](forskrift/2003-04-11-501) (i kraft 1 juli 2003).
+> Opphevet ved forskrift [11 april 2003 nr. 501](forskrift/2003-04-11-501) (i kraft 1 juli 2003).
+
+### § 18. (Opphevet)
+
+> Endret ved forskrift [2 mars 1999 nr. 396](forskrift/1999-03-02-396) (i kraft 1 sep 1999), opphevet ved [forskrift 11 april 2003 nr. 501](forskrift/2003-04-11-501) (i kraft 1 juli 2003).
 
 ## Kapittel VI: Akseptkriterier med avledede konstruksjonskriterier
 
@@ -398,10 +402,17 @@ Rederiet skal gjennom utførelse av risikoanalysen identifisere mulige dimensjon
    6. Skrog/struktursvikt.
    7. Branner i rom
 
-      - Brann i boligkvarter
-      - Brann i maskinrom.
-      - Brann i arbeidsrom.
-   8. Eksplosjoner i maskinrom og andre utstyrsrom.
+      - brann i boligkvarter
+      - brann i maskinrom
+      - brann i batterirom
+      - brann i rom med elektrokjemiske kondensatorsystemer
+      - brann i arbeidsrom.
+   8. Eksplosjoner i rom
+
+      - eksplosjoner i maskinrom
+      - eksplosjoner i batterirom
+      - eksplosjoner i rom med elektrokjemiske kondensatorsystemer
+      - eksplosjoner i andre utstyrsrom.
    9. Tap av kontroll under forflyttning.
 
       - Kollisjon under forflyttning.
@@ -454,7 +465,7 @@ Rederiet skal gjennom utførelse av risikoanalysen identifisere mulige dimensjon
    3. Trange fluktveier.
    4. Evakueringsmuligheter, p.g.a. stort antall personer og redningsmidler m.v.
 
-> Endret ved [forskrifter 11 april 2003 nr. 501](forskrift/2003-04-11-501) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007). **Endres** ved forskrift [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 11 april 2003 nr. 501](forskrift/2003-04-11-501) (i kraft 1 juli 2003), [29 juni 2007 nr. 1006](forskrift/2007-06-29-1006) (i kraft 1 juli 2007), [25 nov 2026 nr. 2553](forskrift/2026-11-25-2553) (i kraft 1 jan 2027).
 
 ### § 25. Viktige system for sikkerheten
 
