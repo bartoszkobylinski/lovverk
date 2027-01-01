@@ -10,13 +10,13 @@ ministry:
   - "Arbeids- og inkluderingsdepartementet"
   - "Helse- og omsorgsdepartementet"
 date_in_force: "2011-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-01-01"
-xml_hash: "c3446e50b7ee3dac2fe156a6f2bc7fe56d482bd310735d20c651c21f9460efa1"
+xml_hash: "73a1694e56d4eaddc049c03c357ad7661fa67ef7fa8859e448b4d469b0a5eeec"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -163,7 +163,11 @@ Utstyr og sikkerhetssystemer som skal være i drift under unormale situasjoner, 
 
 ### § 10b. Industrielle IKT-systemer
 
-> **Tilføyes** ved forskrift [17 des 2026 nr. 3066](forskrift/2026-12-17-3066) (i kraft 1 jan 2027).
+For å beskytte anleggets industrielle IKT-systemer og tilhørende digital infrastruktur mot feil-, fare- og ulykkessituasjoner skal det foretas en systematisk kartlegging av anleggets tekniske robusthet mot IKT-relaterte farer. Det skal iverksettes tekniske, operasjonelle og organisatoriske beskyttelsestiltak som reduserer muligheten for at digitale angrep og cyberhendelser gir uakseptable konsekvenser.
+
+Kontroll-, sikkerhets- og kommunikasjonssystemer som skal være i drift under unormale situasjoner, skal fungere uavhengig av øvrige IT-systemer.
+
+> Tilføyd ved forskrift [17 des 2026 nr. 3066](forskrift/2026-12-17-3066) (i kraft 1 jan 2027).
 
 ## Kapittel III. Utforming av områder, anlegg, systemer og utstyr
 
@@ -352,11 +356,11 @@ Plassering av brann- og gassdetektorer skal baseres på aktuelle scenarier og si
 
 Landanlegg skal ha et nødavstengningssystem som kan hindre utvikling av fare- og ulykkessituasjoner og begrense konsekvensene av ulykker, jf. [§ 10](forskrift/2010-04-29-612/§10). Systemet skal kunne utføre tiltenkte funksjoner uavhengig av andre systemer.
 
-Nødavstengningssystemet skal utformes slik at det går til eller forblir i en sikker tilstand dersom det oppstår en feil som kan hindre systemet i å virke. Nødavstengningssystemet skal ha en enkel og entydig kommandostruktur. Systemet skal kunne utløses manuelt fra utløsningsstasjoner som er plassert på strategiske steder på landanlegget. Fra det sentrale kontrollrommet skal det være mulig å manuelt aktivisere funksjoner som bringer landanlegget til en sikker tilstand ved svikt i de programmerbare delene av systemet.
+Nødavstengningssystemet skal utformes slik at det går til eller forblir i en sikker tilstand dersom det oppstår en feil som kan hindre systemet i å virke. Nødavstengningssystemet skal ha en enkel og entydig kommandostruktur. Systemet skal kunne utløses manuelt fra utløsningsstasjoner som er plassert på strategiske steder på landanlegget. Fra det sentrale kontrollrommet skal det være mulig å manuelt aktivere funksjoner som bringer landanlegget til en sikker tilstand ved svikt i de programmerbare delene av systemet.
 
 Det skal installeres nødavstengningsventiler som kan stanse hydrokarbon- og kjemikaliestrømmer til og fra landanlegget, og som isolerer brannområdene på landanlegget.
 
-> **Endres** ved forskrift [17 des 2026 nr. 3066](forskrift/2026-12-17-3066) (i kraft 1 jan 2027).
+> Endret ved forskrift [17 des 2026 nr. 3066](forskrift/2026-12-17-3066) (i kraft 1 jan 2027).
 
 ### § 33a. Kontroll- og overvåkingssystem
 
@@ -587,9 +591,9 @@ Programmet skal også inneholde aktiviteter for overvåking og kontroll av svikt
 
 Det skal utarbeides en samlet plan for utføring av vedlikeholdsprogram og korrigerende vedlikeholdsaktiviteter, jf. [styringsforskriften § 12](forskrift/2010-04-29-611/§12).
 
-Det skal foreligge kriterier for setting av prioritet med tilhørende tidsfrister for utføring av de enkelte vedlikeholdsaktivitetene. Kriteriene skal ta hensyn til klassifiseringen som nevnt i [§ 59](forskrift/2010-04-29-612/§59).
+Det skal foreligge kriterier for setting av prioritet. Vedlikeholdsaktiviteter skal gis en prioritet med tilhørende tidsfrister for utføring. Kriteriene skal ta hensyn til klassifiseringen som nevnt i [§ 59](forskrift/2010-04-29-612/§59).
 
-> Tilføyd ved forskrift [16 des 2020 nr. 2946](forskrift/2020-12-16-2946) (i kraft 1 jan 2021). **Endres** ved forskrift [17 des 2026 nr. 3066](forskrift/2026-12-17-3066) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [16 des 2020 nr. 2946](forskrift/2020-12-16-2946) (i kraft 1 jan 2021), endret ved forskrift [17 des 2026 nr. 3066](forskrift/2026-12-17-3066) (i kraft 1 jan 2027).
 
 ### § 59c. Vedlikeholdseffektivitet
 
