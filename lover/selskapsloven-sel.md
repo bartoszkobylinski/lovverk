@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "1986-07-01"
-last_change_in_force: "2024-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-04-25"
-xml_hash: "bcf74fbd4f281979948fdff37307ac405931e0152649905f787ca6b96bf15057"
+xml_hash: "e1564f2b5d867d4afb7bac769d2906936adeb055c157fca017c85861a212d07f"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -492,7 +492,7 @@ Når ikke annet er avtalt kan selskapsandel bare gå over til ny eier med samtyk
 
 (1) En deltaker kan ved skriftlig påbud utelukkes fra selskapet ved utløsing:
 
-1. når det er åpnet konkurs eller offentlig akkordforhandling i deltakerens bo, eller han for øvrig er ute av stand til å dekke sine forpliktelser,
+1. når det er åpnet konkurs eller rekonstruksjonsforhandling i deltakerens bo, eller han for øvrig er ute av stand til å dekke sine forpliktelser,
 2. når deltakeren har krenket selskapsforholdet vesentlig ved mislighold, eller
 3. når tungtveiende grunner ellers tilsier utelukking.
 
@@ -506,7 +506,7 @@ Når ikke annet er avtalt kan selskapsandel bare gå over til ny eier med samtyk
 
 (6) Bestemmelsene i denne paragraf kan fravikes ved avtale.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 2-37. Oppløsing og avvikling
 
@@ -569,7 +569,7 @@ Når ikke annet er avtalt kan selskapsandel bare gå over til ny eier med samtyk
 
 (8) Når oppgjøret er godkjent skal den som forestår avviklingen melde til Foretaksregisteret at selskapet er avviklet. Dette gjelder ikke indre selskap.
 
-> Endret ved [lover 21 juni 1985 nr. 78](lov/1985-06-21-78), [27 juni 1986 nr. 49](lov/1986-06-27-49), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lover 21 juni 1985 nr. 78](lov/1985-06-21-78), [27 juni 1986 nr. 49](lov/1986-06-27-49), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 2-42
 
