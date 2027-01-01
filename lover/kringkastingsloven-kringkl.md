@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Kultur- og likestillingsdepartementet"
 date_in_force: "1994-01-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2025-01-08"
-xml_hash: "c519bba00d8e87f1d1541dac5b1703aafdb5ce9d0da9ec42bd5a99d78a89e109"
+xml_hash: "2f28ad165d635531d6865321af6d1e0b07afb1021903f689bd7be2d20868fb13"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-01T12:17:33.824154+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32002L0022"
@@ -164,7 +164,7 @@ Dersom et tilsynsorgan i en annen EØS-stat sender en anmodning til et tilsynsor
 
 ### § 2-12. Medietilsynets myndighet i grenseoverskridende saker
 
-Medietilsynet kan innhente skriftlig bekreftelse fra kringkaster eller tilbyder av en audiovisuell bestillingstjeneste under norsk jurisdiksjon på at overtredelse av bestemmelser som nevnt i § 44 tredje ledd i markedsføringsloven skal opphøre. Medietilsynet kan videre forby kringkasteren eller tilbyderen av den audiovisuelle bestillingstjenesten å sende innslag hvis det foreligger slik overtredelse i disse innslagene.
+Medietilsynet kan innhente skriftlig bekreftelse fra kringkaster eller tilbyder av en audiovisuell bestillingstjeneste under norsk jurisdiksjon på at overtredelse av bestemmelser som nevnt i [§ 44 tredje ledd](lov/2009-01-09-2/§44/ledd/3) i [markedsføringsloven](lov/2009-01-09-2) skal opphøre. Medietilsynet kan videre forby kringkasteren eller tilbyderen av den audiovisuelle bestillingstjenesten å sende innslag hvis det foreligger slik overtredelse i disse innslagene.
 
 Medietilsynet eller Medieklagenemnda kan fatte vedtak etter første ledd annet punktum med midlertidig virkning dersom det er rimelig grunn til å anta at det foreligger brudd på bestemmelser som Medietilsynet fører tilsyn med etter [markedsføringsloven § 47](lov/2009-01-09-2/§47), og det foreligger en risiko for alvorlig skade på forbrukernes interesser. Tiltaket skal være proporsjonalt og ikke gå lenger enn det som er nødvendig for å nå målet om å stanse overtredelsen. Et vedtak med midlertidig virkning skal gjelde for en bestemt tid som ikke kan overstige tre uker fra virkningstidspunktet. Vedtaket kan fornyes dersom vilkårene i dette ledd er oppfylt.
 
@@ -283,11 +283,42 @@ Medietilsynet skal senest innen en bestemt frist og deretter hvert tredje år ra
 
 ### § 2-22. Plikt til å investere i norskspråklige audiovisuelle verk (investeringsplikt)
 
-> **Tilføyes** ved lov [28 feb 2025 nr. 2](lov/2025-02-28-2) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2510](forskrift/2026-11-27-2510)).
+Tilbydere av audiovisuelle bestillingstjenester plikter å investere direkte i norske audiovisuelle verk et beløp som tilsvarer minst 4 pst. av årlig omsetning. Plikten gjelder også for tilbydere av audiovisuelle bestillingstjenester etablert i andre EØS-land som tilbyr audiovisuelle bestillingstjenester rettet mot et norsk publikum. Med omsetning menes tjenestetilbyderens brutto omsetning i Norge fra den audiovisuelle bestillingstjenesten eksklusiv merverdiavgift, blant annet omsetning fra abonnement, reklame, sponsing og produktplassering.
+
+Første ledd gjelder ikke for
+
+1. Norsk rikskringkasting AS
+2. tjenestetilbydere som har en årsomsetning på under to millioner euro eller dersom tjenesten har en seerandel på under en prosent av det norske markedet,
+3. tjenestetilbydere som ikke tilbyr spillefilm, dokumentarfilm, dramaserier og dokumentarserier.
+
+Medietilsynet kan etter søknad fra tjenestetilbyder gi dispensasjon fra investeringsplikten når tjenestens art eller innhold tilsier at en slik forpliktelse vil være uforholdsmessig. Ved vurderingen skal det særlig tas hensyn til om forpliktelsen ikke vil være praktisk gjennomførbar eller rimelig.
+
+Dersom en tilbyder av audiovisuelle bestillingstjenester investerer mer i et regnskapsår enn forpliktelsen som følger av første ledd, vil den overskytende investeringen kunne regnes inn i ett eller begge av de to påfølgende regnskapsårene.
+
+Departementet kan gi forskrift om unntak fra investeringsplikten, om beregning av investeringsforpliktelsen og om rapporteringsplikt til Medietilsynet.
+
+> Tilføyd ved lov [28 feb 2025 nr. 2](lov/2025-02-28-2) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2510](forskrift/2026-11-27-2510)).
 
 ### § 2-23. Krav til direkte investeringer og norske audiovisuelle verk
 
-> **Tilføyes** ved lov [28 feb 2025 nr. 2](lov/2025-02-28-2) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2510](forskrift/2026-11-27-2510)).
+Direkte investeringer er investeringer i produksjon, kjøp av visningsrettigheter og tilsvarende i norske audiovisuelle verk. Kjøp av visningsrettigheter omfattes bare dersom verket ikke er eldre enn tre år.
+
+Norske audiovisuelle verk skal oppfylle minst tre av følgende vilkår:
+
+1. Manuskriptet eller et annet litterært grunnlag for verket er originalskrevet på norsk, samiske språk, eller de nasjonale minoritetsspråkene kvensk, romani og romanes.
+2. Hovedtemaet er knyttet til norsk historie, kultur eller samfunnsforhold.
+3. Handlingen utspiller seg i Norge eller i en annen EØS-stat.
+4. Verket har et vesentlig bidrag fra opphavere eller utøvende kunstnere bosatt i Norge eller i en annen EØS-stat.
+
+Et norsk audiovisuelt verk skal også være produsert av en produsent som oppfyller følgende vilkår:
+
+1. Produsenten er et audiovisuelt produksjonsforetak som er etablert i Norge eller i en annen EØS-stat, har audiovisuell produksjon som sitt hovedformål, ikke har offentlige organer som hovedeier, og ikke har vesentlige forretningsmessige bindinger til den primære visningsplattformen for prosjektet.
+2. Foretaket skal være organisert som aksjeselskap og være registrert i det norske enhets- eller foretaksregisteret.
+3. Nøkkelmedarbeidere i prosjektet skal ha betydelig profesjonell erfaring innenfor sitt fagfelt.
+
+I vurderingen av hva som utgjør direkte investeringer og norske audiovisuelle verk, kan Medietilsynet innhente en rådgivende uttalelse fra Norsk filminstitutt.
+
+> Tilføyd ved lov [28 feb 2025 nr. 2](lov/2025-02-28-2) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2510](forskrift/2026-11-27-2510)).
 
 ## Kap. 3. Reklame, sponsing m.v.
 
@@ -708,7 +739,7 @@ Med bøter eller fengsel inntil 6 måneder straffes den som forsettlig eller uak
 
 Er overtredelsen foretatt for å fremme virksomhetens interesser eller virksomheten har hatt fordel av overtredelsen bør det betraktes som en skjerpende omstendighet ved straffeutmålingen etter første ledd.
 
-Overtredelse av bestemmelser gitt i eller i medhold av [kapittel 9](lov/1992-12-04-127/kap9), jf. [§ 10-1](lov/1992-12-04-127/§10-1) første ledd, kan straffes uten hinder av de begrensninger som følger av straffeloven §§ 4-8 og [straffeprosessloven § 65](lov/1981-05-22-25/§65) nr. 5 Men bare den som er statsborger eller hjemmehørende i Norge, Danmark, Finland eller Sverige kan straffes for overtredelse av forskrift gitt med hjemmel i § 9-3.
+Overtredelse av bestemmelser gitt i eller i medhold av [kapittel 9](lov/1992-12-04-127/kap9), jf. [§ 10-1](lov/1992-12-04-127/§10-1) første ledd, kan straffes uten hinder av de begrensninger som følger av [straffeloven §§ 4](lov/2005-05-20-28/§4)-[8](lov/2005-05-20-28/§8) og [straffeprosessloven § 65](lov/1981-05-22-25/§65) nr. 5 Men bare den som er statsborger eller hjemmehørende i Norge, Danmark, Finland eller Sverige kan straffes for overtredelse av forskrift gitt med hjemmel i [§ 9-3](lov/1992-12-04-127/§9-3).
 
 > Endret ved [lover 16 juni 1994 nr. 18](lov/1994-06-16-18) (ikr. 28 feb 1997), [17 juni 2005 nr. 98](lov/2005-06-17-98) (ikr. 1 juli 2005 iflg. [res. 17 juni 2005 nr. 631](forskrift/2005-06-17-631)), [6 feb 2015 nr. 7](lov/2015-02-06-7) (ikr. 1 juli 2015 iflg. [res. 12 juni 2015 nr. 633](forskrift/2015-06-12-633)), [19 juni 2015 nr. 65](lov/2015-06-19-65) (ikr. 1 okt 2015).
 
