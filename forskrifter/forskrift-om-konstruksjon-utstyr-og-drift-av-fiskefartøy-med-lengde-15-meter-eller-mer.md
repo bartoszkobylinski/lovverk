@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2000-07-01"
-last_change_in_force: "2026-11-25"
+last_change_in_force: "2027-01-01"
 last_updated: "2012-05-01"
-xml_hash: "325592152706bb1380b38a574a4f897c221747f7264263719172c540be35d4d8"
+xml_hash: "498ba3fb3e17b2f014095be53cf3a12d79e57dea9f607347be837e79ba178487"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -576,7 +576,7 @@ Med hensyn til plassering av innredning vises til kravene i [kapittel 11](forskr
 
 (1) Arrangement med tilhørende komponenter og utstyr skal være arrangert og dimensjonert slik god erfaring tilsier og under rettledning av person som er kyndig på og har erfaring med den aktuelle redskapstypen.
 
-(2) Vedrørende sertifisering, merking, kontroll og egenkontroll mv. av løst utstyr som blokker, sjakler, kjetting, ståltau mv., vises det til forskrift om laste- og losseinnretninger på skip. Førstegangskontroll av slikt utstyr skal utføres av sakkyndig person type A og 5-årlig inngående undersøkelser av sakkyndig person type A eller B. Førstegangskontroll, 5-åringe kontroller og egenkontroller skal føres inn i kontrollboken.
+(2) Løst utstyr som blokker, sjakler, kjetting, ståltau mv. skal sertifiseres og kontrolleres i samsvar med [forskrift om løfteinnretninger, løst løfteutstyr og løfteoperasjoner på skip](forskrift/20261208-2754). Førstegangskontroll, årlige kontroller og 5-årlige kontroller skal føres inn i kontrollbok for dekkskraner, offshorekraner, andre løfteinnretninger og løst løfteutstyr på skip.
 
 (3) Vinsjer og innhivingsmaskineri for trål skal være anordnet slik at ønsket trekkraft kan innstilles og vinsj slakker ut dersom den innstilte trekkraft overskrides.
 
@@ -584,15 +584,13 @@ Med hensyn til plassering av innredning vises til kravene i [kapittel 11](forskr
 
 (5) Hydraulisk manøvrerbart opphengningsarrangement for kraftblokk skal være slik anordnet at svikt i oljetilførsel, slangebrudd, e.l. ikke forårsaker at arrangementet faller ned på en ukontrollert måte.
 
-> Endret ved [forskrift 28 nov 2008 nr. 1318](forskrift/2008-11-28-1318) (i kraft 1 jan 2009). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 28 nov 2008 nr. 1318](forskrift/2008-11-28-1318) (i kraft 1 jan 2009), [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 1 Se [§ 6-4](forskrift/2000-06-13-660/§6-4) femte ledd.
 
-### § 2-21. Personheis og kombinert vare- og personheis
+### § 2-21. (Opphevet)
 
-Bygging, installasjon og drift av personheis og kombinert vare- og personheis skal være i samsvar med regler fra et anerkjent klassifikasjonsselskap, men minst tilsvare kravene som nærmere angitt i vedlegg 2. Kontroll og utstedelse av dokumentasjon skal foretas av kvalifisert person i henhold til [§ 6-7](forskrift/2000-06-13-660/§6-7) fjerde ledd. Rene vareheiser skal tilfredsstille [forskrift av 17. januar 1978 nr. 4](forskrift/1978-01-17-4) om laste- og losseinnretninger på skip.
-
-> Endret ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021). **Oppheves** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Endret ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021), opphevet ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## Kapittel 3. Stabilitet og tilhørende sjødyktighet
 
@@ -2489,12 +2487,7 @@ For besetningens sikkerhet skal det anordnes trappeoppganger og leidere av tilst
 3. Ligger fartøyet til ankers, eller hvis det på annen måte ikke har forbindelse med kai e.l., er skipsføreren ansvarlig for at ferdsel til og fra fartøyet kan skje på betryggende måte.
 4. Anvendes fallrep, skal rekketau og taunett være montert på sidene av atkomstmidlet og ved begge plattformene når atkomstmidlet er i bruk.
 
-(4) Personheis og kombinert vare- og personheis
-
-1. Heisanlegg skal holdes i god stand. Skipsføreren eller rederiet skal sørge for at en kvalifisert person årlig utfører heiskontroll i henhold til [§ 2-21](forskrift/2000-06-13-660/§2-21). Etter kontrollen skal kvalifisert person utstede et dokument som bekrefter at kontrollen er utført. Dette dokumentet skal være anbrakt i heisstolen.
-2. Med kvalifisert person menes her en person med kvalifikasjoner til å foreta beregninger, konstruksjon, kontroll, prøving og sertifisering av personheis og kombinert vare- og personheis som blir installert på fartøy.
-
-> Endret ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Endret ved forskrifter [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021), [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ### § 6-8. Krav til opphengningsarrangement for fallrep mv.
 
@@ -4785,60 +4778,59 @@ Vedlegget gjengis ikke her, men kan anskaffes ved henvendelse til Sjøfartsdirek
 |  | *Paragraf* | *IMO-Res. og MSC/Circ.* | *Konvensjoner og koder* | *Standarder* |
 | --- | --- | --- | --- | --- |
 | *Kapittel 2*<br>Værtette dører<br>Spruttette dører | § 2-4 (2)<br>§ 2-4 (2) |  |  | ISO 6042/<br>NS 6090<br>NS 6091 |
-| Lukedeksler av tre | § 2-5 (3) |  | Lastelinje-<br>konvensjonen,<br>1966 regel 14 og<br>15 |  |
-| Lysventiler og vinduer | § 2-12 (6) |  |  | NS 6141 (ISO 1751, 1977 lysventiler)<br>NS 6149 (ISO<br>3903, 1977<br>vinduer) |
-| Personheis og kombinert<br>vare- og personheis | § 2-21 |  |  | ISO-standard<br>8383 Lifts on<br>ships -<br>specific requirements |
-| *Kapittel 3*<br>Generelt | § 3-1 (2) | Det internasjonale regelverket for intaktstabilitet 2008<br>(IS-koden fra 2008)<br>fastsatt ved<br>MSC.267(85). |  |  |
-| Stabilitetskriterier | § 3-2 (1) nr. 4 | Det internasjonale regelverket for intaktstabilitet 2008<br>(IS-koden fra 2008) fastsatt ved MSC.267(85), del B<br>pkt. 2.4.5.2.1-2.4.5.2.4. |  |  |
-| Sterk vind og rulling | § 3-5 | IMO Res. A.749 (18)<br>pkt. 4.2.4.<br>Fartøy bygget 1. juli<br>2022 eller senere skal<br>oppfylle det<br>internasjonale<br>regelverket for<br>intaktstabilitet 2008<br>(IS-koden fra 2008)<br>fastsatt ved<br>MSC.267(85), del A<br>pkt. 2.3 og del B pkt.<br>2.1.4. |  |  |
-| Inndeling og stabilitet i<br>skadet tilstand | § 3-14 |  | Torremolinos-<br>protokollen<br>1993, bilag 3<br>anbefaling 5 |  |
-| *Kapittel 4*<br>Installasjoner for brennolje,<br>smøreolje og andre<br>brennbare oljer | § 4-10 (7) nr. 1 | MSC/Circ.647 og tillegg MSC/Circ.851 |  |  |
+| Lukedeksler av tre | § 2-5 (3) |  | Lastelinje-konvensjonen, 1966 regel 14 og 15 |  |
+| Lysventiler og vinduer | § 2-12 (6) |  |  | NS 6141<br>(ISO 1751, 1977 lysventiler)<br>NS 6149<br>(ISO 3903, 1977 vinduer) |
+| *Kapittel 3*<br>Generelt | § 3-1 (2) | Det internasjonale regelverket for intaktstabilitet 2008 (IS-koden fra 2008) fastsatt ved MSC.267(85). |  |  |
+| Stabilitetskriterier | § 3-2 (1) nr. 4 | Det internasjonale regelverket for intaktstabilitet 2008 (IS-koden fra 2008) fastsatt ved MSC.267(85), del B pkt. 2.4.5.2.1-2.4.5.2.4. |  |  |
+| Sterk vind og rulling | § 3-5 | IMO Res. A.749 (18) pkt. 4.2.4. Fartøy bygget 1. juli 2022 eller senere skal oppfylle det internasjonale regelverket for intaktstabilitet 2008 (IS-koden fra 2008) fastsatt ved MSC.267(85), del A pkt. 2.3 og del B pkt. 2.1.4. |  |  |
+| Inndeling og stabilitet i skadet tilstand | § 3-14 |  | Torremolinos-protokollen 1993, bilag 3 anbefaling 5 |  |
+| *Kapittel 4*<br>Installasjoner for brennolje, smøreolje og andre brennbare oljer | § 4-10 (7) nr. 1 | MSC/Circ.647 og tillegg MSC/Circ.851 |  |  |
 | Beskyttelse mot støy | § 4-12 | IMO Res. A.468 (XII) |  |  |
-| *Kapittel 5*<br>Definisjoner | § 5-2 (1)<br><br>§ 5-2 (2)<br><br>§ 5-2 (3) nr. 5<br><br>§ 5-2 (4) nr. 4<br><br>§ 5-2 (6) nr. 3<br><br>§ 5-2 (9) |  | IMO FTP-koden[^\*]<br>IMO FTP-koden<br>IMO FTP-koden<br>IMO FTP-koden<br>IMO FTP-koden<br>IMO FTP-koden |  |
+| *Kapittel 5*<br>Definisjoner | § 5-2 (1)<br>§ 5-2 (2)<br>§ 5-2 (3) nr. 5<br>§ 5-2 (4) nr. 4<br>§ 5-2 (6) nr. 3<br>§ 5-2 (9) |  | IMO FTP-koden[^\*]<br>IMO FTP-koden<br>IMO FTP-koden<br>IMO FTP-koden<br>IMO FTP-koden<br>IMO FTP-koden |  |
 | Konstruksjonsdetaljer | § 5-8 (3) nr. 1 |  | IMO FTP-koden |  |
-| Ventilasjonssystemer | § 5-9 (1) nr. 1a<br>§ 5-9 (1) nr. 7d |  | IMO FTP-koden<br>[SOLAS](traktat/1974-11-01-1) II-2 |  |
-| Materialbruk gjennomføring | § 5-11 (2)<br><br>§ 5-11 (3)<br><br>§ 5-11 (4) |  | IMO FTP-koden<br>IMO FTP-koden<br>IMO FTP-koden |  |
-| Automatiske sprinkler,<br>brannalarm- og brannoppdagelsessystemer | § 5-14 (4) | IMO Res. A.800 (19) |  |  |
-| Fast brannslokningsutstyr i<br>lasterom med høy brannrisiko | § 5-16 |  | [SOLAS](traktat/1974-11-01-1), II-2 |  |
-| Brannslokningsutstyr over<br>frityrkoker | § 5-16a |  | [SOLAS](traktat/1974-11-01-1), II-2 |  |
+| Ventilasjonssystemer | § 5-9 (1) nr. 1a<br>§ 5-9 (1) nr. 7d |  | IMO FTP-koden<br>SOLAS II-2 |  |
+| Materialbruk gjennomføring | § 5-11 (2)<br>§ 5-11 (3)<br>§ 5-11 (4) |  | IMO FTP-koden<br>IMO FTP-koden<br>IMO FTP-koden |  |
+| Automatiske sprinkler, brannalarm- og brannoppdagelsessystemer | § 5-14 (4) | IMO Res. A.800 (19) |  |  |
+| Fast brannslokningsutstyr i lasterom med høy brannrisiko | § 5-16 |  | SOLAS, II-2 |  |
+| Brannslokningsutstyr over frityrkoker | § 5-16a |  | SOLAS, II-2 |  |
 | Brannslokningsapparater | § 5-20 (4) |  |  | NS 3910 |
-| Brannslokningsutstyr i<br>maskinrom | § 5-22 (1),<br>nr. 1a<br>nr. 1b<br><br>nr. 1c<br><br>§ 5-22 (5) | MSC/Circ.848<br>MSC/Circ.1267<br>MSC/Circ.1165 | [SOLAS](traktat/1974-11-01-1), II-2<br>[SOLAS](traktat/1974-11-01-1), II-2<br><br>[SOLAS](traktat/1974-11-01-1), II-2 |  |
-| Røykdykkerutstyr | § 5-24 (2) |  | [SOLAS](traktat/1974-11-01-1) II-2<br>For fartøy bygd<br>etter 1. januar<br>2003 gjelder<br>også IMO Fire<br>Safety Systems<br>Code |  |
+| Brannslokningsutstyr i maskinrom | § 5-22 (1),<br>nr. 1a<br>nr. 1b<br>nr. 1c<br>§ 5-22 (5) | MSC/Circ.848<br>MSC/Circ.1267<br>MSC/Circ.1165 | SOLAS, II-2<br>SOLAS, II-2<br>SOLAS, II-2 |  |
+| Røykdykkerutstyr | § 5-24 (2) |  | SOLAS II-2<br>For fartøy bygd etter 1. januar 2003 gjelder også IMO Fire Safety Systems Code |  |
 | Brann- og sikkerhetsplan | § 5-25 (1) | IMO Res. A.1116(30),<br>IMO Res. A.952(23 |  |  |
-| Materialbruk<br>gjennomføringer | § 5-31 (1)<br><br>§ 5-31 (3) |  | IMO FTP-koden<br>IMO FTP-koden |  |
-| Brannslokningsutstyr i<br>maskinrom | § 5-40 (1)<br><br>nr. 1a.<br><br>nr. 1b.<br><br>nr. 1c. | MSC/Circ.848<br>MSC/Circ.1267<br>MSC/Circ.1165 | [SOLAS](traktat/1974-11-01-1), II-2<br><br>[SOLAS](traktat/1974-11-01-1), II-2 |  |
-| Dører § 5-6, § 5-28, § 5-45<br>(vise til ledd) IMO FTP-koden<br><br>Overflatemateriale,<br>rørledning | § 5-48 (1)<br>§ 5-48 (2) |  | IMO FTP-koden<br>IMO FTP-koden |  |
-| Brannslokningsutstyr i<br>maskinrom | § 5-57 (1)<br>nr. 1<br>nr. 2<br>nr. 3 | MSC/Circ.848<br>MSC/Circ.1267<br>MSC/Circ.1165 | [SOLAS](traktat/1974-11-01-1), II-2<br>[SOLAS](traktat/1974-11-01-1), II-2 |  |
+| Materialbruk gjennomføringer | § 5-31 (1)<br>§ 5-31 (3) |  | IMO FTP-koden<br>IMO FTP-koden |  |
+| Brannslokningsutstyr i maskinrom | § 5-40 (1)<br>nr. 1a.<br>nr. 1b.<br>nr. 1c. | MSC/Circ.848<br>MSC/Circ.1267<br>MSC/Circ.1165 | SOLAS, II-2<br>SOLAS, II-2 |  |
+| Dører § 5-6, § 5-28, § 5-45 (vise til ledd) IMO FTP-koden Overflatemateriale, rørledning | § 5-48 (1)<br>§ 5-48 (2) |  | IMO FTP-koden<br>IMO FTP-koden |  |
+| Brannslokningsutstyr i maskinrom | § 5-57 (1)<br>nr. 1<br>nr. 2<br>nr. 3 | MSC/Circ.848<br>MSC/Circ.1267<br>MSC/Circ.1165 | SOLAS, II-2<br>SOLAS, II-2 |  |
 | *Kapittel 6*<br>Alminnelige bestemmelser | § 6-2 (3) |  | ILO-konv. nr. 152 | NS 6200 |
-| Atkomstmidler for los mv. | § 6-6 (1)<br>(losleider) | IMO Res. A.1045(27)<br>MSC.1/Circ.1375 | [SOLAS](traktat/1974-11-01-1) kap. V<br>regel 23 | NS 6248 ISO-standard 799 |
-| Landganger og fallrep | § 6-7 (2) |  |  | ISO-standard<br>7061, 5488,<br>NS 6249 |
-| Krav til<br>opphengingsarrangement for<br>fallrep mv. | § 6-8 (1)<br><br>§ 6-8 (2)<br><br>§ 6-8 (5) |  |  | NS 6249 pkt.<br>6.1.4<br>NS 6249 pkt.<br>6.1.3<br>NS 6249 |
+| Atkomstmidler for los mv. | § 6-6 (1)<br>(losleider) | IMO Res. A.1045(27)<br>MSC.1/Circ.1375 | SOLAS kap. V regel 23 | NS 6248<br>ISO-standard 799 |
+| Landganger og fallrep | § 6-7 (2) |  |  | ISO-standard 7061, 5488,<br>NS 6249 |
+| Krav til opphengingsarrangement for fallrep mv. | § 6-8 (1)<br>§ 6-8 (2)<br>§ 6-8 (5) |  |  | NS 6249 pkt. 6.1.4<br>NS 6249 pkt. 6.1.3<br>NS 6249 |
 | Merking av tanker, rom mv. | § 6-13 (1) |  |  | NS 6033,<br>NS 4210 |
 | Skilter og oppslag | § 6-21 (2) |  |  | NS 6033,<br>NS 4210 |
-| *Kapittel 7*<br>Vurdering, prøving og<br>godkjenning av<br>redningsredskaper<br>og -arrangementer | § 7-3 (2) nr. 1<br>og nr. 3<br>§ 7-3 (4) | IMO Res. A.689 (17),<br>IMO Res. MSC.54 (66) | [SOLAS](traktat/1974-11-01-1) kap. III, jf.<br>Life-Saving<br>Appliance Code |  |
+| *Kapittel 7*<br>Vurdering, prøving og godkjenning av redningsredskaper og -arrangementer | § 7-3 (2) nr. 1 og nr. 3<br>§ 7-3 (4) | IMO Res. A.689 (17),<br>IMO Res.<br>MSC.54 (66) | SOLAS kap. III, jf. Life-Saving Appliance Code |  |
 | Nødradioutstyr | § 7-13 (4) | IMO Res. A.694 (17)<br>IMO Res. A.762 (18)<br>I-ETS 300.225<br>IEC 945 |  |  |
 | Radartranspondere | § 7-14 (1) | IMO Res. A.530 (13),<br>IMO Res. A.694 (17),<br>IMO Res. A.802 (19),<br>IMO Res. A.813 (19),<br>ITU-R M628-5 |  |  |
-| Lysreflekterende utstyr på<br>redningsredskaper | § 7-15 | IMO Res. A.658 (16)<br>IMO Res. MSC 48 (66) | [SOLAS](traktat/1974-11-01-1) Kap. III<br>regel 34, jf. LSA-<br>koden, Kapittel<br>1, punkt 1.2.2.7 |  |
-| Generelle krav til<br>redningsbåt | § 7-17 (8), nr. 18 |  | [SOLAS](traktat/1974-11-01-1) V/16 |  |
-| Alminnelige bestemmelser<br>for redningsflåten | § 7-20 (5) nr. 1p |  | [SOLAS](traktat/1974-11-01-1) V/16 |  |
-| *Kapittel 10*<br>Navigasjonsutstyr om bord<br>på fartøy | § 10-3 (1) nr. 6 (kompasser) | IMO Res. A.382 (X)<br>IMO Res. A.694 (17) | [SOLAS](traktat/1974-11-01-1) Kap. V<br>regel 19 2.1 | ISO-standard<br>449<br>ISO-standard<br>2269<br>ISO-standard<br>10316 |
-|  | § 10-3 (2) nr. 1c (gyro) | IMO Res. A.694 (17)<br>IMO Res. A.424 (X)<br>IMO Res. A.813(19) | [SOLAS](traktat/1974-11-01-1) kap. V<br>regel 19 2.5 | ISO-standard<br>8728 |
-|  | § 10-3 (3) nr. 1 (radaranlegg) | IMO Res. A.477 (XII)<br>IMO Res. A.694 (17)<br>IMO Res. A.813 (19) | [SOLAS](traktat/1974-11-01-1) kap. V<br>regel 12 (g) og<br>(h) |  |
-|  | § 10-3 (4) nr. 1 (dybdemåler-anlegg) | IMO Res. A.224 (VII)<br>IMO Res. A.694 (17)<br>IMO Res. A.813 (19) | [SOLAS](traktat/1974-11-01-1) kap. V<br>regel 12 (k) | ISO-standard<br>9875 |
-|  | § 10-3 (5) (farts- og distansemåle-anlegg) | IMO Res. A.478 (XII)<br>IMO Res. A.694 (17)<br>IMO Res. A.813 (19)<br>IMO Res. A.824 (19) | [SOLAS](traktat/1974-11-01-1) kap. V<br>regel 12 (l) |  |
-|  | § 10-3 (8) (radiopeile-apparat) | IMO Res. A.529 (13)<br>IMO Res. A.694 (17)<br>IMO Res. A.813 (19) | [SOLAS](traktat/1974-11-01-1) kap. V<br>regel 12 (p) |  |
-|  | § 10-3 (9) (autopilot) | IMO Res. A.342 (IX)<br>IMO Res. A.694 (17)<br>IMO Res. A.813 (19) | [SOLAS](traktat/1974-11-01-1) V/19 | ISO/TR A.674 |
-|  | § 10-3 (9) (purre- og kalleanlegg) | IMO Res. A.481 (XII)<br>IMO Res. A.574 (14) |  |  |
-| Automatisk<br>identifikasjonssystem (AIS) | § 10-4a | Res. MSC.74 (69) IEC<br>61993-2 SN/Circ.227 |  |  |
+| Lysreflekterende utstyr på redningsredskaper | § 7-15 | IMO Res. A.658 (16)<br>IMO Res.<br>MSC 48 (66) | SOLAS Kap. III<br>regel 34, jf. LSA- koden, Kapittel 1, punkt 1.2.2.7 |  |
+| Generelle krav til redningsbåt | § 7-17 (8), nr. 18 |  | SOLAS V/16 |  |
+| Alminnelige bestemmelser for redningsflåten | § 7-20 (5) nr. 1p |  | SOLAS V/16 |  |
+| *Kapittel 10*<br>Navigasjonsutstyr om bord på fartøy | § 10-3 (1) nr. 6<br>(kompasser) | IMO Res. A.382 (X)<br>IMO Res. A.694 (17) | SOLAS Kap. V<br>regel 19 2.1 | ISO-standard 449<br>ISO-standard 2269<br>ISO-standard 10316 |
+|  | § 10-3 (2) nr. 1c<br>(gyro) | IMO Res. A.694 (17)<br>IMO Res. A.424 (X)<br>IMO Res. A.813(19) | SOLAS kap. V<br>regel 19 2.5 | ISO-standard 8728 |
+|  | § 10-3 (3) nr. 1<br>(radaranlegg) | IMO Res. A.477 (XII)<br>IMO Res. A.694 (17)<br>IMO Res. A.813 (19) | SOLAS kap. V<br>regel 12 (g) og (h) |  |
+|  | § 10-3 (4) nr. 1<br>(dybdemåler­anlegg) | IMO Res. A.224 (VII)<br>IMO Res. A.694 (17)<br>IMO Res. A.813 (19) | SOLAS kap. V<br>regel 12 (k) | ISO-standard 9875 |
+|  | § 10-3 (5)<br>(farts- og distansemåle­anlegg) | IMO Res. A.478 (XII)<br>IMO Res. A.694 (17)<br>IMO Res. A.813 (19)<br>IMO Res. A.824 (19) | SOLAS kap. V<br>regel 12 (l) |  |
+|  | § 10-3 (8)<br>(radiopeile­apparat) | IMO Res. A.529 (13)<br>IMO Res. A.694 (17)<br>IMO Res. A.813 (19) | SOLAS kap. V<br>regel 12 (p) |  |
+|  | § 10-3 (9)<br>(autopilot) | IMO Res. A.342 (IX)<br>IMO Res. A.694 (17)<br>IMO Res. A.813 (19) | SOLAS V/19 | ISO/TR A.674 |
+|  | § 10-3 (9)<br>(purre- og kalleanlegg) | IMO Res. A.481 (XII)<br>IMO Res. A.574 (14) |  |  |
+| Automatisk identifikasjonssystem (AIS) | § 10-4a | Res. MSC.74 (69)<br>IEC 61993-2<br>SN/Circ.227 |  |  |
 | Ferdsskriver (VDR) | § 10-4b | IMO Res. A.861 (20)<br>IEC 61996 |  |  |
-| Forenklet ferdsskriver<br>(S-VDR) | § 10-4b | IMO Res. MSC. 214(81)<br>og 163(78) |  |  |
-| Sikt fra kommandobro | § 10-6 (1) | IMO Res. A.708 (17)<br>MSC/Circ.403 |  | ISO-standard<br>8468 |
+| Forenklet ferdsskriver (S-VDR) | § 10-4b | IMO Res.<br>MSC. 214(81) og 163(78) |  |  |
+| Sikt fra kommandobro | § 10-6 (1) | IMO Res. A.708 (17) MSC/Circ.403 |  | ISO-standard 8468 |
 | *Kapittel 11*<br>Bygging | § 11-3 (1)<br>§ 11-3 (5) | IMO Res. A.468 (XII) |  | NS 6033 og<br>NS 6033 T |
-| Størrelse og inventar i<br>soverom | § 11-9 (5) 1 |  |  | NS 2761 |
+| Størrelse og inventar i soverom | § 11-9 (5) 1 |  |  | NS 2761 |
 
 \* International Code for Application of Fire Test Procedure.
 
-> Tilføyd ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021), endret ved forskrift [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372). **Endres** ved forskrift [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [24 des 2020 nr. 3264](forskrift/2020-12-24-3264) (i kraft 1 jan 2021), endret ved forskrifter [26 juni 2025 nr. 1372](forskrift/2025-06-26-1372), [8 des 2026 nr. 2754](forskrift/2026-12-08-2754) (i kraft 1 jan 2027).
 
 ## Vedlegg 3. Funksjonskrav for brovaktalarm
 
@@ -5340,7 +5332,6 @@ Dette vedlegget oppstiller en geografisk grense for radiodekningsområdene A1 og
 | --- | --- | --- | --- | --- |
 | *Bjørnøya* (Norge) |  |  |  |  |
 | Bjørnøya (fjernkontrollert av Bodø Radio) | 002570700 | 74° 31′N, 19° 01′E | 200 | Operativ (MRCC Bodø) |
-|  |  |  |  |  |
 | *Danmark* |  |  |  |  |
 | (inkl. Tyskland, Nordsjøen og den baltiske kyst) |  |  |  |  |
 | Lyngby | 002191000 |  |  | Operativ (MRCC Århus) (MRCC Bremen) |
