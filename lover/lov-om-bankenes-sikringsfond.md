@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2019-01-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-06-21"
-xml_hash: "f0deede37a62e1909a46253090e3caab666e8776b2134a8fafac67d6a3fa4022"
+xml_hash: "4d2ea0d02acd1ed5c3979588b6944c3b8bdd2f169dcfe57ec35c3de4229fab74"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -34,9 +34,9 @@ eu_basis: []
 
 (5) Bankenes sikringsfond har selvstendig partsevne etter [tvisteloven § 2-1](lov/2005-06-17-90/§2-1) første ledd bokstav f.
 
-(6) Konkurs eller akkordforhandlinger kan ikke åpnes i Bankenes sikringsfond.
+(6) Konkurs eller rekonstruksjonsforhandling kan ikke åpnes i Bankenes sikringsfond.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ## § 2. Oppgaver
 
