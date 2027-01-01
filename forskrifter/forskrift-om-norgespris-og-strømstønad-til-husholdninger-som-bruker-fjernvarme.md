@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Energidepartementet"
 date_in_force: "2025-09-15"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "aa8e5eb1802febba3273cddf04f4dc7855a6a89c1cea6e1129cfd366cb192107"
+xml_hash: "203e4795cfd6dc98699c9ce4e2da4c210f2fbbd1995696b5886679ed10d2c7a1"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-18T10:22:58.970852+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -104,9 +104,9 @@ Fjernvarmekunde som nevnt i andre ledd bokstav a, og som fortsatt har et kundefo
 
 Strømstønad til fjernvarmekunder skal beregnes etter [lov om Norgespris og strømstønad til husholdninger § 13](lov/2025-06-20-44/§13). Beregningen skal baseres på månedlig forbruk og månedlig gjennomsnittlig elspotpris i prisområdet leveringsstedet tilhører.
 
-For forbruk fra og med 1. oktober 2025 til og med 31. desember 2025, er terskelverdien 75 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent. For forbruk fra og med 1. januar 2026 til og med 31. desember 2026, er terskelverdien 77 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent.
+For forbruk fra og med 1. januar 2027 til og med 31. desember 2027, er terskelverdien 79 øre per kWh eksklusiv merverdiavgift, og stønadsgraden er 90 prosent.
 
-> Endret ved forskrift [18 des 2025 nr. 2720](forskrift/2025-12-18-2720) (i kraft 1 jan 2026). **Endres** ved forskrift [15 des 2026 nr. 2908](forskrift/2026-12-15-2908) (i kraft 1 jan 2027).
+> Endret ved forskrifter [18 des 2025 nr. 2720](forskrift/2025-12-18-2720) (i kraft 1 jan 2026), [15 des 2026 nr. 2908](forskrift/2026-12-15-2908) (i kraft 1 jan 2027).
 
 ### § 10. Forbrukstak
 
@@ -157,7 +157,7 @@ Fjernvarmeselskapet plikter å åpne for bestilling av ordning for sikring av fj
 
 Kunder som bestiller ordning for sikring av fjernvarmepris mellom 1. og 15. oktober 2025 skal, som et unntak fra bindingstidspunktet i [§ 18 første ledd](forskrift/2025-09-08-1792/§18/ledd/1), kunne velge denne ordningen med virkning fra og med 1. oktober 2025.
 
-For nye prisperioder fra og med 2027, skal kunder mellom 1. og 15. januar hvert år kunne bestille ordning for sikring av fjernvarmepris, og velge å være med i ordningen fra 1. januar det aktuelle året. Regelen i dette leddet første punktum er et unntak fra bindingstidspunktet i [§ 18 første ledd](forskrift/2025-09-08-1792/§18/ledd/1).
+For nye prisperioder fra og med 2027, skal kunder hvert år kunne bestille ordning for sikring av fjernvarmepris til og med 20. januar, med virkning fra 1. januar det aktuelle året. Regelen i dette leddet første punktum er et unntak fra bindingstidspunktet i [§ 18 første ledd](forskrift/2025-09-08-1792/§18/ledd/1).
 
 Bestillingsskjema skal inneholde nødvendig informasjon om ordning for sikring av fjernvarmepris, inkludert at fjernvarmeselskapene skal kreve inn og betale ut prissikringsbeløp, referansepris for den gjeldende prisperiode, informasjon om avbestillingsrett, bindingstid og forbrukstak.
 
@@ -165,7 +165,7 @@ Kunder som ikke har mulighet til å benytte elektronisk ID og bestille ordning f
 
 Spesifikasjoner for fjernvarmeselskapets bestillingsskjema kan fastsettes av Norges vassdrags- og energidirektorat.
 
-> **Endres** ved forskrift [15 des 2026 nr. 2908](forskrift/2026-12-15-2908) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 des 2026 nr. 2908](forskrift/2026-12-15-2908) (i kraft 1 jan 2027).
 
 ### § 16. Bekreftelse på bestilling av ordning for sikring av fjernvarmepris
 
@@ -199,9 +199,9 @@ Ved bindingstidens utløp, er ikke lenger kundens energimåler bundet til ordnin
 
 ### § 19. Referansepris
 
-For perioden 1. oktober 2025 til 31. desember 2026, skal referanseprisen være 40 øre per kWh eksklusiv merverdiavgift.
+For perioden 1. januar til 31. desember 2027, skal referanseprisen være 45 øre per kWh eksklusiv merverdiavgift.
 
-> **Endres** ved forskrift [15 des 2026 nr. 2908](forskrift/2026-12-15-2908) (i kraft 1 jan 2027).
+> Endret ved forskrift [15 des 2026 nr. 2908](forskrift/2026-12-15-2908) (i kraft 1 jan 2027).
 
 ### § 20. Beregning av prissikringsverdi og prissikringsbeløp
 
