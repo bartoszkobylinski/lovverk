@@ -9,13 +9,13 @@ language: "nn"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1961-06-01"
-last_change_in_force: "2022-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-02-24"
-xml_hash: "c40d0513d328a747e5c5e006a267becfe6e8f9acf85ab0330d609d5d1e8d97db"
+xml_hash: "7ec9cf542a6de3f1354019aff4f009afb0e19d4ab70f9e2b0d1dcb279b92ff80"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-12T19:21:19.291181+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32009L0103"
@@ -135,7 +135,15 @@ Har ei motorvogn gjort skade på folk, fast eigedom eller dyr, men ingen veit å
 
 ### § 10 a. (skadebot ved insolvens m.m.)
 
-> **Vert føyd til** ved lov [20 juni 2025 nr. 80](lov/2025-06-20-80) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2763](forskrift/2026-12-11-2763)).
+Er trygdelaget til motorvogna som har gjort skaden, under insolvensbehandling eller avvikling som definert i forskrift fastsett av departementet, skal dei trygdelaga som er godkjende etter [§ 17 fyrste leden bokstav a](lov/1961-02-03/§17/ledd/1/bokstav/a), bera skaden i lag overfor skadelidarar som bur her i riket, i det same omfanget som trygda hjå trygdelaget ville ha dekt skaden. Skadelidarane kan i slike tilfelle krevje skadebota hjåTrafikkforsikringsforeningen.
+
+Fyrste leden gjeld berre om trygdelaget til motorvogna som har gjort skaden, har løyve til å tilby trygd innanfor EØS-området.
+
+Det felles ansvaret trygdelaga har etter fyrste leden, gjeld også for attsøkjingskrav Trafikkforsikringsforeningen må betale til andre skadebotorgan i samsvar med dei pliktene staten har etter [EØS-avtalen](lov/1992-11-27-109/eøsl).
+
+Departementet kan gje nærare føresegner om skadebotordninga etter denne paragrafen i forskrift.
+
+> Føyd til med lov [20 juni 2025 nr. 80](lov/2025-06-20-80) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2763](forskrift/2026-12-11-2763)).
 
 ## Kapitel III. Eige ansvar. Attsøkjingsrett.
 
@@ -147,7 +155,7 @@ Reglane i [§ 8](lov/1961-02-03/§8) om korleis ansvaret for skade etter samanst
 
 Trafikktrygdaren (eller den som er ansvarleg etter [§ 16](lov/1961-02-03/§16)) skal bera all skadebot i samsvar med reglane i kapitel II så langt han ikkje kan søkja utlegget att hjå den ansvarlege.
 
-> Endra ved lover [25 mai 1973 nr. 26](lov/1973-05-25-26), [21 juni 1985 nr. 81](lov/1985-06-21-81).
+> Endra med lover [25 mai 1973 nr. 26](lov/1973-05-25-26), [21 juni 1985 nr. 81](lov/1985-06-21-81).
 
 ### § 12. (attsøkjingsrett for trygdaren)
 
@@ -206,12 +214,12 @@ Departementet kan gje nærare føresegner om trafikktrygding, m a om
 5. trygding for utanlandske motorvogner som vert nytta her i riket mellombels,
 6. utreiing av skadebot etter [§ 10](lov/1961-02-03/§10), og om korleis slik skadebot skal bytast på trygdelaga,
 7. at motorvogn som ikkje skal trygdast, skal reknast som utrygda etter reglane i [bilansvarslova § 10](lov/1961-02-03/§10), og om attsøkjingsrett for dei trygdelaga som har reidd ut skadebot for slik skade,
-8. trygding for motorvogner som blir ført inn til riket utan å vere registrert her,
+8. trygding for motorvogner som blir ført inn til riket utan å vere registrert her, eller som er registrert her og blir ført ut av riket,
 9. at alle eller sume slag uregistrerte motorvogner skal ha med lovleg trygdeprov når dei vert køyrde eller fråsegsette på gate, veg eller annan stad der ålmenta kan ferdast.
 
 Departementet kan vidare gje nærare føresegner om oppretting og drift av informasjonssenter og erstatningsorgan i samsvar med dei plikter staten har påtatt seg gjennom EØS-avtalen. I den utstrekning departementet finn det tenleg, kan ein leggje oppgåver i samband med dette til Trafikkforsikringsforeningen.
 
-> Endra med lover [27 nov 1992 nr. 113](lov/1992-11-27-113) (ikr. 1 jan 1994), [21 juni 2002 nr. 41](lov/2002-06-21-41) (ikr. 1 jan 2003), [8 juni 2007 nr. 19](lov/2007-06-08-19) (ikr. 11 juni 2007), [26 mai 2020 nr. 46](lov/2020-05-26-46) (ikr. 1 jan 2021 iflg. [res. 26 mai 2020 nr. 1054](forskrift/2020-05-26-1054)). **Vert endra** ved lov [20 juni 2025 nr. 80](lov/2025-06-20-80) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2763](forskrift/2026-12-11-2763)).
+> Endra med lover [27 nov 1992 nr. 113](lov/1992-11-27-113) (ikr. 1 jan 1994), [21 juni 2002 nr. 41](lov/2002-06-21-41) (ikr. 1 jan 2003), [8 juni 2007 nr. 19](lov/2007-06-08-19) (ikr. 11 juni 2007), [26 mai 2020 nr. 46](lov/2020-05-26-46) (ikr. 1 jan 2021 iflg. [res. 26 mai 2020 nr. 1054](forskrift/2020-05-26-1054)), [20 juni 2025 nr. 80](lov/2025-06-20-80) (i kraft 1 jan 2027 iflg. [res. 11 des 2026 nr. 2763](forskrift/2026-12-11-2763)).
 
 1 Jf. [EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 8 (direktiv [2009/103](eu/32009l0103)).
 
