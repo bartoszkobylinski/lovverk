@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2026-09-01"
 last_change_in_force: null
 last_updated: "2026-09-16"
-xml_hash: "585da56ca921dbb64ce3add596d898dca8d2cbb410d03b51e832f311e482deea"
+xml_hash: "dde88b14256ca08e4e4ea67a49efc7dfed131de3e05814bb4b9154a81ee21b81"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-17T09:23:02.638945+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -86,8 +86,6 @@ Plikten til å registrere vedtak om reaksjoner overfor studenter og søkere ette
 I krig eller når krig truer, eller ved styrkeoppbygging etter [forsvarsloven](lov/2016-08-12-77), og dersom det er nødvendig, kan forsvarssjefen bestemme at det gjøres unntak fra deler av [universitets- og høyskoleloven](lov/2024-03-08-9) for Forsvarets høgskole. Kvalitetskravene til en akkreditert høyskole skal oppfylles så langt det er mulig.
 
 ## Kapittel 3. Særlige regler om opptak til Forsvarets høgskole
-
-> Se [§ 6-1](forskrift/2026-08-21-1658/§6-1) for opptaksreglenes virkningstidspunkt.
 
 ### § 3-1. Unntak fra samordnet opptak
 
