@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Klima- og miljødepartementet"
 date_in_force: "2004-07-01"
-last_change_in_force: "2026-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2026-01-16"
-xml_hash: "01887cb2908f5e8b779debb949d168261ae8496c60d3da3a4d97d5c2596ef88c"
+xml_hash: "04224352b0ad0e3c32a27e7259d85b16463c613d8586d80b77a97331e8a2302b"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -313,11 +313,11 @@ Gebyr skal betales etter følgende satser:
 
 | *Sats* | *Beløp* |
 | --- | --- |
-| 1 | Kr 203 900 |
-| 2 | Kr 153 000 |
-| 3 | Kr 102 000 |
-| 4 | Kr 51 000 |
-| 5 | Kr 25 500 |
+| 1 | Kr 210 900 |
+| 2 | Kr 158 200 |
+| 3 | Kr 105 400 |
+| 4 | Kr 52 700 |
+| 5 | Kr 26 400 |
 
 Gebyrene skal samlet sett ikke overstige Miljødirektoratets kostnader ved saksbehandlingen. Miljødirektoratet vedtar hvilken gebyrsats som skal gjelde i det enkelte tilfelle. Ved fastsettelsen av gebyrsats skal forventet ressursforbruk knyttet til saksbehandlingen legges til grunn.
 
@@ -327,13 +327,13 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 1-13b. Årsgebyr for returselskap
 
 Godkjente returselskap skal betale et årlig gebyr til statskassen for Miljødirektoratets arbeid med årlig rapportering.
 
-Årsgebyret utgjør kr 20 400 per godkjente returselskap.
+Årsgebyret utgjør kr 21 100 per godkjente returselskap.
 
 Fakturering av årsgebyr gjøres etterskuddsvis. For returselskap som har vært godkjent en del av året justeres årsgebyret tilsvarende.
 
@@ -343,7 +343,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 1-13c. Kollektivt finansierte returselskapers plikt til likebehandling
 
@@ -1309,11 +1309,11 @@ Gebyr skal betales etter følgende satser:
 
 | *Sats* | *Beløp* |
 | --- | --- |
-| 1 | Kr 203 900 |
-| 2 | Kr 153 000 |
-| 3 | Kr 102 000 |
-| 4 | Kr 51 000 |
-| 5 | Kr 25 500 |
+| 1 | Kr 210 900 |
+| 2 | Kr 158 200 |
+| 3 | Kr 105 400 |
+| 4 | Kr 52 700 |
+| 5 | Kr 26 400 |
 
 Gebyrene skal samlet sett ikke overstige Miljødirektoratets kostnader ved saksbehandlingen. Miljødirektoratet vedtar hvilken gebyrsats som skal gjelde i det enkelte tilfelle. Ved fastsettelsen av gebyrsats skal forventet ressursforbruk knyttet til saksbehandlingen legges til grunn.
 
@@ -1323,13 +1323,13 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 4-5b. Årsgebyr for retursystem
 
 Godkjente retursystem skal betale et årlig gebyr til statskassen for Miljødirektoratets arbeid med årlig rapportering.
 
-Årsgebyret utgjør kr 20 400 per godkjente retursystem.
+Årsgebyret utgjør kr 21 100 per godkjente retursystem.
 
 Fakturering av årsgebyr gjøres etterskuddsvis. For retursystem som har vært godkjent en del av året justeres årsgebyret tilsvarende.
 
@@ -1339,7 +1339,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 4-5c. Plikt til å dekke Miljødirektoratets kostnader til datasystem
 
@@ -1580,7 +1580,7 @@ Produsent/importør skal årlig rapportere til Miljødirektoratet om produksjon 
 
 Produsent/importør eller tredjemann skal betale et årlig gebyr til statskassen for Miljødirektoratets arbeid med årlig rapportering.
 
-Årsgebyret utgjør kr 20 400 per produsent/importør eller tredjemann.
+Årsgebyret utgjør kr 21 100 per produsent/importør eller tredjemann.
 
 Fakturering av årsgebyr gjøres etterskuddsvis.
 
@@ -1590,7 +1590,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 5-7b. Plikt til å dekke Miljødirektoratets kostnader til datasystem
 
@@ -1721,11 +1721,11 @@ Gebyr skal betales etter følgende satser:
 
 | *Sats* | *Beløp* |
 | --- | --- |
-| 1 | Kr 203 900 |
-| 2 | Kr 153 000 |
-| 3 | Kr 102 000 |
-| 4 | Kr 51 000 |
-| 5 | Kr 25 500 |
+| 1 | Kr 210 900 |
+| 2 | Kr 158 200 |
+| 3 | Kr 105 400 |
+| 4 | Kr 52 700 |
+| 5 | Kr 26 400 |
 
 Gebyrene skal samlet sett ikke overstige Miljødirektoratets kostnader ved saksbehandlingen. Miljødirektoratet vedtar hvilken gebyrsats som skal gjelde i det enkelte tilfelle. Ved fastsettelsen av gebyrsats skal forventet ressursforbruk knyttet til saksbehandlingen legges til grunn.
 
@@ -1735,13 +1735,13 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved [forskrift 18 mai 2022 nr. 982](forskrift/2022-05-18-982), endret ved forskrifter [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 18 mai 2022 nr. 982](forskrift/2022-05-18-982), endret ved forskrifter [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 6-11a. Årsgebyr for retursystem
 
 Godkjente retursystem skal betale et årlig gebyr til statskassen for Miljødirektoratets arbeid med årlig rapportering.
 
-Årsgebyret utgjør kr 20 400 per godkjente retursystem.
+Årsgebyret utgjør kr 21 100 per godkjente retursystem.
 
 Fakturering av årsgebyr gjøres etterskuddsvis. For retursystem som har vært godkjent en del av året justeres årsgebyret tilsvarende.
 
@@ -1751,7 +1751,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 6-11b. Plikt til å dekke Miljødirektoratets kostnader til datasystem
 
@@ -2060,11 +2060,11 @@ Gebyr skal betales etter følgende satser:
 
 | *Sats* | *Beløp* |
 | --- | --- |
-| 1 | Kr 203 900 |
-| 2 | Kr 153 000 |
-| 3 | Kr 102 000 |
-| 4 | Kr 51 000 |
-| 5 | Kr 25 500 |
+| 1 | Kr 210 900 |
+| 2 | Kr 158 200 |
+| 3 | Kr 105 400 |
+| 4 | Kr 52 700 |
+| 5 | Kr 26 400 |
 
 Gebyrene skal samlet sett ikke overstige Miljødirektoratets kostnader ved saksbehandlingen. Miljødirektoratet vedtar hvilken gebyrsats som skal gjelde i det enkelte tilfelle. Ved fastsettelsen av gebyrsats skal forventet ressursforbruk knyttet til saksbehandlingen legges til grunn.
 
@@ -2074,13 +2074,13 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved [forskrift 23 aug 2017 nr. 1289](forskrift/2017-08-23-1289) (i kraft 1 sep 2017), endret ved [forskrifter 18 mai 2022 nr. 988](forskrift/2022-05-18-988), [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [18 juni 2025 nr. 1129](forskrift/2025-06-18-1129) (i kraft 1 juli 2025, tidligere § 7-16), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 23 aug 2017 nr. 1289](forskrift/2017-08-23-1289) (i kraft 1 sep 2017), endret ved [forskrifter 18 mai 2022 nr. 988](forskrift/2022-05-18-988), [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [18 juni 2025 nr. 1129](forskrift/2025-06-18-1129) (i kraft 1 juli 2025, tidligere § 7-16), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7-24a. Årsgebyr for produsentansvarsselskap
 
 Godkjente produsentansvarsselskap skal betale et årlig gebyr til statskassen for Miljødirektoratets arbeid med årlig rapportering.
 
-Årsgebyret utgjør kr 20 400 per godkjente produsentansvarsselskap.
+Årsgebyret utgjør kr 21 100 per godkjente produsentansvarsselskap.
 
 Fakturering av årsgebyr gjøres etterskuddsvis. For produsentansvarsselskap som har vært godkjent en del av året justeres årsgebyret tilsvarende.
 
@@ -2090,7 +2090,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [18 juni 2025 nr. 1129](forskrift/2025-06-18-1129) (i kraft 1 juli 2025, tidligere § 7-16a), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [18 juni 2025 nr. 1129](forskrift/2025-06-18-1129) (i kraft 1 juli 2025, tidligere § 7-16a), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7-25. Overtredelsesgebyr
 
@@ -2450,11 +2450,11 @@ Gebyr skal betales etter følgende satser:
 
 | *Sats* | *Beløp* |
 | --- | --- |
-| 1 | Kr 203 900 |
-| 2 | Kr 153 000 |
-| 3 | Kr 102 000 |
-| 4 | Kr 51 000 |
-| 5 | Kr 25 500 |
+| 1 | Kr 210 900 |
+| 2 | Kr 158 200 |
+| 3 | Kr 105 400 |
+| 4 | Kr 52 700 |
+| 5 | Kr 26 400 |
 
 Gebyrene skal samlet sett ikke overstige Miljødirektoratets kostnader ved saksbehandlingen. Miljødirektoratet vedtar hvilken gebyrsats som skal gjelde i det enkelte tilfelle. Ved fastsettelsen av gebyrsats skal forventet ressursforbruk knyttet til saksbehandlingen legges til grunn.
 
@@ -2464,13 +2464,13 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [12 nov 2025 nr. 2278](forskrift/2025-11-12-2278), endret ved forskrift [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [12 nov 2025 nr. 2278](forskrift/2025-11-12-2278), endret ved forskrifter [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7A-28. Årsgebyr for produsentansvarsselskap
 
 Godkjente produsentansvarsselskap skal betale et årlig gebyr til statskassen for Miljødirektoratets arbeid med årlig rapportering.
 
-Årsgebyret utgjør kr 20 400 per godkjente produsentansvarsselskap.
+Årsgebyret utgjør kr 21 100 per godkjente produsentansvarsselskap.
 
 Fakturering av årsgebyr gjøres etterskuddsvis. For produsentansvarsselskap som har vært godkjent en del av året justeres årsgebyret tilsvarende.
 
@@ -2480,7 +2480,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [12 nov 2025 nr. 2278](forskrift/2025-11-12-2278), endret ved forskrift [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [12 nov 2025 nr. 2278](forskrift/2025-11-12-2278), endret ved forskrifter [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7A-29. Overtredelsesgebyr
 
@@ -2740,15 +2740,15 @@ Miljødirektoratet kan kreve gebyr ved gjennomføring av tilsyn, jf. [forskrift 
 
 Produsentansvarsselskap skal betale gebyr til statskassen for Miljødirektoratets saksbehandling i forbindelse med godkjenning eller endring av godkjenning.
 
-Gebyret skal betales etter følgende satser:
+Gebyr skal betales etter følgende satser:
 
 | *Sats* | *Beløp* |
 | --- | --- |
-| 1 | kr 203 900 |
-| 2 | kr 153 000 |
-| 3 | kr 102 000 |
-| 4 | kr 51 000 |
-| 5 | kr 25 500 |
+| 1 | Kr 210 900 |
+| 2 | Kr 158 200 |
+| 3 | Kr 105 400 |
+| 4 | Kr 52 700 |
+| 5 | Kr 26 400 |
 
 Gebyrene skal samlet sett ikke overstige Miljødirektoratets kostnader ved saksbehandlingen. Miljødirektoratet vedtar hvilken gebyrsats som skal gjelde i det enkelte tilfelle. Ved fastsettelsen av gebyrsats skal forventet ressursforbruk knyttet til saksbehandlingen legges til grunn.
 
@@ -2758,13 +2758,13 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [18 des 2025 nr. 2839](forskrift/2025-12-18-2839) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [18 des 2025 nr. 2839](forskrift/2025-12-18-2839) (i kraft 1 jan 2026), endret ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7B-24. Årsgebyr for produsentansvarsselskap
 
 Godkjente produsentansvarsselskap skal betale et årlig gebyr til statskassen for Miljødirektoratets arbeid med årlig rapportering.
 
-Årsgebyret utgjør kr 20 400 per godkjente produsentansvarsselskap.
+Årsgebyret utgjør kr 21 100 per godkjente produsentansvarsselskap.
 
 Fakturering av årsgebyr gjøres etterskuddsvis. For produsentansvarsselskap som har vært godkjent en del av året justeres årsgebyret tilsvarende.
 
@@ -2774,7 +2774,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [18 des 2025 nr. 2839](forskrift/2025-12-18-2839) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [18 des 2025 nr. 2839](forskrift/2025-12-18-2839) (i kraft 1 jan 2026), endret ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 7B-25. Overtredelsesgebyr
 
@@ -6335,7 +6335,7 @@ Miljødirektoratet fører tilsyn med at bestemmelsene i dette kapitlet overholde
 
 Bestemmelsene i denne paragrafen gjelder innkreving av gebyr for Miljødirektoratets arbeid med grensekryssende forsendelse av avfall i medhold av dette kapitlet.
 
-Melderen, eller melderens representant i Norge, skal betale et gebyr på 15 800 kr til statskassen for Miljødirektoratets arbeid med søknad om samtykke til import eller eksport av avfall.
+Melderen, eller melderens representant i Norge, skal betale et gebyr på 16 300 kr til statskassen for Miljødirektoratets arbeid med søknad om samtykke til import eller eksport av avfall.
 
 Gebyret forfaller til betaling 30 dager etter at virksomheten har mottatt faktura fra forurensningsmyndigheten.
 
@@ -6345,7 +6345,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring av konsump
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets arbeid med søknader etter denne bestemmelsen endres.
 
-> Tilføyd ved [forskrift 25 juni 2008 nr. 766](forskrift/2008-06-25-766) som endret ved [vedtak 2 feb 2009 nr. 105](forskrift/2009-02-02-105) (i kraft 2 feb 2009), endret ved [forskrifter 26 okt 2012 nr. 995](forskrift/2012-10-26-995), [15 mars 2013 nr. 284](forskrift/2013-03-15-284) (i kraft 1 juli 2013), [18 nov 2014 nr. 1450](forskrift/2014-11-18-1450) (i kraft 1 jan 2015), [22 feb 2016 nr. 172](forskrift/2016-02-22-172), [17 nov 2016 nr. 1342](forskrift/2016-11-17-1342) (i kraft 1 jan 2017), [20 nov 2017 nr. 1800](forskrift/2017-11-20-1800) (i kraft 1 jan 2018), [14 des 2018 nr. 2030](forskrift/2018-12-14-2030) (i kraft 1 jan 2019), [19 nov 2021 nr. 3236](forskrift/2021-11-19-3236) (i kraft 1 jan 2022), [4 des 2023 nr. 1954](forskrift/2023-12-04-1954) (i kraft 1 jan 2024), [12 juni 2024 nr. 974](forskrift/2024-06-12-974) (i kraft 1 juli 2024), [12 des 2024 nr. 3072](forskrift/2024-12-12-3072) (i kraft 1 jan 2025), [5 des 2025 nr. 2427](forskrift/2025-12-05-2427) (i kraft 1 jan 2026). **Endres** ved forskrift [10 des 2026 nr. 2760](forskrift/2026-12-10-2760) (i kraft 1 jan 2027).
+> Tilføyd ved [forskrift 25 juni 2008 nr. 766](forskrift/2008-06-25-766) som endret ved [vedtak 2 feb 2009 nr. 105](forskrift/2009-02-02-105) (i kraft 2 feb 2009), endret ved [forskrifter 26 okt 2012 nr. 995](forskrift/2012-10-26-995), [15 mars 2013 nr. 284](forskrift/2013-03-15-284) (i kraft 1 juli 2013), [18 nov 2014 nr. 1450](forskrift/2014-11-18-1450) (i kraft 1 jan 2015), [22 feb 2016 nr. 172](forskrift/2016-02-22-172), [17 nov 2016 nr. 1342](forskrift/2016-11-17-1342) (i kraft 1 jan 2017), [20 nov 2017 nr. 1800](forskrift/2017-11-20-1800) (i kraft 1 jan 2018), [14 des 2018 nr. 2030](forskrift/2018-12-14-2030) (i kraft 1 jan 2019), [19 nov 2021 nr. 3236](forskrift/2021-11-19-3236) (i kraft 1 jan 2022), [4 des 2023 nr. 1954](forskrift/2023-12-04-1954) (i kraft 1 jan 2024), [12 juni 2024 nr. 974](forskrift/2024-06-12-974) (i kraft 1 juli 2024), [12 des 2024 nr. 3072](forskrift/2024-12-12-3072) (i kraft 1 jan 2025), [5 des 2025 nr. 2427](forskrift/2025-12-05-2427) (i kraft 1 jan 2026), [10 des 2026 nr. 2760](forskrift/2026-12-10-2760) (i kraft 1 jan 2027).
 
 ### § 13-4. Overtredelsesgebyr
 
@@ -6457,11 +6457,11 @@ Gebyr skal betales etter følgende satser:
 
 | *Sats* | *Beløp* |
 | --- | --- |
-| 1 | Kr 203 900 |
-| 2 | Kr 153 000 |
-| 3 | Kr 102 000 |
-| 4 | Kr 51 000 |
-| 5 | Kr 25 500 |
+| 1 | Kr 210 900 |
+| 2 | Kr 158 200 |
+| 3 | Kr 105 400 |
+| 4 | Kr 52 700 |
+| 5 | Kr 26 400 |
 
 Gebyrene skal samlet sett ikke overstige Miljødirektoratets kostnader ved saksbehandlingen. Miljødirektoratet vedtar hvilken gebyrsats som skal gjelde i det enkelte tilfelle. Ved fastsettelsen av gebyrsats skal forventet ressursforbruk knyttet til saksbehandlingen legges til grunn.
 
@@ -6471,13 +6471,13 @@ Miljødirektoratet kan årlig endre gebyrsatsene i samsvar med endring i konsump
 
 Miljødirektoratet kan endre gebyrsatsene dersom kostnadene knyttet til Miljødirektoratets saksbehandling etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 14-4b. Årsgebyr for retursystem
 
 Godkjente retursystem skal betale et årlig gebyr til statskassen for Miljødirektoratets arbeid med årlig rapportering.
 
-Årsgebyret utgjør kr 20 400 per godkjente retursystem.
+Årsgebyret utgjør kr 21 100 per godkjente retursystem.
 
 Fakturering av årsgebyr gjøres etterskuddsvis. For retursystem som har vært godkjent en del av året justeres årsgebyret tilsvarende.
 
@@ -6487,7 +6487,7 @@ Miljødirektoratet kan årlig endre gebyrsatsen i samsvar med endring i konsumpr
 
 Miljødirektoratet kan endre gebyrsatsen dersom kostnadene knyttet til Miljødirektoratets kontrolltiltak etter denne bestemmelsen endres.
 
-> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026). **Endres** ved forskrift [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [27 juni 2024 nr. 1385](forskrift/2024-06-27-1385) (i kraft 1 juli 2024), endret ved forskrifter [12 des 2024 nr. 3118](forskrift/2024-12-12-3118) (i kraft 1 jan 2025), [17 des 2025 nr. 2622](forskrift/2025-12-17-2622) (i kraft 1 jan 2026), [8 des 2026 nr. 2691](forskrift/2026-12-08-2691) (i kraft 1 jan 2027).
 
 ### § 14-4c. Plikt til å dekke Miljødirektoratets kostnader til datasystem
 
