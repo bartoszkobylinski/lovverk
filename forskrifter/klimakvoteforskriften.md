@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Klima- og miljødepartementet"
 date_in_force: "2005-01-01"
-last_change_in_force: "2026-12-17"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-08-07"
-xml_hash: "4242a230e9db6555060feeea18fc44419e8fb28612a9d8c18818bce3ea6690a2"
+xml_hash: "d77fc28117e026f8c270a8c7478180821a1f741f3ebdd349e012dd1402129d37"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-22T11:04:33.673064+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -130,12 +130,11 @@ Når et anlegg som er omfattet av [klimakvoteloven](lov/2004-12-17-99) som følg
 
 1. anlegg, eller deler av anlegg, som hovedsakelig benyttes til forskning, utvikling og testing av nye produkter og prosesser.
 2. forbrenning av brensler i avfallsforbrenningsanlegg som hovedsakelig forbrenner farlig avfall.
-3. anlegg som kun forbrenner biomasse. Unntaket gjelder frem til 31. desember 2025.
-4. fra 1. januar 2026: anlegg som har utslipp fra forbrenning av biomasse som oppfyller kravene i forordning (EU) 2018/2066 artikkel 38 (5), og hvor disse utslippene i gjennomsnitt bidrar til mer enn 95 prosent av de totale gjennomsnittlige klimagassutslippene i relevant periode.
+3. anlegg som har utslipp fra forbrenning av biomasse som oppfyller kravene i forordning [(EU) 2018/2066](eu/32018r2066) artikkel 38 nr. 5, og hvor disse utslippene i gjennomsnitt bidrar til mer enn 95 prosent av de totale gjennomsnittlige klimagassutslippene i relevant periode.
 
 For avfallsforbrenningsanlegg som faller inn under aktivitet nr. 1 i tabellen i [§ 1-3](forskrift/2004-12-23-1851/§1-3), og hovedsakelig forbrenner kommunalt avfall, kommer [klimakvoteloven](lov/2004-12-17-99) og denne forskriftens regler om overvåking, rapportering, verifikasjon og akkreditering av CO2-utslipp til anvendelse.
 
-> Tilføyd ved forskrift [21 des 2023 nr. 2265](forskrift/2023-12-21-2265) (i kraft 1 jan 2024).
+> Tilføyd ved forskrift [21 des 2023 nr. 2265](forskrift/2023-12-21-2265) (i kraft 1 jan 2024), endret ved forskrift [21 des 2026 nr. 3210](forskrift/2026-12-21-3210) (i kraft 1 jan 2027).
 
 ### § 1-4. (luftfart. Aktiviteter og klimagassutslipp mv. omfattet av EUs klimakvotesystem)
 
@@ -274,14 +273,26 @@ Operatører skal ikke svare kvoter for utslipp
 
 1. som er verifisert som fanget og transportert til permanent lagring i et lager med tillatelse etter [forurensningsforskriften § 35-4](forskrift/2004-06-01-931/§35-4)
 2. som er fanget og permanent kjemisk bundet i et produkt som er listet opp i vedlegg I til forordning [(EU) 2024/2620](eu/32024r2620) (forordning om klimagasser bundet i produkter)
-3. fra brensel som har krav til, og oppfyller, bærekrafts- og utslippsreduksjonskriteriene og tilhørende krav til dokumentasjon i forordning [(EU) 2018/2066](eu/32018r2066) artikkel 38 nr. 5, 39 og 39a
+3. fra brensel som har krav til, og oppfyller, bærekrafts- og utslippsreduksjonskriteriene i forordning [(EU) 2018/2066](eu/32018r2066) artikkel 38 nr. 5, 39 og 39a
 4. fra biomasse som ikke hovedsakelig brukes til energiformål.
 
 Første ledd bokstav a gjelder ikke for brenselsoperatører.
 
 Forordning [(EU) 2024/2620](eu/32024r2620) om krav til når klimagasser anses permanent kjemisk bundet i et produkt (forordning om klimagasser bundet i produkter), som inntatt i [EØS-avtalen vedlegg XX](avtale/avt-1992-05-02-1-v20) nr. 21alz, gjelder som forskrift. Forordningen gjelder med tilpasningene som følger av [vedlegg XX](avtale/avt-1992-05-02-1-v20), protokoll 1 til avtalen og avtalen for øvrig.
 
-> Tilføyd ved forskrift [4 feb 2026 nr. 143](forskrift/2026-02-04-143) (i kraft 1 mars 2026).
+> Tilføyd ved forskrift [4 feb 2026 nr. 143](forskrift/2026-02-04-143) (i kraft 1 mars 2026), endret ved forskrift [21 des 2026 nr. 3210](forskrift/2026-12-21-3210) (i kraft 1 jan 2027).
+
+### § 1-8. (dokumentasjon på oppfyllelse av bærekrafts- og utslippsreduksjonskriterier)
+
+Oppfyllelse av bærekrafts- og utslippsreduksjonskriterier etter [§ 1-3a første ledd bokstav c](forskrift/2004-12-23-1851/§1-3a/ledd/1/bokstav/c), [§ 1-7 første ledd bokstav c](forskrift/2004-12-23-1851/§1-7/ledd/1/bokstav/c) og [§ 6-3 andre ledd](forskrift/2004-12-23-1851/§6-3/ledd/2), skal dokumenteres i henhold til [forskrift om bærekrafts- og utslippsreduksjonskriterier § 9-2](forskrift/2026-12-14-2965/§9-2) om frivillige ordninger godkjent av EU-kommisjonen eller [§§ 9-3](forskrift/2026-12-14-2965/§9-3) til [9-6](forskrift/2026-12-14-2965/§9-6) om annen dokumentasjon.
+
+Første ledd gjelder så langt ikke annet følger av forordning [(EU) 2018/2066](eu/32018r2066), jf. [§ 2-1](forskrift/2004-12-23-1851/§2-1).
+
+Dokumentasjonen skal dekke alle ledd i brenselets forsyningskjede, uavhengig av råstoffets eller brenselets opprinnelsesland. Det skal brukes et massebalansesystem i henhold til [forskrift om bærekrafts- og utslippsreduksjonskriterier §§ 8-1](forskrift/2026-12-14-2965/§8-1) og [8-2](forskrift/2026-12-14-2965/§8-2).
+
+I unntaket fra krav om uavhengig attestasjon frem til første innsamlingssted i [forskrift om bærekrafts- og utslippsreduksjonskriterier § 9-4 tredje ledd](forskrift/2026-12-14-2965/§9-4/ledd/3), skal henvisningen til [§ 4-1 andre ledd bokstav a](forskrift/2004-12-23-1851/§4-1/ledd/2/bokstav/a) erstattes med tilsvarende kriterier for skogsbiomasse som følger av forordning [(EU) 2018/2066](eu/32018r2066) artikkel 38.
+
+> Tilføyd ved forskrift [21 des 2026 nr. 3210](forskrift/2026-12-21-3210) (i kraft 1 jan 2027).
 
 ### Kapittel 1A. Luftfartøys- og skipsoperatører under norsk administrasjon
 
