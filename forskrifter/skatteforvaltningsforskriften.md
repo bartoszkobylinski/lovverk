@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2017-01-01"
-last_change_in_force: "2026-10-08"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-01-01"
-xml_hash: "c7abab49be55521da60e6527ca7db7f6870ba6e3f7dca5ed2ce578b6261fc4a1"
+xml_hash: "50ad17fdc774acebdf273b801c0403277575b579d6e2df217a817af0d8fdd943"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-23T11:14:52.657581+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -182,15 +182,15 @@ Nemnda treffer avgjørelse skriftlig eller i fulltallig møte.
 
 (3) Klageinstans ved klage over Garantikassens vedtak er Skattedirektoratet.
 
-### § 2-13-4. Statens vegvesens myndighet i saker om motorkjøretøyavgifter
+### § 2-13-4. Statens vegvesens myndighet i saker om engangsavgift
 
-(1) Statens vegvesen kan fatte vedtak om avgiftsklassifisering av motorkjøretøy i henhold til [engangsavgiftsforskriften § 2-1](forskrift/2001-03-19-268/§2-1) til [§ 2-6](forskrift/2001-03-19-268/§2-6).
+(1) Statens vegvesen kan fatte vedtak om avgiftsklassifisering av motorvogn i henhold til [særavgiftsforskriften § 22-1-2](forskrift/2026-11-30-2613/§22-1-2) til [§ 22-1-7](forskrift/2026-11-30-2613/§22-1-7).
 
 (2) Klage over Statens vegvesen sitt vedtak etter første ledd skal sendes Statens vegvesen.
 
 (3) Klageinstans ved klage over Statens vegvesen sitt vedtak etter første ledd er Skattedirektoratet.
 
-> Endret ved [forskrifter 6 feb 2017 nr. 148](forskrift/2017-02-06-148), [9 april 2021 nr. 1111](forskrift/2021-04-09-1111).
+> Endret ved [forskrifter 6 feb 2017 nr. 148](forskrift/2017-02-06-148), [9 april 2021 nr. 1111](forskrift/2021-04-09-1111), [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027).
 
 ### § 2-13-5. Tollmyndighetens myndighet i saker om merverdiavgift og særavgifter som oppstår ved innførsel
 
@@ -254,13 +254,13 @@ Nemnda treffer avgjørelse skriftlig eller i fulltallig møte.
 
 ### § 6-1-1. Hvem som avgir bindende forhåndsuttalelse
 
-(1) Oljeskattekontoret avgir bindende forhåndsuttalelser om skatt på inntekt fra utvinning, behandling og rørledningstransport av petroleum i område som nevnt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1).
+(1) Oljeskattekontoret avgir bindende forhåndsuttalelser om skatt på inntekt som nevnt i [skatteloven § 20-3](lov/1999-03-26-14/§20-3).
 
-(2) Skattekontoret avgir bindende forhåndsuttalelser om særavgifter, motorkjøretøyavgifter og merverdiavgiftskompensasjon.
+(2) Skattekontoret avgir bindende forhåndsuttalelser om særavgifter og merverdiavgiftskompensasjon.
 
 (3) For øvrige skattearter avgir skattekontoret og Skattedirektoratet bindende forhåndsuttalelser. Skattedirektoratet kan gi utfyllende bestemmelser om hvilke anmodninger om bindende forhåndsuttalelse som skal behandles av skattekontorene, om saksbehandlingen og om organiseringen av ordningen mv. Skattedirektoratet skal normalt behandle anmodninger som gjelder kompliserte spørsmål og spørsmål av allmenn interesse eller prinsipiell betydning.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+> Endret ved forskrifter [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027), [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027).
 
 ### § 6-1-2. Hvem som kan fremsette anmodning om bindende forhåndsuttalelse
 
@@ -270,11 +270,11 @@ Nemnda treffer avgjørelse skriftlig eller i fulltallig møte.
 
 ### § 6-1-3. Hvor anmodningen skal sendes
 
-(1) Anmodning om bindende forhåndsuttalelse om skatt på inntekt fra utvinning, behandling og rørledningstransport av petroleum i område som nevnt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1) skal sendes Oljeskattekontoret.
+(1) Anmodning om bindende forhåndsuttalelse om skatt på inntekt som nevnt i [skatteloven § 20-3](lov/1999-03-26-14/§20-3) skal sendes Oljeskattekontoret.
 
 (2) Andre anmodninger skal sendes skattekontoret. Fellesanmodninger, jf. [§ 6-1-2 første ledd](forskrift/2016-11-23-1360/§6-1-2/ledd/1), som omfatter skattepliktige som hører til forskjellige skattekontor, skal sendes Skattedirektoratet.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 2999](forskrift/2026-12-18-2999) (i kraft 1 jan 2027).
 
 ### § 6-1-4. Anmodningens innhold mv.
 
@@ -332,7 +332,7 @@ Den myndighet som har avgitt en bindende forhåndsuttalelse kan rette rene skriv
 
 ### § 6-1-8. Publisering
 
-(1) Oljeskattekontoret avgjør om og på hvilken måte bindende forhåndsuttalelser om skatt på inntekt fra utvinning, behandling og rørledningstransport av petroleum i område som nevnt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1) skal publiseres.
+(1) Oljeskattekontoret avgjør om og på hvilken måte bindende forhåndsuttalelser om skatt på inntekt som nevnt i [skatteloven § 20-3](lov/1999-03-26-14/§20-3) skal publiseres.
 
 (2) Skattedirektoratet sørger for hensiktsmessig publisering av egne forhåndsuttalelser. Publisering kan unnlates dersom en uttalelse antas å ha liten allmenn interesse eller dersom saksforholdet er særlig komplisert i forhold til det rettsspørsmål som er avgjort i uttalelsen. I sistnevnte tilfelle kan Skattedirektoratet velge å publisere et sammendrag i stedet.
 
@@ -340,7 +340,7 @@ Den myndighet som har avgitt en bindende forhåndsuttalelse kan rette rene skriv
 
 (4) Ved publisering skal forhåndsuttalelsene anonymiseres slik at taushetsplikten ikke brytes.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 6-1-9. Virkningen av en bindende forhåndsuttalelse
 
@@ -354,9 +354,9 @@ Den myndighet som har avgitt en bindende forhåndsuttalelse kan rette rene skriv
 
 ### § 6-1-10. Hvem som kan fremsette anmodning om bindende forhåndsuttalelse
 
-Skattepliktige som driver utvinning, behandling og rørledningstransport av petroleum i område som nevnt i [petroleumsskatteloven § 1](lov/1975-06-13-35/§1), kan fremsette anmodning om bindende forhåndsuttalelse om hva som skal medregnes som skattepliktig inntekt etter [petroleumsskatteloven § 5 første ledd](lov/1975-06-13-35/§5/ledd/1) ved realisasjon av naturgass.
+Petroleumsskattepliktig som nevnt i [skatteloven § 20-2 bokstav e](lov/1999-03-26-14/§20-2/bokstav/e), kan fremsette anmodning om bindende forhåndsuttalelse om hva som skal medregnes som skattepliktig inntekt etter [skatteloven § 20-3 første ledd](lov/1999-03-26-14/§20-3/ledd/1) ved realisasjon av naturgass.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 6-1-11. Hvor anmodningen skal sendes
 
@@ -529,7 +529,7 @@ Oljeskattekontoret står fritt til å avvise en anmodning. Når det er klart at 
 
 For utbetalinger mv. til personer som fast eller midlertidig oppholder seg i utlandet gjelder:
 
-1. Utbetalinger vedrørende arbeid eller virksomhet utført i Norge skal det gis opplysninger om etter [skatteforvaltningsloven § 7-2](lov/2016-05-27-14/§7-2), uansett nedenstående bestemmelser. Det samme gjelder for arbeid og virksomhet på norsk kontinentalsokkel og dermed likestilt område, herunder arbeid og virksomhet om bord på skip tilknyttet slik virksomhet uansett om skipet er registrert i Norge (NOR eller NIS) eller i utlandet, jf. [petroleumsskatteloven § 1](lov/1975-06-13-35/§1). Lønn, honorar og annen godtgjørelse til utenlandske artister som er skattepliktige etter [artistskatteloven](lov/1996-12-13-87), er ikke omfattet av opplysningsplikten etter [skatteforvaltningsloven § 7-2](lov/2016-05-27-14/§7-2).
+1. Utbetalinger vedrørende arbeid eller virksomhet utført i Norge skal det gis opplysninger om etter [skatteforvaltningsloven § 7-2](lov/2016-05-27-14/§7-2), uansett nedenstående bestemmelser. Det samme gjelder for arbeid og virksomhet på norsk kontinentalsokkel og dermed likestilt område, herunder arbeid og virksomhet om bord på skip tilknyttet slik virksomhet uansett om skipet er registrert i Norge (NOR eller NIS) eller i utlandet, jf. [skatteloven § 2-3 første ledd bokstav o](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o). Lønn, honorar og annen godtgjørelse til utenlandske artister som er skattepliktige etter [artistskatteloven](lov/1996-12-13-87), er ikke omfattet av opplysningsplikten etter [skatteforvaltningsloven § 7-2](lov/2016-05-27-14/§7-2).
 2. Utbetalinger til personer som oppholder seg i utlandet, skal det gis opplysninger om etter [skatteforvaltningsloven § 7-2](lov/2016-05-27-14/§7-2), med mindre det er på det rene at mottakeren etter norske interne skatteregler ikke er å anse som bosatt i Norge (bosatt i utlandet). Dersom skatteplikten til Norge for mottakeren er bortfalt, gjelder bestemmelsene i bokstav a og c.
 3. Utbetalinger til personer som er bosatt i utlandet skal det gis opplysninger om i følgende tilfeller:
 
@@ -540,7 +540,7 @@ For utbetalinger mv. til personer som fast eller midlertidig oppholder seg i utl
    5. Lønn eller annen godtgjørelse for arbeid om bord på skip registrert i Norsk Internasjonalt Skipsregister (NIS), når mottakeren er norsk statsborger, bosatt i et annet nordisk land eller statsborger i en EØS-stat.
 4. Det er likevel ikke opplysningsplikt for lønnsutbetalinger til personer bosatt utenfor Norden som er ansatt i hotell- og restaurantvirksomhet om bord på turistskip registrert i Norsk Internasjonalt Skipsregister (NIS).
 
-> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 7-2-8. Fritak fra og utvidelse av opplysningsplikten
 
@@ -1688,19 +1688,19 @@ Opplysningene om aksjonær skal inneholde
 5. beløp til gode ved utgangen av skattleggingsperioden
 6. betalte renter siste år.
 
-(3) For motorkjøretøyer skal det gis opplysninger om understellsnummer, registreringsforhold, klassifisering og tekniske data mv. som har betydning for skattemyndighetenes fastsetting av skatt.
+(3) For kjøretøy skal det gis opplysninger om understellsnummer, registreringsforhold, klassifisering og tekniske data mv. som har betydning for skattemyndighetenes fastsetting av skatt.
 
 (4) For vareførsel til og fra landet skal alle opplysningene i deklarasjonen som har betydning for skattemyndighetenes fastsetting og kontroll av særavgifter og merverdiavgift oppgis.
 
-> Endret ved [forskrift 21 des 2022 nr. 2459](forskrift/2022-12-21-2459) (i kraft 1 jan 2023).
+> Endret ved [forskrifter 21 des 2022 nr. 2459](forskrift/2022-12-21-2459) (i kraft 1 jan 2023), [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027).
 
 ### § 7-9-4. Levering av opplysninger
 
 (1) Opplysningene skal gis elektronisk.
 
-(2) Opplysningene skal gis innen 31. januar året etter skattleggingsperioden. Opplysningene fra offentlige registre om registrerte motorkjøretøyer skal gis fortløpende. Tollmyndighetene skal gi opplysningene fra deklarasjonen fortløpende etter at denne er tildelt ekspedisjons- og løpenummer. Finanstilsynet skal gi opplysninger til den tid Skattedirektoratet bestemmer.
+(2) Opplysningene skal gis innen 31. januar året etter skattleggingsperioden. Opplysningene fra offentlige registre om registrerte kjøretøy skal gis fortløpende. Tollmyndighetene skal gi opplysningene fra deklarasjonen fortløpende etter at denne er tildelt ekspedisjons- og løpenummer. Finanstilsynet skal gi opplysninger til den tid Skattedirektoratet bestemmer.
 
-> Endret ved [forskrift 21 des 2022 nr. 2459](forskrift/2022-12-21-2459) (i kraft 1 jan 2023).
+> Endret ved [forskrifter 21 des 2022 nr. 2459](forskrift/2022-12-21-2459) (i kraft 1 jan 2023), [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027).
 
 ### B. Innkrevingsmyndigheten
 
@@ -2460,21 +2460,21 @@ Opplysninger om grunnlaget for fastsetting av skatt skal spesifiseres slik dette
 
 (2) Næringsdrivende skal levere følgende meldinger elektronisk
 
-1. skattemelding for formues- og inntektsskatt, svalbardskatt og petroleumsskatt,
+1. skattemelding for formues- og inntektsskatt og svalbardskatt,
 2. selskapsmelding og selskapets melding om deltakernes formue og inntekt fra selskapet
 3. melding over art og omfang av transaksjoner og mellomværender med nærstående selskaper eller innretninger.
 
 (3) Skattepliktige som er registrert i medhold av [særavgiftsloven](lov/1933-05-19-11) skal levere skattemelding for særavgifter elektronisk.
 
-> Endret ved forskrifter [22 aug 2017 nr. 1272](forskrift/2017-08-22-1272) (i kraft 1 okt 2017), [27 mai 2021 nr. 1664](forskrift/2021-05-27-1664) (i kraft 10 juni 2021), [15 jan 2024 nr. 66](forskrift/2024-01-15-66) (i kraft 1 jan 2024). **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+> Endret ved forskrifter [22 aug 2017 nr. 1272](forskrift/2017-08-22-1272) (i kraft 1 okt 2017), [27 mai 2021 nr. 1664](forskrift/2021-05-27-1664) (i kraft 10 juni 2021), [15 jan 2024 nr. 66](forskrift/2024-01-15-66) (i kraft 1 jan 2024), [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 8-1-3. Leveringssted for skattemeldinger mv. på papir
 
 Skattemeldinger mv. på papir skal leveres til den mottaksadresse som Skattedirektoratet bestemmer.
 
-### § 8-2. Skattemelding for formues- og inntektsskatt, svalbardskatt og petroleumsskatt
+### § 8-2. Skattemelding for formues- og inntektsskatt og svalbardskatt
 
-> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+> Endrer ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 8-2-1. Fritak fra å levere næringsspesifikasjon
 
@@ -2514,13 +2514,13 @@ Skattemeldinger mv. på papir skal leveres til den mottaksadresse som Skattedire
 (1) Skattemelding skal leveres
 
 1. innen utgangen av mai i året etter skattleggingsperioden for selskap mv. som nevnt i [skatteloven § 2-2 første ledd](lov/1999-03-26-14/§2-2/ledd/1), for selskap som skal levere selskapsmelding mv. etter [skatteforvaltningsloven § 8-9](lov/2016-05-27-14/§8-9) og for eier av enkeltpersonforetak
-2. innen utgangen av april i året etter skattleggingsperioden for andre skattepliktige, herunder skattepliktige som nevnt i [petroleumsskatteloven § 5 første ledd første punktum](lov/1975-06-13-35/§5/ledd/1/setning/1).
+2. innen utgangen av april i året etter skattleggingsperioden for andre skattepliktige, herunder skattepliktige som nevnt i [skatteloven § 20-2](lov/1999-03-26-14/§20-2) ledd bokstav e.
 
 (2) Ektefeller med forskjellig frist kan benytte den lengste fristen.
 
 (3) Deltaker i selskap som skal levere selskapsmelding mv. etter [skatteforvaltningsloven § 8-9](lov/2016-05-27-14/§8-9) har samme frist som selskapet.
 
-> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 8-2-4. Levering av skattemelding i skattleggingsperioden
 
@@ -2537,9 +2537,9 @@ Skattemeldinger mv. på papir skal leveres til den mottaksadresse som Skattedire
 1. når det blir godtgjort at det av særlige grunner vil skape betydelige vanskeligheter å levere skattemelding innen fristen eller
 2. til regnskapsfører eller revisor som bistår næringsdrivende med utfylling av skattemeldingen, for en mindre andel av søkerens klienter. Søknaden må gjelde navngitte skattepliktige. Det kan ikke gis utsettelse lenger enn til 30. juni i skattefastsettingsåret.
 
-(2) Skattedirektoratet kan forlenge fristen etter [§ 8-2-3 første ledd](forskrift/2016-11-23-1360/§8-2-3/ledd/1), med inntil en måned for grupper av skattepliktige. Dette gjelder likevel ikke for skattepliktige som nevnt i [petroleumsskatteloven § 5 første ledd første punktum](lov/1975-06-13-35/§5/ledd/1/setning/1).
+(2) Skattedirektoratet kan forlenge fristen etter [§ 8-2-3 første ledd](forskrift/2016-11-23-1360/§8-2-3/ledd/1), med inntil en måned for grupper av skattepliktige. Dette gjelder likevel ikke for skattepliktige som nevnt i [skatteloven § 20-2 bokstav e](lov/1999-03-26-14/§20-2/bokstav/e).
 
-> **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+> Endret ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 8-2-6. Søknad om fritak fra plikt til å levere skattemelding
 
@@ -2675,19 +2675,27 @@ Skattepliktig som leverer skattemelding etter [§ 8-3-3](forskrift/2016-11-23-13
 
 ### [§ 8-4](lov/2016-05-27-14/§8-4). Skattemelding for særavgifter
 
-### § 8-4-1. Skattleggingsperiode
+### § 8-4-1. Skattemelding for særavgifter ved innførsel
 
-(1) Skattleggingsperioden for avgift på elektrisk kraft, avgift på NOx, avgift på trafikkforsikringer, avgift på oppdrettsfisk og avgift på viltlevende mariner ressurser er kvartalsvis.
+Skattemelding etter [skatteforvaltningsloven § 8-4 femte ledd](lov/2016-05-27-14/§8-4/ledd/5) skal gis som del av deklarasjonen for prosedyren overgang til fri disponering etter [vareførselsloven § 4-1](lov/2022-03-11-9/§4-1).
+
+> Tilføyd ved forskrift [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027).
+
+### § 8-4-2. Skattleggingsperiode
+
+(1) Skattleggingsperioden for CO2-avgift i petroleumsvirksomheten, avgift på elektrisk kraft, avgift på NOx, avgift på trafikkforsikringer, avgift på oppdrettsfisk og avgift på viltlevende mariner ressurser er kvartalsvis.
 
 (2) Skattleggingsperioden for andre særavgifter er en kalendermåned.
 
-> Endret ved [forskrifter 20 jan 2017 nr. 48](forskrift/2017-01-20-48), [15 des 2017 nr. 2112](forskrift/2017-12-15-2112) (i kraft 1 jan 2018), [21 des 2020 nr. 3087](forskrift/2020-12-21-3087) (i kraft 1 jan 2021), [25 juni 2021 nr. 2228](forskrift/2021-06-25-2228) (i kraft 1 juli 2021), [15 des 2021 nr. 3603](forskrift/2021-12-15-3603) (i kraft 1 jan 2022), [21 juni 2022 nr. 1120](forskrift/2022-06-21-1120) (i kraft 1 juli 2022), [21 des 2022 nr. 2459](forskrift/2022-12-21-2459) (i kraft 1 jan 2023), [10 juli 2024 nr. 1674](forskrift/2024-07-10-1674) (med virkning fra 1 jan 2024), [18 des 2024 nr. 3484](forskrift/2024-12-18-3484) (i kraft 1 jan 2025).
+(3) For CO2-avgift i petroleumsvirksomheten fastsettes avgift av forbrukt diesel nevnt i særavgiftsforskriften § 13-1-3 andre ledd og utslipp av naturgass til luft basert på indirektemålinger eller andre opplysninger som inngår i beregningen nevnt i særavgiftsforskriften § 13-1-3 fjerde ledd for hele året, i skattemeldingen for fjerde kvartal.
 
-### § 8-4-2. Leveringsfrist
+> Endret ved [forskrifter 20 jan 2017 nr. 48](forskrift/2017-01-20-48), [15 des 2017 nr. 2112](forskrift/2017-12-15-2112) (i kraft 1 jan 2018), [21 des 2020 nr. 3087](forskrift/2020-12-21-3087) (i kraft 1 jan 2021), [25 juni 2021 nr. 2228](forskrift/2021-06-25-2228) (i kraft 1 juli 2021), [15 des 2021 nr. 3603](forskrift/2021-12-15-3603) (i kraft 1 jan 2022), [21 juni 2022 nr. 1120](forskrift/2022-06-21-1120) (i kraft 1 juli 2022), [21 des 2022 nr. 2459](forskrift/2022-12-21-2459) (i kraft 1 jan 2023), [10 juli 2024 nr. 1674](forskrift/2024-07-10-1674) (med virkning fra 1 jan 2024), [18 des 2024 nr. 3484](forskrift/2024-12-18-3484) (i kraft 1 jan 2025), [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027, tidligere § 8-4-1).
 
-(1) Leveringsfrist for skattemeldingen er den 18. i måneden etter skattleggingsperioden.
+### § 8-4-3. Leveringsfrist
 
-(2) Leveringsfrist for skattemelding for avgift på elektrisk kraft er en måned og 18 dager etter utløpet av den skattleggingsperioden faktura er sendt eller levering eller uttak uten faktura er foretatt.
+(1) Leveringsfrist for skattemelding som nevnt i [skatteforvaltningsloven § 8-4 første ledd](lov/2016-05-27-14/§8-4/ledd/1) er den 18. i måneden etter skattleggingsperioden.
+
+(2) Leveringsfristen for skattemelding for avgift på elektrisk kraft er en måned og 18 dager etter utløpet av den skattleggingsperioden faktura er sendt eller levering eller uttak uten faktura er foretatt. Leveringsfristen for skattemelding for CO2-avgift i petroleumsvirksomheten er en måned og 18 dager etter utløpet av skattleggingsperioden.
 
 (3) Leveringsfrist for skattemelding for avgift på NOx er den 18. i måneden etter utløpet av den skattleggingsperioden utslippet fant sted.
 
@@ -2703,50 +2711,66 @@ Skattepliktig som leverer skattemelding etter [§ 8-3-3](forskrift/2016-11-23-13
 
 (9) For skattemelding som nevnt i [skatteforvaltningsloven § 8-4](lov/2016-05-27-14/§8-4) femte ledd gjelder leveringsfristene for deklarasjonen for prosedyren overgang til fri disponering gitt i eller i medhold av [vareførselsloven kapittel 3](lov/2022-03-11-9/kap3).
 
-> Endret ved [forskrifter 20 jan 2017 nr. 48](forskrift/2017-01-20-48), [15 des 2017 nr. 2112](forskrift/2017-12-15-2112) (i kraft 1 jan 2018), [7 april 2020 nr. 730](forskrift/2020-04-07-730), [16 april 2020 nr. 804](forskrift/2020-04-16-804), [21 des 2020 nr. 3087](forskrift/2020-12-21-3087) (i kraft 1 jan 2021), [25 juni 2021 nr. 2228](forskrift/2021-06-25-2228) (i kraft 1 juli 2021), [15 des 2021 nr. 3603](forskrift/2021-12-15-3603) (i kraft 1 jan 2022), [21 des 2022 nr. 2459](forskrift/2022-12-21-2459) (i kraft 1 jan 2023), [10 juli 2024 nr. 1674](forskrift/2024-07-10-1674) (med virkning fra 1 jan 2024), [18 des 2024 nr. 3484](forskrift/2024-12-18-3484) (i kraft 1 jan 2025).
+> Endret ved [forskrifter 20 jan 2017 nr. 48](forskrift/2017-01-20-48), [15 des 2017 nr. 2112](forskrift/2017-12-15-2112) (i kraft 1 jan 2018), [7 april 2020 nr. 730](forskrift/2020-04-07-730), [16 april 2020 nr. 804](forskrift/2020-04-16-804), [21 des 2020 nr. 3087](forskrift/2020-12-21-3087) (i kraft 1 jan 2021), [25 juni 2021 nr. 2228](forskrift/2021-06-25-2228) (i kraft 1 juli 2021), [15 des 2021 nr. 3603](forskrift/2021-12-15-3603) (i kraft 1 jan 2022), [21 des 2022 nr. 2459](forskrift/2022-12-21-2459) (i kraft 1 jan 2023), [10 juli 2024 nr. 1674](forskrift/2024-07-10-1674) (med virkning fra 1 jan 2024), [18 des 2024 nr. 3484](forskrift/2024-12-18-3484) (i kraft 1 jan 2025), [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027, tidligere § 8-4-2).
 
-### § 8-4-3. (Opphevet)
+### § 8-4-4. Leveringsfrist for skattemelding om engangsavgift på motorvogner mv.
 
-> Tilføyd ved [forskrift 21 des 2020 nr. 3087](forskrift/2020-12-21-3087) (i kraft 1 jan 2021), opphevet ved [forskrift 15 des 2021 nr. 3603](forskrift/2021-12-15-3603) (i kraft 1 jan 2022).
+Den som etter [særavgiftsloven](lov/2026-06-19-41) er skattepliktig for engangsavgift på motorvogner mv. skal levere skattemelding
+
+1. før motorvogn som ikke tidligere er registrert i Kjøretøyregisteret tas i registreringspliktig bruk
+2. før motorvogn som er registrert endres på en slik måte at det påvirker avgiftsberegningen
+3. når vilkår for avgiftsfritak ikke lenger er oppfylt.
+
+> Tilføyd ved forskrift [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027).
+
+### § 8-4-5. Leveringsfrist for skattemelding om avgift på tunge kjøretøy
+
+Den som etter [særavgiftsloven](lov/2026-06-19-41) er skattepliktig for avgift på tunge kjøretøy skal levere skattemelding
+
+1. før endring til en avgiftsgruppe med høyere avgift, jf. [særavgiftsforskriften § 24-1-5](forskrift/2026-11-30-2613/§24-1-5).
+2. før kortvarig bruk av tilhenger som utløser plikt til å betale døgnavgift, jf. [særavgiftsforskriften § 24-1-7](forskrift/2026-11-30-2613/§24-1-7).
+
+> Tilføyd ved forskrift [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027).
 
 ### § 8-5. Skattemelding for motorkjøretøyavgifter
 
-### § 8-5-1. Opplysningsplikt for engangsavgift på motorvogner mv.
+### § 8-5-1. (Opphevet)
 
-Skattepliktig etter [motorkjøretøy- og båtavgiftsloven](lov/1959-06-19-2) skal levere skattemelding
+> Endret ved forskrift [18 des 2024 nr. 3484](forskrift/2024-12-18-3484) (i kraft 1 jan 2025), opphevet ved forskrift [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027).
 
-1. dersom betingelsene for avgiftsfrihet eller avgiftsnedsettelse som forelå ved første gangs registrering av motorkjøretøyet ikke lenger er oppfylt
-2. før motorkjøretøy som ikke tidligere er registrert i Norge tas i registreringspliktig bruk
-3. før oppbygd motorkjøretøy tas i bruk
-4. før motorkjøretøyets avgiftsmessige status eller avgiftsmessige grunnlag endres.
+### § 8-5-2. (Opphevet)
 
-> Endret ved forskrift [18 des 2024 nr. 3484](forskrift/2024-12-18-3484) (i kraft 1 jan 2025).
+> Opphevet ved forskrift [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027).
 
-### § 8-5-2. Opplysningsplikt for årsavgift
+### § 8-5-3. (Opphevet)
 
-Skattepliktig etter [motorkjøretøy- og båtavgiftsloven](lov/1959-06-19-2) skal levere skattemelding når det inntrer forhold som fører til at et motorkjøretøy som tidligere var avgiftsfritt blir avgiftspliktig, eller kommer inn under andre avgiftsbestemmelser enn tidligere.
-
-### § 8-5-3. Opplysningsplikt for vektårsavgift
-
-Skattepliktig etter [motorkjøretøy- og båtavgiftsloven](lov/1959-06-19-2) skal levere skattemelding
-
-1. før endring til en høyere avgiftsgruppe, jf. vektårsavgiftsforskriften § 5 [første ledd](lov/1959-06-19-2/§5/ledd/1)
-2. før korttidsbruk av tilhenger som utløser plikt til å betale døgnavgift, jf. vektårsavgiftsforskriften § 7
-3. før bruk av reservebuss som er fritatt for ordinær vektårsavgift skal finne sted.
+> Opphevet ved forskrift [21 des 2026 nr. 3122](forskrift/2026-12-21-3122) (i kraft 1 jan 2027).
 
 ### § 8-7. Skattemelding for merverdiavgiftskompensasjon
 
 ### § 8-7-1. Skattleggingsperiode
 
-Skattemelding for merverdiavgiftskompensasjon skal leveres periodevis. Hver skattleggingsperiode omfatter to kalendermåneder. Første periode er januar og februar, annen periode er mars og april, tredje periode er mai og juni, fjerde periode er juli og august, femte periode er september og oktober og sjette periode er november og desember. Virksomheter som nevnt i [merverdiavgiftskompensasjonsloven § 2](lov/2003-12-12-108/§2) første ledd bokstav b til e og borettslag og boligsameier som nevnt i annet ledd kan fremsette krav som omfatter et helt kalenderår i skattemeldingen for sjette periode.
+Skattemelding for merverdiavgiftskompensasjon skal leveres periodevis. Hver skattleggingsperiode omfatter to kalendermåneder. Første periode er januar og februar, annen periode er mars og april, tredje periode er mai og juni, fjerde periode er juli og august, femte periode er september og oktober og sjette periode er november og desember.
 
-> Endret ved [forskrift 7 mars 2018 nr. 317](forskrift/2018-03-07-317).
+> Endret ved [forskrifter 7 mars 2018 nr. 317](forskrift/2018-03-07-317), [21 des 2026 nr. 3141](forskrift/2026-12-21-3141) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra samme dato).
 
 ### § 8-7-2. Leveringsfrist
 
-(1) Leveringsfrist for skattemeldingen er en måned og ti dager etter utløpet av hver skattleggingsperiode. Fristen for tredje periode er likevel 31. august.
+(1) Leveringsfrist for skattemeldingen er tre år etter utløpet av skattleggingsperioden. Dersom pliktig justeringsbeløp etter [merverdiavgiftskompensasjonsloven § 16](lov/2003-12-12-108/§16) overstiger kompensasjonsbeløpet ellers, er fristen for å levere skattemelding en måned og ti dager etter utløpet av skattleggingsperioden. For tredje periode er fristen likevel 31. august.
 
 (2) Krav om kompensasjon for merverdiavgift på anskaffelser gjort i løpet av en periode kan tidligst fremsettes ved periodens utløp.
+
+> Endret ved forskrift [21 des 2026 nr. 3141](forskrift/2026-12-21-3141) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra samme dato).
+
+### § 8-7-3. Bekreftelse av opplysninger fra revisor
+
+Som underlagsdokumentasjon i regnskapet skal det ved levering av skattemeldingen, endringsmelding eller anmodning om endring av fastsetting av kompensasjon, være underskrevet attest fra revisor som inneholder erklæring om at
+
+1. enheten er omfattet av kompensasjonsordningen
+2. oppgitt beløp er kompensasjonsberettiget
+3. opplysninger er kontrollert i henhold til god revisjonsskikk, jf. ISA 805 «Særlige hensyn ved revisjon av enkeltstående regnskapsoppstillinger og spesifikke elementer, kontoer eller poster i en regnskapsoppstilling».
+
+> Tilføyd ved forskrift [21 des 2026 nr. 3141](forskrift/2026-12-21-3141) (i kraft 1 jan 2027 med virkning for krav om kompensasjon som tidfestes fra samme dato).
 
 ### § 8-8. Melding om trekk mv.
 
@@ -2976,13 +3000,13 @@ Dokumentasjon i samsvar med [§ 8-11-4](forskrift/2016-11-23-1360/§8-11-4) til 
 
 1. *morselskap:* regnskapspliktig som er morselskap etter [regnskapsloven § 1-3 annet ledd](lov/1998-07-17-56/§1-3/ledd/2). Regnskapspliktig som har fast driftssted i et annet land skal også regnes som morselskap. Det samme gjelder regnskapspliktig som ville hatt plikt til å utarbeide konsernregnskap dersom eierandelene i foretaket hadde vært omsatt på offentlig børs.
 2. *konsern:* gruppe av foretak som er et konsern etter [regnskapsloven § 1-3](lov/1998-07-17-56/§1-3). Regnskapspliktig som har fast driftssted i utlandet skal også regnes som konsern.
-3. *foretak:* regnskapspliktig som er morselskap eller datterselskap etter [regnskapsloven § 1-3](lov/1998-07-17-56/§1-3). Fast driftssted i utlandet som er en del av selskap med regnskapsplikt etter [regnskapsloven](lov/1998-07-17-56) og utenlandske foretak som har skatteplikt etter [skatteloven § 2-3 første ledd bokstav b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b) eller [petroleumsskatteloven § 1](lov/1975-06-13-35/§1), jf. [§ 2](lov/1975-06-13-35/§2), skal også regnes som foretak.
+3. *foretak:* regnskapspliktig som er morselskap eller datterselskap etter [regnskapsloven § 1-3](lov/1998-07-17-56/§1-3). Fast driftssted i utlandet som er en del av selskap med regnskapsplikt etter [regnskapsloven](lov/1998-07-17-56) og utenlandske foretak som har skatteplikt etter [skatteloven § 2-3 første ledd bokstav b](lov/1999-03-26-14/§2-3/ledd/1/bokstav/b) eller [o](lov/1999-03-26-14/§2-3/ledd/1/bokstav/o), skal også regnes som foretak.
 4. *hjemmehørende:* foretak som er skattepliktig i Norge etter [skatteloven § 2-2](lov/1999-03-26-14/§2-2) anses hjemmehørende i Norge. I tilfeller hvor et foretak samtidig anses hjemmehørende i Norge etter første punktum og i et annet land etter dette landets interne lovgivning, skal bestemmelse i foreliggende skatteavtale om bosted være avgjørende.
 5. *modellovgivningen:* lovgivningen som anbefales i rapporten: OECD (2015), Transfer Pricing Documentation and Country-by-Country Reporting, Action 13-2015 Final Report, OECD/G20 Base Erosion and Profit Shifting Project, OECD Publishing.
 
-(2) Uttrykket «andre foretak i Norge» i [skatteforvaltningsloven § 8-12 annet ledd](lov/2016-05-27-14/§8-12/ledd/2) omfatter også utenlandsk foretak som er skattepliktig til Norge etter [skatteloven § 2-3 første ledd](lov/1999-03-26-14/§2-3/ledd/1) eller [petroleumsskatteloven § 1](lov/1975-06-13-35/§1), jf. [§ 2](lov/1975-06-13-35/§2). Dersom det foreligger skatteavtale, skal skatteavtalens bestemmelse om etablering av fast driftssted være avgjørende.
+(2) Uttrykket «andre foretak i Norge» i [skatteforvaltningsloven § 8-12 annet ledd](lov/2016-05-27-14/§8-12/ledd/2) omfatter også utenlandsk foretak som er skattepliktig til Norge etter [skatteloven § 2-3 første ledd](lov/1999-03-26-14/§2-3/ledd/1). Dersom det foreligger skatteavtale, skal skatteavtalens bestemmelse om etablering av fast driftssted være avgjørende.
 
-> Endret ved [forskrift 21 des 2016 nr. 1797](forskrift/2016-12-21-1797) (i kraft 1 jan 2017). **Endres** ved forskrift [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
+> Endret ved [forskrifter 21 des 2016 nr. 1797](forskrift/2016-12-21-1797) (i kraft 1 jan 2017), [18 des 2026 nr. 3076](forskrift/2026-12-18-3076) (i kraft 1 jan 2027).
 
 ### § 8-12-2. Meldingens innhold
 
