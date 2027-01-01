@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Klima- og miljødepartementet"
 date_in_force: "2004-07-01"
-last_change_in_force: "2026-07-02"
+last_change_in_force: "2027-01-01"
 last_updated: "2022-02-08"
-xml_hash: "75a6067d11ce56336436731cea304c4df8272cef7c543cfed462d8b578e35dd0"
+xml_hash: "2973f77b3e71f44cf2e693fdbecc43709a9250fb4e0eb2472690fd98f01f8e66"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-17T20:58:44.948376+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -272,78 +272,84 @@ Tillatelser til og pålegg om oppgraving, behandling og annen håndtering av for
 | --- | --- |
 | *Metaller:* |  |
 | Arsen | 8 |
-| Bly (uorganisk) | 60 |
-| Kadmium | 1,5 |
-| Kvikksølv | 1 |
+| Bly (uorganisk) | 25 |
+| Kadmium | 1 |
+| Kvikksølv | 0,2 |
 | Kobber | 100 |
-| Sink | 200 |
-| Krom (III) | 50 (tot) |
-| Krom (VI) | 2 |
+| Sink | 120 |
+| Krom (total) | 50 |
+| Krom (VI) | 0,3 |
 | Nikkel | 60 |
-| Cyanid fri | 1 |
+| Cyanid fri | 0,5 |
 | *PCB:* |  |
 | ∑7PCB | 0,01 |
 | *Klorerte pesticider:* |  |
 | Lindan | 0,001 |
-| DDT | 0,04 |
+| DDT (total) | 0,3 |
 | *Klorerte benzener:* |  |
 | Monoklorbenzen | 0,03 |
-| 1,2-diklorbenzen | 0,1 |
-| 1,4-diklorbenzen | 0,07 |
-| 1,2,4-triklorbenzen | 0,05 |
+| 1,2-diklorbenzen | 0,05 |
+| 1,4-diklorbenzen | 0,05 |
+| 1,2,4-triklorbenzen | 0,01 |
 | 1,2,3-triklorbenzen | 0,01 |
 | 1,3,5-triklorbenzen | 0,01 |
-| 1,2,4,5-tetraklorbenzen | 0,05 |
-| Pentaklorbenzen | 0,1 |
+| Pentaklorbenzen | 0,02 |
 | Heksaklorbenzen | 0,01 |
 | *Flyktige halogenerte hydrokarboner:* |  |
-| Diklormetan | 0,06 |
+| Diklormetan | 0,01 |
 | Triklormetan | 0,02 |
-| Trikloreten | 0,1 |
-| Tetraklormetan | 0,02 |
+| Trikloreten | 0,01 |
+| Tetraklormetan | 0,003 |
 | Tetrakloreten | 0,01 |
 | 1,2-dikloretan | 0,01 |
-| 1,2-dibrometan | 0,004 |
+| 1,2-dibrometan | 0,003 |
 | 1,1,1-trikloretan | 0,1 |
 | 1,1,2-trikloretan | 0,01 |
 | *Fenoler og klorfenoler:* |  |
 | Fenol | 0,1 |
-| Sum mono,di,tri,tetra klorfenol | 0,06 |
+| Nonylfenol | 0,04 |
+| Oktylfenol | 0,04 |
+| Sum mono,di,tri,tetra klorfenol | 0,04 |
 | Pentaklorfenol | 0,006 |
-| *PAH-forbindelser :* |  |
-| ∑16 PAH | 2 |
-| Naftalen | 0,8 |
-| Fluoren | 0,8 |
-| Fluoranten | 1 |
-| Pyren | 1 |
+| Bisfenol A | 0,06 |
+| *PAH-forbindelser:* |  |
+| ∑16 PAH | 1,6 |
 | Benso(a)pyren | 0,1 |
 | *BTEX:* |  |
 | Benzen | 0,01 |
-| Toluen | 0,3 |
-| Etylbenzen | 0,2 |
-| Xylen | 0,2 |
+| Toluen | 0,2 |
+| Etylbenzen | 0,1 |
+| Xylen | 0,8 |
 | *Alifatiske hydrokarboner:* |  |
-| Alifater C5-C6 | 7 |
-| Alifater >C6-C8 | 7 |
-| Alifater >C8-C10 | 10 |
-| Alifater >C10-C12 | 50 |
-| Alifater >C12-C35 | 100 |
+| Alifater C5–C8 | 7 |
+| Alifater >C8–C10 | 10 |
+| Alifater >C10–C12 | 100 |
+| Alifater >C12–C35 | 100 |
+| TPH C10–C40 | 100 |
 | *Tilsetningsstoffer til bensin og oljeprodukter:* |  |
-| MTBE | 0,2 |
+| MTBE | 0,8 |
 | Tetraetylbly | 0,001 |
 | *Bromerte flammehemmere:* |  |
-| PBDE-99 | 0,08 |
+| PBDE-99 | 0,003 |
+| PBDE-153 | 0,005 |
 | PBDE-209 | 0,002 |
+| HBCDD | 0,04 |
+| Tetrabrombisfenol A | 0,02 |
 | *PFOS-forbindelser:* |  |
-| PFOS | 0,1 |
+| PFOS | 0,002 |
 | *Ftalater:* |  |
-| Di(2-etylheksyl)ftalat | 2,8 |
-| Dioksiner/furaner | 0,00001 |
-| *Organiske tinnforbindelser* |  |
-| TBT | 0,015 |
-| TPHT | 0,015 |
+| Di(2-etylheksyl)ftalat (DEPH) | 3 |
+| Dioksiner/furaner (TCDD-ekvivalenter) | 0,000001 |
+| Organiske tinnforbindelser |  |
+| TBT-kation | 0,004 |
+| Trifenyltinn-kation | 0,03 |
+| *Klorparafiner:* |  |
+| Klorparafiner (MCCP) | 6 |
+| Klorparafiner (SCCP) | 0,1 |
+| *Andre organiske miljøgifter:* |  |
+| Trikresylfosfat | 0,1 |
 
-> Endret ved forskrifter [22 juni 2009 nr. 827](forskrift/2009-06-22-827) (i kraft 1 juli 2009), [26 feb 2013 nr. 1055](forskrift/2013-02-26-1055) (i kraft 1 juni 2013). **Endres** ved forskrift [9 nov 2026 nr. 2306](forskrift/2026-11-09-2306) (i krat 1 jan 2027).
+> Endret ved forskrifter [22 juni 2009 nr. 827](forskrift/2009-06-22-827) (i kraft 1 juli 2009), [26 feb 2013 nr. 1055](forskrift/2013-02-26-1055) (i kraft 1 juni 2013), [9 nov 2026 nr. 2306](forskrift/2026-11-09-2306) (i krat 1 jan 2027).
 
 ### Kapittel 3. [Forurensningslovens](lov/1981-03-13-6) anvendelse for havner
 
@@ -7961,19 +7967,19 @@ Forurensningsmyndigheten skal, så langt det er mulig, underrette den gebyrplikt
 
 For arbeid med fastsettelse av nye tillatelser og endring skal det betales gebyr etter følgende satser:
 
-| *Sats* | *2026* |
+| *Sats* | *2027* |
 | --- | --- |
-| 1 | kr 473 100 |
-| 2 | kr 331 200 |
-| 3 | kr 236 500 |
-| 4 | kr 141 900 |
-| 5 | kr 94 600 |
-| 6 | kr 47 300 |
-| 7 | kr 23 700 |
-| 8 | kr 14 100 |
-| 9 | kr 9 500 |
+| 1 | kr 490 200 |
+| 2 | kr 343 100 |
+| 3 | kr 245 000 |
+| 4 | kr 147 000 |
+| 5 | kr 98 100 |
+| 6 | kr 49 000 |
+| 7 | kr 24 500 |
+| 8 | kr 14 600 |
+| 9 | kr 9 800 |
 
-> Endret ved forskrifter [29 des 2006 nr. 1666](forskrift/2006-12-29-1666) (i kraft 1 jan 2007), [8 des 2008 nr. 1606](forskrift/2008-12-08-1606) (i kraft 1 jan 2009), [14 des 2009 nr. 1649](forskrift/2009-12-14-1649) (i kraft 1 jan 2010), [26 nov 2010 nr. 1513](forskrift/2010-11-26-1513) (i kraft 1 jan 2011), [28 nov 2011 nr. 1169](forskrift/2011-11-28-1169) (i kraft 1 jan 2012), [16 nov 2012 nr. 1072](forskrift/2012-11-16-1072) (i kraft 1 jan 2013), [18 nov 2013 nr. 1378](forskrift/2013-11-18-1378) (i kraft 1 jan 2014), [17 nov 2014 nr. 1520](forskrift/2014-11-17-1520) (i kraft 1 jan 2015), [31 des 2015 nr. 1866](forskrift/2015-12-31-1866) (i kraft 1 jan 2016), [4 nov 2016 nr. 1340](forskrift/2016-11-04-1340) (i kraft 1 jan 2017), [29 nov 2019 nr. 1615](forskrift/2019-11-29-1615) (i kraft 1 jan 2020), [17 nov 2020 nr. 2729](forskrift/2020-11-17-2729) (i kraft 1 jan 2021), [30 nov 2021 nr. 3635](forskrift/2021-11-30-3635) (i kraft 1 jan 2022), [27 okt 2022 nr. 2029](forskrift/2022-10-27-2029) (i kraft 1 jan 2023), [6 des 2023 nr. 1965](forskrift/2023-12-06-1965) (i kraft 1 jan 2024), [30 mai 2024 nr. 884](forskrift/2024-05-30-884) (i kraft 1 juli 2024), [5 des 2024 nr. 2935](forskrift/2024-12-05-2935) (i kraft 1 jan 2025), [14 nov 2025 nr. 2414](forskrift/2025-11-14-2414) (i kraft 1 jan 2026). **Endres** ved forskrift [7 des 2026 nr. 2753](forskrift/2026-12-07-2753) (i kraft 1 jan 2027).
+> Endret ved forskrifter [29 des 2006 nr. 1666](forskrift/2006-12-29-1666) (i kraft 1 jan 2007), [8 des 2008 nr. 1606](forskrift/2008-12-08-1606) (i kraft 1 jan 2009), [14 des 2009 nr. 1649](forskrift/2009-12-14-1649) (i kraft 1 jan 2010), [26 nov 2010 nr. 1513](forskrift/2010-11-26-1513) (i kraft 1 jan 2011), [28 nov 2011 nr. 1169](forskrift/2011-11-28-1169) (i kraft 1 jan 2012), [16 nov 2012 nr. 1072](forskrift/2012-11-16-1072) (i kraft 1 jan 2013), [18 nov 2013 nr. 1378](forskrift/2013-11-18-1378) (i kraft 1 jan 2014), [17 nov 2014 nr. 1520](forskrift/2014-11-17-1520) (i kraft 1 jan 2015), [31 des 2015 nr. 1866](forskrift/2015-12-31-1866) (i kraft 1 jan 2016), [4 nov 2016 nr. 1340](forskrift/2016-11-04-1340) (i kraft 1 jan 2017), [29 nov 2019 nr. 1615](forskrift/2019-11-29-1615) (i kraft 1 jan 2020), [17 nov 2020 nr. 2729](forskrift/2020-11-17-2729) (i kraft 1 jan 2021), [30 nov 2021 nr. 3635](forskrift/2021-11-30-3635) (i kraft 1 jan 2022), [27 okt 2022 nr. 2029](forskrift/2022-10-27-2029) (i kraft 1 jan 2023), [6 des 2023 nr. 1965](forskrift/2023-12-06-1965) (i kraft 1 jan 2024), [30 mai 2024 nr. 884](forskrift/2024-05-30-884) (i kraft 1 juli 2024), [5 des 2024 nr. 2935](forskrift/2024-12-05-2935) (i kraft 1 jan 2025), [14 nov 2025 nr. 2414](forskrift/2025-11-14-2414) (i kraft 1 jan 2026), [7 des 2026 nr. 2753](forskrift/2026-12-07-2753) (i kraft 1 jan 2027).
 
 ### § 39-5. Gebyr for arbeid med egenkontrollrapporter
 
@@ -7989,48 +7995,48 @@ Gebyr etter denne bestemmelsen skal betales for arbeid med hver enkelt egenkontr
 
 Ved dokumenttilsyn skal det betales gebyr etter følgende satser:
 
-| *Sats* | *2026* |
+| *Sats* | *2027* |
 | --- | --- |
-| 1 | kr 51 100 |
-| 2 | kr 40 900 |
-| 3 | kr 30 600 |
-| 4 | kr 20 400 |
-| 5 | kr 10 200 |
-| 6 | kr 5 100 |
+| 1 | kr 53 000 |
+| 2 | kr 42 300 |
+| 3 | kr 31 700 |
+| 4 | kr 21 100 |
+| 5 | kr 10 600 |
+| 6 | kr 5 300 |
 
-> Endret ved forskrifter [29 des 2006 nr. 1666](forskrift/2006-12-29-1666) (i kraft 1 jan 2007), [8 des 2008 nr. 1606](forskrift/2008-12-08-1606) (i kraft 1 jan 2009), [14 des 2009 nr. 1649](forskrift/2009-12-14-1649) (i kraft 1 jan 2010), [26 nov 2010 nr. 1513](forskrift/2010-11-26-1513) (i kraft 1 jan 2011), [28 nov 2011 nr. 1169](forskrift/2011-11-28-1169) (i kraft 1 jan 2012), [16 nov 2012 nr. 1072](forskrift/2012-11-16-1072) (i kraft 1 jan 2013), [18 nov 2013 nr. 1378](forskrift/2013-11-18-1378) (i kraft 1 jan 2014), [17 nov 2014 nr. 1520](forskrift/2014-11-17-1520) (i kraft 1 jan 2015), [31 des 2015 nr. 1866](forskrift/2015-12-31-1866) (i kraft 1 jan 2016), opphevet ved [forskrift 4 nov 2016 nr. 1340](forskrift/2016-11-04-1340) (i kraft 1 jan 2017), tilføyd ved forskrift [30 mai 2024 nr. 884](forskrift/2024-05-30-884) (i kraft 1 juli 2024), endret ved forskrift [5 des 2024 nr. 2935](forskrift/2024-12-05-2935) (i kraft 1 jan 2025), [14 nov 2025 nr. 2414](forskrift/2025-11-14-2414) (i kraft 1 jan 2026). **Endres** ved forskrift [7 des 2026 nr. 2753](forskrift/2026-12-07-2753) (i kraft 1 jan 2027).
+> Endret ved forskrifter [29 des 2006 nr. 1666](forskrift/2006-12-29-1666) (i kraft 1 jan 2007), [8 des 2008 nr. 1606](forskrift/2008-12-08-1606) (i kraft 1 jan 2009), [14 des 2009 nr. 1649](forskrift/2009-12-14-1649) (i kraft 1 jan 2010), [26 nov 2010 nr. 1513](forskrift/2010-11-26-1513) (i kraft 1 jan 2011), [28 nov 2011 nr. 1169](forskrift/2011-11-28-1169) (i kraft 1 jan 2012), [16 nov 2012 nr. 1072](forskrift/2012-11-16-1072) (i kraft 1 jan 2013), [18 nov 2013 nr. 1378](forskrift/2013-11-18-1378) (i kraft 1 jan 2014), [17 nov 2014 nr. 1520](forskrift/2014-11-17-1520) (i kraft 1 jan 2015), [31 des 2015 nr. 1866](forskrift/2015-12-31-1866) (i kraft 1 jan 2016), opphevet ved [forskrift 4 nov 2016 nr. 1340](forskrift/2016-11-04-1340) (i kraft 1 jan 2017), tilføyd ved forskrift [30 mai 2024 nr. 884](forskrift/2024-05-30-884) (i kraft 1 juli 2024), endret ved forskrift [5 des 2024 nr. 2935](forskrift/2024-12-05-2935) (i kraft 1 jan 2025), [14 nov 2025 nr. 2414](forskrift/2025-11-14-2414) (i kraft 1 jan 2026), [7 des 2026 nr. 2753](forskrift/2026-12-07-2753) (i kraft 1 jan 2027).
 
 ### § 39-7. Gebyr for tilsyn av inntil en dags varighet i virksomheter
 
-Ved tilsyn av virksomheter som omfattes av krav fastsatt i forskriftene nevnt i [§ 39-1](forskrift/2004-06-01-931/§39-1) skal det betales gebyr etter følgende satser:
+Ved tilsyn av virksomheter som omfattes av krav fastsatt i forskriftene nevnt i § 39-1 skal det betales gebyr etter følgende satser:
 
-| *Sats* | *2026* |
+| *Sats* | *2027* |
 | --- | --- |
-| 1 | kr 53 800 |
-| 2 | kr 43 100 |
-| 3 | kr 32 300 |
-| 4 | kr 21 600 |
-| 5 | kr 10 800 |
-| 6 | kr 5 300 |
+| 1 | kr 55 700 |
+| 2 | kr 44 700 |
+| 3 | kr 33 500 |
+| 4 | kr 22 300 |
+| 5 | kr 11 200 |
+| 6 | kr 5 500 |
 
 Forurensningsmyndighetens deltakelse på beredskapsøvelser, med unntak av kommunale beredskapsøvelser, jf. [§ 39-1](forskrift/2004-06-01-931/§39-1), omfattes av denne bestemmelsen.
 
-> Endret ved forskrifter [8 des 2008 nr. 1606](forskrift/2008-12-08-1606) (i kraft 1 jan 2009), [14 des 2009 nr. 1649](forskrift/2009-12-14-1649) (i kraft 1 jan 2010), [26 nov 2010 nr. 1513](forskrift/2010-11-26-1513) (i kraft 1 jan 2011), [28 nov 2011 nr. 1169](forskrift/2011-11-28-1169) (i kraft 1 jan 2012), [16 nov 2012 nr. 1072](forskrift/2012-11-16-1072) (i kraft 1 jan 2013), [18 nov 2013 nr. 1378](forskrift/2013-11-18-1378) (i kraft 1 jan 2014), [17 nov 2014 nr. 1520](forskrift/2014-11-17-1520) (i kraft 1 jan 2015), [31 des 2015 nr. 1866](forskrift/2015-12-31-1866) (i kraft 1 jan 2016), [4 nov 2016 nr. 1340](forskrift/2016-11-04-1340) (i kraft 1 jan 2017), [29 nov 2019 nr. 1615](forskrift/2019-11-29-1615) (i kraft 1 jan 2020), [17 nov 2020 nr. 2729](forskrift/2020-11-17-2729) (i kraft 1 jan 2021), [30 nov 2021 nr. 3635](forskrift/2021-11-30-3635) (i kraft 1 jan 2022), [27 okt 2022 nr. 2029](forskrift/2022-10-27-2029) (i kraft 1 jan 2023), [21 aug 2023 nr. 1350](forskrift/2023-08-21-1350), [6 des 2023 nr. 1965](forskrift/2023-12-06-1965) (i kraft 1 jan 2024), [30 mai 2024 nr. 884](forskrift/2024-05-30-884) (i kraft 1 juli 2024), [5 des 2024 nr. 2935](forskrift/2024-12-05-2935) (i kraft 1 jan 2025), [14 nov 2025 nr. 2414](forskrift/2025-11-14-2414) (i kraft 1 jan 2026). **Endres** ved forskrift [7 des 2026 nr. 2753](forskrift/2026-12-07-2753) (i kraft 1 jan 2027).
+> Endret ved forskrifter [8 des 2008 nr. 1606](forskrift/2008-12-08-1606) (i kraft 1 jan 2009), [14 des 2009 nr. 1649](forskrift/2009-12-14-1649) (i kraft 1 jan 2010), [26 nov 2010 nr. 1513](forskrift/2010-11-26-1513) (i kraft 1 jan 2011), [28 nov 2011 nr. 1169](forskrift/2011-11-28-1169) (i kraft 1 jan 2012), [16 nov 2012 nr. 1072](forskrift/2012-11-16-1072) (i kraft 1 jan 2013), [18 nov 2013 nr. 1378](forskrift/2013-11-18-1378) (i kraft 1 jan 2014), [17 nov 2014 nr. 1520](forskrift/2014-11-17-1520) (i kraft 1 jan 2015), [31 des 2015 nr. 1866](forskrift/2015-12-31-1866) (i kraft 1 jan 2016), [4 nov 2016 nr. 1340](forskrift/2016-11-04-1340) (i kraft 1 jan 2017), [29 nov 2019 nr. 1615](forskrift/2019-11-29-1615) (i kraft 1 jan 2020), [17 nov 2020 nr. 2729](forskrift/2020-11-17-2729) (i kraft 1 jan 2021), [30 nov 2021 nr. 3635](forskrift/2021-11-30-3635) (i kraft 1 jan 2022), [27 okt 2022 nr. 2029](forskrift/2022-10-27-2029) (i kraft 1 jan 2023), [21 aug 2023 nr. 1350](forskrift/2023-08-21-1350), [6 des 2023 nr. 1965](forskrift/2023-12-06-1965) (i kraft 1 jan 2024), [30 mai 2024 nr. 884](forskrift/2024-05-30-884) (i kraft 1 juli 2024), [5 des 2024 nr. 2935](forskrift/2024-12-05-2935) (i kraft 1 jan 2025), [14 nov 2025 nr. 2414](forskrift/2025-11-14-2414) (i kraft 1 jan 2026), [7 des 2026 nr. 2753](forskrift/2026-12-07-2753) (i kraft 1 jan 2027).
 
 ### § 39-8. Gebyr for flerdagstilsyn
 
 Ved flerdagstilsyn skal det betales gebyr etter følgende satser:
 
-| *Sats* | *2026* |
+| *Sats* | *2027* |
 | --- | --- |
-| 1 | kr 376 800 |
-| 2 | kr 296 000 |
-| 3 | kr 215 300 |
-| 4 | kr 161 400 |
-| 5 | kr 80 800 |
-| 6 | kr 53 800 |
+| 1 | kr 390 400 |
+| 2 | kr 306 700 |
+| 3 | kr 223 100 |
+| 4 | kr 167 300 |
+| 5 | kr 83 700 |
+| 6 | kr 55 700 |
 
-> Endret ved forskrifter [29 des 2006 nr. 1666](forskrift/2006-12-29-1666) (i kraft 1 jan 2007), [8 des 2008 nr. 1606](forskrift/2008-12-08-1606) (i kraft 1 jan 2009), [14 des 2009 nr. 1649](forskrift/2009-12-14-1649) (i kraft 1 jan 2010), [26 nov 2010 nr. 1513](forskrift/2010-11-26-1513) (i kraft 1 jan 2011), [28 nov 2011 nr. 1169](forskrift/2011-11-28-1169) (i kraft 1 jan 2012), [16 nov 2012 nr. 1072](forskrift/2012-11-16-1072) (i kraft 1 jan 2013), [18 nov 2013 nr. 1378](forskrift/2013-11-18-1378) (i kraft 1 jan 2014), [17 nov 2014 nr. 1520](forskrift/2014-11-17-1520) (i kraft 1 jan 2015), [31 des 2015 nr. 1866](forskrift/2015-12-31-1866) (i kraft 1 jan 2016), [4 nov 2016 nr. 1340](forskrift/2016-11-04-1340) (i kraft 1 jan 2017), [29 nov 2019 nr. 1615](forskrift/2019-11-29-1615) (i kraft 1 jan 2020), [17 nov 2020 nr. 2729](forskrift/2020-11-17-2729) (i kraft 1 jan 2021), [30 nov 2021 nr. 3635](forskrift/2021-11-30-3635) (i kraft 1 jan 2022), [27 okt 2022 nr. 2029](forskrift/2022-10-27-2029) (i kraft 1 jan 2023), [6 des 2023 nr. 1965](forskrift/2023-12-06-1965) (i kraft 1 jan 2024), [30 mai 2024 nr. 884](forskrift/2024-05-30-884) (i kraft 1 juli 2024), [5 des 2024 nr. 2935](forskrift/2024-12-05-2935) (i kraft 1 jan 2025), [14 nov 2025 nr. 2414](forskrift/2025-11-14-2414) (i kraft 1 jan 2026). **Endres** ved forskrift [7 des 2026 nr. 2753](forskrift/2026-12-07-2753) (i kraft 1 jan 2027).
+> Endret ved forskrifter [29 des 2006 nr. 1666](forskrift/2006-12-29-1666) (i kraft 1 jan 2007), [8 des 2008 nr. 1606](forskrift/2008-12-08-1606) (i kraft 1 jan 2009), [14 des 2009 nr. 1649](forskrift/2009-12-14-1649) (i kraft 1 jan 2010), [26 nov 2010 nr. 1513](forskrift/2010-11-26-1513) (i kraft 1 jan 2011), [28 nov 2011 nr. 1169](forskrift/2011-11-28-1169) (i kraft 1 jan 2012), [16 nov 2012 nr. 1072](forskrift/2012-11-16-1072) (i kraft 1 jan 2013), [18 nov 2013 nr. 1378](forskrift/2013-11-18-1378) (i kraft 1 jan 2014), [17 nov 2014 nr. 1520](forskrift/2014-11-17-1520) (i kraft 1 jan 2015), [31 des 2015 nr. 1866](forskrift/2015-12-31-1866) (i kraft 1 jan 2016), [4 nov 2016 nr. 1340](forskrift/2016-11-04-1340) (i kraft 1 jan 2017), [29 nov 2019 nr. 1615](forskrift/2019-11-29-1615) (i kraft 1 jan 2020), [17 nov 2020 nr. 2729](forskrift/2020-11-17-2729) (i kraft 1 jan 2021), [30 nov 2021 nr. 3635](forskrift/2021-11-30-3635) (i kraft 1 jan 2022), [27 okt 2022 nr. 2029](forskrift/2022-10-27-2029) (i kraft 1 jan 2023), [6 des 2023 nr. 1965](forskrift/2023-12-06-1965) (i kraft 1 jan 2024), [30 mai 2024 nr. 884](forskrift/2024-05-30-884) (i kraft 1 juli 2024), [5 des 2024 nr. 2935](forskrift/2024-12-05-2935) (i kraft 1 jan 2025), [14 nov 2025 nr. 2414](forskrift/2025-11-14-2414) (i kraft 1 jan 2026), [7 des 2026 nr. 2753](forskrift/2026-12-07-2753) (i kraft 1 jan 2027).
 
 ### § 39-9. Tidsavgrensede tilsynsaksjoner
 
