@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Kommunal- og distriktsdepartementet"
 date_in_force: "2014-01-01"
-last_change_in_force: "2025-01-01"
+last_change_in_force: "2027-01-01"
 last_updated: null
-xml_hash: "9ed8964c63da028d83c2cdfdc2bd3adfea8fcdd9bbd2d7b8ce678808279de863"
+xml_hash: "91d363f1a475aea2e97e07fd5e9cd291d34e71d41eb6dbe260634da07da7b861"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-07-30T18:17:57.344275+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -24,27 +24,27 @@ eu_basis: []
 
 ## § 1. Tinglysingsgebyr for fast eiendom
 
-For tinglysing, registrering eller anmerkning i grunnboken betales et gebyr på kr 545,–, med mindre annet følger av denne forskriften. Ved felles tinglysing av overdragelse av 10 eller flere tinglyste pantedokumenter betales et gebyr på kr 5450,–.
+For tinglysing, registrering eller anmerkning i grunnboken betales et gebyr på kr 581,–, med mindre annet følger av denne forskriften. Ved felles tinglysing av overdragelse av 10 eller flere tinglyste pantedokumenter betales et gebyr på kr 5 810,–.
 
 Ved tinglysing er påføring av attest for tinglysingen avgjørende for gebyrplikten.
 
-> Endret ved [forskrifter 26 juni 2017 nr. 988](forskrift/2017-06-26-988) (i kraft 1 juli 2017), [17 des 2019 nr. 1897](forskrift/2019-12-17-1897) (i kraft 1 jan 2020), [22 des 2023 nr. 2314](forskrift/2023-12-22-2314) (i kraft 1 jan 2024), [19 des 2024 nr. 3422](forskrift/2024-12-19-3422) (i kraft 1 jan 2025).
+> Endret ved [forskrifter 26 juni 2017 nr. 988](forskrift/2017-06-26-988) (i kraft 1 juli 2017), [17 des 2019 nr. 1897](forskrift/2019-12-17-1897) (i kraft 1 jan 2020), [22 des 2023 nr. 2314](forskrift/2023-12-22-2314) (i kraft 1 jan 2024), [19 des 2024 nr. 3422](forskrift/2024-12-19-3422) (i kraft 1 jan 2025), [21 des 2026 nr. 3211](forskrift/2026-12-21-3211) (i kraft 1 jan 2027).
 
 ## § 2. Registreringsgebyr for andel i borettslag
 
-For første gangs innregistrering av andelene i et borettslag i grunnboken betales et gebyr på kr 5450,–. For etterfølgende innregistrering av nye andeler i grunnboken betales et gebyr på kr 545,–.
+For første gangs innregistrering av andelene i et borettslag i grunnboken betales et gebyr på kr 5 810,–. For etterfølgende innregistrering av nye andeler i grunnboken betales et gebyr på kr 581,–.
 
-For registrering eller anmerkning på andel i borettslag betales et gebyr på kr 545,–, for hvert dokument som registreres eller anmerkes, med mindre annet er bestemt i denne forskriften. Ved felles tinglysing av overdragelse av 10 eller flere tinglyste pantedokumenter betales et gebyr på kr 5450,–.
+For registrering eller anmerkning på andel i borettslag betales et gebyr på kr 581,–, for hvert dokument som registreres eller anmerkes, med mindre annet er bestemt i denne forskriften. Ved felles tinglysing av overdragelse av 10 eller flere tinglyste pantedokumenter betales et gebyr på kr 5 810,–.
 
 Ved registrering er påføring av attest for registreringen avgjørende for gebyrplikten.
 
-> Endret ved [forskrifter 26 juni 2017 nr. 988](forskrift/2017-06-26-988) (i kraft 1 juli 2017), [17 des 2019 nr. 1897](forskrift/2019-12-17-1897) (i kraft 1 jan 2020), [22 des 2023 nr. 2314](forskrift/2023-12-22-2314) (i kraft 1 jan 2024), [19 des 2024 nr. 3422](forskrift/2024-12-19-3422) (i kraft 1 jan 2025).
+> Endret ved [forskrifter 26 juni 2017 nr. 988](forskrift/2017-06-26-988) (i kraft 1 juli 2017), [17 des 2019 nr. 1897](forskrift/2019-12-17-1897) (i kraft 1 jan 2020), [22 des 2023 nr. 2314](forskrift/2023-12-22-2314) (i kraft 1 jan 2024), [19 des 2024 nr. 3422](forskrift/2024-12-19-3422) (i kraft 1 jan 2025), [21 des 2026 nr. 3211](forskrift/2026-12-21-3211) (i kraft 1 jan 2027).
 
 ## § 3. Registreringsgebyr for kraftledningsregisteret
 
-For registrering eller anmerkning i kraftledningsregisteret betales et gebyr på kr 545,–, med mindre annet følger av denne forskriften.
+For registrering eller anmerkning i kraftledningsregisteret betales et gebyr på kr 581,–, med mindre annet følger av denne forskriften.
 
-> Endret ved [forskrifter 26 juni 2017 nr. 988](forskrift/2017-06-26-988) (i kraft 1 juli 2017), [22 des 2023 nr. 2314](forskrift/2023-12-22-2314) (i kraft 1 jan 2024), [19 des 2024 nr. 3422](forskrift/2024-12-19-3422) (i kraft 1 jan 2025).
+> Endret ved [forskrifter 26 juni 2017 nr. 988](forskrift/2017-06-26-988) (i kraft 1 juli 2017), [22 des 2023 nr. 2314](forskrift/2023-12-22-2314) (i kraft 1 jan 2024), [19 des 2024 nr. 3422](forskrift/2024-12-19-3422) (i kraft 1 jan 2025), [21 des 2026 nr. 3211](forskrift/2026-12-21-3211) (i kraft 1 jan 2027).
 
 ## § 4. Fritak for tinglysingsgebyr og registreringsgebyr
 
@@ -52,7 +52,7 @@ Gebyr betales ikke for tinglysing, registrering eller anmerkning av:
 
 1. bevis for at en heftelse er falt bort, eller for at den berettigede samtykker i at den slettes,
 2. hjemmelsovergang og overføring av rett til å disponere over andel på grunnlag av uskiftebevilling,
-3. melding som tingrett, gjeldsnemnda eller bostyrer foretar i medhold av konkursloven eller panteloven,
+3. melding som tingrett, rekonstruktør eller bostyrer foretar i medhold av [konkursloven](lov/1984-06-08-58) eller [panteloven](lov/1980-02-08-2),
 4. avgjørelse om at noen er satt under vergemål eller opphevelse av vergemål,
 5. utleggsforretning, arrestforretning og midlertidig forføyning,
 6. sammenføyning av flere bruk til ett,
@@ -62,13 +62,15 @@ Gebyr betales ikke for tinglysing, registrering eller anmerkning av:
 10. tinglysing, registrering og anmerkning i medhold av gjeldsordningsloven, eller
 11. bevis for at en andel eller borett etter [borettslagsloven § 2-13](lov/2003-06-06-39/§2-13) annet ledd skal slettes fra grunnboken.
 
+> Endret ved forskrift [21 des 2026 nr. 3211](forskrift/2026-12-21-3211) (i kraft 1 jan 2027).
+
 ## § 5. Bekreftede utskrifter og kopier
 
-For bekreftet registerutskrift fra grunnboka eller kraftledningsregisteret betales et gebyr på kr 260,–. Det betales ett gebyr for hver registerenhet utskriften omfatter.
+For bekreftet registerutskrift fra grunnboka eller kraftledningsregisteret betales et gebyr på kr 275,–. Det betales ett gebyr for hver registerenhet utskriften omfatter.
 
-For attestert kopi av tinglyst eller registrert dokument som gis av registreringsmyndighet betales et gebyr på kr 260,–. Gebyr skal ikke betales for kopi som innhentes av kommunene ved saksbehandling etter [matrikkellova](lov/2005-06-17-101).
+For attestert kopi av tinglyst eller registrert dokument som gis av registreringsmyndighet betales et gebyr på kr 275,–. Gebyr skal ikke betales for kopi som innhentes av kommunene ved saksbehandling etter [matrikkellova](lov/2005-06-17-101).
 
-> Endret ved [forskrifter 27 feb 2019 nr. 158](forskrift/2019-02-27-158) (i kraft 1 april 2019), [22 des 2023 nr. 2314](forskrift/2023-12-22-2314) (i kraft 1 jan 2024), [19 des 2024 nr. 3422](forskrift/2024-12-19-3422) (i kraft 1 jan 2025).
+> Endret ved [forskrifter 27 feb 2019 nr. 158](forskrift/2019-02-27-158) (i kraft 1 april 2019), [22 des 2023 nr. 2314](forskrift/2023-12-22-2314) (i kraft 1 jan 2024), [19 des 2024 nr. 3422](forskrift/2024-12-19-3422) (i kraft 1 jan 2025), [21 des 2026 nr. 3211](forskrift/2026-12-21-3211) (i kraft 1 jan 2027).
 
 ## § 6. Anke
 
