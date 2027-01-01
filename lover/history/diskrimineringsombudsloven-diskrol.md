@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # diskrimineringsombudsloven-diskrol — Change history
 
-_5 events; doc_id `nl-20170616-050`._
+_6 events; doc_id `nl-20170616-050`._
+
+## 2027-01-01 — Content updated
+Lines: +28 -34.
+Subject: `update(lov): diskrimineringsombudsloven-diskrol`
+Commit: `36c06e9`.
 
 ## 2026-12-19 — Content updated
 Lines: +12 -12.

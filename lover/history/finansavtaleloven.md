@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # finansavtaleloven — Change history
 
-_8 events; doc_id `nl-20201218-146`._
+_9 events; doc_id `nl-20201218-146`._
+
+## 2027-01-01 — Content updated
+Lines: +11 -11.
+Subject: `update(lov): finansavtaleloven`
+Commit: `60f86a8`.
 
 ## 2026-11-17 — Content updated
 Lines: +6 -6.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # teknisk-og-operasjonell-forskrift — Change history
 
-_4 events; doc_id `sf-20100429-0612`._
+_5 events; doc_id `sf-20100429-0612`._
+
+## 2027-01-01 — Content updated
+Lines: +12 -8.
+Subject: `update(forskrift): teknisk-og-operasjonell-forskrift`
+Commit: `5537b0c`.
 
 ## 2026-12-23 — Content updated
 Lines: +9 -3.

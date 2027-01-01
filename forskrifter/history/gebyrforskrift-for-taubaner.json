@@ -2,6 +2,16 @@
   "doc_id": "sf-20170113-0037",
   "events": [
     {
+      "commit": "fa9a2d0",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 19,
+      "lines_removed": 19,
+      "subject": "update(forskrift): gebyrforskrift-for-taubaner",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

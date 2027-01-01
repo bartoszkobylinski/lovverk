@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # registrerings-og-bevillingsordning-for-tobakksvarer-mv — Change history
 
-_4 events; doc_id `sf-20170921-1446`._
+_5 events; doc_id `sf-20170921-1446`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -6.
+Subject: `update(forskrift): registrerings-og-bevillingsordning-for-tobakksvarer-mv`
+Commit: `c56be43`.
 
 ## 2026-12-12 — Content updated
 Lines: +3 -3.

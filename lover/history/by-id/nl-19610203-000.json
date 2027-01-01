@@ -2,6 +2,17 @@
   "doc_id": "nl-19610203-000",
   "events": [
     {
+      "commit": "5364ac5",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 15,
+      "lines_removed": 7,
+      "path": "lover/bilansvarslova-bal.md",
+      "subject": "update(lov): bilansvarslova-bal",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "1b2301e",
       "date": "2026-12-12",
       "from_path": null,

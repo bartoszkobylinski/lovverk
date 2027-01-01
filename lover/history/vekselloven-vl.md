@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # vekselloven-vl — Change history
 
-_6 events; doc_id `nl-19320527-002`._
+_7 events; doc_id `nl-19320527-002`._
+
+## 2027-01-01 — Content updated
+Lines: +10 -10.
+Subject: `update(lov): vekselloven-vl`
+Commit: `6b97c55`.
 
 ## 2026-11-17 — Content updated
 Lines: +4 -4.

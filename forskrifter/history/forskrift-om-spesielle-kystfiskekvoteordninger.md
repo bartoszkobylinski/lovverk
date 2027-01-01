@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-spesielle-kystfiskekvoteordninger — Change history
 
-_3 events; doc_id `sf-20031107-1309`._
+_4 events; doc_id `sf-20031107-1309`._
+
+## 2027-01-01 — Content updated
+Lines: +35 -5.
+Subject: `update(forskrift): forskrift-om-spesielle-kystfiskekvoteordninger`
+Commit: `507d3a0`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

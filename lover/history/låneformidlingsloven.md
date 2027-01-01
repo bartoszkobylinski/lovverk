@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # låneformidlingsloven — Change history
 
-_10 events; doc_id `nl-20221216-091`._
+_11 events; doc_id `nl-20221216-091`._
+
+## 2027-01-01 — Content updated
+Lines: +39 -9.
+Subject: `update(lov): låneformidlingsloven`
+Commit: `f0cd989`.
 
 ## 2026-12-22 — Content updated
 Lines: +6 -6.

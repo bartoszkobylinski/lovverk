@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # vergemålsforskriften — Change history
 
-_3 events; doc_id `sf-20130215-0201`._
+_4 events; doc_id `sf-20130215-0201`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -6.
+Subject: `update(forskrift): vergemålsforskriften`
+Commit: `184df3d`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

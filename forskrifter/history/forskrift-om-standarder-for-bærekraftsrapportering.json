@@ -2,6 +2,16 @@
   "doc_id": "sf-20241220-3325",
   "events": [
     {
+      "commit": "9b4214e",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): forskrift-om-standarder-for-bærekraftsrapportering",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "9b5d2f5",
       "date": "2026-12-23",
       "from_path": null,

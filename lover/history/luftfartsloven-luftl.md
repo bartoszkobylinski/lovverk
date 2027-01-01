@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # luftfartsloven-luftl — Change history
 
-_8 events; doc_id `nl-19930611-101`._
+_9 events; doc_id `nl-19930611-101`._
+
+## 2027-01-01 — Content updated
+Lines: +19 -19.
+Subject: `update(lov): luftfartsloven-luftl`
+Commit: `4964927`.
 
 ## 2026-11-17 — Content updated
 Lines: +4 -4.

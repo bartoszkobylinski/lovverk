@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261219-3166",
+  "events": [
+    {
+      "commit": "fd82882",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 44,
+      "lines_removed": 0,
+      "subject": "add(forskrift): endr-i-sjøfartsdirektoratets-gebyrtariff",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-sjøfartsdirektoratets-gebyrtariff"
+}

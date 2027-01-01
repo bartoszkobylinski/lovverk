@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # midlertidig-forskrift-om-støtte-som-følge-av-ekstraordinære-utgifter-til-elektrisk-kraft-for-jordbruksforetak-veksthus-og-vanningslag — Change history
 
-_4 events; doc_id `sf-20220630-1273`._
+_5 events; doc_id `sf-20220630-1273`._
+
+## 2027-01-01 — Content updated
+Lines: +18 -6.
+Subject: `update(forskrift): midlertidig-forskrift-om-støtte-som-følge-av-ekstraordinære-utgifter-til-elektrisk-kraft-for-jordbruksforetak-veksthus-og-vanningslag`
+Commit: `1c67b85`.
 
 ## 2026-12-18 — Content updated
 Lines: +4 -4.

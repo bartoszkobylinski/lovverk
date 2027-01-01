@@ -2,6 +2,16 @@
   "doc_id": "nl-20260619-041",
   "events": [
     {
+      "commit": "afefdbb",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 33,
+      "lines_removed": 171,
+      "subject": "update(lov): særavgiftsloven-2",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "fdf38a9",
       "date": "2026-12-22",
       "from_path": null,

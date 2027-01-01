@@ -2,6 +2,16 @@
   "doc_id": "sf-20260323-0454",
   "events": [
     {
+      "commit": "08c7dd0",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 26,
+      "lines_removed": 27,
+      "subject": "update(forskrift): finansieringsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "f21f868",
       "date": "2026-10-28",
       "from_path": null,

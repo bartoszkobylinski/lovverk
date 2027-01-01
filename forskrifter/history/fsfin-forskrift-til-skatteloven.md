@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # fsfin-forskrift-til-skatteloven — Change history
 
-_7 events; doc_id `sf-19991119-1158`._
+_8 events; doc_id `sf-19991119-1158`._
+
+## 2027-01-01 — Content updated
+Lines: +501 -37.
+Subject: `update(forskrift): fsfin-forskrift-til-skatteloven`
+Commit: `0660dfc`.
 
 ## 2026-12-27 — Content updated
 Lines: +42 -31.

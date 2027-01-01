@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-bokføringsloven-mv — Change history
 
-_3 events; doc_id `nl-20260619-039`._
+_4 events; doc_id `nl-20260619-039`._
+
+## 2027-01-01 — Content updated
+Lines: +3 -21.
+Subject: `update(lov): endringslov-til-bokføringsloven-mv`
+Commit: `9c7fec8`.
 
 ## 2026-07-01 — Content updated
 Lines: +2 -41.

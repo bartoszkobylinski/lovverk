@@ -2,6 +2,17 @@
   "doc_id": "sf-20040601-0922",
   "events": [
     {
+      "commit": "b39fc3a",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 1510,
+      "path": "forskrifter/produktforskriften.md",
+      "subject": "update(forskrift): produktforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "ba87448",
       "date": "2026-12-17",
       "from_path": null,

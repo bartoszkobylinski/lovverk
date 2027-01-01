@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # finanstilsynsloven — Change history
 
-_9 events; doc_id `nl-20240621-041`._
+_10 events; doc_id `nl-20240621-041`._
+
+## 2027-01-01 — Content updated
+Lines: +17 -4.
+Subject: `update(lov): finanstilsynsloven`
+Commit: `118f562`.
 
 ## 2026-12-22 — Content updated
 Lines: +3 -3.

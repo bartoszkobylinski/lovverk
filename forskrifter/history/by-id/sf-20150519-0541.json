@@ -2,6 +2,17 @@
   "doc_id": "sf-20150519-0541",
   "events": [
     {
+      "commit": "d028daa",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/deklareringsforskriften.md",
+      "subject": "update(forskrift): deklareringsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "bcb21ac",
       "date": "2026-12-24",
       "from_path": null,

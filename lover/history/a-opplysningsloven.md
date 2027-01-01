@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # a-opplysningsloven — Change history
 
-_4 events; doc_id `nl-20120622-043`._
+_5 events; doc_id `nl-20120622-043`._
+
+## 2027-01-01 — Content updated
+Lines: +4 -4.
+Subject: `update(lov): a-opplysningsloven`
+Commit: `dca94ce`.
 
 ## 2026-10-01 — Content updated
 Lines: +3 -3.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-risikoanalyse-flyttb-innr — Change history
 
-_5 events; doc_id `sf-19931222-1239`._
+_6 events; doc_id `sf-19931222-1239`._
+
+## 2027-01-01 — Content updated
+Lines: +22 -11.
+Subject: `update(forskrift): forskrift-om-risikoanalyse-flyttb-innr`
+Commit: `ff7d31a`.
 
 ## 2026-12-03 — Content updated
 Lines: +3 -3.

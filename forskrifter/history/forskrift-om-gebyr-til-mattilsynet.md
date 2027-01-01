@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-gebyr-til-mattilsynet — Change history
 
-_2 events; doc_id `sf-20260427-0745`._
+_3 events; doc_id `sf-20260427-0745`._
+
+## 2027-01-01 — Content updated
+Lines: +222 -170.
+Subject: `update(forskrift): forskrift-om-gebyr-til-mattilsynet`
+Commit: `1df7722`.
 
 ## 2026-05-16 — Content updated
 Lines: +2 -20.

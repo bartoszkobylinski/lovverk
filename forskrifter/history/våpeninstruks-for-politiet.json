@@ -2,6 +2,16 @@
   "doc_id": "sf-20150702-1088",
   "events": [
     {
+      "commit": "91942ac",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 40,
+      "subject": "update(forskrift): våpeninstruks-for-politiet",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "1119a5a",
       "date": "2026-11-13",
       "from_path": null,

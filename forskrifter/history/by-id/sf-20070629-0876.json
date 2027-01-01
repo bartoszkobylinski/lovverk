@@ -2,6 +2,17 @@
   "doc_id": "sf-20070629-0876",
   "events": [
     {
+      "commit": "695d125",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 12,
+      "lines_removed": 14,
+      "path": "forskrifter/verdipapirforskriften.md",
+      "subject": "update(forskrift): verdipapirforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "fab1561",
       "date": "2026-12-17",
       "from_path": null,

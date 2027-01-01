@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # betalingssystemloven — Change history
 
-_6 events; doc_id `nl-19991217-095`._
+_7 events; doc_id `nl-19991217-095`._
+
+## 2027-01-01 — Content updated
+Lines: +11 -11.
+Subject: `update(lov): betalingssystemloven`
+Commit: `703f8dc`.
 
 ## 2026-12-22 — Content updated
 Lines: +3 -3.

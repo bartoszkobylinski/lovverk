@@ -2,6 +2,17 @@
   "doc_id": "sf-20140701-0945",
   "events": [
     {
+      "commit": "48db380",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 10,
+      "path": "forskrifter/forskrift-om-frakt-av-last-på-norske-skip-og-lektere.md",
+      "subject": "update(forskrift): forskrift-om-frakt-av-last-på-norske-skip-og-lektere",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "4633f35",
       "date": "2026-12-03",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-mva-kompensasjon-til-kommuner-mv — Change history
 
-_3 events; doc_id `sf-20031212-1566`._
+_4 events; doc_id `sf-20031212-1566`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -11.
+Subject: `update(forskrift): forskrift-om-mva-kompensasjon-til-kommuner-mv`
+Commit: `98630d2`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # tobakksskadeloven-tobskl — Change history
 
-_4 events; doc_id `nl-19730309-014`._
+_5 events; doc_id `nl-19730309-014`._
+
+## 2027-01-01 — Content updated
+Lines: +41 -52.
+Subject: `update(lov): tobakksskadeloven-tobskl`
+Commit: `76d3d25`.
 
 ## 2026-12-12 — Content updated
 Lines: +11 -11.

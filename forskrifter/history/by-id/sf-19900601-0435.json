@@ -2,6 +2,17 @@
   "doc_id": "sf-19900601-0435",
   "events": [
     {
+      "commit": "c95e3ba",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 19,
+      "lines_removed": 33,
+      "path": "forskrifter/forskrift-om-beregning-av-ansvarlig-kapital.md",
+      "subject": "update(forskrift): forskrift-om-beregning-av-ansvarlig-kapital",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "06d552d",
       "date": "2026-12-17",
       "from_path": null,

@@ -2,6 +2,16 @@
   "doc_id": "nl-20261221-093",
   "events": [
     {
+      "commit": "fdf0e37",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 10,
+      "subject": "update(lov): endringslov-til-folketrygdloven-og-enkelte-andre-lover-2026",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "7a58a5e",
       "date": "2026-12-22",
       "from_path": null,

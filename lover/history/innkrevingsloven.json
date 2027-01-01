@@ -2,6 +2,16 @@
   "doc_id": "nl-20250425-012",
   "events": [
     {
+      "commit": "ad5ea51",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 4,
+      "subject": "update(lov): innkrevingsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "bb133f8",
       "date": "2026-12-22",
       "from_path": null,

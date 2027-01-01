@@ -2,6 +2,17 @@
   "doc_id": "sf-20090401-0384",
   "events": [
     {
+      "commit": "2548f1f",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 8,
+      "path": "forskrifter/forskrift-om-landtransport-av-farlig-gods.md",
+      "subject": "update(forskrift): forskrift-om-landtransport-av-farlig-gods",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "74022a7",
       "date": "2026-12-24",
       "from_path": null,

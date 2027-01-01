@@ -2,6 +2,16 @@
   "doc_id": "nl-20191220-109",
   "events": [
     {
+      "commit": "0dd41b4",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(lov): kredittopplysningsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "819980e",
       "date": "2026-11-17",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # helseforetaksloven-hfl — Change history
 
-_7 events; doc_id `nl-20010615-093`._
+_8 events; doc_id `nl-20010615-093`._
+
+## 2027-01-01 — Content updated
+Lines: +9 -9.
+Subject: `update(lov): helseforetaksloven-hfl`
+Commit: `c5bf6aa`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

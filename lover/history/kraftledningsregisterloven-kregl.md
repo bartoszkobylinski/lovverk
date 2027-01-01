@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # kraftledningsregisterloven-kregl — Change history
 
-_6 events; doc_id `nl-19270701-001`._
+_7 events; doc_id `nl-19270701-001`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -9.
+Subject: `update(lov): kraftledningsregisterloven-kregl`
+Commit: `5217fb5`.
 
 ## 2026-10-31 — Content updated
 Lines: +3 -3.

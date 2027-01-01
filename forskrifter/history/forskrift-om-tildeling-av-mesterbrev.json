@@ -2,6 +2,16 @@
   "doc_id": "sf-20001208-1280",
   "events": [
     {
+      "commit": "173b3a4",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 11,
+      "subject": "update(forskrift): forskrift-om-tildeling-av-mesterbrev",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "cb8027c",
       "date": "2026-12-18",
       "from_path": null,

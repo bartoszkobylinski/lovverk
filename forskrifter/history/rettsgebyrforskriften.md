@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # rettsgebyrforskriften — Change history
 
-_5 events; doc_id `sf-19830215-0086`._
+_6 events; doc_id `sf-19830215-0086`._
+
+## 2027-01-01 — Content updated
+Lines: +9 -9.
+Subject: `update(forskrift): rettsgebyrforskriften`
+Commit: `03efb36`.
 
 ## 2026-12-17 — Content updated
 Lines: +3 -3.

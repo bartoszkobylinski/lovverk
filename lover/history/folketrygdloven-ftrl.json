@@ -2,6 +2,16 @@
   "doc_id": "nl-19970228-019",
   "events": [
     {
+      "commit": "ccd0f4b",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 15,
+      "lines_removed": 15,
+      "subject": "update(lov): folketrygdloven-ftrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "d2698f2",
       "date": "2026-12-22",
       "from_path": null,

@@ -2,6 +2,16 @@
   "doc_id": "sf-20050304-0193",
   "events": [
     {
+      "commit": "a36e9f5",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 38,
+      "lines_removed": 16,
+      "subject": "update(forskrift): forskrift-om-strukturkvoteordning-mv-havfiske",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

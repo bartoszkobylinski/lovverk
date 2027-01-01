@@ -2,6 +2,17 @@
   "doc_id": "sf-20250911-1850",
   "events": [
     {
+      "commit": "c924fd7",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 234,
+      "lines_removed": 199,
+      "path": "forskrifter/opptaksforskrifta.md",
+      "subject": "update(forskrift): opptaksforskrifta",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "0db8722",
       "date": "2026-12-24",
       "from_path": null,

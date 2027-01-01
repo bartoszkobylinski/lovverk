@@ -1,0 +1,50 @@
+{
+  "doc_id": "nl-19661216-009",
+  "events": [
+    {
+      "commit": "b23fa49",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 38,
+      "lines_removed": 27,
+      "path": "lover/trygderettsloven-trrl.md",
+      "subject": "update(lov): trygderettsloven-trrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/trygderettsloven-trrl.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-19661216-009.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/trygderettsloven-trrl.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/trygderettsloven-trrl.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 455,
+      "lines_removed": 0,
+      "path": "lover/nl-19661216-009.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

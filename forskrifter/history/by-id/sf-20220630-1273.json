@@ -2,6 +2,17 @@
   "doc_id": "sf-20220630-1273",
   "events": [
     {
+      "commit": "1c67b85",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 18,
+      "lines_removed": 6,
+      "path": "forskrifter/midlertidig-forskrift-om-støtte-som-følge-av-ekstraordinære-utgifter-til-elektrisk-kraft-for-jordbruksforetak-veksthus-og-vanningslag.md",
+      "subject": "update(forskrift): midlertidig-forskrift-om-støtte-som-følge-av-ekstraordinære-utgifter-til-elektrisk-kraft-for-jordbruksforetak-veksthus-og-vanningslag",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "6063cbd",
       "date": "2026-12-18",
       "from_path": null,

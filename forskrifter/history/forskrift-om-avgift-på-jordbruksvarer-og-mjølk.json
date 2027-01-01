@@ -2,6 +2,16 @@
   "doc_id": "sf-19990629-0763",
   "events": [
     {
+      "commit": "1edf2db",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 10,
+      "subject": "update(forskrift): forskrift-om-avgift-på-jordbruksvarer-og-mjølk",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "fc77243",
       "date": "2026-12-22",
       "from_path": null,

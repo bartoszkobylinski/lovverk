@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-årsregnskap-for-verdipapirforetak-m-m — Change history
 
-_4 events; doc_id `sf-19990823-0957`._
+_5 events; doc_id `sf-19990823-0957`._
+
+## 2027-01-01 — Content updated
+Lines: +17 -23.
+Subject: `update(forskrift): forskrift-om-årsregnskap-for-verdipapirforetak-m-m`
+Commit: `42e0ead`.
 
 ## 2026-12-17 — Content updated
 Lines: +7 -7.

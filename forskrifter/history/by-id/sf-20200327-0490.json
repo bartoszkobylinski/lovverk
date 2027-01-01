@@ -2,6 +2,17 @@
   "doc_id": "sf-20200327-0490",
   "events": [
     {
+      "commit": "aa75a36",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-til-lov-om-statlig-garantiordning-for-lån-til-små-og-mellomstore-bedrifter.md",
+      "subject": "update(forskrift): forskrift-til-lov-om-statlig-garantiordning-for-lån-til-små-og-mellomstore-bedrifter",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "107ca03",
       "date": "2026-12-22",
       "from_path": null,

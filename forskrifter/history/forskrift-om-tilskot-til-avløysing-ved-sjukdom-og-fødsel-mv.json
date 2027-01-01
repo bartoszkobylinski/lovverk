@@ -2,6 +2,16 @@
   "doc_id": "sf-20141219-1821",
   "events": [
     {
+      "commit": "7ff2d9e",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 17,
+      "lines_removed": 9,
+      "subject": "update(forskrift): forskrift-om-tilskot-til-avløysing-ved-sjukdom-og-fødsel-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

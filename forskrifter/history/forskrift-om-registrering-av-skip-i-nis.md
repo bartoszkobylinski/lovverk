@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-registrering-av-skip-i-nis — Change history
 
-_3 events; doc_id `sf-19920730-0592`._
+_4 events; doc_id `sf-19920730-0592`._
+
+## 2027-01-01 — Content updated
+Lines: +21 -21.
+Subject: `update(forskrift): forskrift-om-registrering-av-skip-i-nis`
+Commit: `e9fcc7d`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

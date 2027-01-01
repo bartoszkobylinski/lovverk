@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-studier-og-eksamen-ved-universitetet-i-stavanger — Change history
 
-_3 events; doc_id `sf-20250612-1278`._
+_4 events; doc_id `sf-20250612-1278`._
+
+## 2027-01-01 — Content updated
+Lines: +89 -45.
+Subject: `update(forskrift): forskrift-om-studier-og-eksamen-ved-universitetet-i-stavanger`
+Commit: `7c43eba`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

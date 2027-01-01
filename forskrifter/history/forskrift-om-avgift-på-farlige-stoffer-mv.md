@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-avgift-på-farlige-stoffer-mv — Change history
 
-_3 events; doc_id `sf-19950710-0684`._
+_4 events; doc_id `sf-19950710-0684`._
+
+## 2027-01-01 — Content updated
+Lines: +10 -10.
+Subject: `update(forskrift): forskrift-om-avgift-på-farlige-stoffer-mv`
+Commit: `e364c1f`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

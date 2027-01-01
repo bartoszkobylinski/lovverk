@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-legemidler-til-dyr — Change history
 
-_7 events; doc_id `sf-20220908-1573`._
+_8 events; doc_id `sf-20220908-1573`._
+
+## 2027-01-01 — Content updated
+Lines: +89 -91.
+Subject: `update(forskrift): forskrift-om-legemidler-til-dyr`
+Commit: `8c221bf`.
 
 ## 2026-10-01 — Content updated
 Lines: +5 -5.

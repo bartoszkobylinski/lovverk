@@ -2,6 +2,16 @@
   "doc_id": "sf-19991216-1342",
   "events": [
     {
+      "commit": "5bc6c1f",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 16,
+      "lines_removed": 12,
+      "subject": "update(forskrift): forskrift-om-satellittovervåkning-av-fiskefartøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "be5b622",
       "date": "2026-11-12",
       "from_path": null,

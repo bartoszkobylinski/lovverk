@@ -2,6 +2,17 @@
   "doc_id": "nl-19940624-039",
   "events": [
     {
+      "commit": "c4abf3e",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 35,
+      "lines_removed": 35,
+      "path": "lover/sjøloven-sjøl.md",
+      "subject": "update(lov): sjøloven-sjøl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "2dc6b4e",
       "date": "2026-11-17",
       "from_path": null,

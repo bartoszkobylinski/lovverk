@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # yrkessjåførforskriften — Change history
 
-_5 events; doc_id `sf-20080416-0362`._
+_6 events; doc_id `sf-20080416-0362`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): yrkessjåførforskriften`
+Commit: `37f1402`.
 
 ## 2026-09-22 — Content updated
 Lines: +4 -4.

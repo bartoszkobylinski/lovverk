@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-sektoravgift-og-gebyr-til-nasjonal-kommunikasjonsmyndigheit — Change history
 
-_4 events; doc_id `sf-20240117-0079`._
+_5 events; doc_id `sf-20240117-0079`._
+
+## 2027-01-01 — Content updated
+Lines: +76 -76.
+Subject: `update(forskrift): forskrift-om-sektoravgift-og-gebyr-til-nasjonal-kommunikasjonsmyndigheit`
+Commit: `3d54d5d`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

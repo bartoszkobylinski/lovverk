@@ -2,6 +2,17 @@
   "doc_id": "nl-20010615-093",
   "events": [
     {
+      "commit": "c5bf6aa",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "path": "lover/helseforetaksloven-hfl.md",
+      "subject": "update(lov): helseforetaksloven-hfl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "9ac1a30",
       "date": "2026-11-17",
       "from_path": null,

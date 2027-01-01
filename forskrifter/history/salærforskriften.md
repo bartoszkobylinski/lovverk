@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # salærforskriften — Change history
 
-_5 events; doc_id `sf-19971203-1441`._
+_6 events; doc_id `sf-19971203-1441`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): salærforskriften`
+Commit: `bb34fd0`.
 
 ## 2026-12-09 — Content updated
 Lines: +4 -2.

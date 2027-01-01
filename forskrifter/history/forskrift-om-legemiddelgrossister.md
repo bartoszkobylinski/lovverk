@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-legemiddelgrossister — Change history
 
-_5 events; doc_id `sf-19931221-1219`._
+_6 events; doc_id `sf-19931221-1219`._
+
+## 2027-01-01 — Content updated
+Lines: +41 -19.
+Subject: `update(forskrift): forskrift-om-legemiddelgrossister`
+Commit: `12165fd`.
 
 ## 2026-12-23 — Content updated
 Lines: +5 -5.

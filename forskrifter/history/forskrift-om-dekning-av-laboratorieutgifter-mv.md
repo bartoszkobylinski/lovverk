@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-dekning-av-laboratorieutgifter-mv — Change history
 
-_8 events; doc_id `sf-20030627-0959`._
+_9 events; doc_id `sf-20030627-0959`._
+
+## 2027-01-01 — Content updated
+Lines: +135 -134.
+Subject: `update(forskrift): forskrift-om-dekning-av-laboratorieutgifter-mv`
+Commit: `64e1a04`.
 
 ## 2026-12-18 — Content updated
 Lines: +3 -3.

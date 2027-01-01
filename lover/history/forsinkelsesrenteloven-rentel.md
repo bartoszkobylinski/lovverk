@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forsinkelsesrenteloven-rentel — Change history
 
-_7 events; doc_id `nl-19761217-100`._
+_8 events; doc_id `nl-19761217-100`._
+
+## 2027-01-01 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): forsinkelsesrenteloven-rentel`
+Commit: `e3da82f`.
 
 ## 2026-12-22 — Content updated
 Lines: +4 -4.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # cbam-forskriften — Change history
 
-_3 events; doc_id `sf-20261127-2556`._
+_4 events; doc_id `sf-20261127-2556`._
+
+## 2027-01-01 — Content updated
+Lines: +124 -975.
+Subject: `update(forskrift): cbam-forskriften`
+Commit: `3ea0cb0`.
 
 ## 2026-12-22 — Content updated
 Lines: +18 -2.

@@ -2,6 +2,17 @@
   "doc_id": "sf-20220617-1045",
   "events": [
     {
+      "commit": "8c6a6b0",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 17,
+      "lines_removed": 16,
+      "path": "forskrifter/a-kriminformasjonsforskriften.md",
+      "subject": "update(forskrift): a-kriminformasjonsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "33652af",
       "date": "2026-12-22",
       "from_path": null,

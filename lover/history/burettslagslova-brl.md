@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # burettslagslova-brl — Change history
 
-_6 events; doc_id `nl-20030606-039`._
+_7 events; doc_id `nl-20030606-039`._
+
+## 2027-01-01 — Content updated
+Lines: +12 -12.
+Subject: `update(lov): burettslagslova-brl`
+Commit: `714c77c`.
 
 ## 2026-11-17 — Content updated
 Lines: +4 -4.

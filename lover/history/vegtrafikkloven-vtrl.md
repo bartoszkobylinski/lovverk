@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # vegtrafikkloven-vtrl — Change history
 
-_5 events; doc_id `nl-19650618-004`._
+_6 events; doc_id `nl-19650618-004`._
+
+## 2027-01-01 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): vegtrafikkloven-vtrl`
+Commit: `e1c97b2`.
 
 ## 2026-07-01 — Content updated
 Lines: +7 -7.

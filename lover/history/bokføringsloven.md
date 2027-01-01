@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # bokføringsloven — Change history
 
-_5 events; doc_id `nl-20041119-073`._
+_6 events; doc_id `nl-20041119-073`._
+
+## 2027-01-01 — Content updated
+Lines: +19 -13.
+Subject: `update(lov): bokføringsloven`
+Commit: `695ec94`.
 
 ## 2026-06-23 — Content updated
 Lines: +7 -7.

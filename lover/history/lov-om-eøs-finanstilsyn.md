@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-eøs-finanstilsyn — Change history
 
-_5 events; doc_id `nl-20160617-030`._
+_6 events; doc_id `nl-20160617-030`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): lov-om-eøs-finanstilsyn`
+Commit: `8f08858`.
 
 ## 2026-12-19 — Content updated
 Lines: +6 -2.

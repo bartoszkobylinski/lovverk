@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-planteforedlerrett — Change history
 
-_4 events; doc_id `sf-19930806-0832`._
+_5 events; doc_id `sf-19930806-0832`._
+
+## 2027-01-01 — Content updated
+Lines: +17 -17.
+Subject: `update(forskrift): forskrift-om-planteforedlerrett`
+Commit: `b69e05a`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

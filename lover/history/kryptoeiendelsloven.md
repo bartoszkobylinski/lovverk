@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # kryptoeiendelsloven — Change history
 
-_6 events; doc_id `nl-20250527-020`._
+_7 events; doc_id `nl-20250527-020`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -5.
+Subject: `update(lov): kryptoeiendelsloven`
+Commit: `e85bd30`.
 
 ## 2026-12-22 — Content updated
 Lines: +3 -3.

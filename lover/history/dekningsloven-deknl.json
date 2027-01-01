@@ -2,6 +2,16 @@
   "doc_id": "nl-19840608-059",
   "events": [
     {
+      "commit": "a7a55f3",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 92,
+      "lines_removed": 81,
+      "subject": "update(lov): dekningsloven-deknl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "becc46b",
       "date": "2026-11-17",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-kost-nytteanalyse-av-mulighetene-for-å-utnytte-overskuddsvarme — Change history
 
-_3 events; doc_id `sf-20240925-2263`._
+_4 events; doc_id `sf-20240925-2263`._
+
+## 2027-01-01 — Content updated
+Lines: +32 -2.
+Subject: `update(forskrift): forskrift-om-kost-nytteanalyse-av-mulighetene-for-å-utnytte-overskuddsvarme`
+Commit: `c827dae`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

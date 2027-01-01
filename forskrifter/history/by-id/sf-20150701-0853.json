@@ -2,6 +2,17 @@
   "doc_id": "sf-20150701-0853",
   "events": [
     {
+      "commit": "dec445d",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 31,
+      "lines_removed": 24,
+      "path": "forskrifter/forskrift-om-standarder-og-nasjonale-e-helseløsninger.md",
+      "subject": "update(forskrift): forskrift-om-standarder-og-nasjonale-e-helseløsninger",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "f9f3de8",
       "date": "2026-12-22",
       "from_path": null,

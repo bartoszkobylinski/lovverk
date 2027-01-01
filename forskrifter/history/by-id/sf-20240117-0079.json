@@ -1,0 +1,61 @@
+{
+  "doc_id": "sf-20240117-0079",
+  "events": [
+    {
+      "commit": "3d54d5d",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 76,
+      "lines_removed": 76,
+      "path": "forskrifter/forskrift-om-sektoravgift-og-gebyr-til-nasjonal-kommunikasjonsmyndigheit.md",
+      "subject": "update(forskrift): forskrift-om-sektoravgift-og-gebyr-til-nasjonal-kommunikasjonsmyndigheit",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "c811418",
+      "date": "2026-09-09",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 2,
+      "path": "forskrifter/forskrift-om-sektoravgift-og-gebyr-til-nasjonal-kommunikasjonsmyndigheit.md",
+      "subject": "update(forskrift): forskrift-om-sektoravgift-og-gebyr-til-nasjonal-kommunikasjonsmyndigheit",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-sektoravgift-og-gebyr-til-nasjonal-kommunikasjonsmyndigheit.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "forskrifter/sf-20240117-0079.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "forskrifter/forskrift-om-sektoravgift-og-gebyr-til-nasjonal-kommunikasjonsmyndigheit.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "forskrifter/forskrift-om-sektoravgift-og-gebyr-til-nasjonal-kommunikasjonsmyndigheit.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 215,
+      "lines_removed": 0,
+      "path": "forskrifter/sf-20240117-0079.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

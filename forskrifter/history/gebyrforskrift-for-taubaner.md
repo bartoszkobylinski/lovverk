@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # gebyrforskrift-for-taubaner — Change history
 
-_3 events; doc_id `sf-20170113-0037`._
+_4 events; doc_id `sf-20170113-0037`._
+
+## 2027-01-01 — Content updated
+Lines: +19 -19.
+Subject: `update(forskrift): gebyrforskrift-for-taubaner`
+Commit: `fa9a2d0`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

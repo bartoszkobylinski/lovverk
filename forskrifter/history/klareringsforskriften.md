@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # klareringsforskriften — Change history
 
-_4 events; doc_id `sf-20181220-2054`._
+_5 events; doc_id `sf-20181220-2054`._
+
+## 2027-01-01 — Content updated
+Lines: +8 -8.
+Subject: `update(forskrift): klareringsforskriften`
+Commit: `86a5ec5`.
 
 ## 2026-10-25 — Content updated
 Lines: +3 -3.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-bygging-av-skip — Change history
 
-_6 events; doc_id `sf-20140701-1072`._
+_7 events; doc_id `sf-20140701-1072`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -9.
+Subject: `update(forskrift): forskrift-om-bygging-av-skip`
+Commit: `97d9137`.
 
 ## 2026-12-17 — Content updated
 Lines: +4 -2.

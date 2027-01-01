@@ -2,6 +2,17 @@
   "doc_id": "sf-20180214-0230",
   "events": [
     {
+      "commit": "d73bf1d",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-om-gebyr-for-uforsikret-motorvogn-mv.md",
+      "subject": "update(forskrift): forskrift-om-gebyr-for-uforsikret-motorvogn-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "159fdc8",
       "date": "2026-12-17",
       "from_path": null,

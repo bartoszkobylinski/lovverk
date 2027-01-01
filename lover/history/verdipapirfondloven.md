@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # verdipapirfondloven — Change history
 
-_7 events; doc_id `nl-20111125-044`._
+_8 events; doc_id `nl-20111125-044`._
+
+## 2027-01-01 — Content updated
+Lines: +12 -10.
+Subject: `update(lov): verdipapirfondloven`
+Commit: `f72f848`.
 
 ## 2026-12-22 — Content updated
 Lines: +3 -3.

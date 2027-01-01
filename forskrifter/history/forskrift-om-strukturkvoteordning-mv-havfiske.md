@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-strukturkvoteordning-mv-havfiske — Change history
 
-_3 events; doc_id `sf-20050304-0193`._
+_4 events; doc_id `sf-20050304-0193`._
+
+## 2027-01-01 — Content updated
+Lines: +38 -16.
+Subject: `update(forskrift): forskrift-om-strukturkvoteordning-mv-havfiske`
+Commit: `a36e9f5`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

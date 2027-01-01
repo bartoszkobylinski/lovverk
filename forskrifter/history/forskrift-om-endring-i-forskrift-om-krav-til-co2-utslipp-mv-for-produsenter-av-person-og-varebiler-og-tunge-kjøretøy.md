@@ -7,9 +7,9 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-endring-i-forskrift-om-krav-til-co2-utslipp-mv-for-produsenter-av-person-og-varebiler-og-tunge-kjøretøy — Change history
 
-_1 events; doc_id `sf-20260608-1026`._
+_1 events; doc_id `sf-20261222-3187`._
 
-## 2026-06-11 — Added to corpus
-Lines: +31 -0.
+## 2027-01-01 — Added to corpus
+Lines: +35 -0.
 Subject: `add(forskrift): forskrift-om-endring-i-forskrift-om-krav-til-co2-utslipp-mv-for-produsenter-av-person-og-varebiler-og-tunge-kjøretøy`
-Commit: `3e7aa1c`.
+Commit: `821608b`.

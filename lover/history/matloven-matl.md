@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # matloven-matl — Change history
 
-_5 events; doc_id `nl-20031219-124`._
+_6 events; doc_id `nl-20031219-124`._
+
+## 2027-01-01 — Content updated
+Lines: +14 -4.
+Subject: `update(lov): matloven-matl`
+Commit: `a74fbc2`.
 
 ## 2026-07-01 — Content updated
 Lines: +5 -5.

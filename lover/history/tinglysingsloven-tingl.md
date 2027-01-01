@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # tinglysingsloven-tingl — Change history
 
-_5 events; doc_id `nl-19350607-002`._
+_6 events; doc_id `nl-19350607-002`._
+
+## 2027-01-01 — Content updated
+Lines: +14 -14.
+Subject: `update(lov): tinglysingsloven-tingl`
+Commit: `eb8c901`.
 
 ## 2026-11-17 — Content updated
 Lines: +4 -4.

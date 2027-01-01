@@ -2,6 +2,16 @@
   "doc_id": "sf-20221216-2322",
   "events": [
     {
+      "commit": "e42fa07",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 6,
+      "subject": "update(forskrift): økonomiforskrift-til-barnehageloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "47461c0",
       "date": "2026-07-09",
       "from_path": null,

@@ -1,0 +1,72 @@
+{
+  "doc_id": "nl-19630621-023",
+  "events": [
+    {
+      "commit": "7d1e47e",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 7,
+      "path": "lover/veglova-vegl.md",
+      "subject": "update(lov): veglova-vegl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "45fc38b",
+      "date": "2026-10-31",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/veglova-vegl.md",
+      "subject": "update(lov): veglova-vegl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "fbeefb9",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/veglova-vegl.md",
+      "subject": "update(lov): veglova-vegl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/veglova-vegl.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-19630621-023.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/veglova-vegl.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/veglova-vegl.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 685,
+      "lines_removed": 0,
+      "path": "lover/nl-19630621-023.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

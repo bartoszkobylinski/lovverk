@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # konkursloven-kkl — Change history
 
-_8 events; doc_id `nl-19840608-058`._
+_9 events; doc_id `nl-19840608-058`._
+
+## 2027-01-01 — Content updated
+Lines: +644 -504.
+Subject: `update(lov): konkursloven-kkl`
+Commit: `78bf154`.
 
 ## 2026-11-17 — Content updated
 Lines: +111 -111.

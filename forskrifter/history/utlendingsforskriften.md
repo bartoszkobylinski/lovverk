@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # utlendingsforskriften — Change history
 
-_26 events; doc_id `sf-20091015-1286`._
+_27 events; doc_id `sf-20091015-1286`._
+
+## 2027-01-01 — Content updated
+Lines: +76 -66.
+Subject: `update(forskrift): utlendingsforskriften`
+Commit: `176d87d`.
 
 ## 2026-12-24 — Content updated
 Lines: +4 -8.

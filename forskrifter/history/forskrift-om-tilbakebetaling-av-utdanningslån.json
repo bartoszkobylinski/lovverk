@@ -2,6 +2,16 @@
   "doc_id": "sf-20221215-2259",
   "events": [
     {
+      "commit": "d478d34",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 63,
+      "lines_removed": 53,
+      "subject": "update(forskrift): forskrift-om-tilbakebetaling-av-utdanningslån",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "c7621f8",
       "date": "2026-10-02",
       "from_path": null,

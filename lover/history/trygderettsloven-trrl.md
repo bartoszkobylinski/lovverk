@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # trygderettsloven-trrl — Change history
 
-_3 events; doc_id `nl-19661216-009`._
+_4 events; doc_id `nl-19661216-009`._
+
+## 2027-01-01 — Content updated
+Lines: +38 -27.
+Subject: `update(lov): trygderettsloven-trrl`
+Commit: `b23fa49`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

@@ -2,6 +2,16 @@
   "doc_id": "sf-20131122-1404",
   "events": [
     {
+      "commit": "d0162bf",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 14,
+      "lines_removed": 39,
+      "subject": "update(forskrift): forskrift-om-fiskefartøy-under-15-m",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "4235e04",
       "date": "2026-12-17",
       "from_path": null,

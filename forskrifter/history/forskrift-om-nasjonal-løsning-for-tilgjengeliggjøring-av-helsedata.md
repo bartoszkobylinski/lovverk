@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-nasjonal-løsning-for-tilgjengeliggjøring-av-helsedata — Change history
 
-_6 events; doc_id `sf-20230111-0048`._
+_7 events; doc_id `sf-20230111-0048`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -5.
+Subject: `update(forskrift): forskrift-om-nasjonal-løsning-for-tilgjengeliggjøring-av-helsedata`
+Commit: `7a75ea7`.
 
 ## 2026-11-05 — Content updated
 Lines: +3 -3.

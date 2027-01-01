@@ -2,6 +2,16 @@
   "doc_id": "sf-20210315-0797",
   "events": [
     {
+      "commit": "403b128",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 4,
+      "subject": "update(forskrift): forskrift-om-fiske-etter-anadrome-laksefisk-i-sjøen",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "9544e16",
       "date": "2026-08-01",
       "from_path": null,

@@ -2,6 +2,17 @@
   "doc_id": "nl-20250410-009",
   "events": [
     {
+      "commit": "75a84c1",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "lover/statsføretakslova.md",
+      "subject": "update(lov): statsføretakslova",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "adce79c",
       "date": "2026-11-17",
       "from_path": null,

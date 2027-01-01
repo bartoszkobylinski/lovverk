@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # politiloven-politil — Change history
 
-_11 events; doc_id `nl-19950804-053`._
+_12 events; doc_id `nl-19950804-053`._
+
+## 2027-01-01 — Content updated
+Lines: +9 -8.
+Subject: `update(lov): politiloven-politil`
+Commit: `7f1ef74`.
 
 ## 2026-12-19 — Content updated
 Lines: +3 -3.

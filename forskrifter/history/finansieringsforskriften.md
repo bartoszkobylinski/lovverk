@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # finansieringsforskriften — Change history
 
-_7 events; doc_id `sf-20260323-0454`._
+_8 events; doc_id `sf-20260323-0454`._
+
+## 2027-01-01 — Content updated
+Lines: +26 -27.
+Subject: `update(forskrift): finansieringsforskriften`
+Commit: `08c7dd0`.
 
 ## 2026-10-28 — Content updated
 Lines: +55 -45.

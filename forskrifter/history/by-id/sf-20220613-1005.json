@@ -2,6 +2,17 @@
   "doc_id": "sf-20220613-1005",
   "events": [
     {
+      "commit": "211c50a",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 8,
+      "path": "forskrifter/forskrift-om-tilsynsrådet-for-tvangsreturer-og-utlendingsinternatet.md",
+      "subject": "update(forskrift): forskrift-om-tilsynsrådet-for-tvangsreturer-og-utlendingsinternatet",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "2a614af",
       "date": "2026-12-23",
       "from_path": null,

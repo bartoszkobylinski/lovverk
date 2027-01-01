@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tilbakebetaling-av-utdanningslån — Change history
 
-_4 events; doc_id `sf-20221215-2259`._
+_5 events; doc_id `sf-20221215-2259`._
+
+## 2027-01-01 — Content updated
+Lines: +63 -53.
+Subject: `update(forskrift): forskrift-om-tilbakebetaling-av-utdanningslån`
+Commit: `d478d34`.
 
 ## 2026-10-02 — Content updated
 Lines: +4 -4.

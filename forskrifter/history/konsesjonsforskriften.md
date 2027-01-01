@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # konsesjonsforskriften — Change history
 
-_3 events; doc_id `sf-20061013-1157`._
+_4 events; doc_id `sf-20061013-1157`._
+
+## 2027-01-01 — Content updated
+Lines: +10 -6.
+Subject: `update(forskrift): konsesjonsforskriften`
+Commit: `8a1f6a4`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

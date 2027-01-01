@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # kredittopplysningsloven — Change history
 
-_5 events; doc_id `nl-20191220-109`._
+_6 events; doc_id `nl-20191220-109`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): kredittopplysningsloven`
+Commit: `0dd41b4`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

@@ -2,6 +2,16 @@
   "doc_id": "sf-20011221-1597",
   "events": [
     {
+      "commit": "16cd722",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "subject": "update(forskrift): forskrift-om-gebyrer-akvakulturvirksomhet",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "d0e3b3f",
       "date": "2026-12-24",
       "from_path": null,

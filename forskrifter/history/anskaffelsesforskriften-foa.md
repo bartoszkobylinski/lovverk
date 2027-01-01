@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # anskaffelsesforskriften-foa — Change history
 
-_7 events; doc_id `sf-20160812-0974`._
+_8 events; doc_id `sf-20160812-0974`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): anskaffelsesforskriften-foa`
+Commit: `ef8c264`.
 
 ## 2026-12-10 — Content updated
 Lines: +4 -2.

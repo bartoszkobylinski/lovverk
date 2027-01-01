@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-sikkerhet-og-arbeidsmiljø-ved-transport-og-injeksjon-av-co2-på-kontinentalsokkelen — Change history
 
-_4 events; doc_id `sf-20200225-0186`._
+_5 events; doc_id `sf-20200225-0186`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-sikkerhet-og-arbeidsmiljø-ved-transport-og-injeksjon-av-co2-på-kontinentalsokkelen`
+Commit: `933460f`.
 
 ## 2026-12-23 — Content updated
 Lines: +4 -2.

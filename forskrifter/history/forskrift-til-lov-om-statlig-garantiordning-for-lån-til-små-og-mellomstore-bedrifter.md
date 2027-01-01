@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-til-lov-om-statlig-garantiordning-for-lån-til-små-og-mellomstore-bedrifter — Change history
 
-_4 events; doc_id `sf-20200327-0490`._
+_5 events; doc_id `sf-20200327-0490`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-til-lov-om-statlig-garantiordning-for-lån-til-små-og-mellomstore-bedrifter`
+Commit: `aa75a36`.
 
 ## 2026-12-22 — Content updated
 Lines: +3 -3.

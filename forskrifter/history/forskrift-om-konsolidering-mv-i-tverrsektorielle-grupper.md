@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-konsolidering-mv-i-tverrsektorielle-grupper — Change history
 
-_4 events; doc_id `sf-20151218-1764`._
+_5 events; doc_id `sf-20151218-1764`._
+
+## 2027-01-01 — Content updated
+Lines: +14 -14.
+Subject: `update(forskrift): forskrift-om-konsolidering-mv-i-tverrsektorielle-grupper`
+Commit: `a58811a`.
 
 ## 2026-12-17 — Content updated
 Lines: +10 -2.

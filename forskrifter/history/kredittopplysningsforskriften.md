@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # kredittopplysningsforskriften — Change history
 
-_4 events; doc_id `sf-20220520-0883`._
+_5 events; doc_id `sf-20220520-0883`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): kredittopplysningsforskriften`
+Commit: `e7a5e0a`.
 
 ## 2026-11-17 — Content updated
 Lines: +6 -2.

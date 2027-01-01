@@ -2,6 +2,17 @@
   "doc_id": "sf-20250620-1152",
   "events": [
     {
+      "commit": "7edbc03",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 47,
+      "lines_removed": 12,
+      "path": "forskrifter/forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil-og-om-oppdragsgiveransvar-for-virksomheter-som-kjøper-slike-tjenester.md",
+      "subject": "update(forskrift): forskrift-om-hms-kort-i-virksomheter-som-transporterer-andres-varer-med-bil-og-om-oppdragsgiveransvar-for-virksomheter-som-kjøper-slike-tjenester",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "9d76d8a",
       "date": "2026-12-18",
       "from_path": null,

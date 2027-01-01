@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-gebyrer-akvakulturvirksomhet — Change history
 
-_4 events; doc_id `sf-20011221-1597`._
+_5 events; doc_id `sf-20011221-1597`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -6.
+Subject: `update(forskrift): forskrift-om-gebyrer-akvakulturvirksomhet`
+Commit: `16cd722`.
 
 ## 2026-12-24 — Content updated
 Lines: +3 -3.

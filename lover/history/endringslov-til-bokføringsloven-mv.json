@@ -2,6 +2,16 @@
   "doc_id": "nl-20260619-039",
   "events": [
     {
+      "commit": "9c7fec8",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 21,
+      "subject": "update(lov): endringslov-til-bokføringsloven-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "2032c09",
       "date": "2026-07-01",
       "from_path": null,

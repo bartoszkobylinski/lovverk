@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-standardisert-erstatning-etter-yforsl — Change history
 
-_4 events; doc_id `sf-19901221-1027`._
+_5 events; doc_id `sf-19901221-1027`._
+
+## 2027-01-01 — Content updated
+Lines: +61 -64.
+Subject: `update(forskrift): forskrift-om-standardisert-erstatning-etter-yforsl`
+Commit: `57a15ba`.
 
 ## 2026-12-01 — Content updated
 Lines: +15 -3.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # kommisjonsloven-kml — Change history
 
-_5 events; doc_id `nl-19160630-001`._
+_6 events; doc_id `nl-19160630-001`._
+
+## 2027-01-01 — Content updated
+Lines: +8 -8.
+Subject: `update(lov): kommisjonsloven-kml`
+Commit: `acd3e75`.
 
 ## 2026-11-17 — Content updated
 Lines: +4 -4.

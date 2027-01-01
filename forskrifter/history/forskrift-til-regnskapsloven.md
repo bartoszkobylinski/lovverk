@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-til-regnskapsloven — Change history
 
-_7 events; doc_id `sf-20060907-1062`._
+_8 events; doc_id `sf-20060907-1062`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-til-regnskapsloven`
+Commit: `d27c857`.
 
 ## 2026-12-23 — Content updated
 Lines: +3 -3.

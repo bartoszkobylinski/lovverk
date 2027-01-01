@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # veglova-vegl — Change history
 
-_5 events; doc_id `nl-19630621-023`._
+_6 events; doc_id `nl-19630621-023`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -7.
+Subject: `update(lov): veglova-vegl`
+Commit: `7d1e47e`.
 
 ## 2026-10-31 — Content updated
 Lines: +3 -3.

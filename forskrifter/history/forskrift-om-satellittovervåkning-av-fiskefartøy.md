@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-satellittovervåkning-av-fiskefartøy — Change history
 
-_4 events; doc_id `sf-19991216-1342`._
+_5 events; doc_id `sf-19991216-1342`._
+
+## 2027-01-01 — Content updated
+Lines: +16 -12.
+Subject: `update(forskrift): forskrift-om-satellittovervåkning-av-fiskefartøy`
+Commit: `5bc6c1f`.
 
 ## 2026-11-12 — Content updated
 Lines: +5 -5.

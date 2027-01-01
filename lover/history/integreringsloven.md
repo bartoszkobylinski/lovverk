@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # integreringsloven — Change history
 
-_8 events; doc_id `nl-20201106-127`._
+_9 events; doc_id `nl-20201106-127`._
+
+## 2027-01-01 — Content updated
+Lines: +8 -8.
+Subject: `update(lov): integreringsloven`
+Commit: `e4e5d20`.
 
 ## 2026-10-31 — Content updated
 Lines: +3 -3.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # integreringsforskriften — Change history
 
-_6 events; doc_id `sf-20201215-2912`._
+_7 events; doc_id `sf-20201215-2912`._
+
+## 2027-01-01 — Content updated
+Lines: +15 -4.
+Subject: `update(forskrift): integreringsforskriften`
+Commit: `1a4c0c3`.
 
 ## 2026-11-01 — Content updated
 Lines: +6 -2.

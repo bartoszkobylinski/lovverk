@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # dekningsloven-deknl — Change history
 
-_7 events; doc_id `nl-19840608-059`._
+_8 events; doc_id `nl-19840608-059`._
+
+## 2027-01-01 — Content updated
+Lines: +92 -81.
+Subject: `update(lov): dekningsloven-deknl`
+Commit: `a7a55f3`.
 
 ## 2026-11-17 — Content updated
 Lines: +25 -25.

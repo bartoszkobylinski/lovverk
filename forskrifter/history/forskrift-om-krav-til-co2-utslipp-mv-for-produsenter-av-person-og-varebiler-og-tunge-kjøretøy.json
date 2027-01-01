@@ -2,6 +2,16 @@
   "doc_id": "sf-20181228-2247",
   "events": [
     {
+      "commit": "cfc6806",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "subject": "update(forskrift): forskrift-om-krav-til-co2-utslipp-mv-for-produsenter-av-person-og-varebiler-og-tunge-kjøretøy",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "cf5aaa1",
       "date": "2026-10-06",
       "from_path": null,

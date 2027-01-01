@@ -2,6 +2,16 @@
   "doc_id": "nl-20160527-014",
   "events": [
     {
+      "commit": "2f553e9",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 67,
+      "lines_removed": 69,
+      "subject": "update(lov): skatteforvaltningsloven-sktfvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "eb86a5e",
       "date": "2026-12-24",
       "from_path": null,

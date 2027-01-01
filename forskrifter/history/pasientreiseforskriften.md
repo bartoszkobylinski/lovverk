@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # pasientreiseforskriften — Change history
 
-_7 events; doc_id `sf-20150625-0793`._
+_8 events; doc_id `sf-20150625-0793`._
+
+## 2027-01-01 — Content updated
+Lines: +14 -14.
+Subject: `update(forskrift): pasientreiseforskriften`
+Commit: `d3fb171`.
 
 ## 2026-12-18 — Content updated
 Lines: +6 -6.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-konkursregisteret-mv — Change history
 
-_5 events; doc_id `sf-19930823-0824`._
+_6 events; doc_id `sf-19930823-0824`._
+
+## 2027-01-01 — Content updated
+Lines: +14 -14.
+Subject: `update(forskrift): forskrift-om-konkursregisteret-mv`
+Commit: `d954dcd`.
 
 ## 2026-12-01 — Content updated
 Lines: +2 -2.

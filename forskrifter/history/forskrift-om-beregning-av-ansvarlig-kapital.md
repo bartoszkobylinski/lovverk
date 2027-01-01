@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-beregning-av-ansvarlig-kapital — Change history
 
-_5 events; doc_id `sf-19900601-0435`._
+_6 events; doc_id `sf-19900601-0435`._
+
+## 2027-01-01 — Content updated
+Lines: +19 -33.
+Subject: `update(forskrift): forskrift-om-beregning-av-ansvarlig-kapital`
+Commit: `c95e3ba`.
 
 ## 2026-12-17 — Content updated
 Lines: +12 -8.

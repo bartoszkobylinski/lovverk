@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-gebyrer-for-norsk-akkrediterings-tjenester — Change history
 
-_3 events; doc_id `sf-20210719-2432`._
+_4 events; doc_id `sf-20210719-2432`._
+
+## 2027-01-01 — Content updated
+Lines: +12 -12.
+Subject: `update(forskrift): forskrift-om-gebyrer-for-norsk-akkrediterings-tjenester`
+Commit: `23e7ae3`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

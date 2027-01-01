@@ -2,6 +2,16 @@
   "doc_id": "sf-20091218-1839",
   "events": [
     {
+      "commit": "88e5919",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 96,
+      "lines_removed": 98,
+      "subject": "update(forskrift): legemiddelforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "13e2eb7",
       "date": "2026-10-31",
       "from_path": null,

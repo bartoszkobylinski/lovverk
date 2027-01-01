@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # veglister-normaltransport — Change history
 
-_12 events; doc_id `sf-20231024-1694`._
+_13 events; doc_id `sf-20231024-1694`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): veglister-normaltransport`
+Commit: `3eb1c38`.
 
 ## 2026-12-23 — Content updated
 Lines: +2 -2.

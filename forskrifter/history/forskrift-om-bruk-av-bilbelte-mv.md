@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-bruk-av-bilbelte-mv — Change history
 
-_4 events; doc_id `sf-19790921-0007`._
+_5 events; doc_id `sf-19790921-0007`._
+
+## 2027-01-01 — Content updated
+Lines: +15 -6.
+Subject: `update(forskrift): forskrift-om-bruk-av-bilbelte-mv`
+Commit: `9ec2c6a`.
 
 ## 2026-11-05 — Content updated
 Lines: +7 -3.

@@ -2,6 +2,16 @@
   "doc_id": "sf-20160812-0974",
   "events": [
     {
+      "commit": "ef8c264",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): anskaffelsesforskriften-foa",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "c610c87",
       "date": "2026-12-10",
       "from_path": null,

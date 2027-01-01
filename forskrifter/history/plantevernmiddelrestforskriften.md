@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # plantevernmiddelrestforskriften — Change history
 
-_10 events; doc_id `sf-20090818-1117`._
+_11 events; doc_id `sf-20090818-1117`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -7.
+Subject: `update(forskrift): plantevernmiddelrestforskriften`
+Commit: `1e4c842`.
 
 ## 2026-10-01 — Content updated
 Lines: +19 -7.

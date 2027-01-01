@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-forsvars-og-sikkerhetsanskaffelser-fosa — Change history
 
-_7 events; doc_id `sf-20131004-1185`._
+_8 events; doc_id `sf-20131004-1185`._
+
+## 2027-01-01 — Content updated
+Lines: +8 -8.
+Subject: `update(forskrift): forskrift-om-forsvars-og-sikkerhetsanskaffelser-fosa`
+Commit: `9ea9521`.
 
 ## 2026-11-17 — Content updated
 Lines: +6 -2.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-kredittvurderingsbyråer — Change history
 
-_6 events; doc_id `nl-20140620-030`._
+_7 events; doc_id `nl-20140620-030`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): lov-om-kredittvurderingsbyråer`
+Commit: `c59cbeb`.
 
 ## 2026-12-22 — Content updated
 Lines: +3 -3.

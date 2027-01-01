@@ -2,6 +2,17 @@
   "doc_id": "sf-20160812-0975",
   "events": [
     {
+      "commit": "caee482",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forsyningsforskriften.md",
+      "subject": "update(forskrift): forsyningsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "5c8e100",
       "date": "2026-12-10",
       "from_path": null,

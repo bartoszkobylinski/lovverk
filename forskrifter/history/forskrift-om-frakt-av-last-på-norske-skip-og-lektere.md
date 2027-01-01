@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-frakt-av-last-på-norske-skip-og-lektere — Change history
 
-_4 events; doc_id `sf-20140701-0945`._
+_5 events; doc_id `sf-20140701-0945`._
+
+## 2027-01-01 — Content updated
+Lines: +10 -10.
+Subject: `update(forskrift): forskrift-om-frakt-av-last-på-norske-skip-og-lektere`
+Commit: `48db380`.
 
 ## 2026-12-03 — Content updated
 Lines: +7 -5.

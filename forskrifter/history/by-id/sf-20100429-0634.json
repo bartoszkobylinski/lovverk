@@ -2,6 +2,17 @@
   "doc_id": "sf-20100429-0634",
   "events": [
     {
+      "commit": "afdd387",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 12,
+      "lines_removed": 8,
+      "path": "forskrifter/innretningsforskriften.md",
+      "subject": "update(forskrift): innretningsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "4a838a8",
       "date": "2026-12-23",
       "from_path": null,

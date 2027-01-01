@@ -2,6 +2,16 @@
   "doc_id": "sf-20140822-1097",
   "events": [
     {
+      "commit": "e241763",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 299,
+      "lines_removed": 207,
+      "subject": "update(forskrift): crr-crd-forskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "57b358a",
       "date": "2026-12-24",
       "from_path": null,

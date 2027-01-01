@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # nettinntektsforskriften — Change history
 
-_7 events; doc_id `sf-20250114-0050`._
+_8 events; doc_id `sf-20250114-0050`._
+
+## 2027-01-01 — Content updated
+Lines: +13 -5.
+Subject: `update(forskrift): nettinntektsforskriften`
+Commit: `6e3695c`.
 
 ## 2026-12-17 — Content updated
 Lines: +4 -2.

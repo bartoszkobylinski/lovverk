@@ -2,6 +2,16 @@
   "doc_id": "nl-20190322-007",
   "events": [
     {
+      "commit": "2d19e52",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 7,
+      "subject": "update(lov): havbunnsmineralloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "096595d",
       "date": "2026-11-17",
       "from_path": null,

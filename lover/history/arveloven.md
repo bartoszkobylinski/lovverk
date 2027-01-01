@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # arveloven — Change history
 
-_6 events; doc_id `nl-20190614-021`._
+_7 events; doc_id `nl-20190614-021`._
+
+## 2027-01-01 — Content updated
+Lines: +11 -11.
+Subject: `update(lov): arveloven`
+Commit: `ab7c5a5`.
 
 ## 2026-12-17 — Content updated
 Lines: +20 -20.

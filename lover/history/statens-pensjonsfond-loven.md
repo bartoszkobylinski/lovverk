@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # statens-pensjonsfond-loven — Change history
 
-_5 events; doc_id `nl-20051221-123`._
+_6 events; doc_id `nl-20051221-123`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -6.
+Subject: `update(lov): statens-pensjonsfond-loven`
+Commit: `89079f2`.
 
 ## 2026-12-23 — Content updated
 Lines: +3 -3.

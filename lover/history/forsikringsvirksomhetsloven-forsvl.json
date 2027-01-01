@@ -2,6 +2,16 @@
   "doc_id": "nl-20050610-044",
   "events": [
     {
+      "commit": "d77161c",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 48,
+      "lines_removed": 10,
+      "subject": "update(lov): forsikringsvirksomhetsloven-forsvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "363777b",
       "date": "2026-12-22",
       "from_path": null,

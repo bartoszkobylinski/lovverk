@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # alkoholforskriften — Change history
 
-_5 events; doc_id `sf-20050608-0538`._
+_6 events; doc_id `sf-20050608-0538`._
+
+## 2027-01-01 — Content updated
+Lines: +10 -10.
+Subject: `update(forskrift): alkoholforskriften`
+Commit: `b32a483`.
 
 ## 2026-12-17 — Content updated
 Lines: +2 -2.

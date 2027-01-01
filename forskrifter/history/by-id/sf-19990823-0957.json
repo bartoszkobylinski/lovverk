@@ -2,6 +2,17 @@
   "doc_id": "sf-19990823-0957",
   "events": [
     {
+      "commit": "42e0ead",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 17,
+      "lines_removed": 23,
+      "path": "forskrifter/forskrift-om-årsregnskap-for-verdipapirforetak-m-m.md",
+      "subject": "update(forskrift): forskrift-om-årsregnskap-for-verdipapirforetak-m-m",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "e11b3dc",
       "date": "2026-12-17",
       "from_path": null,

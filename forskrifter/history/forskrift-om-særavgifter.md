@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-særavgifter — Change history
 
-_7 events; doc_id `sf-20011211-1451`._
+_8 events; doc_id `sf-20011211-1451`._
+
+## 2027-01-01 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-særavgifter`
+Commit: `b6e0daa`.
 
 ## 2026-12-04 — Content updated
 Lines: +2 -2.

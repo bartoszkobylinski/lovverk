@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-bruk-av-flagg-flaggforskriften — Change history
 
-_4 events; doc_id `sf-19271021-9733`._
+_5 events; doc_id `sf-19271021-9733`._
+
+## 2027-01-01 — Content updated
+Lines: +11 -12.
+Subject: `update(forskrift): forskrift-om-bruk-av-flagg-flaggforskriften`
+Commit: `c134677`.
 
 ## 2026-12-17 — Content updated
 Lines: +7 -5.

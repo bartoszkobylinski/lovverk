@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261221-3171",
+  "events": [
+    {
+      "commit": "9542572",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 456,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-satser-for-tilskudd-til-frakt-av-slaktedyr-2026.md",
+      "subject": "add(forskrift): forskrift-om-satser-for-tilskudd-til-frakt-av-slaktedyr-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

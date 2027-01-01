@@ -2,6 +2,16 @@
   "doc_id": "nl-20201106-127",
   "events": [
     {
+      "commit": "e4e5d20",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 8,
+      "subject": "update(lov): integreringsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "bd59500",
       "date": "2026-10-31",
       "from_path": null,

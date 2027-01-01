@@ -1,0 +1,116 @@
+{
+  "doc_id": "nl-19920626-086",
+  "events": [
+    {
+      "commit": "e96371a",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 38,
+      "lines_removed": 42,
+      "path": "lover/tvangsfullbyrdelsesloven-tvangsloven.md",
+      "subject": "update(lov): tvangsfullbyrdelsesloven-tvangsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "9482a63",
+      "date": "2026-09-19",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 6,
+      "path": "lover/tvangsfullbyrdelsesloven-tvangsloven.md",
+      "subject": "update(lov): tvangsfullbyrdelsesloven-tvangsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "d593638",
+      "date": "2026-07-07",
+      "from_path": null,
+      "lines_added": 13,
+      "lines_removed": 3,
+      "path": "lover/tvangsfullbyrdelsesloven-tvangsloven.md",
+      "subject": "update(lov): tvangsfullbyrdelsesloven-tvangsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "2032c09",
+      "date": "2026-07-01",
+      "from_path": null,
+      "lines_added": 277,
+      "lines_removed": 277,
+      "path": "lover/tvangsfullbyrdelsesloven-tvangsloven.md",
+      "subject": "sync: 8 new, 220 changed, 3 renamed, 77 removed",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "27235b1",
+      "date": "2026-06-23",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/tvangsfullbyrdelsesloven-tvangsloven.md",
+      "subject": "update(lov): tvangsfullbyrdelsesloven-tvangsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "c438647",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 123,
+      "lines_removed": 61,
+      "path": "lover/tvangsfullbyrdelsesloven-tvangsloven.md",
+      "subject": "update(lov): tvangsfullbyrdelsesloven-tvangsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "933a63c",
+      "date": "2026-05-23",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "lover/tvangsfullbyrdelsesloven-tvangsloven.md",
+      "subject": "update(lov): tvangsfullbyrdelsesloven-tvangsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/tvangsfullbyrdelsesloven-tvangsloven.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-19920626-086.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/tvangsfullbyrdelsesloven-tvangsloven.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/tvangsfullbyrdelsesloven-tvangsloven.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 2245,
+      "lines_removed": 0,
+      "path": "lover/nl-19920626-086.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

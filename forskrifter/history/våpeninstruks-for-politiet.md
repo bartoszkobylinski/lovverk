@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # våpeninstruks-for-politiet — Change history
 
-_3 events; doc_id `sf-20150702-1088`._
+_4 events; doc_id `sf-20150702-1088`._
+
+## 2027-01-01 — Content updated
+Lines: +35 -40.
+Subject: `update(forskrift): våpeninstruks-for-politiet`
+Commit: `91942ac`.
 
 ## 2026-11-13 — Content updated
 Lines: +15 -7.

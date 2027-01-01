@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # bustadbyggjelagslova-bbl — Change history
 
-_6 events; doc_id `nl-20030606-038`._
+_7 events; doc_id `nl-20030606-038`._
+
+## 2027-01-01 — Content updated
+Lines: +39 -39.
+Subject: `update(lov): bustadbyggjelagslova-bbl`
+Commit: `1dedae7`.
 
 ## 2026-11-17 — Content updated
 Lines: +6 -6.

@@ -2,6 +2,16 @@
   "doc_id": "sf-20091221-1738",
   "events": [
     {
+      "commit": "74b7937",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 160,
+      "lines_removed": 160,
+      "subject": "update(forskrift): sjøfartsdirektoratets-gebyrtariff",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

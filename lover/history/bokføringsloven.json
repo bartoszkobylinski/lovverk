@@ -2,6 +2,16 @@
   "doc_id": "nl-20041119-073",
   "events": [
     {
+      "commit": "695ec94",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 19,
+      "lines_removed": 13,
+      "subject": "update(lov): bokføringsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "0ba05a2",
       "date": "2026-06-23",
       "from_path": null,

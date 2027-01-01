@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # ekomloven — Change history
 
-_6 events; doc_id `nl-20241213-076`._
+_7 events; doc_id `nl-20241213-076`._
+
+## 2027-01-01 — Content updated
+Lines: +25 -25.
+Subject: `update(lov): ekomloven`
+Commit: `3c271d9`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

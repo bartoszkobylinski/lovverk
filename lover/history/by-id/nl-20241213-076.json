@@ -2,6 +2,17 @@
   "doc_id": "nl-20241213-076",
   "events": [
     {
+      "commit": "3c271d9",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 25,
+      "lines_removed": 25,
+      "path": "lover/ekomloven.md",
+      "subject": "update(lov): ekomloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "96f0760",
       "date": "2026-11-17",
       "from_path": null,

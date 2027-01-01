@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # iks-loven — Change history
 
-_6 events; doc_id `nl-19990129-006`._
+_7 events; doc_id `nl-19990129-006`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -6.
+Subject: `update(lov): iks-loven`
+Commit: `4cbed25`.
 
 ## 2026-12-17 — Content updated
 Lines: +16 -16.

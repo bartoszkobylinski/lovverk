@@ -2,6 +2,17 @@
   "doc_id": "nl-19150813-005",
   "events": [
     {
+      "commit": "2dcce21",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "lover/domstolloven-dl.md",
+      "subject": "update(lov): domstolloven-dl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "9737eb0",
       "date": "2026-11-17",
       "from_path": null,

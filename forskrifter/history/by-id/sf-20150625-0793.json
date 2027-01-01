@@ -2,6 +2,17 @@
   "doc_id": "sf-20150625-0793",
   "events": [
     {
+      "commit": "d3fb171",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 14,
+      "lines_removed": 14,
+      "path": "forskrifter/pasientreiseforskriften.md",
+      "subject": "update(forskrift): pasientreiseforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "412faeb",
       "date": "2026-12-18",
       "from_path": null,

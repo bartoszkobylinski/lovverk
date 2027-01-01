@@ -2,6 +2,17 @@
   "doc_id": "nl-20030606-038",
   "events": [
     {
+      "commit": "1dedae7",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 39,
+      "lines_removed": 39,
+      "path": "lover/bustadbyggjelagslova-bbl.md",
+      "subject": "update(lov): bustadbyggjelagslova-bbl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "7ed90a2",
       "date": "2026-11-17",
       "from_path": null,

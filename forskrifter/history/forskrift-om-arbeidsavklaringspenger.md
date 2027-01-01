@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-arbeidsavklaringspenger — Change history
 
-_4 events; doc_id `sf-20171213-2100`._
+_5 events; doc_id `sf-20171213-2100`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-arbeidsavklaringspenger`
+Commit: `31fbbcb`.
 
 ## 2026-12-22 — Content updated
 Lines: +3 -3.

@@ -2,6 +2,17 @@
   "doc_id": "nl-20180608-028",
   "events": [
     {
+      "commit": "d9b1f31",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "lover/fagskoleloven.md",
+      "subject": "update(lov): fagskoleloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "7fd82e3",
       "date": "2026-12-19",
       "from_path": null,

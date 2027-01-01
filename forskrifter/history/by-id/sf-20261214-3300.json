@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261214-3300",
+  "events": [
+    {
+      "commit": "6748e52",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 360,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-studier-og-eksamener-ved-høgskolen-for-kriminalomsorg.md",
+      "subject": "add(forskrift): forskrift-om-studier-og-eksamener-ved-høgskolen-for-kriminalomsorg",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

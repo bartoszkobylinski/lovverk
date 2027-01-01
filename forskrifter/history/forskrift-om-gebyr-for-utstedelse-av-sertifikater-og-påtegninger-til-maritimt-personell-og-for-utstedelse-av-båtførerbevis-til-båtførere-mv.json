@@ -2,6 +2,16 @@
   "doc_id": "sf-20091221-1739",
   "events": [
     {
+      "commit": "94206e2",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 22,
+      "lines_removed": 22,
+      "subject": "update(forskrift): forskrift-om-gebyr-for-utstedelse-av-sertifikater-og-påtegninger-til-maritimt-personell-og-for-utstedelse-av-båtførerbevis-til-båtførere-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

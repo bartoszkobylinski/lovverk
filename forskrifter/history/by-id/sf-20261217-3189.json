@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261217-3189",
+  "events": [
+    {
+      "commit": "862b2e5",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 16,
+      "lines_removed": 16,
+      "path": "forskrifter/forskrift-for-graden-doctor-philosophiae-ved-universitetet-i-sørøst-norge.md",
+      "subject": "add(forskrift): forskrift-for-graden-doctor-philosophiae-ved-universitetet-i-sørøst-norge",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

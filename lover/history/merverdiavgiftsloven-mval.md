@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # merverdiavgiftsloven-mval — Change history
 
-_9 events; doc_id `nl-20090619-058`._
+_10 events; doc_id `nl-20090619-058`._
+
+## 2027-01-01 — Content updated
+Lines: +15 -15.
+Subject: `update(lov): merverdiavgiftsloven-mval`
+Commit: `8d290c7`.
 
 ## 2026-12-22 — Content updated
 Lines: +5 -3.

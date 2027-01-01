@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tildeling-av-mesterbrev — Change history
 
-_4 events; doc_id `sf-20001208-1280`._
+_5 events; doc_id `sf-20001208-1280`._
+
+## 2027-01-01 — Content updated
+Lines: +9 -11.
+Subject: `update(forskrift): forskrift-om-tildeling-av-mesterbrev`
+Commit: `173b3a4`.
 
 ## 2026-12-18 — Content updated
 Lines: +4 -2.

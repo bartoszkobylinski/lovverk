@@ -2,6 +2,16 @@
   "doc_id": "sf-20211119-3223",
   "events": [
     {
+      "commit": "e562da2",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 7,
+      "subject": "update(forskrift): forskrift-om-avgiftssatser-for-bruk-av-lufthavner-drevet-av-avinor-as",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "6fe34e1",
       "date": "2026-12-17",
       "from_path": null,

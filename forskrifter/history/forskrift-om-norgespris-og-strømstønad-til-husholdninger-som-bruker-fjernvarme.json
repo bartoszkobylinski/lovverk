@@ -2,6 +2,16 @@
   "doc_id": "sf-20250908-1792",
   "events": [
     {
+      "commit": "501868f",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "subject": "update(forskrift): forskrift-om-norgespris-og-strømstønad-til-husholdninger-som-bruker-fjernvarme",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a96a7d8",
       "date": "2026-12-18",
       "from_path": null,

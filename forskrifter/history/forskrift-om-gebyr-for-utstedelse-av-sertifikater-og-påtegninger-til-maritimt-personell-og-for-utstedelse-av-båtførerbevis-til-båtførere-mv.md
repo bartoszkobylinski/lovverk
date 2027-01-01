@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-gebyr-for-utstedelse-av-sertifikater-og-påtegninger-til-maritimt-personell-og-for-utstedelse-av-båtførerbevis-til-båtførere-mv — Change history
 
-_3 events; doc_id `sf-20091221-1739`._
+_4 events; doc_id `sf-20091221-1739`._
+
+## 2027-01-01 — Content updated
+Lines: +22 -22.
+Subject: `update(forskrift): forskrift-om-gebyr-for-utstedelse-av-sertifikater-og-påtegninger-til-maritimt-personell-og-for-utstedelse-av-båtførerbevis-til-båtførere-mv`
+Commit: `94206e2`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

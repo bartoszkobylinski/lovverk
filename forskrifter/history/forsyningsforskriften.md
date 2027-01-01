@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forsyningsforskriften — Change history
 
-_7 events; doc_id `sf-20160812-0975`._
+_8 events; doc_id `sf-20160812-0975`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forsyningsforskriften`
+Commit: `caee482`.
 
 ## 2026-12-10 — Content updated
 Lines: +4 -2.

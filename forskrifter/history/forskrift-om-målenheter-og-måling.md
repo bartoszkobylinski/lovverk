@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-målenheter-og-måling — Change history
 
-_4 events; doc_id `sf-20071220-1723`._
+_5 events; doc_id `sf-20071220-1723`._
+
+## 2027-01-01 — Content updated
+Lines: +21 -19.
+Subject: `update(forskrift): forskrift-om-målenheter-og-måling`
+Commit: `a706d52`.
 
 ## 2026-10-06 — Content updated
 Lines: +5 -5.

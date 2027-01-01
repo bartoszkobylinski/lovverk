@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-gebyr-til-brønnøysundregistrene — Change history
 
-_3 events; doc_id `sf-20151211-1668`._
+_4 events; doc_id `sf-20151211-1668`._
+
+## 2027-01-01 — Content updated
+Lines: +31 -28.
+Subject: `update(forskrift): forskrift-om-gebyr-til-brønnøysundregistrene`
+Commit: `93e6bf9`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

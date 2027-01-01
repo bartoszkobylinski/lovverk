@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-folketrygdloven-2 — Change history
 
-_4 events; doc_id `nl-20260623-064`._
+_5 events; doc_id `nl-20260623-064`._
+
+## 2027-01-01 — Content updated
+Lines: +3 -5.
+Subject: `update(lov): endringslov-til-folketrygdloven-2`
+Commit: `045bbfd`.
 
 ## 2026-12-01 — Content updated
 Lines: +3 -2.

@@ -2,6 +2,16 @@
   "doc_id": "sf-19951103-0875",
   "events": [
     {
+      "commit": "6ee0d37",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): forskrift-om-tinglysing",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

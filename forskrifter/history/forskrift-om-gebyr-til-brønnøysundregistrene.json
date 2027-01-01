@@ -2,6 +2,16 @@
   "doc_id": "sf-20151211-1668",
   "events": [
     {
+      "commit": "93e6bf9",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 31,
+      "lines_removed": 28,
+      "subject": "update(forskrift): forskrift-om-gebyr-til-brønnøysundregistrene",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

@@ -2,6 +2,17 @@
   "doc_id": "nl-20050617-085",
   "events": [
     {
+      "commit": "a1f0c8b",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 13,
+      "lines_removed": 13,
+      "path": "lover/finnmarksloven.md",
+      "subject": "update(lov): finnmarksloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "4c99e4d",
       "date": "2026-11-17",
       "from_path": null,

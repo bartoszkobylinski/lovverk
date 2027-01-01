@@ -2,6 +2,17 @@
   "doc_id": "sf-20170619-0840",
   "events": [
     {
+      "commit": "3fffb6c",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 85,
+      "lines_removed": 22,
+      "path": "forskrifter/byggteknisk-forskrift-tek17.md",
+      "subject": "update(forskrift): byggteknisk-forskrift-tek17",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "cf12ec9",
       "date": "2026-12-18",
       "from_path": null,

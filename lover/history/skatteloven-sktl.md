@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # skatteloven-sktl — Change history
 
-_10 events; doc_id `nl-19990326-014`._
+_11 events; doc_id `nl-19990326-014`._
+
+## 2027-01-01 — Content updated
+Lines: +450 -133.
+Subject: `update(lov): skatteloven-sktl`
+Commit: `33ba443`.
 
 ## 2026-12-22 — Content updated
 Lines: +35 -35.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # panteloven-pantel — Change history
 
-_7 events; doc_id `nl-19800208-002`._
+_8 events; doc_id `nl-19800208-002`._
+
+## 2027-01-01 — Content updated
+Lines: +19 -27.
+Subject: `update(lov): panteloven-pantel`
+Commit: `cea205f`.
 
 ## 2026-11-17 — Content updated
 Lines: +10 -10.

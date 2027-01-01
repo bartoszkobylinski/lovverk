@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # økonomiforskrift-til-barnehageloven — Change history
 
-_6 events; doc_id `sf-20221216-2322`._
+_7 events; doc_id `sf-20221216-2322`._
+
+## 2027-01-01 — Content updated
+Lines: +10 -6.
+Subject: `update(forskrift): økonomiforskrift-til-barnehageloven`
+Commit: `e42fa07`.
 
 ## 2026-07-09 — Content updated
 Lines: +3 -3.

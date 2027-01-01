@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-trafikktrygd — Change history
 
-_4 events; doc_id `sf-19740401-0003`._
+_5 events; doc_id `sf-19740401-0003`._
+
+## 2027-01-01 — Content updated
+Lines: +25 -12.
+Subject: `update(forskrift): forskrift-om-trafikktrygd`
+Commit: `fdea27e`.
 
 ## 2026-12-17 — Content updated
 Lines: +8 -4.

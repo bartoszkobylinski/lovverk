@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # selskapsloven-sel — Change history
 
-_5 events; doc_id `nl-19850621-083`._
+_6 events; doc_id `nl-19850621-083`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -6.
+Subject: `update(lov): selskapsloven-sel`
+Commit: `0623b0c`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

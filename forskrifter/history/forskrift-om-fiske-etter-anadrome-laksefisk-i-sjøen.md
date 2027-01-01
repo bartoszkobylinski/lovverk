@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-fiske-etter-anadrome-laksefisk-i-sjøen — Change history
 
-_4 events; doc_id `sf-20210315-0797`._
+_5 events; doc_id `sf-20210315-0797`._
+
+## 2027-01-01 — Content updated
+Lines: +2 -4.
+Subject: `update(forskrift): forskrift-om-fiske-etter-anadrome-laksefisk-i-sjøen`
+Commit: `403b128`.
 
 ## 2026-08-01 — Content updated
 Lines: +4 -2.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # fastlegeforskriften — Change history
 
-_6 events; doc_id `sf-20251202-2405`._
+_7 events; doc_id `sf-20251202-2405`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): fastlegeforskriften`
+Commit: `26ba140`.
 
 ## 2026-09-29 — Content updated
 Lines: +6 -2.

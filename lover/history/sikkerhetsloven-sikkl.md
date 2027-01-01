@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # sikkerhetsloven-sikkl — Change history
 
-_7 events; doc_id `nl-20180601-024`._
+_8 events; doc_id `nl-20180601-024`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): sikkerhetsloven-sikkl`
+Commit: `31cb43c`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # fagskoleforskriften — Change history
 
-_6 events; doc_id `sf-20190711-1005`._
+_7 events; doc_id `sf-20190711-1005`._
+
+## 2027-01-01 — Content updated
+Lines: +36 -141.
+Subject: `update(forskrift): fagskoleforskriften`
+Commit: `d6dca14`.
 
 ## 2026-11-05 — Content updated
 Lines: +2 -2.

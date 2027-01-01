@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # politiregisterloven — Change history
 
-_8 events; doc_id `nl-20100528-016`._
+_9 events; doc_id `nl-20100528-016`._
+
+## 2027-01-01 — Content updated
+Lines: +18 -17.
+Subject: `update(lov): politiregisterloven`
+Commit: `e73dc62`.
 
 ## 2026-12-19 — Content updated
 Lines: +6 -6.

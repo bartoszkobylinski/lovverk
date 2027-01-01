@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # eigedomsskattelova — Change history
 
-_4 events; doc_id `nl-19750606-029`._
+_5 events; doc_id `nl-19750606-029`._
+
+## 2027-01-01 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): eigedomsskattelova`
+Commit: `40fbd8d`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

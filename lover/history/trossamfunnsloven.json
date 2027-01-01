@@ -2,6 +2,16 @@
   "doc_id": "nl-20200424-031",
   "events": [
     {
+      "commit": "b6dfeac",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(lov): trossamfunnsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "9e687ad",
       "date": "2026-12-22",
       "from_path": null,

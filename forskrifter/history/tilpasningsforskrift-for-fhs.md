@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # tilpasningsforskrift-for-fhs — Change history
 
-_3 events; doc_id `sf-20260821-1658`._
+_4 events; doc_id `sf-20260821-1658`._
+
+## 2027-01-01 — Content updated
+Lines: +2 -4.
+Subject: `update(forskrift): tilpasningsforskrift-for-fhs`
+Commit: `476686c`.
 
 ## 2026-09-17 — Content updated
 Lines: +6 -6.

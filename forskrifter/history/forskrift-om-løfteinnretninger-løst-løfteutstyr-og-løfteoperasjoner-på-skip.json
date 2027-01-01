@@ -2,6 +2,16 @@
   "doc_id": "sf-20261208-2754",
   "events": [
     {
+      "commit": "c0a99eb",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 118,
+      "subject": "update(forskrift): forskrift-om-løfteinnretninger-løst-løfteutstyr-og-løfteoperasjoner-på-skip",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "2fb1f02",
       "date": "2026-12-17",
       "from_path": null,

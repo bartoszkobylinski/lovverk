@@ -2,6 +2,17 @@
   "doc_id": "sf-19870615-0507",
   "events": [
     {
+      "commit": "9cdbf43",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 14,
+      "path": "forskrifter/forskrift-om-sikkerhetstiltak-m-m-på-skip.md",
+      "subject": "update(forskrift): forskrift-om-sikkerhetstiltak-m-m-på-skip",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "8574d55",
       "date": "2026-12-17",
       "from_path": null,

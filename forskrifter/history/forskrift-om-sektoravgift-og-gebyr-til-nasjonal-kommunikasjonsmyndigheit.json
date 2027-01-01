@@ -2,6 +2,16 @@
   "doc_id": "sf-20240117-0079",
   "events": [
     {
+      "commit": "3d54d5d",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 76,
+      "lines_removed": 76,
+      "subject": "update(forskrift): forskrift-om-sektoravgift-og-gebyr-til-nasjonal-kommunikasjonsmyndigheit",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "c811418",
       "date": "2026-09-09",
       "from_path": null,

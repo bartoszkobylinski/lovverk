@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-til-petroleumsloven — Change history
 
-_5 events; doc_id `sf-19970627-0653`._
+_6 events; doc_id `sf-19970627-0653`._
+
+## 2027-01-01 — Content updated
+Lines: +26 -23.
+Subject: `update(forskrift): forskrift-til-petroleumsloven`
+Commit: `498a322`.
 
 ## 2026-11-05 — Content updated
 Lines: +2 -2.

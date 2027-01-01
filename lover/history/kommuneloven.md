@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # kommuneloven — Change history
 
-_5 events; doc_id `nl-20180622-083`._
+_6 events; doc_id `nl-20180622-083`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -6.
+Subject: `update(lov): kommuneloven`
+Commit: `e4f7cae`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

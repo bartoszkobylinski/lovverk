@@ -2,6 +2,17 @@
   "doc_id": "nl-20200507-037",
   "events": [
     {
+      "commit": "05d76d9",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 6,
+      "path": "lover/lov-om-medisinsk-utstyr.md",
+      "subject": "update(lov): lov-om-medisinsk-utstyr",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "fce20ed",
       "date": "2026-12-22",
       "from_path": null,

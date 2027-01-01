@@ -2,6 +2,17 @@
   "doc_id": "sf-20141205-1602",
   "events": [
     {
+      "commit": "19acc8a",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 7,
+      "path": "forskrifter/forskrift-om-uføretrygd-fra-folketrygden.md",
+      "subject": "update(forskrift): forskrift-om-uføretrygd-fra-folketrygden",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "556e2c4",
       "date": "2026-12-09",
       "from_path": null,

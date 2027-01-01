@@ -2,6 +2,16 @@
   "doc_id": "nl-20261218-091",
   "events": [
     {
+      "commit": "1a0459e",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 20,
+      "lines_removed": 30,
+      "subject": "update(lov): endringslov-til-åndsverkloven-mv",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3e49638",
       "date": "2026-12-24",
       "from_path": null,

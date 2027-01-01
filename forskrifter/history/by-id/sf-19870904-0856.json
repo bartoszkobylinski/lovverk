@@ -2,6 +2,17 @@
   "doc_id": "sf-19870904-0856",
   "events": [
     {
+      "commit": "eeffa26",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 215,
+      "lines_removed": 89,
+      "path": "forskrifter/forskrift-om-bygging-av-flyttbare-innretninger.md",
+      "subject": "update(forskrift): forskrift-om-bygging-av-flyttbare-innretninger",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "84557f7",
       "date": "2026-12-03",
       "from_path": null,

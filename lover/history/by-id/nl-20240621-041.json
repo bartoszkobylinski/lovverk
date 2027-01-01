@@ -2,6 +2,17 @@
   "doc_id": "nl-20240621-041",
   "events": [
     {
+      "commit": "118f562",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 17,
+      "lines_removed": 4,
+      "path": "lover/finanstilsynsloven.md",
+      "subject": "update(lov): finanstilsynsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "2da62aa",
       "date": "2026-12-22",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # tvangsfullbyrdelsesloven-tvangsloven — Change history
 
-_9 events; doc_id `nl-19920626-086`._
+_10 events; doc_id `nl-19920626-086`._
+
+## 2027-01-01 — Content updated
+Lines: +38 -42.
+Subject: `update(lov): tvangsfullbyrdelsesloven-tvangsloven`
+Commit: `e96371a`.
 
 ## 2026-09-19 — Content updated
 Lines: +8 -6.

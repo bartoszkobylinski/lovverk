@@ -2,6 +2,16 @@
   "doc_id": "sf-20090608-0602",
   "events": [
     {
+      "commit": "7f00699",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 245,
+      "lines_removed": 174,
+      "subject": "update(forskrift): forskrift-om-håndtering-av-farlig-stoff",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "95a6246",
       "date": "2026-12-17",
       "from_path": null,

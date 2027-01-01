@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # statsføretakslova — Change history
 
-_6 events; doc_id `nl-20250410-009`._
+_7 events; doc_id `nl-20250410-009`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): statsføretakslova`
+Commit: `75a84c1`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

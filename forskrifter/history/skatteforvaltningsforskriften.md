@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # skatteforvaltningsforskriften — Change history
 
-_7 events; doc_id `sf-20161123-1360`._
+_8 events; doc_id `sf-20161123-1360`._
+
+## 2027-01-01 — Content updated
+Lines: +83 -59.
+Subject: `update(forskrift): skatteforvaltningsforskriften`
+Commit: `1a59dd6`.
 
 ## 2026-12-23 — Content updated
 Lines: +20 -4.

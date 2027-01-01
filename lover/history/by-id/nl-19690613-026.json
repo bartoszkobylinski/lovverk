@@ -1,0 +1,72 @@
+{
+  "doc_id": "nl-19690613-026",
+  "events": [
+    {
+      "commit": "b3a16f3",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 12,
+      "lines_removed": 8,
+      "path": "lover/skadeserstatningsloven-skl.md",
+      "subject": "update(lov): skadeserstatningsloven-skl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3c3ddc4",
+      "date": "2026-08-22",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/skadeserstatningsloven-skl.md",
+      "subject": "update(lov): skadeserstatningsloven-skl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "6541ecf",
+      "date": "2026-06-20",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "lover/skadeserstatningsloven-skl.md",
+      "subject": "update(lov): skadeserstatningsloven-skl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3d499af",
+      "date": "2026-04-29",
+      "from_path": null,
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/skadeserstatningsloven-skl.md",
+      "subject": "migration: backfill eu_basis for 4523 documents",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "3dddeca",
+      "date": "2026-04-27",
+      "from_path": "lover/nl-19690613-026.md",
+      "lines_added": 2,
+      "lines_removed": 1,
+      "path": "lover/skadeserstatningsloven-skl.md",
+      "subject": "migration: rename 4522 documents to slug-based filenames",
+      "to_path": "lover/skadeserstatningsloven-skl.md",
+      "type": "renamed"
+    },
+    {
+      "commit": "57c3052",
+      "date": "2026-04-26",
+      "from_path": null,
+      "lines_added": 307,
+      "lines_removed": 0,
+      "path": "lover/nl-19690613-026.md",
+      "subject": "sync: 4522 new, 0 changed, 0 removed",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

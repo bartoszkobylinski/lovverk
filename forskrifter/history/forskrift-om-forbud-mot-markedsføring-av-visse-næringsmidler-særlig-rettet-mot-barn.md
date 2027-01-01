@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-forbud-mot-markedsføring-av-visse-næringsmidler-særlig-rettet-mot-barn — Change history
 
-_6 events; doc_id `sf-20250425-0684`._
+_7 events; doc_id `sf-20250425-0684`._
+
+## 2027-01-01 — Content updated
+Lines: +21 -7.
+Subject: `update(forskrift): forskrift-om-forbud-mot-markedsføring-av-visse-næringsmidler-særlig-rettet-mot-barn`
+Commit: `8a0cf81`.
 
 ## 2026-11-05 — Content updated
 Lines: +3 -3.

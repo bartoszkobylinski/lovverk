@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # sjøloven-sjøl — Change history
 
-_6 events; doc_id `nl-19940624-039`._
+_7 events; doc_id `nl-19940624-039`._
+
+## 2027-01-01 — Content updated
+Lines: +35 -35.
+Subject: `update(lov): sjøloven-sjøl`
+Commit: `c4abf3e`.
 
 ## 2026-11-17 — Content updated
 Lines: +7 -7.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # byggteknisk-forskrift-tek17 — Change history
 
-_13 events; doc_id `sf-20170619-0840`._
+_14 events; doc_id `sf-20170619-0840`._
+
+## 2027-01-01 — Content updated
+Lines: +85 -22.
+Subject: `update(forskrift): byggteknisk-forskrift-tek17`
+Commit: `3fffb6c`.
 
 ## 2026-12-18 — Content updated
 Lines: +7 -3.

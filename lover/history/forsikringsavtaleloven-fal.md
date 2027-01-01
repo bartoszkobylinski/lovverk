@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forsikringsavtaleloven-fal — Change history
 
-_5 events; doc_id `nl-19890616-069`._
+_6 events; doc_id `nl-19890616-069`._
+
+## 2027-01-01 — Content updated
+Lines: +29 -29.
+Subject: `update(lov): forsikringsavtaleloven-fal`
+Commit: `5bab65b`.
 
 ## 2026-11-17 — Content updated
 Lines: +4 -4.

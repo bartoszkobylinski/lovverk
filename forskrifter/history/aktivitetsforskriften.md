@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # aktivitetsforskriften — Change history
 
-_4 events; doc_id `sf-20100429-0613`._
+_5 events; doc_id `sf-20100429-0613`._
+
+## 2027-01-01 — Content updated
+Lines: +21 -21.
+Subject: `update(forskrift): aktivitetsforskriften`
+Commit: `5cd4070`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

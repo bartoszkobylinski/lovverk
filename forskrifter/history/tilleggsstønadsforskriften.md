@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # tilleggsstønadsforskriften — Change history
 
-_5 events; doc_id `sf-20150702-0867`._
+_6 events; doc_id `sf-20150702-0867`._
+
+## 2027-01-01 — Content updated
+Lines: +9 -9.
+Subject: `update(forskrift): tilleggsstønadsforskriften`
+Commit: `b67c250`.
 
 ## 2026-12-22 — Content updated
 Lines: +5 -5.

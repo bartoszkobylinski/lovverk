@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-til-utfylling-og-gjennomføring-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1 — Change history
 
-_6 events; doc_id `sf-20240326-0541`._
+_7 events; doc_id `sf-20240326-0541`._
+
+## 2027-01-01 — Content updated
+Lines: +4 -4.
+Subject: `update(forskrift): forskrift-til-utfylling-og-gjennomføring-mv-av-suppleringsskatteloven-av-12-januar-2024-nr-1`
+Commit: `ec3a148`.
 
 ## 2026-12-29 — Content updated
 Lines: +7 -7.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-egenandel-for-helse-og-omsorgstjenester — Change history
 
-_4 events; doc_id `sf-20111216-1349`._
+_5 events; doc_id `sf-20111216-1349`._
+
+## 2027-01-01 — Content updated
+Lines: +9 -9.
+Subject: `update(forskrift): forskrift-om-egenandel-for-helse-og-omsorgstjenester`
+Commit: `7d22e2e`.
 
 ## 2026-12-18 — Content updated
 Lines: +5 -5.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-krav-til-co2-utslipp-mv-for-produsenter-av-person-og-varebiler-og-tunge-kjøretøy — Change history
 
-_6 events; doc_id `sf-20181228-2247`._
+_7 events; doc_id `sf-20181228-2247`._
+
+## 2027-01-01 — Content updated
+Lines: +3 -3.
+Subject: `update(forskrift): forskrift-om-krav-til-co2-utslipp-mv-for-produsenter-av-person-og-varebiler-og-tunge-kjøretøy`
+Commit: `cfc6806`.
 
 ## 2026-10-06 — Content updated
 Lines: +6 -6.

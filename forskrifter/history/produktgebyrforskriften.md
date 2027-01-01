@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # produktgebyrforskriften — Change history
 
-_4 events; doc_id `sf-20240417-0649`._
+_5 events; doc_id `sf-20240417-0649`._
+
+## 2027-01-01 — Content updated
+Lines: +11 -11.
+Subject: `update(forskrift): produktgebyrforskriften`
+Commit: `7eb2af0`.
 
 ## 2026-12-17 — Content updated
 Lines: +3 -3.

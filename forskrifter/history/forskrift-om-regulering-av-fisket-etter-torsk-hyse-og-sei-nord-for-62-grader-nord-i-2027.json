@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261222-3295",
+  "events": [
+    {
+      "commit": "132a607",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 161,
+      "lines_removed": 195,
+      "subject": "add(forskrift): forskrift-om-regulering-av-fisket-etter-torsk-hyse-og-sei-nord-for-62-grader-nord-i-2027",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "forskrift-om-regulering-av-fisket-etter-torsk-hyse-og-sei-nord-for-62-grader-nord-i-2027"
+}

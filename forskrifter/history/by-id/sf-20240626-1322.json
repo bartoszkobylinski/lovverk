@@ -2,6 +2,17 @@
   "doc_id": "sf-20240626-1322",
   "events": [
     {
+      "commit": "0a3ae47",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 31,
+      "lines_removed": 27,
+      "path": "forskrifter/forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-hos-lege.md",
+      "subject": "update(forskrift): forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-hos-lege",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "01bfceb",
       "date": "2026-12-23",
       "from_path": null,

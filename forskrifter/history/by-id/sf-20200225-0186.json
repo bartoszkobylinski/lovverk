@@ -2,6 +2,17 @@
   "doc_id": "sf-20200225-0186",
   "events": [
     {
+      "commit": "933460f",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-om-sikkerhet-og-arbeidsmiljø-ved-transport-og-injeksjon-av-co2-på-kontinentalsokkelen.md",
+      "subject": "update(forskrift): forskrift-om-sikkerhet-og-arbeidsmiljø-ved-transport-og-injeksjon-av-co2-på-kontinentalsokkelen",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a35a902",
       "date": "2026-12-23",
       "from_path": null,

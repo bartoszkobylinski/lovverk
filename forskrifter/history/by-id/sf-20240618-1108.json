@@ -2,6 +2,17 @@
   "doc_id": "sf-20240618-1108",
   "events": [
     {
+      "commit": "e0b4cfa",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 42,
+      "lines_removed": 36,
+      "path": "forskrifter/forskrift-om-fulltidsstudiene-ved-norges-handelshøyskole-nhh.md",
+      "subject": "update(forskrift): forskrift-om-fulltidsstudiene-ved-norges-handelshøyskole-nhh",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "36dc76d",
       "date": "2026-12-18",
       "from_path": null,

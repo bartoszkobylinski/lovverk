@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-gebyr-på-tjenester-utført-av-statens-vegvesen-på-trafikant-og-kjøretøyområdet — Change history
 
-_6 events; doc_id `sf-20231010-1650`._
+_7 events; doc_id `sf-20231010-1650`._
+
+## 2027-01-01 — Content updated
+Lines: +120 -116.
+Subject: `update(forskrift): forskrift-om-gebyr-på-tjenester-utført-av-statens-vegvesen-på-trafikant-og-kjøretøyområdet`
+Commit: `25ea353`.
 
 ## 2026-12-22 — Content updated
 Lines: +24 -24.

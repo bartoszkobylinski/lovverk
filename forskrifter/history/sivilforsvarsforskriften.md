@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # sivilforsvarsforskriften — Change history
 
-_4 events; doc_id `sf-20220214-0253`._
+_5 events; doc_id `sf-20220214-0253`._
+
+## 2027-01-01 — Content updated
+Lines: +9 -9.
+Subject: `update(forskrift): sivilforsvarsforskriften`
+Commit: `6631138`.
 
 ## 2026-12-04 — Content updated
 Lines: +4 -2.

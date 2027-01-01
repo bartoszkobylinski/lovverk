@@ -2,6 +2,17 @@
   "doc_id": "sf-20161220-1787",
   "events": [
     {
+      "commit": "535c4e4",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 7,
+      "path": "forskrifter/forskrift-om-brukerfinansiering-av-parkeringsklagenemnda.md",
+      "subject": "update(forskrift): forskrift-om-brukerfinansiering-av-parkeringsklagenemnda",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "159cd3a",
       "date": "2026-12-08",
       "from_path": null,

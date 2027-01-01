@@ -2,6 +2,16 @@
   "doc_id": "sf-19920730-0592",
   "events": [
     {
+      "commit": "e9fcc7d",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 21,
+      "lines_removed": 21,
+      "subject": "update(forskrift): forskrift-om-registrering-av-skip-i-nis",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

@@ -2,6 +2,16 @@
   "doc_id": "sf-20171213-2100",
   "events": [
     {
+      "commit": "31fbbcb",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "subject": "update(forskrift): forskrift-om-arbeidsavklaringspenger",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "d224e27",
       "date": "2026-12-22",
       "from_path": null,

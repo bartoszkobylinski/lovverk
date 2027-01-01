@@ -2,6 +2,17 @@
   "doc_id": "sf-20240126-0111",
   "events": [
     {
+      "commit": "09bae78",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/naturskadeforsikringsforskriften.md",
+      "subject": "update(forskrift): naturskadeforsikringsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "79892d6",
       "date": "2026-11-17",
       "from_path": null,

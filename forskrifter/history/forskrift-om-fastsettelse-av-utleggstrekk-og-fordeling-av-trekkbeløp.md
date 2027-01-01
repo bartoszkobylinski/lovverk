@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbeløp — Change history
 
-_4 events; doc_id `sf-20250709-1507`._
+_5 events; doc_id `sf-20250709-1507`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -6.
+Subject: `update(forskrift): forskrift-om-fastsettelse-av-utleggstrekk-og-fordeling-av-trekkbeløp`
+Commit: `23b1d0c`.
 
 ## 2026-12-09 — Content updated
 Lines: +4 -2.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # a-kriminformasjonsforskriften — Change history
 
-_4 events; doc_id `sf-20220617-1045`._
+_5 events; doc_id `sf-20220617-1045`._
+
+## 2027-01-01 — Content updated
+Lines: +17 -16.
+Subject: `update(forskrift): a-kriminformasjonsforskriften`
+Commit: `8c6a6b0`.
 
 ## 2026-12-22 — Content updated
 Lines: +8 -2.

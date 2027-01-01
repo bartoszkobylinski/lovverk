@@ -2,6 +2,16 @@
   "doc_id": "sf-19740401-0003",
   "events": [
     {
+      "commit": "fdea27e",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 25,
+      "lines_removed": 12,
+      "subject": "update(forskrift): forskrift-om-trafikktrygd",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "5d59a23",
       "date": "2026-12-17",
       "from_path": null,

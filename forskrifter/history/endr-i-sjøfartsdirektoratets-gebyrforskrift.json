@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261219-3294",
+  "events": [
+    {
+      "commit": "b838c0b",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 48,
+      "lines_removed": 0,
+      "subject": "add(forskrift): endr-i-sjøfartsdirektoratets-gebyrforskrift",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1,
+  "slug": "endr-i-sjøfartsdirektoratets-gebyrforskrift"
+}

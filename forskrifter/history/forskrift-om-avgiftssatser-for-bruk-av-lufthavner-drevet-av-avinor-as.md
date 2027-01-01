@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-avgiftssatser-for-bruk-av-lufthavner-drevet-av-avinor-as — Change history
 
-_5 events; doc_id `sf-20211119-3223`._
+_6 events; doc_id `sf-20211119-3223`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): forskrift-om-avgiftssatser-for-bruk-av-lufthavner-drevet-av-avinor-as`
+Commit: `e562da2`.
 
 ## 2026-12-17 — Content updated
 Lines: +3 -3.

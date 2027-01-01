@@ -2,6 +2,17 @@
   "doc_id": "sf-20091215-1540",
   "events": [
     {
+      "commit": "4589eef",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 7,
+      "path": "forskrifter/merverdiavgiftsforskriften.md",
+      "subject": "update(forskrift): merverdiavgiftsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "b36b917",
       "date": "2026-12-18",
       "from_path": null,

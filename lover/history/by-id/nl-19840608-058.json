@@ -2,6 +2,17 @@
   "doc_id": "nl-19840608-058",
   "events": [
     {
+      "commit": "78bf154",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 644,
+      "lines_removed": 504,
+      "path": "lover/konkursloven-kkl.md",
+      "subject": "update(lov): konkursloven-kkl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "295cc2c",
       "date": "2026-11-17",
       "from_path": null,

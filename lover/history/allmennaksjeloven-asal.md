@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # allmennaksjeloven-asal — Change history
 
-_7 events; doc_id `nl-19970613-045`._
+_8 events; doc_id `nl-19970613-045`._
+
+## 2027-01-01 — Content updated
+Lines: +20 -20.
+Subject: `update(lov): allmennaksjeloven-asal`
+Commit: `3c32642`.
 
 ## 2026-12-19 — Content updated
 Lines: +8 -4.

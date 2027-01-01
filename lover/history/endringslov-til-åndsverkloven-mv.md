@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # endringslov-til-åndsverkloven-mv — Change history
 
-_2 events; doc_id `nl-20261218-091`._
+_3 events; doc_id `nl-20261218-091`._
+
+## 2027-01-01 — Content updated
+Lines: +20 -30.
+Subject: `update(lov): endringslov-til-åndsverkloven-mv`
+Commit: `1a0459e`.
 
 ## 2026-12-24 — Content updated
 Lines: +19 -19.

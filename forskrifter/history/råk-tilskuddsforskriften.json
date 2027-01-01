@@ -2,6 +2,16 @@
   "doc_id": "sf-20090610-0636",
   "events": [
     {
+      "commit": "6c84487",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 34,
+      "lines_removed": 28,
+      "subject": "update(forskrift): råk-tilskuddsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

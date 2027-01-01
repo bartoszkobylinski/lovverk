@@ -2,6 +2,16 @@
   "doc_id": "sf-20130920-1097",
   "events": [
     {
+      "commit": "2ab46f9",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 57,
+      "lines_removed": 42,
+      "subject": "update(forskrift): politiregisterforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "09f7d17",
       "date": "2026-12-23",
       "from_path": null,

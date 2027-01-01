@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # avtaleloven-avtl — Change history
 
-_5 events; doc_id `nl-19180531-004`._
+_6 events; doc_id `nl-19180531-004`._
+
+## 2027-01-01 — Content updated
+Lines: +10 -10.
+Subject: `update(lov): avtaleloven-avtl`
+Commit: `9ec2ff3`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

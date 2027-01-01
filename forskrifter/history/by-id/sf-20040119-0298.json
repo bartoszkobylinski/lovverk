@@ -2,6 +2,17 @@
   "doc_id": "sf-20040119-0298",
   "events": [
     {
+      "commit": "cc7a434",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 94,
+      "lines_removed": 62,
+      "path": "forskrifter/førerkortforskriften.md",
+      "subject": "update(forskrift): førerkortforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a89da90",
       "date": "2026-12-23",
       "from_path": null,

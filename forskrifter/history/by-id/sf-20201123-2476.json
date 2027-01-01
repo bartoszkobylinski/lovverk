@@ -2,6 +2,17 @@
   "doc_id": "sf-20201123-2476",
   "events": [
     {
+      "commit": "da1c9a7",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 6,
+      "path": "forskrifter/forskrift-til-privatskolelova-kapittel-6a.md",
+      "subject": "update(forskrift): forskrift-til-privatskolelova-kapittel-6a",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a2fc3b7",
       "date": "2026-12-17",
       "from_path": null,

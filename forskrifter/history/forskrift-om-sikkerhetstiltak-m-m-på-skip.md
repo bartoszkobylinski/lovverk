@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-sikkerhetstiltak-m-m-på-skip — Change history
 
-_5 events; doc_id `sf-19870615-0507`._
+_6 events; doc_id `sf-19870615-0507`._
+
+## 2027-01-01 — Content updated
+Lines: +8 -14.
+Subject: `update(forskrift): forskrift-om-sikkerhetstiltak-m-m-på-skip`
+Commit: `9cdbf43`.
 
 ## 2026-12-17 — Content updated
 Lines: +7 -3.

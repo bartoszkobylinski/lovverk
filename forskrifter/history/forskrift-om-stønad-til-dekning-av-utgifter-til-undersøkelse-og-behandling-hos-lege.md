@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-hos-lege — Change history
 
-_8 events; doc_id `sf-20240626-1322`._
+_9 events; doc_id `sf-20240626-1322`._
+
+## 2027-01-01 — Content updated
+Lines: +31 -27.
+Subject: `update(forskrift): forskrift-om-stønad-til-dekning-av-utgifter-til-undersøkelse-og-behandling-hos-lege`
+Commit: `0a3ae47`.
 
 ## 2026-12-23 — Content updated
 Lines: +3 -3.

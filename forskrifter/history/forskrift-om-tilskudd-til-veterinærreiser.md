@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tilskudd-til-veterinærreiser — Change history
 
-_4 events; doc_id `sf-20150430-0426`._
+_5 events; doc_id `sf-20150430-0426`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-tilskudd-til-veterinærreiser`
+Commit: `06eea93`.
 
 ## 2026-11-05 — Content updated
 Lines: +3 -3.

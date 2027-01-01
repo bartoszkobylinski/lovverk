@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-håndtering-av-farlig-stoff — Change history
 
-_4 events; doc_id `sf-20090608-0602`._
+_5 events; doc_id `sf-20090608-0602`._
+
+## 2027-01-01 — Content updated
+Lines: +245 -174.
+Subject: `update(forskrift): forskrift-om-håndtering-av-farlig-stoff`
+Commit: `7f00699`.
 
 ## 2026-12-17 — Content updated
 Lines: +4 -4.

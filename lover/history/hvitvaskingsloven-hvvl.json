@@ -2,6 +2,16 @@
   "doc_id": "nl-20180601-023",
   "events": [
     {
+      "commit": "900c1e5",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 6,
+      "subject": "update(lov): hvitvaskingsloven-hvvl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "6d54e4a",
       "date": "2026-12-22",
       "from_path": null,

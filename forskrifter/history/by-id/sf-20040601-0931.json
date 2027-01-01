@@ -2,6 +2,17 @@
   "doc_id": "sf-20040601-0931",
   "events": [
     {
+      "commit": "2d92e12",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 89,
+      "lines_removed": 83,
+      "path": "forskrifter/forurensningsforskriften.md",
+      "subject": "update(forskrift): forurensningsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "ddfaeb9",
       "date": "2026-12-17",
       "from_path": null,

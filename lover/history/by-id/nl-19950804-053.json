@@ -2,6 +2,17 @@
   "doc_id": "nl-19950804-053",
   "events": [
     {
+      "commit": "7f1ef74",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 8,
+      "path": "lover/politiloven-politil.md",
+      "subject": "update(lov): politiloven-politil",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "f023a96",
       "date": "2026-12-19",
       "from_path": null,

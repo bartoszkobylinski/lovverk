@@ -2,6 +2,17 @@
   "doc_id": "nl-19821217-086",
   "events": [
     {
+      "commit": "89b7dbd",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "path": "lover/rettsgebyrloven.md",
+      "subject": "update(lov): rettsgebyrloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "9bf4092",
       "date": "2026-12-22",
       "from_path": null,

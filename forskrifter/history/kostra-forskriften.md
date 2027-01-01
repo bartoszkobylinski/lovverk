@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # kostra-forskriften — Change history
 
-_4 events; doc_id `sf-20191018-1412`._
+_5 events; doc_id `sf-20191018-1412`._
+
+## 2027-01-01 — Content updated
+Lines: +11 -9.
+Subject: `update(forskrift): kostra-forskriften`
+Commit: `3cec5e1`.
 
 ## 2026-10-29 — Content updated
 Lines: +4 -4.

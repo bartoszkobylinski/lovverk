@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # ers-forskriften — Change history
 
-_5 events; doc_id `sf-20091221-1743`._
+_6 events; doc_id `sf-20091221-1743`._
+
+## 2027-01-01 — Content updated
+Lines: +39 -21.
+Subject: `update(forskrift): ers-forskriften`
+Commit: `4abb47d`.
 
 ## 2026-12-10 — Content updated
 Lines: +4 -4.

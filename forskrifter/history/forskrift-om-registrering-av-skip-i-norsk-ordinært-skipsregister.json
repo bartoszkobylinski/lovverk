@@ -2,6 +2,16 @@
   "doc_id": "sf-19920730-0593",
   "events": [
     {
+      "commit": "1e1f876",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 26,
+      "lines_removed": 26,
+      "subject": "update(forskrift): forskrift-om-registrering-av-skip-i-norsk-ordinært-skipsregister",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

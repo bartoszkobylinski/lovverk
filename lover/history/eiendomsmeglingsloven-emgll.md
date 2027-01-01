@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # eiendomsmeglingsloven-emgll — Change history
 
-_5 events; doc_id `nl-20070629-073`._
+_6 events; doc_id `nl-20070629-073`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): eiendomsmeglingsloven-emgll`
+Commit: `3713dc9`.
 
 ## 2026-10-31 — Content updated
 Lines: +3 -3.

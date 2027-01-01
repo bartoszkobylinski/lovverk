@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-fosterhjem — Change history
 
-_7 events; doc_id `sf-20231013-1632`._
+_8 events; doc_id `sf-20231013-1632`._
+
+## 2027-01-01 — Content updated
+Lines: +29 -29.
+Subject: `update(forskrift): forskrift-om-fosterhjem`
+Commit: `e3ac06b`.
 
 ## 2026-12-01 — Content updated
 Lines: +20 -4.

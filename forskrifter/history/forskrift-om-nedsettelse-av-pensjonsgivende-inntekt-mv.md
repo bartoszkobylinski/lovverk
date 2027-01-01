@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-nedsettelse-av-pensjonsgivende-inntekt-mv — Change history
 
-_3 events; doc_id `sf-19971218-1408`._
+_4 events; doc_id `sf-19971218-1408`._
+
+## 2027-01-01 — Content updated
+Lines: +8 -9.
+Subject: `update(forskrift): forskrift-om-nedsettelse-av-pensjonsgivende-inntekt-mv`
+Commit: `f4f74a7`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

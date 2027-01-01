@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-norgespris — Change history
 
-_4 events; doc_id `sf-20250908-1790`._
+_5 events; doc_id `sf-20250908-1790`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): forskrift-om-norgespris`
+Commit: `def37c1`.
 
 ## 2026-12-18 — Content updated
 Lines: +6 -2.

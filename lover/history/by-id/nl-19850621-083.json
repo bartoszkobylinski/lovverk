@@ -2,6 +2,17 @@
   "doc_id": "nl-19850621-083",
   "events": [
     {
+      "commit": "0623b0c",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "path": "lover/selskapsloven-sel.md",
+      "subject": "update(lov): selskapsloven-sel",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "6d19b73",
       "date": "2026-11-17",
       "from_path": null,

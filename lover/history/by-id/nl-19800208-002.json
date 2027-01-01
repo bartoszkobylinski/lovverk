@@ -2,6 +2,17 @@
   "doc_id": "nl-19800208-002",
   "events": [
     {
+      "commit": "cea205f",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 19,
+      "lines_removed": 27,
+      "path": "lover/panteloven-pantel.md",
+      "subject": "update(lov): panteloven-pantel",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "50a5f53",
       "date": "2026-11-17",
       "from_path": null,

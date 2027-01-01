@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # naturskadeforsikringsforskriften — Change history
 
-_4 events; doc_id `sf-20240126-0111`._
+_5 events; doc_id `sf-20240126-0111`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): naturskadeforsikringsforskriften`
+Commit: `09bae78`.
 
 ## 2026-11-17 — Content updated
 Lines: +4 -2.

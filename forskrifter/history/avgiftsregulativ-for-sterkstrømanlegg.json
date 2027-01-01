@@ -2,6 +2,16 @@
   "doc_id": "sf-19871218-0991",
   "events": [
     {
+      "commit": "ca07c43",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 47,
+      "lines_removed": 47,
+      "subject": "update(forskrift): avgiftsregulativ-for-sterkstrømanlegg",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

@@ -2,6 +2,16 @@
   "doc_id": "sf-20100429-0611",
   "events": [
     {
+      "commit": "8d12ab0",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 17,
+      "lines_removed": 12,
+      "subject": "update(forskrift): styringsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "8778f07",
       "date": "2026-12-23",
       "from_path": null,

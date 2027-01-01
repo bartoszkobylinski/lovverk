@@ -2,6 +2,16 @@
   "doc_id": "sf-20261217-2973",
   "events": [
     {
+      "commit": "1c0b13d",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 10,
+      "subject": "update(forskrift): forskrift-om-endring-i-forskrift-om-omsetningsavgift-på-jordbruksvarer-og-om-overproduksjonsavgift-på-mjølk",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3e65d2a",
       "date": "2026-12-22",
       "from_path": null,

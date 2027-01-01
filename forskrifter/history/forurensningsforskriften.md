@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forurensningsforskriften — Change history
 
-_10 events; doc_id `sf-20040601-0931`._
+_11 events; doc_id `sf-20040601-0931`._
+
+## 2027-01-01 — Content updated
+Lines: +89 -83.
+Subject: `update(forskrift): forurensningsforskriften`
+Commit: `2d92e12`.
 
 ## 2026-12-17 — Content updated
 Lines: +6 -6.

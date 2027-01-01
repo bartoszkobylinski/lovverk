@@ -2,6 +2,17 @@
   "doc_id": "nl-19970613-045",
   "events": [
     {
+      "commit": "3c32642",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 20,
+      "lines_removed": 20,
+      "path": "lover/allmennaksjeloven-asal.md",
+      "subject": "update(lov): allmennaksjeloven-asal",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "967992e",
       "date": "2026-12-19",
       "from_path": null,

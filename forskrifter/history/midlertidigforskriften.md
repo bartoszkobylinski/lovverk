@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # midlertidigforskriften — Change history
 
-_2 events; doc_id `sf-20261130-2560`._
+_3 events; doc_id `sf-20261130-2560`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): midlertidigforskriften`
+Commit: `bede076`.
 
 ## 2026-12-24 — Content updated
 Lines: +6 -2.

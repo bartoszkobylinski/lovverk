@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-fartsskriververksteder — Change history
 
-_6 events; doc_id `sf-20180926-1467`._
+_7 events; doc_id `sf-20180926-1467`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-fartsskriververksteder`
+Commit: `a1eccd5`.
 
 ## 2026-09-26 — Content updated
 Lines: +3 -3.

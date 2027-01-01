@@ -2,6 +2,17 @@
   "doc_id": "sf-20111216-1398",
   "events": [
     {
+      "commit": "43bfed4",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-om-elsertifikater.md",
+      "subject": "update(forskrift): forskrift-om-elsertifikater",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "90739db",
       "date": "2026-12-03",
       "from_path": null,

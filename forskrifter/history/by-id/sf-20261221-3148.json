@@ -2,6 +2,17 @@
   "doc_id": "sf-20261221-3148",
   "events": [
     {
+      "commit": "dde3438",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 3,
+      "lines_removed": 3,
+      "path": "forskrifter/deltakerforskriften-2027.md",
+      "subject": "update(forskrift): deltakerforskriften-2027",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "884e2cd",
       "date": "2026-12-24",
       "from_path": null,

@@ -7,10 +7,20 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-aktivitetshjelpemidler-til-personer-over-26-år — Change history
 
-_2 events; doc_id `sf-20140625-0865`._
+_4 events; doc_id `sf-20140625-0865`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -6.
+Subject: `update(forskrift): forskrift-om-aktivitetshjelpemidler-til-personer-over-26-år`
+Commit: `98e45aa`.
+
+## 2026-04-29 — Content updated
+Lines: +2 -1.
+Subject: `migration: backfill eu_basis for 4523 documents`
+Commit: `3d499af`.
 
 ## 2026-04-27 — Filename renamed
-Renamed: `forskrifter/sf-20140625-0865.md` → `"forskrifter/forskrift-om-aktivitetshjelpemidler-til-personer-over-26-\303\245r.md"`.
+Renamed: `forskrifter/sf-20140625-0865.md` → `forskrifter/forskrift-om-aktivitetshjelpemidler-til-personer-over-26-år.md`.
 Lines: +2 -1.
 Subject: `migration: rename 4522 documents to slug-based filenames`
 Commit: `3dddeca`.

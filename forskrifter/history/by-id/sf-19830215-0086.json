@@ -2,6 +2,17 @@
   "doc_id": "sf-19830215-0086",
   "events": [
     {
+      "commit": "03efb36",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 9,
+      "lines_removed": 9,
+      "path": "forskrifter/rettsgebyrforskriften.md",
+      "subject": "update(forskrift): rettsgebyrforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "384d05b",
       "date": "2026-12-17",
       "from_path": null,

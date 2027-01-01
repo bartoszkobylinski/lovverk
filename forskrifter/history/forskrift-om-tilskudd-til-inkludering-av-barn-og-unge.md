@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tilskudd-til-inkludering-av-barn-og-unge — Change history
 
-_4 events; doc_id `sf-20211123-3261`._
+_5 events; doc_id `sf-20211123-3261`._
+
+## 2027-01-01 — Content updated
+Lines: +197 -225.
+Subject: `update(forskrift): forskrift-om-tilskudd-til-inkludering-av-barn-og-unge`
+Commit: `cabaf76`.
 
 ## 2026-10-25 — Content updated
 Lines: +51 -13.

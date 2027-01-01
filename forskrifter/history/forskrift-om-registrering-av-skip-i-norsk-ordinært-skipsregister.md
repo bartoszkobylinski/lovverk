@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-registrering-av-skip-i-norsk-ordinært-skipsregister — Change history
 
-_3 events; doc_id `sf-19920730-0593`._
+_4 events; doc_id `sf-19920730-0593`._
+
+## 2027-01-01 — Content updated
+Lines: +26 -26.
+Subject: `update(forskrift): forskrift-om-registrering-av-skip-i-norsk-ordinært-skipsregister`
+Commit: `1e1f876`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

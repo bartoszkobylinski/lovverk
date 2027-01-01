@@ -2,6 +2,17 @@
   "doc_id": "sf-20200622-1400",
   "events": [
     {
+      "commit": "5a05666",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 15,
+      "lines_removed": 15,
+      "path": "forskrifter/forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder.md",
+      "subject": "update(forskrift): forskrift-om-prisnedskriving-ved-salg-til-spesialmarkeder",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "d46c1ad",
       "date": "2026-12-18",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # sjøfartsdirektoratets-gebyrtariff — Change history
 
-_3 events; doc_id `sf-20091221-1738`._
+_4 events; doc_id `sf-20091221-1738`._
+
+## 2027-01-01 — Content updated
+Lines: +160 -160.
+Subject: `update(forskrift): sjøfartsdirektoratets-gebyrtariff`
+Commit: `74b7937`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

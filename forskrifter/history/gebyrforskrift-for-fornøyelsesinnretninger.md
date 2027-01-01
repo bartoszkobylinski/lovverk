@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # gebyrforskrift-for-fornøyelsesinnretninger — Change history
 
-_3 events; doc_id `sf-20170117-0041`._
+_4 events; doc_id `sf-20170117-0041`._
+
+## 2027-01-01 — Content updated
+Lines: +13 -13.
+Subject: `update(forskrift): gebyrforskrift-for-fornøyelsesinnretninger`
+Commit: `10e9084`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

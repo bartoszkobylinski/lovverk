@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-fulltidsstudiene-ved-norges-handelshøyskole-nhh — Change history
 
-_6 events; doc_id `sf-20240618-1108`._
+_7 events; doc_id `sf-20240618-1108`._
+
+## 2027-01-01 — Content updated
+Lines: +42 -36.
+Subject: `update(forskrift): forskrift-om-fulltidsstudiene-ved-norges-handelshøyskole-nhh`
+Commit: `e0b4cfa`.
 
 ## 2026-12-18 — Content updated
 Lines: +23 -5.

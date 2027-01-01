@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # domstolloven-dl — Change history
 
-_8 events; doc_id `nl-19150813-005`._
+_9 events; doc_id `nl-19150813-005`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): domstolloven-dl`
+Commit: `2dcce21`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-petroleumsregisteret — Change history
 
-_3 events; doc_id `sf-19970619-0618`._
+_4 events; doc_id `sf-19970619-0618`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-petroleumsregisteret`
+Commit: `61c895b`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

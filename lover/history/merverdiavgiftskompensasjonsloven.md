@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # merverdiavgiftskompensasjonsloven — Change history
 
-_4 events; doc_id `nl-20031212-108`._
+_5 events; doc_id `nl-20031212-108`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -19.
+Subject: `update(lov): merverdiavgiftskompensasjonsloven`
+Commit: `de1b8df`.
 
 ## 2026-12-22 — Content updated
 Lines: +4 -4.

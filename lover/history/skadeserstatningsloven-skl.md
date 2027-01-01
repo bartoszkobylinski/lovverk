@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # skadeserstatningsloven-skl — Change history
 
-_5 events; doc_id `nl-19690613-026`._
+_6 events; doc_id `nl-19690613-026`._
+
+## 2027-01-01 — Content updated
+Lines: +12 -8.
+Subject: `update(lov): skadeserstatningsloven-skl`
+Commit: `b3a16f3`.
 
 ## 2026-08-22 — Content updated
 Lines: +3 -3.

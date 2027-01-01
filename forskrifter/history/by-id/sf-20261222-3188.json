@@ -1,0 +1,17 @@
+{
+  "doc_id": "sf-20261222-3188",
+  "events": [
+    {
+      "commit": "abbfcf9",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-om-endring-i-forskrift-om-krav-til-co2-utslipp-mv-for-produsenter-av-person-og-varebiler-og-tunge-kjøretøy-2.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-forskrift-om-krav-til-co2-utslipp-mv-for-produsenter-av-person-og-varebiler-og-tunge-kjøretøy-2",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

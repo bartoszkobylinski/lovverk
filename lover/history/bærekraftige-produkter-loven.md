@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # bærekraftige-produkter-loven — Change history
 
-_4 events; doc_id `nl-20240625-069`._
+_5 events; doc_id `nl-20240625-069`._
+
+## 2027-01-01 — Content updated
+Lines: +19 -12.
+Subject: `update(lov): bærekraftige-produkter-loven`
+Commit: `f8b386b`.
 
 ## 2026-06-20 — Content updated
 Lines: +12 -2.

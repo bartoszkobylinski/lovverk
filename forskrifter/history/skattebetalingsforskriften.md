@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # skattebetalingsforskriften — Change history
 
-_6 events; doc_id `sf-20071221-1766`._
+_7 events; doc_id `sf-20071221-1766`._
+
+## 2027-01-01 — Content updated
+Lines: +123 -95.
+Subject: `update(forskrift): skattebetalingsforskriften`
+Commit: `780f6ff`.
 
 ## 2026-11-26 — Content updated
 Lines: +34 -14.

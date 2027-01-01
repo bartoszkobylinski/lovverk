@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-studium-og-eksamen-ved-høgskulen-på-vestlandet — Change history
 
-_5 events; doc_id `sf-20250612-1547`._
+_6 events; doc_id `sf-20250612-1547`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): forskrift-om-studium-og-eksamen-ved-høgskulen-på-vestlandet`
+Commit: `0b9aa33`.
 
 ## 2026-12-17 — Content updated
 Lines: +6 -2.

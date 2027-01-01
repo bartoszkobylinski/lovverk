@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # foretaksnavneloven-ftnavnl — Change history
 
-_5 events; doc_id `nl-19850621-079`._
+_6 events; doc_id `nl-19850621-079`._
+
+## 2027-01-01 — Content updated
+Lines: +8 -8.
+Subject: `update(lov): foretaksnavneloven-ftnavnl`
+Commit: `c11442f`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

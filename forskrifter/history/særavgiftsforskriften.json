@@ -2,6 +2,16 @@
   "doc_id": "sf-20261130-2613",
   "events": [
     {
+      "commit": "4ad7a79",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 266,
+      "lines_removed": 104,
+      "subject": "update(forskrift): særavgiftsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "e96676f",
       "date": "2026-12-24",
       "from_path": null,

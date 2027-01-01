@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # utrykningsforskriften — Change history
 
-_4 events; doc_id `sf-20090612-0637`._
+_5 events; doc_id `sf-20090612-0637`._
+
+## 2027-01-01 — Content updated
+Lines: +6 -4.
+Subject: `update(forskrift): utrykningsforskriften`
+Commit: `48eee00`.
 
 ## 2026-09-22 — Content updated
 Lines: +3 -3.

@@ -2,6 +2,16 @@
   "doc_id": "nl-19661216-009",
   "events": [
     {
+      "commit": "b23fa49",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 38,
+      "lines_removed": 27,
+      "subject": "update(lov): trygderettsloven-trrl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

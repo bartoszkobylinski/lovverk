@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-gebyrer-for-utstedelse-av-radiooperatørsertifikat-og-lisenser-til-skipsradio — Change history
 
-_3 events; doc_id `sf-20251210-2852`._
+_4 events; doc_id `sf-20251210-2852`._
+
+## 2027-01-01 — Content updated
+Lines: +14 -10.
+Subject: `update(forskrift): forskrift-om-gebyrer-for-utstedelse-av-radiooperatørsertifikat-og-lisenser-til-skipsradio`
+Commit: `8367752`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

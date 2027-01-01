@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-kjøre-og-hviletid-og-fartsskriver-for-vegtransport-i-eøs — Change history
 
-_7 events; doc_id `sf-20070702-0877`._
+_8 events; doc_id `sf-20070702-0877`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): forskrift-om-kjøre-og-hviletid-og-fartsskriver-for-vegtransport-i-eøs`
+Commit: `0574cc9`.
 
 ## 2026-10-29 — Content updated
 Lines: +5 -5.

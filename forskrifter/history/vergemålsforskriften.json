@@ -2,6 +2,16 @@
   "doc_id": "sf-20130215-0201",
   "events": [
     {
+      "commit": "184df3d",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 6,
+      "subject": "update(forskrift): vergemålsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

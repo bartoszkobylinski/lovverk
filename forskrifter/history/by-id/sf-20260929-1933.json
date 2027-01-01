@@ -1,0 +1,50 @@
+{
+  "doc_id": "sf-20260929-1933",
+  "events": [
+    {
+      "commit": "93412c6",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 8,
+      "lines_removed": 18,
+      "path": "forskrifter/forskrift-om-endring-i-bokføringsforskriften.md",
+      "subject": "update(forskrift): forskrift-om-endring-i-bokføringsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "a14bd68",
+      "date": "2026-10-06",
+      "from_path": null,
+      "lines_added": 4,
+      "lines_removed": 4,
+      "path": "forskrifter/forskrift-om-endring-i-bokføringsforskriften.md",
+      "subject": "update(forskrift): forskrift-om-endring-i-bokføringsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "fb4b52a",
+      "date": "2026-10-02",
+      "from_path": null,
+      "lines_added": 5,
+      "lines_removed": 5,
+      "path": "forskrifter/forskrift-om-endring-i-bokføringsforskriften.md",
+      "subject": "update(forskrift): forskrift-om-endring-i-bokføringsforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "4e9b2c7",
+      "date": "2026-10-01",
+      "from_path": null,
+      "lines_added": 77,
+      "lines_removed": 0,
+      "path": "forskrifter/forskrift-om-endring-i-bokføringsforskriften.md",
+      "subject": "add(forskrift): forskrift-om-endring-i-bokføringsforskriften",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

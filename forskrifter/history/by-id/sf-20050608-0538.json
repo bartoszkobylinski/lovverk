@@ -2,6 +2,17 @@
   "doc_id": "sf-20050608-0538",
   "events": [
     {
+      "commit": "b32a483",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 10,
+      "lines_removed": 10,
+      "path": "forskrifter/alkoholforskriften.md",
+      "subject": "update(forskrift): alkoholforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "8ace32d",
       "date": "2026-12-17",
       "from_path": null,

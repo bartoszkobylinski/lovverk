@@ -2,6 +2,17 @@
   "doc_id": "nl-19890616-069",
   "events": [
     {
+      "commit": "5bab65b",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 29,
+      "lines_removed": 29,
+      "path": "lover/forsikringsavtaleloven-fal.md",
+      "subject": "update(lov): forsikringsavtaleloven-fal",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "a66f9ea",
       "date": "2026-11-17",
       "from_path": null,

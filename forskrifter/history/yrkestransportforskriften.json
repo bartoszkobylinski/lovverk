@@ -2,6 +2,16 @@
   "doc_id": "sf-20030326-0401",
   "events": [
     {
+      "commit": "6972efb",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 12,
+      "lines_removed": 12,
+      "subject": "update(forskrift): yrkestransportforskriften",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "3d499af",
       "date": "2026-04-29",
       "from_path": null,

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # finnmarksloven — Change history
 
-_7 events; doc_id `nl-20050617-085`._
+_8 events; doc_id `nl-20050617-085`._
+
+## 2027-01-01 — Content updated
+Lines: +13 -13.
+Subject: `update(lov): finnmarksloven`
+Commit: `a1f0c8b`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

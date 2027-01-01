@@ -2,6 +2,16 @@
   "doc_id": "nl-20080515-035",
   "events": [
     {
+      "commit": "360f70c",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 165,
+      "lines_removed": 40,
+      "subject": "update(lov): utlendingsloven-utlendl",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "13627a1",
       "date": "2026-12-22",
       "from_path": null,

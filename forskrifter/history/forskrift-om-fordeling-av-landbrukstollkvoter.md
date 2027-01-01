@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-fordeling-av-landbrukstollkvoter — Change history
 
-_5 events; doc_id `sf-20081010-1132`._
+_6 events; doc_id `sf-20081010-1132`._
+
+## 2027-01-01 — Content updated
+Lines: +94 -94.
+Subject: `update(forskrift): forskrift-om-fordeling-av-landbrukstollkvoter`
+Commit: `e60e297`.
 
 ## 2026-11-01 — Content updated
 Lines: +38 -25.

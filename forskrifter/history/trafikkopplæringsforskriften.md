@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # trafikkopplæringsforskriften — Change history
 
-_6 events; doc_id `sf-20041001-1339`._
+_7 events; doc_id `sf-20041001-1339`._
+
+## 2027-01-01 — Content updated
+Lines: +11 -11.
+Subject: `update(forskrift): trafikkopplæringsforskriften`
+Commit: `f1d7f0b`.
 
 ## 2026-09-22 — Content updated
 Lines: +5 -5.

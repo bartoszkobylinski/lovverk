@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # lov-om-bankenes-sikringsfond — Change history
 
-_7 events; doc_id `nl-20180323-003`._
+_8 events; doc_id `nl-20180323-003`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(lov): lov-om-bankenes-sikringsfond`
+Commit: `58fc64f`.
 
 ## 2026-11-17 — Content updated
 Lines: +3 -3.

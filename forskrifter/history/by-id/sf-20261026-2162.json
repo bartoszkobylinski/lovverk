@@ -1,0 +1,39 @@
+{
+  "doc_id": "sf-20261026-2162",
+  "events": [
+    {
+      "commit": "ab6e4e1",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 7,
+      "lines_removed": 7,
+      "path": "forskrifter/fagskoleforskriften-2026.md",
+      "subject": "update(forskrift): fagskoleforskriften-2026",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "7c83b25",
+      "date": "2026-11-05",
+      "from_path": null,
+      "lines_added": 6,
+      "lines_removed": 2,
+      "path": "forskrifter/fagskoleforskriften-2026.md",
+      "subject": "update(forskrift): fagskoleforskriften-2026",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
+      "commit": "b480de8",
+      "date": "2026-10-30",
+      "from_path": null,
+      "lines_added": 606,
+      "lines_removed": 0,
+      "path": "forskrifter/fagskoleforskriften-2026.md",
+      "subject": "add(forskrift): fagskoleforskriften-2026",
+      "to_path": null,
+      "type": "added"
+    }
+  ],
+  "schema_version": 1
+}

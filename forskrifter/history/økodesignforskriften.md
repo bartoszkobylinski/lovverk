@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # økodesignforskriften — Change history
 
-_5 events; doc_id `sf-20110223-0190`._
+_6 events; doc_id `sf-20110223-0190`._
+
+## 2027-01-01 — Content updated
+Lines: +22 -9.
+Subject: `update(forskrift): økodesignforskriften`
+Commit: `1c6df0d`.
 
 ## 2026-12-17 — Content updated
 Lines: +6 -6.

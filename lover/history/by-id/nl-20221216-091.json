@@ -2,6 +2,17 @@
   "doc_id": "nl-20221216-091",
   "events": [
     {
+      "commit": "f0cd989",
+      "date": "2027-01-01",
+      "from_path": null,
+      "lines_added": 39,
+      "lines_removed": 9,
+      "path": "lover/låneformidlingsloven.md",
+      "subject": "update(lov): låneformidlingsloven",
+      "to_path": null,
+      "type": "updated"
+    },
+    {
       "commit": "6dc70c5",
       "date": "2026-12-22",
       "from_path": null,

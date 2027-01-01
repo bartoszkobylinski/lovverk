@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-godkjenning-for-utdanningsstøtte-i-norge — Change history
 
-_4 events; doc_id `sf-20200327-0562`._
+_5 events; doc_id `sf-20200327-0562`._
+
+## 2027-01-01 — Content updated
+Lines: +8 -6.
+Subject: `update(forskrift): forskrift-om-godkjenning-for-utdanningsstøtte-i-norge`
+Commit: `1b5f598`.
 
 ## 2026-12-18 — Content updated
 Lines: +5 -3.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-gebyr-for-tinglysing-mv — Change history
 
-_3 events; doc_id `sf-20131218-1634`._
+_4 events; doc_id `sf-20131218-1634`._
+
+## 2027-01-01 — Content updated
+Lines: +16 -14.
+Subject: `update(forskrift): forskrift-om-gebyr-for-tinglysing-mv`
+Commit: `baca427`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-tilskot-til-avløysing-ved-sjukdom-og-fødsel-mv — Change history
 
-_3 events; doc_id `sf-20141219-1821`._
+_4 events; doc_id `sf-20141219-1821`._
+
+## 2027-01-01 — Content updated
+Lines: +17 -9.
+Subject: `update(forskrift): forskrift-om-tilskot-til-avløysing-ved-sjukdom-og-fødsel-mv`
+Commit: `7ff2d9e`.
 
 ## 2026-04-29 — Content updated
 Lines: +2 -1.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # likestillings-og-diskrimineringsloven-ldl — Change history
 
-_5 events; doc_id `nl-20170616-051`._
+_6 events; doc_id `nl-20170616-051`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -9.
+Subject: `update(lov): likestillings-og-diskrimineringsloven-ldl`
+Commit: `06b5815`.
 
 ## 2026-12-19 — Content updated
 Lines: +4 -4.

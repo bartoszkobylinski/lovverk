@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # brann-og-eksplosjonsvernloven — Change history
 
-_4 events; doc_id `nl-20020614-020`._
+_5 events; doc_id `nl-20020614-020`._
+
+## 2027-01-01 — Content updated
+Lines: +3 -3.
+Subject: `update(lov): brann-og-eksplosjonsvernloven`
+Commit: `1704b2d`.
 
 ## 2026-09-09 — Content updated
 Lines: +2 -2.

@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode — Change history
 
-_4 events; doc_id `sf-20200622-1397`._
+_5 events; doc_id `sf-20200622-1397`._
+
+## 2027-01-01 — Content updated
+Lines: +7 -7.
+Subject: `update(forskrift): forskrift-om-kompensasjon-for-frivillig-redusert-verpeperiode`
+Commit: `5bfa2b5`.
 
 ## 2026-12-18 — Content updated
 Lines: +4 -4.

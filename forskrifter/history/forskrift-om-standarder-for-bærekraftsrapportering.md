@@ -7,7 +7,12 @@ source_license: "NLOD 2.0"
 
 # forskrift-om-standarder-for-bærekraftsrapportering — Change history
 
-_4 events; doc_id `sf-20241220-3325`._
+_5 events; doc_id `sf-20241220-3325`._
+
+## 2027-01-01 — Content updated
+Lines: +5 -5.
+Subject: `update(forskrift): forskrift-om-standarder-for-bærekraftsrapportering`
+Commit: `9b4214e`.
 
 ## 2026-12-23 — Content updated
 Lines: +4 -2.
