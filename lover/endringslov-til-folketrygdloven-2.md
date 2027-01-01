@@ -11,11 +11,11 @@ ministry:
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "d59763cde3508bd0dab89720fd3263263902df040d2e6b6b994b8b6bedce3ff7"
+xml_hash: "527144dbe534f0740a054a5a5360cb3dfdf4f3407f71ddee79ab643f71c724f6"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-01T12:17:33.824154+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -30,9 +30,7 @@ Endringer i følgende lov:
 
 I [lov 28. februar 1997 nr. 19 om folketrygd kapittel 13](lov/1997-02-28-19/kap13) gjøres følgende endringer:
 
-[§ 13-3 andre ledd](lov/1997-02-28-19/§13-3/ledd/2) skal lyde:
-
-Som arbeidsulykke regnes en plutselig ytre hending som medlemmet har vært utsatt for i arbeidet. Som arbeidsulykke regnes også en konkret tidsbegrenset hending som medfører en påkjenning eller belastning, når denne er utslag av en risiko ved arbeidet eller arbeidsstedet som ikke er helt bagatellmessig.
+[§ 13-3 andre ledd](lov/1997-02-28-19/§13-3/ledd/2) skal lyde: – – –
 
 [§ 13-4 andre ledd](lov/1997-02-28-19/§13-4/ledd/2) skal lyde:
 
