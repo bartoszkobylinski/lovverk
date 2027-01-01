@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Finansdepartementet"
 date_in_force: "2016-10-03"
-last_change_in_force: "2025-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2021-07-01"
-xml_hash: "d069b2a26c5d3db889fb25418e991689ac53dfff05badf86bf840d55056fc6d5"
+xml_hash: "b81c44cc6e03adebd0f8c9085517b2f5dcc9fcbd07cf4fa5be07f63110df3955"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-19T09:56:10.304198+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32010R1093"
@@ -28,9 +28,9 @@ eu_basis:
 
 ## § 1. EØS-regler om Den europeiske banktilsynsmyndighet
 
-[EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 31g (forordning [(EU) nr. 1093/2010](eu/32010r1093)) om opprettelse av en europeisk tilsynsmyndighet (Den europeiske banktilsynsmyndighet) som endret ved forordning [(EU) nr. 1022/2013](eu/32013r1022) og forordning [(EU) nr. 2023/1114](eu/32023r1114), gjelder som lov med de tilpasninger som følger av [vedlegg IX](avtale/avt-1992-05-02-1-v9), [protokoll 1](avtale/avt-1992-05-02-1-p1) til avtalen og avtalen for øvrig.
+[EØS-avtalen vedlegg IX](avtale/avt-1992-05-02-1-v9) nr. 31g (forordning [(EU) nr. 1093/2010](eu/32010r1093)) om opprettelse av en europeisk tilsynsmyndighet (Den europeiske banktilsynsmyndighet) som endret ved forordning [(EU) nr. 1022/2013](eu/32013r1022) og forordning [(EU) 2019/2033](eu/32019r2033), gjelder som lov med de tilpasninger som følger av vedlegg IX, protokoll 1 til avtalen og avtalen for øvrig.
 
-> Endret ved lov [27 mai 2025 nr. 20](lov/2025-05-27-20) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 867](forskrift/2025-05-27-867)). **Endres** ved lov [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
+> Endret ved lover [27 mai 2025 nr. 20](lov/2025-05-27-20) (i kraft 1 juli 2025 iflg. [res. 27 mai 2025 nr. 867](forskrift/2025-05-27-867)), [6 feb 2026 nr. 3](lov/2026-02-06-3) (i kraft 1 jan 2027 iflg. [res. 27 nov 2026 nr. 2561](forskrift/2026-11-27-2561)).
 
 ## § 2. EØS-regler om Den europeiske tilsynsmyndighet for forsikring og tjenestepensjoner
 
