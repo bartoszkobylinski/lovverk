@@ -4,18 +4,18 @@ slug: "deltakerforskriften-2027"
 type: "forskrift"
 ref_id: "forskrift/2026-12-21-3148"
 title: "Forskrift om adgang til å delta i kystfartøygruppens fiske og enkelte andre fiskerier i 2027 (deltakerforskriften)"
-short_title: "Deltakerforskriften 2027"
+short_title: "Deltakerforskriften"
 language: "nb"
 ministry:
   - "Nærings- og fiskeridepartementet"
 date_in_force: "2027-01-01"
 last_change_in_force: null
 last_updated: null
-xml_hash: "01977073acaacbd3df26cd97b058532a56a4e8a49618f660133f3c4f22bcbec1"
+xml_hash: "e9d8a2e684d0ad15eac91cd7e9e35135759e838cb68476cde38ca83776f64d46"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-12-24T11:14:16.944431+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
