@@ -9,13 +9,13 @@ language: "no"
 ministry:
   - "Samferdselsdepartementet"
 date_in_force: "2005-01-01"
-last_change_in_force: "2026-06-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2017-03-13"
-xml_hash: "0f6d6887f4bfec8887f57a952ca28628e953f04d297040f14ff74b7bf949b768"
+xml_hash: "3978c4b6751313b32111ceb0836b50cc47a077ba482a12122636527d34e360b9"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-sentrale-forskrifter"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-09-22T09:14:53.774912+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis: []
 ---
@@ -74,17 +74,17 @@ Unntatt fra kravet om trafikalt grunnkurs før øvingskjøring er:
 3. personer som har eller har hatt førerett som anerkjennes for innbytte i Norge etter [førerkortforskriften kapittel 10](forskrift/2004-01-19-298/kap10). Fritaket fra trafikalt grunnkurs gjelder selv om vedkommende ikke oppfyller alderskravet i [førerkortforskriftens kapittel 8](forskrift/2004-01-19-298/kap8), [9](forskrift/2004-01-19-298/kap9) eller [10](forskrift/2004-01-19-298/kap10), jf. [kapittel 3](forskrift/2004-01-19-298/kap3).
 4. personer som er under utredning for mulig dispensasjon fra helsekravene i førerkortforskriftens vedlegg 1. Unntaket er begrenset til nødvendig kjøring i forbindelse med utredningen.
 
-Bevis for fullført trafikalt grunnkurs, eventuelt med unntak som nevnt ovenfor vedrørende mørkekjøring, medbringes under øvingskjøring. Dersom man er unntatt fra kravet til trafikalt grunnkurs før øvingskjøring etter tredje ledd bokstav a) eller c) må dokumentasjon som bekrefter førerett medbringes under øvingskjøring. Dersom det utenlandske førerkortet er innlevert må dokumentasjon fra Statens vegvesen for retten til øvingskjøring medbringes. Akseptabel legitimasjon med bilde skal alltid medbringes under øvingskjøring.
+Bevis for fullført trafikalt grunnkurs, eventuelt med unntak som nevnt ovenfor vedrørende mørkekjøring, medbringes under øvingskjøring. Dersom man er unntatt fra kravet til trafikalt grunnkurs før øvingskjøring etter tredje ledd bokstav a) eller c) må dokumentasjon som bekrefter førerett medbringes under øvingskjøring. Dersom det utenlandske førerkortet er innlevert, må dokumentasjon fra Statens vegvesen for retten til øvingskjøring medbringes. Akseptabel legitimasjon, jf. førerkortforskriften § 2-4, skal alltid medbringes under øvingskjøring.
 
 For øvingskjøring i klassene C1, C1E, C, CE, D1, D1E, D og DE kreves det at eleven har førerett i klasse B. Militært personell kan øvingskjøre fra fylte 18 år. Kravet om førerett i klasse B gjelder ikke for elever i det offentlige skoleverk som gjennomgår opplæring i yrkessjåførfaget, jf. [yrkessjåførforskriften 16. april 2008 nr. 362](forskrift/2008-04-16-362), forutsatt at eleven har gjennomført trafikalt grunnkurs. Disse elevene kan også starte supplerende øvingskjøring ved godkjent trafikkskole.
 
 Person som har sperrefrist for erverv av førerett, jf. [vegtrafikkloven § 24a](lov/1965-06-18-4/§24a), eller har tapt føreretten eller fått den tilbakekalt, eller har fått førerkortet beslaglagt, jf. [vegtrafikkloven § 33](lov/1965-06-18-4/§33) og [§ 34](lov/1965-06-18-4/§34), må ikke øvingskjøre med førerkortpliktig kjøretøy i denne perioden uten politiets samtykke. For sperrefrist etter [vegtrafikkloven § 24a](lov/1965-06-18-4/§24a) første ledd gjelder dette bare vedkommende klasse.
 
-Person som har tapt føreretten kan, etter at tapsperioden er over, øvingskjøre uten trafikalt grunnkurs. Vedkommende må ha med seg dokumentasjon fra Statens vegvesen eller annen myndighet som viser at vedkommende har rett til å øvingskjøre uten trafikalt grunnkurs, samt akseptabel legitimasjon med bilde. Tilsvarende gjelder for tilbakekalt førerett og inndratt førerkort.
+Person som har tapt føreretten kan, etter at tapsperioden er over, øvingskjøre uten trafikalt grunnkurs. Vedkommende må ha med seg dokumentasjon fra Statens vegvesen eller annen myndighet som viser at vedkommende har rett til å øvingskjøre uten trafikalt grunnkurs, samt akseptabel legitimasjon, jf. førerkortforskriften § 2-4. Tilsvarende gjelder for tilbakekalt førerett og inndratt førerkort.
 
 Person som har kjøreforbud for førerkortfritt kjøretøy, må ikke øvingskjøre med slikt kjøretøy eller med førerkortpliktig kjøretøy i denne perioden, uten politiets samtykke.
 
-> Endret ved forskrifter [31 mars 2006 nr. 395](forskrift/2006-03-31-395), [19 des 2008 nr. 1488](forskrift/2008-12-19-1488) (i kraft 1 jan 2009), [29 mai 2009 nr. 593](forskrift/2009-05-29-593) (i kraft 1 juli 2009), [15 des 2009 nr. 1541](forskrift/2009-12-15-1541) (i kraft 1 jan 2010), [25 juni 2012 nr. 642](forskrift/2012-06-25-642) (i kraft 1 juli 2012), [20 des 2012 nr. 1413](forskrift/2012-12-20-1413) (i kraft 19 jan 2013), [11 jan 2013 nr. 27](forskrift/2013-01-11-27) (i kraft 19 jan 2013), [12 mars 2013 nr. 272](forskrift/2013-03-12-272) (i kraft 16 mars 2013), [17 des 2013 nr. 1580](forskrift/2013-12-17-1580) (i kraft 1 jan 2014), [16 aug 2018 nr. 1245](forskrift/2018-08-16-1245) (i kraft 1 sep 2018), [20 juni 2024 nr. 1186](forskrift/2024-06-20-1186), [3 mars 2025 nr. 335](forskrift/2025-03-03-335) (i kraft 15 mars 2025), [15 april 2026 nr. 596](forskrift/2026-04-15-596) (i kraft 1 juni 2026). **Endres** ved forskrift [16 sep 2026 nr. 1832](forskrift/2026-09-16-1832) (i kraft 1 jan 2027).
+> Endret ved forskrifter [31 mars 2006 nr. 395](forskrift/2006-03-31-395), [19 des 2008 nr. 1488](forskrift/2008-12-19-1488) (i kraft 1 jan 2009), [29 mai 2009 nr. 593](forskrift/2009-05-29-593) (i kraft 1 juli 2009), [15 des 2009 nr. 1541](forskrift/2009-12-15-1541) (i kraft 1 jan 2010), [25 juni 2012 nr. 642](forskrift/2012-06-25-642) (i kraft 1 juli 2012), [20 des 2012 nr. 1413](forskrift/2012-12-20-1413) (i kraft 19 jan 2013), [11 jan 2013 nr. 27](forskrift/2013-01-11-27) (i kraft 19 jan 2013), [12 mars 2013 nr. 272](forskrift/2013-03-12-272) (i kraft 16 mars 2013), [17 des 2013 nr. 1580](forskrift/2013-12-17-1580) (i kraft 1 jan 2014), [16 aug 2018 nr. 1245](forskrift/2018-08-16-1245) (i kraft 1 sep 2018), [20 juni 2024 nr. 1186](forskrift/2024-06-20-1186), [3 mars 2025 nr. 335](forskrift/2025-03-03-335) (i kraft 15 mars 2025), [15 april 2026 nr. 596](forskrift/2026-04-15-596) (i kraft 1 juni 2026), [16 sep 2026 nr. 1832](forskrift/2026-09-16-1832) (i kraft 1 jan 2027).
 
 ### § 2-2. Øvingskjøring på veg eller andre områder som ikke er avsperret
 
@@ -249,7 +249,7 @@ Det er ikke krav om godkjent lærevogn i klasse AM 146, men opplæringen skal sk
 
 Ved opplæring i klasse AM 147 kan kravet om godkjent lærevogn i [§ 4-2](forskrift/2004-10-01-1339/§4-2) første ledd fravikes dersom mangel på opplæringstilbud gjør det nødvendig. Kjøretøyet må likevel være en tre- eller firehjuls moped.
 
-Det er ikke krav om godkjent lærevogn i klasse S. Eleven kan bruke egen beltemotorsykkel. Dersom læreren og eleven sitter på samme beltemotorsykkel, skal den være utstyrt med bøyle eller håndtak, jf. kjøretøyforskriften 4. oktober 1994 nr. 918 § 18-8, og dødmannsknapp som kan benyttes av læreren. Alternativt til dødmannsknapp kan det benyttes toveis kommunikasjonsutstyr. I klasse S kan det brukes beltemotorsykkel klasse 2 selv om eleven kun kan få førerett begrenset til beltemotorsykkel klasse 1. Ved øving med opplastet slede i trinn 3 og 4 i klasse S må sleden ha aktuell totalvekt på minimum 150 kg.
+Det er ikke krav om godkjent lærevogn i klasse S. Eleven kan bruke egen beltemotorsykkel. Dersom læreren og eleven sitter på samme beltemotorsykkel, skal den være utstyrt med bøyle eller håndtak, jf. [kjøretøyforskriften 4. oktober 1994 nr. 918 § 18-8](forskrift/1994-10-04-918/§18-8), og dødmannsknapp som kan benyttes av læreren. Alternativt til dødmannsknapp kan det benyttes toveis kommunikasjonsutstyr. I klasse S kan det brukes beltemotorsykkel klasse 2 selv om eleven kun kan få førerett begrenset til beltemotorsykkel klasse 1. Ved øving med opplastet slede i trinn 3 og 4 i klasse S må sleden ha aktuell totalvekt på minimum 150 kg.
 
 Ved undervisning på sikkerhetskurs klasse T kode 141 og klasse T kode 148 er det ikke krav om godkjent lærevogn. Kjøretøyet må likevel være traktor med konstruktiv hastighet 50 km/t, ha tillatt totalvekt minst 7000 kg og være registrert for to personer.
 
@@ -3090,7 +3090,7 @@ Dersom praktisk prøve ikke er bestått innen tre år etter at teoretisk prøve 
 
 Praktisk prøve kan avlegges når kandidaten tilfredsstiller kravene til alder, vandel, obligatorisk opplæring, helse og syn som er fastsatt for den aktuelle førerkortklassen jf. [førerkortforskriften kapittel 3](forskrift/2004-01-19-298/kap3), [5](forskrift/2004-01-19-298/kap5) og [12](forskrift/2004-01-19-298/kap12). I klassene AM og S kan teoretisk førerprøve avlegges når kravene er tilfredsstilt.
 
-Før førerprøven kan avlegges skal kandidaten fremvise akseptabel legitimasjon.
+Før førerprøven kan avlegges skal kandidaten fremvise akseptabel legitimasjon, jf. førerkortforskriften § 2-4.
 
 Ved førerprøve i førerkortklasser der det ikke kreves helseattest, skal kandidatens syn testes ved at kjennemerke må kunne leses på 20 meters avstand. Dette kreves ikke når det er et krav om at kandidaten fremlegger gyldig synsattest eller utfylt synsdel fra helseattest for førerett. Dokumentasjonen må ikke være eldre enn 3 måneder, jf. [førerkortforskriften vedlegg 1 § 4](forskrift/2004-01-19-298/§4).
 
@@ -3108,7 +3108,7 @@ Personer som har gjennomført opplæring i modul 1 i grunnutdanningen etter [yrk
 
 Personer som har gjennomført opplæring i modul 1 i grunnutdanningen etter [yrkessjåførforskriften](forskrift/2008-04-16-362) og har bestått førerprøve i klasse B, kan avlegge teoretisk prøve i klasse D fra fylte 20 år og 6 måneder. Opplæringen i modul 1 må fremgå av Trafikkskole-, sensor og kursarrangørregisteret (TSK-registeret). Praktisk prøve kan avlegges fra fylte 21 år. Øvrige vilkår for å avlegge førerprøven må være oppfylt for den aktuelle førerkortklassen.
 
-> Endret ved forskrifter [31 mars 2006 nr. 395](forskrift/2006-03-31-395) (i kraft 1 juli 2006), [9 mars 2009 nr. 270](forskrift/2009-03-09-270), [29 mai 2009 nr. 593](forskrift/2009-05-29-593) (i kraft 1 juli 2009), [20 des 2012 nr. 1413](forskrift/2012-12-20-1413) (i kraft 19 jan 2013), [19 mars 2015 nr. 270](forskrift/2015-03-19-270) (i kraft 23 mars 2015), [14 april 2016 nr. 376](forskrift/2016-04-14-376), [7 mars 2017 nr. 288](forskrift/2017-03-07-288), [16 aug 2018 nr. 1245](forskrift/2018-08-16-1245) (i kraft 1 sep 2018), [6 des 2019 nr. 1654](forskrift/2019-12-06-1654), [19 des 2019 nr. 2054](forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [20 juni 2024 nr. 1186](forskrift/2024-06-20-1186), [3 mars 2025 nr. 335](forskrift/2025-03-03-335) (i kraft 15 mars 2025), [15 april 2026 nr. 596](forskrift/2026-04-15-596) (i kraft 1 juni 2026). **Endres** ved forskrift [16 sep 2026 nr. 1832](forskrift/2026-09-16-1832) (i kraft 1 jan 2027).
+> Endret ved forskrifter [31 mars 2006 nr. 395](forskrift/2006-03-31-395) (i kraft 1 juli 2006), [9 mars 2009 nr. 270](forskrift/2009-03-09-270), [29 mai 2009 nr. 593](forskrift/2009-05-29-593) (i kraft 1 juli 2009), [20 des 2012 nr. 1413](forskrift/2012-12-20-1413) (i kraft 19 jan 2013), [19 mars 2015 nr. 270](forskrift/2015-03-19-270) (i kraft 23 mars 2015), [14 april 2016 nr. 376](forskrift/2016-04-14-376), [7 mars 2017 nr. 288](forskrift/2017-03-07-288), [16 aug 2018 nr. 1245](forskrift/2018-08-16-1245) (i kraft 1 sep 2018), [6 des 2019 nr. 1654](forskrift/2019-12-06-1654), [19 des 2019 nr. 2054](forskrift/2019-12-19-2054) (i kraft 1 jan 2020), [20 juni 2024 nr. 1186](forskrift/2024-06-20-1186), [3 mars 2025 nr. 335](forskrift/2025-03-03-335) (i kraft 15 mars 2025), [15 april 2026 nr. 596](forskrift/2026-04-15-596) (i kraft 1 juni 2026), [16 sep 2026 nr. 1832](forskrift/2026-09-16-1832) (i kraft 1 jan 2027).
 
 ### § 29-3. Søknad om førerkort, utstedelse og utvidelse
 
@@ -3503,11 +3503,11 @@ Kjørevurdering ved synsfunksjon etter [førerkortforskriften vedlegg 1 § 9](fo
 
 Kjørevurdering ved stabil førlighetssvekkelse etter [førerkortforskriften vedlegg 1 § 41](forskrift/2004-01-19-298/§41) kan avlegges når det foreligger gyldig helseattest, eller kandidaten har fått godkjent nytt kjøretøy og førlighetssvekkelsen er dokumentert.
 
-Før kjørevurderingen eller ny førerprøve kan avlegges skal kandidaten fremvise akseptabel legitimasjon.
+Før kjørevurderingen eller ny førerprøve kan avlegges skal kandidaten fremvise akseptabel legitimasjon, jf. førerkortforskriften § 2-4.
 
 Før kombinert prøve eller ny førerprøve etter pålegg fra politiet kan avlegges, betales gebyr i henhold til [førerkortforskriften § 14-2](forskrift/2004-01-19-298/§14-2). Kjørevurdering er gebyrfri.
 
-> Tilføyd ved forskrift [20 juni 2024 nr. 1186](forskrift/2024-06-20-1186). **Endres** ved forskrift [16 sep 2026 nr. 1832](forskrift/2026-09-16-1832) (i kraft 1 jan 2027).
+> Tilføyd ved forskrift [20 juni 2024 nr. 1186](forskrift/2024-06-20-1186), endret ved forskrift [16 sep 2026 nr. 1832](forskrift/2026-09-16-1832) (i kraft 1 jan 2027).
 
 ### § 30A-3. Bestilling av time til kjørevurdering
 
