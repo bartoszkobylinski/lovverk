@@ -9,13 +9,13 @@ language: "nb"
 ministry:
   - "Justis- og beredskapsdepartementet"
 date_in_force: "1994-10-01"
-last_change_in_force: "2026-07-01"
+last_change_in_force: "2027-01-01"
 last_updated: "2023-04-25"
-xml_hash: "0b97865a80aa6215a7fcc0dfec042bc0452262043987de6e28ad115df4d64e64"
+xml_hash: "01979e49c8ad4c60c95dd1044e239057f852690445a97709c69934bd0f37c696"
 source_provider: "Lovdata"
 source_dataset: "gjeldende-lover"
 source_license: "NLOD 2.0"
-retrieved_at: "2026-11-17T18:36:58.934886+00:00"
+retrieved_at: "2027-01-01T12:16:10.909042+00:00"
 status: "current"
 eu_basis:
   - "32009R0392"
@@ -270,7 +270,7 @@ Den som har fått underretning etter [§ 16](lov/1994-06-24-39/§16) tredje elle
 
 Vedkommende forvaltningsorgan kan bestemme at mulig søksmål må reises innen 3 uker fra det tidspunkt da melding om fristfastsettingen kom fram til vedkommende part. Ved oversittelse av fristen kan retten likevel tillate søksmålet fremmet dersom særlige grunner taler for det og det ikke foreligger forhold som er til hinder for å ta en klage til følge, jf paragrafen her fjerde ledd.
 
-> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### II. Rettighetsregistrering
 
@@ -322,15 +322,15 @@ Bestemmelsene i [§ 23](lov/1994-06-24-39/§23) får ikke anvendelse på overdra
 
 > Endret ved lov [20 des 2023 nr. 115](lov/2023-12-20-115) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2168](forskrift/2023-12-20-2168)).
 
-### § 25. Rettsvern i konkurs
+### § 25. Rettsvern ved konkurs og rekonstruksjonsforhandling
 
-For at en frivillig stiftet rett skal ha rettsvern i konkurs, må retten være innført i dagboken senest dagen før konkursåpningen, bortsett fra de tilfeller som er nevnt i [§ 24](lov/1994-06-24-39/§24) tredje, fjerde og femte ledd.
+For at en frivillig stiftet rett skal ha rettsvern i konkurs, må retten være innført i dagboken senest dagen før konkursåpningen, bortsett fra de tilfeller som er nevnt i [§ 24 tredje](lov/1994-06-24-39/§24/ledd/3), [fjerde](lov/1994-06-24-39/§24/ledd/4) og [femte ledd](lov/1994-06-24-39/§24/ledd/5).
 
-Har det vært åpnet forhandling om tvangsakkord under en umiddelbart forutgående gjeldsforhandling, jf [dekningsloven § 1-4](lov/1984-06-08-59/§1-4) sjette ledd, må retten være innført i dagboken senest dagen før åpningen av forhandling om tvangsakkord. Når retten er stiftet med samtykke av gjeldsnemnda, er likevel dens rettsvern overfor konkursboet ikke avhengig av registrering.
+Har det vært åpnet konkurs etter en umiddelbart forutgående rekonstruksjonsforhandling, jf [dekningsloven § 1-4 femte ledd](lov/1984-06-08-59/§1-4/ledd/5), må retten være innført i dagboken senest dagen før åpningen av rekonstruksjonsforhandlingen. Når retten er stiftet med samtykke av rekonstruksjonsutvalget, er likevel dens rettsvern overfor konkursboet ikke avhengig av registrering.
 
-For at en rett som er stiftet ved avtale skal kunne stå seg ved tvangsakkord, må rettsstiftelsen utenfor de tilfeller som er nevnt i [§ 24](lov/1994-06-24-39/§24) tredje, fjerde og femte ledd være innført i dagboken senest dagen før forhandlingen om tvangsakkord er åpnet.
+For at en rett som er stiftet ved avtale, skal kunne stå seg ved en rekonstruksjonsforhandling, må rettsstiftelsen utenfor de tilfeller som er nevnt i [§ 24 tredje](lov/1994-06-24-39/§24/ledd/3), [fjerde](lov/1994-06-24-39/§24/ledd/4) og [femte ledd](lov/1994-06-24-39/§24/ledd/5) være innført i dagboken senest dagen før åpningen av rekonstruksjonsforhandlingen.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 26. Ekstinksjon av ugyldighetsinnsigelse, m m
 
@@ -372,7 +372,7 @@ Er det umulig eller uforholdsmessig vanskelig å få kvittering eller samtykke, 
 
 En heftelse som er falt bort ved tvangssalg eller annet salg etter [tvangsfullbyrdelsesloven](lov/1992-06-26-86), eller ved salg etter [konkursloven § 117a](lov/1984-06-08-58/§117a), skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres skjøte som viser at heftelsen er falt bort. Tilsvarende gjelder når det godtgjøres at en heftelse er falt bort ved tvangssalg av skipet i utlandet, forutsatt at tvangssalget etter norske interlegale rettsregler er bindende for rettighetshaveren.
 
-En pantheftelse som er falt bort ved tvangsakkord, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres en stadfestelseskjennelse etter [konkursloven § 52](lov/1984-06-08-58/§52), jf. [§ 53](lov/1984-06-08-58/§53), som viser at heftelsen er falt bort.
+En pantheftelse som er falt bort ved en rekonstruksjonsforhandling, skal uten hensyn til bestemmelsen i annet ledd første punktum slettes når det registreres en stadfestelseskjennelse etter [konkursloven § 49](lov/1984-06-08-58/§49), jf. [§ 56](lov/1984-06-08-58/§56), som viser at heftelsen er falt bort.
 
 Er det bevis som forlanges registrert, ikke tilstrekkelig til at heftelsen kan slettes, skal registrering nektes.
 
@@ -384,7 +384,7 @@ Heftelse som åpenbart er opphørt, skal registerføreren slette av eget tiltak.
 
 I tilfelle av uriktig slettelse gjelder [§ 27](lov/1994-06-24-39/§27) tilsvarende.
 
-> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [20 des 2023 nr. 115](lov/2023-12-20-115) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2168](forskrift/2023-12-20-2168)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [20 des 2023 nr. 115](lov/2023-12-20-115) (i kraft 1 jan 2024 iflg. [res. 20 des 2023 nr. 2168](forskrift/2023-12-20-2168)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 30. Foreldelse av rettsvern
 
@@ -452,7 +452,7 @@ Melder noen seg før fristens utløp og påstår å ha bedre rett til skipet enn
 
 Bestemmelsene i denne paragraf gjelder tilsvarende for innretninger som nevnt i [§ 33](lov/1994-06-24-39/§33).
 
-> Endret ved lover [14 des 2001 nr. 98](lov/2001-12-14-98) (ikr. 1 jan 2002 iflg. [res. 14 des 2001 nr. 1416](forskrift/2001-12-14-1416)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved lover [14 des 2001 nr. 98](lov/2001-12-14-98) (ikr. 1 jan 2002 iflg. [res. 14 des 2001 nr. 1416](forskrift/2001-12-14-1416)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 36. Erverv av registerhjemmel etter kunngjøring
 
@@ -589,14 +589,14 @@ Gjeld sikret ved kontraktsmessig panterett i skip som er innført i skipsregiste
 2. panthaverens sikkerhet blir vesentlig forringet som følge av skade tilføyd skipet;
 3. skipet taper sin nasjonalitet;
 4. skipet selges ved tvangssalg eller annet salg etter tvangsfullbyrdelsesloven;
-5. konkurs eller gjeldsforhandling blir åpnet hos skipets eier eller hos skyldneren;
+5. konkurs eller rekonstruksjonsforhandling blir åpnet hos skipets eier eller hos skyldneren;
 6. plikten til å betale renter og avdrag og holde skipet ved like og forsikret etter avtalen blir vesentlig misligholdt.
 
 Krav om innfrielse etter første ledd nr. 5 gir ikke rett til å kreve forsinkelsesrente.
 
 Reglene i første ledd gjelder tilsvarende så langt de passer for innretninger som går inn under [§ 33](lov/1994-06-24-39/§33), og for skip eller innretning under bygging samt for byggekontrakt.
 
-> Endret ved [lov 3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)). **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lover [3 sep 1999 nr. 72](lov/1999-09-03-72) (ikr. 1 jan 2000 iflg. [res. 3 sep 1999 nr. 983](forskrift/1999-09-03-983)), [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 45. Tilbehør m m
 
@@ -744,7 +744,7 @@ For disse tilfellene gjelder reglene i [tvisteloven kapittel 32](lov/2005-06-17-
 
 Reglene i dette kapittel gjelder ikke for arrest som er begrenset til last, frakt, brensel eller del av skip.
 
-> Tilføyd ved [lov 11 juni 1993 nr. 77](lov/1993-06-11-77) (ikr. 1 mai 1995), endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3), [5 apr 2013 nr. 11](lov/2013-04-05-11) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 341](forskrift/2013-04-05-341)).
+> Tilføyd ved [lov 11 juni 1993 nr. 77](lov/1993-06-11-77) (ikr. 1 mai 1995), endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)), [5 apr 2013 nr. 11](lov/2013-04-05-11) (ikr. 1 juli 2013 iflg. [res. 5 apr 2013 nr. 341](forskrift/2013-04-05-341)).
 
 ### § 92. Sjørettslige krav
 
@@ -838,7 +838,7 @@ For øvrig gjelder reglene i tvangsfullbyrdelsesloven og tvisteloven sjuende del
 - behandlingen av arrestbegjæringen,
 - rettsvirkningene av arrest.
 
-> Tilføyd ved [lov 11 juni 1993 nr. 77](lov/1993-06-11-77) (ikr. 1 mai 1995), endret ved lover [22 des 1999 nr. 106](lov/1999-12-22-106) (ikr. 1 jan 2000), tidligere § 97, [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Tilføyd ved [lov 11 juni 1993 nr. 77](lov/1993-06-11-77) (ikr. 1 mai 1995), endret ved lover [22 des 1999 nr. 106](lov/1999-12-22-106) (ikr. 1 jan 2000, tidligere § 97), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ## Del II. Rederi
 
@@ -959,7 +959,7 @@ En partreder har, etter 6 måneders skriftlig varsel til medrederne, rett til å
 I følgende tilfeller kan retten etter påstand fra en partreder gi denne rett til å utløse en eller flere av medrederne, eller beslutte at partrederiet skal oppløses:
 
 1. når et av partrederiets skip uten partrederens skyld eller samtykke opphører å være norsk og det ikke innen 4 måneder er oppnådd en slik ordning at nasjonaliteten kan opprettholdes;
-2. når det er åpnet konkurs eller offentlig akkordforhandling i en medreders bo eller en medreder for øvrig er ute av stand til å dekke sine forpliktelser;
+2. når det er åpnet konkurs eller rekonstruksjonsforhandling i en medreders bo eller en medreder for øvrig er ute av stand til å dekke sine forpliktelser;
 3. når partrederens rett er blitt krenket ved vesentlig mislighold av rederikontrakten;
 4. når utløsning eller oppløsning tilsies av tungtveiende rimelighetshensyn.
 
@@ -967,13 +967,13 @@ En partreder har i alle tilfelle rett til å utløse den medreder som har bevirk
 
 Utløsningssummen og fristen for gjennomføring av utløsningen eller oppløsningen fastsettes i dommen.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### § 117. Kumulasjon, verneting
 
 I søksmål etter [§ 116](lov/1994-06-24-39/§116) må alle partredere gjøres til parter. Søksmålet reises i den rettskrets hvor partrederiet har alminnelig verneting.
 
-> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 118. Salg av skip ved oppløsning
 
@@ -981,15 +981,15 @@ Når rederiet oppløses, skal dets skip selges. Er det uenighet om stedet for sa
 
 For salg i Norge gjelder reglene om tvangssalg av skip tilsvarende så langt de passer. Salg kan kreves uten at det foreligger dom eller dermed likestilt tvangsgrunnlag for oppløsning av rederiet, dersom det ikke er fremsatt innsigelse eller innsigelsen er åpenbart uholdbar. Avgjørelsen hører under tingretten og treffes i form av kjennelse, som kan ankes.
 
-> Endret ved lover [14 des 2001 nr. 98](lov/2001-12-14-98) (ikr. 1 jan 2002 iflg. [res. 14 des 2001 nr. 1416](forskrift/2001-12-14-1416)), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved lover [14 des 2001 nr. 98](lov/2001-12-14-98) (ikr. 1 jan 2002 iflg. [res. 14 des 2001 nr. 1416](forskrift/2001-12-14-1416)), [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 119. Utlegg m m
 
 Med mindre en partreder har fått medredernes samtykke til pantsetting, jf [§ 113](lov/1994-06-24-39/§113), kan partrederens særkreditorer ikke ta utlegg i rederiets eiendeler. Derimot kan en særkreditor ta utlegg i det som skyldneren har rett til å kreve av rederiet som andel i overskudd, og den andel skyldneren kan kreve utbetalt ved oppløsning eller utløsning etter [§ 116](lov/1994-06-24-39/§116). Har en særkreditor fått endelig utlegg i skyldnerens andel i tilfelle av oppløsning eller utløsning, kan særkreditoren, med minst ett års varsel, kreve at de øvrige partredere eller en eller flere av dem skal utløse andelen så langt det er nødvendig for å dekke særkreditorens fordring. [§ 116](lov/1994-06-24-39/§116) første ledd annet punktum gjelder tilsvarende. Er særkreditorens krav ikke etterkommet innen fristen, kan særkreditoren forlange partrederiet oppløst.
 
-Dersom en partreder går konkurs eller åpner offentlig akkordforhandling, har partrederens bo ikke større rett enn en utleggstaker etter første ledd.
+Dersom en partreder går konkurs eller åpner rekonstruksjonsforhandling, har partrederens bo ikke større rett enn en utleggstaker etter første ledd.
 
-> **Endres** ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
+> Endret ved lov [19 juni 2026 nr. 48](lov/2026-06-19-48) (i kraft 1 jan 2027 iflg. [res. 13 nov 2026 nr. 2341](forskrift/2026-11-13-2341)).
 
 ### Kapittel 6. Skipsføreren
 
@@ -1686,7 +1686,7 @@ Reglene i første til tredje ledd gjelder tilsvarende for annen bestandig olje e
 
 Reglene i [§ 191](lov/1994-06-24-39/§191) til [§ 208](lov/1994-06-24-39/§208) medfører ingen innskrenkning i en rettighetshavers eller operatørs ansvar etter reglene i [petroleumsloven kapittel 7](lov/1996-11-29-72/kap7) for krav i anledning av forurensningsskade som følge av utstrømming eller utslipp av petroleum.
 
-Er rettighetshaveren eller operatøren ansvarlig for skaden etter [petroleumsloven kapittel 7](lov/1996-11-29-72/kap7), kan krav etter §§ 207 og 208 bare gjøres gjeldende med de begrensninger som følger av reglene i [petroleumsloven §§ 7-4](lov/1996-11-29-72/§7-4) og [7-5](lov/1996-11-29-72/§7-5).
+Er rettighetshaveren eller operatøren ansvarlig for skaden etter [petroleumsloven kapittel 7](lov/1996-11-29-72/kap7), kan krav etter [§§ 207](lov/1994-06-24-39/§207) og [208](lov/1994-06-24-39/§208) bare gjøres gjeldende med de begrensninger som følger av reglene i [petroleumsloven §§ 7-4](lov/1996-11-29-72/§7-4) og [7-5](lov/1996-11-29-72/§7-5).
 
 Reglene i [§ 191](lov/1994-06-24-39/§191) til [§ 208](lov/1994-06-24-39/§208) gjelder ikke i den utstrekning de skulle komme i strid med Norges konvensjonsforpliktelser overfor stater som ikke har sluttet seg til 1992-ansvarskonvensjonen.
 
@@ -1893,7 +1893,7 @@ Reglene i dette kapittel gjelder begrensningsfond som opprettes etter [§ 177](l
 
 Reglene i tvisteloven får tilsvarende anvendelse med mindre annet følger av kapitlet her.
 
-> Endret ved lover [17 mars 1995 nr. 13](lov/1995-03-17-13) (ikr. 30 mai 1996), [15 mai 1998 nr. 26](lov/1998-05-15-26), [7 jan 2000 nr. 2](lov/2000-01-07-2) (ikr. 1 juli 2000 iflg. [res. 7 jan 2000 nr. 12](forskrift/2000-01-07-12)), [17 juni 2005 nr. 88](lov/2005-06-17-88) (ikr. 1 nov 2006 iflg. [res. 2 des 2005 nr. 1358](forskrift/2005-12-02-1358)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3). **Endres** ved [lov 12 mai 2015 nr. 30](lov/2015-05-12-30) (ikr. fra den tid Kongen bestemmer).
+> Endret ved lover [17 mars 1995 nr. 13](lov/1995-03-17-13) (ikr. 30 mai 1996), [15 mai 1998 nr. 26](lov/1998-05-15-26), [7 jan 2000 nr. 2](lov/2000-01-07-2) (ikr. 1 juli 2000 iflg. [res. 7 jan 2000 nr. 12](forskrift/2000-01-07-12)), [17 juni 2005 nr. 88](lov/2005-06-17-88) (ikr. 1 nov 2006 iflg. [res. 2 des 2005 nr. 1358](forskrift/2005-12-02-1358)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)). **Endres** ved [lov 12 mai 2015 nr. 30](lov/2015-05-12-30) (ikr. fra den tid Kongen bestemmer).
 
 ### § 232. Fondsbeløpet
 
@@ -1926,7 +1926,7 @@ Fremgår det av kjennelsen at nødvendig innbetaling er foretatt eller sikkerhet
 
 Kjennelsen kan ankes.
 
-> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 235. Kunngjøring
 
@@ -1996,7 +1996,7 @@ Fondet skal fordeles selv om den som har opprettet det, ikke har rett til ansvar
 
 Rettskraftig dom om retten til ansvarsbegrensning, ansvarsbeløpets størrelse, anmeldte krav og fordelingen av fondet har bindende virkning for alle som kan kreve dekning av fondet, uten hensyn til om de har meldt seg under saken. Gjenåpning kan bare finne sted for så vidt gjelder retten til ansvarsbegrensning.
 
-> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ## Del IV. Fraktavtaler
 
@@ -3200,7 +3200,7 @@ For å sikre at plikter som følger av bestemmelsene gitt i første ledd første
 
 Bortfrakteren plikter å erstatte tap som voldes ved at en passasjer blir forsinket på grunn av hendelse under befordringen som skyldes feil eller forsømmelse av bortfrakteren selv eller noen bortfrakteren svarer for.
 
-> Tilføyd ved [lov 7 juni 2013 nr. 30](lov/2013-06-07-30) (ikr. 1 jan 2014 iflg. [res. 6 des 2013 nr. 1410](forskrift/2013-12-06-1410)), endret ved lover [27 mai 2016 nr. 16](lov/2016-05-27-16) (ikr. 1 juli 2016 iflg. [res. 27 mai 2016 nr. 533](forskrift/2016-05-27-533)), tidligere § 418 a, [20 mai 2020 nr. 42](lov/2020-05-20-42) (ikr. 1 juli 2020 iflg. [res 20 mai 2020 nr. 1032](forskrift/2020-05-20-1032)), tidligere § 418 d.
+> Tilføyd ved [lov 7 juni 2013 nr. 30](lov/2013-06-07-30) (ikr. 1 jan 2014 iflg. [res. 6 des 2013 nr. 1410](forskrift/2013-12-06-1410)), endret ved lover [27 mai 2016 nr. 16](lov/2016-05-27-16) (ikr. 1 juli 2016 iflg. [res. 27 mai 2016 nr. 533](forskrift/2016-05-27-533), tidligere § 418a), [20 mai 2020 nr. 42](lov/2020-05-20-42) (ikr. 1 juli 2020 iflg. [res 20 mai 2020 nr. 1032](forskrift/2020-05-20-1032), tidligere § 418d).
 
 ### § 419. Ansvar ved forsinkelse av reisegods
 
@@ -3470,7 +3470,7 @@ Søksmål om fastsettelse eller fordeling av bergelønn eller særlig vederlag k
 
 Den som reiser sak om fordeling av bergelønn eller særlig vederlag, må saksøke under ett alle som kravet er rettet mot. Er det reist slik sak, må andre saker om fordelingen reises ved det verneting hvor det første søksmålet ble reist. Retten skal forene sakene til felles behandling og avgjørelse i den utstrekning det er adgang til det, jf [tvisteloven § 15-6](lov/2005-06-17-90/§15-6) første punktum.
 
-> Tilføyd ved [lov 2 aug 1996 nr. 61](lov/1996-08-02-61) (ikr. 3 des 1997), endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Tilføyd ved [lov 2 aug 1996 nr. 61](lov/1996-08-02-61) (ikr. 3 des 1997), endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 455. Statseiendom. Last til humanitært formål
 
@@ -3628,7 +3628,7 @@ Med særlig berørt stat forstås en stat:
 5. som har informasjon som kan være av sentral betydning for undersøkelsen, eller
 6. som på annet vis har vesentlig interesse i undersøkelsen.
 
-> Endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3), [7 jan 2005 nr. 2](lov/2005-01-07-2) (ikr. 1 juli 2008 iflg. [res. 23 feb 2007 nr. 226](forskrift/2007-02-23-226)),
+> Endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)), [7 jan 2005 nr. 2](lov/2005-01-07-2) (ikr. 1 juli 2008 iflg. [res. 23 feb 2007 nr. 226](forskrift/2007-02-23-226)),
 
 ### § 475. Meldeplikt
 
@@ -3638,7 +3638,7 @@ Meldeplikt etter første ledd har også enhver som blir vitne til en sjøulykke 
 
 Har et norsk skip vært innblandet i en hendelse som har forårsaket vrak i konvensjonsområdet til en annen stat som er tilsluttet vrakfjerningskonvensjonen, skal skipsføreren eller den driftsansvarlige for skipet dessuten umiddelbart melde fra om hendelsen til denne staten. [§ 210 h](lov/1994-06-24-39/§210h) tredje ledd første punktum og fjerde ledd gjelder tilsvarende, jf. også [§ 210](lov/1994-06-24-39/§210).
 
-> Endret ved lover [7 jan 2005 nr. 2](lov/2005-01-07-2) (ikr. 1 juli 2008 iflg. [res. 23 feb 2007 nr. 226](forskrift/2007-02-23-226)) som endret ved [lov 16 feb 2007 nr. 9](lov/2007-02-16-9), [27 juni 2008 nr. 72](lov/2008-06-27-72) (ikr. 1 juli 2008 iflg. [res. 27 juni 2008 nr. 743](forskrift/2008-06-27-743)), [16 des 2011 nr. 64](lov/2011-12-16-64) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1261](forskrift/2011-12-16-1261)), [20 des 2018 nr. 115](lov/2018-12-20-115) (i kraft 11 feb 2025 iflg. meddelelse [11 nov 2024 nr. 2739](forskrift/2024-11-11-2739)).
+> Endret ved lover [7 jan 2005 nr. 2](lov/2005-01-07-2) (ikr. 1 juli 2008 iflg. [res. 23 feb 2007 nr. 226](forskrift/2007-02-23-226), endring endret ved [lov 16 feb 2007 nr. 9](lov/2007-02-16-9)), [27 juni 2008 nr. 72](lov/2008-06-27-72) (ikr. 1 juli 2008 iflg. [res. 27 juni 2008 nr. 743](forskrift/2008-06-27-743)), [16 des 2011 nr. 64](lov/2011-12-16-64) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1261](forskrift/2011-12-16-1261)), [20 des 2018 nr. 115](lov/2018-12-20-115) (i kraft 11 feb 2025 iflg. meddelelse [11 nov 2024 nr. 2739](forskrift/2024-11-11-2739)).
 
 ### § 475 a. Plikt til sikring av bevis
 
@@ -3676,7 +3676,7 @@ Undersøkelsesmyndighetens avgjørelser etter denne paragraf kan ikke påklages.
 
 Undersøkelsene skal følge retningslinjene som er fastsatt i medhold av forordning [1406/2002/EF](eu/32002r1406) artikkel 2 bokstav e. Undersøkelsesmyndigheten kan fravike retningslinjene når det er nødvendig for å oppfylle undersøkelsens formål.
 
-> Endret ved lover [23 juni 1995 nr. 34](lov/1995-06-23-34) (ikr. 1 aug 1995), [14 des 2001 nr. 98](lov/2001-12-14-98) (ikr. 1 jan 2002 iflg. [res. 14 des 2001 nr. 1416](forskrift/2001-12-14-1416)), [15 apr 2005 nr. 17](lov/2005-04-15-17) (ikr. 1 jan 2006 iflg. [res. 15 apr 2005 nr. 339](forskrift/2005-04-15-339)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3), [7 jan 2005 nr. 2](lov/2005-01-07-2) (ikr. 1 juli 2008 iflg. [res. 23 feb 2007 nr. 226](forskrift/2007-02-23-226)), [16 des 2011 nr. 64](lov/2011-12-16-64) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1261](forskrift/2011-12-16-1261)).
+> Endret ved lover [23 juni 1995 nr. 34](lov/1995-06-23-34) (ikr. 1 aug 1995), [14 des 2001 nr. 98](lov/2001-12-14-98) (ikr. 1 jan 2002 iflg. [res. 14 des 2001 nr. 1416](forskrift/2001-12-14-1416)), [15 apr 2005 nr. 17](lov/2005-04-15-17) (ikr. 1 jan 2006 iflg. [res. 15 apr 2005 nr. 339](forskrift/2005-04-15-339)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)), [7 jan 2005 nr. 2](lov/2005-01-07-2) (ikr. 1 juli 2008 iflg. [res. 23 feb 2007 nr. 226](forskrift/2007-02-23-226)), [16 des 2011 nr. 64](lov/2011-12-16-64) (ikr. 1 jan 2012 iflg. [res. 16 des 2011 nr. 1261](forskrift/2011-12-16-1261)).
 
 ### § 477. Opplysningsplikt mv.
 
@@ -3718,7 +3718,7 @@ For skipsføreren, rederen, skadelidte og andre berørte gjelder tvistelovens al
 
 I Danmark, Finland og Sverige holdes sjøforklaring for norsk skip for den domstol som er kompetent etter lovgivningen der.
 
-> Endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3), [7 jan 2005 nr. 2](lov/2005-01-07-2) (ikr. 1 juli 2008 iflg. [res. 23 feb 2007 nr. 226](forskrift/2007-02-23-226)) som endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved lover [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)), [7 jan 2005 nr. 2](lov/2005-01-07-2) (ikr. 1 juli 2008 iflg. [res. 23 feb 2007 nr. 226](forskrift/2007-02-23-226), endring endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 482. Internasjonale undersøkelser
 
@@ -3801,7 +3801,7 @@ Skjønnsmedlemmene gis så vidt mulig en dags varsel.
 
 I særlige tilfelle kan lederen unnlate å delta i skjønnet og overlate til skjønnsmedlemmene å holde det alene med påfølgende avhjemling i rettsmøte.
 
-> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 489. Berammelse og varsling
 
@@ -3817,7 +3817,7 @@ Forklaringer som blir gitt under skjønnet, skal dokumenteres for så vidt en pa
 
 I den utstrekning det er forsvarlig og ikke uforenlig med lederens deltakelse i skjønnsavgjørelsen, kan lederen overlate den nærmere gransking til skjønnsmedlemmene alene, dersom det ville kreve uforholdsmessig lang tid for lederen å delta fullt ut i hele granskingsarbeidet.
 
-> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved lover [30 aug 2002 nr. 67](lov/2002-08-30-67) (ikr. 1 jan 2003 iflg. [res. 30 aug 2002 nr. 938](forskrift/2002-08-30-938)), [17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 491. Rettsmidler
 
@@ -3825,7 +3825,7 @@ Det er ikke adgang til overskjønn, anke eller gjenåpning.
 
 Kommer det etter at skjønn er holdt, frem nye opplysninger som antas å være av vesentlig betydning, kan nytt skjønn holdes på begjæring av noen som nevnt i [§ 487](lov/1994-06-24-39/§487).
 
-> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88)) som endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3).
+> Endret ved [lov 17 juni 2005 nr. 90](lov/2005-06-17-90) (ikr. 1 jan 2008 iflg. [res. 26 jan 2007 nr. 88](forskrift/2007-01-26-88), endring endret ved [lov 26 jan 2007 nr. 3](lov/2007-01-26-3)).
 
 ### § 492. Henvisning til skjønnsloven
 
